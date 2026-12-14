@@ -534,3 +534,102 @@ title = "060 त्वन्निष्ठासिद्ध्यसिद्�
 [[शहुमीमांसक शब्देन|राहु-मीमांसक-शब्देन]] सशिरस्क-वेद-निर्णय-प्रवृत्त-मीमांसा-शास्त्र-शरीरे ऽपि [[शकलिन गिरो-माल-समहीतृत्वं|शकलित-शिरो-मात्र-संग्रहीतृत्वं]] सूच्यते ॥  
 इति प्रपञ्च-मिथ्यात्व-वादिनां बाधक-विकल्पोदाहरणम् ॥ ६० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.205. Nāyaka-sara, verse 60**
+
+**Mūla — Devanāgarī**
+
+> त्वन्निष्ठासिद्ध्यसिद्ध्योः परमतनियतिस्सिद्धिमेवाधिरूढा  
+> वेदस्यामानतायां त्वदभिमतहतिर्मानतायां च तद्वत् ।  
+> साध्याऽसाध्याऽपि मुक्तिस्त्वदुपगमहता तत्समं चान्यदित्थं  
+> रक्षोभ्यः प्रेषितोऽयं रधुपातिविशिखो राहुमीमांसकेभ्यः ॥ ६० ॥
+
+**Translation of the verse**
+
+Whether your own doctrine is established or unestablished, the contrary doctrine of others attains establishment. If the Veda lacks authority, your desired conclusion falls; if it has authority, it falls likewise. Whether liberation is to be accomplished or cannot be accomplished, your position is undone, and other matters are affected in the same way. Thus this arrow of Rāma, dispatched against the demons, is directed toward those who practise a Rāhu-like, head-only interpretation of the Veda.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now gives various examples of the indefensible alternatives in the position of those who would rob the world of reality. “Your doctrine” means what a person ultimately settles upon as the conclusion of inquiry. Is that conclusion unestablished, merely established in error, or genuinely established? If unestablished or erroneously established, the opposite position affirmed by another school would remain the one genuinely established. If genuinely established, what kind of valid cognition establishes it—empirical or absolute? The appeal to merely empirical validity has already been answered. If such cognition could establish the Advaitin's position, why would it not equally establish rival positions? If the Advaitin invokes his alleged counterarguments to distinguish them, the opponents will invoke counterarguments against his doctrine. If he calls theirs mere semblances, they will return the same charge against his. The added defects of self-contradiction remain in his own theory.
+
+This dilemma is summarized by the verses:
+
+> स्वशास्त्रनिर्णये सिद्धे सिद्धाः स्युर्लोकनिर्णयाः । स्वशास्त्रनिर्णयेऽसिद्धे सिद्धाः स्युर्लोकनिर्णयाः ॥
+>
+> “If the conclusion of one's own scripture is established, ordinary conclusions are established; if the conclusion of one's own scripture is not established, ordinary conclusions are still established.”
+
+Next: are the Vedas authoritative or not? If not, how can their proposed subject matter be established through them? Otherwise why could the contents of non-Vedic scriptures not be established by precisely the same procedure? The opponent asks how a nonauthoritative report nevertheless produces fear, amazement, or similar effects. The reply is that we do not deny that an invalid cognition can produce practical consequences **of its own kind**. We deny only that the actual truth of its object is established through it.
+
+If the Veda **is** authoritative, is that authority real or unreal? Is it Brahman's own nature or something additional? It cannot be simply Brahman's nature, for Brahman cannot become a property of linguistic words in that fashion. If it is another real entity, real nonduality fails. If it is unreal, the previous answer applies and it cannot establish the objective conclusion.
+
+The author turns to liberation. Is liberation something Brahman must accomplish by a means, or something that cannot be accomplished because it is Brahman's very nature? If accomplished, is it a positive condition or an absence? A positive condition introduces a second real entity and destroys nonduality. An absence forces us to distinguish between an absence opposed to something real and one opposed to something unreal. The former opposes the opponent's acknowledged conclusions. The latter establishes the unreality even of destruction itself, for the cessation of something with no established existence cannot acquire an existence of its own. If liberation is instead eternally incapable of being accomplished, the prescribed means to attain it lose their function. Equal dilemmas confront the claims that Brahman is self-luminous, that one thing is established by itself or by another, and similar assertions.
+
+The verse concludes with the image of Rāma's irresistible arrow. The arrow, like these arguments, is intended to be irresistible wherever directed; calling it “dispatched against demons” points to the opposition's propagation of a *māyā* that contradicts its own affirmations. Calling the opponents “Rāhu-like interpreters” alludes to the mythic head without a body: a discipline of Vedic interpretation that originally investigates the whole body of scriptural testimony has been reduced to retaining only an isolated head, a collection of interpretations stripped of their connected limbs. Thus ends the enumeration of dilemmas facing the assertion that the world is unreal (verse 60).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 60 — The self-defeating alternatives**
+
+The commentator presents a final series of dilemmas. Whether the position opposed to him is established by valid evidence or not, the result is the same: the position affirming real means of knowledge prevails.
+
+If the opponent's doctrine is demonstrably established by **valid means of knowledge**, then at least one valid means of knowledge has been accepted as real. The assertion that everything distinct from Brahman is false can no longer stand without qualification. The critic's admission of valid sources of knowledge is thereby vindicated. If, conversely, the opponent's thesis **is not established by valid evidence**, the proponent has not established his claim at all. Either way the attempted universal denial fails.
+
+The same dilemma concerns the Veda. If the Veda is invalid, the opponent cannot establish his intended doctrine by appealing to it. If it is valid, it teaches a reality in which the sweeping exclusion of everything different from Brahman is not established, as shown in the preceding argument. It cannot serve as an unquestionable authority for the opponent while its affirmations contrary to his thesis are set aside.
+
+Consider liberation also. If liberation is something that can be attained by effort, the desired attainment introduces a genuine difference between a preceding state and a subsequent state and cannot be identified without qualification with an ever-complete, utterly undifferentiated reality. If liberation is **not** something attainable through any means, all scriptural directions concerning the means to liberation become purposeless. Other elements of the system, when examined in the same manner, encounter corresponding difficulties.
+
+The author concludes with a martial comparison: these difficult arguments are like Rāma's unfailing arrows directed against the disputants. He further employs the expression *Rāhu-mīmāṃsakas* as a satirical designation for persons accepting only the latter portion of the Veda, the Upaniṣads, while neglecting its earlier ritual portion. Rāhu is represented as a head without a body, as opposed to Kabandha, a trunk without a head; those who accept only the earlier portion are similarly compared to a trunk. The school defended here accepts the authority of both portions of the Veda as one coherent revelation. The verse concludes the series of objections against the total denial of differences.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.60 — Concluding the critique of Śaṅkara Advaita**
+
+**Sanskrit mūla**
+
+> त्वन्निष्ठासिद्ध्यसिद्ध्योः परमतनियतिः सिद्धिमेवाधिरूढा  
+> वेदस्यामानतायां त्वदभिमतहतिः मानतायां च तद्वत् ।  
+> साध्याऽसाध्यापि मुक्तिस्त्वदुपगमहता तत्समं चान्यदित्थं  
+> रक्षोभ्यः प्रेषितोऽयं रघुपतिविशिखो राहुमीमांसकेभ्यः ॥ ६० ॥
+
+**English translation of the verse**
+
+Whether your doctrine is established or not established, the rival account alone emerges as valid: if the Veda is not a means of knowledge, your own cherished doctrine collapses; if the Veda is a means of knowledge, it collapses likewise. Liberation, whether treated as something to be produced or as something never produced because it is Brahman's own nature, is equally struck down by the consequences of your position; the same applies to its other doctrines. Thus this reasoning is sent forth like Raghupati's arrow against those polemically styled “Rāhu-Mīmāṃsakas,” who seize upon the head of the Veda while eclipsing its other portions.
+
+**English translation of the commentary**
+
+The previous verse used strongly polemical language toward Advaita. In this verse Svāmi brings to a close the refutation of Śaṅkara's Māyāvāda that has been developed from verse 33 onward. The reasoning itself is poetically compared to Rāma's arrow.
+
+The Nāyaka-sāra began criticizing several Advaita positions from verse 28; from verse 33 onward it specifically examined the Śaṅkara position centered on māyā or avidyā. This verse concludes that section.
+
+The word *niṣṭhā* means determination or a doctrine that is the object of settled conviction. Ask whether the Advaitin's own doctrine is established by valid cognition. If it is established, then the doctrine itself—a determination distinct from Brahman—has become a real object of valid cognition. The thesis that Brahman alone is real is thereby lost. If the Advaita doctrine is not established, then it is not true. Either way, the rival position remains standing.
+
+The commentary cites:
+
+> स्वशास्त्रनिर्णये सिद्धे सत्याः स्युः लोकनिर्णयाः ।  
+> स्वशास्त्रनिर्णयेऽसिद्धे सत्याः स्युः लोकनिर्णयाः ॥
+
+“If the determination of one's own śāstra is established, ordinary determinations turn out to be real; if the determination of one's own śāstra is not established, ordinary determinations still turn out to be real.”
+
+The word *siddhi* here indicates epistemic validity and truth.
+
+The same dilemma applies to the Veda. If the Veda is not a valid means of knowledge, how can the Advaita taught from it be true? If an invalid cognition can nonetheless have a true object, then Buddhist scriptures regarded as invalid by the Advaitin could equally have a true object such as emptiness. An invalid cognition may produce fear, wonder, or other psychological effects, but that does not make its object true.
+
+If the Veda's validity is admitted as real and distinct from Brahman, Advaita is again compromised by a second reality. If that validity is said to be Brahman's own nature, one would have to attribute to Brahman the character of verbal testimony, since *pramāṇatva* is the property by which a means of knowledge functions as such. If one avoids calling it a property and simply identifies it with Brahman's essence, then because Brahman's essence is eternal, the cognition of non-duality ought to arise eternally and universally. That does not occur.
+
+The doctrine of liberation creates another dilemma. Is liberation produced through a means, or is it unproduced because liberation simply is Brahman's eternal nature?
+
+If liberation is produced and is a positive entity, then a real entity distinct from Brahman has again been admitted. If it is a negative entity, the absence of something, then one must ask what is absent. If the thing removed is real, a second reality has been admitted; if it is unreal, then in reality nothing has been removed at all. Thus liberation cannot coherently be explained as a newly produced entity within the criticized framework.
+
+The phrase *tat-samaṃ cānyat* indicates that the same style of analysis applies to other Advaita claims, such as Brahman's self-luminosity and related doctrines: one may ask whether each is real or unreal and expose analogous difficulties.
+
+The closing metaphor says that just as Bhagavān's arrow destroys demons who employ magical powers against Him, the stated and unstated arguments deployed here destroy, in the author's view, mutually conflicting Advaita doctrines rather than supporting them.
+
+The expression *Rāhu-Mīmāṃsaka* is polemical: just as Rāhu is imagined as seizing or eclipsing the head, these interpreters are described as taking only the “head” of the Veda—the Upaniṣads—while setting aside or eclipsing the ritual portion. The source itself uses the stronger term “rākṣasas” within this metaphor; the translation preserves the argumentative sense without adding to the polemic.
+</details>

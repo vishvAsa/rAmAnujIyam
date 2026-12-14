@@ -487,3 +487,117 @@ title = "053 न प्राणो"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.53. Vital breath as a special condition of air**
+
+**Mūla — Devanāgarī**
+
+> न प्राणो वायुमात्रं सह परिपठनान्न क्रिया द्रव्यतोक्तेस्तेजोवद्वा न तत्त्वान्तरमगणनतो वायुतानुज्झनाच्च ।
+> तस्माद्वातो विशेषं घनजलकरकान्यायतः प्राप्य कंचिद्देहान्तर्दाशविध्यं भजति बहुविधोपक्रियो वृत्तिभेदैः ॥ ५३ ॥
+
+**Translation of the mūla**
+
+Vital breath (*prāṇa*) is not merely air in general, since scripture enumerates it separately. Nor is it simply an activity, because it is spoken of as a substance. Nor is it a distinct element like fire, since it is not separately counted among the principles and never ceases to be air. Thus air assumes a particular condition—like water becoming solid hail—and within the body takes ten forms, rendering various services through its diverse operations.
+
+**Translation of the author's commentary**
+
+In order to answer someone who identifies *prāṇa* with the rājasa form of *mahat*, the author intends to establish it as a special condition of air and first rejects the denial of any distinction between vital air and air in general. An opponent might say that since it is commonly recognised as air, it is simply air without qualification. But then every more specific thing would have to lose its distinguishing features whenever it is recognised under a general description. Nor can absence of direct observation refute a distinction that is not independently perceptible.
+
+The verse furnishes the scriptural reason with “enumerated alongside.” In the account of creation we read:
+
+> एतस्माज्जायते प्राणो मनस्सर्वेन्द्रियाणि च । खं वायुर्ज्योतिरापः ।
+
+“From this are born vital breath, mind, and all the senses; ether, air, fire, and water.”
+
+Since vital breath and air are named side by side, they cannot simply be interchangeable. “Vital breath” should not be taken in an unrelated sense when its ordinary meaning faces no contradiction. Nor is the term *prāṇa* normally used for generic air. Calling something “the life-breath of the world” does not confer upon a portion of it all the special power of a living person's vital breath. The suggestion that the separate mention refers only to the same substance bounded by a body does not adequately explain a distinct production of vital breath.
+
+Perhaps *prāṇa* is a particular action of air, for we speak of vital breath in inhalation and exhalation and not of inert air. The verse responds “not an action,” giving “because it is mentioned as a substance” as the reason. Air is admitted as a substance, and discourse everywhere treats vital breath itself as one; people distinguish it from its movement when they say “the vital breath moves.” The scriptural joint enumeration cannot belong to an action of air, since the overwhelmingly substantive character of the listed items precludes that reading. Nor are the actions of mind and the other substances what is enumerated alongside them.
+
+A further possibility makes *prāṇa* an entirely distinct fundamental principle like fire, which is a later transformation of air. The verse says “not a separate principle.” Had it been a fundamental element, it would have been counted separately among the elements; it is not. Only the production of a distinct category that abandons the previous category's defining character calls for a new place in the fundamental enumeration, not every transformation whatsoever. Otherwise even herbs arising from earth would have to be enumerated as fresh principles. Vital breath does not abandon the nature of air; hence the phrase “because it does not cease to be air.”
+
+Could it simply be that portion of air that becomes an ingredient of the body, without any additional qualification? The verse replies “therefore” and explains the distinctive condition. Scripture says:
+
+> यावद्ध्यस्मिन् शरीरे प्राणो वसति तावदायुः ।
+
+“As long as vital breath dwells in this body, so long does life last.”
+
+And:
+
+> अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः । प्राणापानसमायुक्तः पचामि ।
+
+“Becoming the digestive fire, I dwell in living beings' bodies; joined with *prāṇa* and *apāna*, I digest.”
+
+These treat vital air as distinct from the physical body, and therefore it is not just the air constituting its material parts. It is rather air with a special nature known from scripture and important in disciplines such as yoga. The analogy of a hailstone, a distinctive state of what remains water, shows both difference in condition and continuity of the underlying substance.
+
+Its tenfold division comprises the five kinds beginning with *prāṇa* and *apāna* and the five beginning with *nāga* and *kūrma*. The details of the services rendered by their respective functions are to be learned from the particular authoritative texts. The conclusion is established by the aphorism section beginning:
+
+> न वायुक्रिये पृथगुपदेशात् ।
+
+“[Vital breath is] neither ordinary air nor an action, because it is taught separately.”
+
+When scripture says:
+
+> आपोमयः प्राणः ।
+
+“Vital breath is constituted of water,”
+
+this concerns nourishment, as in:
+
+> अन्नमयं हि सौम्य मनः ।
+
+“Indeed, dear one, the mind is sustained by food,”
+
+and:
+
+> तेजोमयी वाक् ।
+
+“Speech is constituted of fire.”
+
+Any different interpretation would conflict with numerous scriptural statements. Here ends the account of vital breath as a special condition of air.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 53 — Vital breath is a special mode of air, not an additional element (scans 78–79)**
+
+The author next distinguishes the vital breath (*prāṇa*) from the underlying element air (*vāyu*) without treating it as a separate fundamental substance. It is not a new *tattva* over and above those already counted, nor is it to be identified simply with the mind and all the sense organs. The traditional expression “vital air” (*prāṇa-vāyu*) itself points to the connection with air, and the independent enumeration of fundamental principles does not include a further entity called *prāṇa* alongside the element.
+
+**Translation of the Subodhinī.** Air can acquire particular states and functions without losing its identity as air. Clouds, water, and hail are offered as illustrations of how different designations can be applied to material undergoing changes of condition. Similarly air assumes a special condition within the body and performs many functions through distinguishable modes of activity. These modes, traditionally enumerated as ten varieties of vital function, act in different regions and support bodily processes. The names do not imply that the vital power is a new material principle of a wholly different class. It is air in a specialized physiological condition, serving the living being through the respective functions. This concludes verse 53.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.53 — The Vital Breath Is a Special State of Air**
+
+**Mūla**
+
+> न प्राणो वायुमात्रं सहपरिपठनात् न क्रिया द्रव्यतोक्तेः तेजोवद्वा न तत्त्वान्तरमगणनतो वायुतानुज्झनाच्च । तस्माद्वातो विशेषं घनजलकरकान्यायतः प्राप्य कञ्चित् देहान्तर्दाशविध्यं भजति बहुविधोपक्रियो वृत्तिभेदैः ॥ ५३ ॥
+
+**Translation of the verse**
+
+*Prāṇa* is not simply air without qualification, since it is separately mentioned together with air; nor is it merely an action, since it is taught as a substance. Neither is it a distinct principle like fire, because it is not separately enumerated and does not cease to be air. Therefore air, acquiring a special condition as water becomes cloud, liquid water or hail, assumes within the body ten forms through its different functions, which provide diverse benefits.
+
+**Translation of the commentary**
+
+The preceding verse discussed air generally; this verse considers its special manifestation as *prāṇa*, vital breath. In our doctrine *prāṇa* is a kind of air, not a separate substantive principle (*dravya*). This is clearly stated in the *Brahmasūtras* and the *Śrībhāṣya*. Svāmi offers a concise account of it here.
+
+The meaning is as follows. Not all air is called *prāṇa*. If every kind of air were *prāṇa*, it would be inconsistent for the *Muṇḍaka Upaniṣad* to name *prāṇa* and *vāyu* separately in the statement:
+
+> एतस्माज्जायते प्राणः मनः सर्वेन्द्रियाणि च खं वायुः ।
+
+“From Him arise vital breath, mind and all the senses, ether and air.”
+
+There would be no reason to use two words for exactly the same thing. *Prāṇa* possesses differing conditions or states (*avasthās*), and as it enters these states it bears such names as *apāna* and *vyāna*. Possession of changing states is the mark of substance. Thus *prāṇa* cannot mean only the activities of exhaling, inhaling and so forth; it is not simply a *kriyā*, an action.
+
+Yet *prāṇa* is not a separately existing principle such as fire, which is distinct from air. In the passages describing the order of creation, no independently enumerated element or principle of *prāṇa* is listed. It is spoken of as *prāṇavāyu*, vital air, showing that it retains the character of air. Consequently *prāṇa* is not a substance different from air. Rather, air comes to possess a particular new condition (*avasthā*) and is then named *prāṇa*. It attains this condition within the body; outside the body air does not have the designation in the same specialized sense. Just as water enters different conditions and is designated cloud, water and hail or ice, so air, taking on a distinctive condition, becomes *prāṇa*.
+
+Through its diverse functions within the body, this one vital air confers various benefits upon living beings and is distinguished tenfold. It is a single *prāṇa*, divided according to its ten modes of activity and service: (1) *prāṇa* (प्राणः), (2) *apāna* (अपानः), (3) *vyāna* (व्यानः), (4) *udāna* (उदानः), (5) *samāna* (समानः), (6) *nāga* (नागः), (7) *kūrma* (कूर्मः), (8) *kṛkara* (कृकरः), (9) *devadatta* (देवदत्तः), and (10) *dhanañjaya* (धनञ्जयः).
+
+The verbal construction: **न प्राणो वायुमात्रं सहपरिपठनात्**—*prāṇa* cannot mean every kind of air indiscriminately, because scripture beginning **एतस्माज्जायते** enumerates air and *prāṇa* together. **न क्रिया द्रव्यतोक्तेः**—it is not merely an action, for it is described as a substance capable of changing states. **तेजोवद्वा न तत्त्वान्तरम् अगणनतो वायुतानुज्झनाच्च**—neither is it a separate principle like fire, since it is not separately counted and never relinquishes its character as air. **तस्मात् वातः कञ्चित् विशेषं घनजलकरकान्यायतः प्राप्य**—therefore air, acquiring some special state, just as water appears as cloud, liquid and hail, **देहान्तः वृत्तिभेदैः बहुविधोपक्रियः दशविध्यं भजति**—within the body, performing many helpful functions through differences in activity, assumes ten distinctions.
+
+[Editorial note: The source transcript accidentally repeats the Sanskrit verse and its entire Tamil commentary immediately *before* the heading “1.53” and *again* under that heading. The material is identical in substance. It is translated once here, under its correctly numbered section; the mechanical duplication is not treated as a separate passage. The supplied list of the ten breaths omits the printed ordinal “5” before *samāna*, which has been supplied in translation.]
+</details>

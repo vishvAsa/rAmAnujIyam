@@ -1850,3 +1850,131 @@ title = "046 सद्रूपेणैव भानान्न"
 
 इत्य् आकाशस्यावरणाभाव-मात्रत्व-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.46. Ether is not merely the absence of a covering**
+
+**Mūla — Devanāgarī**
+
+> सद्रूपेणैव भानान्न भवति वरणाभावमात्रं विहायः संसर्गाभावमात्रं न च भवति यतो नास्ति संसर्गिबोधः ।
+> अत्यन्ताभावनाशावजननिरपि वा सत्सु तेष्वेव न स्युस्तादात्म्याभावसिद्धिः कथमपि च भवेत्तंतमर्थं विहाय ॥ ४६ ॥
+
+**Translation of the mūla**
+
+Because it appears as something existent, ether cannot be merely the absence of a covering. Nor can it be simply the absence of contact, for there is no cognition of the relata required to determine such contact. Absolute absence, subsequent destruction, and prior nonexistence cannot serve either, since these are established only in relation to existent things. Nor could the absence of identity be determined independently of the particular objects whose identity is being denied.
+
+**Translation of the author's commentary**
+
+Some materialists and Buddhists argue that there are only four elements. Ether, they maintain, is nothing other than the absence of an obstacle, and this absence has no positive nature. It is apprehended only as a nothing. Where an obstacle exists there is no ether: it cannot be perceived without breaking the obstruction, and once that is done only the absence of the obstacle becomes apparent. If ether were present inside the obstacle too, nothing would lack space. Hence, like the absence of a pot where the pot is present, ether is absent in coverings and is just their absence. As this so-called void element is unreal, expressions such as “ether” and “sky” rest on delusion, like talk of sky-flowers or of the water of a mirage. Since no negative particle is attached to these expressions, however, they do not explicitly signify nonbeing.
+
+On this account the apparent flatness, expanse, colour, and cloudiness of the sky must all arise by superimposition. Features belonging to remembered counterpositives are projected upon the present cognition. That such superimpositions occur is allegedly demonstrated by mistaking the absence of pain for pleasure, by the attribution of blue and thickness to an absence of light admitted by the Vaiśeṣikas, and by expressions such as “a hare's horn is sharp.” Some maintain that conceptual construction follows words and cognitions even when no corresponding object exists, as when one says “the son of a barren woman is going.” They therefore conclude that ether does not exist at all.
+
+The author replies with “because it appears as existent.” All objects are established in awareness, and the sky is cognised as a positive existent. We shall show that absence itself is a form of reality different from a positive existence. But even apart from this, the claim that an absence has no nature is false: an absence is established precisely as an absence, which is its own nature. No thing, whether positive or negative, is established by having some nature other than its own; nor should an entity be denied merely because it lacks the nature of another, for that would deny everything. As the *Nyāya-bhāṣya* says:
+
+> असच्चासदिति गृह्यमाणं तथाभूतं विद्यमानमविपरीतं च तत्त्वम् ।
+
+“Even a nonentity, apprehended as ‘nonexistent,’ exists as such and is a reality without distortion.”
+
+The claim that absence is apprehended as sheer nothingness thus fails. What is meant by “nothingness”? Being the counterpositive of an absence? Being itself an absence? Being devoid of other entities? Or something else? Not the first: even things established as existing at their own times and places can be objects of an absence elsewhere and are nevertheless determined by their own natures. Not the second, since an answer has already been given. Not the third, because being devoid of distinct things is compatible with one's own reality and occurs everywhere. Not the fourth, since no nature of the required sort opposed to our position has been established from any source.
+
+The assertion that ether does not exist inside coverings also fails on the opponent's own grounds. Its invisibility without breaking the covering is due to being concealed and cannot demonstrate nonexistence. Once the obstruction is broken and an opening is viewed, ether is actually seen there. Nor does one merely perceive “the covering is absent,” since one perceives such an absence *at a locus*: “there is no covering here.” If the opponent compares this to the expression “ether is here,” in which ether is supposedly made its own locus figuratively, there is no defeating evidence against our ordinary usage. An infinite regress of loci does not arise, since we have not asserted that ether must always be apprehended as possessing a separate locus. If “ether” in the comparison is itself taken to mean absence of a covering, the example is identical with the disputed subject; and if it refers to our positive ether, the opponent cannot use what he denies as an independent example. The objection that the comparison is only a counterchallenge does not help, because the cognition “ether is connected with this material object” is not contradictory.
+
+Even if the cognition of the absence of a covering could be construed with a locus, there are occasions when the sky is simply perceived without any independently apprehended locus, just as one may perceive a star “there.” Hence that analysis does not remove ether as something distinct. The inference that coverings could never leave room if ether existed within them also depends on suppressing a necessary qualification. It is unobstructed ether—or another region free from a covering—that provides room, not bare ether under every condition.
+
+The further suggestion that the absence of the covering, regarded as nonexistent within the covering, is itself ether is equally unsound. By parity of reasoning everything, not existing *in itself* as an object externally contained in itself, would count as its own absence. Nor can expressions such as “sky” be declared mere delusions. The use of words is learned through objects established by a means of knowledge, and ordinary employment follows those established objects. In compounds such as “sky-flower,” misleading cognition results from an unsuitable conjunction of terms. Even “mirage” designates actual arrangements of rays capable of provoking the superimposition of water.
+
+Granted, an underlying flat surface and similar features may be wrongly superimposed on ether, while the sense of a greater or smaller extent depends on the differences between its delimiters. Superimposition nonetheless requires something real as its basis. The claim that pleasure may be superimposed on the nonexistent absence of pain is childish: the *absence of pain* exists as the real object on which the pleasure is projected. Its “nonexistence” means only that it is not a positive entity; it is still real in its own nature. The opponent may not cite the superimposition of blue on an absence of light against our account; the sky continues to be perceived even where light is present. Consequently the supposition that the blue sky is just an absence of illumination onto which blue is superimposed has also been eliminated.
+
+A Buddhist might ask whether the momentariness and other attributes he posits are, in our account, ever established or never established. Either way, how can we reject them, or explain that people mistakenly take them to be real? The answer is that “not existing in the immediately succeeding instant” is a feature established in appropriate cases, and it is then projected onto everything without distinction and denied where inappropriate. Other alleged universals may be treated similarly.
+
+In “the hare's horn is sharp,” a person first projects the possession of horns on the genuinely known hare, then apprehends the sharpness of a known horn, accurately or inaccurately. No feature is projected on a sheer nonentity. If the opponent refuses this analysis, the example loses even the coherence of a sequence of letters. The same applies to “the hare has sharp horns.” How can delusion concern past and future things? In the same manner as it concerns present things: all things are existent in their own times and absent from other times; that feature is common to the past, present, and future.
+
+The verse proceeds to examine the several kinds of absence, for the alleged absence of covering, whether called real or unreal, must fall within the recognised classifications. First, it cannot merely be the absence of conjunction. Such an absence is intelligible only with an understanding of the things whose conjunction is denied and of the relation at issue, as located with reference to a substratum and its counterpositive. How can such an absence be understood when those relata are not apprehended? Absolute nonexistence (*atyantābhāva*) is itself a variety of relational absence, as in the absence of cowhood in a horse or a horn in a hare. Consequently the ordinary cognition “there is no covering here,” referring to a locus, remains unavoidable. If coverings are asserted to be as absolutely nonexistent as sky-flowers, the opponent has embraced the doctrine of total emptiness.
+
+Nor can ether be identified with the prior nonexistence or subsequent destruction of currently existing coverings. Are those absences ascribed to coverings existing elsewhere or to coverings that do not exist? Not to things existing elsewhere, which as such do not have those two absences in the relevant sense; nor to absolute nonentities, which do not enter into origination and destruction at all: the horn of a hare has neither a prior nonexistence that ends upon its production nor a subsequent destruction. Moreover, the destruction or nonexistence of *every* covering cannot be established, while the absence of *some* coverings occurs even within a covering, which would absurdly allow free passage through it.
+
+An opponent says that a positive conjunction is fulfilled by one partner, but negating conjunction can require its absence with respect to all possible partners; perhaps likewise ether is the absence of *all* coverings. But such an absence cannot be established as just shown. It is merely absence of conjunction under another name and therefore inherits the answer already given.
+
+Perhaps ether is, instead, absence of identity with a covering (*tādātmyābhāva*). Since identity with the required counterpositive has not itself been established, this absence too is allegedly unestablished, and the ether identified with it is appropriately considered empty. To this the verse replies “the establishment of nonidentity.” Is the counterpositive unestablished because identity is never established anywhere, or because two coverings do not possess this identity? The former fails: without first establishing identity somewhere, its denial elsewhere cannot meaningfully be constructed. Otherwise unrestricted Madhyamaka negation would result. The latter fails because the corresponding denial of conjunction would likewise have an unestablished counterpositive: the conjunction of a particular pot with a particular place at a particular time, denied here, has not occurred elsewhere either. If the opponent says that conjunction in general is established in other instances, identity likewise is established in appropriate instances.
+
+Should he accept that both kinds of absence have unestablished counterpositives, the previously explained undesirable consequences still follow. The proposal that absolute absence has an unestablished counterpositive has also been answered. A further verse expresses the correct account:
+
+> तत्रतत्र स्वतादात्म्यं सिद्धमन्यत्र कल्प्यते ।
+> बाधकैः क्षिप्यते चेति नास्माकमिह विप्लवः ॥
+
+“Identity with itself is established in each respective case; that identity is imagined elsewhere and rejected by counterevidence. In this there is no disorder for us.”
+
+Every absence of identity must be established in a particular object, not as the intervening spatial region between objects. Thus, whether lion and elephant are touching or apart, the lion is known to be other than the elephant and the elephant other than the lion. Consider the judgment “this is not a covering.” Is “this” itself some covering or something other than a covering? If it is a covering, the denial contradicts itself. If the intention is only that it is not *another* covering, that is unobjectionable but does not establish the absence of coverings which allegedly constitutes sky. If “this” is not a covering, then the opponent has already established a positively apprehended thing different from a covering.
+
+He might say that the absence of coverings itself is what “this” denotes, and it can serve as the locus of nonidentity with a covering, since a covering and its absence are not identical. But nobody, simply after cognising that absence of identity is other than a covering, uses the words “sky” and “ether,” or undertakes to move through it. There is no reason to elaborate further. The argument should also be studied in the commentary on the aphorism:
+
+> आकाशे चाविशेषात् ।
+
+“And in the case of ether, because there is no distinction.”
+
+Here ends the refutation of the identification of ether with mere absence of covering.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 46 — Ether cannot be reduced to the mere absence of obstruction (scan 70, beginning only)**
+
+An objection is now attributed to the Buddhists: why posit a distinct elemental reality called ether at all? Could *ākāśa* simply be the absence of a covering or obstruction (*āvaraṇa-abhāva*)?
+
+**Recoverable Sanskrit phrases:**
+
+> सद्रूपेणैव भानान्न भवति वरणाभावमात्रं विहायः ।  
+> संसर्गाभावमात्रं न च भवति ... ॥४६॥
+
+**Translation of the Subodhinī, surviving opening.** That reduction is not justified, because ether is apprehended positively, as something that is, rather than merely as the negation of an obstruction. In ordinary experience one may judge affirmatively, “There is a pot on the ground,” or negatively, “There is no pot there.” The first kind of cognition has a positive entity (*bhāva*) as its object; the second presents an absence (*abhāva*). The word *ākāśa* is used positively to designate a reality, not simply to negate the presence of an obstruction. It is therefore an entity and not merely an absence.
+
+The opponent counters that a word may lack an overt negative form and still denote an absence. The term “silence,” for example, designates the absence of speech. Why could *ākāśa* not similarly designate an absence? The commentator is about to ask what **particular kind of absence** the objector would identify with ether. **This objection and its answer continue after scanned page 70 and are reserved for the next translated interval.**
+
+**Verse 46 — Conclusion: Ether is a positive entity, not any kind of absence (scan 71)**
+
+The opponent's claim that *ākāśa* could be identified with the absence of an obstruction is further examined. Every ordinary cognition of absence requires an understanding of a *pratiyogin*, the thing whose absence is asserted, and an *anuyogin*, the locus from which it is absent. To say “there is none” makes sense only by reference to **what** is absent and **where** it is absent. A cognition of ether, by contrast, does not require the prior specification of a wall or covering that is absent at the indicated location.
+
+The relevant types of relational absence are prior absence (*prāg-abhāva*), subsequent destruction or posterior absence (*pradhvaṃsa-abhāva*), and absolute absence (*atyantābhāva*). These are necessarily specified by some candidate counterpositive and by the appropriate temporal or spatial conditions. If there were no question at all of any proposed covering, one could not apprehend an absence-of-covering in the manner required. Moreover, these various absences are delimited by the conditions under which the absent entity might exist. Our apprehension of the spatial expanse is not of that form. Ether is cognized generally and positively, not as one of these determinate absences of some specified obstruction.
+
+Nor is ether a form of mutual absence or difference (*anyonyābhāva*, *tādātmya-abhāva*). The judgment “A cow is not a buffalo” expresses the distinctness of two positive objects. Were the “difference of a covering” to be called ether, one would still have to say **what** it differs from. That distinct positive locus, once admitted in the requisite role, is precisely what the opponent attempted to avoid acknowledging. Thus none of the recognized forms of absence can take the place of ether; the attempts to reduce *ākāśa* to nonexistence fail. This completes verse 46.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.46 — Ether Is a Positive Reality, Not Merely the Absence of Obstruction**
+
+**Mūla**
+
+> सद्रूपेणैव भानात् न भवति वरणाभावमात्रं विहायः संसर्गाभावमात्रं न च भवति यतो नास्ति संसर्गिबोधः । अत्यन्ताभावनाशावजननिरपि वा सत्सु तेष्वेव न स्युः तादात्म्याभावसिद्धिः कथमपि न भवेत् तं तमर्थं विहाय ॥ ४६ ॥
+
+**Translation of the verse**
+
+Since ether is apprehended precisely as something existent, it is not merely the absence of a covering or obstruction. Nor is it simply the absence of a relation, because there is no cognition of the relata. Absolute nonexistence, destruction, or prior nonexistence cannot obtain when the corresponding objects themselves exist; and the establishment of nonidentity cannot occur apart from the particular things concerned.
+
+**Translation of the commentary**
+
+The preceding four verses explained ether. In this verse too its nature is discussed. Buddhists maintain that ether is simply absence of a covering (*āvaraṇābhāva*). Svāmi examines this position. In the previous verse he taught that entering and emerging are not effects produced by ether; they occur because there is no obstruction. Now the Buddhist objects: “Is not the absence of obstruction itself ether? There is no further ether apart from that. How then can you say that the actions just mentioned are not caused by ether? Within a wall without any opening there is no ether. Therefore there is no difficulty in identifying ether with the absence of a barrier.” This verse is the response.
+
+The meaning is as follows. The statement that ether is nothing more than the absence of a covering, and is not a separate entity, is untenable. Ether is known as a positively existing thing (*sat*, *bhāva*): we apprehend “this is ether.” We do not know it as the nonexistence of some specified other object. One might object: “In your doctrine even absence is accepted as a reality of sorts; therefore there is no problem if ether, though an absence, appears as something positive.” To exclude that suggestion Svāmi uses **सद्रूपेणैव**, adding the emphatic **एव**—*as a positive existence itself*. Although an absence can be the subject of cognition, it is not cognized *as a positive existent*. When we know “There is no pot” (**घटो नास्ति**) or “There is no cloth” (**पटो नास्ति**), we know the absence of that specified object. Ether is not perceived in that fashion. Having thus stated generally that ether is not absence of covering, Svāmi asks which type of absence it could be and rules out each kind.
+
+The logicians divide absence into two kinds: relational absence (*saṃsargābhāva*) and mutual absence or difference (*anyonyābhāva*). Relational absence has three kinds: absolute nonexistence (*atyantābhāva*), prior nonexistence (*prāgabhāva*), and destruction or posterior nonexistence (*dhvaṃsa*). Ether cannot be any of them. Prior nonexistence and destruction reside only in the locus in which the corresponding positive entity, called its *pratiyogin* or counterpositive, exists through inherence (*samavāya*). For example, cloth inheres in its constituent threads. The cloth's prior nonexistence and its destruction therefore occur in the threads. But ether is perceived in an area of ground; it cannot there be the prior nonexistence or destruction of a barrier, such as a pot, because the ground is not the locus in which such objects inhere through *samavāya*.
+
+Could ether be the *absolute nonexistence* of a barrier? That also fails. Absolute nonexistence is held to be eternal, whereas it cannot be said that a pot or other obstruction has never existed on the ground at any time. It is therefore wrong to say **आवरणात्यन्ताभावः आकाशः**—“Ether is the absolute absence of obstruction.” Thus none of the three relational absences can be ether. Nor will the mere difference or nonidentity of a barrier suffice. Difference from a pot or other obstruction is also found in the ground supporting it, and ether would then have to be apprehended even while the obstruction occupied that spot. Identifying ether with difference from barriers explains nothing.
+
+**Objection.** “Relational absence is really the absence of a *relation*, not the nonexistence of the object related. Kaṇāda teaches in the Vaiśeṣika system: **नास्ति घटो गेहे इति घटे गेहसंसर्ग प्रतिषेधः**—‘The statement “There is no pot in the house” negates the relation between the house and the pot.’ It does not deny the pot's existence anywhere. Therefore, while a barrier is actually present in a certain location, the absence of its relation to that place does not exist. Your objection that an eternal absence persists even when the pot is there does not apply. We grant that the other two varieties—prior nonexistence and destruction—cannot be ether, since they occur in the locus of inherence of their counterpositive. But could the *absolute absence of a relation* between an obstruction and a place not constitute ether?”
+
+**Answer.** To apprehend the absolute absence of a relation one must first apprehend the things that would stand in that relation. In our apprehension of ether no such pair of relata is cognized. To recognize that the pot does not stand in a relation to the ground, one must first know the pot and the ground as the possible relata; without that knowledge one cannot cognize the absolute absence of their relation. Yet in the cognition of open ether those relata are not so apprehended. Even if you maintain that the counterpositive, obstruction, is presented in the cognition of its absence, its proposed locus has not been presented. If you say the locus *is* presented, you can simply acknowledge that presented thing as ether. Hence ether is not the absolute absence of obstruction.
+
+Furthermore, how could a house or piece of ground, which at times supports an obstruction, serve as the locus of its eternal absolute absence? Destruction and prior nonexistence cannot constitute ether either. Since coverings and obstacles continue to exist in other places, how can we speak of the destruction or prior nonexistence of *all* obstructions? To claim that the open space at one location is the destruction of every obstruction would imply that all obstructions have already been destroyed throughout the world. To call it the prior nonexistence of all obstructions would imply that every obstruction in the world is still awaiting its first production. Neither is acceptable.
+
+**Further objection.** “By the destruction or prior nonexistence of a barrier we do not mean the destruction or prior nonexistence of *every* barrier. We mean just the barrier that would occupy the particular spot where ether is presently perceived. That is possible, and it constitutes ether.”
+
+**Answer.** A positive obstruction must exist in whatever substrate supports it through inherence, and only in that substrate can its destruction or prior nonexistence reside. But the proposed substrate is itself a barrier or covering. Therefore, the destruction or prior nonexistence of obstructions cannot explain the ether perceived in any particular region.
+
+Nor can ether be the *mutual nonexistence* of an obstruction. *Anyonyābhāva*, difference (*bheda*) and nonidentity express the same thing: the cognition “this is not that.” Consider two interpretations. Is ether the difference of one obstruction from another obstruction? Or is it the difference of all obstructions from something other than an obstruction? If you select the first alternative, then, by recognizing another obstruction at the very location, you cannot establish the absence of *all* obstructions there; that other obstruction remains. If you choose the second, there must be some actual thing, distinct from obstruction, in which the difference is apprehended. Why not call *that very thing* ether? Thus every attempt to identify ether merely with the absence of obstruction fails. This explains the verse.
+
+Now the verbal construction: **सद्रूपेणैव भानात्**—because it is cognized positively as an existing entity, **विहायः**, ether, **वरणाभावमात्रं न भवति**, is not merely absence of a covering; here *varaṇa* and *āvaraṇa* both mean concealment, impediment or obstruction. **संसर्गाभावमात्रं न च भवति**—it cannot merely be absence of a relation, with no distinct positive existent; **यतो नास्ति संसर्गिबोधः**—for there is no cognition of the relata, the locus and the counterpositive. **अत्यन्ताभावनाशावजननिः**—absolute nonexistence, destruction and the state prior to production—**तेष्वेव सत्सु न स्युः**, cannot serve as the required absence when the corresponding barriers are actually present. **तं तमर्थं विहाय**, apart from barriers and from the other positive things distinguished from them, **तादात्म्याभावसिद्धिः कथमपि न भवेत्**—no cognition of nonidentity can be established in any manner. Ether therefore cannot be understood as mere difference from obstructions.
+</details>

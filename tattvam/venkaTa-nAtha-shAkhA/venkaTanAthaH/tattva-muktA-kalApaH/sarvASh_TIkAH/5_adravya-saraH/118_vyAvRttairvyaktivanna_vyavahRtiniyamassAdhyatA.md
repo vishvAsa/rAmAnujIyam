@@ -206,3 +206,68 @@ title = "118 व्यावृत्तैर्व्यक्तिवन्�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.478. Guṇa-sara, verse 118**
+
+**Mūla — Devanāgarī**
+
+> व्यावृत्तैर्व्यक्तिवन्न व्यवहृतिनियमस्साध्यता नानुवृत्तौ  
+> तद्धर्मस्यानुवृत्तौ मदभिमतमिह स्वीक्रियेतेति चेन्न ।  
+> केचित्संस्थानभेदाः क्वचन खलु मिथो भान्ति सादृश्यरूपास्तस्मादन्योन्यजैकस्मृतिविषयतया तत्तदेकावमर्शः ॥ ११८ ॥
+
+**Translation of the verse**
+It is objected that features confined to separate individuals cannot regulate common usage, any more than the separate individuals themselves do; yet a genuinely recurring feature would concede what the opponent seeks to establish. Not so: particular configurations can appear mutually similar in determinate cases. Since the apprehension of one recalls the others, all become subjects of a single recognition of kind.
+
+**Translation of Vedānta Deśika's commentary**
+An objection asks how distinct, individually occurring configurations can ground stable recurrent designations. If they are entirely separate, like the individuals bearing them, how can they produce one common form of usage? If one grants that the qualifying features themselves possess a common, recurring nature, the opponent claims that a universal has already been conceded, leaving no further question to settle. Or perhaps distinct qualities themselves are held under another universal; but why introduce the intermediary individual qualities at all rather than accept that universal directly? Deśika rejects the inference. Particular configurations can be numerically different while displaying an evident mutual similarity; recognition of such likeness does not itself require a distinct common entity inhering in each. The apprehension of a particular configuration recalls another of the similar configurations previously seen. These mutually associated recollections allow a unified consideration and familiar class designation. Thus the forms associated with cows ground the judgment that each is of the same kind as the others. Indeed, the opponent must allow that the qualifiers said to manifest a universal can be apprehended and compared as similar; without such likeness it becomes impossible even to identify the alleged manifesters. Hence similarity among different configurations is sufficient to explain recurring thought and speech.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 118 — Different configurations and recognition of likeness**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> व्यावृत्तैर्व्यक्तिवन्न व्यवहृतिनियमस्साध्यता नानुवृत्तौ तद्धर्मस्यानुवृत्तौ मदभिमतमिह स्वीक्रियेतेति चेन्न । केचित्संस्थानभेदाः क्वचन खलु मिथो भान्ति सादृश्यरूपास्तस्मादन्योन्यजैकस्मृतिविषयतया तत्तदेकावमर्शः ॥ ११८ ॥
+
+**English translation of the root verse:** It is objected that merely distinct individuals cannot produce regulated common usage without an invariant feature, and that admitting such a feature concedes the universal. Not so: certain patterns of configuration are apprehended as similar, and through memories mutually awakened by them the mind forms common judgments concerning the relevant things.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+**Objection:** Distinct, individually located configurations cannot themselves account for the same general cognition. The fact that they are different means that a further genuinely common entity must be admitted. **Reply:** We directly apprehend some patterns as resembling one another, and the memory of a previously seen pattern participates in apprehension of the next. When several things are encountered, their previously noted correspondences may be recalled together, leading to the judgment that they share the same form.
+
+There is no need to posit a separate indivisible substance of similarity hovering over the individual patterns. The interaction of presently seen shapes, remembered shapes, and an assessment of their determinate agreement yields the general recognition. Those conditions explain why one collection is grouped together and another is distinguished, without sacrificing the positive character of the cognitions involved.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.118 — Distinct configurations can still support regular common usage**
+
+**Sanskrit mūla**
+
+> व्यावृत्तैर्व्यक्तिवन्न व्यवहृतिनियमः साध्यता नाऽनुवृत्तौ  
+> तद्धर्मस्याऽनुवृत्तौ मदभिमतमिह स्वीक्रियेतेति चेन्न ।  
+> केचित्संस्थानभेदाः क्वचन खलु मिथो भान्ति सादृश्यरूपासू-  
+> तस्मादन्योन्यजैकस्मृतिविषयतया तत्तदेकावमर्शः ॥ ११८ ॥
+
+**English translation of the verse**
+
+It may be objected that configurations, being distinct in each individual just as the individuals themselves are, cannot regulate common usage; if the configuration is recurrent, the opponent's universal has simply been accepted, and if some recurrent property of configuration is admitted, the same point returns. Not so. Certain distinct configurations appear mutually similar only in particular cases. Because each evokes one recollection in relation to the other, the corresponding objects receive one common recognition.
+
+**English translation of the commentary**
+
+The opponent presses the difficulty: if configuration is numerically different in every individual, how can it explain the uniform use of one word across many individuals? Distinct individuals by themselves do not explain uniform classification, and distinct configurations should fare no better.
+
+If the siddhāntin says that one and the same configuration actually continues through all the individuals, that would simply be the Naiyāyika universal under another name. If he instead says that the configurations possess some common recurring property, it would seem simpler to place the recurring universal directly in the individuals.
+
+Svāmi answers that the configurations are indeed numerically different in different individuals. What connects them is resemblance. The configuration in one pot is not literally the configuration in another pot, yet the two are similar in the relevant way.
+
+Because the configuration of one object has a natural relation of similarity to the configuration of another, perception of either can awaken a single type of recollection connected with the other. Thus many pots support the repeated recognition “pot, pot, pot.” The common recognition need not rest on one numerically identical universal permeating all of them.
+
+The resemblance may be spoken of either between the individual objects or between their configurations; both modes of expression are acceptable so long as the explanatory point is preserved. Therefore the separate universal posited by the Naiyāyikas is unnecessary.
+</details>

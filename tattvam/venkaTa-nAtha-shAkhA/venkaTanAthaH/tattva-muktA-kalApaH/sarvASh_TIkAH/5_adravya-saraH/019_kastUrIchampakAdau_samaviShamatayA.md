@@ -209,3 +209,71 @@ title = "019 कस्तूरीचम्पकादौ समविषमत
 विलक्षणाः शब्दादय इति न सङ्कटं किञ्चित् ॥  
 इति विभूति-द्वये ऽपि शब्दादि-सम्भवः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.379. Guṇa-sara, verse 19**
+
+**Mūla — Devanāgarī**
+
+> कस्तूरीचम्पकादौ समविषमतया सम्मतस्सौरभादिस्तद्वच्छब्दादयोऽमी त्रिगुणतदधिकद्रव्यनिष्ठा गुणाः स्युः ।  
+> निष्कृष्टे शास्त्रदृष्ट्या न कथमपि मिथस्संकरश्शङ्कनीयः  
+> स्वाच्छन्द्याच्छङ्कमानः स्वमिव सुरगुरुं किं न शङ्केत मुग्धम् ॥ १९ ॥
+
+**Translation of the verse**
+As fragrance is recognized in differing forms in musk, champak flowers and other things, so sound and the other sensible qualities exist as properties both in the three-guṇa substance and in the superior substance beyond it. Once their distinctions have been established by scripture, no confusion of the two need be suspected merely because they share generic descriptions. Whoever raises groundless doubts in this fashion might just as readily suspect the revered preceptor of the gods to be foolish like himself.
+
+**Translation of Vedānta Deśika's commentary**
+The author establishes that **sound and other sensible qualities occur in the eternal manifestation** as well as in the realm of divine play (*līlā-vibhūti*, the material world), while in that higher domain they are characterized by incomparable excellence.
+
+Consider fragrance in musk, champak flowers, and other substances. Even where all are described in common as “fragrant,” each has its own recognizable distinct excellence. Similarly, the presence of sound and the other qualities in **matter constituted by three guṇas** and in **pure-sattva substance** does not entitle us to deny the distinctions established by the relevant evidence. The measures of knowledge apprehending the **bearer** reveal its special character as well as the general kind of property it possesses.
+
+One should not claim that musical instruments such as the **vīṇā** and the **flute** must produce a sound of exactly the same kind merely because both are sounds; particular tonal arrangements and their ability to yield distinctive pleasure differ observably. These are examples drawn entirely from the material domain. Much less can one deny the special qualities of the **non-material eternal realm**, attested in *śruti*, *smṛti*, epic, and Purāṇic teachings, together with the incomparable joy associated with experiencing them.
+
+The expression “the substance beyond the three guṇas” refers to the substance of **nitya-vibhūti**, transcending ordinary three-guṇa matter. When scripture itself establishes a difference of nature between the two domains, a superficial common word such as “sound” is no reason to confuse them. Unfounded suspicion can be manufactured about anything: by the same ungrounded logic one might even suspect Bṛhaspati, the god's spiritual teacher, to be as foolish as oneself. There is therefore no difficulty in acknowledging **distinctive sounds and sensible qualities in the pure-sattva substance** of the eternal manifestation. Thus concludes the demonstration that sensory qualities can belong to both manifestations (19).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 19 — The sensory qualities of the eternal realm differ from material qualities**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> कस्तूरीचम्पकादौ समविषमतया सम्मतस्सौरभादिस्तद्वच्छब्दादयोऽमी त्रिगुणतदधिकद्रव्यनिष्ठा गुणाः स्युः ।  
+> निष्कृष्टे शास्त्रदृष्ट्या न कथमपि मिथस्संकरश्शङ्कनीयः स्वाच्छन्द्याच्छङ्कमानः स्वमिव सुरगुरुं किं न शङ्केत मुग्धम् ॥ १९ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Just as musk and champaka exhibit smells that are in some respects similar and in others dissimilar, the sense qualities can belong to substances possessing three or more qualities. Analytical distinction according to scripture need not imply illicit confusion of their natures. Mere arbitrary suspicion could be directed against even the most trusted teacher.
+
+
+The name of a quality does not ensure that every instance of that quality has an identical nature. The smell of musk and the fragrance of a campaka blossom are both spoken of as fragrance or smell, yet everyone recognizes distinctive differences between them. In the same manner, qualities described under common names—such as sound and visible form—may occur both in material nature and in the eternal realm while differing significantly in their intrinsic modes.
+
+**Objection.** On what principle can one assert that the qualities belonging to primordial matter and those belonging to the eternal realm are similar in one respect and different in another? **Reply.** Their natures are set out in scripture. When scriptural instruction distinguishes them, it is not legitimate to erase the distinction through free speculation. The subject has already been treated in the discussion of the eternal realm. A thinker who without warrant doubts every authoritative distinction could just as arbitrarily treat Bṛhaspati, the revered teacher of the gods, as no wiser than himself merely because both are conscious beings. Such a conclusion would be ridiculous. The point of the comparison is that differences confirmed by suitable authority must not be annulled by unrestrained conjecture.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.19 — Similar qualities may differ between the material and eternal realms**
+
+**Sanskrit mūla**
+
+> कस्तूरीचम्पकादौ समविषमतया सम्मतः सौरभादिः  
+> तद्वच्छब्दादयोऽपि त्रिगुणतदधिकद्रव्यनिष्ठा गुणाः स्युः ।  
+> निष्कृष्टे शास्त्रदृष्ट्या न कथमपि मिथः सङ्करः शङ्कनीयः  
+> स्वाच्छन्द्यात् शङ्कमानः स्वमिव सुरगुरुं किं न शङ्केत मुग्धम् ॥ १९ ॥
+
+**English translation of the verse**
+
+Fragrance and the like are admitted to be alike in general yet distinct in particular in musk, campaka, and similar things. In the same way sound and the other sensible qualities may exist both in three-guṇa material substances and in substances transcending the three guṇas. Once their distinction is determined through śāstra, no confusion between the two orders should be suspected. One who doubts merely according to personal whim may as well suspect Bṛhaspati, the guru of the gods, to be as foolish as himself.
+
+**English translation of the commentary**
+
+Just as sound and the other sensible qualities exist in the material realm, corresponding qualities also exist in the eternal realm, but there they are of a superior, non-material order.
+
+The analogy is fragrance. Musk and campaka are both fragrant, so they share the general property “fragrance,” yet the particular character of the fragrance differs in each. Likewise there is a common character such as sound-ness in both material and non-material sound, but the specific mode of the quality is different in each realm.
+
+Therefore the fact that the same general name “sound” or “color” is used does not collapse the distinction between *līlā-vibhūti* and *nitya-vibhūti*. Śāstra itself establishes the differences between material and non-material qualities and also establishes the distinct regions in which they occur. Since their specific subordinate characters and their loci are different, there is no *saṅkara*, no illicit intermixture of the two categories.
+
+One who refuses the scriptural determination and invents doubts according to personal whim can doubt anything at all; the verse jokes that such a person might as well imagine even Bṛhaspati, the preceptor of the gods, to be a fool like himself. Proper determination must therefore follow śāstra, not arbitrary suspicion.
+</details>

@@ -546,3 +546,68 @@ He says - Use whatever based on pratyaxa and utility of the model.
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.64. Reconciling Purāṇic and astronomical teaching**
+
+**Mūla — Devanāgarī**
+
+> ज्योतिश्शास्त्रं पुराणाद्यपि न हि निगमग्राह्यमन्योन्यबाध्यं विद्यास्थाने तु सर्वं प्रतिनियतनिजोपक्रियांशे प्रमाणम् ।
+> तात्पर्यं तर्कणीयं तदिह बहुविदा भूपरिध्यादिभे(दे)दैः दुर्ज्ञानं सर्वथा यन्मुनिभिरपि परैस्तत्र तूदासितव्यम् ॥ ६४ ॥
+
+**Translation of the mūla**
+
+Astronomical science and the Purāṇas, being accepted as auxiliaries to the Veda, cannot properly be considered mutually destructive. Each discipline is authoritative in the particular function for which it serves the Veda. A person versed in many disciplines should investigate their intended meanings; wherever differences in the earth's circumference and similar matters remain impossible even for sages to reconcile completely, others should refrain from dogmatic judgment.
+
+**Translation of the author's commentary**
+
+To resolve apparent conflict between two Vedic-associated branches of learning concerning the circumference of the earth and the divisions of its measurements, the author begins “astronomical science.” The phrase “accepted by the Veda” contains the reason: if each branch destroyed the authority of the other, or one branch defeated the other, the teaching thus defeated could not retain its role as an auxiliary of Vedic learning. How then could two apparently conflicting disciplines both be fully authoritative? The answer is “in their respective functions as branches of learning.” The ten recognised fields of knowledge serve the Veda in different ways. Their authority rests on the particular service that the Veda receives from each, and no conflict has been demonstrated within that proper scope.
+
+What about statements outside that scope? The verse responds “the intention must be examined.” One should not insist that the prima-facie meaning of a statement is doctrinally intended when the statement principally concerns something else. Where its genuine intention lies, there is no contradiction in the requisite sense.
+
+An objector says that astronomical literature itself contains five distinct systems, while differences between Purāṇic accounts are similarly strong. If even great sages might be perplexed in rejecting one of these accounts, what should be done? The verse answers “what is hard to determine.” The expression “others” means ordinary interpreters such as ourselves, who are not the original seers. On matters of this kind, the appropriate response is restraint rather than unwarranted certainty. Here ends the treatment of apparent contradictions in statements about terrestrial magnitude and related matters.
+
+**Textual note:** The verse's `भूपरिध्यादिभे(दे)दैः` contains an uncertain parenthesised reading, here construed as “differences concerning the earth's circumference and similar matters.”
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 64 — Reconciling differing astronomical and Purāṇic accounts (scan 89)**
+
+What is to be made of divergent accounts of the globe or celestial motions among different traditional schools? The author urges discernment rather than careless antagonism among sources that serve different intellectual purposes.
+
+**Translation of the Subodhinī.** Astronomy (*jyotiḥ-śāstra*) and the Purāṇas are both presented as bodies of teaching ancillary to the Veda. It should not simply be assumed that they necessarily invalidate each other. The various fourteen recognized disciplines (*vidyā-sthānas*) are authoritative in their proper functions, each supplying assistance for the specific matters within its competence. When their depictions of the circumference of the earth or the arrangement of the cosmos seem different, a discerning reader should investigate their intended purports and the conditions of the account rather than immediately declare one invalid.
+
+There are questions about an immense universe which, the commentator says, are not easily mastered even by sages. Those less qualified should recognize the limits of their knowledge. In such matters humility and the avoidance of misplaced conceit are desirable. Not everything in the immeasurable cosmos is completely accessible to the human intellect. Thus the treatment of *prakṛti*, the first of the six substances enumerated in the present system, is brought to a close, and the author turns to the next insentient substance, time (*kāla*). This concludes verse 64.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.64 — Reconciling Astronomy, Purāṇas, and Their Proper Subjects**
+
+**Mūla**
+
+> ज्योतिःशास्त्रं पुराणाद्यपि न हि निगमग्राह्यमन्योन्य बाध्यम्  
+> विद्यास्थानं तु सर्वं प्रतिनियतनिजोपक्रियांशे प्रमाणम् ।  
+> तात्पर्यं तर्कणीयं तदिह बहुविदा भूपरिध्यादि भेदे  
+> दुर्ज्ञानं सर्वथा यन्मुनिभिरपि, परैस्तत्र तूदासितव्यम् ॥ ६४ ॥
+
+**Translation of the verse**
+
+Astronomy and the Purāṇas, both accepted as aids to the Veda, should not be taken as mutually invalidating one another. Every branch of learning is authoritative in the particular service proper to it. Therefore a learned person should investigate the intended meaning where statements differ about such matters as the earth's circumference; where something is exceedingly difficult to know even for sages, others should refrain from taking sides.
+
+**Translation of the commentary**
+
+The previous verse declared that the earth remains stationary and does not rotate. This verse explains how to treat cases in which astronomy and the Purāṇas appear to contradict one another, and which of their statements have authority.
+
+Astronomical science assists the Veda, and the Purāṇas too are needed for understanding the Veda. Their assistance is required for interpreting Vedic meanings. If the two conflict, however, one might think that rejecting both or rejecting either would deprive it of its use as an aid to the Veda. If one portion of astronomy or one portion of a Purāṇa were judged unauthoritative, could astronomy and the Purāṇas still be called authoritative as wholes?
+
+**Answer.** In precisely those matters in which astronomy and the Purāṇas assist understanding the Veda, they remain valid authorities. Astronomy provides a reliable means of ascertaining time; in that matter it is authoritative. The Purāṇas help one understand the truths (*tattvas*); in that matter they are authoritative. Where their statements appear mutually contradictory, an intended meaning reconciling them should be inferred. A well-educated interpreter should seek an appropriate purport other than the immediately apparent meaning where passages seem to disagree over such questions as measurements, limits and the dimensions of the earth.
+
+Where the apparent conflict persists, or more than one view is advanced, and even sages are not certain, we too should maintain a neutral stance. We need not pronounce decisively beyond what can be understood. [Editorial note: The source's final Tamil sentence following the injunction of neutrality literally reads as though “we must support one of two positions,” in tension with the preceding sentence and the mūla. The translation of the argument here follows **उदासितव्यम्** (“one should remain neutral”); the conflicting source wording is explicitly recorded instead of silently reconciled.]
+
+**Syntactical explanation.** **निगमग्राह्यम्**, astronomy and the Purāṇas are to be received in some respect as auxiliaries of the Veda. Therefore **ज्योतिःशास्त्रं पुराणाद्यपि अन्योन्यबाध्यं न**, astronomy and the Purāṇas cannot simply defeat each other's authority; their purpose is fundamentally to assist the Veda. **सर्वं विद्यास्थानं**, every field of learning (astronomy and the Purāṇas being counted among the traditional fourteen seats of knowledge), **प्रतिनियतनिजोपक्रियांशे प्रमाणम्**, is an authority in its own particular, assigned area of assistance. **तत् इह बहुविदा**, hence, in an apparent conflict, a broadly learned scholar, **भूपरिध्यादिभेदे**, concerning the earth's circumference, extent or similar measurements, **तात्पर्यं तर्कणीयम्**, should infer the actual intention that the words may bear. **सर्वथा मुनिभिरपि यद् दुर्ज्ञानम्**, where something is hard to know by any means even for the sages, **तत्र परैः उदासितव्यम्**, other people such as ourselves should suspend judgment.
+</details>

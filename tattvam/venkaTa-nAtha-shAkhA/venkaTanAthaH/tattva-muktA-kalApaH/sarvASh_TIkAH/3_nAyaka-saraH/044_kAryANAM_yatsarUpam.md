@@ -903,3 +903,95 @@ title = "044 कार्याणां यत्सरूपम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.189. Nāyaka-sara, verse 44**
+
+**Mūla — Devanāgarī**
+
+> कार्याणां यत्सरूपं किमपि गुणमयं कारणं कापिलोक्तं  
+> तत्क्षिप्तं माक्षिकादेः क्रिमिमुखजनिना सूत्रकारैर्द्वितीये ।  
+> तस्मान्मिथ्यात्मकस्य स्वयमनुपधिकं सत्यमेवास्तु सूतिः  
+> सत्योपादानवादे जगदपि न मृषा स्यादितीष्टं त्विदं नः ॥ ४४ ॥
+
+**Translation of the verse**
+
+The Sāṅkhya doctrine that effects require a cause resembling them and made of their qualities was rejected by the author of the *sūtras* in the second chapter, by the example of worms and similar creatures originating from bees or other unlike sources. Consequently, on your own assumption an unreal thing may have pure, unconditioned Reality itself for its origin. “But if the material cause is real the universe would also be real”: that is exactly what we accept.
+
+**Translation of Vedānta Deśika's commentary**
+
+Here the author rejects the very principle invoked to invent an unreal material cause for a supposedly unreal world: the claim that the cause and its effect must always be of the same nature. This is signified by “of effects.” In the section of the *Brahma-sūtras* concerning dissimilarity (*na-vilakṣaṇatva-adhikaraṇa*), the Sāṅkhya opponent says that a world constituted by *sattva*, *rajas*, and *tamas* must have a material source similarly constituted; it therefore cannot originate from Brahman, who is said to be without material qualities. The author of the *sūtras* replies:
+
+> दृश्यते तु ।
+>
+> “But [such dissimilar production] is observed.”
+
+In one respect a resemblance can also be established between Brahman and the world. But a total resemblance cannot exist even between matter (*prakṛti*) and its effects according to the opponent, since he recognizes both homogeneous and heterogeneous conditions. He must therefore mean resemblance in a distinctive feature that excludes the causes of other kinds of effects. Yet worms, scorpions, and similar creatures are seen to arise from such unlike things as bees and cow dung, making the supposed invariable rule fail.
+
+It might be claimed that there is similarity through “being material” or “earth-derived” even in these cases. But what follows? If that general feature itself explained their material causality, creatures of the same kind would have to arise from any other material or earthly thing. Conversely, if resemblance has to be in a specific character which distinguishes this material from materials unable to produce unlike effects, how could such a character be assigned to *prakṛti*? The opponent accepts that every possible effect ultimately arises from primordial matter and allows no material source outside it. Thus the demand that a cause be similar to its effect in a quality distinguishing that effect from effects of another kind is equally untenable. The ambiguity concerning the required similarity cannot be removed: clay does not itself exhibit pothood, the characteristic distinguishing pots from dishes and other clay products.
+
+We should therefore recognize a general rule: material causality, like efficient causality, is established through a particular nature whose relevance is shown by positive and negative concomitance, or through a feature established by the very evidence that establishes its substrate, whether the cause and effect are similar in some respects or different. Having established this, the author says “therefore.” An opponent who insists that effects are unreal while their cause is real need not see a contradiction in the emergence of the world from unconditioned Reality itself. What of the scriptural statement that Brahman is immutable? The opponent himself claims to satisfy that declaration by making the modification unreal; the objection is therefore no stronger against an unconditioned source than against a conditioned one. Here “origin” signifies being the material substrate in the sense of the foundation of superimposition, as the opponent himself understands it.
+
+The author next entertains and replies to a further inference: “if a cause is real, its effect—the world—must be real.” The emphatic particle “but” indicates that not only is such a consequence welcome to our position, but an inference dependent on universal concomitance would also require the same rejected rule of invariable resemblance. Hence the opponent cannot establish his desired conclusion through that principle. Thus ends the rejection of the alleged necessity for likeness between material cause and effect (verse 44).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 44 — A material cause need not duplicate all the evident properties of its effect (scans 231–232)**
+
+An objector repeats the Sāṃkhya concern that a cause must possess the same **three guṇas** as a world pervaded by guṇa-made effects. Since Brahman is not itself a composite of ordinary material qualities, it allegedly cannot be the direct material cause; some other guṇa-bearing principle such as prakṛti—or, in another version, avidyā—must furnish the changing material.
+
+The commentator replies by citing the Brahma-sūtras' argument from **observed production in which the cause and product need not exhibit exactly the same apparent characteristics**. The illustrations include living creatures arising from materials whose apparent character differs strikingly from theirs, such as insects emerging from an unexpected substrate. The sūtra is remembered in the words:
+
+> **दृश्यते तु।**
+>
+> “But it is observed.”
+
+Consequently the requirement that the cause be **identical in all its perceptible features** to its effects is not an exceptionless general rule. One cannot infer from the three guṇas exhibited by a product that the Supreme himself must be constituted from those guṇas in the same way, or that an unreal ignorance must act as intermediary. The precise mode of causal relation is determined from the teaching concerning the Lord and his dependent conscious and insentient body.
+
+Suppose instead that the objector accepts an apparently **false world** produced directly from the **true Brahman**, without the postulated ignorance. Why insist that there must be another false material entity in between? The critic acknowledges that in his own doctrine the direct implication is different: since Brahman is real, the effects which genuinely arise under his governance are **real dependent things**, not an entirely false display. He willingly accepts the reality of the world. The opponent may either defend the falsehood of the world independently or abandon the fictive auxiliary cause; he cannot establish avidyā merely by asserting that the real cannot produce an appearance. This completes verse 44.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.44 — Similarity between cause and effect is not an absolute rule**
+
+**Sanskrit mūla**
+
+> कार्याणां यत् सरूपं किमपि गुणमयं कारणं कापिलोक्तम्  
+> तत् क्षिप्तं माक्षिकादेः क्रिमिमुखजननात् सूत्रकारैर्द्वितीये ।  
+> तस्मात् मिथ्यात्मकस्य स्वयमनुपधिकं सत्यमेवास्तु सूतिः  
+> सत्योपादानवादे जगदपि न मृषा स्यादितीष्टं त्विदं नः ॥ ४४ ॥
+
+**English translation of the verse**
+
+The Sāṃkhya claim that an effect must have a cause similar in nature to itself and composed of corresponding qualities was rejected by the author of the Brahmasūtras in the second chapter, since worms and the like arise from honey and other dissimilar sources. Therefore let real Brahman, without any unreal adjunct, be the cause even of what you call a false world. If you object that, with a real material cause, the world too would become real—this is precisely what we accept.
+
+**English translation of the commentary**
+
+Advaitins appeal to a supposed rule of similarity between cause and effect: because the world is false, it must have a false cause, namely avidyā. Svāmi rejects that rule.
+
+In the *Avilakṣaṇatvādhikaraṇa* of the Brahmasūtras, a Sāṃkhya objection is considered. The world is composed of the three guṇas—sattva, rajas, and tamas—so, the Sāṃkhya argues, its material cause must likewise be a guṇa-composed prakṛti. Brahman, which is free of those guṇas, cannot be the material cause of such an effect.
+
+Vyāsa answers with the sūtra:
+
+> दृश्यते तु ।
+
+—“But such cases are observed.”
+
+The point is that a cause and its effect need not be similar in every respect. Experience shows effects arising from causes that are dissimilar in significant ways. The commentary gives the example of worms or insects arising from honeycombs and comparable materials.
+
+If one insists that cause and effect must be similar in at least some respect, Brahman and the world are indeed alike in being real entities or things (*vastutva*). That is sufficient to remove the alleged impossibility. If complete similarity were required, even prakṛti could not be the world's cause, because no cause is identical with all the characteristics of all its effects.
+
+One might attempt a refined rule: cause and effect must share precisely that property by which they are distinguished from other things. But then the honeycomb example becomes difficult. If the common property is merely “being earthy,” many other earthy substances should equally produce bees or worms. Thus causality is not established by an abstract rule of resemblance.
+
+Rather, causal relations and the relevant common or differing features are known through positive and negative concomitance—*anvaya* and *vyatireka*, the regular presence of the effect with the cause and its absence when the cause is absent—or through an authoritative means of knowledge directly establishing the causal relation. This is how Vyāsa and Śrībhāṣyakāra explain causation.
+
+The Siddhāntin can therefore turn the opponent's principle back on him: if there is no necessary rule that a false effect must have a false cause, why may real Brahman not be the cause of the world? The Advaitin may reply that if real Brahman is the material cause, the world would become real. But that consequence is precisely acceptable to us. We hold that the world is real.
+
+The words *idaṃ tu na iṣṭam* / *idaṃ tv iṣṭam* as explained in the commentary also reinforce the broader point: there is no established universal rule requiring the asserted resemblance between material cause and effect. No valid means of knowledge establishes such an unrestricted rule.
+</details>

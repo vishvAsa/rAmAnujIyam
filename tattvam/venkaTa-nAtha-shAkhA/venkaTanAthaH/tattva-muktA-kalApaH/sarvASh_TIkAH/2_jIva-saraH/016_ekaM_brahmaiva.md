@@ -405,3 +405,83 @@ title = "016 एकं ब्रह्मैव"
 अवहित-मनसां - श्रुति-तात्पर्यैकाग्र-मनसाम् इत्य् अर्थः ॥ १६ ॥  
 इति जीव-नित्यत्वम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.86. The eternal nature of the individual self (verse 16)**
+
+**Mūla — Devanāgarī**
+
+> एकं ब्रह्मैव नित्यं तदितरदखिलं तत्र जन्मादिभागित्याम्नातं तेन जीवोऽप्यचिदिव जनिमानित्यनध्येतृचोद्यम् ।  
+> तन्नित्यत्वं हि साङ्गश्रुतिशतपठितं सृष्टिवादः पुनः स्यात्  
+> देहादिद्वारतोऽस्येत्यवहितमनसामाविरस्त्यैकरस्यम् ॥ १६ ॥
+
+**Translation of the mūla**
+
+“Only Brahman is eternal; everything else is declared to arise and pass away within it. Therefore the individual self, like insentient matter, must be produced.” This is an objection of someone who has not studied the whole teaching. Hundreds of Vedic passages with their explanatory texts establish the self's eternity, while statements of its creation refer to embodiment and similar conditions. Those who attend carefully see their agreement.
+
+**Translation of the author's commentary**
+
+This states and rejects the claim of Brahmadatta and others that selves themselves, not merely their embodiments, are produced and dissolved. “Produced” also stands for their alleged destruction. The objector is an inadequate student of scripture or lacks insight into the purpose of the texts. The expression “with their auxiliary texts” includes scriptural elucidations, such as:
+
+> अजो नित्यः शाश्वतोऽयं पुराणः ।
+
+“This one is unborn, eternal, everlasting, ancient.”
+
+> प्रकृतिं पुरुषं चैव ।
+
+“Both primordial nature and the person ...” [The source cites only the opening words.] Hundreds of passages from revelation and remembered tradition should be considered. Apparent declarations of the self's creation include “He brought forth living beings with water,” while statements that “both primordial nature and person are absorbed in the Supreme Self” concern dissolution. In everyday speech a Brahmin or a warrior “is born,” meaning birth in a particular body or station. The same mode of explanation governs the primary and occasional cosmic creations and dissolutions: embodiments supported by insentient nature are produced or withdrawn, not the underlying self. “And so forth” encompasses corresponding changes. Attentive readers are those who concentrate on the intentions of scripture as a whole. [End of verse 16: Eternity of the self.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 16 — The jīva is eternal, and scriptural statements of creation concern bodily connections (scan 113)**
+
+A different school maintains that Brahman alone is eternal and that everything else, including individual selves, arises from Brahman and later perishes. It appeals to statements that in the beginning there was one existence or one Brahman without a second:
+
+> सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् ।
+
+**Translation:** Dear one, in the beginning this was existence alone, one without a second.
+
+The commentator calls the conclusion that selves arise and perish through this statement an error of one insufficiently attentive to the Veda. Many scriptural texts explicitly describe the individual selves as eternal. One may not annul that teaching by interpreting other passages as pronouncing a production of the self's essential being. When scripture speaks of beings as created, as in accounts of Prajāpati producing creatures, the reference is to their involvement in bodies and other created states. An eternal self comes into association with a particular physical embodiment; the beginning of the embodiment may appropriately be called the birth of the individual in that condition.
+
+Read with such care, the various statements are mutually consistent. The production and dissolution of the body do not imply that the self itself is produced and annihilated. The continuity of the conscious subject makes both worldly and scriptural teachings meaningful. If selves were constantly produced and destroyed, or were merely appearances lacking any genuine existence, who would be the intended beneficiary of the injunctions and disciplines prescribed for both this life and the next? A system unable to establish the persistent self undermines the purpose of its practical instructions. The author insists that the interpretation associated with Rāmānuja permits a coherent reconciliation of the relevant scriptural statements. This completes verse 16.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.16 — The jīva is eternal despite texts speaking of its creation**
+
+**Sanskrit mūla**
+
+> एकं ब्रह्मैव नित्यं तदितरदखिलं तत्र जन्मादि भागि-  
+> त्याम्नातं तेन जीवोऽप्यचिदिव जनिमान् इत्यनध्येतृचोद्यम् ।  
+> तन्नित्यत्वं तु साङ्ग श्रुतिशतपठितं सृष्टिवादः पुनः स्यात्  
+> देहादिद्वारतोऽस्येत्यवहितमनसा माविरस्त्यैकरस्यम् ॥ १६ ॥
+
+**English translation of the verse**
+
+“The objection of one who has not properly studied the śāstra is: ‘Scripture declares that Brahman alone is eternal and that everything other than it undergoes birth and the like; therefore the jīva too, like the insentient, must be produced.’ But the jīva's eternity is taught in hundreds of Vedic passages together with their ancillary texts. Statements of its creation concern it through the medium of the body and the like. To one whose mind is attentively fixed on the purport of scripture, their consistent unity of meaning becomes manifest.”
+
+**English translation of the commentary**
+
+Vedāntins such as Brahmadatta and Yādavaprakāśa hold that the very essential nature of the jīva comes into existence and is destroyed. Svāmi rejects their position.
+
+The expression **अनध्येतृ**, “one who has not studied,” refers to someone who has studied only isolated portions of scripture or has failed to grasp its purport. The opponent cites passages that speak of the production of jīvas, such as:
+
+> तोयेन जीवान् व्यससर्ज भूम्याम्
+
+“With water He brought forth living beings upon the earth,”
+
+and smṛti passages speaking of dissolution, such as:
+
+> पुरुषश्चाप्युभावेतौ लीयेते परमात्मनि
+
+“Both the person and these [principles] are dissolved in the Supreme Self.”
+
+But the jīva's eternity is explicitly taught in a great many scriptural passages. Texts that speak of its “creation” refer to the jīva through the production of its body and related conditions. The word “and so forth” in **देहादिद्वारतः** also includes cases in the creation of the material cosmos in which creation is predicated of the jīva through an insentient medium or association. When all passages are read with attention to their common purport, there is no contradiction.
+</details>

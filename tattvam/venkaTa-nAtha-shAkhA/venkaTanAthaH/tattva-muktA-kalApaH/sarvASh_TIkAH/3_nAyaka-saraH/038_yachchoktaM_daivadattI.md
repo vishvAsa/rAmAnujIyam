@@ -723,3 +723,104 @@ title = "038 यच्चोक्तं दैवदत्ती"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.183. Nāyaka-sara, verse 38**
+
+**Mūla — Devanāgarī**
+
+> यच्चोक्तं दैवदत्ती मितिरितरमितिन्यायतो हन्त्यनादिं  
+> मात्वात्तन्मित्यभावाधिकमिति तदपि स्यादबाधं विपक्षे ।  
+> नाभावो भावतोऽन्यो न च पुरुषभिदाऽस्त्येकजीवत्ववादे  
+> दृष्टान्ते ध्वंसकत्वं न च विदितमिदं ध्वंसतामात्रसिद्धेः ॥ ३८ ॥
+
+**Translation of the verse**
+
+It has also been argued that, like the valid cognition belonging to another person, Devadatta's valid cognition destroys something beginningless distinct from his own absence of valid cognition, because it is valid cognition. But here, too, no contradiction follows on the contrary hypothesis. An absence is not a separate positive entity; under the doctrine of a single individual self there is no difference between the persons invoked. Nor has the proposed example been established to possess the property of destroying something: only the occurrence of a cessation has been established.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author reports a certain thinker's inference:
+
+> देवदत्तप्रमा तत्स्थप्रमाभावातिरेकिणः । अनादेर्ध्वंसिनी मात्वाद्यज्ञदत्तप्रमा यथा ॥
+>
+> “Devadatta's valid cognition destroys something beginningless other than the absence of valid cognition in him, because it is valid cognition, just as Yajñadatta's valid cognition does.”
+
+This is introduced with “what has also been said,” and rejected with “that too.” The particle “also” indicates that the same defect afflicts the preceding inference. The crucial basis of a necessary concomitance is said to be a contradiction arising if the probandum is denied. But here there is no such contradiction in the negative instance; the inference accordingly establishes nothing.
+
+The words “an absence is not other than a positive entity” introduce a criticism arising from the account of negation. Only if an absence were a separate entity could the special qualification “other than absence” delimit the object requiring proof. It will be shown that an absence is not a positive entity distinct from the existent thing. If the opponent simply removes that qualification, the inference proves what the opponent already concedes: it then fails to establish the desired conclusion, which has not been specified by any remaining term. The opponent cannot achieve more by professing merely to prove what both parties allow.
+
+Nor can the opponent appropriately distinguish subject from example. Those Advaitins who profess that even the individual self is one must treat Devadatta and Yajñadatta as the same person. It is no reply that ordinary dealings or the opponent's conventions supply a distinction, because one cannot take as a constituent of one's own proof a distinction that one's theory repudiates. Perhaps the example is constructed on the alternative theory of several individual selves. But on that theory too, the fact that valid cognition inheres in individuals has not been established according to the Advaitin's own account. Neither consciousness in its own nature nor witnessing consciousness is regarded as resident in an individual self taken as its substrate; a valid cognition in the form of a mental modification is said to reside in the inner organ. Thus identifying an individual person as its locus is inappropriate.
+
+If the reply is that it is conventionally apprehended as belonging to the person, just as dirtiness appearing in a face reflected in a sword or another surface is ascribed to that face, then the conventionally imagined character cannot do the work of an effective real relation: the opponent does not admit an appearance alone to have genuine causal efficacy. Nor will it serve to select two modifications of the inner organ as subject and example, for that would not form an inference acceptable to the opposing party who does not admit that construction.
+
+Moreover, Devadatta's second and subsequent cognitions within a continuing series of knowledge possess validity even if they destroy no beginningless entity other than the absence of Devadatta's valid cognition. If one adds the earlier qualification, “valid cognition of a previously unmanifest object,” the proof still establishes only an admitted result: the relevant cognition destroys the beginningless prior absence of a subsequent impression produced by that cognition, other than the absence of another valid cognition. If one instead seeks to establish destruction of something beginningless possessing the absolute absence of being the absence of Devadatta's valid cognition, the answer is the same: the destruction of the prior absence of the impression it generates already fulfils the description.
+
+Furthermore, what precisely is intended by “destroyer of something beginningless”? Does it mean (1) being destruction itself, (2) being related to destruction, or (3) being the cause of destruction? The first is inadmissible, since nobody accepts the valid cognition itself as merely a destruction; nor is it reasonable to call destruction itself an agent that kills. The second does not state the desired destruction of ignorance. The prior absence of an impression produced by cognition is beginningless, and the impression which constitutes its cessation is related to the cognition through their common substratum and other relations. Moreover, the offered example has not been established to stand in the required relation to a destruction whose counterpositive is beginningless. Therefore only the third interpretation remains.
+
+Even on the third reading, the example lacks the property to be proved: this is the point of “in the example.” It has already been explained that the prior absence of an effect and the newly produced effect cannot occur in the same instant, so they cannot be related as something killed and its killer. Hence the verse says that “only the status of destruction is established.”
+
+And if the conclusion is that cognition destroys something beginningless other than its own prior absence, how has it been established that this beginningless thing must be positive in nature? Not through pervasion, since that property is unestablished in the example; not through the presence of the reason in the subject, for the reason there has no independently observed capacity to determine a positive entity of that kind, being known to establish only the connection between subject and conclusion. Nor can the desired positivity be secured through elimination of alternatives: it is not contradictory for cognition to eliminate some other absence. The stick, potter's wheel, and similar causes remove an absence of a pot distinct from their own absence; likewise Devadatta's valid cognition, in producing an impression, brings to an end the prior absence of that impression.
+
+The opponent may retreat to the shorter claim, “it destroys something beginningless other than an absence.” Yet in avoiding an already established conclusion by that qualification, he fails to notice that the alleged example does not instantiate the thing to be proved. Thus ends the rejection of the proof for positive ignorance proposed by Citsukha (verse 38).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 38 — The beginning of the response to Cit-sukha's inference (scan 225; continues)**
+
+The commentator cites an inferential formulation associated with **Cit-sukha's *Tattva-pradīpikā***. In schematic terms it argues that an instance of **valid cognition in Devadatta** must remove a beginningless entity **other than the mere absence of valid cognition** in Devadatta, because it is a valid cognition, just as an instance of valid cognition in Yajñadatta is alleged to do. The point is to establish a **positive, beginningless ignorance** as the thing abolished by knowledge, beyond the mere absence of knowledge prior to its origination.
+
+The commentator raises the objection of **lack of a supporting reason why the proposed inference must hold**. When asked why the simple fact of being a valid cognition entails the destruction of such an independent positive beginningless object, the proponent cannot furnish a reliable auxiliary argument. The analogy with another person's valid cognition is insufficient without independently showing that the disputed additional entity exists and is necessarily removed in the example. This defect is described as the inference's being *aprayojaka*—a reason not capable of establishing the claimed conclusion. The argument and its consequences continue on the next scan.
+
+**Verse 38 — Further objections to the example from another person's cognition (scan 226)**
+
+Cit-sukha's inference is also challenged because it assumes that **absence (*abhāva*)** is a separate, established entity standing over against positive being. In the doctrine advocated by the commentator, an absence need not be a further independent object beyond the relevant positive condition or the denial of an existing state. Common usage can express the lack of a lamp by saying **“There is darkness.”** The intended absence of lamp-light is intelligible without manufacturing a separate positive metaphysical ignorance beyond it. Thus the premise specifying a positive entity distinct from prior nonknowledge is not established simply by distinguishing words for presence and absence.
+
+A second difficulty concerns the alleged **comparison between Devadatta's and Yajñadatta's cognitions**. In a nondualist version of the **one-self theory (*eka-jīva-vāda*)**, there is ultimately only one experiencer common to all apparent bodies. The supposed distinction between the cognition of Devadatta and the cognition of Yajñadatta cannot therefore function as a genuinely established distinction of subjects in the way required for the inferential example.
+
+Third, the claim that valid cognition in Yajñadatta **destroys an independent, beginningless positive ignorance** has not been established as a common fact. If the arrival of the later cognition is simply the termination of a preceding condition, that is not yet proof that an extra positive entity called ignorance has been destroyed. The example itself contains precisely what was to be demonstrated and therefore has the defect of an **unproved illustrative instance**. These objections defeat the attempt to prove positive ignorance from valid cognition and complete verse 38.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.38 — Citsukha's inference for an beginningless positive ignorance also fails**
+
+**Sanskrit mūla**
+
+> यच्चोक्तं दैवदत्तीमितिरितरमति-न्यायतो हन्त्यनादिं  
+> मात्वात् तन्मित्यभावाधिकमिति, तदपि स्यादबाधे विपक्षे ।  
+> नाभावो भावतोऽन्यो न च पुरुषभिदाऽस्त्येकजीवत्ववादे  
+> दृष्टान्ते ध्वंसकत्वं न च विदितमिदं ध्वंसतामात्रसिद्धेः ॥ ३८ ॥
+
+**English translation of the verse**
+
+And the claim that Devadatta's valid cognition, by the analogy of another person's valid cognition, destroys some beginningless entity beyond the prior absence of that cognition merely because it is a valid cognition—this too lacks a defeating argument against the contrary case. On your own views, absence is not something wholly other than positive being, and in the doctrine of one jīva there is no real difference between persons. Nor is the supposed example known to establish causal destruction, since what is established there is merely the state of the prior absence having ceased.
+
+**English translation of the commentary**
+
+In the preceding verse Svāmi rejected the inference stated in the *Pañcapādikā-vivaraṇa* for a positive avidyā. Here he examines another inference, attributed to Citsukha:
+
+> देवदत्तप्रमातत्स्थप्रमाभावातिरेकिणः ।  
+> अनादेर्ध्वंसिनी मात्वाद् यज्ञदत्तप्रमा यथा ॥
+
+“Devadatta's valid cognition destroys an beginningless entity other than the absence of that cognition in its locus, because it is a valid cognition, just as Yajñadatta's valid cognition does.”
+
+The intended meaning is that when valid cognition arises in Devadatta, it destroys not merely the prior absence (*prāgabhāva*) of that cognition but an additional beginningless positive entity. That beginningless positive entity is avidyā.
+
+Svāmi says this inference does not work. Suppose one argues, on the contrary, that valid cognition does not destroy any beginningless entity other than its own prior absence. The Advaitin has no independent reasoning capable of defeating this contrary thesis. The property *mātva*—being a valid cognition—cannot by itself prove precisely the positive avidyā the Advaitin wants; the same general feature can be used in an argument denying such an entity. Thus the inference does not uniquely establish the desired conclusion.
+
+The commentary also notes that, on certain Advaita accounts, an absence is itself treated in a manner not absolutely separate from positive reality, making the qualification “different from the absence” problematic or unnecessary.
+
+A further difficulty arises from the doctrine of a single jīva (*eka-jīva-vāda*). If ultimately there is only one jīva, then Devadatta and Yajñadatta are not genuinely distinct selves. It is therefore improper to take Devadatta's cognition as the inferential subject and Yajñadatta's cognition as an independent example.
+
+There is another problem. On the Advaitin's own theory, a valid empirical cognition is a mental modification (*vṛtti*) distinct from Brahman-consciousness. Its immediate locus is the internal organ rather than the self conceived as pure consciousness. Thus formulating the inference as though valid cognition inheres straightforwardly in the individual person is itself questionable.
+
+One might respond that the names “Devadatta” and “Yajñadatta” here designate their internal organs. But that too is unsatisfactory when the inference is being addressed to opponents who hold that cognition belongs to the self rather than to an insentient internal organ.
+
+Finally, it is itself incorrect to say that a valid cognition is the causal destroyer of its own prior absence. The cessation of the prior absence of a cognition is nothing other than the arising of that cognition itself. A thing cannot stand as an independently operating destroyer of a destruction that is simply its own arising. Hence the proposed example does not establish what the inference requires. The analogy with Yajñadatta's cognition therefore fails.
+</details>

@@ -120,3 +120,67 @@ title = "135 निश्शेषां वस्तुवृत्तिम्
 
 स्वैक-निष्कर्षणीयत्वम् ॥ १३५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.495. Guṇa-sara, verse 135**
+
+**Mūla — Devanāgarī**
+
+> निश्शेषां वस्तुवृत्तिं निपुणमिह मया न्यस्यता क्वापि कोणे  
+> यत्रोदासि द्विधा वा समगणि गहने सम्मते सन्मतीनाम् ।  
+> निष्क्रष्टुं कश्चिदन्यः प्रभुरिह भगवल्लक्ष्मणाचार्यमुद्रामक्षुद्राचार्यशिक्षाशतगुणितमतेरप्रमत्तान्न मत्तः ॥ १३५ ॥
+
+**Translation of the verse**
+Having carefully set forth the whole course of realities here, wherever I have merely indicated something in a corner or presented two alternatives in a difficult question, it was with the agreement of wise thinkers. No one other than one who is alert, whose understanding has been increased a hundredfold by excellent teachers, and who bears the stamp of Bhagavad Rāmānuja's teaching, can draw out what remains more suitably than I have done.
+
+**Translation of Vedānta Deśika's commentary**
+The author states the principle by which his students should approach passages that were abbreviated or left in the form of alternatives. He has carefully placed the whole range of reality within this work. Where he merely hinted at a matter “in a corner,” he means a topic that was only touched upon; and where in a difficult problem he offered a twofold or alternative formulation, it was an alternative acceptable to sound-minded teachers, not something concocted through his unaided fancy. The verse speaks of the **“भगवल्लक्ष्मणाचार्यमुद्रा”**, the stamp or identifying mark of the venerable Lakṣmaṇa-ācārya, that is, Rāmānuja. An interpreter who would draw out what remains unstated must be vigilant and have an intellect strengthened many times over by the instruction of worthy teachers while preserving that distinctive doctrinal seal. Deśika's assertion about who is fit to complete those matters conveys that his students should develop the residual points consistently with the conclusions he has established; they should not manufacture interpretations contrary to the tradition under the pretext that he left details to be supplied.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 135 — A caution about interpreting subtle cases**
+
+**Sanskrit mūlam (independent Devanāgarī witness; spelling variants remain subject to critical collation):**
+
+> निश्शेषां वस्तुवृत्तिं निपुणमिह मया न्यस्यता क्वापि कोणे यत्रोदासि द्विधा वा समगणि गहने सम्मते सन्मतीनाम् ।  
+> निष्क्रष्टुं कश्चिदन्यः प्रभुरिह भगवल्लक्ष्मणाचार्यमुद्रामक्षुद्राचार्यशिक्षाशतगुणितमतेरप्रमत्तान्न मत्तः ॥ १३५ ॥
+
+
+The author next reflects upon the arrangement of the treatise. He has tried to set out the whole course of established objects and valid cognitions, even where questions are difficult enough to have troubled discriminating scholars. If a particular corner of the discussion appears less fully treated, or where more than one approach has been considered because the subject is exceptionally subtle, readers should not hastily pronounce their own speculative resolution to be the settled doctrine of Rāmānuja.
+
+The tone is deliberately forceful. The author invokes the exceptional training received through the teachers' instruction and warns against the arrogance of those who decide difficult matters without comparable competence. The claimed responsibility for the interpretation arises from disciplined inheritance of the teaching, not from an independent liberty to create new doctrines in its name.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.135 — Deśika claims disciplined fidelity to Rāmānuja's determination**
+
+**Sanskrit mūla**
+
+> निश्शेषां वस्तुवृत्तिं निपुणमिह मया न्यस्यता क्वाऽपि कोणे  
+> यत्रोदासि द्विधा वा समगणि गहने सम्मते सन्मतीनाम् ।  
+> निष्क्रष्टुं कश्चिदन्यः प्रभुरिह भगवल्लक्ष्मणाचार्यमुद्रा-  
+> मक्षुद्राचार्यशिक्षाशतगुणितमतेरप्रमत्तां न मत्तः ॥ १३५ ॥
+
+**English translation of the verse**
+
+I have carefully placed the entire course of reality somewhere within this work, in one corner or another. Where I have remained non-committal, or where in a profound matter approved by the wise I have reckoned two alternatives, let that stand accordingly. No one else is more competent than I, whose understanding has been multiplied a hundredfold by the instruction of eminent teachers and who has remained vigilant, to determine precisely the seal of Bhagavat Rāmānuja's teaching.
+
+**English translation of the commentary**
+
+While praising the greatness of the work, Svāmi here also indicates the maturity and discipline of his own learning.
+
+Throughout the *Tattvamuktākalāpa*, he has placed and examined the whole range of realities in one location or another, sometimes directly and sometimes from a particular angle. The reader should therefore not assume that a topic omitted from one obvious location has been neglected; it may have been determined elsewhere in the work.
+
+There are also places where Svāmi deliberately remains non-committal, and others where, concerning a very subtle matter accepted among authoritative elders, he presents two possible determinations. In such cases the student should preserve the same restraint rather than force a single conclusion that the author himself did not impose.
+
+The commentator gives examples. In the discussion of creation, after examining various details Svāmi says in effect that the matter is laborious and that the learned have remained reserved about it. Likewise, concerning the possibility of eternally bound souls, arguments can be stated on both sides, and Svāmi presents both lines of reasoning rather than pretending that the textual evidence yields a simplistic resolution.
+
+This restraint is not uncertainty born of carelessness. Svāmi says that his understanding was increased many times over through instruction received from eminent teachers. With such training and with vigilant attention, he is especially qualified to identify the precise doctrinal “seal” of Bhagavat Rāmānuja, that is, the authentic determination intended by the Śrībhāṣyakāra.
+
+The phrase “in some corner” may mean literally that a point has been placed somewhere in the work, or more generally that it has been addressed from some suitable perspective. The larger instruction is that the conclusions of this treatise should be received with the same nuance and measure in which Svāmi himself establishes them.
+</details>

@@ -197,3 +197,74 @@ title = "047 स्थूलाणुह्रस्वदीर्घेतर�
 [[मात्रैकात्मन्यभावे|भावैकात्मन्यभावे]] - अभावे ऽपि भाव-रूपतया स्वीकृते [[सतीत्यर्थ|सतीत्य् अर्थः]] ॥  
 इति ब्रह्मणः परम-महत्त्वम् ॥ ४७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.407. Guṇa-sara, verse 47**
+
+**Mūla — Devanāgarī**
+
+> स्थूलाणुह्रस्वदीर्घेतरदुपनिषदि स्थापितं ब्रह्म तस्मिन्  
+> सर्वोत्कृष्टं महत्वं श्रुतमपि तदिह स्थूलतान्या निषिद्धा ।  
+> अन्ये त्वाहुर्विभूनामपरिमितवचःप्रत्ययान्मित्यभावं  
+> भावैकात्मन्यभावे परिमितिविरहोऽप्यत्र भावान्तरं स्यात् ॥ ४७ ॥
+
+**Translation of the verse**
+The Upaniṣad teaches that Brahman is neither gross nor minute, neither short nor long, and so forth. Yet it teaches supreme greatness of Brahman; the negated grossness must therefore be another kind of grossness. Some say that, because all-pervasive beings are spoken of as immeasurable, they lack magnitude. But even when absence is understood as a distinct positive state, the absence of bounded magnitude can be a real character.
+
+**Translation of Vedānta Deśika's commentary**
+Someone objects that scripture explicitly denies all magnitudes of Brahman: **“Not gross, not minute, not short”**—*अस्थूलमनण्वह्रस्वम्*. How then can Brahman possess an unsurpassed greatness? Deśika replies that scripture elsewhere affirms Brahman's supreme greatness. An exclusion is properly understood as excluding what lies outside the characteristic positively established by authority; one must reconcile statements by distinguishing their respective domains rather than forcing them into contradiction. Here the denial of grossness rejects a mountain-like, locally bounded extent; it does not exclude the infinite greatness of pervasion. Certain teachers therefore regard the all-pervading magnitude of Brahman as a real positive property. Others interpret references to all-pervasive beings as “unlimited” to mean that there is no spatial boundary or determinate magnitude at all. On this understanding all-pervasion is an absence of limitation, because no separate proof warrants restricting Brahman to any region. Such a description is readily available to a philosopher who admits absence as a category. If, however, absences are understood not as independently existing nonentities but as realities characterized by the absence of something else, the very lack of a surrounding boundary may still be described in positive ontological terms. Both interpretations avoid attributing contradictory sizes to Brahman and preserve the intended scriptural greatness.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 47 — Brahman's supreme greatness is not the absence of all size**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> स्थूलाणुह्रस्वदीर्घेतरदुपनिषदि स्थापितं ब्रह्म तस्मिन् सर्वोत्कृष्टं महत्वं श्रुतमपि तदिह स्थूलतान्या निषिद्धा । अन्ये त्वाहुर्विभूनामपरिमितवचःप्रत्ययान्मित्यभावं भावैकात्मन्यभावे परिमितिविरहोऽप्यत्र भावान्तरं स्यात् ॥ ४७ ॥
+
+**English translation of the root verse:** The Upaniṣad describes Brahman as neither gross nor minute, neither short nor long; nevertheless Scripture teaches Brahman's unsurpassed greatness. What is negated is ordinary grossness, not every sense of magnitude. Some construe all-pervasiveness as absence of measure; but when even absence is understood with reference to a positive reality, the absence of limited measure likewise signifies a distinct positive determination.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+An objection now turns the preceding reasoning against the author's view of Brahman. The Upaniṣad describes Brahman as 'not gross, not minute, not short, not long.' Does this not remove every possible magnitude from Brahman, making divine pervasiveness only the absence of measure?
+
+The reply is that other scriptural declarations explicitly teach Brahman's superlative greatness: Brahman is described as greater than the earth, greater than the atmosphere, and greater than all these worlds. Accordingly the negations in the former passage do not remove every intelligible sense of greatness. They deny ordinary, familiar forms of physical grossness and limitation. They are not a proof that Brahman has no supreme pervasiveness.
+
+Another school construes the language of absence of measure literally, arguing that statements denying grossness and other dimensions establish *vibhutva* as the absence of all measure. The author replies that absence is itself intelligible only with reference to a determinate existent condition; a supposed absence of measure cannot serve as a self-standing, entirely negative explanation that eliminates every positive account of all-pervasiveness. Hence one may affirm Brahman's intrinsic, unsurpassed magnitude without imposing the restricted material dimensions that Scripture denies.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.47 — Brahman's magnitude and scriptural negations**
+
+**Sanskrit mūla**
+
+> स्थूलाणुह्रस्वदीर्घेतरदुपनिषदि स्थापितं ब्रह्म तस्मिन्  
+> सर्वोत्कृष्टं महत्त्वं श्रुतमपि तदिह स्थूलताऽन्या निषिद्धा ।  
+> अन्ये त्वाहुर्विभूनामपरिमितवचःप्रत्ययान्मित्यभावम्  
+> भावैकात्मन्यभावे परिमितिविरहोऽप्यत्र भावान्तरं स्यात् ॥ ४७ ॥
+
+**English translation of the verse**
+
+The Upaniṣads establish Brahman as other than the gross, atomic, short, long, and similar finite measures, while also teaching in Him a greatness surpassing all. Thus the negation concerns ordinary gross magnitude, not unsurpassed greatness. Others say that all-pervasive beings have no measure at all because scripture calls them “unlimited”; but since even absence is not sheer nothingness in this system, the absence of finite measure would itself amount to a distinct positive determination.
+
+**English translation of the commentary**
+
+The Bṛhadāraṇyaka says:
+
+> अस्थूलम् अनणु अह्रस्वम् अदीर्घम्
+
+“Not gross, not atomic, not short, not long.”
+
+This passage denies the familiar finite dimensions of material objects in Brahman. It does not deny His supreme greatness, for another śruti speaks of Him as **महतो महीयान्**, “greater than the great,” and **नित्यं विभुम्**, “eternal and all-pervading.”
+
+Hence the negation of “grossness” is a negation of mountain-like finite bulk, not a denial of unsurpassed magnitude or all-pervasiveness.
+
+Some philosophers nevertheless interpret **अनन्तम्**, “unlimited,” to mean that Brahman literally has no measure. The commentator answers from the system's ontology of absence: absence is not absolute nothingness but a real mode of a positive locus. Thus even “absence of finite measure” is itself a determinate positive condition. One cannot escape all dimensional characterization simply by using a negative expression.
+
+The concluding remark is that Brahman's “dimension” is not an externally imposed quality like ordinary finite measure; His all-pervading greatness belongs to His very nature.
+</details>

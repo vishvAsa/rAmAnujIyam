@@ -344,3 +344,79 @@ title = "009 यद्भव्यं तन्न"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.79. Human endeavor is not futile (verse 9)**
+
+**Mūla — Devanāgarī**
+
+> यद्भव्यं तन्न न स्याद्यदभवितृ न तद्यत्नकोट्यापि सिद्ध्येद्  
+> द्वेधाऽपि व्यर्थयत्ना नर इति यदि न स्वोक्तियत्नादिबाधात् ।  
+> यद्यत्नेनैव भव्यं भवति यतनतस्तत्स्वहेतूपनीताद्दुस्साधा यत्नलभ्ये प्रति यदि यतते तत्र नैष्फल्यमिष्टम् ॥ ९ ॥
+
+**Translation of the mūla**
+
+“If what is destined cannot fail, and what is not destined cannot be attained despite millions of efforts, all endeavors are equally useless.” No: this contradicts the opponent's own speech and efforts. Where a future result occurs only through trying, that trying, brought about by its own causes, is effective. When a person labors over what is genuinely impossible, the failure of that particular effort is freely conceded.
+
+**Translation of the author's commentary**
+
+This verse repeats and answers the fatalistic doctrine “What will not happen cannot happen; what will happen will not happen otherwise.” “People” should be understood collectively. The reason for the rejection is “the opponent's own speech.” If every attempt is useless, why does one try to refute a defender of useful endeavors? What is the purpose of uttering the claim of futility? Why does the speaker himself run when afraid or hungry? Ordinary observation of concomitance and difference establishes that efforts bear results; this cannot be displaced. “And other such things” includes all three valid sources of knowing. “Where ... through endeavor” distinguishes successful and unsuccessful effort both to show the contradiction and to avoid proving what everyone already admits. “Brought about by its own causes” rejects the objection that exertion arose without exertion: it may have arisen through unseen consequences of earlier exertion. “Over what is impossible” acknowledges unsuccessful strivings due to previous bad acts. Such failure, in its proper scope, is granted; it is not a universal thesis requiring proof, nor a refutation of the successful exertion under consideration. [End of verse 9: Effectiveness of effort.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 9 — Divine governance, destiny, and the efficacy of human effort (scans 106–107)**
+
+An objection arises from divine governance. If every event depends on what the Lord has willed, why should anyone make an effort? What is destined to happen, it may be said, must happen even if one remains inactive. What is destined never to happen will fail even after innumerable efforts. On this division every human undertaking is useless; there is no third alternative.
+
+The reply first exposes the performative contradiction in the objection. Someone who deliberately argues that no human effort is effective nevertheless makes a sustained effort to formulate and defend that argument. The contention undermines itself when it is presented as a reason for its own acceptance. More substantively, the original classification is incomplete. Besides events destined to happen without effort and events not destined to happen in any case, there is a third class of events whose occurrence is ordained **through an appropriate effort**.
+
+When the Supreme intends a result to occur through the exertion of the relevant agent, that intended order includes the production of the agent's desire and effort. The event comes about by the effort which the agent is moved to undertake; it is not a result for which effort is superfluous. Such exertion is itself a necessary condition in that series of causes. Divine governance and the practical value of effort are therefore compatible.
+
+It is readily conceded that exertion directed toward something that is impossible will not accomplish it, and that exertion is not needed for events ordained to occur without human action. Neither concession proves the uselessness of undertaking things that can be realized only through one's efforts. The three classes must be kept distinct: what happens without effort, what does not happen despite effort, and what happens *because* the appropriate effort is included in its ordained production.
+
+How can a person know beforehand which class contains a particular undertaking? One learns in practice by the results, and the absence of advance certainty naturally leads a person to make the requisite effort. Hence an account invoking divine will or the effects of past action is not thereby fatalism. Both individual responsibility and the efficacy of effort retain their proper places. This completes verse 9.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.9 — Human effort is not universally futile**
+
+**Sanskrit mūla**
+
+> यद्भाव्यं तन्न न स्यात् यदभवितृ न तद्यत्नकोट्यापि सिद्ध्येत्  
+> द्वेधापि व्यर्थयत्ना नर इति यदि, न, स्वोक्तियत्नादिबाधात् ।  
+> यद्यत्नेनैव भाव्यं भवति यत्नतस्तत् स्वहेतूपनीतात्  
+> दुःसाधायत्नलभ्ये प्रति यदि यतते तत्र नैष्फल्यमिष्टम् ॥ ९ ॥
+
+**English translation of the verse**
+
+One may say: “What is destined to occur cannot fail to occur, while what is not to occur cannot be accomplished even by ten million efforts; thus in either case human effort is useless.” No, for that position is contradicted by one's own assertion, one's own effort, and the like. Whatever is to arise only through effort does arise from an effort that has itself been produced by its causes. If one exerts oneself toward what is impossible or toward what would be obtained without effort, then only in such cases do we accept the effort as fruitless.
+
+**English translation of the commentary**
+
+This verse examines whether human effort has any efficacy and establishes that effort does indeed have a function.
+
+Some say: **यदभावि न तद्भावि**, “what is not going to happen will not happen,” and **यद्भावि न तदन्यथा**, “what is going to happen cannot be otherwise.” From this they conclude that acting for the sake of a desired result is pointless. The first two quarters of the verse formulate that fatalistic position.
+
+The reply is immediate. If all effort is useless, why do those who proclaim this doctrine make an effort to defeat those who hold that effort is effective? Is that effort not also useless? Why do they utter the proposition “all effort is futile”? Why do they run when afraid? If such effort could have no result, what purpose would running serve? Their own assertions and activities therefore contradict their doctrine - **स्वोक्तियत्नादिबाधात्**.
+
+Ordinary conduct establishes the rule: when people desire a result that requires effort, they exert themselves; where the result is not desired, they do not. In śāstric language this is established through *anvaya* and *vyatireka*, positive and negative concomitance. Hence some efforts are genuinely efficacious.
+
+Svāmi states the principle:
+
+> यद्यत्नेनैव भाव्यं भवति यत्नतस्तत् स्वहेतूपनीतात् ।
+
+“That which is to arise only through effort arises from effort, and that effort itself has been brought about by its own causes.”
+
+Effort may accordingly be divided into efficacious effort and fruitless effort. Where a result is one that is to be produced precisely through effort, effort is useful. Nor should one imagine that the effort itself arises causelessly. It too is produced by its own causes. Present effort may arise through merit or demerit generated by previous effort and action. In that sense efforts themselves stand in causal sequences conditioned by earlier efforts and karmas.
+
+We readily admit fruitlessness where one strives for something genuinely impossible because of powerful contrary causes, or where one strives to obtain something that would occur without such effort. If the opponent proves that effort is useless in those special cases, we agree. What is mistaken is the attempt to infer from those cases that every effort is useless.
+
+In the expression **स्वोक्तियत्नादिबाधात्**, the word **आदि**, “and so forth,” includes such obvious efforts as running from danger out of fear and seeking food because of hunger.
+</details>

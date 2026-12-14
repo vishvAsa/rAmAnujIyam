@@ -123,3 +123,69 @@ title = "101 बाह्याक्षादेरवृत्तौ चिर
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.461. Guṇa-sara, verse 101**
+
+**Mūla — Devanāgarī**
+
+> बाह्याक्षादेरवृत्तौ चिरविदितमपि स्मर्यते येन सोऽयं  
+> संस्कारस्तुल्यदृष्टिप्रभृतिसहकृतश्चेतसस्साह्यकारी ।  
+> नासौ पूर्वानुभूतिः कथमुपकुरुतां सा पुरैव प्रनष्टा  
+> तुल्यादेर्नापि दृष्टिः कथमनवगते सा स्मृतिं नैव कुर्यात् ॥ १०१ ॥
+
+**Translation of the verse**
+That by which something known long ago is remembered although the external senses are no longer functioning is the latent disposition (*saṃskāra*). Assisted by the perception of something similar and other conditions, it helps consciousness produce recollection. It cannot be identical with the earlier experience, which has already ceased, nor merely with the present sight of something similar, which by itself could not recall something never experienced.
+
+**Translation of Vedānta Deśika's commentary**
+Having rejected an additional productive power in non-substances, he begins to establish that recollection depends upon a *saṃskāra* distinct from the original act of experience and the later assisting circumstances. Recollection does not require present contact between an external sense and the remembered object. Even a thing known a long time earlier comes back to mind when such contact has ceased. The factor permitting that later recollection is called *saṃskāra*. It assists the mind or knowing consciousness when activated by auxiliary circumstances, for example the perception of something similar. The traditional formulation is **“सदृशादृष्टचिन्ताद्याः स्मृतिबीजस्य बोधकाः”**—“Similarity, the unseen factor, thought, and the like awaken the seed of memory.” This disposition cannot simply be the earlier cognition itself, because that cognition has long since disappeared and cannot now act as the presently operating assistance. Nor is the present sight of a similar thing sufficient by itself; otherwise the sight of something similar would produce memory even of things never previously encountered. Prior experience must have left a distinct causal trace, available to be awakened by those later circumstances.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 101 — The memory-impression (*saṃskāra*)**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> बाह्याक्षादेरवृत्तौ चिरविदितमपि स्मर्यते येन सोऽयं संस्कारस्तुल्यदृष्टिप्रभृतिसहकृतश्चेतसस्साह्यकारी । नासौ पूर्वानुभूतिः कथमुपकुरुतां सा पुरैव प्रनष्टा तुल्यादेर्नापि दृष्टिः कथमनवगते सा स्मृतिं नैव कुर्यात् ॥ १०१ ॥
+
+**English translation of the root verse:** The assistance enabling recollection of a long-known object when external senses are not operating is a latent impression (*saṃskāra*), aided by the sight of something similar and other occasions. It cannot simply be the original experience, which has ceased, or the present sight of the resembling object, since the latter could not explain remembrance of something never previously known.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The first form of *saṃskāra* considered is the retained condition sometimes called *bhāvanā*, which supports subsequent recollection. A thing perceived long ago can be recalled after the relevant external sense has ceased to operate upon it. Some persisting qualification must explain how the earlier cognition affects present memory. That qualification is called an impression.
+
+The mind's operation in recollection may be assisted by the encounter with a similar object or another reminder. Such circumstances bring a retained impression into activity, but they do not create the original connection with the former experience. The earlier perception itself has ceased; as a vanished episode it cannot act here and now merely by remaining numerically identical. Nor is the sight of something similar sufficient by itself, since seeing an unfamiliar look-alike does not make one remember an object never previously experienced. The previously acquired impression supplies precisely the historical connection required.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.101 — Saṃskāra must be admitted as the latent cause of memory**
+
+**Sanskrit mūla**
+
+> बाह्याक्षादेरवृत्तौ चिरविदितमपि स्मर्यते येन सोऽयं  
+> संस्कारस्तुल्यदृष्टिप्रभृतिसहकृतश्चेतसस्साह्यकारी ।  
+> नासौ पूर्वानुभुतिः कथमुपकुरुतां सा पुरैव प्रनष्टा  
+> तुल्यादेर्नापि दृष्टिः कथमनवर्गो सा स्मृतिं नैव कुर्यात् ॥ १०१ ॥
+
+**English translation of the verse**
+
+That by which something known long ago is remembered even when the external senses and other means of fresh cognition are inactive is the latent impression called *saṃskāra*. Assisted by such factors as seeing a similar object, it aids the mind in producing memory. It cannot simply be the original experience, for that cognition has long since ceased; nor can the present perception of a similar thing itself be the sufficient cause, for then it should generate memory even of things never previously experienced.
+
+**English translation of the commentary**
+
+Having explained that sound and similar non-substantial entities need not contain a second power over and above their nature in order to act, Svāmi now establishes a case in which a genuinely distinct state must be admitted: the latent impression that mediates between experience and memory.
+
+Memory arises without the present operation of the external sense that originally revealed the object. Something experienced many years earlier may suddenly be recalled. The causal basis that remains from the earlier experience and makes such recollection possible is called *saṃskāra*.
+
+This latent impression does not always produce memory by itself. It can be awakened or assisted by seeing something similar, by an unseen karmic factor, by intentional reflection, or by other triggers. The traditional principle is cited in the sense that perception of something similar, unseen merit, thought, and related conditions awaken the seed of memory.
+
+The original experience cannot itself serve directly as the later cause, because it was a transient cognitive event and has already ceased. Nor can the present sight of a similar object be the whole cause. If mere similarity were sufficient, seeing one object could generate memories of similar things that one had never actually experienced. What distinguishes genuine recollection is the latent trace arising from prior experience.
+
+Therefore an intermediate *saṃskāra* must be admitted between the original cognition and the later memory.
+</details>

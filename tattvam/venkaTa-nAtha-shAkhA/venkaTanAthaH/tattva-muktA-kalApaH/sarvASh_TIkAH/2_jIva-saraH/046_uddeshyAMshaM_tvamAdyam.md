@@ -631,3 +631,118 @@ title = "046 उद्देश्यांशं त्वमाद्यम्
 निषेध्यम् इदम् अस्माकं न नस् तच्-छोधनं भरः ॥ ४६ ॥  
 इति शाब्द-प्रत्यक्ष-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.116. Sentences do not produce direct perception (verse 46)**
+
+**Mūla — Devanāgarī**
+
+> उद्देश्यांशं त्वमाद्यं स्फुटमनुभवतां सम्पगध्यक्षवित्त्या  
+> प्रत्यक्षत्वभ्रमोऽयं त्वमसि दशम इत्यादिवाक्यार्थबोधे ।  
+> शब्दात्प्रत्यक्षबोधे प्रसजति शिथिला तद्व्यवस्था ततोऽर्थे  
+> साक्षात्कारं न शब्दो जनयति विमतस्सिद्धवच्छब्दभावात् ॥ ४६ ॥
+
+**Translation of the mūla**
+
+When someone already distinctly apprehends the addressed “you” through ordinary perception, the apparent perceptual character of knowing the sentence “You are the tenth” is only an error of classification. Were words able to produce perception, the established division of means of knowledge would collapse. Therefore a contested verbal statement cannot generate direct realization of its object merely through being a statement of that familiar kind.
+
+**Translation of the author's commentary**
+
+It was shown that only perception need not cancel a perceptual error, yet it cannot be assumed that a verbal statement itself produces a direct perceptual correcting cognition. Otherwise the same claim could be made for inference. Nor can one cite an unsuitable example, such as grain seed producing a different kind of sprout. If the unlikely example of a scorched bamboo seed yielding a banana shoot were genuinely observed, no one would deny it; but the observation required here is not supplied.
+
+The opponent points to “You are the tenth” and “Consciousness is self-luminous,” claiming that hearing such expressions yields immediate awareness “I am the tenth” or “my consciousness is self-luminous.” Does this cognition arise directly from hearing the words or from self-examination prompted by them? If directly from the words, although the person designated by “you” is perceptually present, the qualification “being the tenth” is not thereby itself perceived. Otherwise a fortune-teller's assertion “you are virtuous” would give direct perception of virtue, or an instruction “that mountain has fire behind it” would make an unseen fire perceived. That virtue is supersensible does not explain the distinction; hidden fire raises the same problem. Saying that the subject was itself visible does not help, because the qualified character “being tenth” was not previously an object of direct perception.
+
+The verse therefore explains that the already perceived person, designated as the subject of the statement, is vividly present; when a new verbal judgment attaches the qualification to that person, one may mistakenly call the entire qualified cognition perceptual. The inference “A disputed verbal statement produces direct cognition because its subject is independently perceptible, like ‘you are the tenth’” fails, since the alleged example does not prove what is claimed. Someone may also utter “this is a pot” while a viewer looks at a pot. That does not make the utterance generate the viewer's perception. Two independent cognitions do not merge into one joint act of a single means of knowledge; allowing such merging would overextend epistemic categories. Where the perceptions and words occur successively, the later verbal understanding inherits its vividness from prior perception, producing a mistaken classification, like mistaking one bean among a heap for all the beans. The same can occasionally happen in “you are the tenth.”
+
+“Were words to generate perception” adds a general counterargument. The established role of language in producing indirect understanding, affirmed even by the opponent, would lose its basis. If such an erosion of epistemic categories were welcomed here, parallel deviations could be freely postulated for other instruments as well, contrary to accepted rules. No exclusive obstacle arises if language never yields direct awareness, so necessity does not compel this exceptional case. Even the text in which Sanatkumāra “shows him the far shore of darkness” need not mean that verbal instruction creates visual perception; the root “see” may indicate making something vividly understood. That straightforward reading is preferable to inventing a contradiction. By the established general character of verbal knowing, language is not a producer of direct perception of its announced object. The commentator finally expresses the point in verse:
+
+> प्रत्यक्षज्ञानहेतुत्वं यत्त्वयाऽत्र प्रसाध्यते । निषेध्यमिदमस्माकं न नस्तच्छोधनं भरः ॥
+
+“What you attempt to establish here is that language produces perceptual knowledge. We deny that; we do not have to undertake a further burden of purifying your claim.” [End of verse 46: Refutation of direct perceptual cognition produced by words.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 46 — Words do not create immediate perception merely by their utterance (scans 148–150)**
+
+A related assertion holds that scriptural words can themselves produce direct, immediate realization (*śābdāparokṣa*). The defenders cite the familiar story of ten companions. After crossing a river, each attempts to count the group but omits himself, reaching the conclusion that only nine survived. They grieve for the supposed drowned tenth companion. A bystander counts all ten, points to the one conducting the count, and declares:
+
+> दशमस्त्वमसि ।
+
+**Translation:** You are the tenth.
+
+The distressed counter then recognizes, “I am the tenth.” This knowledge seems direct and self-evident, yet the instructive sentence initiated it. From this the opponent infers that the scriptural declaration “You are that” may likewise bring about a direct realization “I am Brahman,” without any other perceptual process.
+
+The commentator distinguishes the portions of the resulting cognition. The “you” in “you are the tenth” refers to a person already directly present and perceived. Moreover, all the companions are visible before the observer, so the count is based on perceptually available people. The assertion that this visible person has the tenth place in the numbering is conveyed by words. It does not follow that the words alone have generated sense-perception of their referent. Calling the whole resulting recognition perceptual is a loose way of referring to the vivid directness of its already perceived subject.
+
+Likewise, in “the mountain has fire,” the mountain may be before one's eyes whereas the fire is known by inference from smoke. Having a perceptually known element in a complex judgment does not turn the whole cognition into perception in the strict sense. A word may direct attention to something presently visible, but this is quite different from words producing sight of an object that is not present to perception.
+
+If every linguistic communication of a truth could become direct perception merely because it is correct or vividly understood, the distinction between *pratyakṣa* (perception) and *parokṣa* (mediate knowledge) would disappear. In ordinary experience, knowledge obtained only through a verbal report is not equivalent to directly seeing the reported object. The commentator also casts the objection as an inference: a disputed verbal utterance does not bring about direct perception of the meaning merely qua utterance, any more than an ordinary verbal communication does. Consequently the claimed direct vision of identity through the words “You are that” has not been established by the tenth-person example. This concludes verse 46.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.46 — A verbal cognition does not become perception**
+
+**Sanskrit mūla**
+
+> उद्देश्यांशं त्वमाद्यं स्फुटमनुभवतां सम्यगध्यक्षवित्त्या  
+> प्रत्यक्षत्वभ्रमोऽयं त्वमसि दशम इत्यादिवाक्यार्थबोधे ।  
+> शब्दात् प्रत्यक्षबोधे प्रसजति शिथिला तद्व्यवस्था ततोऽर्थे  
+> साक्षात्कारं न शब्दो जनयति विमतः सिद्धवत् शब्दभावात् ॥ ४६ ॥
+
+**English translation of the verse**
+
+“In cognitions of sentence-meanings such as ‘You are the tenth,’ the impression that the resulting cognition is perceptual is an error arising because the already-known subject-part, ‘you,’ is vividly apprehended by genuine perception. If perception could be generated from verbal testimony, the established boundary between the means of knowledge would collapse. Therefore a disputed sentence such as ‘That thou art’ does not generate direct perception of its object, because it is verbal testimony, like ordinary acknowledged sentences.”
+
+**English translation of the commentary**
+
+Advaitins accept that our awareness of the manifold world has the form of perception, but call that awareness erroneous. Some therefore argue that **तत्त्वमसि**, when supported by meditation, itself produces a perceptual or directly realized cognition strong enough to remove the perceptual error of duality. Svāmi rejects the claim that verbal testimony can, simply as verbal testimony, generate perception.
+
+The opponent cites examples such as:
+
+> दशमस्त्वमसि
+
+“You are the tenth,”
+
+and:
+
+> संवित् स्वप्रकाशा
+
+“Consciousness is self-luminous.”
+
+When a man who has forgotten to count himself is told “You are the tenth,” he seems directly to perceive himself as the tenth. Likewise, the opponent says, when one hears that consciousness is self-luminous, self-luminosity appears directly together with consciousness. Therefore, it is argued, a sentence can generate perception.
+
+Svāmi's answer is that in “You are the tenth,” only the already-present individual designated by **त्वम्**, “you,” is perceptually present. The qualification “being the tenth” is supplied through testimony and counting; it is not itself made perceptual merely by the sentence. The resulting cognition may feel vivid because one component is already perceptually manifest, but that does not transform the entire verbal cognition into perception.
+
+If every qualification predicated by a sentence of a perceptually present subject became perceptual, then when someone says:
+
+> धर्मवान् त्वमसि
+
+“You are a man of merit,”
+
+one should directly perceive one's unseen merit. But merit is not a sense-object. Similarly, if someone says:
+
+> अयं पर्वतः परभागे वह्निमान्
+
+“This mountain has fire on its far side,”
+
+the mountain is perceptible, but the hidden fire does not thereby become directly visible. Thus the perceptual presence of the subject does not make every verbally supplied predicate perceptual.
+
+Nor does it help to say that after hearing “You are the tenth,” one checks by counting and then directly realizes the fact. If later counting or examination produces the direct awareness, the original sentence is not the immediate cause of that perception. And if the later cognition is still fundamentally based on testimony, it is not perception at all.
+
+The strict epistemic division would otherwise collapse. If verbal testimony could directly produce perception, one would no longer be able to maintain the rule that śabda gives a verbal cognition of what is presented through linguistic meaning rather than sensory perception.
+
+Svāmi formulates the inference:
+
+> तत्त्वमस्यादिशब्दः स्वविषयसाक्षात्कारजनको न, शब्दत्वात्, प्रसिद्धशब्दवत्
+
+“A sentence such as ‘That thou art’ does not generate direct perceptual realization of its own object, because it is verbal testimony, like an ordinary acknowledged sentence.”
+
+Just as the sentence **हरिं भजति**, “He worships Hari,” does not by itself produce a sensory perception of the described event, neither does **तत्त्वमसि** produce perception merely by being heard. The extended treatment is found in the *Nyāyapariśuddhi*, *Śatadūṣaṇī*, and related works.
+</details>

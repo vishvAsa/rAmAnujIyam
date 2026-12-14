@@ -255,3 +255,72 @@ NA
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.209. Nāyaka-sara, verse 64**
+
+**Mūla — Devanāgarī**
+
+> तत्त्वान्यप्राकृतानि त्रिगुण इव परीणामतश्चेद्भवेयुः  
+> स्थानादि स्यादनित्यं न यदि न घटते भूततादीति चेन्न ।  
+> अत्रत्यक्ष्यादितत्त्वक्रमनियतगुणप्रक्रियाद्यैकरूप्यांन्नित्येऽपि स्यान्निमित्तानुगतिनियमितस्तत्तदाख्याविशेषः ॥ ६४ ॥
+
+**Translation of the verse**
+
+“If nonmaterial principles arise from transformation as do the three-guṇa principles, the divine abode and the like will be noneternal; if there is no such transformation, they cannot be called elements and so forth.” Not so. Although permanent, they can receive their respective elemental names through specific regular differences of qualities, just as the elements here are named according to their ordered characteristics, without requiring the same mode of transformation.
+
+**Translation of Vedānta Deśika's commentary**
+
+The first half of the verse raises and rejects an objection to the permanence of the divine abode and related things. If the nonmaterial entities divide into earth and similar categories through transformations analogous to those of *triguṇa* substance, how can a composite abode remain eternal when its components are not? If no transformation occurs, however, calling these entities “earth,” “water,” and the other elements would seem inappropriate. The reply begins “the elements here.” Among modifications of matter constituted by three *guṇas*, the elements and other categories possess respective properties in a fixed order, including one, two, three, or more of the perceptible qualities. In the divine, nonmaterial entities, their properties may be fixed **eternally**, without requiring the same transformative origin. Just as a particular name such as “earth” is applied to eternal or noneternal things in view of the reason that establishes its appropriate meaning, the analogous terms can be applied to divine entities in virtue of variations and gradations among the relevant qualities. Such naming does not contradict their permanence. Thus ends the defense of the eternity of the nonmaterial abode and associated things (verse 64).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 64 — Why the eternal realm remains eternal although it has differentiated forms**
+
+An objection is raised to the eternal nature of the divine realm. If the immaterial elements within *nitya-vibhūti* undergo transformations like the three-guṇa elements within the realm of divine play, then the supreme abode and its components must be non-eternal just as the products of ordinary nature are. If, on the contrary, no transformations are admitted at all, how can distinct elements conventionally called earth, water and so on be found there? Would not everything collapse into one undifferentiated substance?
+
+The answer is that the names of those supramundane elements follow from a correspondence of recognizable **qualities, order and characteristic operations**, not from an identity of origin and destructibility. They have appropriate similarities with the elements known in this world, and for that reason receive the same names. This does not mean that the substances themselves arise anew through the ordinary sequence of the production of material elements. Their names are applied on account of the relevant distinguishing properties, not because they are transient products of the three guṇas.
+
+The opponent renews the difficulty from the descriptions of eternal beings and liberated souls assuming different bodily forms according to their wishes. If such transformations of form occur, should one not admit the transformations of *mahat*, *ahaṃkāra*, and the other products of nature that ordinarily precede embodied forms? And if every transformation is excluded, why does scripture refer to divine smells, tastes and other forms of perception comparable in name to earthly things?
+
+The response is that, as previously stated, the changes allowed within the eternal realm are very few. The divine elements do not originate through the ordinary creative sequence of the realm of the three guṇas. They are already present together. Their qualities, functions and effects resemble those of the mundane elements sufficiently for the familiar names to be used, but the supramundane elements are not thereby rendered perishable. Their essential freedom from insentience and their self-manifesting nature establish the profound distinction between the eternal realm and ordinary material elements.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.64 — Eternal non-material elements and senses need not arise through material transformation**
+
+**Sanskrit mūla**
+
+> तत्त्वान्यप्राकृतानि त्रिगुण इव परिणामतश्चेद् भवेयुः  
+> स्थानादि स्यादनित्यं न यदि न घटते भूततादीति चेन्न ।  
+> अत्रत्यक्ष्मादितत्त्वक्रमनियतगुणप्रक्रियाद्यैकरूप्यात्  
+> नित्येऽपि स्यान्निमित्तानुगतिनियमितस्तत्तदाख्याविशेषः ॥ ६४ ॥
+
+**English translation of the verse**
+
+If the non-material principles arose through transformation as do entities within three-guṇa prakṛti, then the supreme abode, its structures, and the rest would be non-eternal. If they do not arise through such transformation, one may object that the names “element,” “sense,” and so forth would not apply. Not so: because the eternal non-material entities display the same ordered correlations of qualities and functions found in the corresponding earth and other principles here, the respective names are properly fixed in them by continuity of the defining grounds for those names.
+
+**English translation of the commentary**
+
+The previous verse explained nityavibhūti's luminous nature. This verse explains the eternality of that realm and of the elements and senses existing there.
+
+In material prakṛti, *mahat*, ahaṃkāra, the subtle elements, gross elements, and senses arise through transformation. One might therefore suppose that the entities in nityavibhūti also arise through transformation. But if the non-material earth, water, fire, senses, towers, halls, and other structures were produced through such transformations, they would be non-eternal, contradicting the very doctrine of nityavibhūti.
+
+If, however, they are eternal and do not arise from one another, another objection appears. In the material order, earth is characterized within a causal sequence—earth arises from water, water from fire, and so on. If the non-material earth of the eternal realm is never produced from non-material water, how can it truly be called “earth”? Likewise, how can there be “senses” if they do not arise through the familiar material evolution?
+
+The answer is that causal origination is not the sole ground for the application of those names. Material elements possess ordered sets of qualities and functions: earth has smell, taste, form, touch, and sound; water lacks smell and has the remaining four; and so forth. The senses likewise have determinate functions: the eye apprehends form, the nose apprehends smell, and so on.
+
+These same ordered correlations of qualities and functions exist in the non-material elements and senses of nityavibhūti. Those are the relevant defining characteristics for the use of the names. Therefore the non-material entities may properly be called earth, water, fire, eye, ear, and so forth even though they are not produced through the material chain of transformations.
+
+Thus the non-material earth, water, senses, aerial vehicles, halls, and other entities can all be eternal and yet bear the corresponding names because they possess the characteristic functions and ordered qualities associated with those categories. The qualities are not present in a confused or irregular manner; the same order of five, four, and so forth found among material elements has its non-material counterpart.
+
+The phrase *nimittānugati-niyamitaḥ* means that wherever a name such as “earth” or “water” is applied without excess or deficiency, there is some defining ground (*nimitta*) for that usage. Because the same relevant ground continues in the corresponding non-material entity, the name can be applied there in a regulated and primary way without requiring material origination.
+
+**Editorial note:** The supplied transcript repeats verse 3.64 and its commentary verbatim under the same source marker 3.209. The duplicate has been omitted.
+</details>

@@ -1805,3 +1805,146 @@ title = "063 तिष्ठत्युर्वी भचक्रम्"
 Likely cause of intuition errors -  
 Lack of experimentation, inadequate mechanics training.
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.63. Criticism of theories of terrestrial rotation and falling earth**
+
+**Mūla — Devanāgarī**
+
+> तिष्ठत्युर्वी भचक्रं पवनरयवशाद्भ्राम्यतीत्युक्तमाप्तैर्भ्रान्तैः कॢप्तं त्रिलोकीभ्रमणमिह तथा मेदिनीभ्रान्तिपातौ ।
+> तद्भ्रान्तौ प्राक्प्रतीचोः प्रसजति पतने पत्रिणोस्तारतम्यं पाते गुर्व्यास्तु तस्याः प्रलघु दिवि समुत्क्षिप्तमेनां न यायात् ॥ ६३ ॥
+
+**Translation of the mūla**
+
+Trusted authorities state that the earth remains in place while the circle of the stars revolves under the impetus of moving wind. The rotation of the three worlds, and similarly the rotation and perpetual fall of the earth, are imagined by those said here to be mistaken. If the earth rotated, birds flying east and west would experience unequal ease of movement; if this heavy earth were falling, light objects thrown upward could never return to it.
+
+**Translation of the author's commentary**
+
+Taking up the earth, the author first sets forth his preferred account in order to reject rival theories of its movement. By “trusted authorities” he means the authors of the Purāṇas and others who follow them, whose authority is held to agree with scriptural statements such as:
+
+> हिरण्मयेन सविता रथेन ।
+
+“The sun, in a golden chariot ...”
+
+This account is said to accord with the ordinary experience of people and, according to the commentary, not to contradict the mathematics known to its author. It was also accepted by some astronomers. Thus Āryabhaṭa is quoted:
+
+> उदयास्तमयनिमित्तं नित्यप्रवहेण वायुनाऽऽक्षिप्तः ।
+> लङ्कासमपश्चिमगो भपञ्जरस्सग्रहो भ्रमति ॥
+
+“To account for rising and setting, the celestial enclosure with its planets revolves westward over Laṅkā, driven by a perpetual current of wind.”
+
+Some accept the rotation of the three worlds to interpret statements such as “the gods move facing upward.” The author challenges them with “those mistaken.” Just as people who are themselves rotating may foolishly think that the earth is rotating around them, so, he says, such a cosmological account is mistaken. If the rotation of planets and stars, which appear stationary to ordinary perception over a short interval, is posited, why not that of earth also? The answer in the commentary is that the former is held to be independently required by the authorities under discussion, while the latter is not.
+
+With “similarly,” the verse dismisses both the theory of terrestrial rotation established in some arguments beginning “a person travelling with the motion of a boat” and the Jaina account of the earth's falling. On the rotating-earth account examined here, earth leaves its former place and turns rapidly eastward, like a rotating spindle with a feather threaded upon it. The author raises a series of objections. How could arrows or stones hurled upward come down at their original position or near it? They should always land west of their starting point. Birds in flight ought not return to their nests. Birds travelling westward ought to find their destinations approaching them as readily as a straw borne toward them by a current, whereas those travelling eastward ought to find their destinations difficult to approach.
+
+If a cloud rained continuously over one location, a hundred *yojanas* of land, according to this objection, would pass beneath it and be watered in a single moment. Even the most skilful archers would be unable to strike stationary targets placed north or south of them. One might reply that air carries the arrows and birds in the same direction as the earth, preventing these consequences. But, says the author, no such powerful wind is perceived. It should impede everything moving westward. How could a light bird struggle against a storm strong enough to sweep an immense earth along? Birds would instead be carried far eastward before they could traverse the supposed air current.
+
+The wind responsible for the turning of the heavenly lights, by contrast, is accepted here because the author takes it to be sanctioned by scripture and not contradicted by immediate appearance. A supposed wind rotating the earth lacks that sanction and opposes his interpretation of ordinary experience. Perhaps, then, the earth rotates not through wind but by the force of unseen causes, just as the opponent might imagine. The author asks what this concession would accomplish: it would still abandon his preferred account based on experience. Nor does it help to say that rotating a single earth is simpler than rotating innumerable stars, since the motions of the stars are taken here as scripturally taught rather than invented.
+
+The verse next considers the Jaina position that earth continually falls. Its fall is established neither by perception nor by the scripture relied upon here, which, the author says, support the contrary. Nor can an inference from weight compel falling, since a sufficiently powerful obstruction or support could prevent it. One might object that, in unlimited space without an underlying support, nothing could arrest earth's perpetual descent. The reply appeals to scripture:
+
+> वासुदेवस्य वीर्येण विधृतानि ।
+
+“They are sustained through the power of Vāsudeva.”
+
+Were the earth constantly falling, light stones and other things thrown into the air could never catch up with it. It is also unreasonable, the author says, to imagine particles of dust falling faster than the great terrestrial mass, the utmost example of heaviness. An analogy with a boat and its sand or contents is said to fail because no comparable support has been admitted. Inventing a support would lead to the demand for a further support in turn, without end. If a special supporting wind is introduced, why not accept that it prevents the earth from falling permanently?
+
+Accordingly, for those who rely only on argument, earth might be said to remain at rest by its own nature, without an external support. For those who follow scripture, it is sustained by Brahman, the support of everything, whether through instruments or without them. This also eliminates the invention of an exceedingly stable shell supporting the earth: that shell would itself require support, and the capacity to withstand the agitation of the four oceans would still have to be attributed to earth or its support.
+
+Another theory explains that an earthly body constituted of the four elements—some having downward and others upward tendencies—neither sinks nor rises because those tendencies balance. The author says this requires an earth made from exactly balanced quantities of elements with precisely appropriate dispositions and fundamentally unlike ordinary soil and rock. These assumptions are merely conjectural. Others liken the north and south poles to magnets and the earth itself to a mass of iron held by their influence. This too multiplies hypotheses: why not ascribe the needed unseen capacity directly to the earth rather than to distant poles whose own position must also be maintained?
+
+Yet another theory takes the centre of the earth-globe to be what counts as “below” for all beings. Land and water creatures would stand with their feet turned inward toward that centre, and the inhabited globe would resemble a kadamba blossom surrounded by many filaments or a ball of honey covered with bees. Gods and humans in different regions could consider others to be below themselves. Every fall would be toward the centre; earthy matter would not penetrate it because there is no room there. Therefore the earth as a whole would not fall, since no further “below” exists relative to the whole sphere. The author objects that this conflicts with his reading of scriptures that speak of worlds above and below the earth.
+
+He also mentions verses placing seven lower regions within the earth-globe and describing Mount Meru as a circular, jewel-made mountain at the centre of Nandana, surrounded by the Himalaya. Even where such assertions escape contradiction with astronomical computations, he says they should not be accepted as dependable or taught as doctrine when they disagree with other scriptural passages.
+
+Here ends the rejection of the rival accounts of earth's rotation, falling, and support. **Historical-context note:** The translation preserves Deśika's premodern cosmological arguments as the subject matter of the commentary; they are not presented as scientifically established modern astronomy.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 63 — The traditional account of the terrestrial globe and the heavenly circuit (scan 88)**
+
+The commentary next presents a traditional cosmological position concerning the earth and the apparent revolution of the celestial sphere. The statements below are translated as the **historical assertions of this text**, not endorsed as modern physical descriptions.
+
+**Translation of the Subodhinī.** In the Purāṇic account adopted here, the earth stands fixed in its position while the circuit of stars and other heavenly bodies revolves through the force or movement of wind. This is attributed to trustworthy teachers such as Vyāsa. The author then rejects rival descriptions, including the supposition that the three worlds turn as a whole, that the earth revolves, or that the earth is continually falling downward.
+
+The argument advanced against terrestrial revolution uses the travel of birds. Suppose two birds fly simultaneously toward destinations lying respectively to the east and west. If the earth turns continuously from west toward east beneath their flight, the destination on the western side, it is argued, would move toward the bird while the eastern destination would move farther ahead. The two flights would therefore display a systematic difference in their times of arrival. Because the commentator does not accept such a consequence as observed, he denies terrestrial revolution.
+
+Against the theory that the earth continually falls, he argues that a light object thrown upward ought not to catch up with a much heavier earth descending beneath it. If the ground fled downward continuously while the stone rose or returned, it would not meet the earth. Since ordinary objects do return to the ground, the proposed perpetual fall is rejected. These are the arguments offered by the author in this discussion. This concludes verse 63.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.63 — The Traditional Argument Against the Earth's Rotation or Continuous Fall**
+
+**Mūla**
+
+> तिष्ठत्युर्वी भचक्रं पवनरयवशात् भ्राम्यतीत्युक्तमाप्तैः  
+> भ्रान्तैः कॢप्तं त्रिलोकी भ्रमणमिह तथा मेदिनीभ्रान्तिपातौ ।  
+> तद्भ्रान्तौ प्राक्प्रतीचोः प्रसजति पतने पत्रिणोस्तारतम्यम्  
+> पाते गुर्व्यास्तु तस्याः प्रलघु दिवि समुत्क्षिप्तमेनां न यायात् ॥ ६३ ॥
+
+**Translation of the verse**
+
+Trustworthy authorities have said that the earth remains stationary while the circle of stars revolves through the force of the wind. Others, confused, have imagined the rotation of the three worlds, and likewise the earth's rotation and its falling. If it rotated, there would follow an inequality between birds flying east and west. If the heavy earth were falling, a much lighter object hurled into the sky would never rejoin it.
+
+**Translation of the commentary**
+
+In the previous verse Svāmi established the nature of the earthy substance called darkness. This verse rejects theories that the earth revolves or continually falls downwards.
+
+**Purport of the verse.** The earth remains in one place; the sphere of stars revolves through the velocity of the wind. The stellar sphere includes the stars and planets. Trustworthy Purāṇic authors have stated this. How do we know they are trustworthy (*āpta*), meaning that they apprehend things as they really are and speak accordingly? Because what they say agrees with the Veda. The Vedic passage says:
+
+> हिरण्मयेन सविता रथेन ।
+
+“The sun [proceeds] in a golden chariot.” The sense is that the sun comes in a chariot made of gold. This, the commentator argues, implies that the earth remains stationary while the heavenly body called the sun moves. Moreover, movement of the earth is not ordinarily perceived, while the changing positions of stars are perceived.
+
+The statement of Āryabhaṭa, an accomplished expert in astronomy, is also cited in support of stellar motion:
+
+> उदयास्तमयनिमित्तं नित्यप्रवहेण वायुना क्षिप्तः ।  
+> लङ्कासमपश्चिमगः भपञ्जरः सग्रहो भ्रमति ॥
+
+“The sphere of stars, along with the planets, impelled by the continually flowing wind, moves westward in relation to Laṅkā and occasions rising and setting.” Traditionally the movement of the starry heavens appears westward to those dwelling in Laṅkā. **भपञ्जरः**, the stellar sphere; **सग्रहः**, together with the planets; **लङ्कासमपश्चिमगः**, moving westward relative to Laṅkā; **नित्यप्रवहेण वायुना क्षिप्तः**, driven by the continually blowing wind; **भ्रमति**, revolves. In astronomical reckoning Laṅkā is employed as a reference point for calculating planetary movements, and this explains its mention here.
+
+Others recite:
+
+> नित्यं त्रिलोकी भ्रमति श्रुतिवाक्यानुसारतः ।  
+> अतो भचक्रं भ्रमति विपरितं ग्रहान्वितम् ॥
+
+“The three worlds continually rotate in accordance with a Vedic statement; accordingly the stellar sphere with its planets revolves in the opposite direction.” The sense attributed to this verse is that the earth turns eastward from the west while the stellar sphere turns westward. The cited Vedic text is:
+
+> उत्ताना ह वै देवगवा वहन्ति ।
+
+“The cattle of the gods draw [their burden] while turned upward [or inverted].” How is this to be understood? The advocates of terrestrial rotation say that, because the earth turns, the cattle appear upside down when viewed from a different orientation. They therefore propose that the earth moves.
+
+Svāmi does not accept their account. He compares it to people imagining the earth revolves when they themselves are spinning. Nor, he says, is it sound to argue that, since the stellar bodies appear stationary and yet are admitted to revolve, we should also admit rotation in the earth although it appears motionless. The quoted Vedic sentence can be interpreted without assigning rotation to the earth. Because the expression about the gods' inverted cattle is a statement of praise (*stuti*), it ought to be interpreted appropriately in another way; authorities in *Pūrva-mīmāṃsā* explain this clearly. Thus he rejects both the opinion of some astronomers that the earth rotates and the Jain opinion that it continually falls.
+
+Against the hypothesis of rotation he puts this argument. Suppose two birds begin flying through the sky at the same time, one to the east and another to the west. If the earth moves from west to east, the eastward bird, he argues, could never reach its destination because that locality on the earth would have moved away before the bird arrived. The westward bird, on the other hand, would reach its destination without flying, because the place would come towards it. Thus he regards the rotation hypothesis as unacceptable. Similarly, he argues, if rain were falling over one place, a rotating earth would cause that rain to come into contact with several places.
+
+The Jain theory that the earth falls every moment is also rejected. Neither scripture nor direct perception shows that the earth is falling. Nor does the suggested inference “the earth must fall because it has great weight (*gurutva*)” succeed: even a heavy object does not fall when a supporting or restraining factor (*pratibandhaka*) exists. A heavy stone supported by another object does not fall.
+
+**Question.** What prevents the earth from falling?
+
+**Answer.** The will (*saṃkalpa*) of Bhagavān restrains it. A Smṛti passage says:
+
+> द्यौः सचन्द्रार्कनक्षत्रं खं दिशोः भूः महोदधिः ।  
+> वासुदेवस्य वीर्येण विधृतानि ।
+
+“Heaven with moon, sun and stars, the sky, the directions, the earth and the great ocean are held up by Vāsudeva's power.” Also recall the Śruti:
+
+> एतस्य वा अक्षरस्य प्रशासने गार्गी द्यावापृथिव्यौ विधृते तिष्ठतः ।
+
+“Indeed, Gārgī, under the governance of this imperishable one, heaven and earth stand sustained.” Thus, the commentator argues, the claim that earth continually falls is opposed to scripture, and an inference in conflict with scripture is not acceptable.
+
+There is another objection to the hypothesis of perpetual descent: an object thrown upwards would never reach the earth again. As it descended the earth would itself continue descending, so that the thrown object would never come into contact with it.
+
+Still others posit a fixed receptacle supporting the earth. This too is rejected, for the receptacle (*karpara*, a bowl or shell-like support) could not exist without a further support of its own.
+
+Other theories exist, but Svāmi states as his accepted position that earth stands still and the heavenly bodies and stars revolve.
+
+**Syntactical explanation.** **उर्वी तिष्ठति**, the earth is stationary; **भचक्रं पवनरयवशात् भ्राम्यति**, the starry sphere rotates due to the speed of the wind; **आप्तैः उक्तम्**, trustworthy Purāṇic authorities say so. **भ्रान्तैः**, by those whose understanding is mistaken; **इह त्रिलोकीभ्रमणं कॢप्तम्**, a rotation of the three worlds has been imagined, and **मेदिनीभ्रान्तिपातौ**, the earth's rotation and descent, have likewise been proposed. **तद्भ्रान्तौ**, if terrestrial rotation is accepted, **पत्रिणोः प्राक्प्रतीच्योः**, two birds flying eastward and westward, **तारतम्यं प्रसजति**, would be affected unequally, one failing to reach its destination while the other arrives at once. **गुर्व्याः तस्याः पाते**, if the heavy earth were falling, **दिवि समुत्क्षिप्तं प्रलघु**, a comparatively light object thrown into the sky, **एनां न यायात्**, would never reach it. Both theories are therefore rejected.
+
+[Historical context: This section translates the cosmological arguments of the supplied traditional commentary, not a modern astronomical account. Its claims concerning the earth's immobility and the behaviour of birds under rotation are not scientifically correct.]
+</details>

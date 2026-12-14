@@ -242,3 +242,72 @@ title = "041 कैवल्यं नैकसङ्ख्यापरविर
 तत्र त्व् औपचारिकः [[(व्यवहार: 2 )|(व्यवहारः ?]]] इति ॥  
 इति एकत्व-[[सख्या|सङ्ख्या]]-स्वरूपाश्रयादि-निरूपणम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.401. Guṇa-sara, verse 41**
+
+**Mūla — Devanāgarī**
+
+> कैवल्यं नैकसंख्यापरविरहतया नापि मुख्यान्यभावौ  
+> सङ्घातैक्यं तु राशिक्रममवयवि तु प्राङ्निरस्तं ततोऽन्यत् ।  
+> तेनासङ्घातरूपे क्वचन निरुपधिः स्यादसावेकसंख्या  
+> स्वाधारैकायुरेषा परमुपचरिता सेयमद्रव्यवर्गे ॥ ४१ ॥
+
+**Translation of the verse**
+Isolation is not the quality of numerical unity, since it consists in the absence of another. Neither superiority nor otherness is unity. The supposed unity of a collection is figurative, like that of a heap; and the separate composite whole has already been rejected. Thus genuine, unqualified numerical unity belongs to something non-composite. It lasts as long as its own substrate; in the class of non-substances its application is only figurative.
+
+**Translation of Vedānta Deśika's commentary**
+Having rejected the independently existing qualities of duality and higher numbers, he now examines the nature of unity, beginning **“Isolation.”** Speakers use the word *eka* (“one”) of what is primary or chief, what is other than something else, and what is alone or without a companion. But being alone is not itself numerical unity, for solitude consists in the absence of another thing, whereas the cognition “one” presents something positively existing. Nor is being principal or chief the meaning of unity, since secondary and non-principal things are also called “one.” Nor is otherness unity, since one can speak of one thing even when referring simply to itself. Hence a property of being one must be distinguished from primacy, otherness, and isolation. Nor can it be established in a separately existing whole composed of parts, because such an additional whole has already been denied. Calling a heap or collection “one” is a figurative usage. This is the point of **“Unity of a collection.”** In the case of an atom or another non-composite entity, unity may be accepted in its own right, without a limiting adjunct. Its duration is coextensive with the continued existence of its substrate, rather than being produced afresh by an act of enumeration. What of calling a quality or other non-substance “one”? The verse says **“only figuratively.”** There are two types of usage: principal and figurative. Unity is literal in a non-composite substance; it is figurative in aggregates and in qualities or other non-substances, where treating it as another independently inhering numerical attribute would invite an infinite regress and allied difficulties. The conclusion is that no extra duality or higher number is needed because comparison explains their application; unity alone is recognized where not contradicted, and its use elsewhere is secondary. Thus the nature and substrates of unity are examined.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 41 — One-ness is not mere solitude, primacy, or a heap**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> कैवल्यं नैकसंख्यापरविरहतया नापि मुख्यान्यभावौ सङ्घातैक्यं तु राशिक्रममवयवि तु प्राङ्निरस्तं ततोऽन्यत् । तेनासङ्घातरूपे क्वचन निरुपधिः स्यादसावेकसंख्या स्वाधारैकायुरेषा परमुपचरिता सेयमद्रव्यवर्गे ॥ ४१ ॥
+
+**English translation of the root verse:** The numerical unity of a thing is not mere isolation through the absence of others, nor predominance or being other; the oneness of a collection follows the convention of a heap, and an independent whole over its parts has already been refuted. Consequently, unqualified numerical oneness applies properly to something that is not an aggregate. Its duration follows that of its locus; its application to non-substances is figurative.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+Here the author considers the meaning of the number *one*. The words 'one' and *eka* have several usages, including 'chief', 'other', and 'alone'. It does not follow from these lexical meanings that numerical oneness is simply *kaivalya*, being isolated through the absence of anything else. Absence of another thing is negative, whereas the ordinary apprehension and expression 'one' has a positive object. Thus numerical oneness is not the mere negation of others.
+
+It is not the state of being chief either, because an unimportant thing too is called 'one'. Nor can it be reduced to being 'another' or 'different': the use of numerical one is found with every sort of thing, whether or not such an oppositional comparison is being made. One might then explain unity as that of a *saṅghāta*, an aggregate. But the expression 'one heap' occurs in connection with things such as grain because their members are of the same kind or have been gathered into one place. That explains the usage concerning the heap; it does not yet identify a single, independent numerical attribute inhering in the aggregate.
+
+**Objection:** Perhaps an aggregate has one whole (*avayavin*) in addition to its parts, and this whole bears the numerical attribute. **Reply:** The supposedly additional whole has already been refuted in the earlier discussion (the commentary refers back to its printed page 25). It cannot be revived merely to supply a bearer for oneness.
+
+Consequently the author says that, in a nonaggregate, partless thing, numerical oneness can be predicated without such an adjunct. The commentary gives individual atoms as examples. The duration of this oneness follows the duration of the substance on which it rests: that of the eternal Supreme Self is eternal; the numerical oneness of an atom is not eternal in the accepted account insofar as that material atom is not eternal. When number is spoken of with regard to non-substances, the usage is secondary or figurative. The distinction being made is between an unqualified numerical attribution and a mode of speech dependent on aggregation or other conditions.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.41 — Unity as number**
+
+**Sanskrit mūla**
+
+> कैवल्यं नैकसंख्या परविरहनया नापि मुख्यान्यभावौ  
+> संघातैक्यं तु राशौ मतमवयवि तु प्राङ्निरस्तं ततोऽन्यत् ।  
+> तेनासंघातरूपे क्वचन निरुपधिः स्यादसावेकसंख्या  
+> स्वाधारैकायुरेषा परमुपचरिता सेयमद्रव्यवर्गे ॥ ४१ ॥
+
+**English translation of the verse**
+
+Unity is not mere isolation understood as the absence of another, nor is it simply primacy or otherness. The “unity” of a collection, as in a heap, is secondary; and a whole distinct from the collection has already been rejected. Therefore genuine numerical unity belongs without qualification to something that is not merely a collection. It lasts as long as its own bearer. In the class of non-substances, however, talk of “one” is only figurative or derivative.
+
+**English translation of the commentary**
+
+After rejecting separately produced duality and higher numbers, Svāmi now examines unity (*ekatva*).
+
+Unity cannot be defined as *kaivalya*, mere isolation or absence of another thing, because such absence is not a positive number. Nor can “one” simply mean “principal,” since even non-principal things are counted as one. Nor can it mean mere otherness or difference, which again is not the positive entity that numerical unity is supposed to be. Thus dictionary-style equivalences such as **एके मुख्यान्यकेवलाः** do not supply the philosophical definition sought here.
+
+One might point to expressions such as “one army” or “one heap of grain” and say unity belongs to a collection. But the “one” in such cases is secondary. The system does not admit a separately existing whole (*avayavin*) over and above its parts; that doctrine was rejected in the first sāra. Hence the unity of a collection is not the primary instance of numerical unity.
+
+Primary unity may be admitted in an individual entity that is not merely a collection, such as an individual self or, within rival atomic theories, a single atom. Such unity lasts for as long as its bearer exists.
+
+In non-substances such as sattva and other qualities, however, “one quality,” “two qualities,” and similar usage is not explained by a further unity-quality inhering in the quality. It is derivative, based on the organization of cognition and usage. This point prepares the later discussion of counting non-substances.
+</details>

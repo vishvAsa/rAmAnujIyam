@@ -847,3 +847,127 @@ title = "045 दृश्यत्वाद्विश्वमिथ्या�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.190. Nāyaka-sara, verse 45**
+
+**Mūla — Devanāgarī**
+
+> दृश्यत्वाद्विश्वमिथ्यावचसि विहतयोऽसिद्धयश्चात्र बह्वयः  
+> पक्षादेस्मिद्ध्यसिद्ध्योर्न हि गतिरितरां नापि वादाङ्गमीदृक् ।  
+> मर्यादां लोकसिद्धां विजहत इह ते नापरा सा प्रसिध्येन्निर्मर्यादोक्तिमात्राञ्जगदपलपतः किं न सत्यं ततस्तत् ॥ ४५ ॥
+
+**Translation of the verse**
+
+The declaration that the universe is unreal because it is perceptible contains numerous contradictions and failures to establish its terms. Whether the subject and other elements of the inference are established or unestablished, there is no escape, and such reasoning is not even a legitimate part of debate. If you reject the rules recognized throughout ordinary experience, you cannot establish another set of rules. If bare unregulated assertion is sufficient to deny the world, why should that same world not be real through an equivalent assertion?
+
+**Translation of Vedānta Deśika's commentary**
+
+The opponent proposes that the claim “the effects' unreality is not established” is itself false, since an inference establishes that unreality. The reply begins “because it is perceived.” Here the word “unreal” (*mithyā*) principally designates the **property** of unreality, as occurs with nominal expressions in grammatical examples such as “for two and one.” The proposed inference is:
+
+> विगीतं मिथ्या दृश्यत्वात् । यद् दृश्यं तन्मिथ्या यथा शुक्तिरूप्यम् ।
+>
+> “What is disputed is unreal because it is perceived; whatever is perceived is unreal, like silver appearing in a shell.”
+
+The author collects its defects. First are contradictions. The word “disputed” designates disputability located in some actual subject. Since disputability itself must be included in what is made the subject, while “unreal” asserts its absolute nonexistence there, the two terms of the thesis conflict. The opponent might say the terms do not convey their real meanings in the ultimate sense, so they do not truly contradict. But then there could be no contradictory thesis whatsoever on his theory. The person who knows reality in that manner would have licensed unrestricted mutually opposed assertions. Such an opponent could never justifiably defeat another disputant for making contradictory statements.
+
+It will not do to say that the opponent can be defeated on the strength of a contradiction accepted by **his** understanding: the Advaitin still holds what is established by the opponent's cognition to lack ultimate reality. Furthermore, if the disputability used in the thesis is itself unreal, is that status acknowledged as real or unreal? If real, the attempted conclusion that disputability is unreal is contradicted. If unreal, the very fact that the claim is a proposition offered for proof is contradicted.
+
+What does the term *mithyā* designate: a **real** property of unreality, an **unreal** property, or one of the two whose status has not been fixed? If a real property is meant, the predication of it to an unreal object is contradictory: a real property of being silver cannot reside in merely apparent shell-silver. The Advaitin's doctrine also contradicts the proposal, since he holds Brahman's real, self-standing nature to have no substrate, whereas a real property inhering in the unreal would require a substrate and difference from Brahman. If he admits a real property other than Brahman, the nonduality of reality has been abandoned.
+
+There is a contradiction between thesis and reason too. The reason-term “because perceived” presents its own property as established in the disputed subject, while the predication of unreality in the thesis repudiates the reality of that very ground. If the reason and conclusion are held to be **real** in the example of shell-silver, the original conflict recurs. If they are unreal there, the illustrative statement cannot establish a reliable universal concomitance. If the unreality in the example is real but is applied to the subject as unreal, the thesis and example conflict. If what is illustrated is also taken as unreal, the very expression which should affirm the proposed conclusion becomes an instrument of its denial.
+
+There are also many failures of establishment (*asiddhi*). A cognition of a merely **superimposed** reason can sometimes serve as an auxiliary to hypothetical reasoning; it cannot constitute a genuine proof. This distinction is established in all rational inquiry. Otherwise anyone could imagine a cow or a mountain, imagine marks upon them, infer milk or fire from those imagined marks, and set off to obtain those desired objects. The opponent replies that what is empirically established, rather than merely apparent, can enter into inference. But he himself selects illusory shell-silver as the example. For the same reason it will not help to invoke a substrate recognized by ordinary cognition as established: the very truth of that substrate is denied by his conclusion.
+
+Perhaps it is enough that an adversary merely **concedes** the subject and associated terms. This is impossible in inference undertaken for oneself; an inference expressed for another must rest on a valid inference for oneself. Such a move would also eliminate the recognized defect of a reason that is unestablished for one of the disputants. Consequently there is a dilemma. If subject, reason, and other terms are established through valid knowledge, their alleged unreality contradicts that very establishment. If they are not established, the thesis is afflicted by multiple defects, including lack of an established substrate. The verse's words “whether established or not” also point out how difficult it becomes to maintain both the combined affirmation and the combined negation of two contraries.
+
+If a defective inference were admitted as a valid instrument of proof, what would become of rational controversy and of the rules governing its component procedures? The opponent says that defective arguments may at least be instruments of *jalpa* (contentious discussion) or *vitaṇḍā* (mere destructive disputation). That too is unacceptable. If such moves were legitimate parts of debate, no speaker employing them could be faulted, and the standard recognized grounds of defeat would disappear. Such arguments may be **tolerated**, when a disputant lacks an adequate response, as tactics for temporarily bewildering the adversary and securing an uncertain victory; they are not thereby made essential or proper elements of argument, which would make their use compulsory. No authorities have prescribed defective inferences as correct components of controversy. The opinions of persons who abandon the established rules should be disregarded, like the declarations of persons beside themselves.
+
+If these reasons were legitimate, Mādhyamikas and similar opponents could equally use them to prove any conclusion unwelcome to the Advaitin without fear of refutation. How would he respond if confronted with a parallel assertion that the contested thing is **real** merely because it is perceived, like an agreed real instance? And on what ground would he establish that something is self-luminous, or establish any other favorite doctrine? If he dismisses the Madhyamika argument for its self-contradiction, he should recognize precisely the same defect in his own. If he allows his own claims an exemption on the ground that each concept supports and determines itself and others, there is no reason the same exemption should not be extended to other schools, since the cases do not differ.
+
+Finally the opponent suggests that different doctrines are proved through means of knowledge valid **only according to convention**, and that he may devise an alternative set of debating rules under which even this sort of argument is admissible. Is that new convention itself established by evidence and reason or only by the opponent's declaration? On the first alternative, it cannot get started without depending on the ordinary rules whose authority it disputes; the desire to prove one's rules therefore requires retaining the standards acknowledged by the world. This is what the verse means by “abandoning the established rules.” On the second alternative, the consequence is opposite to the opponent's desire. If an assertion founded merely on personally stipulated rules makes the universe unreal, another speaker may stipulate by a precisely equivalent declaration that the universe is real, even without the previously demanded proof. The Advaitin's inference would then have a subject whose contrary is established and would be invalidated. Thus ends the examination of the inference for the world's alleged unreality (verse 45).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 45 — The inference 'the visible world is false' (scan 232; continues)**
+
+The commentator begins examining an influential nondualist inference:
+
+> **विमतं मिथ्या दृश्यत्वात् शुक्तिरजतवत्।**
+>
+> “What is disputed is unreal, because it is an object of cognition, like the silver mistakenly perceived in a shell.” [Standardized inferential wording corresponding to the quotation.]
+
+The argument seeks to establish the falsehood of the entire experienced world from the very fact of its being **perceived or presented in cognition** (*dṛśyatva*). The commentator objects that the status of the **subject (*pakṣa*)**, the desired conclusion (*sādhya*), and the accompanying inferential reason are all beset by difficulties concerning their establishment or nonestablishment.
+
+Consider first the disputed subject, the world. Is it **established through valid means of knowledge**, or is it not? If it is established, it already possesses a validly affirmed reality, and the proposed universal inference of its unreality runs into contradiction with the basis on which it is identified as the subject. If it is not established, the inference lacks a duly established locus: its **subject is unproved (*āśraya-asiddhi*)**. The two alternatives cannot simply be bypassed by calling the world a provisional subject. Corresponding defects arise in specifying a falsehood that the opponent seeks to establish and in deriving the relation between the reason and that falsehood from an example of local error.
+
+A nondualist may reply that, in ordinary practical life, people utter sentences and conduct transactions based on **mistaken identification**. Thus someone whose conscious nature is actually motionless may say “I go,” “I return,” or “I eat” because bodily actions are wrongly attributed to the self. Similarly, one may employ the terms of subject, reason, and conclusion within an allegedly illusory debate, even if the entire domain of speech and proof lacks absolute reality. The commentator objects that such a move abandons **the publicly accepted standards of valid argument**. If the norms of proof are denied whenever they inconvenience the inference, the proponent cannot simply stipulate a new set of norms that uniquely certify his own desired conclusion. An error-based use of words in one context does not license a purported demonstration in which the status of **every term of the proof** is exempted from examination.
+
+
+---
+
+**Editorial status of this installment**
+
+This installment continues the philosophical discussion from the end of the previous file and ends **within** the treatment of the inference from *dṛśyatva* in Nāyaka-sara. The Kannada prose has been rendered in English in the source's progression, but the reconstruction of indistinct Sanskrit words remains **provisional** wherever explicitly marked, and the work requires final source-by-source collation. Some Sanskrit source verses cannot yet be safely transcribed in full and have therefore **not** been silently invented. Source defects around printed pages 54 and 170, along with out-of-order duplicates, must be supplied from another copy before any translation of the full printed work can be called complete. Printed pagination and repeated running headers have been omitted from the translation text.
+
+**Verse 45 — Conclusion: arbitrary speech cannot establish universal unreality (scan 233)**
+
+The remaining answer to the preceding objection points out that a person's erroneous attribution of bodily agency to the self does not warrant making **every** recognized distinction an illusion. Although a person may mistakenly identify the self with the moving body, the speaker still operates within ordinary conventions that distinguish subject, bodily action, knowledge, and error. Those conventions are not erased by showing that a particular attribution is mistaken. Nor does the observation that a body can be mistaken for the self imply that a **pot must similarly be treated as a self** merely because both the body and the pot differ from the conscious person. The categories and specific conditions of the mistake still matter.
+
+Therefore the advocate of universal world-illusion cannot preserve just those rules of inferential discourse useful to his argument while discarding the ordinary foundations that would test his conclusion. If a sheer assertion has the authority to **dismiss the world as unreal**, why should a contrary assertion not be equally capable of pronouncing it real? Neither kind of unsupported declaration has evidential priority. One must return to the available means of knowledge and the order of shared experience. The commentator states that ordinary knowledge consistently presents the world as real in the relevant transactional and epistemic sense; it does not present the entire world as though it were a known local illusion of the rope–snake type. The bare inference from visibility therefore fails to overturn that experience. This completes verse 45.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.45 — The inference “the world is false because it is cognized” cannot even be coherently framed**
+
+**Sanskrit mūla**
+
+> दृश्यत्वाद् विश्वमिथ्यावचसि विहतयोऽसिद्धयश्चात्र बह्व्यः  
+> पक्षादेः सिद्ध्यसिद्ध्योर्न हि गतिरितरा नापि वादाङ्गमीदृक् ।  
+> मर्यादां लोकसिद्धां विजहत इह ते नापरा सा प्रसिद्ध्येत्  
+> निर्मर्यादोक्तिमात्राज्जगदपलपतः किं न सत्यं ततस्तत् ॥ ४५ ॥
+
+**English translation of the verse**
+
+In the assertion “the world is false because it is an object of cognition,” numerous contradictions and failures of establishment arise, whether the inferential subject, probandum, reason, and the rest are admitted as established or not established; there is no third alternative. A reason afflicted in this manner cannot be a proper component of debate. If you abandon the ordinary conventions established in the world, no alternative convention of your own can thereby become established. If mere unrestricted assertion is enough to deny the world, why should the contrary mere assertion not make that very world real?
+
+**English translation of the commentary**
+
+The preceding verse showed that there is no universal rule requiring similarity between material cause and effect. This verse explains that the unreality of the world cannot be established by inference.
+
+Advaitins attempt to infer the world's falsity through reasons such as *dṛśyatva* (being an object of cognition), *vyāvartyamānatva* (being subject to exclusion or differentiation), *jaḍatva* (insentience), and *paricchinnatva* (limitation). A standard form is:
+
+> विश्वं मिथ्या दृश्यत्वात् ।
+
+“The world is false because it is cognized.”
+
+Here the world is the inferential subject (*pakṣa*), falsity (*mithyātva*) is the property to be established (*sādhya*), cognition or visibility (*dṛśyatva*) is the reason (*hetu*), and illusory silver seen in a shell (*śuktirūpya*) serves as the example. The subject is also described as *vigīta* or *vipratipanna*, meaning something concerning which disagreement or doubt exists.
+
+Svāmi points out that the inference collapses whichever way its own components are treated.
+
+The world's status as a disputed subject is itself, on the Advaitin's theory, part of the world and therefore false. If even the fact that the world is disputed is false, then there is no real dispute at all about whether the world is real or unreal. If the world has already been determined to be real, falsity cannot be proved of it; and if one merely proves what is already settled, the inference incurs *siddhasādhana*, proving what is already established. If the world has already been determined to be false, there is again nothing left for the inference to establish. If the world is not genuinely a subject of doubt, it lacks the very status required to function as a *pakṣa*.
+
+The same problem applies to the *sādhya*, the *hetu*, and the example. Are falsity, cognizability, and the illusory silver themselves established realities or not? If they are unreal, they cannot properly function as the real constituents of an inference. If they are admitted as real, then the Advaitin has already accepted realities distinct from Brahman, contrary to the thesis that Brahman alone is ultimately real.
+
+An inference must proceed by taking the entities involved in ordinary inferential practice as genuinely available for the debate. Otherwise there is no route by which inference can prove that the world is false. If the world as subject is accepted as real for the sake of the inference, while the proposed probandum is its falsity, the inference also faces the defect of *bādha*: the probandum is contradicted in the very subject that is already admitted as real.
+
+A defective or unestablished reason cannot serve as a proper member of a philosophical debate (*vāda* or *kathā*). In contentious discussion a person may sometimes utter an apparently inferential statement merely to confuse an opponent when a proper answer is unavailable, but such a pseudo-reason is not thereby a legitimate inferential reason. In a genuine inference the reason must actually be present in the subject.
+
+The commentary distinguishes this from a hypothetical *tarka*, where a condition may be provisionally assumed for reductio. In a real inferential proof, however, the *hetu* must be established. If *dṛśyatva* itself is ultimately unreal, the Advaitin's reason is afflicted by *asiddhi*.
+
+One must therefore conduct inference according to the conventions and epistemic distinctions already recognized in ordinary experience. If the Advaitin abandons those shared conventions and permits himself to use unreal subjects, unreal properties, and unreal reasons, then an opponent could equally construct an inference such as:
+
+> विगीतम् असाधकं दृश्यत्वात् संमतवत् ।
+
+“The disputed reason is non-probative because it is cognized, like what is mutually admitted.”
+
+If such an argument is rejected merely because it does not conform to accepted inferential practice, then the Advaitin's own inference must be rejected for the same reason.
+
+Indeed, once ordinary epistemic boundaries (*maryādā*) are abandoned, mere verbal assertion becomes sufficient for anything. If the Advaitin can deny the world's reality simply by declaring it false within a self-created framework, the opponent can equally declare “the world is real” and claim that this bare statement establishes reality. Thus inference can function only by retaining shared, ordinarily established standards; the Advaitin's inference does not do so.
+</details>

@@ -238,3 +238,68 @@ title = "112 जातिः प्राणप्रदात्री"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.472. Guṇa-sara, verse 112**
+
+**Mūla — Devanāgarī**
+
+> जातिः प्राणप्रदात्री गुण इह तदनुप्राणिते भेद[कः]कं स्यादित्याहुः केऽपि नेत्थं नियतिरुभयथाऽप्यर्थदृष्टेर्निशादौ ।  
+> तेनान्वेष्टव्यभेदप्रतिनियतिमता केनचिन्नित्यरूप्यं  
+> प्राप्ता यादृच्छिकीषु प्रमितिषु [तु] च यथादर्शनं तद्व्यवस्था ॥ ११२ ॥
+
+**Translation of the verse**
+Some say that a universal is what first establishes an object's identity, while a quality subsequently differentiates the object so established. There is no invariable order of this kind: especially in darkness, objects may be noticed first through a quality and subsequently through their kind. Therefore a universal should be determined through the distinctive criterion used to identify the nature of a thing; the order of particular acts of recognition follows the circumstances.
+
+**Translation of Vedānta Deśika's commentary**
+Some distinguish *jāti* from *guṇa* by the order of cognition. A universal allegedly gives the thing its initial intelligible identity; only afterwards is a quality noticed as distinguishing the already recognized bearer. This fails as a necessary rule. Sometimes we first apprehend that a thing is a cow and only afterwards notice its whiteness or other features. At other times, especially under obscured conditions, one first apprehends something qualified by a sensible feature—something white, for example—and only later discovers its particular class. The sequence therefore depends on the circumstances of knowing and cannot define a universal. Rather, for determining a category of things such as earth, one must consider the appropriate essential or discriminating characteristic—for example, the quality of having smell in the traditional classification. Earthness and comparable universals are tied to the identity of their respective sorts, whereas accidental colors and other qualities provide further discrimination. In ordinary cognitions of different kinds, what appears earlier or later varies as it is actually experienced. Cowhood and other universals are accordingly understood as the established grounds for applying generic terms, not as entities distinguished solely by the temporal order in which qualities and kinds are apprehended.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 112 — Is a universal known first and a quality afterwards?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> जातिः प्राणप्रदात्री गुण इह तदनुप्राणिते भेद(कः)कं स्यादित्याहुः केऽपि नेत्थं नियतिरुभयथाऽप्यर्थदृष्टेर्निशादौ । तेनान्वेष्टव्यभेदप्रतिनियतिमता केनचिन्नित्यरूप्यं प्राप्ता यादृच्छिकीषु प्रमितिषु (तु) च यथादर्शनं तद्व्यवस्था ॥ ११२ ॥
+
+**English translation of the root verse:** Some describe a universal as what animates or establishes the identity of its instances and a quality as what distinguishes those instances. But this allocation fails, since determination and differentiation are both observed in other ways as well. The appropriate distinctions must follow the particular grounds disclosed by experience, rather than be imposed mechanically upon every cognition.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+It is said that a universal makes a thing known as belonging to its kind, and only afterwards do the qualities distinguish that thing from other members. The commentator refuses to make this an invariable epistemic rule. Depending on illumination, attention, and the conditions of perception, someone may first recognize the kind and then notice a particular property, or may first apprehend a characteristic and then infer or recognize the kind.
+
+For example, a distinctive smell can disclose that something belongs to the class of earth-derived things; in that sequence the quality is instrumental in the recognition of the type. Elsewhere an immediately familiar shape may produce a first general classification. The order of these cognitions is governed by their conditions, not by a fixed universal priority of kind before quality. One must determine the cases from experience.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.112 — A property's role is not fixed merely by being a universal or a quality**
+
+**Sanskrit mūla**
+
+> जातिः प्राणप्रदात्री गुण इह तदनुप्राणिते भेदकः स्या-  
+> दित्याहुः केऽपि नेत्थं नियतिरुभयथाऽप्यर्थदृष्टेर्निशादौ ।  
+> तेनाऽन्वेष्टव्यभेदप्रतिनियतिमता केनचिन्नित्यरूप्यं  
+> प्राप्ता यादृच्छिकीषु प्रमितिषु तु यथादर्शनं तद्व्यवस्था ॥ ११२ ॥
+
+**English translation of the verse**
+
+Some say that a universal first gives life, as it were, to the cognition of an individual, while a quality subsequently differentiates the already apprehended individual. There is no such fixed order, for in conditions such as night an object may be apprehended in either way. What invariably presents a thing in the cognition by which its distinctive nature is sought is some determinate characteristic; but in spontaneous cognitions not dependent on a previous cognition, the order is simply as experience shows it.
+
+**English translation of the commentary**
+
+Some philosophers maintain the following fixed distinction. The property together with which an individual is first apprehended is a *jāti* or universal. Thus a cow-individual is initially known together with cowhood. Subsequently its special features—such as dewlap and the like—are apprehended and differentiate it from other things; these later differentiating features are qualities.
+
+Svāmi denies that there is such an invariant epistemic order. At night, for example, there are occasions on which one first apprehends an object together with its class-character and only afterward notices its color or other qualities. On other occasions one first notices whiteness or some other quality and only later recognizes the class. Experience therefore does not support the rule that universal-cognition must always precede cognition of qualities.
+
+What is required is only that a thing possess some distinctive characteristic by which it is determinately presented. This is why the logicians themselves speak of a class as being manifested through a characteristic configuration: *jātiḥ ākṛti-vyaṅgyā*—“the universal is manifested by the form.”
+
+Accordingly, in cognitions that arise without dependence on a previous cognition, the order in which class-character and other attributes are apprehended is to be accepted exactly as experience presents it. Sometimes the class-character is noticed first, sometimes the configuration or another quality is.
+
+The commentator then connects this with the distinction between a *svarūpa-nirūpaka-dharma* and a *nirūpita-svarūpa-viśeṣaṇa*. A *svarūpa-nirūpaka-dharma* is a characteristic without which the very nature of the thing cannot be determinately apprehended, or a characteristic that is invariably apprehended whenever that nature is apprehended. There is no rule that such a characteristic must always be a separately postulated universal.
+</details>

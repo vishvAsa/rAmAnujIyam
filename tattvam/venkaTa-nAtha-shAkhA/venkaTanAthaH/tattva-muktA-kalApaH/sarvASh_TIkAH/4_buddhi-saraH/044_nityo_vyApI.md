@@ -351,3 +351,99 @@ title = "044 नित्यो व्यापी"
 
 इत्य् उपाधि-विवेचनम् ॥ ४४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.269. Buddhi-sara, verse 44**
+
+**Mūla — Devanāgarī**
+
+> नित्यो व्यापी च न स्यादुपधिरिह सदा सर्वतस्तत्प्रसङ्गा-  
+> न्नाप्येष व्याप्यमात्राकृतिरवियुतितो नैकलिङ्गोपपत्तेः ।  
+> नासौ पक्षेतरत्वप्रभृतिरपि भवेद्व्यापकोऽतिप्रसङ्गा-  
+> त्तुल्यस्साध्येन पक्षे सह यदि घटते साधनं व्याप्नुयात् सः ॥ ४४ ॥
+
+**Translation of the verse**
+
+An upādhi cannot be eternal or all-pervading, for its character would then entail occurrence at all times and places. Nor can it simply have the nature of what is itself pervaded, since valid inferential reasons would then be undermined by conditions invariably accompanying them. Nor can it be being other than the subject or similar properties treated as pervaders, for that would lead to overextension. If a condition is coextensive with the probandum and occurs in the subject, it also pervades the reason and so is not an upādhi.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author explains more particularly the method of removing limiting conditions, beginning with “Eternal.” No one can reasonably suspect an eternal or all-pervading condition as an upādhi in an inference of fire from smoke. Why? “At all times”: if the limiting condition were eternal and universal, and the probandum were coextensive with it, then fire too would necessarily exist everywhere and always. That does not agree with observation.
+
+Perhaps one suggests instead a limiting condition that is neither eternal nor all-pervading and that simply has the character of something pervaded by the probandum. Against that he says “Nor.” His reason is “Because they never separate.” If anything merely pervaded by the probandum were accepted as an upādhi, then having parts would become an upādhi in an inference of perishability from being produced. In the view of the logicians, possessing parts accompanies both being produced and being non-eternal, and the familiar inferences using those properties to prove impermanence are correct. As they say, “Destructibility is due to being produced, to being possessed of parts, and similar conditions.” The verse's “inseparable” refers to their invariable connection.
+
+Against thinkers who omit the requirement of equality and demand only that the upādhi should pervade the probandum, the author next rejects such proposed conditions as “being other than the subject,” “possessing the mutual absence whose counterpositive is the subject,” “possessing the absolute absence of being the subject,” “possessing a property incompatible with being the subject,” and “possessing a property invariably accompanying the absolute absence of being the subject.” None of these can simply be treated as an upādhi. The reason is “Overextension.” The author had elsewhere expressed this:
+
+> नोपाधिः पक्षतोऽन्यत्वं साधनं न विपक्षतः ।  
+> बाधनं न सपक्षेभ्यः सर्वानुमितिबाधनात् ॥
+
+“Being other than the subject is not an upādhi; being other than the negative instances is not a reason for proof, and being other than positive instances is not a defeater, for otherwise all inference would be defeated.”
+
+The point is that “being other than the subject” cannot defeat the inference “The hill has fire.” One cannot legitimately argue “The hill is without fire because it differs from the positive instances, like the negative instances.” Nor can one prove “The hill has fire because it differs from the negative instances, like the positive instances,” using the same bare pattern. Both manoeuvres would defeat every inference. What one debater treats as the subject, the other could classify under the negative class; the conflicting uses would make inference altogether invalid.
+
+Once conditions that are of insufficient or excessive extent are ruled out as inappropriate in the relevant sense, the coextensive condition remains. If that condition exists in the subject, then because it pervades the reason it is not an upādhi; if it does not occur there, it can be an upādhi. This is why some argue that the causal complex required for fire, if shown to be present in the subject, pervades the reason and is not a limiting condition.
+
+The result is that conditions which fail to pervade the probandum, which fail to pervade the proposed reason, or which have unsuitable excessive or deficient extensions are not automatically upādhis merely by being associated with the disputed inference. But a condition with the required relation to the probandum and an absence from the reason can be one. It is a property present throughout what possesses the probandum but not present throughout what possesses the proposed reason. This is also compatible with the alternative logical formulation: it is something whose absence may occur where the reason occurs, but whose absence does not occur where the probandum occurs. Such equivalent accounts of the upādhi definition are therefore intelligible. Thus concludes verse 44.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 44 — Testing and eliminating the alleged limiting condition**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> नित्यो व्यापी च न स्यादुपधिरिह सदा सर्वतस्तत्प्रसङ्गान्नाप्येष व्याप्यमात्राकृतिरवियुतितो नैकलिङ्गोपपत्तेः । नासौ पक्षेतरत्वप्रभृतिरपि भवेद्व्यापकोऽतिप्रसङ्गात्तुल्यस्साध्येन पक्षे सह यदि घटते साधनं व्याप्नुयात् सः ॥ ४४ ॥
+
+**English translation of the root verse:** An eternal, all-pervasive feature cannot serve indiscriminately as a limiting condition, since it would accompany every case. Nor may an *upādhi* be taken as merely whatever is pervaded, without regard to the relevant connection, or identified with such arbitrary notions as exclusion of the subject; these definitions produce excessive consequences. A purported condition genuinely coextensive with what is to be proved must be properly related to the reason under examination.
+
+
+
+If a person suspects that the good inference “There is fire because there is smoke” contains an unrecognized condition, the proposed condition must be examined carefully. Were it a pervasive, lasting, universally accompanying factor present with the smoke at every time and place, it would itself function as a reliable reason for the fire, rather than being an objection to the smoke already established as an inferential sign. If it is occasional, one must show how it is actually connected to the target property and why its absence would make the inference fail.
+
+The existence of many distinct possible reasons for one conclusion is not itself a defect. Smoke and light can each provide relevant evidence for fire under appropriate conditions. To invent a further characteristic and call it a limiting condition without demonstrating the requisite relation is not sufficient to defeat the established inference.
+
+The commentator examines especially the imagined condition “being other than this subject.” In an inference about fire upon the mountain, one might insist that all the previously observed kitchens differ from the mountain, and call that difference the hidden condition linking smoke and fire. But the mere property of not being this mountain cannot show the smoke to deviate from fire; its use would destroy the possibility of sound inference merely through verbal manipulation. Unless the alleged condition can produce a real logical counterexample or expose a missing causal restriction, it has not functioned as an *upādhi*.
+
+If a proposed condition were genuinely equal in range to what is to be proved and occurred in the inferential subject, it would no longer act as an independently missing requirement undermining the proposed reason in the required way. Thus the logical relations must be established rather than imagined. This is how the absence of an actual *upādhi* can be known and sound pervasion defended.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.44 — What cannot count as an *upādhi***
+
+**Sanskrit mūla**
+
+> नित्यो व्यापी च न स्यादुपाधिरिह, सदा सर्वतस्तत्प्रसङ्गात्  
+> नाप्येष व्याप्यमात्राकृतिरवियुतितो नैकलिङ्गोपपत्तेः ।  
+> नासौ पक्षेतरत्वप्रभृतिरपि भवेत् व्यापकोऽतिप्रसङ्गात्  
+> तुल्यः साध्येन पक्षे सह यदि घटते, साधनं व्याप्नुयात् सः ॥ ४४ ॥
+
+**English translation of the verse**
+
+An eternal or all-pervasive entity cannot serve here as an *upādhi*, since it would always and everywhere accompany the reason as well. Nor can an *upādhi* be merely something pervaded by the probandum, for that would make countless irrelevant properties qualify. Nor may anything merely pervasive of the probandum, such as “being other than the subject,” automatically be an *upādhi*, for excessive extension would result. And if something coextensive with the probandum also occurs in the subject, it will thereby pervade the reason present there and fail the required condition.
+
+**English translation of the commentary**
+
+Svāmi continues explaining how a proposed *upādhi* is to be tested and excluded.
+
+If the alleged condition is eternal or spatially all-pervasive, it cannot satisfy the requirement of failing to pervade the inferential reason. Being present at all times and in all places, it will necessarily be present wherever the reason is found, including in the subject. Thus an eternal or all-pervading entity cannot ordinarily function as the required restricting condition.
+
+Suppose one weakens the definition and says that an *upādhi* need only be something *pervaded by* the probandum. Then too many irrelevant properties become *upādhis*. Consider:
+
+> घटः अनित्यः कृतकत्वात्
+
+“The pot is non-eternal because it is produced.”
+
+If mere being pervaded by non-eternality were enough, *sāvayavatva*, possession of parts, might be called an *upādhi*, since whatever has parts is non-eternal. That would wrongly infect the perfectly sound inference from being produced to non-eternality.
+
+If one instead defines the *upādhi* only as something that pervades the probandum, another over-extension threatens. In every inference, **पक्षेतरत्वम्**, being other than the subject, or **पक्षत्वाभावः**, absence of subjecthood, might qualify. In **पर्वतो वह्निमान् धूमात्**, “the mountain has fire because it has smoke,” “being other than the mountain” may occur in many places where fire occurs while being absent from the mountain that is the locus of the reason. If that alone sufficed, nearly every inference would become defective.
+
+This is one reason some logicians insist on coextension with the probandum rather than mere pervasion. “Being other than the mountain” may pervade many instances of fire, but fire does not pervade it; many things other than the mountain lack fire. Thus the condition fails coextension and is excluded.
+
+Yet even everything exactly coextensive with the probandum is not automatically an *upādhi*. If such a property is present in the inferential subject together with the probandum, then, because the stated reason is also present in that subject, the alleged *upādhi* will not exhibit the required failure to pervade the reason in the relevant way. The point of the *upādhi* is precisely that the relation mistakenly attributed to the reason can be isolated in a condition absent from some instance of the reason.
+
+These considerations provide methods for rejecting spurious proposed *upādhis*. Where they do not apply and the defining features of an *upādhi* genuinely obtain, the condition functions as a defeater. The commentator notes that a *dūṣaka* is something that reveals a defect rather than necessarily being the defect itself.
+</details>

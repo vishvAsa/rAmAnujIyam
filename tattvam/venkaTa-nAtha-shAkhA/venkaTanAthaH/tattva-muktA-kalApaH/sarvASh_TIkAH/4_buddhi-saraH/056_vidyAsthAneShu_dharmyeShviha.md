@@ -280,3 +280,77 @@ title = "056 विद्यास्थानेषु धर्म्येष
 सर्वे ऽपि हि व्याख्यातारः सूत्र-भाष्य-वार्तिकादिषु विरुद्धवद् [[अवमासमानम्|अवभासमानम्]] इत्थम् एव समादधते इत्य् [[अर्थ|अर्थः]] ॥  
 इति न्याय-विस्तर-विरोध-[[निस्तारा|निस्तारः]] ॥ ५६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.281. Buddhi-sara, verse 56**
+
+**Mūla — Devanāgarī**
+
+> विद्यास्थानेषु धर्म्येष्विह यदगणयन् विस्तरं न्यायपूर्वं  
+> तत्रापि ह्यक्षपादस्स इति न नियतिर्न्यायतत्त्वेऽनुगम्ये ।  
+> नार्षत्वादिप्रधानं क्वचिदपि यदि वा वार्तिकं क्वापि युक्तं  
+> यद्वा नेयं कथंचिन्निखिलमपि न किं निर्वहन्त्येवमन्ये ॥ ५६ ॥
+
+**Translation of the verse**
+The elaborate enumeration of Nyāya among the authoritative branches of learning does not establish that Akṣapāda's particular system alone is the logic to be followed. What matters is *Nyāya-tattva*. Nowhere is the mere authorship of a seer decisive. A reasoned *vārttika* may be composed even upon a revered work; or the alleged contradiction may be absent altogether. Do not other interpreters resolve such matters in precisely this way?
+
+**Translation of Vedānta Deśika's commentary**
+An opponent protests: “If you utter things opposed to the Nyāya teaching, why is Nyāya prominently enumerated among the authoritative branches of learning, as in the expression ‘Purāṇa and Nyāya’?” The verse restates this objection with “Among the branches of knowledge.”
+
+Nyāya may certainly be an auxiliary discipline of the Veda; there is no rule, however, that the required reasoning must be the very system taught by Akṣapāda. This is “Even there.” Which Nyāya should be followed? He answers, “In *Nyāya-tattva*.” When a work composed by an eminent scholar and consonant with Vedānta is available, why adopt an interpretation of Akṣapāda opposed to the Veda? Nāthamuni composed a work called *Nyāya-tattva*, a treatise on logic harmonious with Vedānta, and Yāmunācārya and others accepted it.
+
+One may object that it is improper to abandon the work of an inspired sage in favor of a human composition. The appropriate response is to accept even a human work when supported by reasoning, and to reject even a work attributed to a seer when its claims cannot be sustained. Otherwise one would also have to accept the materialist *Lokāyata*. This is “Not chiefly because it is the work of a seer.” If authorship by a seer were by itself sufficient grounds for unquestioned acceptance, one could not compose *vārttikas* on works attributed to seers: a *vārttika* investigates what was said, not said, and badly said. “If indeed” points to this difficulty.
+
+So far, by way of a provisional admission of the objection, it has been argued that Akṣapāda's teaching should be abandoned insofar as it contradicts Vedānta. The author now proposes an alternative: perhaps there is no contradiction at all. “Or perhaps not in this way.” No sūtra actually composed by Akṣapāda need contradict Vedānta. Later commentators may have misinterpreted the sūtras through lack of understanding or disagreement; those competent in correct reasoning should rectify their interpretations. He supports this by “Do not others?” Commentators of every school reconcile, in this manner, apparently contradictory places in sūtras, commentaries, *vārttikas*, and related texts. Thus concludes the reconciliation of detailed Nyāya with instruction in proper usage (56).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 56 — A response concerning traditional statements about logic**
+
+A difficulty is raised from the honor accorded to *Nyāya* among the recognized branches of learning and from traditional references to logical method. Does rejection of a particular Vaiśeṣika or Naiyāyika account of inference require rejecting the very status of Nyāya as an auxiliary discipline?
+
+The reply distinguishes a science's legitimate use from every proposition defended by some of its exponents. Traditional texts recognizing an art of reasoning do not commit the accepted Vedāntic doctrine to all the controversial categories or inference divisions proposed within that art. Some cited words may be interpreted by taking the recognized methods of inquiry as primary rather than a particular disputant's extended ontology. In other cases, a statement may be intended as a concession to an opponent, an *abhyupagama*, or as a provisional explanation suited to an instructional setting. Several technical forms of such explanatory concession are recognized. If a literal reading conflicts with what is otherwise well established, one should seek the intended scope in context rather than force all authorities into identical formulations.
+
+The author observes that reconciliation of apparently divergent authoritative statements is practiced by other schools as well. One can recognize that a method of reasoning has a place within the traditional branches of learning while denying the independent validity of the exclusively negative argument criticized above. The commentary alludes to fuller treatment of these reconciliation principles in *Nyāya-pariśuddhi*.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.56 — How Nyāya literature should be received within Vedānta**
+
+**Sanskrit mūla**
+
+> विद्यास्थानेषु धर्म्येष्विह यदगणयन् विस्तरं न्यायपूर्वम्  
+> तत्रापि ह्याक्षपादः स इति न नियतिः न्यायतत्त्वेऽनुगम्ये ।  
+> नार्षत्वादि प्रधानं क्वचिदपि यदि वा वार्तिकं क्वापि युक्तम्  
+> यद्वा नेयं कथञ्चित् निखिलमपि न किं निर्वहन्त्येवमन्ये ॥ ५६ ॥
+
+**English translation of the verse**
+
+Among the traditional seats of learning conducive to dharma, Manu and others enumerate “the extensive science of reasoning.” Yet there is no rule that this must mean only the system of Akṣapāda Gautama, especially when a *Nyāya-tattva* consonant with Vedānta is available for us to follow. Nor is mere authorship by a ṛṣi invariably the decisive criterion; otherwise there would be no proper room for corrective Vārttika discussions. Or, if one prefers, the whole Nyāya tradition may be interpreted in a manner not conflicting with Vedānta—do not other commentators likewise reconcile authoritative texts when apparent conflicts arise?
+
+**English translation of the commentary**
+
+Svāmi here explains how Nyāya is to be used within our tradition.
+
+A traditional verse enumerates fourteen seats of learning:
+
+> अङ्गानि वेदाः चत्वारो मीमांसा न्यायविस्तरः ।  
+> पुराणं धर्मशास्त्रं च विद्याह्येताश्चतुर्दश ॥
+
+“The six Vedāṅgas, the four Vedas, Mīmāṃsā, the extensive science of Nyāya, Purāṇa, and Dharmaśāstra—these are the fourteen branches of learning.”
+
+These disciplines assist in understanding dharma. The term **धर्म्येषु** here need not mean “direct independent pramāṇas for dharma” in the technical Pūrva-Mīmāṃsā sense. It can mean disciplines not deviating from dharma and useful for its ascertainment.
+
+What exactly is meant by the “Nyāya” counted among these sciences? One need not insist that only Akṣapāda Gautama's Nyāya-sūtra is intended. Our tradition can look to the *Nyāya-tattva* of Śrīman Nāthamuni, a work of reasoning harmonized with Vedānta.
+
+Mere authorship by a ṛṣi cannot mean that every sentence of every transmitted school must be accepted without examination. If everything uttered by an ancient sage were to be taken exactly as it stands, there would be no role for Vārttika literature, whose function is classically described as considering what has been said, what has not been said, and what has been said inadequately or wrongly.
+
+Alternatively, one may hold that Gautama's Nyāya itself is not ultimately opposed to Vedānta and should be interpreted in a manner that removes apparent contradiction. Commentators commonly reconcile sūtra, bhāṣya, and vārttika when surface conflicts arise; one may proceed similarly here.
+
+Svāmi presents these two possibilities in this verse, while the Nyāyapariśuddhi gives a third, more selective approach, compared to separating rice from husk: neither reject the whole system nor accept everything indiscriminately. Retain what does not contradict Vedānta and set aside what does. This balanced appropriation is the intended relation of our siddhānta to Nyāya reasoning.
+</details>

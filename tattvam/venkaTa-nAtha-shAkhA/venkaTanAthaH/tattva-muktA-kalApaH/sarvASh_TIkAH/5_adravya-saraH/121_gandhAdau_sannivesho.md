@@ -152,3 +152,69 @@ title = "121 गन्धादौ सन्निवेशो"
 
 इति [[निश्वयवेष्व्|निरवयवेष्व्]] अनुवृत्त-व्यवहार-[[निर्वाहा|निर्वाहः]] ॥ १२१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.481. Guṇa-sara, verse 121**
+
+**Mūla — Devanāgarī**
+
+> गन्धादौ सन्निवेशो न हि भवति न च द्रव्यभेदे निरंशे  
+> तस्माञ्जात्याऽनुवृत्तव्यवहृतिरिति चेदुक्ततुल्योत्तरं तत् ।  
+> तत्तद्वस्तुस्वभावाद् घटत इह मिथस्सप्रतिद्वन्द्विकत्वं  
+> तञ्जात्याधारतादेरपि तव नियतिस्तत्र न ह्यन्यतः स्यात् ॥ १२१ ॥
+
+**Translation of the verse**
+It may be objected that smell and similar qualities have no arrangement of parts, while indivisible substances also lack configuration. Hence a universal must explain common cognition there. The reply is the same as before: by their own natures things possess the specific correspondences established through experience. Nor could your universals inhere in precisely their designated bearers without accepting such natural determinations.
+
+**Translation of Vedānta Deśika's commentary**
+A further objection targets the reliance on configurations and close resemblance. The arrangement of constituent parts is meaningful for composites, but there is no such spatial arrangement in an odor, nor in a supposed partless self or other indivisible entity. How, then, is recurring cognition of odors or indivisible things to be explained without real universals? Deśika replies that the essential principle of the previous answer was not that everything has a configuration but that each object has its own determinate nature. Where configurations exist, they can supply the differentiating or corresponding features. In qualities and partless entities, their own distinctive intrinsic characteristics can ground the relevant comparisons and recurring use of names. Things are naturally capable of corresponding to certain other things and not to still others, in the manner disclosed by valid awareness. Even the opponent must accept this. Why should a supposed universal inhere in these particular qualities or individuals rather than others? If another universal is introduced to explain the selection, an infinite regress ensues. Finally the opponent must appeal to the natural appropriateness of certain bearers for certain universals. Thus Deśika admits just such naturally determined characters, using configuration for formed objects and intrinsic defining features for properties and indivisibles. No additional independent universal is required.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 121 — What of smells, other qualities, and partless entities?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> गन्धादौ सन्निवेशो न हि भवति न च द्रव्यभेदे निरंशे तस्माज्जात्याऽनुवृत्तव्यवहृतिरिति चेदुक्ततुल्योत्तरं तत् । तत्तद्वस्तुस्वभावाद् घटत इह मिथस्सप्रतिद्वन्द्विकत्वं तज्जात्याधारतादेरपि तव नियतिस्तत्र न ह्यन्यतः स्यात् ॥ १२१ ॥
+
+**English translation of the root verse:** It is said that smells and other qualities have no arrangement of parts, and that there can be no such structural resemblance in simple, indivisible things; so their common designation must rest upon universals. The previous reply still applies: through the specific natures of the things concerned, the relevant relations of similarity and difference can be established. The opponent also has no external basis for determining which kinds support which universals.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+If likeness in composite things has been explained through an arrangement of parts, what about smell and color, or other properties without physical components arranged into a visible figure? What about selves, treated as indivisible? There can be no arrangement of limbs in these cases, so, the opponent argues, a separate universal must be admitted to explain their common recognition.
+
+**Reply:** Arrangement of physical parts was an explanation adapted to *composites*, not a universal definition of every form of resemblance. In other cases the determinate nature of the things themselves allows relational similarity without spatial configuration. The opponent must make a comparable appeal to the nature of the thing: the universal of smell, for example, is assigned to smell rather than to an unrelated subject simply because of what smell is, not because of a further invisible arrangement. Since the appeal to specific nature is unavoidable on both accounts, the occurrence of common judgments in partless entities cannot establish the need for a distinct genus over and above all such relations.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.121 — Common usage for qualities does not require a separate universal**
+
+**Sanskrit mūla**
+
+> गन्धादौ सन्निवेशो न हि भवति न च द्रव्यभेदे निरंशे  
+> तस्माज्जात्यानुवृत्तव्यवहृतिरिति चेदुक्ततुल्योत्तरं तत् ।  
+> तत्तद्वस्तुस्वभावाद् घटत इह मिथस्सप्रतिद्वन्द्वकत्वं  
+> तज्जात्याधारतादेरपि तव नियतिस्तत्र न ह्यन्यतः स्यात् ॥ १२१ ॥
+
+**English translation of the verse**
+
+If it is argued that smell and other qualities have no arrangement of parts, and that an indivisible substance likewise has no such configuration, and therefore recurrent usage must depend upon a universal, the answer is the same as already given. Here the reciprocal correspondence between things follows from the nature of the respective things themselves. Even in your own system, the restriction by which a given universal occurs in its proper locus and not elsewhere can ultimately rest on nothing other than such a determinate nature.
+
+**English translation of the commentary**
+
+In the preceding verses it was established that resemblance and similar factors need not be elevated into independent categories. A further objection is now raised against the rejection of a separately existing universal (*jāti*).
+
+If recurring usage such as “this is a pot, this too is a pot” is explained through the arrangement of parts, what is to be said about qualities such as smell? A smell has no component parts arranged into a visible configuration. The same problem arises in the case of indivisible substances such as the self: where there are no parts, there can be no arrangement of parts. Therefore, says the opponent, a separately existing universal must be admitted in substances and qualities so that one and the same form of usage can recur.
+
+The answer is the same as that already given in verses 116-119. Resemblance is sufficient to account for recurrent usage. Resemblance need not always arise from an arrangement of parts. In one case an arrangement of parts may ground resemblance; in another, some other determinate feature may do so. Thus there is no difficulty in admitting resemblance among qualities that possess no parts.
+
+The verse describes this as **मिथः सप्रतिद्वन्द्वकत्वम्**, a reciprocal dependence or correspondence. Although resemblance is determinate in each individual object, it involves two things in relation to one another, just as shortness and length are understood relatively. One thing is similar to another in a determinate respect.
+
+Moreover, the opponent's own system must finally accept an unexplained restriction based on the nature of things. Why does the universal “colorhood” reside in colors and not in tastes? The answer can only be that it is the nature of colorhood to reside in color and not in taste. In precisely the same way, the siddhāntin may say that the experienced resemblance among qualities is grounded in the determinate natures of the things concerned. Hence no separate universal need be postulated merely to account for recurrent usage.
+</details>

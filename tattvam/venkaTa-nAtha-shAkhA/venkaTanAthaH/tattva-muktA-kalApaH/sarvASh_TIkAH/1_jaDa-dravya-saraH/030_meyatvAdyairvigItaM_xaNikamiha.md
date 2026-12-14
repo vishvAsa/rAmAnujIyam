@@ -1875,3 +1875,149 @@ title = "030 मेयत्वाद्यैर्विगीतं क्ष
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.30. Why inference from knowability does not establish momentariness**
+
+**Mūla — Devanāgarī**
+
+> मेयत्वाद्यैर्विगीतं क्षणिकमिह जगत्स्यात्क्षणोपाधिवच्चेत्
+> बाधो दृष्टान्तहानिः स्थिर इति विदितो यत्क्षणस्याप्युपाधिः ।
+> सामग्री कार्यशून्या क्षण इयमपि तद्धेतुसंघो न चासौ
+> हेतुर्नान्यः स्थिरास्ते क्रमवदुपधिवत्स्यात्क्षणत्वं स्थिरेऽपि ॥ ३० ॥
+
+**Translation of the mūla**
+
+If it is argued that the disputed world is momentary on account of knowability and similar reasons, like a condition delimiting an instant, there is contradiction and failure of the example. For what is understood to delimit even an instant is enduring: the complete set of causes while still without its effect constitutes that instant. This aggregate of causes is not something other than the causes, and they endure. As a continuous sequence allows temporal delimitations, the function of marking an instant is possible even in something enduring.
+
+**Translation of the author's commentary**
+
+The author first restates another proposed inference establishing the destruction of everything after a moment, in order to refute it. The disputed object, in a class of things open to selection as subject or example, is said to be momentary because it is knowable, because it exists, or because it appears. The use of “would be” in the verse suggests the Buddhist consequence that, if such a thing were not momentary, it would not exist. The Buddhist defines existence as efficacy in producing an effect; only an instant actually producing an effect is supposed to possess that efficacy. A moment in which the thing does not act would therefore, by the opponent's definition, be nonexistent. When a pot or a cloud is used as the example, its lack of the property sought to be demonstrated would have to be explained away by some additional steps. In the present instance this cannot be done; hence the wording “like a delimiter of an instant.” The connecting expression “if so” is to be understood as the context requires.
+
+The contradiction referred to in the verse may be shown in several ways depending on how the thesis is formulated. What precisely is meant by momentariness? Is it arising in an instant, connection with a moment of time, existence in only one instant, absence of connection with two instants, being an instant of time itself, or serving as a delimiter of such an instant?
+
+Not the first: what we already accept is merely being proved again, for an enduring thing too can come into existence at an instant through a conjunction of causes. The second is likewise already admitted. And if the opponent denies time itself, what is this moment of time, and what can its connection with an entity mean? If he accepts both, his own doctrine is violated. Consequently the third alternative also fails; and, as shown already, it is contradicted by recognition. The fourth is equally contradicted. Furthermore, if something other than a moment cannot be related to two instants, the supposed consequence that it is nonexistent like a sky-flower is unavoidable. On the opponent's own theory it is quite permissible to employ a sky-flower as the negative example, since he says:
+
+> तस्माद्वैधर्म्यदृष्टान्ते नेष्टोऽवश्यमिहाश्रयः । तदभावे च तन्नेति वचनादेव तद्गतेः ॥
+
+“Accordingly, a substrate is not invariably required in a negative illustration: when that [property] is absent, this other [property] is absent too; the statement of that relation is sufficient.”
+
+Some others also say:
+
+> यस्मिन्ननित्यता नास्ति कार्यताऽपि न विद्यते । तस्मिन्यथा खपुष्पादाविति शक्यं हि भाषितुम् ॥
+
+“One can indeed say, 'Where impermanence is absent, the state of being an effect is also absent, as in a sky-flower.'”
+
+Not the fifth interpretation, either: perception contradicts the supposed identity of time and a thing occurring in time, just as it contradicts the identity of place and the thing located there. For the same reason the sixth alternative fails. If pots and other things were by their own natures nothing but temporal delimiting conditions, no one would perceive gradations and differences in time at all. There would then be no room even for the suspicion that a thing persists, and the inference purporting to disprove that suspicion would have no subject.
+
+Furthermore everyone throughout the three worlds undertakes action out of a desire for some benefit of his own. Such action would be frustrated if the one who desires the result and the one who experiences it were wholly different entities.
+
+> न च त्वमपि कृत्येषु निरन्वयविनाशवत् । मत्सन्तानसमृद्ध्यर्थमिति मत्वा प्रवर्तसे ॥
+
+“Even you, when engaging in undertakings, do not proceed as if there were absolute destruction without continuity; rather you act thinking, 'This is for the advancement of my own stream.'”
+
+Thus the opponent's own purposes contradict his thesis. And our opposing inference takes the enduring self as its example. If the opponent complains that the example is wanting in the property at issue, that complaint must be answered in stages, just as the Buddhists themselves try to reconcile their examples of pots and other things with their thesis. But for us the recognition “I am that same person” establishes the self's endurance.
+
+If it is asserted that recognition refers merely to a continuum of storehouse consciousness (*ālayavijñāna*), this is a verbal stipulation without a means of knowledge to support it. The dictum “one person does not remember what was experienced by another” remains uncontradicted. Nor does the postulation of a storehouse-consciousness stream serve a purpose: no coherent relation in all respects between it and the episodic activity-consciousness (*pravṛttivijñāna*) has been established.
+
+The author now rejects the example “like a delimiter of an instant” with the words “loss of the example.” But if the thing is enduring, how can it delimit an instant? The author's underlying answer is given through “the collection of causes.” The phrase “without its effect” means associated with the antecedent absence of the effect. “Instant” here stands for the delimiting condition of an instant. One might nevertheless object that the momentariness of that condition has not been rejected. To this the author adds “this too,” namely that the whole causal combination is also enduring.
+
+If the combination of causes is not different from the causes, and the causes endure according to our system, how can the combination function as the delimiting condition of an instant? If it is different, but still enduring, it appears equally unfit. The author answers with “nor is that [a distinct] cause.” The word “combination” does not denote nothing but a relation, since it is not established as a synonym for the word “relation.” Nor does it denote each related thing in isolation, for it is not used separately of each one. Therefore it denotes the very causes assembled together under some qualification. If those causes themselves are cited as a delimiter of an instant, they are enduring, as the verse declares.
+
+The opponent might say instead that the condition producing their conjunction should be the example. That will not do. On our account no effect proceeds from something solely eternal or solely noneternal: it arises from an aggregate that includes relevant factors of both sorts. As regards its eternal members, there is not even a suspicion of momentariness. Among the noneternal members, too, a cause produced long beforehand and continuing until the conjunction is clearly enduring. And the final auxiliary cause is likewise enduring; it is called the delimiter of a moment insofar as it delimits a portion of time through the antecedent absence of its particular effect. Perception and other means establish such a qualification. Nothing momentary is established here, since unbounded time itself is not noneternal merely by being divided into bounded intervals.
+
+> क्रियादिश्च स्थिरोऽप्येवं क्षणोपाधिर्विशेषकैः । तत्प्रकर्षनिकर्षैस्तु तत्तत्कालप्रकल्पना ॥
+
+“In the same way an action and the like, though enduring [for some duration], can delimit an instant under appropriate specifications; the degree and attenuation of those specifications produce the various conventional divisions of time.”
+
+This distinction is witnessed by all people: the delimiters of an instant extend to what is before and after and are therefore not themselves momentary; the portion of time delimited by them is a moment by virtue of being such a temporal portion, not a perishing thing in the Buddhist sense.
+
+In the Buddhist system, by contrast, neither a delimited portion of time nor a delimiter of an instant has been established, since time itself is denied. An unestablished element cannot be taken as the very thing to be proved without conflicting with the proponent's own doctrine. Thus it is said:
+
+> योऽपि तावत्परासिद्धः स्वयं सिद्धोऽभिधीयते । भवेत् तत्र प्रतीकारः स्वतःसिद्धे तु का क्रिया ॥
+
+“When something is not established for one's opponent but is established for oneself, an answer may be possible; but what can one do about something that is not established even for oneself?” [The supplied transcript reads *स्वतोऽसिद्धे* at the end, which is required by the argument; the Sanskrit above is to be read accordingly as **स्वतोऽसिद्धे**.]
+
+If the Buddhist says that a thing is called an instant simply in virtue of its own nature, without needing any external delimitation, how could that serve as an established illustration *before* his argument had proved universal momentariness?
+
+> उत्तरप्रागभावाप्तपूर्वध्वंसैककालतः । मध्यमक्षणतादृक्त्वं व्यवस्थाप्यं त्वयाऽप्यतः ॥
+
+“Even you must establish the character of a middle instant by reference to one time in which the antecedent nonexistence of the next and the destruction of the preceding [occur] in the requisite relation.”
+
+A further objection says that we ourselves teach a primordial nature whose condition is to undergo moment-by-moment change; the modifications which arise and cease at every instant are therefore momentary. Why should we not infer the momentariness of all other things by using these as the example? That friendly suggestion must be declined because it cannot accomplish the intended inference. How can we propose “like a momentary modification belonging to an enduring substance” as an illustration when the thesis to be proved is that *everything* is momentary? And even those modifications are not momentary in the strict sense intended by the Buddhist: the word is applied because they perish quickly, like flames, not because their existence conforms to the opponent's radically different metaphysics. This is why the verse says “as with an ordered sequence”; “being an instant” means functioning as a delimiter of an instant.
+
+> द्वयोरयुगपद्दृष्टिर्युगपच्च यथायथम् । अशक्यापह्नवा तस्मादस्मदुक्तैव पद्धतिः ॥
+
+“The perception of two things as nonsimultaneous, and also as simultaneous in the appropriate cases, cannot be denied. Hence the account we have presented alone accords with the facts.” Thus ends section 30.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 30 — Refuting an inference allegedly proving all things momentary (scans 52–53)**
+
+The appeal to perception has already been rejected. The Buddhist now appeals to inference: all disputed objects, pots and the rest, are momentary because they are objects of knowledge, or because they exist, just like the alleged entity serving as the basis for speaking of a “moment.” The proposed inference may be expressed as: “The things under dispute are momentary, because they are knowable, as is the conditioning basis of a moment.”
+
+**Sanskrit argument phrases (the metrical quarters require collation):**
+
+> ... क्षणोपाधिवच्चेत् ... बाधो दृष्टान्तहानिः ।  
+> ... सामग्र्यकार्यशून्या क्षण इयम् ... ।
+
+**Translation of the Subodhinī.** The inference fails for two reasons. First it is contradicted by perception in the broad sense that includes recognition. We have already established that recognizing “This is that” gives valid knowledge of the persistence of an object beyond a single instant. The inference that all objects are momentary is therefore *bādhita*, defeated by an established means of knowledge. Secondly, it lacks a mutually accepted example. The supposed basis of momentary designation has not been shown to be a separately existing thing that lasts for one instant alone. Even that which is invoked as an example can be understood in relation to abiding causes.
+
+What, then, is the meaning of the accepted expression *kṣaṇa*, “a moment”? It denotes the particular condition of a causal aggregate (*sāmagrī*) in the immediately preceding interval in which the intended effect is not yet manifest. A particular effect requires a plurality of causes. When all its necessary causes are brought together in the suitable way, the effect follows; if it does not, some necessary condition is still missing. The meeting of these causes immediately before the effect is the *sāmagrī*, and provides the basis for speaking of that particular moment.
+
+This aggregate of causes is not identical with any single one of them, for one cause by itself does not produce the effect. But neither is the aggregate a newly created, separately existing substance over and above the several causes. As explained earlier in connection with an army, forest, or assembly, a combination of things receives a distinctive designation although no additional independent substance has been produced. The causes in the aggregate can themselves be enduring entities; their arrangement and cooperation are what are newly specified.
+
+Time, moreover, is one indivisible reality, while days, months, and years are named according to conditioning events such as the motion of the sun. A number of sunrises can be conceived collectively and designated a month, without making the month an additional substance different from time. So too one may designate a “moment” with reference to the particular conjunction or sequence of abiding causes. From the meaningfulness of the word *kṣaṇa* it does not follow that there exists a separate substance whose entire lifetime is exactly one moment. Since no mutually admitted instance of such a substance has been found, the attempted inference to universal momentariness does not succeed. This ends verse 30.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.30 — The attempted inference to universal momentariness lacks a sound example**
+
+**Mūla**
+
+> मेयत्वाद्यैर्विगीतं क्षणिकमिह जगत् स्यात् क्षणोपाधिवच्चेत् बाधो दृष्टान्तहानिः स्थिर इह विदितो यत्क्षणस्याप्युपाधिः ।  
+> सामग्री कार्यशून्या क्षणः, इयमपि तद्धेतुसंघः, न चासौ हेतुः, नान्यः स्थिरास्ते, क्रमवदुपधिवत् स्यात् क्षणत्वं स्थिरेऽपि ॥ ३० ॥
+
+**Translation of the verse**
+
+If one argues that the disputed world is momentary because it is knowable and the like, just as the condition delimiting an instant is, the inference is contradicted and loses its example. For even what delimits an instant is known to endure. A complete collection of causes still without its effect is a moment [or delimiter of a moment]; and that collection is merely the assemblage of the causes of the effect, neither a separately existing cause nor something different from those causes, which themselves endure. As in a sequence of qualified states, what is enduring can nevertheless delimit an instant.
+
+**Translation of the commentary**
+
+This Buddhist inference incurs the defect called **बाधदोष**, contradiction by established knowledge. Recognition **सोऽयं घटः**, “This is that same pot,” is direct perception establishing that the pot endures and is not momentary. It thus contradicts an inference to its momentariness. Moreover, human beings undertake activities for the sake of results they themselves wish to experience. If the one who acts and the one who receives the result were different, who would undertake the action? We have already explained **नान्यदृष्टं स्मरत्यन्यः**, “One person does not remember what a different person saw,” to establish the endurance of the self. Taking the self as an example, one might equally frame a counter-inference establishing the permanence of all objects:
+
+> विमतं जगत् स्थिरम्, वस्तुत्वात्, आत्मवत् ।
+
+“The world under dispute is enduring, because it is a real thing, like the self.”
+
+The defect of *bādha* can be explained further by examining six possible meanings of the proposed conclusion “momentary.” First, if momentariness means being produced in an instant, the opponent merely proves something already admitted (*siddha-sādhana*): we too acknowledge that the production of an object can take place at a particular instant. Proving an agreed fact accomplishes nothing for the Buddhist. Second, if it means being related to an instant of time, even stable objects stand in relation to particular instants; this proves no difference. Third, if it means existing for *one instant only*, the Buddhists have a difficulty because they do not acknowledge time as a separate entity. And recognition, in any case, has already shown objects persisting beyond one instant.
+
+Fourth, if “momentary” means lacking a relation to two distinct instants (**क्षणद्वयसम्बन्धशून्यत्वम्**), the same contradiction with recognition arises. Moreover an altogether nonexistent sky-lotus has no relation to two instants either, since it has no temporal relation at all; the definition would absurdly make the nonexistent sky-lotus momentary. Fifth, if momentariness means the very nature of a single moment of time, an object situated in time is not identical with the time in which it occurs. Sixth, if it means being an *upādhi* or condition determining a moment (*kṣaṇopādhitva*), the Buddhist would have to explain what a moment of time is. This demands knowledge of time itself, yet the opponent rejects time as a distinct entity. If he calls pots and other momentary objects “time,” he can no longer explain why one interval is longer and another shorter. Under these interpretations the conclusion of his inference is invalidated or fails to be established as required. As already said, the counter-inference from the self's permanence, established by recognition **सोऽहम्**, “I am that same person,” can be used against him.
+
+There is a second defect: **दृष्टान्तहानिः**, loss of the illustrative instance. The Buddhist proposes the delimiter of a moment (*kṣaṇopādhi*) as an agreed example of momentariness. Svāmi replies:
+
+> स्थिर इह विदितो यत्क्षणस्याप्युपाधिः ।
+
+“For even the delimiter of a moment is known here to be enduring.”
+
+A *kṣaṇopādhi* may be a particular qualified portion or phase of an enduring action. Consider an action that proceeds through four stages, corresponding to four moments: (1) commencement of motion (*kriyā*); (2) separation (*vibhāga*) from the previous position; (3) destruction of the former conjunction (*pūrva-saṃyoga-nāśa*); and (4) conjunction with a new position (*uttaradeśa-saṃyoga*). We divide the one enduring action according to these successive features and call each appropriately characterized stage a moment. The action itself need not be momentary.
+
+For instance, motion qualified by the prior absence of the separation it will produce (**विभागप्रागभावविशिष्टा क्रिया**) delimits the first moment. Separation begins in the second. We can similarly distinguish separation while the former conjunction still obtains, the destruction of that conjunction prior to the new one, and motion qualified by new conjunction. These successive qualified aspects provide delimiters of instants although the underlying motion proceeds through the series. Motion may not be momentary, but *motion insofar as its effect of separation is not yet present* describes a circumstance confined to one particular instant. The passage **क्रमवदुपाधिवत् स्यात् क्षणत्वं स्थिरेऽपि** refers to precisely this.
+
+The stages, schematically, are motion; separation from the previous place; destruction of prior conjunction; and new conjunction. The first phase is motion preceding separation. In the second phase separation is present but the earlier conjunction still exists; in the third the previous conjunction is destroyed, while new conjunction is not yet accomplished; and in the fourth new conjunction is present. Each sequential delimitation lasts only during its corresponding stage. Thus **विभागविशिष्टपूर्वसंयोगः**, former conjunction qualified by separation, is a possible moment-delimiter; the further phases can be described accordingly. No need arises to call the continuing motion itself a sequence of independently perishing substances.
+
+Next **सामग्री कार्यशून्या क्षणः** means that a complete collection of causes (*sāmagrī*) before the appearance of its effect serves to delimit an instant. *Sāmagrī* is the total aggregate of conditions required to produce an effect. The constituents may all be persistent entities, yet their being completely assembled while the effect is still absent is a condition confined to the moment before the effect arises. Since a completed causal aggregate immediately produces the appropriate result, it is reasonable to call the qualified aggregate—complete causes together with the effect's prior absence (*prāgabhāva*)—a delimiter of an instant. This is entirely intelligible for those who accept enduring things.
+
+**इयमपि तद्धेतुसंघः** states that this *sāmagrī* is the assembly of causes of that effect. If someone asks how the assembly can be momentary when the causes are enduring, Svāmi explains **न चासौ हेतुः, नान्यः, स्थिरास्ते**. The assembly is not a new, independently existent cause besides its component causes, nor is it a new substance different from them. The causes themselves are enduring. They may be incapable of producing an effect while isolated; their mere relations do not produce it by themselves either. When the several needed causes occur together in the required particular arrangement (**एकविशिष्टापरता**), the collection is termed the complete *sāmagrī*. That special completeness immediately prior to the effect is temporally limited, even while the component causes endure.
+
+**Question.** How can a collection of enduring causal factors be a delimiter of a moment? **Answer.** The appropriate configuration of all those causes as a *complete* collection before the effect is born can last only through the relevant preceding instant; this is its *kṣaṇopādhitva*. As the distinct phases of a persisting action can be used to determine instants, so a collection of persisting causes in a particular relation may determine one.
+
+More explicitly, action, separation produced by action, loss of the previous conjunction, and attainment of the later conjunction form a sequence. One may consider pairs of features in succession: **स्वजन्यविभागप्रागभावविशिष्टा क्रिया** (motion qualified by the prior absence of separation resulting from it); **पूर्वसंयोगविशिष्टविभागः** (separation qualified by the continued former conjunction); **पूर्वसंयोगनाशविशिष्टोत्तरसंयोगप्रागभावः** (the destruction of former conjunction qualified by the prior absence of the new conjunction); and **उत्तरसंयोगविशिष्टं कर्म** (motion qualified by new conjunction). Such qualified conditions are called instants or their delimiters. The enduring action is not thereby made a separate, immediately perishing thing in each phase. In the same manner the conjunction of enduring causal factors into a complete *sāmagrī* may receive a temporal delimitation.
+
+Thus the verse as a whole states: If through reasons such as **मेयत्व**, being an object of true cognition, the Buddhist infers that the disputed world is momentary like a moment-delimiter, the inference suffers contradiction (**बाध**) through recognition and the counterexample of the self; it also loses its example (**दृष्टान्तहानि**) because a moment-delimiter may be an enduring thing characterized by a momentary circumstance. **कार्यशून्या सामग्री क्षणः**, a complete causal assemblage prior to its effect, is such a delimiter; **इयमपि तद्धेतुसंघः**, it is no more than an assemblage of that effect's causes; **स्थिरास्ते**, those causes are enduring. **क्रमवदुपाधिवत् स्यात् क्षणत्वं स्थिरेऽपि**: moment-delimitation can arise even in an enduring thing, as with the successive stages of an action. Here **क्षणत्व** signifies *kṣaṇopādhitva*, serving as the delimiting condition of an instant, not the Buddhist thesis of universal instant-by-instant destruction.
+</details>

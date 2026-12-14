@@ -1056,3 +1056,160 @@ title = "012 देहत्वाद्यैर्विगीतं निख
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.82. Against one self inhabiting all bodies (verse 12)**
+
+**Mūla — Devanāgarī**
+
+> देहत्वाद्यैर्विगीतं निखिलमपि मया ह्यात्मवत्किं च पुंस्त्वात्  
+> सर्वे जीवा अहं स्युर्न यदि भवति ते गौरवादीत्यसारम् ।  
+> श्रुत्यध्यक्षादिबाधात्प्रसजति च तदा तत्तदैक्यं घटादेः  
+> पक्षादेर्वादिनोश्चेत्यलमिह कलहैस्तज्जिगीषादिमूलैः ॥ १२ ॥
+
+**Translation of the mūla**
+
+Some propose: “All disputed bodies are myself, because they are bodies, as is my own; all living selves must be I, because they are persons.” Their imagined objection that denying these conclusions would involve excessive complication is worthless. Scripture and perception contradict them; exactly analogous arguments would establish the identity of pots, places, propositions, and disputants. Enough of quarrels whose motive is simply a wish to win!
+
+**Translation of the author's commentary**
+
+Another school says that the single Brahman qualified by ignorance alone is the individual self and is one in all bodies. Failures of mutual recollection result from variations in ignorance, but the awakened recognize “I am he, and he is you.” Scripture and tradition are offered as evidence. This view has already been answered in principle, and the nature of ignorance will later be examined. Expressions such as “one rice grain” show that apparently unitary designations of living beings may indicate common kind rather than numerical identity. The statement about equal vision toward persons of every kind concerns similarity of view; “How could there be friend or enemy?” aims to remove attachment and aversion. “One God hidden in all beings” refers to the Lord. Illustrations from one sky or the one self amid beings reject imagined increase or decrease caused by contact with different bodies, not distinctions of real subjects. Likewise the statement that, upon the destruction of a pot, its enclosed space becomes no different from open space teaches the removal of an adjunct-created difference of circumstance, not a literal fusion of space-parts. Nor does a piece of space change substance merely because a pot is destroyed; it was space even while the pot stood.
+
+With recognition and scripture dealt with, the mūla examines the opponent's inferences. “All” includes bodies from the cosmic creator to an ant, and “all selves” includes every level of living being. “If not” indicates the proposed consequences of rejecting identity. But scripture, direct perception, and the other sources universally reject the claim that one person is identical with another. The inferences are no better than the sophisms: “All places are occupied by this very pot, because they are places, like the place occupied by it,” or “Every pot is this pot, because it is a pot, like this one.” An appeal to contrary perception refutes those inferences—but it also refutes the opponent's inferences about selves. Claiming that ignorance makes differences of selves seem real would equally allow all distinct pots to be called one. This cannot be the opponent's intention, since illusionist practice itself distinguishes different apparent products and would otherwise collapse. “Thesis and the other members” points out that if identity is established from their shared property of being expressed in propositions, even the members of one's inference would become indistinguishable. “And the disputants” acknowledges that two debaters might, on the opponent's theory, be ultimately one; but then the whole controversy would terminate and his desire to defeat another would be pointless. This explains the verse's closing rejection of contentious disputation. [End of verse 12: Refutation of one self in all bodies.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 12 — Refuting one-self theory across many bodies (scans 109–110)**
+
+The doctrine of a single self (*ekātma-vāda*) appears in two forms. One teaches that there is only one self but many actual bodies animated by it; the other holds that there is really one self and one body, and all other persons and bodies are dreamlike appearances. The first view is examined here.
+
+Its proponent may argue: “All these disputed bodies possess my self, because they are bodies, just as my own body possesses my self.” Or he may contend: “All those called selves are myself, because they are selves.” If the critic insists on accepting many selves, the proponent alleges an unnecessary multiplication of entities and appeals to economy.
+
+But the proposed inferences contradict scripture and direct experience. One cannot override the known differences among individuals by a formal appeal to a common designation. If it were permitted to argue that all selves are identical simply on the ground of selfhood, one could with equal justification argue that the pot here and a pot elsewhere are numerically one because both are pots. Extending the procedure would erase the distinction between the subject (*pakṣa*) and example (*sapakṣa*) of an inference, and ultimately erase the distinction between the claimant and the opponent who dispute it.
+
+If disputant and opponent are one self without difference, there is no coherent sense in the proposal that one of them seeks victory over the other. The opponent's desire to defeat someone else presupposes precisely the distinction that the theory denies. It would be better, on the theory's own assumption, to abandon such disputes altogether. The absurdities resulting from the doctrine show that economy in the number of selves cannot supersede experience and scripture. This completes verse 12.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.12 — Refutation of the doctrine that all jīvas are one**
+
+**Sanskrit mūla**
+
+> देहत्वाद्यैः विगीतं निखिलमपि मया ह्यात्मवत्, किञ्च पुंस्त्वात्  
+> सर्वे जीवा अहं स्युः; न यदि, भवति ते गौरवादीत्यसारम् ।  
+> श्रुत्यध्यक्षादिबाधात् प्रसजति च तदा तत्तदैक्यं घटादेः  
+> पक्षादेर्वादिनोश्चेत्यलमिह कलहैस्तज्जिगीषादिमूलैः ॥१२॥
+
+**English translation of the verse**
+
+“The claim, ‘Every disputed body has me for its self, because it is a body and for similar reasons; moreover, all jīvas are I, because they are conscious beings; otherwise your theory incurs greater complexity,’ is without substance, because it is contradicted by scripture, perception, and the other means of knowledge. If such reasoning were nevertheless accepted, the same identity would follow among this pot and that pot, among the subject of inference and its counterparts, and even between the two disputants. Then enough of disputes rooted in the desire to defeat one another!”
+
+**English translation of the commentary**
+
+This verse refutes the Śaṅkara position.
+
+The Advaitin says that Brahman is devoid of differentiating attributes and appears as many through avidyā. Brahman associated with avidyā is called the jīva. That jīva is one in all bodies. Because of the peculiar power of avidyā, an experience arising in one body is not remembered in another. Those who know the truth understand that “I, he, and everyone are one.” Statements such as:
+
+> एको देवः सर्वभूतेषु सोऽहं स च त्वम्
+
+“There is one divine reality in all beings; I am that, and you are that,”
+
+are cited in support. Thus, they argue, the doctrine of one jīva is correct.
+
+The Siddhāntin replies that avidyā itself is impossible to establish coherently. Brahman cannot be its substrate; it is likewise untenable to say that Brahman is veiled by it. Its nature cannot be defined. To say that it is neither existent nor non-existent is unsatisfactory. What removes it, and how its cessation takes place, also cannot be satisfactorily explained. Śrī Bhāṣyakāra has dealt with these points in detail.
+
+When one says of many grains of rice, “one grain” in the sense of one common kind, the intention is not numerical identity. In the same way, scriptural and smṛti passages speaking of the unity of jīvas indicate that all jīvas have cognition as their common essential form. The Bhagavad-gītā statement:
+
+> पण्डिताः समदर्शिनः
+
+“The learned see with equality,”
+
+teaches sameness or equal vision, as the word *sama* itself indicates; it does not teach that all selves are numerically one.
+
+Similarly, the expression:
+
+> मित्रामित्रकथा कुतः
+
+“How can there be talk of friend and non-friend?”
+
+is intended to teach that attachment and anger do not belong to the true nature of the self and therefore ought to be abandoned. It does not establish numerical identity of all selves.
+
+Nor does:
+
+> एको देवः सर्वभूतेषु
+
+“One God is in all beings,”
+
+teach the identity of jīvas. That statement concerns Īśvara. Statements such as:
+
+> आकाशमेकं हि यथा
+
+“Just as space is one,”
+
+and
+
+> एक एव हि भूतात्मा
+
+“The self of beings is indeed one,”
+
+indicate that Brahman, though related to various entities, does not acquire their spatial limitations or other characteristics.
+
+The text:
+
+> घटध्वंसे घटाकाशः न भिन्नो नभसा यथा
+
+“When the pot is destroyed, the space in the pot is not different from space,”
+
+teaches, in the case of jīvas, the exceedingly great similarity that obtains when differentiations produced by karmic conditions cease. It does not mean that previously distinct jīvas become numerically one. Indeed, pot-space was never a separate piece of space in the first place.
+
+Thus the plurality of jīvas is established by scripture and other means of knowledge. Svāmi now refutes the inferences offered for a single jīva. They are stated in substance as follows:
+
+> विगीतं निखिलं मया आत्मवत्, देहत्वात्, भोगायतनत्वात्
+
+“Every disputed body has me for its self, because it is a body and an abode of experience, like my own body.”
+
+> विगीतं निखिलं मदविद्याकल्पितम्, कार्यत्वात्, जडत्वात्, कल्पितत्वात्
+
+“Everything under dispute is imagined by my avidyā, because it is an effect, insentient, or imagined.”
+
+> सर्वे जीवाः मदभिन्नाः चेतनत्वात्
+
+“All jīvas are non-different from me, because they are conscious.”
+
+The intended conclusion is that I alone am the self of all bodies and that there is no other self. Just as I am the self of this body, I am supposedly the self of every body. Bodies and all effects, being inert or imagined, are said to be no more independent of me than my present body. Likewise all conscious beings are said to be non-different from me merely because they too are conscious. The opponent also argues that admitting many selves introduces unnecessary theoretical complexity. These arguments are discussed at length in the *Śrībhāṣya*, especially in the *Ārambhaṇādhikaraṇa* and related sections, and should be learned there through the teaching of an ācārya.
+
+They are unsound. Scripture begins with:
+
+> नित्यो नित्यानाम्
+
+“The eternal one among the many eternal ones,”
+
+and continues with:
+
+> एको बहूनाम्
+
+“The one among the many.”
+
+Thus scripture teaches a plurality of jīvas. If there were only one jīva, these passages would be contradicted. Perception also presents many selves, and an inference for their mutual difference was already given in the preceding discussion. The opponent's inferences are therefore afflicted by *bādha*, contradiction of the proposed conclusion by a stronger means of knowledge.
+
+Svāmi further shows another defect. If, by reasoning of this kind, you establish numerical identity among jīvas, we can use the same style of reasoning to establish numerical identity among pots, with the absurd result that there is only one pot in the whole world. One cannot answer that this contradicts perception, because the very same perceptual contradiction applies to the thesis of one jīva.
+
+Svāmi gives the corresponding inference:
+
+> देशान्तराणि एतद्घटेन घटवन्ति, देशत्वात् एतद्देशवत्
+
+“Other places possess a pot through this very pot, because they are places, like this place.”
+
+Thus the repeated expression *tat-tat* in the verse points to pots and similar objects situated in distinct places.
+
+The same reductio applies to the subject of inference and the positive example, and ultimately even to the proponent and opponent in debate. If the disputants are not really distinct, what sense is there in verbal controversy arising from the desire of one to defeat the other? Hence the doctrine that all jīvas are one is untenable.
+
+Having rejected the theory that one jīva occupies all bodies, the next two verses reject the still more radical theory that there is only one genuine body as well.
+</details>

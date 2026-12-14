@@ -916,3 +916,106 @@ title = "042 पुम्भिः सिद्धाधिकारैः"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.112. Different qualifications, one possibility of liberation (verse 42)**
+
+**Mūla — Devanāgarī**
+
+> पुंभिः सिद्धाधिकारैः क्रतव इव निराकाङ्क्षभावं भजन्त्यः  
+> प्रोक्तास्त्रैवर्णिकार्हाश्श्रुतिनयवशतो यद्यपि ब्रह्मविद्याः ।  
+> अस्तेयाद्यैः प्रपत्त्या परिचरणमुखैरप्यधीतैः स्वजातेः  
+> सर्वेऽपि प्राप्नुयुस्तां परगतिमिति तु ब्राह्मगीतादिसिद्धम् ॥ ४२ ॥
+
+**Translation of the mūla**
+
+Although, by the hermeneutics of Vedic study, the formal Brahman-meditations are said to be suitable for the three twice-born classes, and are complete injunctions for properly qualified men like the sacrificial rites, scripture and traditions such as the Brahma-Gītā establish that persons of every class may attain the supreme destination through truthfulness, refraining from theft, surrender, service, and other duties appropriate to their position.
+
+**Translation of the author's commentary**
+
+If sacrifice and the like are indispensable supports for knowledge, how can persons of other social or religious stations possess liberating knowledge? On the other hand, if each person may rely on the duties suitable to that person's class, then a Śūdra might also undertake the formal meditations, contradicting the reasoning in the Vedānta discussion traditionally called the *Apaśūdra* section. But if excluded, how could one reconcile the Lord's statement:
+
+> मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः । स्त्रियो वैश्यास्तथा शूद्रास्तेऽपि यान्ति परां गतिम् ॥
+
+“For, taking refuge in me, O Pārtha, even those of disfavored birth, women, Vaiśyas, and Śūdras, attain the highest destination.”
+
+The first half of the verse preserves the differentiation of formal Vedic eligibility. “Already qualified” means having studied the Veda, acquired the appropriate knowledge for the rites, and learned the mantras they require. “On the strength of scriptural reasoning” means the implications of the rules for Vedic study. Sacrificial injunctions, which depend on ritual fire-knowledge, are complete in their own right for people eligible to establish sacrificial fires after Vedic study; they do not independently establish another's eligibility. Likewise the specifically Vedic meditative injunctions have their prescribed field under the relevant Vedānta discussion.
+
+Nevertheless an explanatory declaration in the Brahma tradition states:
+
+> शरणं त्वां प्रपन्ना ये ध्यानयोगविवर्जिताः । तेऽपि मृत्युमतिक्रम्य यान्ति तद्वैष्णवं पदम् ॥
+
+“Even those who take refuge in you without the discipline of meditative yoga cross death and reach that state of Viṣṇu.” Further, the Lord says:
+
+> स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ।
+
+“By worshiping him through one's own duty, a human being attains perfection.” This statement concerns all four social classes. Thus it is not inconsistent for a Śūdra to practice scripturally taught, renunciatory duties appropriate to his station, free of attachment to fruits; their beneficial result may culminate in liberation. Formal Vedic eligibility and universal access to the highest destination should not be confused. [End of verse 42.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 42 — Liberation and the eligibility of persons outside the Vedic ritual qualifications (scans 142–143)**
+
+A serious question arises from the preceding account. If Vedic ritual duties are accessories of Brahma-vidyā, and eligibility for many such rites depends on an entitlement established by Vedic learning, would only members of the three traditionally qualified *varṇas* be capable of liberation? The commentator acknowledges the limited rule about **performing particular Vedic rites and pursuing particular textual Brahma-vidyās** as determined by the traditional exposition. He does not, however, infer from that rule that every other person is excluded from the highest destination.
+
+Teachings in the Brahma Purāṇa, the *Bhagavad Gītā*, and related authorities establish other qualifying routes, including truthful and harmless conduct, nonstealing, chastity, other virtues of the self, the performance of duties appropriate to one's situation, and above all refuge in the Supreme (*prapatti* or *śaraṇāgati*). The relevant reference to the Brahma Purāṇa says that persons who take refuge in the Lord, even without meditation-yoga, can pass beyond death and reach the supreme Vaiṣṇava abode:
+
+> शरणं त्वां प्रपन्ना ये ध्यानयोगविवर्जिताः ।  
+> तेऽपि मृत्युमतिक्रम्य यान्ति तद्वैष्णवं पदम् ॥
+
+**Translation:** Even those who, without the discipline of meditation-yoga, have taken refuge in you pass beyond death and attain that supreme Vaiṣṇava state.
+
+*[The Devanagari above follows the recoverable quoted wording, with minor orthographic normalization; a critical comparison is still needed.]*
+
+The Bhagavad Gītā is also cited:
+
+> स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ।
+
+**Translation:** By worshiping him through one's own proper work, a human being attains perfection.
+
+The text emphasizes that the performance of one's rightful obligations, development of the virtues that purify character, and surrender to the Supreme can make the highest attainment accessible to those not entitled to every specialized Vedic rite. The difference of authority to perform a particular ritual should not be confused with an intrinsic difference in the possibility of release.
+
+Would this contradict the earlier assertion that knowledge is the principal means and actions are its accessories? The commentator answers that rightly performed actions themselves cultivate the necessary spiritual knowledge. More fundamentally, Brahma-vidyā itself works through the grace of the Supreme. Other authorized disciplines can likewise bring about the condition appropriate for that grace. Their final efficacy does not establish a rival independent power separate from the Lord. This completes verse 42.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.42 — Prapatti is open to all classes of persons**
+
+**Sanskrit mūla**
+
+> पुंभिः सिद्धाधिकारैः क्रतव इव निराकाङ्क्षभावं भजन्त्यः  
+> प्रोक्तास्त्रैवर्णिकार्हाः श्रुतिनयवशतो यद्यपि ब्रह्मविद्याः ।  
+> अस्तेयाद्यैः प्रपत्त्या परिचरणमुखैरप्यधीतैः स्वजातेः  
+> सर्वेऽपि प्राप्नुयुस्तां परगतिमिति तु ब्राह्मगीतादिसिद्धम् ॥ ४२ ॥
+
+**English translation of the verse**
+
+“Although, according to the rule of Vedic study, the Brahma-vidyās - like sacrifices - are said to belong to those of the three Vedic varṇas whose eligibility is already established and thus leave no further question about their qualified performers, nevertheless it is established by texts such as the Brahma-gītā that all persons can attain that supreme goal through prapatti, together with the virtues appropriate to their own station - non-stealing and the like, service and similar duties.”
+
+**English translation of the commentary**
+
+Having discussed the means to liberation and the auxiliaries of vidyā, Svāmi now asks who is qualified for upāsanā or prapatti. His point here is that everyone is eligible for prapatti.
+
+The Brahma-vidyās such as Sat-vidyā and Dahara-vidyā are connected with Vedic revelation. By the principles governing Vedic study and by the reasoning of the *Apaśūdrādhikaraṇa*, eligibility for these Vedic forms of meditation is traditionally assigned to members of the first three varṇas who have undergone Vedic study and thereby acquired the mantra-knowledge and ritual competence presupposed by the teaching. In that sense these vidyās, like Vedic sacrifices, have a defined class of qualified performers.
+
+Prapatti, however, is different. Scripture and Purāṇic teaching establish that persons outside that restricted Vedic eligibility can also attain the supreme goal. The source cites a Brahma-purāṇa passage in substance:
+
+> शरणं त्वां प्रपन्ना ये ध्यानयोगविवर्जिताः ।  
+> तेऽपि मृत्युमतिक्रम्य यान्ति तद्वैष्णवं पदम् ॥
+
+“Those who have taken refuge in You, though without the discipline of meditative yoga, also cross beyond death and reach that Vaiṣṇava abode.”
+
+Thus all are eligible for surrender.
+
+The verse mentions virtues such as non-stealing and forms of service proper to one's social station. An objection is raised: prapatti itself is a direct means to mokṣa, and other Brahma-vidyās too are direct means, but how could ordinary virtues such as non-stealing themselves be direct means? They are neither independent liberating vidyās nor, strictly speaking, formal limbs such as the standard components of prapatti.
+
+The answer is that the point is not to declare non-stealing and service formal limbs of prapatti. Rather, if one argues that a Śūdra lacks the Agnihotra and other varṇāśrama duties that function as auxiliaries to Vedic upāsanā, the response is that his own prescribed virtues and duties furnish the appropriate ethical preparation, just as a sannyāsin, who no longer performs household Agnihotra, nevertheless has the duties of his own āśrama. The mention of **अस्तेयाद्यैः** therefore answers an objection about fitness; it does not redefine the formal aṅgas of prapatti.
+
+The *Apaśūdrādhikaraṇa* denies a Śūdra independent eligibility for the Vedic Brahma-vidyās in the technical sense. Yet that does not exclude the special, separately established means of prapatti. A specific scriptural authorization cannot be cancelled by the more general rule concerning Vedic study. This is the commentator's understanding of Svāmi's intention.
+</details>

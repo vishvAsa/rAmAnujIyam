@@ -329,3 +329,90 @@ NA
 
 इति प्रपञ्च-[[मिध्यात्व|मिथ्यात्व]]-वादिनां सौगत-[[साम्यावादनम्|साम्यापादनम्]] ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.204. Nāyaka-sara, verse 59**
+
+**Mūla — Devanāgarī**
+
+> वेदा बुद्धागमाश्च स्वयमपि हि मृषा मानता चैवमेषां  
+> बोद्धा बुद्धिः फलं च स्थिरतदितरताद्यन्तरालं च बुद्धेः ।  
+> आतस्त्रैविद्यडिम्भान् ग्रसितुमुपनिषद्वारवाणोपगूढैः  
+> प्रायः प्रच्छादिता स्वा पटुभिरसुरता पौण्ड्रकाद्वैतनिष्ठैः ॥ ५९ ॥
+
+**Translation of the verse**
+
+The Vedas and Buddhist scriptures alike would themselves be unreal; so too their authority, their knower, the cognition they produce, its result, and the very opposition between permanence and impermanence in cognition. Thus, to swallow the immature students of the three Vedas, clever proponents of a counterfeit nonduality seem to have concealed their own hostility to the Veda beneath a breastplate of Upaniṣadic expressions.
+
+**Translation of Vedānta Deśika's commentary**
+
+Those who contend that distinctions among valid means, their objects, and related categories are established only through illusion have no substantive reason to adopt the teaching of the Upaniṣads instead of the doctrines of Yogācāra Buddhism and similar schools. Their adoption of Vedic language serves only to entice the uncritical. This is the purport of the verse beginning “the Vedas.” “Themselves” means their own nature; the particle “also” includes their functions and assisting causes. Their *mānatā* means their status as valid means of knowledge, and “in this manner” means that even the authority of both Veda and Buddhist scriptures is declared unreal.
+
+The Buddhist denies any enduring knower, so according to that school the knower is unreal. The nondualist likewise ends with an unreal knower: his self is pure experience and cannot in that condition be a distinct **knowing agent**, while the “I” experienced as the support of awareness is attributed to a transformation of ignorance. All cognition is declared unreal by the Madhyamika. For the *māyāvādin*, any cognition whose truth is to be **established by scripture** is distinguishable from the sole absolutely real thing precisely because it requires establishment.
+
+Further, the permanence which the nondualist ascribes to consciousness becomes imaginary if consciousness is held devoid of distinguishing characteristics; the momentariness proposed by Yogācāra Buddhism is equally imaginary on the nondualist account, because it makes the distinctive features of momentary cognitions, their objects, and their knowers unreal. “Result” includes speech, rejection and adoption of objects, and the other practical products of knowing. Thus the two positions approach the same outcome on every side.
+
+The author then speaks as though asking what reason remains for one to prefer the one doctrine over the other when so many consequences are alike. This is the force of the reference to people “concealed beneath the breastplate of the Upaniṣads.” The intended critique requires no additional technical gloss. An earlier formulation attributed to Yādavaprakāśa summarizes the parallel:
+
+> वेदोऽनृतो बुद्धकृतागमोऽनृतः प्रामाण्यमेतस्य च तस्य चानृतम् । बोद्धाऽनृतो बुद्धिफले तथाऽनृते यूयं च बौद्धाश्च समानसंसदः ॥
+>
+> “The Veda is unreal; scripture composed by the Buddha is unreal; the authority of each is unreal. The knower is unreal, and so are cognition and its fruit: you and the Buddhists stand in the same assembly.”
+
+Thus concludes the comparison of proponents of the world's unreality with Buddhists (verse 59).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 59 — A criticism of a position that denies every means of knowledge**
+
+The commentator argues that the proposed denial, if pressed consistently, destroys the very instruments through which its proponents seek acceptance. If the Vedas and the other sources of knowledge belong entirely to the sphere of false appearance, they are themselves false. Their claims to authority would also be false. Likewise the cognizer, the act of cognition, and the object known would all have to be unreal. How can a position arrived at by these means then claim to establish one conclusion as definitively true?
+
+The treatment invokes the Buddhist philosopher Śāntarakṣita in connection with the problem of describing cognition as permanent or momentary. The underlying criticism is that the argument cannot simply dispense with the distinctions required for a philosophical judgment and then continue relying upon those distinctions to defend itself.
+
+The author's polemic compares those presenting such a doctrine while sheltering under the terminology of the Upaniṣads to people concealed in a disguise. The point of the metaphor is that the doctrine's rejection of real distinction resembles, in the author's judgment, a Buddhist rejection rather than the real, qualified nonduality taught by the Veda. An allusion to Pauṇḍraka Vāsudeva, who impersonated Vāsudeva, is made to express the notion of imitation. These are the author's polemical comparisons, retained here as part of the work's argument.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.59 — The source compares radical Advaita with Buddhism on the unreality of scripture and cognition**
+
+**Sanskrit mūla**
+
+> वेदा बुद्धागमाश्च स्वयमपि हि मृषा मानता चैवमेषां  
+> बोद्धा बुद्धिः फलं च स्थिरतदितरताद्यन्तरालं च बुद्धेः ।  
+> आतस्त्रैविद्यडिम्भान् ग्रसितुमुपनिषद्वारवाणोपगूढैः  
+> प्रायः प्रच्छादिता स्वा पटुभिरसुरता पौण्ड्रकाद्वैतनिष्ठैः ॥ ५९ ॥
+
+**English translation of the verse**
+
+On these positions, the Vedas and the Buddhist scriptures are themselves false, and so too is their status as means of knowledge; the knower, cognition, its fruit, and such distinctions as the persistence or momentariness of cognition are likewise unreal. Therefore, says the polemical verse, skilled adherents of Advaita—likened to Pauṇḍraka—conceal what the author characterizes as their demonic affinity by sheltering behind the armor of the Upaniṣads, so as to win over those who have studied the Veda but not penetrated its meaning.
+
+**English translation of the commentary**
+
+The preceding verse established that distinctions such as the difference between jīva and Īśvara can be known only through scripture. In this verse Svāmi polemically argues that the radical unreality doctrines attributed to certain Advaitins resemble Buddhist positions.
+
+The commentary cites a verse of Yādavaprakāśa, also quoted in the *Śrutaprakāśikā*:
+
+> वेदोऽनृतो बुद्धकृतागमोऽनृतः प्रामाण्यमेतस्य च तस्य चानृतम् ।  
+> बोद्धाऽनृतो बुद्धिफले तथाऽनृते यूयं च बौद्धाश्च समानसंसदः ॥
+
+“The Veda is unreal; the scripture taught by Buddha is unreal; the validity of both is unreal. The knower is unreal, and the cognition and its fruits are likewise unreal. You and the Buddhists therefore sit, as it were, in the same assembly.”
+
+The point is comparative, not that the two systems are identical in every doctrine. In the Madhyamika Buddhist position as characterized here, Buddhist scripture is ultimately unreal; in the Advaita position under criticism, the Veda is likewise ultimately unreal as part of the empirical world. The validity of each scripture is then also unreal at the highest level. The knower is unreal, cognition is unreal, and the fruits of cognition—undertaking an action, withdrawing from it, or remaining indifferent—are all ultimately unreal.
+
+Whenever cognition arises in ordinary life, one of these three practical outcomes generally follows: *pravṛtti* (engagement or effort), *nivṛtti* (withdrawal), or *upekṣā* (indifference). The commentary says that on the positions being compared these too lack ultimate reality.
+
+The phrase *svayam api hi mṛṣā* is explained as including not only the textual form of the Veda or Buddhist scripture, but also its operation and the reasoning that supports its interpretation. The function of a word is to communicate its meaning.
+
+The expression concerning the “interval” between stability and its opposite refers to differing theories of cognition: Advaita allows cognition or consciousness a stable status in the relevant sense, whereas Buddhist momentariness makes cognitions momentary. Yet on the respective ultimate analyses criticized here, even those doctrinal differences are themselves treated as lacking the kind of independent reality ordinary discourse assumes.
+
+The latter half of the verse is intentionally polemical. The source says that Advaitins, whose doctrine it regards as resembling Buddhism in many respects, protect themselves with the “armor of the Upaniṣads” and thereby attract Vedic students who know recitation but lack training in reasoning and interpretation. The commentary connects this with the expression *vedavāda-cchadma-pracchanna-bauddha* used in the *Śrībhāṣya* when criticizing Yogācāra: “Buddhists concealed under the guise of Vedic speech.”
+
+Pauṇḍraka Vāsudeva claimed, according to the traditional narrative, “I alone am the true Vāsudeva.” The verse compares Advaitins to Pauṇḍraka because they say that the jīva and Brahman are ultimately one. The expression *prāyaḥ pracchāditā* is explained as implying “largely concealed”: one who understands the Upaniṣadic teaching correctly, according to the commentator, will recognize the Buddhist-like consequences attributed to this form of Advaita.
+
+**Editorial note:** The supplied transcript repeats verse 3.59 and its commentary verbatim under the same source marker 3.204. The duplicate has been omitted as transcript repetition.
+</details>

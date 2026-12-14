@@ -1438,3 +1438,132 @@ title = "008 बोद्धा कर्ता"
 
 इत्य् आत्मनः कर्तृत्वादि ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.78. The self knows, acts, and enjoys (verse 8)**
+
+**Mūla — Devanāgarī**
+
+> बोद्धा कर्ता च भोक्ता दृढमवगमितः प्रत्यगर्थः प्रमाणैः  
+> कर्तृत्वाभाववादे स्वयमिह भगवानान्यपर्यं त्वगायत् ।  
+> कर्ता शास्त्रार्थवत्त्वात्कृतिषु च स पराधीन आभाषि सूत्रैश्चित्रैः कर्मप्रवाहैर्यतनविषमता सर्वतन्त्राविगीता ॥ ८ ॥
+
+**Translation of the mūla**
+
+The inward self is firmly established by valid evidence as knower, doer, and enjoyer. When agency is denied, the Blessed Lord himself explains the contrary meaning. The aphorisms proclaim the self an agent because otherwise scripture would be purposeless, while also affirming his dependence in acting. Different streams of karma account for unequal exertions, a fact not disputed among the systems.
+
+**Translation of the author's commentary**
+
+Some philosophers make knowing and the like properties only of the internal organ, assigning the self the status of mere witness. Others allot agency to primordial nature and only enjoyment to the self; the Gītā passage beginning “With respect to effect and instruments” is offered in support. Against them the author says “knower.” The three kinds of valid evidence firmly disclose that all three characters belong to the self; one cannot deny even a single one, much less all three. False reasoning can be marshalled to deny anything whatsoever, but cannot displace the evidence. If some texts seem to deny agency, what is to be done? “When agency is denied” points out that the Lord himself explains what his apparent denial means. “Himself” means precisely the speaker of the agency-denying passage indicates its intent; “Blessed Lord” stresses his unrivaled trustworthiness. The reference covers the sequence in the Gītā beginning:
+
+> पञ्चैतानि ... न स पश्यति दुर्मतिः ।
+
+“These five ... the person of distorted understanding does not see.” [The source cites the opening and conclusion of the connected Gītā argument rather than the complete sequence.] The Vedānta aphorisms, having established self-agency, teach only its dependence on another. “Because scripture would otherwise be purposeless” is their rationale. If agency is a genuine property of the self yet is dependent, why is it not constant like selfhood? “Different karmas” answers that the variety of karmic streams supplies the varying occasions for effort. No philosophical system has grounds to object to that distinction. [End of verse 8: Knowing, agency, and enjoyment.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 8 — The self knows, acts, and experiences; these properties are not simply functions of the internal organ (scans 105–106)**
+
+The substantive nature of the self is now reaffirmed. Valid means of knowledge establish that the inward self is a knower (*boddhā*), agent (*kartā*), and experiencer (*bhoktā*) of pleasure and pain. No legitimate examination of perception, inference, or scripture requires abandoning these characteristics. The person who performs an action is the person who bears its result; the knower who understands what ought to be done is not other than the agent who attempts it or the experiencer of the outcome.
+
+Some passages of the *Bhagavad Gītā* are invoked to say that the individual self is not an agent. The commentary replies that the Lord himself supplies the governing intention of such statements. The denial concerns the misconception of completely **independent** agency. The self acts, but is not absolutely autonomous: in exerting its agency it remains dependent upon the Supreme Lord. This dependence is taught by the Brahma-sūtra:
+
+> परात्तु तच्छ्रुतेः ।
+
+**Translation:** But [that agency depends] on the Supreme, because scripture teaches it.
+
+The variety of individual undertakings is also admitted. Selves have beginningless streams of deeds with varied and differing tendencies. These past actions provide conditions for the diversity of effort, volition, and experience seen among different embodied beings. The fact that the Lord is the ultimate regulator of events does not eliminate the distinctive role of individual past actions as subsidiary causes.
+
+The commentary locates its interpretation between several competing accounts. Non-qualified Advaita may admit consciousness as the self's essence but deny that cognition, desire, and effort are genuine attributes of the self. Vaiśeṣikas admit knowledge as a property inhering in the self but do not identify the self's essential nature with consciousness. The Dvaita position described here attributes the cognitive qualities under dispute to the internal instrument rather than to the conscious self as such. The present doctrine instead accepts that the self is consciousness by nature and is also the bearer of cognitive and volitional attributes.
+
+This distinction matters practically: the same subject knows, wishes, acts, and experiences the fruit of action. The plurality and variety of those acts are not denied because the Supreme governs them. When the Gītā denies agency in a particular formulation, it must be read together with the recognition that all activities ultimately depend upon the Supreme. That dependence does not negate the finite agent's participation. This concludes verse 8.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.8 — The jīva is knower, agent, and experiencer; its agency is dependent on Īśvara**
+
+**Sanskrit mūla**
+
+> बोद्धा कर्ता च भोक्ता दृढमवगमितः प्रत्यगर्थः प्रमाणैः  
+> कर्तृत्वाभाववादे स्वयमिह भगवान् आन्यपर्यं त्वगायत् ।  
+> कर्ता शास्त्रार्थवत्त्वात् कृतिषु च स पराधीन आभाषि सूत्रैः  
+> चित्रैः कर्मप्रवाहैर्यतनविषमता सर्वतन्त्राविगीता ॥ ८ ॥
+
+**English translation of the verse**
+
+The inward self is firmly established by the means of knowledge as a knower, an agent, and an experiencer. Where Bhagavān himself speaks of the absence of agency, he declares another intended meaning. The self must be an agent for scriptural injunctions to have purpose; yet in its actions it is dependent upon the Lord, as the Sūtras teach. The inequality of effort and activity arises from the diverse streams of prior karma, a point not rejected by any system.
+
+**English translation of the commentary**
+
+This verse states two connected truths: the jīva has agency, and that agency operates under the determination and sanction of the Supreme Self. There is therefore no contradiction between real agency in the jīva and dependence upon Īśvara.
+
+The Sāṃkhyas hold that the self is mere consciousness without qualifying attributes and without agency; the *mahat* or buddhi principle, a transformation of prakṛti, is the actual agent. Their view was discussed earlier in the first *sāra* and is again rejected here in order to establish agency in the jīva.
+
+By scripture and the other means of knowledge, the **प्रत्यगर्थ**, individual inward self, is established as **बोद्धा**, knower, **कर्ता**, agent, and **भोक्ता**, experiencer of results. Where Bhagavān in the *Gītā* uses words that seem to deny agency, such as:
+
+> अहंकारविमूढात्मा कर्ताऽहमिति मन्यते
+
+“The self deluded by ego thinks, ‘I am the agent,’”
+
+Bhagavān himself supplies the intended alternative meaning: the saṃsāric jīva's agency is not independent or intrinsic in the sense of being unconditioned by prakṛti, karma, and divine governance.
+
+The jīva must nevertheless be an agent **शास्त्रार्थवत्त्वात्**, because only then can scriptural injunction and prohibition have purpose. The Sūtras likewise teach that the jīva is the agent and, at the same time, that its activity is dependent on the Lord.
+
+The diversity of effort - one person acting in one way and another in another way - is explained by the diverse streams of prior karmas. This is not a peculiarity rejected by other systems; the general fact that prior causes account for inequalities in present effort is widely admitted.
+
+**Objection of the Sāṃkhya.** Cognition and the other attributes belong to prakṛti. The *mahat* principle, a transformation of prakṛti, possesses cognition, desire, effort, and related qualities. The self is only a witness, meaning one merely present in proximity. Some Sāṃkhyas therefore say that agency belongs to prakṛti and that the self has only experiencership. The *Gītā* itself says:
+
+> कार्यकारणकर्तृत्वे हेतुः प्रकृतिरुच्यते ।
+
+“Prakṛti is said to be the cause with regard to the agency involved in effect and instrument.”
+
+And it says:
+
+> पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ।
+
+“The puruṣa is said to be the cause with regard to the experience of pleasure and pain.”
+
+Therefore, the opponent argues, the jīva has no agency.
+
+**Reply.** It is incorrect to deny agency to the self. Upaniṣadic passages, including those of the *Bṛhadāraṇyaka*, explicitly present the conscious self as the one who knows, acts, and experiences. For example:
+
+> एष हि द्रष्टा
+
+“This indeed is the seer.”
+
+And the *Taittirīya* says:
+
+> विज्ञानं यज्ञं तनुते
+
+“Consciousness [the conscious self] performs the sacrifice.”
+
+Perception, inference, and scripture together establish knowing, agency, and experiencership in the self. They must therefore be accepted.
+
+**Objection.** Sāṃkhyas possess inferential arguments establishing those features in prakṛti rather than the self.
+
+**Reply.** Svāmi has already refuted those in detail. By bad reasoning almost anything can be obscured; such sophistical inference cannot overturn the stronger means of knowledge.
+
+**Objection.** But scripture, including the *Gītā*, sometimes denies agency to the self.
+
+**Reply.** The very Lord who utters the apparent denial explains what is denied. The statement **अहंकारविमूढात्मा कर्ताऽहमिति मन्यते** does not deny all agency in the jīva; it denies the deluded notion of independent, self-sufficient agency. Elsewhere Bhagavān lists the jīva itself among the factors in action:
+
+> अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् ।  
+> विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥
+
+“The locus, the agent, the several instruments, the diverse separate activities, and the divine factor as the fifth.”
+
+Here **कर्ता**, “agent,” refers to the jīva. Thus the *Gītā* does accept its agency.
+
+The *Śārīraka-śāstra*, the Vedānta of the *Brahmasūtras*, also establishes agency in the individual self and then explains that this agency is dependent upon Īśvara. Scriptural command can become meaningful only when addressed to a conscious agent. An injunction operates by producing cognition and through that cognition directing the subject into action. Insentient prakṛti cannot be the addressee of such command. Therefore the jīva is the agent, and the same jīva receives the fruit of the action. In a later section the Sūtras then teach that this jīva's agency is governed by Īśvara's sanction.
+
+**Objection.** If agency depends upon the Supreme Self, why is it not identical in every jīva? If it were identical, how could their actions differ?
+
+**Reply.** Divine dependence does not imply uniformity. The Lord is impartial, but the streams of beginningless prior karma belonging to the jīvas differ. Because those karmic streams differ, the capacities and efforts arising under divine governance differ, and consequently actions differ. Thus there is no defect in saying that the jīva's agency is real yet dependent upon the Supreme Self.
+</details>

@@ -1118,3 +1118,155 @@ title = "034 नेत्रादेर्दीपिकादेरिव न
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.34. The sense organs are not established as elemental merely through their objects**
+
+**Mūla — Devanāgarī**
+
+> नेत्रादेर्दीपिकादेरिव नियमयुतं तैजसत्वादिसाध्ये
+> रूपादिग्राहकत्वं यदि करणतया स्यादसाधारणत्वम् ।
+> तत्साहाय्यं त्वसिद्धं भवति गमकतामात्रमप्यञ्जनादौ
+> अक्षाहङ्कारिकत्वं श्रुतिपथनिपुणैर्घोषितं नैव बाध्यम् ॥ ३४ ॥
+
+**Translation of the mūla**
+
+If one tries to establish that sight and the other senses are made of fire and the other elements, as lamps and similar things supposedly are, on the ground that each apprehends colour and its own specific objects under a definite restriction, then if the ground means being an instrument of cognition it is peculiar to the subject and absent from the example. If it means mere assistance, that is not established; and mere indication or disclosure is inconclusive even in the case of collyrium and the like. The teaching of those thoroughly acquainted with scripture, that the senses arise from *ahaṃkāra*, is therefore not overturned.
+
+**Translation of the author's commentary**
+
+The opponents of the material-causal account of primordial matter and its transformations have been refuted. Now the author answers those who maintain that the sense organs themselves are made directly of the physical elements, like bodily parts. “With restriction” means exclusively: each sense is specified as not apprehending the other sensory objects. Thus the proposed inference is: “The eye is made of fire, because it is a substance that apprehends colour but not taste and other objects, like a lamp.” Similarly the tactile organ is inferred to be made of air because it perceives touch alone among the sensory objects, as air brings out the coolness of water adhering to the body. The organ of taste is inferred to be watery because it apprehends taste alone, by comparison with water between the teeth. The sense of smell is inferred to be earthy because it alone perceives smell, by comparison with neem bark and other agents bringing out the scent of sandalwood, saffron and similar substances.
+
+For the ear the proposed inference to an origin in ether takes further forms: “The ear apprehends a quality belonging to the same subordinate class of quality as its own quality, because it is an external sense, like the eye.” Or: “Sound is grasped by a sense possessing a homogeneous quality belonging to the same subordinate class, because sound is the qualifying object which determines an external sense, like colour.” Or simply: “Sound is grasped by an elemental sense, because it is an object defining an external sense.” Again: “The ear is elemental because it is an external sense, like the eye”; “ether can produce a sense because it is an element, like other elements”; or “apprehension of sound employs an elemental sense, because it is apprehension of the object determining an external sense, like apprehension of colour.”
+
+The author first examines the alternatives for the reasons in the first four inferences, and criticizes them through “if as an instrument” and subsequent words. An instrument in the strict sense is that in whose presence the effect definitely takes place; a sense organ fulfils this function under its particular conjunction or contact with the object.
+
+One might cite the verse:
+
+> उद्विग्नो ह्यन्धकारेण कश्चिदेवं ब्रवीत्यपि । किं चक्षुषा ममैतेन दृष्टं दीपेन यन्मया ॥
+
+“Someone distressed by darkness might indeed say: ‘What use is this eye of mine? It is the lamp that has enabled me to see!’”
+
+Since someone can thus call a lamp the chief aid to sight, why claim that the reason is peculiar to the subject and absent from a similar example? The answer is this. Different species of living beings can see colours and the like without light; even human beings may do so in darkness, either correctly or through altered apprehension. Accordingly we can rely upon the well-established distinction that an organ is an instrument in the principal sense, while a lamp is an auxiliary, and frame the relevant alternatives consistently.
+
+The author criticizes the other alternative with “but its assistance is unestablished.” It is not shown that the senses stand merely as auxiliaries, like lamps, relative to some other instrument. If one says their auxiliary character is established relative to a lamp, then the knower and the known could equally be classified as auxiliaries, since both assist the production of cognition. It may be replied that, even with knower and known present, cognition sometimes fails to arise. But this shows at most that they are not instruments in the strict sense; their auxiliary character remains established. Nor does cognition invariably arise from a lamp alone merely because the lamp is present. If it arises when there is a distinctive sense-contact, the same reply makes the inference inconclusive in the case of knower and known.
+
+This also defeats the proposal that one may disregard the distinction between being an instrument and being an auxiliary and take the reason to mean no more than “a substance that brings colour and the like to cognition.” The author expresses this with “it occurs” and the following phrase. The word “and so forth” includes the knower and similar factors. Suppose the opponent limits the role of collyrium to the removal of an obstruction where perception would otherwise fail. No, for assistance is observed also when an auxiliary bestows a capacity in otherwise difficult cases, as with a concealed or extremely minute object. If the definition of an auxiliary is that it confers a capacity, the same explanation could be imagined for a lamp. If it is said that a lamp acts by its mere presence, we may say the same of the other auxiliary, since no decisive distinction has been established.
+
+There are also those who think that cognition of colour and the like sometimes arises from defects of the relevant senses, and who define an instrument as “what directly brings about valid cognition only in conjunction with the body.” Their reason is inconclusive even with reference to those defects, since the defects are not admitted to be made of fire and the other specific elements as proposed.
+
+The example of water between the teeth is inappropriate. Something that modifies the object is not thereby shown to be a revealer of taste. Water between the teeth does not help without modifying what is being chewed. If that were enough to make it a revealer of taste, why should fire and other agents that generate taste, smell and similar qualities not all become revealers on that account?
+
+Air, too, when moving forcefully, strikes small particles of water and carries them into bodily pores. Their coldness is perceived distinctly because water-particles enter the tactile organ in varying degrees. If this is enough to make air a revealer of touch, why not also say that air, which assists the apprehension of smell, reveals smell? The inference to the earthy nature of the organ of smell would then be insecure.
+
+When the elemental constitution of the four earlier senses has not been established, inferences to the elemental character of hearing built upon them as examples lose their foundation. The proposition that ether produces a sense is likewise improper: on the opponent's own doctrine the ear is not an effect produced from ether as a distinct material entity. And the reason “because ether is an element” is inconclusive, since pots and similar elemental products furnish counterexamples to such an unrestricted claim.
+
+Further, if visible eyeballs and other ordinary objects are made the subject, their specific forms and observable colours show that they are earthy, so that the proposed inference is contradicted by established knowledge. It will be argued later that the organ as distinct from its visible bodily seat cannot be established through inference alone. Even if some organ beyond the physical seat is admitted through inference based on general observation, its origin in *ahaṃkāra* is taught in scripture and remains uncontradicted. The teaching attributed to Hiraṇyagarbha that the sense organs are particular modifications of *ahaṃkāra* accords with this. Consequently contradiction remains even if the scripturally established senses are taken as subjects of the rival inference.
+
+A counter-inference is also possible: “The external senses are non-elemental, because they are senses, like the mind.” Or, by taking the organs individually, “the eye is not made of fire,” and similarly for the rest, with the same reason and example. The other organs, such as the nose, can alternatively serve as examples against one another. The presence or absence of a decisive counterexample is equal on both sides, since it is easy to produce such arguments merely by following whichever illustration one selects.
+
+The author expresses the contradiction by scripture affecting the opponents' inferences in “the derivation of the senses from *ahaṃkāra*.” “Those expert in the path of scripture” refers to Manu, Parāśara, Bādarāyaṇa and others. “Declared” means stated clearly in numerous places. “Cannot be overturned” means cannot be contradicted by weak inferences and statements concerned with some different subject. Thus ends section 34.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 34 — The senses are not material products of the respective gross elements (scans 57–58)**
+
+It has already been established that *prakṛti*, which is the body of the Supreme Self, is the fundamental material cause of the world. In the discussion of creation the senses were said to arise from *sāttvika ahaṃkāra*. The author now defends that position against the Vaiśeṣika suggestion that each sense must be produced from the element whose particular quality it apprehends.
+
+**Recoverable Sanskrit phrases:**
+
+> नेत्रादेर् दीपिकादेरिव नियमयुतं तैजसत्वादिसाध्ये  
+> रूपादिग्राहकत्वं यदि करणतया स्यादसाधारणत्वम् ।  
+> तत्साहाय्यं त्वसिद्धं भवति ... अञ्जनादौ ... ।  
+> ... अक्षाहंकारिकत्वं श्रुतिवचननिपुणैर्घोषितं नैव बाध्यम् ॥३४॥
+
+**Translation of the Subodhinī.** The Vaiśeṣikas assign the five senses to the five elements respectively, regarding them as *bhautika*, elemental products. For example, they infer that the visual sense arises from fire because it apprehends visible form, just as a lamp makes form visible. But the expression “apprehends visible form” needs to be examined. If it means that the visual organ is the **instrument** (*karaṇa*) through which the cognition of form is produced, the proposed example fails: a lamp is an auxiliary to seeing, not the internal instrument of visual cognition. The reason offered thus lacks the necessary matching status in its example.
+
+If instead the reason is merely “being an auxiliary to the cognition of form,” the reason does not apply to the subject, for the visual sense is itself the instrument of vision, not merely a peripheral auxiliary. If, again, one broadens the reason to “being causally relevant to the cognition of form” so that it covers both sense and lamp, it becomes overinclusive. Eye ointment and other substances that aid vision may also be causes in that broad sense, without having been shown to arise from the fire element. The proposed inference suffers from *asiddhi*, *vyabhicāra*, or failure of the example, depending on the interpretation adopted.
+
+There are ordinary common causes, special instrumental causes, and auxiliary causes in an operation. The instrument proper is distinguished from the others. In sight, the subtle visual faculty is the instrument; the lamp is an auxiliary. Consequently the analogy between the eye and a lamp is not proof that the sense is itself a product of fire.
+
+The account that the senses arise from *ahaṃkāra*, taught by authorities conversant with the Veda, including Manu, is not displaced by these arguments. The cited expression is:
+
+> तैजसानिन्द्रियाण्याहुः ।
+
+**Translation:** “They declare the senses to be [products of] the *taijasa* [principle].”
+
+[Here *taijasa* is the technical designation connected with the appropriate mode of *ahaṃkāra* in the source's account of creation; it should not be conflated with the Vaiśeṣika claim that the visual faculty is a product of gross physical fire.] This concludes verse 34.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.34 — The senses do not arise individually from the gross elements**
+
+**Mūla**
+
+> नेत्रादेर्दीपिकादेरिव नियमयुतं तैजसत्वादि साध्ये रूपादिग्राहकत्वं यदि करणतया, स्यादसाधारणत्वम् ।  
+> तत्साहाय्यं त्वसिद्धं भवति गमकतामात्रमण्यञ्जनादौ अक्षाहङ्कारिकत्वं श्रुतिपथनिपुणैर्घोषितं नैव बाध्यम् ॥ ३४ ॥
+
+**Translation of the verse**
+
+If the restricted apprehension of colour and other sensible properties by the eye and so forth is offered to establish that each is constituted of fire and the respective elements, as a lamp is, and “apprehending” is understood as being the instrument of cognition, the reason is too exclusive to support the inference. If it means aiding the instrument, that is not established; if merely contributing somehow to perception, it applies also to eye-salve and similar things. Hence the scripturally declared origin of the senses from *ahaṃkāra*, taught by those skilled in the Vedic tradition, remains unrefuted.
+
+**Translation of the commentary**
+
+The preceding verse refuted Cārvāka denial of causality; those thinkers are *ākasmikatvavādins*, advocates of causeless or accidental occurrence. Before that the Buddhists' doctrine, and earlier the Sāṃkhyas' and Vaiśeṣikas' accounts of creation through primordial matter or atoms, had been criticized. Verse 17 set out the process of *pañcīkaraṇa*, the fivefold elemental combination, and the subsequent discussion rejected rival theories of creation. Svāmi now establishes the creation of the sense faculties as understood in our doctrine and refutes other accounts.
+
+The logicians admit five external cognitive senses and an internal sense, mind (*manas*). They do not recognize five distinct organs of action (*karmendriyas*). Vedāntins, however, accept the five organs of action, beginning with speech, so our total is eleven senses. The senses originate from *ahaṃkāra*, according to our doctrine. The logicians instead explain the five external faculties as derived one by one from particular gross elements, and regard the mind as eternal and unproduced. Svāmi presents five inferences used in their argument.
+
+First:
+
+> चक्षुः तैजसम् रसाद्यग्राहकत्वात् रूपग्राहकत्वात् दीपवत् ।
+
+“The eye originates from fire, because it does not apprehend taste and other properties but does apprehend colour, as a lamp does.”
+
+Second:
+
+> त्वगिन्द्रियं वायवीयम् स्पर्शादिषु मध्ये स्पर्शस्यैव ग्राहकत्वात् । अङ्गसङ्गिसलिलशैत्याभिव्यञ्जकवायुवत् ।
+
+“The tactile organ is derived from air, because, among touch and the other sensible qualities, it apprehends touch alone, like the air that makes manifest the coldness of water adhering to the body.”
+
+Third:
+
+> रसनेन्द्रियं जलीयम् रसादिषु मध्ये रसस्यैवाभिव्यञ्जकत्वात्, दन्तान्तस्तोयवत् ।
+
+“The tongue is derived from water, because among taste and other sensible qualities it reveals taste alone, like water present between the teeth.”
+
+Fourth:
+
+> घ्राणेन्द्रियं पार्थिवम् गन्धस्यैवाभिव्यञ्जकत्वात् चन्दनकुङ्कुमादिगन्धाभिव्यञ्जकनिम्बत्वगादिवत् ।
+
+“The organ of smell is earthy, because it reveals odour alone, like the rind or bark that makes manifest the fragrance of sandalwood, saffron and the like.”
+
+[**Textual note:** The Tamil explanation identifies the example as a citrus peel, but the transmitted Sanskrit reads **निम्बत्वग्**, neem bark or rind. The Sanskrit has been retained, and the difference should be borne in mind.]
+
+Fifth:
+
+> श्रोत्रं नभः गुणावान्तरजात्या स्वगुणजातीयगुणग्राहकम् बाह्येन्द्रियत्वात् चक्षुरादिवत् ।
+
+“The auditory faculty is ether itself, or apprehends a quality belonging to the same class as its own quality, because it is an external sense like the eye.”
+
+The fifth argument differs from the others: the logicians do not say hearing is *produced from* ether; they identify ether itself, as delimited by the ear-region, with the auditory faculty. The peculiar details of this fifth inference are not discussed here. Svāmi also reports related inferences that take sound and other sensible qualities as subjects or cognitions of those qualities as subjects, in order to prove that the senses are elemental products.
+
+We must examine the expression **रूपादिग्राहकत्वम्**, “apprehension of colour and the other sense qualities,” on which their first four inferences depend. Does it mean (1) being the instrument producing cognition of a sensible quality; (2) assisting the instrument of cognition; or (3) contributing to apprehension in some unspecified way? Svāmi tests and rejects all three alternatives. The fifth inference does not turn on this ambiguity, because that one does not employ the expression *grāhakatva* in the same way.
+
+If the first meaning, instrumental agency (*karaṇatva*), is intended, the reason is afflicted by the defect called **असाधारणत्वम्**, a reason not established in the proposed example and incapable of supporting the intended comparison. The first inference offers a lamp as an example of an instrument apprehending colour. But a lamp is not the perceptual organ itself. An instrument in the relevant sense is that in whose presence, under appropriate conditions, the cognition arises; the sense organ, in relation to its object, has this role. A lamp's mere presence does not guarantee visual cognition. Therefore **रूपादिग्रहणकरणत्वम्**, the particular instrumental agency attributed to the eye, is absent in the example of the lamp. The inference fails.
+
+Under the second interpretation *grāhakatva* means assisting the thing which serves as the instrument of cognition. But the senses are themselves the instruments. How could a sense be its own subsidiary aid? Nothing can stand as its own separate assistant. If the lamp is treated as the primary instrument and the eye as its assistant, one would attribute instrumental agency to the lamp rather than the required sense-specific *grāhakatva*; the intended distinction is lost. The reason is again unsuitable. Furthermore such auxiliary involvement can be attributed even to the sensible object itself; since the object need not be fiery as claimed, the inference becomes inconclusive (*anaikāntika*, the reason occurring where the conclusion is absent).
+
+Under the third interpretation the word merely means “helping cognition of colour in any way whatsoever.” But eye-salve (*añjana*) also helps vision: if a person has difficulty discerning visible things through an impairment, applying a suitable salve may aid sight. That does not make eye-salve a fiery substance in the sense the logicians wish to establish. The inferential reason is therefore again found in cases lacking the proposed property, giving the same defect of inconclusiveness.
+
+Thus the cited inferences cannot prove that external senses are formed from their respective elements. Svāmi also offers a counter-inference:
+
+> बाह्येन्द्रियाणि अभौतिकानि इन्द्रियत्वात् मनोवत् ।
+
+“The external senses are not products of the gross elements, because they are senses, like the mind.”
+
+The logicians themselves accept that the internal sense, mind, is not produced from the gross elements. By analogy there is no necessity that the remaining external senses be such products. Thus the Vedic doctrine declared by authorities such as Manu and Parāśara—that the sense faculties arise from the sāttvika aspect of *ahaṃkāra*—remains secure.
+
+In grammatical sequence, **नेत्रादेः ... तैजसत्वादि साध्ये**, when one seeks to prove that the eye and other senses are fiery and so on; **दीपिकादेरिव**, as with a lamp and similar cases; **नियमयुतं रूपादिग्राहकत्वम्**, the restricted apprehension of colour and corresponding qualities. **करणतया यदि**, if this means being the instrument, **असाधारणत्वं स्यात्**, the reason has the stated defect. **तत्साहाय्यं तु असिद्धं भवति**, assisting that instrument is not established of a sense in the way proposed. **गमकतामात्रम्**, if simply contributing to cognition is intended, **अञ्जनादौ अपि**, the reason appears even in eye-salve and similar objects, resulting in inconclusiveness. The conclusion **अक्षाहङ्कारिकत्वम् ... नैव बाध्यम्** therefore stands: the origin of the senses from sāttvika *ahaṃkāra* proclaimed by those proficient in scripture cannot be overturned.
+</details>

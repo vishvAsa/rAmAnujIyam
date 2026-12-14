@@ -159,3 +159,66 @@ title = "035 तोये दृष्टम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.395. Guṇa-sara, verse 35**
+
+**Mūla — Devanāgarī**
+
+> तोये दृष्टं स्वभावाद् घृतकनकमुखे पाकजन्यं द्रवत्वं  
+> तैलादौ नैव पाकानुगम इति भवेत्तादृशावंशकॢप्तिः ।  
+> भस्मीभावाद्यनर्हे यदुत कणभुजा सूत्रितं तैजसत्वं  
+> हैमादिश्लिष्टभौमावयवनयविदामित्थमेतन्न हृद्यम् ॥ ३५ ॥
+
+**Translation of the verse**
+Fluidity is observed as natural in water, but in ghee, gold, and similar substances it arises through heating. In oil and certain other substances it is not dependent on heating; their particular composition must be understood accordingly. Kaṇāda's claim that things such as gold, which do not turn to ash, are essentially fiery is unconvincing to those who recognize earthly particles conjoined with gold and the like.
+
+**Translation of Vedānta Deśika's commentary**
+He explains the distinction between natural and acquired fluidity with **“In water.”** Fluidity is perceived as belonging naturally to water. In ghee, gold, and other such materials fluidity is observed to arise through heating or cooking. Both cases should be acknowledged just as they appear. In the case of oil and certain other things, no such dependence upon heating is observed; their own particular constitution therefore must be allowed for. After recounting these observable facts, he reports and criticizes a further thesis accepted by Kaṇāda. Kaṇāda treats gold and similar substances as belonging to the fiery element because their fluid condition survives even intensive contact with fire and they do not turn to ash in the expected way. This inference is unstable: particles of earthly material associated with gold likewise remain without turning to ash under intense heating. If those adhering components are nonetheless regarded as earthly, their behavior provides no conclusive reason to classify gold itself as intrinsically fiery. The inference fails because the proposed mark occurs in a class the proponent does not regard as fiery. Further discussion of the matter has been given extensively by the author in his *Nyāya-pariśuddhi*, and is therefore not repeated here. Thus the distribution of naturally inherent and heat-produced fluidity is explained.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 35 — Natural and acquired liquidity; the case of gold**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> तोये दृष्टं स्वभावाद् घृतकनकमुखे पाकजन्यं द्रवत्वं तैलादौ नैव पाकानुगम इति भवेत्तादृशाबंशकॢप्तिः ।  
+> भस्मीभावाद्यनर्हे यदुत कणभुजा सूत्रितं तैजसत्वं हैमादिश्लिष्टभौमावयवनयविदामित्थमेतन्न हृद्यम् ॥ ३५ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Fluidity is observed naturally in water and is brought about by heating in clarified butter, gold, and similar substances. But oils and other substances do not show the same dependence on heating, so that explanation cannot be applied universally. The Vaiśeṣika classification of gold as fiery because it is resistant to reduction to ash is unpersuasive if its composition includes earthy constituents.
+
+
+The distinctions within the commonly recognized phenomenon of liquidity remain intelligible whether liquidity is treated as a distinct attribute or explained through more basic qualities. Water has liquidity in its natural condition; this is called *sāṃsiddhika-dravatva*, natural or inherent liquidity. Clarified butter, molten gold, and similar substances acquire fluidity in association with heat; this is described as *naimittika-dravatva*, liquidity dependent on a particular occasion or cause.
+
+With oil and similar substances, the explanation should take account of their constituent conditions; it is not always necessary to derive their ordinary fluidity from a new act of heating. Associated watery constituents and the specific mixture provide the relevant explanation where applicable.
+
+A Vaiśeṣika aphorism classifies gold with fire or fiery substance on the ground that it does not become ashes when exposed to intense heat. The author objects. Gold possesses heaviness and a yellow color, signs requiring acknowledgement of an earthy constituent; the fact that its material structure resists conversion into ashes does not make it wholly fiery. Some earthy materials are quickly consumed or reduced to ashes, others slowly, while still others resist such destruction under the conditions employed. This difference in susceptibility is not a reason to eliminate their earthy character. Gold is therefore not proved to be fire simply because it melts without ordinarily turning into ashes. The topic had already been considered earlier.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.35 — Natural and adventitious fluidity; gold is not thereby fire**
+
+**Sanskrit mūla**
+
+> तोये दृष्टं स्वभावाद् घृतकनकमुखे पाकजन्यं द्रवत्वम्  
+> तैलादौ नैव पाकानुगम इति भवेत् तादृशावंशकॢप्तिः ।  
+> भस्मीभावाद्यनर्हे यदुत कणभुजा सूतितं तैजसत्वम्  
+> हेमादिश्लिष्टभौमावयवनयविदामित्थमेतन्न हृद्यम् ॥ ३५ ॥
+
+**English translation of the verse**
+
+Fluidity observed in water is natural; in ghee, gold, and similar substances it may arise through heating. Since oil and related things are fluid without such heating, one may posit a share of a naturally fluid constituent there. The Vaiśeṣika inference that gold is fiery because, even under heat, it does not behave like ordinary earth reduced to ash is not convincing to those who understand the intermixture of earthy constituents with gold and similar substances.
+
+**English translation of the commentary**
+
+Water possesses natural fluidity. Ghee and gold become fluid through the influence of fire, so their fluidity may be called heat-produced. Oil, however, is fluid without being melted by fire; one may therefore explain its state through the presence of an appropriate naturally fluid constituent rather than through a universal independent quality of precisely the same type in all cases.
+
+Vaiśeṣikas argue that gold should be classified as a fiery substance because when subjected to fire it melts but is not destroyed like ordinary earth or reduced to ash. Svāmi rejects the inference. Earthy parts may be mixed with gold, and the different constituents of a composite need not all undergo identical destruction under the same treatment. Conversely, the persistence of fluidity in the metallic part does not prove that gold as a whole belongs to the elemental class “fire.”
+
+The expression **भस्मीभावाद्यनर्हे** refers to the absence of the kind of destruction that would turn the substance to ash under heating. The commentary's conclusion is that gold may still be treated in relation to earth and mixed earthy constituents; its melting behavior does not by itself establish *taijasatva*.
+</details>

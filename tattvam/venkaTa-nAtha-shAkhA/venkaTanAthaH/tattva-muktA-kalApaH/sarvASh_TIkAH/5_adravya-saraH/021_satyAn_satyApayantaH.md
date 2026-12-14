@@ -187,3 +187,70 @@ title = "021 सत्यान् सत्यापयन्तः"
 [[चतुभ्यो॑|चतुर्भ्यो]] व्यतिरिक्तार्थ-प्रहाणे हेतुर् न भवतीत्य् [[अर्थ|अर्थः]] ॥  
 इति सौगतोक्त-शब्द-क्लम् इङ्ग [[??]] ॥ २१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.381. Guṇa-sara, verse 21**
+
+**Mūla — Devanāgarī**
+
+> सत्यान् सत्यापयन्तः कतिचन चतुरः स्पर्शरूपादिधातून्  
+> शब्दं स्वार्हाक्षसिद्धं चतुरधिकरणं प्राहुरेभ्यो न भिन्नम् ।  
+> किं तद्भेदाप्रतीतेः प्रबलविहतितस्संमतैक्यप्रमातः  
+> स्वाच्छन्द्याद्देशनाया विभवत इति वा वीक्ष्य शिष्टा विजह्युः ॥ २१ ॥
+
+**Translation of the verse**
+Some acknowledge four material elements characterized by touch, color and the rest, but say that sound, known by its own faculty of hearing, resides in those four and is not distinct from them. One must ask whether that is based on failure to perceive a difference, on stronger correcting evidence, on perception of their identity, on unrestricted stipulation, or simply on the teacher's assertion. The discerning should examine and reject the claim when these grounds fail.
+
+**Translation of Vedānta Deśika's commentary**
+Certain thinkers admit the four elements recognized through **touch, color and other qualities** and place sound within those elements, while insisting that sound, although apprehended by its own appropriate faculty, is **not distinct** from those elements. The author reproduces the claim with “Establishing the reality of four.” The expression “elements” (*dhātu*) is used because it is the technical vocabulary familiar in that rival philosophical system.
+
+He then divides the possible grounds for the claim. Is the denial of an additional item based on **failure to apprehend** any difference from the four admitted elements? Is it based on **positive correcting evidence** said to defeat the separate reality of sound? Does some genuinely authoritative cognition disclose the **identity** of what was first taken as different? Is it simply an arbitrary freedom to stipulate the classification? Or is it accepted solely because of the authoritative **pronouncement of the opponent's religious teacher**? None of these alternatives provides the needed proof. Non-apprehension, when the proper conditions for apprehension are absent, is not a decisive denial; no relevant stronger correction or perception of identity has been established; mere freedom to state a view and the unsupported prestige of its promulgator are not evidence.
+
+Discerning persons should therefore examine the proposed grounds and relinquish the doctrine because each alleged justification suffers from non-establishment or another defect. Thus concludes the rejection of this Buddhist account of sound's relation to the four elements (21).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 21 — The Buddhist reduction of sound to four elemental constituents**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> सत्यान् सत्यापयन्तः कतिचन चतुरः स्पर्शरूपादिधातून् शब्दं स्वार्हाक्षसिद्धं चतुरधिकरणं प्राहुरेभ्यो न भिन्नम् ।  
+> किं तद्भेदाप्रतीतेः प्रबलविहतितस्संमतैक्यप्रमातः स्वाच्छन्द्याद्देशनाया विभवत इति वा वीक्ष्य शिष्टा विजह्युः ॥ २१ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Some thinkers maintain the reality of four elements characterized by touch, form, and other qualities, yet say that sound, apprehended by its appropriate sense, resides in those four and is not different from them. Such claims require evidence of nondifference or a stronger established unity; arbitrary interpretation is not enough, and discriminating thinkers should reject it.
+
+
+Certain Buddhist theorists regard four elemental constituents involving tangible and visible qualities as the genuinely real basis of experience. Sound is audible through its own organ, they acknowledge, but they explain it as belonging to those four constituents without being different from them.
+
+The commentator asks what establishes this identity. Does it follow because their difference is never recognized? That is contrary to experience, which presents the distinction of a bearer and its audible characteristic. Is difference suppressed by some stronger cognition? No such valid defeating cognition is available. Does common reference to the sound and its material source establish numerical identity? Earlier analysis has shown that common reference and co-presentation do not abolish the distinction between a qualification and its bearer. Is the theory a free preference, or is it accepted solely because a teacher said so? Neither will serve as proof of a disputed object. A teacher's unsupported assertion does not become a valid demonstration merely by being taught.
+
+The experience of sound as dependent upon an elemental support remains, but it does not imply that the sound is identical with the elemental substance. Thus the proposed Buddhist explanation fails to displace the distinction between a sound and what supports it.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.21 — Sound is not reducible to the other sensible qualities**
+
+**Sanskrit mūla**
+
+> सत्यान् सत्यापयन्तः कतिचन चतुरः स्पर्शरूपादिधातून्  
+> शब्दं स्वार्हाक्षसिद्धं चतुरधिकरणं प्राहुरेभ्यो न भिन्नम् ।  
+> किं तद्भेदाप्रतीतेः प्रबलविहतितः सम्मतैक्यप्रमातः  
+> स्वाच्छन्द्याद् देशनाया विभवत इति वा वीक्ष्य शिष्टा विजह्युः ॥ २१ ॥
+
+**English translation of the verse**
+
+Some who establish as real the four factors beginning with touch and color nevertheless say that sound, though apprehended by its own appropriate sense, resides in those four and is not different from them. Let the learned examine: is this because no difference is perceived, because some stronger cognition cancels the difference, because there is an accepted cognition of identity, because of mere arbitrariness, or because of the supposed majesty of the Buddha's teaching? On examination they will abandon the claim.
+
+**English translation of the commentary**
+
+Certain Buddhists accept four elemental sensible factors - touch, color, taste, and smell - but refuse to admit sound as a distinct reality. Sound is certainly apprehended by hearing, yet they say it is not a separate *dhātu* from the other four.
+
+Svāmi asks what pramāṇa could support this. Is sound's distinction from touch and the other qualities simply not experienced? But hearing supplies a cognition of sound distinct from the cognitions supplied by the other senses. Is there some stronger cognition that cancels the experienced difference? None is available. Is there a universally accepted cognition of strict identity between sound and those other qualities? Again, no. If none of these exists, the assertion reduces either to personal whim or to an appeal to the authority of the Buddha merely because he taught it. Neither establishes the claim.
+
+Perception and the organization of the senses therefore function as defeating evidence against the thesis that sound is nothing over and above the other four sensible qualities. Sound must be admitted as a distinct property.
+</details>

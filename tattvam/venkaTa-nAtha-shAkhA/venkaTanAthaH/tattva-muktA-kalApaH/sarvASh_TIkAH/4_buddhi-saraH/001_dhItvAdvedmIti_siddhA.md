@@ -819,3 +819,108 @@ title = "001 धीत्वाद्वेद्मीति सिद्धा
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.226. Buddhi-sara, verse 1**
+
+**Mūla — Devanāgarī**
+
+> धीत्वाद्वेद्मीति सिद्धा स्वयमितरमतिर्बुद्धिलक्ष्मादिधीवद्यद्वा सर्वज्ञधीवन्न स मतियुगवान्नापि चैकोनवेदी ।  
+> नो चेद्धारामतौ सा प्रथममपि सती नावबुद्धेति धीः स्यात्  
+> स्वस्यां वृत्तेर्विरोधोऽप्युपशमनमियादुक्तदृष्टान्तनीत्या ॥ १ ॥
+
+**Translation of the verse**
+
+From the recognition “I know,” cognition is established of itself, like cognitions concerned with the definition of cognition and similar things; or like the cognition of an omniscient being. That omniscient one neither needs a pair of cognitions nor fails to know just one thing. Otherwise, in a continuous stream of cognitions, the first cognition, though existing, would be judged afterward not to have been apprehended. The objection that a cognition cannot operate upon itself is also quieted by the method illustrated in the previously stated examples.
+
+**Translation of Vedānta Deśika's commentary**
+
+The nature of the individual self and of the supreme self has been examined. Now, in the order already announced, their attribute, **cognition**, is considered. First the author establishes that cognition is intrinsically evident. “From its being a cognition” introduces this demonstration. “The other cognition” denotes the cognition about which the disputants disagree. “Established of itself” means capable of supporting the relevant awareness and practical dealings without depending on a further cognition that apprehends it. The expression “I know” exhibits the corresponding experience.
+
+All philosophical schools acknowledge the distinctive manifestation of an act involving an agent, an object, and the activity of knowing, expressed in “I know this.” No one actually observes that this awareness is disclosed by an earlier cognition apprehended through mental perception, or by an inferential cognition produced from the sign of an object's manifestedness. To suppose such an intermediary is an unnecessary complication. An opponent may say that only the complete collection of causes of cognition appears as a qualifying attribute of the knower. That might answer someone who maintains that cognition can only be inferred, but it does not answer one who accepts cognition as directly perceived. Further, a causal collection consisting partly of perceptible and partly of imperceptible factors could not itself be perceived. In the awareness “I know,” no separate perceptible entity appears as the qualification of the knowing subject. Hence the very entity directly manifest there must be cognition itself. In this way the subject whose nature is in dispute is established.
+
+The opponent nevertheless objects: an unexampled property of self-luminosity cannot be invented for cognition. But self-luminosity is established in cognition itself; it is therefore no invention. Its occurrence in something else has not been established. If this objection were decisive, observe that properties admitted by the opponent also would be inadmissible wherever their occurrence had not first been independently proved, including the instance at issue. If he replies that mental perception is established in the cases of pleasure and the self, whereas cognition's inferability from manifestedness is not independently exemplified, we ask: who has determined whether pleasure and the self appear by their own nature or through mental perception? Even granting his examples, the author supplies an example from the opponent's accepted phenomena: “like the cognition of the defining mark of cognition and the like.”
+
+A cognition apprehending the **definition** of cognition extends over every cognition falling under the defined class, since it apprehends the property common to them all. Consequently it also encompasses itself. Similarly, the thought “cognition exists” has cognition itself as an object, because the universal character of being cognition extends to all its individual instances. There is no occasion here to postulate a subsequent awareness of awareness (*anuvyavasāya*). In general apprehension of itself, such a subsequent act is unnecessary, just as when one uses words to speak about words. Cognitions of such facts as being distinct from cognition may be treated similarly.
+
+A second example is introduced by “or like an omniscient being's cognition.” Whoever grants omniscience, in either a general or a fully particular sense, must grant that this cognition reveals itself simultaneously with all the things included in its unrestricted range. Otherwise there would be no basis for speaking of knowing “everything” without qualification. Some have asserted that an omniscient cognition is an **object of awareness to itself** but is not self-luminous. Such an assertion may please those who make it; nevertheless there is no reason to posit an object-function or a knowing-agent-function directed from that cognition back upon itself. Nor is it possible to deny its capacity to support awareness and practice without an additional cognition taking it as its object.
+
+Some philosophers say that God is omniscient because He has **two** cognitions, one whose object is all things other than itself, and a second that knows the first. The author refutes them by “He does not possess a pair of cognitions.” There is no evidence for this extraordinary twofold cognition in God. It is not necessary to introduce it simply to preserve His omniscience, since a single cognition capable of disclosing itself and other things suffices.
+
+Others, unwilling to accept self-luminosity, describe God as knowing **everything except one thing**, namely His own knowledge. This is rejected in the words “nor does He fail to know just one thing.” If the Lord does not know His cognition, a peculiar distinction would arise: all the other causes of things would function as causes while being objects of His cognition, but His cognition would itself function as a cause without being such an object. Why, then, should we not instead make the far simpler distinction that other entities are disclosed through cognition directed toward them, while cognition itself shines without dependence upon another cognition? Besides, if God does not know His own cognition, He could not ascertain His being its substrate, other entities' not being its substrates, their being its objects or being distinct from it, and all the remaining properties that distinguish His cognition. Instead of merely infinite knowledge He would then have infinite **ignorance**. A God with such defects would scarcely differ from an individual self; one need not construct a separate theological theory for Him.
+
+The inference from the supposed necessity of an intelligent organizer would also have a broken universal concomitance. On this theory cognition, though allegedly itself insentient, operates without being set into motion by another sentient organizer. By the principle of simplicity, invisible karmic merit and other entities must be allowed a comparable operation. Moreover this position contradicts scripture proclaiming God's omniscience; and the opponent's proof that everything is preceded by an omniscient agent would lack a proper subject. Such is the argument's import.
+
+The author next describes an unwanted consequence of refusing self-luminosity: “Otherwise, in a stream of cognitions.” Everyone admits that, on occasions and in respect of particular objects, cognition continues as an unbroken stream. Afterward it is recollected: “I was seeing this object throughout that period.” It cannot have been apprehended previously by a distinct cognition, for that would disrupt the claimed uninterrupted continuity. Since the entire continuous cognition is recollected as having been apprehended, although no intervening cognition was present to reveal it, it must have shone by its own nature. This is what the verse means by saying that otherwise its earliest phase would have existed without having been apprehended.
+
+An objection is raised: the tip of a finger does not touch itself, an axe does not cut itself, and fire does not burn itself. Likewise cognition cannot operate upon itself; so it cannot be self-luminous. The response is “its operation upon itself,” understood in the manner of the examples already offered concerning things that account for themselves and for others. As the self can be both apprehender and apprehended; as an object of perception is itself an object known and also gives rise to awareness of itself; so, in each case, the actual evidence should be followed, rather than importing a rule about knives or fires into the fundamentally different relation of consciousness. Thus ends the establishment of the existence and self-luminosity of knowledge (verse 1).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 1 — Consciousness is self-manifesting**
+
+**Sanskrit mūlam (parallel Devanāgarī witness; original source and electronic editions may differ):**
+
+> धीत्वाद्वेद्मीति सिद्धा स्वयमितरमतिर्बुद्धिलक्ष्मादिधीवद्यद्वा सर्वज्ञधीवन्न स मतियुगवान्नापि चैकोनवेदी ।  
+> नो चेद्धारामतौ सा प्रथममपि सती नावबुद्धेति धीः स्यात् स्वस्यां वृत्तेर्विरोधोऽप्युपशमनमियादुक्तदृष्टान्तनीत्या ॥ १ ॥
+
+
+
+The sixth substance in the order of exposition, *dharma-bhūta-jñāna* or consciousness that functions as an attribute of the self, is now taken up. The commentator first establishes its self-manifesting nature. The cognition under dispute, being a cognition, manifests itself, just as the awareness involved in grasping the characteristics of cognition does. The truth of this is given in the experience “I know” or “I am aware.”
+
+The existence of a pot, cloth and other objects is made known to us through perception and other cognitions. How, however, are the cognitions themselves known? The Naiyāyikas maintain that an act of knowledge is apprehended through a subsequent mental perception called *anuvyavasāya*, or reflexive awareness. The initial awareness of the pot is the *vyavasāya*, while “I know this pot” is a subsequent cognition that takes the preceding knowledge as its object. The claim is that the first awareness is disclosed only by the second.
+
+But if every cognition required another act of cognition to reveal it, that other cognition would need yet another to reveal it, and an infinite regress would result. Therefore knowledge must be known immediately upon arising: it does not await a separate cognition in order to become present to the knowing subject. This is what is meant by saying it is **self-luminous**. The *vyavasāya* and the alleged separate self-disclosing cognition cannot be distinguished in the manner required by the opposing theory.
+
+The statement “I know this” reveals both the known object and the occurrence of knowing. When one defines knowledge as that which can ground intelligible dealings or usage, the cognition in which this definition is grasped itself exemplifies the function expressed by the definition. There is no need to insert a further entity between the original awareness and its apprehension. Knowledge displays the object while displaying itself.
+
+A further example comes from divine omniscience. The Lord must know his own cognition; otherwise, there would be something of which he was ignorant, and his omniscience would not be complete. It cannot be asserted that, to know his knowledge, he must possess a **second independent knowledge**, a thesis the Naiyāyikas themselves do not wish to impose upon his cognition. His knowledge must therefore disclose itself while disclosing its objects. The Lord's cognition is used as an illustration here because the Naiyāyikas regard it as one eternal cognition even though they accept many momentarily successive cognitions in individual selves.
+
+The proposed denial of self-luminosity also conflicts with continuous experience. Consider a stream of cognition directed toward one object, a *dhārāvāhika-jñāna*. In the Naiyāyika explanation, each cognition lasts for only two moments before another takes its place, while the sequence remains unbroken. A subsequent reflexive cognition occurring at the end of the stream could at most reveal the last member of the sequence; it could not disclose the earlier members which have already ceased. It would follow that the earlier knowing never became known to us and that we should be able to say, contrary to experience, “I did not know then.” But the earlier cognitions were experienced. They therefore revealed themselves while occurring.
+
+**Objection:** A finger can touch another thing, but its own tip cannot touch itself in precisely the same way. How then could awareness reveal itself? **Reply:** The analogy is misleading. The question is how we know that an act of knowledge has occurred. Requiring another act to establish that fact produces the regress already exposed. Self-revelation is the intrinsic character of knowledge; it is not a physical action of one portion touching another. Entities which disclose themselves while disclosing other things are correctly described as *svapara-nirvāhaka*, serving both themselves and others. Thus there is no contradiction in the self-manifestation of cognition.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.1 — Cognition is self-manifesting**
+
+**Sanskrit mūla**
+
+> धीत्वात् वेद्मीति सिद्धा स्वयमितरमतिः बुद्धिलक्ष्मादिधीवत्  
+> यद्वा सर्वज्ञधीवत्, न स मतियुगवान् नापि चैकोनवेदी ।  
+> नो चेत् धारामतौ सा प्रथममपि सती नावबुद्धेति धीः स्यात्  
+> स्वस्यां वृत्तौ विरोधोऽपि उपशमनमियात् उक्तदृष्टान्तनीत्या ॥ १ ॥
+
+**English translation of the verse**
+
+The cognition that is distinct from the very nature of the self is, by virtue of being cognition, established of itself in the awareness “I know,” just like the cognition of the defining character of cognition and the like; or it is self-manifesting like the cognition of the omniscient Lord. He does not possess two cognitions, nor is He a knower of everything except one thing. Otherwise, in a stream of cognitions, although the first cognition had occurred, there could arise the cognition, “It was not apprehended.” Even the alleged contradiction in a thing's operating with respect to itself is removed by the reasoning of the example already stated.
+
+**English translation of the commentary**
+
+Having established the nature of insentient reality, the nature of the jīva, and the nature and qualities of Bhagavān, Svāmi proceeds in this sāra to establish the reality of *buddhi*. In this verse he proves that cognition is self-manifesting (*svayaṃ-prakāśa*).
+
+**Syntactical explanation.** **इतरमति:**, the cognition that is distinct from the essential nature of the self, is **धीत्वात्**, by reason of being cognition, **वेद्मीति स्वयंसिद्धा**, directly established of itself in the form “I know,” **बुद्धिलक्ष्मादिधीवत्**, like the cognition that apprehends the definition of cognition and similar cases. **यद्वा**, alternatively, this cognition is self-manifesting **सर्वज्ञधीवत्**, like the cognition of the omniscient Lord. **सः**, that Lord, is **न मतियुगवान्**, not the possessor of two cognitions, and **नापि चैकोनवेदी**, neither is He a knower of all things except one. **नो चेत्**, if cognition were not admitted to be self-manifesting, then **धारामतौ**, in a sequence or stream of cognitions, although **सा प्रथममपि सती**, the first cognition had in fact occurred, there could arise a later cognition **नावबुद्धेति**, “it was not apprehended.” By the reasoning of the already stated example, namely the Lord's cognition, even the alleged contradiction involved in accepting **स्वस्यां वृत्तौ**, a relation or operation of cognition with respect to itself, **उपशमनमियात्**, is removed.
+
+The self is of the nature of consciousness, and in addition to this there is cognition as its attribute. Thus consciousness is spoken of in two ways: as the substantive (*dharmin*) and as an attribute (*dharma*). In this sāra Svāmi explains the cognition that is an attribute or quality of the self. A *dharma* is a property, and cognition as a property of the self is called *dharmabhūta-jñāna*. The self is of the nature of cognition; the eternal realm (*nityavibhūti*) too has already been explained as of the nature of cognition (Jīva-sāra 64; Nāyaka-sāra 62). The present verse establishes that the cognition which is an attribute of the self is self-manifesting.
+
+A definition of *buddhi* is:
+
+> कस्यचित् व्यवहारानुगुण्ये निरपेक्षहेतुत्वम्
+
+“Being an independent cause, not requiring another cognition, for conduct appropriate to some object.”
+
+The cognition that apprehends this definition, when it apprehends all cognitions, also apprehends itself. In the same way, *dharmabhūta-jñāna* can apprehend itself. There is another example. Īśvara is omniscient. He has one cognition. When that cognition apprehends all things, it apprehends itself as well; hence it is self-manifesting. In the same way *dharmabhūta-jñāna* is self-manifesting.
+
+It is not proper to say that Īśvara knows everything except His own cognition. If this were so, His omniscience would be impaired. Nor is the claim that He has two cognitions acceptable—one cognition apprehending everything except itself, and a second cognition apprehending the first—for the Lord has only one cognition.
+
+If cognition were not self-manifesting, then in a sequence of cognitions such as “this is a pot, this is a pot,” even though earlier cognitions had occurred, a later cognition could say that those earlier cognitions had not been known or manifested. Yet when cognition after cognition arises, one does not experience, “I had no cognition of the pot.” Each cognition manifests itself precisely when it arises.
+
+The Bhāṭṭa Mīmāṃsakas object that the relation of object and cognizer (*viṣaya-viṣayi-bhāva*) cannot occur within one and the same thing. If one thing is the object, something else must be the subject that cognizes it. How, then, could a cognition cognize itself? How could a thing bear a relation to itself? Can the tip of a finger touch that very same finger-tip? Thus, they say, the doctrine that cognition knows itself and is therefore self-manifesting is false.
+
+This objection is incorrect. Does not the Lord's cognition, while apprehending all things, also apprehend itself? Does not a lamp that illuminates all other things also illuminate itself? There is therefore no contradiction in cognition being self-manifesting.
+</details>

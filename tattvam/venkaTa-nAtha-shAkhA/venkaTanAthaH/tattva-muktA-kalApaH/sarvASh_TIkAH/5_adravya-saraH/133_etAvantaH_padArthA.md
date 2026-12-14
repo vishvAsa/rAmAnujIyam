@@ -208,3 +208,71 @@ title = "133 एतावन्तः पदार्था"
 नाशङ्कितं चेत्, अस्माभिर् अपि सुखेनास्थीयत इति ॥  
 इति पदार्थ-यत्तावधारणोपपत्तिः ॥ १३३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.493. Guṇa-sara, verse 133**
+
+**Mūla — Devanāgarī**
+
+> एतावन्तः पदार्था न तु पर इति तत्सिद्ध्यसिद्ध्योरयुक्तं  
+> मैवं योऽस्त्येष सिद्धान्न पर इति वचस्येष दोषो न तु स्यात् ।  
+> सत्येव स्यात्तवापि ह्यधिकमनधिकं वेति शङ्कावकाशो  
+> नैवं चेन्नैव शङ्का न च परिहरणं भित्तिलाभे हि चित्रम् ॥ १३३ ॥
+
+**Translation of the verse**
+It is argued that one cannot say “there are only so many categories and no more,” whether the additional thing is established or unestablished. Not so: a statement denying that something already established in general is different from the categories explained incurs no such fault. The objector himself can ask whether there is something additional only if the subject of that question is in some sense apprehended. Without a proposed doubt there can be no answer; a painting requires a wall.
+
+**Translation of Vedānta Deśika's commentary**
+At the conclusion of his determination of the categories, he takes up a final objection to fixing their number. How can one assert that there are these categories and no others? If a proposed additional category is already established, its denial seems to contradict evidence. If it has never been established, there is no recognized counterpositive whose difference can meaningfully be denied. Deśika answers that the objection wrongly treats all negative determinations as the denial of a wholly unknown entity. Something may be apprehended generally through valid means of knowledge; one can then deny, after investigation, that it is a category separate from what has already been examined. The statement “this, which is known, is not an additional thing beyond those established” is perfectly meaningful. Moreover the opponent's own question, “Could there be an additional category?” can be asked only if something in the inquiry is already represented as a possible subject of doubt. If no such subject is entertained, there is no question to answer. If the opponent specifies what he suspects may be additional, the evidence concerning its existence and its difference from the known categories can be examined. If he specifies nothing, Deśika has nothing to refute. Just as a painting presupposes a wall or other surface on which to place it, an answer presupposes a question that has actually been formulated. Thus the ascertainment of the categories is not invalidated by an empty demand that every conceivable further object be excluded in advance.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 133 — How a classification of categories can be complete**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> एतावन्तः पदार्था न तु पर इति तत्सिद्ध्यसिद्ध्योरयुक्तं मैवं योऽस्त्येष सिद्धान्न पर इति वचस्येष दोषो न तु स्यात् । सत्येव स्यात्तवापि ह्यधिकमनधिकं वेति शङ्कावकाशो नैवं चेन्नैव शङ्का न च परिहरणं भित्तिलाभे हि चित्रम् ॥ १३३ ॥
+
+**English translation of the root verse:** An opponent demands proof that exactly this many categories exist and no others, alleging that both proof and lack of proof are defective. The answer is simply that the categories established by valid means are affirmed and an unestablished surplus is not admitted. The rival also faces possible doubts about having too many or too few categories; a system cannot evade inquiry merely by declining to recognize its force.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+**Objection:** It is unreasonable to declare that only the categories enumerated in the system exist. If further entities exist, the enumeration is incomplete; if they do not exist, what meaning is there in rejecting what is not there? **Reply:** The intended conclusion is that anything *established by a valid means of knowledge* is accommodated within the recognized categories. It is not an unwarranted assertion about unidentified entities in the absence of evidence.
+
+The opponent's challenge presupposes an object already available for investigation. Only once something is presented as a candidate can one ask whether it belongs to one of the recognized categories or is additional to them. If nothing whatever is established, there is no concrete doubt to be settled and no meaningful burden of refutation. The commentator's illustration is that a painting presupposes a wall upon which it may be painted. Discussion of an alleged new category likewise presupposes a candidate that has actually been put forward with some ground for recognizing it.
+
+Consequently “These are the categories” can be taken as a conclusion concerning the complete range of established objects, not as the empty rejection of every imagined possibility.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.133 — The categories established here exhaust what is real**
+
+**Sanskrit mūla**
+
+> एतावन्तः पदार्था न तु पर इति तत्सिद्ध्यसिद्ध्योरयुक्तं  
+> मैवं योऽस्त्येष सिद्धान्न पर इति वचस्येष दोषो न तु स्यात् ।  
+> सत्येव स्यात् तवाऽपि ह्यधिकमनधिकं वेति शङ्कावकाशो  
+> नैवं चेन्नैव शङ्का न च परिहरणं भित्तिलाभे हि चित्रम् ॥ १३३ ॥
+
+**English translation of the verse**
+
+It may be said that the statement “there are only this many categories and no further one” is improper whether such an additional entity is proved or unproved. Not so. The statement intended is: whatever exists is not other than the categories established here; that formulation is free from the alleged defect. Even for you, doubt whether something is additional or not can arise only when that thing is first established. If it is not established at all, there is neither a doubt nor a refutation. A picture can be painted only after a wall has been obtained.
+
+**English translation of the commentary**
+
+The treatise has now examined the full range of categories it accepts. Svāmi therefore states that the real categories are exhausted by what has been established and that there is no additional category beyond them.
+
+An opponent objects that such a universal denial is impossible. If an alleged additional category has already been established, one cannot simply deny it. If it has not been established, there is nothing there to deny. Thus the statement “there is no further category” appears pointless either way.
+
+Svāmi replies that this is not the intended form of the claim. The assertion is: **whatever is real is not something over and above the categories already established in this work**. That is a meaningful comprehensive thesis.
+
+Moreover, the opponent's objection itself presupposes that some candidate entity has first been made available to cognition. Only after something is established can one ask whether it is included among the known categories or is an additional category. If no such entity has been established at all, there is no object about which the doubt “is this additional?” could arise, and consequently no need for a separate refutation.
+
+The commentator illustrates the point with the image used in the verse: a painting can be made only when there is first a wall on which to paint. Likewise, classification, doubt, and refutation require an already presented object. Thus the completeness claim of the treatise is not self-defeating.
+</details>

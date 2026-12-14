@@ -206,3 +206,70 @@ title = "090 व्युत्पत्तिश्चेल्लिङाद�
 
 इति अपूर्व-विषय-[[लिडादिव्युत्पश्यनुपपत्तिः|लिङादि-व्युत्पत्त्य्-अनुपपत्तिः]] ॥ ९० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.450. Guṇa-sara, verse 90**
+
+**Mūla — Devanāgarī**
+
+> व्युत्पत्तिश्चेल्लिङादेः स्वयमवगमिते स्यान्मिथस्संश्रयादिनान्यैरत्रानुभूतिः स्मृतिरपि न च वस्तद्द्वयान्यो विमर्शः ।  
+> अर्थापत्त्या मिते चेन्न गुरुमतमिदं मन्यसे तत्तथा चेत्  
+> कल्प्येत द्वारमात्रं तदिति न खलु तद्वाच्यभावादिकल्प्यम् ॥ ९० ॥
+
+**Translation of the verse**
+If the optative and related forms are learned as denoting *apūrva*, how is that entity known before the meaning is learned? Learning it through the same forms causes mutual dependence. Other kinds of direct experience cannot reveal it, nor can memory or reasoning independently do so. If it is inferred by postulation, the Prābhākara's special view is abandoned; accepting the Kumārila theory would make it merely an instrument, not a directly expressed meaning.
+
+**Translation of Vedānta Deśika's commentary**
+Having rejected the supposed primacy of *apūrva*, he examines how a speaker could ever learn that the optative denotes it. Does learning the word's meaning occur before or after acquaintance with *apūrva*? If before, the allegedly signified object is unknown and provides no basis for learning the meaning. If afterward, by what independent means has it become known? Not through the very optative whose meaning is under investigation, for one would then need to know what the word meant to apprehend *apūrva* and to apprehend *apūrva* in order to understand the word. This is mutual dependence; elaborated further, it becomes a circle involving prior knowledge, semantic learning, verbal expression, and the acquisition of knowledge through the expression. Nor can other ordinary perception establish this unseen *apūrva*, which the theorist expressly considers inaccessible to those means. Memory is impossible without a preceding apprehension, and a distinct act of reflection or deliberation cannot be shown to reveal the thing in independence of memory and experience. The opponent may resort to *arthāpatti*, postulation from explanatory necessity. But that is the line of the Kumārila theorist, whom the Prābhākara expressly opposes. If he adopts it, the postulated *apūrva* is again merely an instrumental medium, not the principal entity directly denoted by the optative. The claim of an independently intelligible *vācya-apūrva* collapses whichever route is chosen.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 90 — How could the meaning of an unperceived *apūrva* be learned?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> व्युत्पत्तिश्चेल्लिङादेः स्वयमवगमिते स्यान्मिथस्संश्रयादिर्नान्यैरत्रानुभूतिः स्मृतिरपि न च वस्तद्द्वयान्यो विमर्शः । अर्थापत्त्या मिते चेन्न गुरुमतमिदं मन्यसे तत्तथा चेत् कल्प्येत द्वारमात्रं तदिति न खलु तद्वाच्यभावादिकल्प्यम् ॥ ९० ॥
+
+**English translation of the root verse:** If the meaning of injunctive suffixes were learned by directly observing the proposed injunction-force, circularity and other difficulties would result. Neither perception nor memory supplies it, nor is there an independently established relation of the proposed kind. If it is inferred by postulation, the Prābhākara position must account for that; at most one may posit an explanatory intermediary, not claim that it is the literal meaning denoted by the injunction.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Words are learned by recognizing their connection with meanings. How, then, would an unfamiliar, non-perceived entity called *kārya* be recognized as the original meaning of *liṅ*? If its nature is known through the suffix itself, yet the suffix's meaning is established only once the nature of that entity has been recognized, the account moves in a circle. The alleged meaning is not directly experienced, remembered from an earlier experience, or disclosed through another ordinary independent mode of awareness.
+
+**Objection:** Could it be established through *arthāpatti*, explanatory postulation? **Reply:** This is a proposal associated with the Bhāṭṭa strategy of supplying a missing causal link, not a proof that the suffix literally expresses that link. Postulation may, where warranted, indicate the need for some intermediate cause between a performed ritual and its later effect. It does not show that the cause is what an injunctional suffix directly *means*. A metaphysical explanation of distant effects and an account of linguistic signification are different matters.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.90 — Apūrva cannot be established as the meaning of the optative**
+
+**Sanskrit mūla**
+
+> व्युत्पत्तिश्रेल्लिङादेः स्वयमवगते स्यान्मिथस्संश्रयादि  
+> र्नान्यैरत्रानुभूति: स्मृतिरपि न च वस्तयान्यो विमर्शः ।  
+> अर्थापत्त्या मिते चेन्न गुरुमतमिदं मन्यसे तत्तथा चेत्  
+> कल्प्येत द्वारमात्रं तदिति न खलु तद्वाच्यभावादि कल्प्यम् ॥ ९० ॥
+
+**English translation of the verse**
+
+If the relation between optative endings and apūrva is learned only from a sentence whose meaning is itself known by taking apūrva as the meaning of those endings, mutual dependence and related defects arise. Apūrva is not independently known through perception, memory, or some other cognition in the Prābhākara system. If it is said to be established by postulation, that is not the Prābhākara position but the Bhāṭṭa one. Even if that route is adopted, postulation would at most establish an intermediary between act and fruit; it would not establish that apūrva is the lexical meaning of the optative suffix.
+
+**English translation of the commentary**
+
+*Vyutpatti* means learning the relation between a word and its meaning. We learn that **go** denotes a cow because the cow is already available through other cognition and linguistic use. The problem is therefore acute for the Prābhākara claim that the optative suffix (*liṅ*) denotes an otherwise unknown apūrva.
+
+If apūrva is first known only from the very Vedic sentence whose optative suffix is said to denote it, one cannot use the prior knowledge of apūrva to discover the suffix's meaning. Yet without already knowing the suffix's meaning, one cannot extract apūrva from the sentence. This produces mutual dependence or a circular chain.
+
+No independent perception of apūrva exists. A thing never experienced cannot straightforwardly be remembered, and no separate ordinary cognition is available that first presents it to the learner.
+
+The Bhāṭṭa may say that *arthāpatti*, postulation, establishes apūrva: since a present sacrifice cannot otherwise produce remote heaven, an enduring link must be postulated. But that is not the Prābhākara account under criticism. More importantly, even if the Bhāṭṭa postulation is allowed, it establishes at most some mediating causal link. It does not show that this mediator is what the optative suffix lexically means.
+
+Therefore apūrva cannot be established as the semantic content of *liṅ*, *loṭ*, and related injunctive forms merely by the need to connect action and remote fruit.
+</details>

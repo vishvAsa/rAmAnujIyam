@@ -1677,3 +1677,191 @@ title = "010 तच्छून्ये तस्य"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.10. How a property inheres in its bearer without contradiction**
+
+**Mūla — Devanāgarī**
+
+> तच्छून्ये तस्य वृत्तिः कथमिव घटते तद्विशिष्टे तु वृत्तौ स्वाधारत्वप्रसङ्गस्तत इह न गुणो नापि धर्मीत्ययुक्तम् ।  
+> तद्वृत्तिर्धर्मिमात्रे न भवति तत एवास्य तच्छून्यताऽतो नोक्तौ दोषौ स्वधीवाग्विहतिरितरथा तद्वदन्येऽपि जल्पाः ॥ १० ॥
+
+**Translation of the verse**
+
+“It cannot occur in something devoid of it; but, if it occurs in what is already qualified by it, it would have to be its own substratum. Therefore neither quality nor bearer exists.” This argument is wrong. A property occurs in the bearer simply as such; just because the property occurs there, that bearer is not devoid of it. Hence neither alleged fault attaches to our account. Otherwise your own cognition and speech would be contradicted; other such disputatious claims are in the same position.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+Once more the opponent tries to deny both a quality and its bearer by forcing an alternative concerning the occurrence of the quality in the bearer. The author replies, beginning with **“तच्छून्ये”** (“in what is devoid of it”).
+
+Take colour and the other things admitted as qualities of substances. Does a quality occur in something devoid of itself, or in something already qualified by itself? The first is impossible because it is contradictory. Otherwise why should not every quality occur everywhere? How could one even deny things such as a flower in the sky? **Objection:** Such things are denied because they are not perceived when they would be perceptible. **Reply:** No, for on your account there would be no incompatibility between their being perceptible and their not being perceived. Moreover, non-apprehension could oppose existence only by establishing nonexistence; how, then, could the quality occur in a substratum devoid of it?
+
+The second alternative is likewise impossible, the opponent argues, because it would entail self-dependence. Nothing further exists apart from qualifier, qualified, and the relation between them, since there is no valid means of knowing any such additional entity. Nor is the qualified whole identical with any single one of these three: were it so, cognition and linguistic treatment of something qualified would not result. Consequently, the meaning of a word expressing a qualified entity would have to comprise the two relata [qualifier and qualified]. If a quality then occurs in what is already qualified by that quality, it would make itself, as well as the thing it qualifies, its own substratum.
+
+What is objectionable about that? A thing would then be other than itself. If it is not other than itself, how could the relation of support and supported be present, since two distinct relata are lacking? Nor do we actually observe in this case a relation of difference-cum-nondifference, nor do you yourselves accept such a relation. By this supposed impossibility of inherence, the opponent hopes to leave only one of quality and bearer, or to discard both of them. That reasoning is unsound.
+
+To explain why, the author says **“तद्वृत्तिर्धर्मिमात्रे”** (“its occurrence is in the bearer simply”). We do not hold that a property occurs either in something devoid of it or in something already qualified by it in the way the objection presupposes. Rather, its occurrence is **in the bearer itself**.
+
+**Objection:** But the qualified subject is in fact possessed of that property. If the occurrence of the property were not in what is already qualified by it, it would necessarily be in what is devoid of it. The author responds with **“न भवति तत एवास्य तच्छून्यता”** (“that does not make the bearer devoid of it”). How could that in which a property occurs be devoid of the property? Nor is there any rule that whatever occurs in something that possesses a given item must also occur in that item itself. Qualities and other things occurring on a patch of ground that has a pot on it are not therefore observed to occur **in the pot**. The same holds conversely for the pot.
+
+Now consider the general attack that sets out, everywhere, alternatives concerning inherence in order to undermine qualified entities. What is the basis of that attack? Is it that no cognition of a qualified object ever occurs? Or that such cognition occurs but has no cause? Or that it has a cause but the cause cannot be determined? Or that its cause can be determined but it has no object? Or, finally, that it has an object but its object is contradicted by a correcting cognition?
+
+The first possibility cannot be maintained without excluding both ordinary people and philosophical investigators from the discussion. Even someone who asserts universal emptiness accepts, at least conventionally, cognitions of qualified things. Nor can the second stand, since an effect necessarily requires a cause; rejecting this would be to lapse into the materialist position. Indeed, you yourselves accept causes, such as ignorance and latent impressions, even for erroneous cognition. For the same reason the third alternative fails. The fourth fails because it contradicts both your own and others' ordinary ways of proceeding in the world. How can there be an apprehension of something qualified that nonetheless has no object? The fifth is equally unproved, since the correcting cognition alleged to refute such apprehension remains a mere imagined delight, like sweets enjoyed only in one's wishes. The validity of determinate cognition will also be demonstrated subsequently.
+
+Thus, according to what is actually perceived, **one thing occurs in another, but not in itself**. On this established account, the faults of contradiction and self-dependence raised by the opponent do not attach to our statement. This is what the author means by **“अतो नोक्तौ दोषौ”** (“therefore neither fault is present in our formulation”).
+
+He then states the undesirable consequence of the contrary position with **“स्वधीवाग्विहतिरितरथा”** (“otherwise one's own thought and utterance are contradicted”). The compound can be applied distributively or collectively: contradiction of one's own cognition, contradiction of one's own utterance, or contradiction of both cognition and utterance. How, without cognition of qualified entities, could you engage in referring to and discussing them, or furnish examples and applications of rules, all of which really concern things qualified by particular properties?
+
+You say, for example, “Cognition is self-illuminating”; “A unique particular occupies one and the same place and time”; “Perception is free from conceptual construction and error”; “The opponent's statement fails to prove its conclusion”; and even “No qualified entity exists.” Each statement asserts something **qualified**. That assertion is opposed to your own cognition, which necessarily concerns qualified things.
+
+**Objection:** Opponents present other arguments intended to destroy the relation between quality and bearer. How should those arguments be met? The author answers with **“तद्वदन्येऽपि जल्पाः”** (“other disputations are likewise”). Such other statements are dry, idle talk requiring the same standing solution; they are on a par with the utterances already rejected. Though their exact forms and the modes of answering them may differ, they incur the same defects of self-contradiction and so forth.
+
+> घटकुड्यवदन्यत्वेऽनन्यत्वे तु स्वरूपवत् । न गुणस्य गुणत्वं स्यादित्यसत्स्वोक्तिबाधतः ॥
+
+“If the quality were different [from its bearer], as a pot is different from a wall, or if it were not different, as something is not different from itself, it could not be a quality.” This is false, because it is defeated by the speaker's own formulation.
+
+> दूष्यादन्यदनन्यद्वा दूषणं न तु दूषणम् । गर्दभादिवदन्यत्वेऽनन्यत्वे दूषणीयवत् ॥
+
+“An objection, whether different from the thing it seeks to refute or not different from it, cannot be an objection: if different, it is like a donkey [unrelated to the point]; if not different, it is just like what is to be refuted.”
+
+In the same way, intelligent readers should understand the refutations of, and replies to, disjunctive attacks framed in terms of being connected or unconnected, existing at the same or different times, being apprehended simultaneously or nonsimultaneously, and similar alternatives. For when those attacks are turned upon the very thing the opponent seeks to establish, the difficulties about connection and so forth apply equally to it. Thus ends section ten: **the relation between quality and bearer**.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 10 — Support and Supported Attribute**
+
+**Sanskrit mūlam**
+
+> तच्छून्यो तस्य वृत्तिः कथमिव घटते तद्विशिष्टो तु वृत्तिः  
+> स्यादाधारत्वप्रसङ्गस्तत इह न गुणो नापि धर्मीत्ययुक्तम् ।  
+> तद्वृत्तिर्धर्मिमात्रे न भवति तत एव अस्य तच्छून्यता [पाठ सन्दिग्धः]  
+> नोक्तौ दोषौ स्वधीवाग्विहतिरितरथा तद्वदन्येऽपि जल्पाः ॥१०॥
+
+*[The third quarter has not been securely collated and must be regarded as a partial, uncertain reading; the English below reflects the clearly printed Kannada explanation.]*
+
+**Translation of the verse**
+
+How can a property reside in something that lacks it? Yet if it resides in a thing already qualified by it, the property appears to be its own support. Thus, it is argued, neither quality nor possessor can be admitted. This is not right: the quality exists in its possessor as such. The two alleged defects do not follow; otherwise ordinary thought and speech are contradicted. Other sophistical objections are to be answered in a similar way.
+
+**Translation of the Subodhinī**
+
+The objection concerning **ādhāra–ādheya-bhāva**, the relation of support and supported, is now considered. Qualities such as blueness and properties such as cowhood must belong to a thing. The quality is then *ādheya*, that which rests in something, and the thing is *ādhāra*, its support. Now where does cowhood reside: in a cow without cowhood, or in a cow already qualified by cowhood?
+
+It plainly cannot reside in a cow devoid of cowhood. But if the answer is “in a cow qualified by cowhood,” that qualified cow already includes cowhood. Thus cowhood itself enters into what is called its own support. A thing cannot be its own support. The very relation of support and supported would consequently become absurd. On this argument, the distinctions of quality and qualified, and of substance and non-substance, would be indefensible. This is the opponent's case.
+
+The answer is **iti ayuktam**, “That is not reasonable.” **Tad-vṛttir dharmi-mātre**: cowhood and like properties exist simply in the individual substances that bear them. Cowhood is not located in what is devoid of cowhood, and it is not necessary to invent a second entity called “the cow qualified by cowhood” to serve as its receptacle. It exists **in the cow**. For that very reason the cow is not devoid of cowhood. Neither of the two defects put forward is generated.
+
+If the argument of the opponent were accepted, ordinary thought and verbal usage would be contradicted. The proposed difficulty concerns words alone and is not an actual contradiction in objects or experience. One sees a pot standing on the ground and says, “There is a pot on the ground.” If asked whether the pot is on the ground without the pot or on the ground already qualified by a pot, one need not accept this false alternative: the correct reply remains simply that **the pot stands on the ground**. There is no contradiction in the experience.
+
+If these immediate experiences are all cast aside, it becomes impossible to know or speak of anything. Expressions such as **“pot-possessing ground”** (*ghaṭavad bhūtalam*) and **“a man with a staff”** (*daṇḍī puruṣaḥ*) are established in everyone's experience, as are the cognitions that make those expressions possible. To deny them through bad reasoning would reduce everyone to silence and an absence of knowledge.
+
+Consider also those Buddhists who deny the validity of qualified cognition. When they assert **“The qualifier–qualified relation is invalid,”** they must take the relation itself as the subject of their judgment and predicate invalidity of it. That very formulation employs a qualifier and something qualified. They therefore destroy their own assertion in the very act of presenting it. The reality of qualified cognition follows from this as well.
+
+Other displays of disputatious reasoning are to be set aside in the same manner. For instance, some ask whether the property and its bearer are different or non-different. If different, they say, they would have to be two independent objects and could not be related as support and supported; if non-different, they say, there can be no such relation within one thing. These are merely captious alternatives. A property and its possessor are distinct, and it is precisely such things that stand in the support–supported relationship. The universal experience of that relation cannot be negated by a verbal dilemma. This completes the refutation offered under the verse.
+
+---
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.10 — Where does a property reside?**
+
+**Sanskrit mūla**
+
+> तच्छून्ये तस्य वृत्तिः कथमिव घटते तद्विशिष्टे तु वृत्तौ  
+> स्वाधारत्वप्रसङ्गः तत इह न गुणो नापि धर्मीत्ययुक्तम् ।  
+> तद्वृत्तिः धर्मिमात्रे, न भवति तत एवास्य तच्छून्यताऽतो  
+> नोक्तौ दोषौ स्वधीवाग्विहतिरितरथा, तद्वदन्येऽपि जल्पाः ॥१०॥
+
+**English translation of the verse**
+
+“How could a property exist in something devoid of it? But if it exists in something already qualified by it, the property would have to be its own support. Therefore neither a quality nor its possessor is real.” This is not sound. The property's presence is in the substantive possessor as such, and that does not imply that the possessor is devoid of the property. Hence neither alleged fault arises. Otherwise the opponent's own knowledge and speech would be contradicted; the same applies to similar assertions.
+
+**English translation of the commentary**
+
+In the previous verse Svāmi answered the question whether a property itself possesses another property: it is unobjectionable for one property to possess a further property, while some properties do not function as the supports of further ones. In the present verse he again removes confusions about the relation between property and possessor.
+
+**Objection.** The pot contains qualities such as colour. Do these qualities exist in a pot devoid of the qualities of colour and the rest, or in a pot already qualified by those qualities? The first option, in which properties are said to reside in a pot devoid of themselves (**स्वशून्य**), is wrong. To say that something exists where that very thing is absent is contradictory. If colour and the other properties can exist where they are absent, why cannot all things exist everywhere?
+
+If a thing can exist even where it is absent, how can we deny such an entity as a sky-flower? **खपुष्पम्**, “sky-flower,” is not a real entity but an absolute nonentity (*tuccha*): since there are no flowers in the sky, a sky-flower is nonexistent. If something can be present where it is absent, a flower might exist even in the flowerless sky. It would then be impossible to deny a sky-flower. Nor is it sufficient to reply that, if a flower existed in the sky, it would be visible, whereas it is not seen and so we deny it. For if the counterpositive (*pratiyogin*) of an absence (*abhāva*) can exist where the absence itself exists—the counterpositive being precisely the thing whose absence is asserted—its presence and nonappearance might coexist in one location. One would then have to admit both a sky-flower and the absence of a sky-flower together.
+
+The second option, that properties such as colour exist in a pot already qualified by those properties, is also said to be wrong. It involves the defect of *ātmāśraya*, self-dependence or being one's own substratum. The position is that colour exists in a colour-qualified object. But a thing qualified by colour comprises two elements: the colour and the underlying possessor. If one says that colour exists in the object qualified by colour, one seemingly has to say that the colour exists not only in its substantive possessor, the qualificand (*viśeṣya*), but also in the qualifying colour itself (*viśeṣaṇa*).
+
+A qualified entity (*viśiṣṭa*) consists of the qualifier and the qualified. If colour exists only in the possessor that is qualified, how, it is asked, could it be said to exist in the qualified whole? But if the qualifier colour also contains colour, a quality must support itself. If it is its own substrate, then, because a support and that which resides in it are distinct, colour would have to be admitted to be distinct from itself.
+
+Logicians enumerate five faults beginning with *ātmāśraya*; these are also discussed under the heading of *tarka*, hypothetical reasoning. In applying a hypothetical argument, the opponent must be shown what unacceptable consequence (*aniṣṭa*) follows. If someone, on being accused of self-dependence, were to ask “What if self-dependence does arise?”, the undesirable consequence pointed out here is that something would have to be distinct from itself.
+
+A further objection can be constructed differently. Does the relation between a property such as colour and the pot that possesses it exist wholly (*kārtsnyena*) in each, or in parts (*ekadeśena*)? If the entire relation is in one of the two, it would not reside in the other. If it is divided into parts, one part residing in the pot and another in the property, it would have to be accepted as possessing parts (*sāṃśatva*). But only substances have parts (*bhāgas*); a relation is not a substance and cannot be assigned parts in this fashion.
+
+The third quarter, **तद्वृत्तिः धर्मिमात्रे**, shows that the preceding objection is unsound. The question “Does colour exist in a colourless pot, or in a colour-qualified pot?” is incorrectly framed. The locus of a property is neither a possessor really devoid of the property nor a qualified complex in the sense assumed by the opponent; it is the substantive possessor as such. That possessor really is qualified by the property.
+
+**Further question.** If we deny that colour resides in a colourless pot, must we not therefore accept that it resides in a qualified pot, with the earlier consequence?
+
+**Answer.** We do not say that the property resides jointly in two different things, the qualifier (*viśeṣaṇa*) and the qualified (*viśeṣya*). We say that it resides in the substantive qualificand, which in reality is qualified by that property. Suppose a piece of ground (*bhūtala*) containing a pot has certain properties. We do not thereby apprehend all the properties of the ground as also being present in the pot. Those properties are in the ground, while the ground is qualified by the presence of the pot—that is all. Therefore the objection that, if something is present in a qualified whole, it must also be present in the qualifier, does not apply to our position that colour resides in its substantive possessor, which truly possesses colour.
+
+Experience establishes that a property exists in a substratum but does not thereby exist within itself as situated in that substratum. Thus, according to Svāmi's doctrine, there is no contradiction or self-dependence in accepting things as experience presents them. If instead one refuses to recognize the cognition of a possessor qualified by a property and takes refuge in such bad reasoning, one's own knowledge, linguistic usage, and bodily conduct become contradictory. Even the Buddhists, who deny the property–possessor relation, use formal argumentation (*nyāya-prayoga*) to explain their own position.
+
+The application of a formal argument means speaking the sentences prescribed in a debate, in answer to questions from an adjudicator, so as to establish a proposition through inferential cognition. Different systems take those statements or members (*avayavas*) as five, three, or two in number. In the established doctrine of the author of the *Śrībhāṣya*, there is no fixed requirement concerning their number. Still, how could Buddhists who attack cognition of qualified possessors through bad reasoning use even the two members accepted by all systems, namely the example (*udāharaṇa*) and the application (*upanaya*)?
+
+We shall discuss the character and uses of formal arguments later in the *Buddhi-sāra*. Statements such as:
+
+> बुद्धिः स्वप्रकाशा ।
+
+“Cognition is self-luminous.”
+
+> अभिन्नदेशकालं स्वलक्षणम् ।
+
+“A unique particular exists only at one indivisible place and time.”
+
+A momentary individual exists in just one place at just one time. According to the Buddhist doctrine, pots and other apparent things are series of momentary entities. The statement:
+
+> विशिष्टं नास्ति ।
+
+“There is no qualified entity.”
+
+—and similar statements—are themselves generated through cognitions with distinguishing qualifications. Accordingly even Buddhists must acknowledge such qualified cognition.
+
+Buddhists offer further objections, which are now stated and answered. **Question:** Is the residence (*vṛtti*) of a property in its possessor eternal or non-eternal? If the residence is eternal, both the property and the possessor would have to be eternal. If it is non-eternal, there must have been a time without the residence, when the possessor was devoid of the property. This is the self-defeating type of objection called *nityasamā*. The *Nyāyasūtra* states:
+
+> नित्यमनित्यभावादनित्ये नित्यत्वोपपत्तेर्नित्यसमः । (५.१.३५)
+
+“[The fallacious rejoinder] *nityasamā* arises by attributing eternality to the non-eternal on account of its being ever non-eternal.”
+
+**Reply.** Is your objection, which denies a property's presence in a thing, itself eternal or non-eternal? If the objection is eternal, it cannot possess eternal validity unless the property–possessor relation which it seeks to reject is also eternal; thus the relation's eternality would follow. If the objection is non-eternal, then at a time when the objection does not exist, the very property–possessor relation that it aims to reject would have to be admitted.
+
+The *Sarvārthasiddhi* also contains the following verses further refuting the Buddhist doctrine:
+
+> घटकुड्यवदन्यत्वेऽनन्यत्वे तु स्वरूपवत् ।  
+> न गुणस्य गुणत्वं स्यात् इत्यसत् स्वोक्तिबाधतः ॥
+
+“‘If a quality is different [from its possessor], it cannot be a quality, as a pot is not a quality of a wall. If it is nondifferent, it cannot be a quality, just as a thing's very nature is not its own quality.’ This argument is unsound, since it contradicts the speaker's own assertion.”
+
+> दूष्यादनन्यदन्यद्वा दूषणं न तु दूषणम् ।  
+> गर्दभादिवदन्यत्वेऽनन्यत्वे दूषणीयवत् ॥
+
+“Whether the refutation is different from what is refuted or not different from it, it could not be a refutation: if different, it is like a donkey and the like; if nondifferent, it is like the very thing that is to be refuted.”
+
+**Explanation of the first verse.** The opponent argues that a property cannot possess the nature of a property. Is the property different from its possessor, or not? If different, the property–possessor relation cannot occur merely from such difference: a pot, being different from a wall, does not become a property of the wall. If the property and its possessor are identical, then, as the possessor is not its own property, a property nondifferent from it would equally fail to be a property. The reply is **स्वोक्तिबाधतः असत्**, “This is unsound because it contradicts one's own statement.” Having called something a property, it is contradictory to assert that it cannot have propertyhood.
+
+In the second verse Svāmi reveals a corresponding contradiction in the opponent's position. If the statement of refutation differs from the property–possessor relation that it purports to refute, then it would not constitute a refutation of that relation, just as a donkey, which is different from the relation, is not its refutation. If, however, the refuting statement is not different from the relation, it cannot be a refutation either, just as the relation itself, identical to what is being refuted, does not refute itself. The further matters established in this connection may be studied directly in the *Sarvārthasiddhi*.
+
+To the question whether the relation between property and possessor is present wholly or partially in the two relata, the answer is that a relation does not need yet another relation to attach it to them. One should accept the relation as it is disclosed in the property and its possessor. Furthermore, arguments of this kind are not sound: (1) If colour exists in a colourless pot there is contradiction; (2) if colour exists in a pot possessing colour it must reside in itself.
+
+Hypothetical reasoning (*tarka*) has five conditions. One is **आपाद्यापादकयोः व्याप्तिः**, an invariable concomitance between the consequence to be derived (*āpādya*) and the proposed antecedent condition (*āpādaka*). We accept that a property resides in an actually qualified object, in the manner already explained. Neither of the two alternatives assigned to us as antecedents in the opponent's reasoning is acknowledged in our doctrine. Since there is no admissible antecedent, the question of concomitance between it and the consequence does not arise.
+
+The five requirements for reasoning are as follows:
+
+1. **आपाद्यापादकयोः व्याप्तिः**, invariable concomitance of consequent and antecedent. In the hypothetical statement “If there were no fire, there would be no smoke,” the absence of fire (**वह्न्यभावः**) is the antecedent or *āpādaka*, and absence of smoke (**धूमाभावः**) is the consequent or *āpādya*. The two absences must stand in a relation of invariable concomitance.
+2. **प्रतितर्केण अप्रतिहतिः**, not being defeated by another hypothetical argument.
+3. **आपाद्यविपर्ययपर्यवसानम्**, the reasoning must end by establishing the opposite of the objectionable consequence under consideration.
+4. **आपाद्यस्यानिष्टत्वम्**, the proposed consequent must be unwelcome to the opponent; in this example the postulated absence of smoke would not be acceptable to him.
+5. **परपक्षासाधकत्वम्**, the proposed argument must not help establish the adversary's own position.
+
+The details of these conditions will be examined in subsequent verses.
+
+**Explanation of the verse's wording.** **तस्य**, “of that property”; **तच्छून्ये**, “in an entity devoid of the property”; **वृत्तिः**, “residence”; **कथमिव घटते**, “how could it be coherent?” The first objection is that a property cannot exist where its own absence is present. **तद्विशिष्टे**, “in an entity qualified by that property”; if one acknowledges **तस्य वृत्तौ**, the property's residence there, then **स्वाधारत्वप्रसङ्गः**, the consequence that it is its own substratum, allegedly follows. Since the qualified entity is said to include both qualifier and qualificand, the critic argues that the property must reside in both and so in itself as qualifier. Therefore, he concludes, **न गुणः नापि धर्मी**, neither quality nor possessor exists. This conclusion is **अयुक्तम्**, not reasonable.
+</details>

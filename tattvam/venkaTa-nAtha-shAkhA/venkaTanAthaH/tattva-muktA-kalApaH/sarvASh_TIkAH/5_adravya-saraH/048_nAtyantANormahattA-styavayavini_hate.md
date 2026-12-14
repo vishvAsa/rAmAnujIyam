@@ -172,3 +172,68 @@ title = "048 नात्यन्ताणोर्महत्ताऽस्�
 न क्वाप्य् अस्माकम् इति  
 [[परममदच्वनिरूपणम्|परम-महत्त्व-निरूपणम्]] ॥ ४८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.408. Guṇa-sara, verse 48**
+
+**Mūla — Devanāgarī**
+
+> नात्यन्ताणोर्महत्ताऽस्त्यवयविनि हते मध्यमं क्वास्तु मानं  
+> तद्धेतुष्वेव तद्धीरपि तव घटते लाघवोत्कण्ठितस्य ।  
+> एवं त्यक्ते महत्त्वे परममहदपि त्याज्यमेवेति चेन्न  
+> त्यागाभावात्तदिष्टादधिकमनधिकं वाऽस्तु न क्वापि दोषः ॥ ४८ ॥
+
+**Translation of the verse**
+An opponent says: the truly minute soul cannot possess largeness; with a separately existing whole rejected, what medium-sized magnitude remains? On your economical account, the judgment of largeness belongs only to the collections of components. If ordinary largeness is thus abandoned, must not supreme greatness also be abandoned? No; the relevant real magnitude has not been abandoned at all. It may be greater than that proposed by the opponent or may be identical with it; neither alternative is problematic.
+
+**Translation of Vedānta Deśika's commentary**
+An objector maintains that our position cannot coherently accommodate greatness. The atomic individual self is not great in size, and because we reject a separate composite substance over and above its parts, we likewise do not accept the medium-sized composite magnitude attributed to triads, pots, and other wholes by the opposing school. When we judge a pot or cloth to be large, the judgment, on our preference for explanatory economy, can refer to the collection of its constituent pieces or threads without an additional whole. The opponent then argues that, if this medium greatness is discarded, “supreme greatness” must be discarded as well, since the qualification “supreme” would no longer contrast with another acknowledged kind of greatness. Deśika replies **“No, because it has not been abandoned.”** We have not rejected genuine magnitude wherever established by the appropriate means of knowledge; we reject only unnecessary supposed kinds and substrates of it. Brahman's greatness may exceed the magnitude assumed by the opponent, or it may be the same reality which the opponent calls supreme magnitude, properly interpreted. Either way, the existence and applicability of the real attribute are not relinquished. Nothing objectionable follows for our position.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 48 — Medium size and supreme magnitude**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> नात्यन्ताणोर्महत्ताऽस्त्यवयविनि हते मध्यमं क्वास्तु मानं तद्धेतुष्वेव तद्धीरपि तव घटते लाघवोत्कण्ठितस्य । एवं त्यक्ते महत्त्वे परममहदपि त्याज्यमेवेति चेन्न त्यागाभावात्तदिष्टादधिकमनधिकं वाऽस्तु न क्वापि दोषः ॥ ४८ ॥
+
+**English translation of the root verse:** An ultimate atom is not large. If a separate composite whole has been rejected, where could a medium measure reside? One seeking economy might explain the appearance of magnitude through the causes alone. If it is urged that rejecting medium greatness entails rejecting supreme greatness, no such consequence follows: one need not reject the measure actually established, whether it is of the expected sort or otherwise.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The author takes up an objection to the supreme greatness attributed to Brahman. Once a composite substance entirely separate from its constituent parts has been rejected, an indivisible atom does not possess the magnitude of a larger visible body. How, then, can a distinct, intermediate magnitude be explained? An advocate of explanatory economy may say that the judgment of size belongs directly to the arrangement and comparative magnitude of the constituent factors. According to the maxim that what belongs to the cause need not be duplicated as an additional intermediate cause, a new magnitude in an additional whole is unnecessary.
+
+The objection is then extended: if the greatness of large material objects is dispensed with, must not the 'supreme greatness' or superlative magnitude predicated of the Supreme Being likewise be surrendered? The reply is emphatic: **no**, because that greatness has not been abandoned. Whether the divine magnitude is understood through a measure already admitted in other cases or as a distinct magnitude appropriate to the Supreme, there is no contradiction in retaining what the relevant evidence establishes.
+
+The commentary clarifies the ontological distinction upon which the answer depends. Rejecting a wholly additional composite substance does not entail denying real states (*avasthā*) that appear and disappear in the underlying substance. Earlier pages (30–32 in the printing) distinguished the continuity of the underlying material cause from the advent of conditioned effects. With reference to underlying substances the doctrine affirms the persistence of the cause (*satkāryavāda* in that qualified sense); with reference to the particular states that qualify an effect, the result is meaningfully distinct from its previous condition. This is presented as a position between the Sāṃkhya's indiscriminate preexistence of the effect and the Vaiśeṣika's absolute prior nonexistence of the whole. Thus intermediate magnitude in conditioned things, and supreme magnitude in Brahman, need not be denied.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.48 — Magnitude and supreme magnitude**
+
+**Sanskrit mūla**
+
+> नात्यन्ताणोर्महत्ताऽस्त्यवयविनि हते मध्यमं क्वास्तु मानम्  
+> तद्धेतुष्वेव तद्धीरपि तव घटते लाघवोत्कण्ठितस्य ।  
+> एवं त्यक्ते महत्त्वे परममहदपि त्याज्यमेवेति चेन्न  
+> त्यागाभावात् तदिष्टादधिकमनधिकं वास्तु न क्वापि दोषः ॥ ४८ ॥
+
+**English translation of the verse**
+
+An ultimate atom has no largeness; and once a whole distinct from its parts is rejected, where could a separate medium-sized measure reside? For one devoted to ontological economy, the cognition of such measure can be explained through the very configurations that cause it. If it is objected that abandoning ordinary magnitude would also force the abandonment of supreme magnitude, no such consequence follows, for the siddhānta has not abandoned all measure. Supreme greatness may be either different from or not different from the magnitude accepted by other schools; no defect follows.
+
+**English translation of the commentary**
+
+The Naiyāyika-Vaiśeṣika calls the atom the ultimate part and denies ordinary greatness to it. Medium-sized magnitude is attributed to composites such as pots. But this system has already rejected a whole existing over and above the parts. If there is no separate whole, where would the independently existing medium-sized magnitude reside?
+
+The cognition “this object is of medium size” can instead be explained through the arrangement and conjunction of the parts. Since the opponent himself values *lāghava*, economy of postulation, there is no need to invent a further bearer merely to house a quality of magnitude.
+
+An objection then asks: if ordinary *mahattva* is handled in this way, must one not also abandon the *parama-mahattva*, supreme magnitude, by which all-pervasiveness is explained? Svāmi answers that the system has not denied real dimension as such. It denies only unnecessary constructions tied to a separately existing composite whole.
+
+A genuine and positive greatness may still be admitted. Whether the supreme magnitude accepted in the siddhānta is classified as the same kind of property as the Naiyāyika's *mahattva* or as a distinct mode is secondary; either way no contradiction arises. All-pervasiveness remains a real determination.
+</details>

@@ -308,3 +308,67 @@ title = "070 वक्त्री व्युत्पत्तितः"
 
 अतः [[शतस्यापि|श्रुतस्यापि]] [[शव्दस्य|शब्दस्य]] तद्-अर्थ-प्रकाशन-शक्ति-[[मति-सन्धानम्|प्रतिसन्धानम्]] अन्तरेण नार्थ-[[प्रतिपचि|प्रतिपत्ति]]-जनकत्वम् इति ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.295. Buddhi-sara, verse 70**
+
+**Mūla — Devanāgarī**
+
+> वक्त्री व्युत्पत्तितः प्राग्यदि निजविषयं वाग्विभक्त्यन्वयाद्यैः  
+> किं व्युत्पत्त्या तिरश्चामपि न कथमितो बालकानां च बोधः ।  
+> स्वा[र्थे]र्थश्शब्दस्तथा चेत्तदपि न विषयैस्तस्य साम्यात्तदन्यै रव्युत्पन्नत्वतो वा स्वमपि न गमयेदेष तद्वत्स्ववाच्यम् ॥ ७० ॥
+
+**Translation of the verse**
+If language communicates its proper object even before its denotative relation has been learned, through case endings, syntactic connections, and the like, what purpose remains for learning that relation? Why do animals and young children then not understand it? If one replies that a word at least reveals itself without such training, that too fails: the same argument applies to its own expressive function. If untrained, it should not reveal even itself, just as it does not reveal an unfamiliar external meaning.
+
+**Translation of Vedānta Deśika's commentary**
+Someone satisfied that language has the power to produce cognition argues that even a word whose meaning has not been learned reveals its object. The author replies with “Speaking.” Does the claim concern merely the word's possession of a power to denote, or the actual act of verbal communication? In the former sense there is no dispute: the powers of words are permanent. The latter is the proposition stated in “Speaking before learning.” The reference to case endings and syntactic relations indicates the opponent's supposition that words communicate because of such grammatical devices. The correct position is that a word, understood through distinctions of stems and suffixes, communicates its meaning after the relevant relation has been learned.
+
+The reply is “What purpose learning?” If the word itself disclosed its meaning before training, learning would be useless. Why, in that case, would animals, small children, and persons unable to speak not comprehend meanings from unlearned words?
+
+The opponent might say that a person not acquainted with a word's intended external meaning can nevertheless hear and recognize the word itself. Therefore a word's power to communicate something without training is established in the case of its own audible form. This is expressed in “Its own object.” The author rejects the analogy in “Not even that,” explaining it with “Because it is like the objects.” Just as a word makes known the external object when learned in relation to that object, so it makes its own nature known under the appropriate aspect when the word is understood as signifying itself. If there were no such learning in respect of its own nature, it would not communicate that nature either.
+
+An inferential expression of the point is: “A word whose signifying capacity concerning itself has not been learned will not communicate itself, just as a word whose capacity concerning an external object has not been learned will not communicate that external object.” The underlying thought is that a word has two powers, revealing an object and revealing its own form as a word. Its power of revealing objects, if wholly unapprehended, is not an operative condition for revealing objects. Similarly, its power of revealing its own word-form, if unapprehended, is not operative for revealing that form. Thus a word, in relation to itself as in relation to its meaning, produces the appropriate understanding when the relation has been learned. Its inherent power is not denied; rather, one cannot make a word the cause of understanding a particular meaning without the cognition that connects word and meaning. Thus concludes the rejection of the claim that unlearned words generate comprehension (70).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 70 — Why a word does not reveal its meaning before signification is learned**
+
+Some earlier Mīmāṃsakas understand the signifying power of words as naturally present, comparing it with the power of fire to burn. The commentator presses them about the role of learning or *vyutpatti*. If words necessarily revealed their objects merely by being uttered, without any understanding of their relation to meanings, why is acquisition of vocabulary required? Why do young children, animals, or those unfamiliar with a particular language not understand its sentences as soon as they hear the sounds?
+
+One may say that even animals hear the words; but hearing a sound is not equivalent to comprehending the object or relation signified. A pot's presence is involved in the perception of a pot, just as a word's sound is involved in auditory awareness of that sound. This much establishes only the awareness of the sound, not knowledge of the thing meant by it. Signification must be distinguished from the sound considered as an auditory object.
+
+The opponent may try to exempt the case by claiming an unmanifest natural capacity. That does not explain why the cognitive result appears in those who have learned the particular expression but not in those who have not. The relation between linguistic understanding and established usage cannot be ignored. The accepted account therefore requires acquaintance with the word's signifying capacity, even where that capacity is not to be understood as newly created by a human convention in every case.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.70 — Why prior learning of the word-meaning relation is necessary**
+
+**Sanskrit mūla**
+
+> वक्ती व्युत्पत्तितः प्राक् यदि निजविषयं वाक् विभक्त्यन्वयाद्यैः  
+> किं व्युत्पत्त्या तिरश्चामपि न कथमितो बालकानां च बोधः ।  
+> स्वार्थे शब्दस्तथा चेत्, तदपि न, विषयैस्तस्य साम्यात् तदन्यैः  
+> अव्युत्पन्नत्वतो वा स्वमपि न गमयेदेष यद्वत् स्ववाच्यम् ॥ ७० ॥
+
+**English translation of the verse**
+
+If, before linguistic learning, a sentence were to convey its own object merely through case-endings, syntactic connection, and the like, what need would there be for such learning at all? Why then would animals and children not obtain understanding merely from hearing speech? If it is said that a word nevertheless reveals itself without such learning, that does not establish the point, because in respect of being an object of perception it is on a par with other objects; and if the required relation has not been learned, it no more conveys itself as its own denoted object than it conveys its ordinary denotation.
+
+**English translation of the commentary**
+
+In the preceding verse Svāmi established the validity of śabda and stated that a word does not communicate its meaning prior to knowledge of the word-meaning relation. The present verse explains that point more fully.
+
+Words certainly possess a power to make their meanings known. Yet the theory that this power operates without the hearer's prior cognition of the word-meaning relation is rejected. If merely hearing a sentence, together with apprehending the mutual connection of stem, suffix, case-ending, and the like, were sufficient to yield the sentence-meaning even before one learned what the words mean, linguistic training would be useless. Moreover, children who have not learned the language and even cows, birds, and other animals should understand the sentence merely upon hearing it. Experience shows that they do not.
+
+One may object that even without learning the word-meaning relation a word at least causes perception of itself; therefore why should it not likewise reveal its meaning? There is no dispute that an uttered word, as an audible object, can be perceptually apprehended just as a pot or another external object can. But that does not establish that it semantically communicates its denoted object without learned competence.
+
+Another objection says: perhaps the word's own form is itself its object; then surely the word reveals that object without any special learning. Svāmi replies that even when a word is used to denote its own word-form, the relevant semantic relation must be understood. A word has two relevant capacities here: one by which it manifests or communicates its ordinary meaning, and another by which its own linguistic form can be presented as what is spoken about. Cognition of the first power is required for cognition of the ordinary denotation; likewise, when the word-form itself is denoted, that semantic employment too must be understood.
+
+Thus, although the word intrinsically possesses a power with respect to its meaning, the hearer does not obtain the intended meaning unless that power or relation has been learned. The transmitted reading **तद्वत्** occurs in the verse, while the explanatory wording in the *Sarvārthasiddhi* corresponds to **यद्वत्**, “just as”: just as a word whose semantic relation is not known does not convey its denoted object, so too it cannot be appealed to as though semantic competence were unnecessary.
+</details>

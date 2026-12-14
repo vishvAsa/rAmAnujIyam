@@ -444,3 +444,90 @@ title = "083 संस्थानैक्याद्यभावे बहु
 इत्य् एषा दिक् ॥  
 इति शरीर-लक्षणम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.308. Buddhi-sara, verse 83**
+
+**Mūla — Devanāgarī**
+
+> संस्थानैक्याद्यभावे बहुषु निरुपधिर्देहशब्दस्य रूढिलोकाम्नायप्रयोगानुगतमिह ततो लक्ष्म निष्कर्षणीयम् ।  
+> अव्याप्तत्वादिदुःस्थं परमतपठितं लक्षणं तत्र तस्माद्यद्धीतुल्याश्रयं यद्वपुरिदमपृथक्सिद्धिमद्द्रव्यमस्य ॥ ८३ ॥
+
+**Translation of the verse**
+Although identity of configuration, natural kind, cause, function, and other such features is absent among many objects, the designation “body” applies to all of them without a special restriction. A definition must therefore be derived that accords with ordinary and scriptural usage. The definition offered by rival schools is afflicted with failures of extension and other faults. Hence a body is a substance which, in dependence upon a conscious self, shares the conditions of the self's cognition and is inseparably established in relation to that self.
+
+**Translation of Vedānta Deśika's commentary**
+Having explained that words such as “god” can reach the Supreme Self who is the embodied possessor of all, the author seeks to establish the Lord's embodiment of the universe by determining the defining mark of a body. He begins with “Although no identity of configuration.” His intention is as follows. The established use of “body” is found across gods, human beings, domesticated and wild animals, birds, creeping creatures, trees, shrubs, creepers and other entities. Yet these do not share a single configuration, natural kind, origin or function, or any one such feature that would regulate the use of the word. Consequently one should determine a general definition that conforms to the usage established in the world and in sacred tradition. This is a methodological principle applicable broadly to the construction of definitions.
+
+The rival definition, “A body is the locus of effort, the senses and their objects,” is afflicted by nonpervasion and other errors. Consider first the element “effort” or movement (*ceṣṭā*). The opponents understand movement as action whose non-inherent cause is conjunction with a self possessing volition. Their own statement describes it as a motion intended to obtain what is beneficial or avoid what is harmful:
+
+> चेष्टा हिताहितप्राप्तिपरिहारार्थः स्पन्दः ।
+
+“Effort is a movement directed to the attainment of what is beneficial and the avoidance of what is harmful.”
+
+This criterion does not extend to time and other entities established by scripture as bodies of the Lord, since the envisaged kind of voluntary movement does not occur in them. Its inadequacy is already clear in the bodies of sleepers, such as the sleeping Kumbhakarṇa, whose bodies undergo change from moment to moment. If the opponent replies that Kumbhakarṇa's body moves while he is awake, what does that establish for the body in sleep? Under an account that makes changes of bodily states through digestion and other processes genuinely produce new bodily states at every moment, the waking body is another bodily state. If the opponent denies this, his own statement that a body undergoes successive transformations under the effects of digestion becomes confused speech.
+
+Perhaps “bodyhood” is not presently having voluntary motion but belonging to the same kind as a locus of such motion. What kind is that? If it is simply the universal called “bodyhood,” the argument cannot succeed: the common universal so named has not been established, and admitting it would introduce the crossing of kinds (*jātisaṅkara*) which the opponent's theory itself disallows. Unlike earthhood, bodyhood cannot be assigned a coherent hierarchy of higher and lower universals as required. If some different universal is meant, it too falls to the same objection of crossing kinds.
+
+The opponent may therefore abandon the appeal to a universal and define the body by resemblance to a locus of action. But what is this resemblance? If it means possessing the defining mark of a body, the account is circular: the very definition of a body is under investigation. No valid definition has yet been supplied from which a sleeping body could be recognized as a body. To call a body something that has motion at one time or another is still worse, since some sleeping bodily states have never themselves been observed to undergo voluntary movement. To say merely that they are **capable** of movement is likewise insufficient, for the capability is absent in cases where such movement is never encountered. To insist that capability is present because they are members of the bodily kind returns to the already rejected universal; moreover the meaning of “body” has still not been ascertained, so membership in its kind is not available as a premise.
+
+Further, parts of a body are also loci of movement; this would make them separate bodies under the proposed definition. To avert that result, the opponent might restrict the definition to an ultimate whole. But the same reasoning would extend it to the other elemental masses supporting the body. It may be answered that these are not ultimate composites because further wholes are produced out of them. Yet no such independently produced whole has been shown. If a further whole will arise later, the same could happen with the presently designated body, destroying its supposed status as an ultimate whole. If instead it is claimed that the supporting materials lack movement, then the body likewise should lack movement, for a body never moves without its supporting constituent materials.
+
+Another difficulty comes from the opponent's own account of earthquakes and other terrestrial motions. If motion caused through conjunction with a willing self is the criterion, the earth and similar entities would have to count as the Lord's body, because earthquakes and related movements may have His conjunction as a non-inherent cause. Suppose the opponent says that the relevant non-inherent cause is conjunction with an individual soul possessing unseen merit or demerit (*adṛṣṭa*), and not conjunction with God. Who establishes such an exclusive restriction? Divine conjunction can also be a cause, for it possesses the features that define a non-inherent cause. If its causal status is denied despite those features, the individual soul's conjunction could be denied in exactly the same way. The appeal to causal features would lose its force.
+
+A definition in terms of being a locus of experience is afflicted with the same mass of objections and should be rejected by the same reasoning. Consider next the alternative “locus of the senses.” If “locus” means an inherent material cause, the definition may apply even to the components of sense organs. If the thing is an inherent cause of another whole, it also ceases to be an ultimate composite under the earlier restriction. If “locus” means no more than something conjoined with the senses, the prior difficulties return.
+
+There is a further problem involving the organ of touch. If the proposed restriction concerns the necessary relation of the skin-sense to other sense organs, it fails to distinguish the relevant cases. Other senses have a regulated connection with the skin-sense, and their supporting parts give rise to the same overextension. One may say that an eye forcibly removed is no longer necessarily connected with the sense of touch. But during such extraction, disruption of its parts has already destroyed the eye as the functioning organ; what is visibly left is merely the eyeball or its physical sphere. It is not an intact counterexample to the earlier connection. Similarly the supporting elements of the skin-organ present difficulties for the criterion. If the body itself is said to be what supports the skin-sense, then the materials supporting the body reproduce the original problem.
+
+Now consider earth and other things declared to be the Lord's body by hundreds of Vedic passages. If the opponent's criterion also applies to them, there is no dispute: it would not be objectionable for words referring to the world to reach the Supreme Brahman who embodies it. If the criterion does not apply to them, it fails as a definition precisely because it contradicts scripture.
+
+Perhaps the scriptural use of “body” is figurative. Is the claim of figurative use made without any foundation, or on some authority? If entirely unsupported, it would license abandonment of all fixed conventions connecting words and meanings. If based on a means of knowledge, what is that means? Should the opponent appeal to the scriptural use of the term, the same passages are precisely what establish our own position: there are hundreds of statements of the world's being the body of Brahman. If he says their meaning must be figurative because it conflicts with his independently assumed definition, he argues in a circle. His definition counts as a genuine definition only if the scripture is figurative; the scripture must be figurative only if his definition is already genuine.
+
+For these reasons, the rivals' definition is burdened with many kinds of fault. Abandoning it, we must state a definition which agrees with all the established usages, as the verse says “Afflicted by nonpervasion.” What definition is this? The answer is introduced with “Therefore.” The commentators on the *Śrī-bhāṣya* teach two formulations: a body is a substance which a particular conscious being is capable of **completely controlling** for his purposes and **completely sustaining**; and they add a third expression, that it is a substance whose very nature is to exist as a **subsidiary to that conscious being**, for that being's sake. These formulations express the dependence of the body on the embodied self.
+
+Each part of the definition has a function. The relative pronoun “of whom” fixes a particular embodied possessor and rules out calling the body of one being the body of an unrelated other. “Of a conscious being” specifies the counterpart as possessing consciousness, excluding attribute-knowledge (*dharmabhūta-jñāna*) itself from being called the body. Knowledge is not a thing supported, controlled, or subordinated as a body to the very conscious subject qualified by that knowledge. “Substance” excludes qualities and activities. “In every respect” excludes staffs, bracelets, certain dependent household members such as bond-servants, and other possessions that may be upheld or directed only occasionally, without the complete bodily relation. Finally, “capable” expresses fitness rather than the need for the relevant capacities to be exercised uninterruptedly. This removes nonpervasion in the case of an ill or disabled body. The body of a sick person still possesses the intrinsic fitness to be supported and directed; illness obstructs the operation of that fitness, and when the obstruction ends it may again act without hindrance. This indicates the general direction of the definition. Thus concludes the determination of the meaning of “body” (83).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 83 — Establishing the characteristic of a body**
+
+A body cannot be defined adequately by a particular visible shape. Different kinds of living beings have diverse forms, and the same conscious self passes through different bodily states. Nor is a body adequately characterized merely as something spatially united with its possessor in a familiar gross manner. A definition that works only for the human physical form will fail to include bodies of other kinds and will be unsuitable for the metaphysical teaching under discussion.
+
+The sought defining property concerns the body's dependent relation to a conscious self. A body is something supported, governed, and employed for the purposes of the self to which it belongs; it does not have the same independence as that self. The commentator compares alternative definitions from other schools and points out where they are too narrow or too broad.
+
+The relevant relation is expressed through the notion of being *apṛthak-siddha*, inseparable in the appropriate ontological sense from the conscious possessor. This does not mean that a body and self are the same substance or that they can never be distinguished conceptually. It means that the body exists under the dependence of the self whose body it is, rather than as an independent ultimate locus. The category has to be formulated broadly enough for the different modes of embodiment acknowledged in the tradition.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.83 — A general definition of body**
+
+**Sanskrit mūla**
+
+> संस्थानैक्याद्यभावे बहुषु निरुपधिर्देहशब्दस्य रूढिः  
+> लोकाम्नायप्रयोगानुगतमिह ततो लक्ष्म निष्कर्षणीयम् ।  
+> अव्याप्तत्वादिदुःस्थं परमतपठितं लक्षणं तत्र, तस्मात्  
+> यद्धीतुल्याश्रयं यद्वपुरिदमपृथक्सिद्धिमद्द्रव्यमस्य ॥ ८३ ॥
+
+**English translation of the verse**
+
+Although the many things called bodies do not share one fixed structure, cause, or similar feature, the word “body” is naturally and firmly used of them. Therefore a definition must be extracted that accords with both ordinary and Vedic usage. The definitions taught by rival systems fail through under-extension and related defects. Hence: whatever substance is inseparably established in the same conscious subject whose cognition governs it is that subject's body.
+
+**English translation of the commentary**
+
+The previous verse established that body-denoting words can extend to the self whose body is denoted. Since the Supreme Lord is the Self of all and all conscious and non-conscious entities constitute his body, the definition of *body* must be broad enough to apply not merely to familiar biological bodies but to everything scripture declares to be the Lord's body.
+
+In ordinary experience we call elephants, cats, humans, and many other things “bodies.” They do not possess one identical external structure. Their causes and functions are likewise not uniform. Nevertheless the word *body* is naturally and consistently applied to them. Scripture further says, for example, **यस्य पृथिवी शरीरम्**, “for whom the earth is the body,” extending bodily language far beyond ordinary biological organisms. A satisfactory definition must therefore fit both worldly and scriptural usage.
+
+Gautama gives the definition **चेष्टेन्द्रियार्थाश्रयः शरीरम्**, taking the body to be the locus of purposive movement, sense-organs, and objects relevant to embodied experience. This definition is too narrow for the Vedāntic usage. Time and other entities are declared in scripture to be the Lord's body, yet they do not satisfy such conditions as being a locus of bodily motion, sense-organs, or ordinary experience. Similar defects affect definitions such as “the locus of the senses” or “the seat of enjoyment.”
+
+The *Śrībhāṣya* therefore gives definitions beginning with **यस्य चेतनस्य यद्द्रव्यम्...** and explains the body through its relation to a conscious self. There is discussion whether that passage gives one comprehensive definition or three distinct definitions; Svāmi favors the latter interpretation. From those definitions he derives, in the *Nyāyasiddhāñjana* and here, a further concise definition: a substance that is inseparably existent (*apṛthak-siddha*) in relation to a conscious subject, sharing the subject that supports the governing cognition, is that subject's body.
+
+The condition of being related to a conscious subject is important. The radiance belonging inseparably to a luminous object such as fire is itself a substance and is inseparably related to that fire, but fire is not a conscious self whose cognition governs it. Therefore radiance is not the “body” of fire in the present technical sense.
+
+The fuller explanation of the various Śrībhāṣya definitions and their precise mutual relation should be learned from the ācāryas and from Svāmi's specialized works.
+</details>

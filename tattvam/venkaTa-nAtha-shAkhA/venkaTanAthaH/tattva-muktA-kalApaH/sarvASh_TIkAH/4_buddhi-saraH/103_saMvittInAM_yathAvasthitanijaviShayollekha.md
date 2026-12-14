@@ -170,3 +170,72 @@ title = "103 संवित्तीनां यथावस्थितनि
 
 शेषं विस्तर-भयात् न [[लिरूयते|निरूप्यते]] ॥ १०३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.328. Buddhi-sara, verse 103**
+
+**Mūla — Devanāgarī**
+
+> संवित्तीनां यथावस्थितनिजविषयोल्लेख औत्सर्गिकः स्याद्वह्न्यादेर्दाहकत्वप्रभृतिवदुपधेरन्यथात्वं भ्रमांशे ।  
+> नित्यज्ञानप्रमात्वं वदसि च निरुपाध्येव निर्हेतुकत्वाद्दोषाभावात् प्रमा चेच्छ्रुतिरपि जयिनी दोषदूरोज्झिता नः ॥ १०३ ॥
+
+**Translation of the verse**
+A cognition naturally presents its object as it actually stands, just as fire naturally burns. In erroneous cognition, deviation is introduced through some special condition, as jewels, mantras and similar agents can restrict fire's effects. You yourself acknowledge the unconditional validity of eternal divine knowledge, since it has no generating cause. If freedom from defect suffices there, our faultless Veda is equally victorious.
+
+**Translation of Vedānta Deśika's commentary**
+After defending Vedic authority, he turns to the natural validity of cognitions generally, beginning with “Of cognitions.” A cognition's presentation of reality as it is constitutes its general character. Even a mistaken cognition is not mistaken concerning the mere existence of the substrate of its error. Thus, just as burning belongs naturally to fire, validity belongs by nature to cognition. Where an erroneous element arises, its invalidity is due to some conditioning fault, like the effect of a gem or mantra that changes or restrains the usual effect of fire. That is what “Through a condition” signifies.
+
+Further, the opponent himself recognizes the validity of the Lord's eternal cognition as independent of any external generating factor, since that cognition has no cause. “Eternal knowledge” draws attention to this concession. If the opponent answers that God's knowledge is correct simply because it is free of faults, the same consideration supports the Veda: the Vedic text is also without an originating fault, and the cognition arising from such faultless testimony is correspondingly valid.
+
+This explains intrinsic validity. When cognition “There is a pot” arises, its validity consists in the actual existence of the pot as presented. That existence is disclosed by the very cognition, so validity is disclosed through the cognition itself. In the case of mistaking nacre for silver, that cognition too presents its object under the affirmative form “Silver exists here,” not under the form “Silver does not exist here.” The latter absence is learned from a subsequent correcting cognition. Existence as presented is therefore cognized immediately; failure of the presentation is learned through another cognition. Hence the distinction: validity is apprehended intrinsically, whereas invalidity is apprehended extrinsically. The author does not set out the remaining extensive discussion because of its length. Thus concludes verse 103.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 103 — The natural validity of cognition**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; compare uncertain variants with the scan):**
+
+> संवित्तीनां यथावस्थितनिजविषयोल्लेख औत्सर्गिकः स्याद्वह्न्यादेर्दाहकत्वप्रभृतिवदुपधेरन्यथात्वं भ्रमांशे । नित्यज्ञानप्रमात्वं वदसि च निरुपाध्येव निर्हेतुकत्वाद्दोषाभावात् प्रमा चेच्छ्रुतिरपि जयिनी दोषदूरोज्झिता नः ॥ १०३ ॥
+
+**English translation of the root verse:** In cognitions, presenting their respective objects as those objects stand is the general condition, like the power of fire to burn. A special condition accounts for mispresentation. You yourself accept that the eternally existent knowledge is intrinsically valid; if you instead make the absence of defects its ground, the Veda, free of those defects, is equally victorious.
+
+**Expanded translation of the Kannada *Subodhinī* explanation:**
+
+The commentator establishes that accuracy, not error, is the natural condition of knowledge. The Naiyāyikas recognize the occurrence of veridical cognition, but explain it by favorable qualities in the relevant cause, whereas special defects produce error. His reply is that every cognition, by its ordinary nature, manifests its object as it actually exists, just as the ordinary nature of fire is to burn. The general rule is an *utsarga*; the departure from it is an *apavāda*. A distortion of what is presented requires an exceptional condition, such as a defect of the eye. Accordingly the full causal complex common to cognition suffices for validity, while a further defective factor is needed to explain a mistake.
+
+A cognition is self-manifesting and has an object. When someone experiences an erroneous perception, the awareness itself is not nonexistent. No one, while explaining his error, claims that no knowledge whatever occurred; what was mistaken was a feature of the thing presented, and the error arose under special conditions. We may not initially be able to distinguish a veridical appearance from a false one, but this does not mean that truth requires a further positive production over and above the occurrence of awareness. An experienced object generally appears just as it is, unless a defeating condition intervenes.
+
+A concession is then drawn from the opponent's treatment of the Supreme Lord. Even one who locates the Veda's validity in the excellence of a speaker accepts that the Lord's eternal knowledge possesses truthfulness from the outset. If the opponent denies that this is natural to eternal knowledge and instead says that it is true because defects are absent, the same reason supports the Veda, which is not subject to the defects of individual authors. Thus the proposed argument for making all truth derivative does not defeat the inherent authority of cognition and scripture.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.103 — Veridicality is natural to cognition; error requires an adventitious defect**
+
+**Sanskrit mūla**
+
+> संवित्तीनां यथावस्थितनिजविषयोल्लेख औत्सर्गिकः स्यात्  
+> वह्न्यादेर्दाहकत्वप्रभृतिवदुपधेः अन्यथात्वं भ्रमांशे ।  
+> नित्यज्ञानप्रमात्वं वदसि च निरुपाध्येव निर्हेतुकत्वात्  
+> दोषाभावात् प्रमाचेत्, श्रुतिरपि जयिनी दोषदूरोज्झिता नः ॥ १०३ ॥
+
+**English translation of the verse**
+
+For cognitions, presenting their own objects as those objects really are is the natural rule, just as burning and similar powers belong naturally to fire. Otherness from this, in the form of error, arises through an adventitious condition. You yourself say that the validity of eternal divine cognition is unconditioned because it has no produced cause. If it is true because no defect is present, then our śruti too, utterly removed from defect, stands victorious as valid.
+
+**English translation of the commentary**
+
+All cognitions, as a general rule, arise as true cognitions. When the ordinary causes of cognition are present and no defect interferes, cognition reveals its object as that object actually is. No further “truth-producing” cause is needed.
+
+This is compared with fire. Burning belongs naturally to fire; one does not have to add a second independent cause that first makes fire capable of burning. In the same manner, correspondence with the object is natural to cognition. Error appears only when an adventitious defect enters the causal complex.
+
+The opponent already admits that Bhagavān’s eternal cognition is true without being produced by an additional quality, precisely because it is beginningless and free from defects. If absence of defect suffices there, the same principle should be accepted for ordinary cognition. There is no reason to demand an extra positive quality for every finite cognition.
+
+The same reasoning secures the authority of śruti. The Veda is not compromised by the sorts of causal defects that produce false testimony. Therefore, if the opponent accepts that defectlessness is sufficient for the truth of divine cognition, he should accept that śruti too is valid where no defect or defeater is present.
+
+Thus truth is natural to cognition; falsity is derivative and defect-dependent.
+</details>

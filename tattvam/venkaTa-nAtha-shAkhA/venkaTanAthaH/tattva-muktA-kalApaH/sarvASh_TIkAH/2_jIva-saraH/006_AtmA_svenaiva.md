@@ -2077,3 +2077,90 @@ LG - अन्य-निरपेक्षत्वं [[स्वर-साव�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.76. The self is self-manifest (verse 6)**
+
+**Mūla — Devanāgarī**
+
+> आत्मा स्वेनैव सिध्यत्यहमिति निगमैर्यत्सवयंज्योतिरुक्तः  
+> स्वापेऽप्यस्य स्वसिद्धावशयिषि सुखमित्यक्षता प्रत्यभिज्ञा ।  
+> चेतश्चान्यानपेक्षं मतिषु न हि भवेत्किं च वेदान्तदृष्ट्या  
+> ज्ञानत्वादेष धीवत् स्वविषयधिषणानिर्व्यपेक्षखसिद्धिः ॥ ६ ॥
+
+**Translation of the mūla**
+
+The self is established by itself as “I,” for scripture declares it self-luminous. Its manifestation even during sleep is proved by the unimpaired recognition “I slept happily.” In that condition the mind cannot act independently of other aids. Moreover, as understood through the Vedānta, the self is of the nature of knowledge; like awareness, it is manifest without depending upon a separate cognition of itself.
+
+**Translation of the author's commentary**
+
+The self may be proved distinct from body and senses, someone concedes; but what proves that it shines without another instrument? If through subjective experience, its attribute of knowledge could account for that. If by inference from its status as self, the inference has only a negative concomitance, not accepted by the opponent, while knowledge is an admitted similar instance. If from scriptural declarations of self-luminosity, “light” there is figurative; literally light is a special luminous substance assisting the eye. The statement “he becomes manifest in his own form” merely means the abandonment of adventitious limitations. Besides, the author himself accepts that the self appears through its quality of knowledge; why not call it self-luminous simply because it needs nothing beyond that quality, unusual though such a usage might be?
+
+The reply begins “The self.” “Itself” excludes the rule that it can appear only when another cognition illumines it. This does not assimilate the self to impersonal consciousness devoid of “I,” because “as I” explicitly qualifies the self's manifestation. That the “I”-referent is the self will be established; therefore no room remains for the rival position. “By scripture” establishes the point, the plural indicating that even texts on knowledge-nature ultimately bear on this subject. “The person who is an inner light in the heart” may indeed use “light” figuratively, but that figure draws on the familiar independence of a lamp in making itself manifest. There is no reason to overturn the natural import of this comparison. If an opponent says that the relevant resemblance consists solely in illuminating others by means of the self's quality, an external light is directly recognized as luminous without depending on its own separate illuminating property. Moreover, the self's ability to illuminate others through its knowledge is already taught by the independent expression:
+
+> योऽयं विज्ञानमयः प्राणेषु ।
+
+“This person consisting of understanding among the vital functions ...” It would be pointless to repeat precisely that information. Treating the scriptural word “light” as nothing more than a hint of an already known figure of speech is an inadequate explanation.
+
+It might follow that a self-manifest subject would shine even in deep sleep. “Even in sleep” accepts that consequence. Recognition establishes that the “I” continued through sleep; natural scriptural usage also establishes the self's manifestation then. One must not set aside the direct import of the subsequent recollection, “I slept happily.” Could it not have been the mind that made the self appear? “The mind” rejects that: with external objects the mind acts by taking assistance from the eyes and other organs, from inference, scripture, or impressions; with the self it employs some accessory condition or effect. During sleep it is more unreasonable to invent a mental operation contrary to experience than to accept the plain force of scripture. For those fond of inference there is an additional proof: according to Vedānta, the self has the nature of knowledge; knowledge is to be proved self-manifest, so the inference compares self with knowledge as its example. [End of verse 6: Self-luminosity of the self.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 6 — The self is self-revealing (*svayam-prakāśa*) (scans 102–103)**
+
+A difficulty is raised: if the self reveals itself without the aid of another cognition, how can it also be something that scripture makes known? To be self-revealing means precisely that one's own existence does not require a second instrument to establish it. If scripture is required to establish the self, the objector thinks, the self must be inert like an ordinary pot. The commentary distinguishes the revelation of the self from the scriptural elucidation of its otherwise unknown properties.
+
+The Upaniṣadic description is quoted:
+
+> अत्रायं पुरुषः स्वयं ज्योतिर्भवति ।
+
+**Translation:** Here this person becomes his own light.
+
+The self is directly manifest to itself as “I.” All people have that immediate awareness, even though some schools, including certain logicians, deny the self-luminous character of its object. Scripture may additionally testify to the very thing already disclosed in experience. There is no rule that precisely one means of knowledge must operate in every subject matter; the established doctrine accepts convergence of independent means of knowledge. Thus both common experience and the Upaniṣadic passage may prove the self's self-revealing nature.
+
+A further objection concerns sleep. If the self is eternal and self-manifest, it should remain present even during deep sleep. Yet, upon awakening, the sleeper sometimes says, “I knew nothing.” Does this not show that the self itself ceased to be manifest? The answer is that the uncontradicted retrospective judgment “I slept happily” itself requires the presence of the same self in the state referred to. The sleeper recognizes as his own the happiness associated with the past state, not as the experience of an altogether different subject. Such recognition depends on the continued presence and self-manifestness of the self in sleep.
+
+The objector offers a different explanation: perhaps the judgment on waking is simply another operation of the mind. But the mind, as an instrument of cognition, does not generate cognitions in isolation from the relevant conditions; the faculties required for waking awareness are withdrawn in deep sleep. If the full arrangement that produces such active cognitive operations were present during deep sleep, the characteristic cessation of waking cognition would not occur. The opposing school may answer that the mind requires an external sense only to grasp external objects, whereas it can apprehend pleasure and pain internally without such assistance. It may further say that what is remembered as pleasurable sleep is merely an absence of suffering, rather than positive pleasure.
+
+Even if these counterarguments are considered, the self's self-manifestness is not left depending exclusively on the disputed recollection of sleep. Scripture establishes the self as consciousness by nature. As consciousness, it does not await another cognition whose special object would be its own existence. A pot becomes known to a subject only when an appropriate cognition arises; such objects are insentient. By contrast, a conscious subject does not have to wait for another act to make itself present to itself. Being self-revealing and being described by scripture are therefore fully compatible. This concludes verse 6.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.6 — The self is self-luminous**
+
+**Sanskrit mūla**
+
+> आत्मा स्वेनैव सिद्ध्यत्यहमिति निगमैर्यत् स्वयंज्योतिरुक्तः  
+> स्वापेऽप्यस्य स्वसिद्धावशयिषि सुखमित्यक्षता प्रत्यभिज्ञा ।  
+> चेतश्चान्यानपेक्षं मतिषु नहि भवेत् किञ्च वेदान्तदृष्ट्या  
+> ज्ञानत्वादेष धीवत् स्वविषयधिषणानिर्व्यपेक्षस्वसिद्धिः ॥ ६ ॥
+
+**English translation of the verse**
+
+The self is established by itself as “I”; for this reason the Upaniṣads call it self-luminous. Since it remains self-manifest even in sleep, the later recognition “I slept happily” is unimpaired. Nor can the mind generate cognitions independently of other causes. Moreover, from the Vedāntic standpoint the self is of the nature of consciousness; therefore, like cognition, it is manifest without depending upon another cognition having itself as object.
+
+**English translation of the commentary**
+
+Granted that the self is distinct from the body and the other entities discussed above, one may ask how the self-luminosity mentioned in the previous verse is to be understood. This verse answers that question.
+
+The self, **आत्मा**, is known **अहम् इति**, as “I,” **स्वेनैव सिद्ध्यति**, through itself; it does not require another cognition to make it manifest. Because the Upaniṣads call it **स्वयंज्योतिः**, “self-luminous,” other Upaniṣadic statements that describe it as consciousness must also be understood in a manner consistent with this self-manifest character.
+
+Even in sleep, **स्वापेऽपि**, the self remains self-manifest. Therefore on waking there can be the unimpaired recognition **सुखमहमस्वाप्सम् / सुखमशयिषि**, “I slept happily.” The fact that the mind has some condition or activity in sleep does not remove the need to accept the self as self-luminous. The mind itself cannot produce cognitions **अन्यानपेक्षम्**, without dependence upon other causal factors.
+
+The intended inference is:
+
+> आत्मा स्वयंप्रकाशः, ज्ञानत्वात्, धीवत् ।
+
+“The self is self-luminous, because it is of the nature of consciousness, like cognition.”
+
+One might object that “being consciousness” is absent from the subject of inference, the self, so that the reason would suffer from the fallacy called **स्वरूपासिद्धि**, non-establishment of the reason in the subject. The verse therefore says **वेदान्तदृष्ट्या**, “from the standpoint of Vedānta.” The Upaniṣads themselves teach consciousness-nature of the self, so there is no defect in using *jñānatva* as the inferential reason.
+
+Thus the self is **स्वविषयधिषणानिर्व्यपेक्षस्वसिद्धिः**: it manifests itself without depending upon another cognition that takes it as its object.
+</details>

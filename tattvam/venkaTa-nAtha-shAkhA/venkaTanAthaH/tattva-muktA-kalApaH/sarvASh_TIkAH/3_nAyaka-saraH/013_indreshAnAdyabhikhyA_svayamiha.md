@@ -399,3 +399,68 @@ title = "013 इन्द्रेशानाद्यभिख्या स्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.158. Nāyaka-sara, verse 13**
+
+**Mūla — Devanāgarī**
+
+> इन्द्रेशानाद्यभिख्या स्वयमिह महदाद्युक्तिभिर्वा विशिष्टा  
+> तत्तत्पारम्यमानं न भवति बलवद्धर्भिमानोपरोधात् ।  
+> नो चेत्स्यान्नैक ईशो न भवति यदि वा कश्चिदन्योन्यबाधाल्लोकेऽप्यन्वर्थभावं न हि दधति महावृक्षमुख्यास्समाख्याः ॥ १३ ॥
+
+**Translation of the verse**
+
+The names Indra, Īśāna, and the like, even when qualified by words such as “great” or “supreme,” do not prove the independent supremacy of their bearers, because stronger evidence concerning their subjects stands against that inference. Otherwise there would be many supreme Lords—or none, because the claims cancel one another. Even ordinary names such as “great tree” do not necessarily carry the full literal implication of their derivation.
+
+**Translation of Vedānta Deśika's commentary**
+
+An opponent says: “The bare word *īśvara* and its forms qualified by ‘great’ and ‘supreme’ are names of one deity, while the word *puruṣa* occurs in three similar forms as the name of another. We can therefore determine that one is higher and another lower.” The author replies with “Indra, Īśāna,” indicating by a counterexample concerning Indra that the same reasoning is untenable. The name *Indra* itself derives from a root indicating supreme lordship and, even without a qualifier, signifies the highest sovereignty; all the more so when preceded by *mahat*. Nevertheless the reason restricting its meaning in Indra's case applies equally to Rudra, since their status as products and their subjection to karma are open to the same argument. “Stronger [evidence]” indicates that revelation and other authoritative testimony outweigh mere naming. The words “otherwise” show two unacceptable results: if names alone suffice, Rudra, Indra, and many others become independent Supreme Lords; alternatively none does, because the equal claims cancel one another. That a name alone does not prove its literal implication is evident in common speech. “And the like” after “great tree” also covers expressions such as “great herb” and “great river” (verse 13). Here ends the argument establishing Bhagavān's supremacy.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 13 — 'Indra', 'Īśāna', and other exalted titles (scans 194–195)**
+
+The opponent argues that epithets signifying supreme sovereignty—*Indra*, *Īśvara*, *Īśāna*, *Mahendra*, and *Maheśvara*—are employed of deities other than Viṣṇu. Their use, often heightened by prefixes meaning great or divine, might appear to prove a plurality of ultimate Lords or to prevent the identification of one supreme referent.
+
+The commentator answers that **titles of greatness are used relatively** and acquire meaning within the sphere of authority associated with their bearers. Their presence in a particular narrative or ritual context cannot overrule direct testimony concerning the sole highest ruler. If each title, used of different recipients, were interpreted as establishing the absolute highest being, one would be forced to accept many independent supreme Lords. If those titles mutually canceled one another, none would be established at all. Neither alternative provides sound interpretation.
+
+In ordinary language the term “great” can enter a conventional designation whose bearer is not literally greater than everything else. A 'great tree', for example, need not be the greatest tree in the world. Likewise the designation Mahendra need not assert independent universal supremacy. Some of these terms can also be analyzed through roots expressing lordship or paramount power, and when used in a strict unrestricted sense they rightly designate the **Lord of the universe**. Scriptural context and the distinction between relative office and unrestricted supremacy decide the application. Such names may consequently be borne by particular deities through their derivative status without displacing Nārāyaṇa as the universal Lord. Verse 13 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.13 — Names such as Indra, Īśāna, Mahendra, and Maheśvara do not establish supremacy**
+
+**Sanskrit mūla**
+
+> इन्द्रेशानाद्यभिख्या स्वयमिह महदाद्युक्तिभिर्वा विशिष्टा  
+> तत्तत्पारम्यमानं न भवति बलवद्धर्मिमानोपरोधात् ।  
+> नो चेत्, स्यात् नैक ईशो, न भवति यदि वा कश्चिदन्योन्यबाधात्  
+> लोकेऽप्यन्वर्थभावं न हि दधति महावृक्षमुख्याः समाख्याः ॥ १३ ॥
+
+**English translation of the verse**
+
+Names such as “Indra” and “Īśāna,” whether taken by themselves or qualified by words such as “great” and “supreme,” are not evidence that the corresponding deities are absolutely supreme, because this would conflict with stronger sources that establish the nature of those very subjects. Otherwise there would not be one Lord but many; or, if mutual contradiction is invoked, none of them could be Lord at all. Even in ordinary speech, names such as “great tree” do not invariably express absolute superiority according to their literal components.
+
+**English translation of the commentary**
+
+This verse once again establishes that other deities do not possess absolute supremacy. The objection is that names such as Īśvara and Maheśvara are applied to other deities and, taken according to their etymological sense, seem to mean “the ruler of the world” or “the great Lord.” Does this not establish Śiva or another such deity as the Supreme Reality?
+
+**Syntactical explanation.** In the inquiry concerning the Supreme Reality, **इन्द्र ईशानादि अभिख्याः**, names such as Indra and Īśāna, whether **स्वयम्**, taken by themselves, or **महदाद्युक्तिभिः विशिष्टाः**, qualified by expressions such as *mahat*, “great,” or *parama*, “supreme,” do not become **तत्तत्पारम्यमानम्**, valid evidence for the absolute supremacy of Indra, Śiva, and the others. This is because of **बलवद्धर्मिमानोपरोधात्**, conflict with stronger means of knowledge that establish the real nature of those very entities. If this principle is not accepted, then **एक ईशः न स्यात्**, there would not be a single Lord but many. Or, if one argues that the competing claims mutually cancel each other, **कश्चित् न भवति**, no one at all would remain established as Lord. Even in ordinary usage, names such as **महावृक्ष**, “great tree,” do not necessarily bear an absolute superlative meaning merely because of their literal components.
+
+The words “Indra,” “Īśvara,” and similar names are indeed names of particular deities, and their etymological meanings can suggest rulership. Those deities are also called Mahendra, Maheśvara, and, in Śiva's case, Parameśvara. One might therefore argue: “Indra is the supreme reality,” or “Śiva is the supreme reality,” on the strength of such names.
+
+Svāmi replies that the very Vedic passages that make those deities known also attribute to them characteristics belonging to finite selves, such as being subject to karma and being produced. These are *dharmigrāhaka-pramāṇas* - sources that establish the very subject under discussion. One cannot disregard those stronger sources and, merely on the basis of an honorific name, claim that those same deities are free from karma and are the independent sovereign of the universe. Such a reading would contradict the evidence by which the deities themselves are known.
+
+Suppose, despite this, one insists that because the name contains a word such as “great,” or because an expression such as *Indra* or *Īśvara* has an etymological sense suggestive of rulership, the familiar Indra or familiar Śiva must be the Supreme Reality. Then multiple beings would have to be admitted as supreme Lords, since the same sort of argument could be made for several deities. If one says that this is impossible because their competing claims conflict, the result is not that one arbitrary deity wins, but rather that this line of reasoning fails to establish any of them as supreme.
+
+Further, the mere presence of the adjective *mahā*, “great,” does not prove absolute superiority over every member of the same class. In ordinary speech, a name such as “great tree” or “great chariot-warrior” need not denote the greatest conceivable tree or warrior among all trees or warriors. It can simply indicate eminence within some limited context. Hence the adjective in a title such as “Maheśvara” cannot by itself establish that Śiva is superior to every other deity and to the Supreme Lord.
+
+Thus absolute supremacy cannot be assigned to another deity merely on the basis of an honorific or etymological name.
+</details>

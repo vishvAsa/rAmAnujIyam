@@ -168,3 +168,66 @@ title = "108 कर्मत्वान्नाक्षयोग्यं व
 न कर्मत्व-प्रयुक्तम्,  
 किन्तु अयोग्यत्व-प्रयुक्तम् इति [[भाव|भावः]] ॥ १०८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.468. Guṇa-sara, verse 108**
+
+**Mūla — Devanāgarī**
+
+> कर्मत्वान्नाक्षयोग्यं विमतमिति यदि व्याप्तिशून्यं तदेतद्योग्यत्वेऽपि ह्यदृष्टिस्सहकृदपगमादर्यमादिक्रियाणाम् ।  
+> नो चेत्कर्मैव न स्यात् फलमपि हिं भवेत्कर्महेतोस्त्वदिष्टात्  
+> द्विष्ठत्वाद्वा फलस्य द्वितयमपि भवेत्कर्मवत्सर्वदा वः ॥ १०८ ॥
+
+**Translation of the verse**
+If one argues that disputed motion is never perceptible because it is motion, the inference lacks an established concomitance. Even perceptible activities, such as the sun's movement, may escape observation through absence of appropriate conditions. Otherwise there would be no separate motion at all; the new location would arise from the admitted cause of motion. Or every conjunction involving two things would always have to involve motion in both.
+
+**Translation of Vedānta Deśika's commentary**
+Certain opponents maintain that all motion must invariably be inferred, never directly seen. For them motion is inferred from a body attaining another place, and they argue: “The motion in dispute is imperceptible, because it is motion, like the motion of an atom.” Deśika answers that the required universal relation cannot be known if no motion is ever perceived. The opponent may ask whether this makes the movement of the sun immediately visible. But even an object suitable for perception need not be perceived when a required accessory condition is absent. Remoteness, obstruction, and similar conditions can prevent its apprehension; the sun's apparent motion is ordinarily not directly discerned because of distance. Furthermore, denying all perception of motion threatens the very reason for positing it as something distinct. If all that is given is the effect, attainment of a different place, why not attribute that attainment directly to whatever cause was already admitted as the cause of motion? The intervening, never apprehended movement would be redundant. Finally, the conjunction of two wrestlers or two butting rams may be produced by the motions of both parties. If that model were extended indiscriminately, conjunction between a post and a moving hawk would require motion in the post as well. The opponent escapes this only by appealing to the evident difference between a moving and a stationary participant, thereby acknowledging that motion is perceptible in some cases. His thesis of universal imperceptibility contradicts his own defense.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 108 — Motion is not intrinsically beyond perception**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> कर्मत्वान्नाक्षयोग्यं विमतमिति यदि व्याप्तिशून्यं तदेतद्योग्यत्वेऽपि ह्यदृष्टिस्सहकृदपगमादर्यमादिक्रियाणाम् । नो चेत्कर्मैव न स्यात् फलमपि हि भवेत्कर्महेतोस्त्वदिष्टात् द्विष्ठत्वाद्वा फलस्य द्वितयमपि भवेत्कर्मवत्सर्वदा वः ॥ १०८ ॥
+
+**English translation of the root verse:** The claim that motion is not perceptible merely because it is motion lacks an established universal connection. Some movements are not seen because requisite assisting conditions are absent, even if they are perceptible in principle. If that failure entails denying motion, similar reasoning would undermine the opponent's admitted causes and effects and make their categories untenable.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+An inference is offered that motion, being motion, is imperceptible, citing the movement of the sun or other celestial bodies. The commentator denies that the proposed universal connection is established. If all movement were imperceptible, there would be no directly witnessed instances from which to learn a general rule joining motion with non-perceptibility.
+
+The sun's movement is not ordinarily seen in the same way as a nearby moving object because requisite perceptual conditions—especially proximity and suitable opportunity—are lacking. That does not show that motion's own nature makes it incapable of being perceived. If every instance of motion were excluded from perception, the opponent's proof of motion would have to be reconstructed entirely from changes of conjunction. But conjunction involves two relata, and the mere relation does not independently tell us which is moving: to insist that only one is moving already relies on an experienced difference between the moving and the non-moving. The doctrine should accordingly allow perceptual apprehension of motion under suitable circumstances.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.108 — Motion can be perceptible**
+
+**Sanskrit mūla**
+
+> कर्मत्वान्नाक्षयोग्यं विमतमिति यदि व्याप्तिशून्यं तदेतद्  
+> योग्यत्वेऽपि ह्यदृष्टिस्सहकृदपगमादर्यमादिक्रियाणाम् ।  
+> नो चेत्कर्मैव न स्यात् फलमपि हि भवेत् कर्महेतोस्त्वदिष्टाद्  
+> द्विष्ठत्वाद्वा फलस्य द्वितयमपि भवेत् कर्मवत् सर्वदा वः ॥ १०८ ॥
+
+**English translation of the verse**
+
+If one argues that disputed motions are not sense-perceptible simply because they are motions, the inference lacks a valid universal relation. Some motions, such as those of the sun and similar distant objects, may fail to be perceived despite being perceptible in principle because the requisite cooperating conditions are absent. If motion were never perceptible, one could dispense with it and let the conjunction that is said to cause it produce the later conjunction directly; moreover, because the resulting conjunction belongs to two relata, the inference would threaten to place motion equally in both. Thus the thesis is untenable.
+
+**English translation of the commentary**
+
+Some Prābhākara Mīmāṃsakas say that motion is known only by inference. Atomic motion is imperceptible, and they generalize: “motion is not perceptible because it is motion.” Svāmi observes that if all motions are included in the subject of the inference, no independent positive example remains in which the alleged universal relation can be established. The inference becomes non-comprehensive in the defective sense.
+
+The motion of the sun or moon may not be directly noticed at a given instant, but this does not show intrinsic imperceptibility. Perceptible things can fail to be perceived because they are too far, too near, too small, obstructed, overwhelmed by a stronger object, or because the sense or attention is defective. Distance supplies the relevant explanation for celestial motion.
+
+There is also an ontological economy problem. Nyāya says an initial contact or impulse causes motion, and motion then produces conjunction with a new place. If motion is never available to perception, why not let the first cause produce the later conjunction directly and eliminate the hidden intermediate entity?
+
+Finally, a new conjunction belongs to two relata. If motion is inferred simply from that result, the same evidence might place motion in both relata, whereas ordinary cognition locates the movement in one. Direct perceptual awareness of motion avoids this difficulty. Hence motion is a real and perceptible category where conditions permit.
+</details>

@@ -167,3 +167,69 @@ title = "066 इष्टद्विष्टप्रनष्टादिष�
 गमन-क्रियायाः फलं ग्राम-प्राप्तिः ;  
 न च प्राप्तेर् अपि प्राप्त्य्-अन्तरम् उपलभ्यते ॥ ६६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.426. Guṇa-sara, verse 66**
+
+**Mūla — Devanāgarī**
+
+> इष्टद्विष्टप्रनष्टादिषु च परगतैः कथ्यतेऽन्यद्विशिष्टं  
+> ज्ञातत्वोक्तावपीत्थं व्यवहृतिनियमास्तावतैवोपपन्नाः ।  
+> प्राकटयेऽस्मिन् गुणादिष्वपि कथमधिकं भूतभव्येषु च स्यात्  
+> कर्मत्वं तु क्रियार्थे सति फल इति च प्रायिकव्याप्तिहानेः ॥ ६६ ॥
+
+**Translation of the verse**
+Expressions concerning what is desired, hated, lost, and so on already describe the object as qualified by states belonging to another—the person concerned. The language of an object's being known can similarly be explained without a new property in the object. Otherwise manifestness would have to exist in qualities as well as substances, and in things past and future. Nor does objecthood invariably require a new effect produced in the object, since that definition does not apply universally.
+
+**Translation of Vedānta Deśika's commentary**
+He develops the argument against a separately produced manifestness in the object. When speakers call something “desired,” “hated,” or “destroyed,” the practical use of the expression does not require some new intrinsic quality in the object corresponding to every such characterization. The thing is described with reference to desire, aversion, and the like, which reside in another person. The same applies to expressions such as “a known pot” or “a manifest pot”: the knowledge residing in the self already explains the regularity of that description. If a new object-inhering manifestness were required wherever “known” or “manifest” is used, it would also have to be fabricated in qualities and other non-substances, and in objects referred to as known although they belong to the past or future. That proposal is indefensible. The opponent may argue that the grammatical *object* of an action must be that in which the action produces its effect; hence knowledge, as an act, must generate manifestness in what it knows. But that supposed definition of grammatical objecthood is at best a rule applying in many cases, not an exceptionless law. The effect of going is arrival at a village, yet nobody requires a further arrival *of arrival* to make arrival an object in the same causal pattern. One cannot impose a new produced state on every object simply because a verbal form denotes an action. This reinforces the explanation of manifestness through cognition alone.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 66 — What 'known' means, and why action need not produce a fresh property in its object**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> इष्टद्विष्टप्रनष्टादिषु च परगतैः कथ्यतेऽन्यद्विशिष्टं ज्ञातत्वोक्तावपीत्थं व्यवहृतिनियमास्तावतैवोपपन्नाः । प्राकट्येऽस्मिन् गुणादिष्वपि कथमधिकं भूतभव्येषु च स्यात् कर्मत्वं तु क्रियार्थे सति फल इति च प्रायिकव्याप्तिहानेः ॥ ६६ ॥
+
+**English translation of the root verse:** Established ways of speaking about desired, disliked, destroyed, or other objects of knowledge already explain judgments that something is known. If an additional quality of manifestation were asserted, how could it occur in other qualities or in past and future things? Merely being the object of a cognition cannot be made into an independent product through a purported universal rule that fails in such cases.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+We speak of something as desired, disliked, or destroyed, though desire and dislike exist in a conscious subject rather than in the object that is desired or disliked. The usage signifies an object characterized *through its relation to* a state located elsewhere. Likewise, “the known pot” signifies the pot as the object of cognition; it does not require an additional quality of knownness inhering in the pot.
+
+Indeed, if *prākaṭya* were an extra property in each known thing, several difficulties follow. When the property of manifestation itself becomes known, would another manifestness arise in that property? This leads to an infinite regress. Qualities are not, in the opponent's enumeration, supposed to bear further qualities in that manner. Moreover, cognition can refer to past and future objects: where could a presently produced property of manifestness inhere when the object no longer exists or has not yet come into existence?
+
+Another argument maintains that in sentences using a transitive verb, the object must be the locus of a result produced by the verb's activity. Since “He knows the pot” is transitive, knowing must produce an effect in the pot. But this grammatical rule is not universal. In expressions meaning “He reaches the village,” the relevant reaching or conjunction is already the import of the verbal root, rather than a distinct additional result inhering in the village. Consequently, the grammatical form does not establish an extra metaphysical entity called manifestness.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.66 — The grammar of cognition does not prove a produced property in the object**
+
+**Sanskrit mūla**
+
+> इष्ट द्विष्ट प्रनष्टादिषु च परगतेः कथ्यतेऽन्यत् विशिष्टं  
+> ज्ञातत्वोक्तौ अपी, थं व्यवहृतिनियमाः तावतै वोपपन्नाः ।  
+> प्राकृट्येऽस्मिन्, गुणादिष्वपि, कथमधिकं भूतभव्येषु च स्यात्?  
+> कर्मत्वं तु क्रियार्थे सति फल इति च प्रायिकं व्याप्तिहानेः ॥ ६६ ॥
+
+**English translation of the verse**
+
+In expressions such as “desired,” “hated,” or “lost,” one thing is described as qualified by a state belonging to another subject. The usage “known” can be explained in exactly the same way; the regularities of speech require no additional property. How, moreover, could such a newly produced manifestness belong to qualities or to past and future things? The rule that the grammatical object must receive some product of the action is only a common pattern, not an invariable law, for the alleged pervasion fails.
+
+**English translation of the commentary**
+
+The opponent argues from grammar. In **जानाति**, “he knows,” knowing is a verbal action and the known object is its grammatical object (*karman*). In **ग्रामं गच्छति**, “he goes to the village,” the village receives the result of the action in the form of a new relation of arrival. Therefore, it is argued, cognition too must produce some new result in its object; that result is *jñātatā*.
+
+Svāmi denies the universal rule. Consider “the pot is desired.” Desire belongs to the person, not to the pot, and yet the pot is the object of desire. No new property need be generated in the pot merely because it stands as the grammatical or intentional object. The same is true of hatred, abandonment, loss, and similar usages.
+
+Even in motion-verbs the suggested rule is not exceptionless. In “he reaches the village,” one cannot demand another result produced in the village by the action of reaching without generating a regress. Thus objecthood does not invariably mean reception of a newly produced effect.
+
+The difficulty is even sharper for qualities, past objects, and future objects. Cognition can concern these, yet it is implausible to say that a present cognition literally produces a new property in a thing that has ceased to exist or does not yet exist. The regularities of language are fully explained by intentional objecthood, not by a metaphysical *jñātatā*.
+</details>

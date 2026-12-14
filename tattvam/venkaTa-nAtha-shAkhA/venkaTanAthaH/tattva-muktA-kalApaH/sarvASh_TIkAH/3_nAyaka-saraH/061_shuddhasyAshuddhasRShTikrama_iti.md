@@ -903,3 +903,217 @@ title = "061 शुद्धस्याशुद्धसृष्टिक्�
 इति "स्वस्ति" इत्य् [[उपालम्भका कुगर्भम्|उपालम्भ-काकु-गर्भम्]] ॥  
 इति नित्य-विभूतिमद्-भावः ॥ ६१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.206. Nāyaka-sara, verse 61**
+
+**Mūla — Devanāgarī**
+
+> शुद्धस्याशुद्धसृष्टिक्रम इति कथितश्शुद्धसत्त्वे तु तत्त्वे  
+> स्थानं नित्यं श्रुतं तत्स्मृतमपि कलया तत्र देहाद्यवस्थाः ।  
+> सृष्टेः प्रागेकमेवेत्यपि निगमवचस्स्रक्ष्यमाणव्यपेक्षं  
+> नो चेत्स्वाभीष्टमायोपधिमुखविलये स्वस्ति विश्वप्रसूत्यै ॥ ६१ ॥
+
+**Translation of the verse**
+
+The account of how impurity-bearing creation proceeds from the pure Lord has been given. Yet scripture also teaches His eternal realm in the principle of pure *sattva*; tradition remembers it likewise, although bodies and other particular manifestations there may have their conditions. The Vedic statement “One alone existed before creation” concerns what was **going to be created**. Otherwise, if the opponent's own *māyā*, limiting factors, and the like dissolved completely, farewell to the production of the universe!
+
+**Translation of Vedānta Deśika's commentary**
+
+Having concluded the discussion of objections which had arisen in sequence, the author returns to the principal subject, the particular kinds of creation connected with the Supreme. The eternal manifestation (*nitya-vibhūti*) had been mentioned and characterized at the outset of the work. Since its exposition is comparatively limited in length and because of the order proper to the subject matter, it is now examined after consideration of the supreme reality who is both the principal goal to be attained and the means of attainment. This is introduced by “of the pure Lord.”
+
+The renewed mention of the Lord's **purity** rules out the suspicion that, although autonomous, He might be defiled because inert and impure substances enter into His manifestations or because He creates and governs those substances. The sentence “the mode of impure creation has been stated” implies that the account of **pure** creation remains to be given. “In the principle of pure *sattva*” recalls what has already been established and at the same time indicates that there is evidence for such a principle.
+
+The author establishes that the Lord's realm is not constituted by ordinary matter through the word “abode.” Scripture says:
+
+> तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः ।
+>
+> “The enlightened ones always behold that supreme abode of Viṣṇu.”
+
+As explained in the *Vedārtha-saṃgraha*, this teaches a **place characterized by the sages' perpetual vision**. Related passages say:
+
+> आदित्यवर्णं तमसः परस्तात् । — “Radiant like the sun, beyond darkness.”
+>
+> क्षयन्तमस्य रजसः पराके । — “Dwelling far beyond this realm of passion and matter.”
+
+The Śāṭyāyanins likewise recite:
+
+> सहस्रस्थूणे विमते दृढ उग्रे यत्र देवानामधिदेव आस्ते ।
+>
+> “In that mighty, firm, widely extended hall of a thousand pillars, where the God of gods resides.”
+
+The description in the **Throne Teaching** (*paryaṅka-vidyā*) of the Kauṣītakins should also be read here. This evidence is summarized in the *Ṣaḍartha-saṃkṣepa* under expressions signifying distinctness, locus, dwelling, and verbal revelation. The demonstrative in “that supreme abode” signals the recognized place referred to also in:
+
+> तद्विप्रासो विपन्यवो जागृवांसः समिन्धते विष्णोर्यत्परमं पदम् ।
+>
+> “That supreme abode of Viṣṇu which discerning, wakeful sages kindle or illuminate in contemplation.”
+
+The verse's “remembered also” states that this scriptural meaning is securely confirmed by explanatory tradition. The *Uttara-rāmāyaṇa* speaks of
+
+> तं च ... आकाशं सनातनम् । — “And that eternal expanse,”
+
+and the *Mahābhārata* of
+
+> दिव्यं स्थानमजरं चाप्रमेयम् । — “The divine abode, undecaying and immeasurable.”
+
+The *Bhagavat-śāstra* and its *saṃhitās* give extended descriptions.
+
+A view attributed to Yādavaprakāśa is then considered. Since scripture speaks of “the supreme sky in the Imperishable,” perhaps the Lord's abode, enjoyed also by liberated souls, is only a special transformation of the three-guṇa substance located between the eternal manifest and darkness. The recurrence of the word *akṣara* (imperishable) appears to support this; the designation “pure *sattva*” might merely indicate suppression of *rajas* and *tamas*. A separate, nonmaterial substance would needlessly multiply categories. Further, the description of earth and other differentiations even within that realm could be thought to show materiality.
+
+The reply is as follows. Identifying substances merely because the same word *akṣara* occurs would lead to excessive consequences. Here there is an additional designation, “in the supreme sky,” which obstructs the proposed identity. The *akṣara* next to darkness is not an expanse or a sky. Figurative speech cannot be invoked without necessity. Our account understands “imperishable” and “supreme” as distinguishing the region from the familiar sky. There is no unnecessary multiplication in accepting another abode: the evidence is simply being received as heard. The designations “earth” and the like may reflect resemblance through graduated sound and other qualities. In the intermediate *akṣara* proposed by the opponent, ordinary earthly elements are no more present than they are in primordial matter itself.
+
+Nor does adding another *tattva* constitute a fault; time is likewise rightly accepted as a distinct principle. Some texts enumerate the principles differently:
+
+> तं षड्विंशकमित्याहुः सप्तविंशमथापरे ।
+>
+> “Some call that the twenty-sixth principle; others call it the twenty-seventh.”
+
+This does not oblige acceptance of every enumeration of thirty-six principles. Doctrines founded on unauthoritative revelation need not be followed. When a trustworthy tradition enumerates additional categories, such enumeration can be interpreted as describing more immediate intermediate transformations rather than genuinely independent root substances.
+
+An explanatory tradition first announces “the world called Vaikuṇṭha” and then specifically calls it
+
+> अप्राकृतं सुरैर्वन्द्यम् ।
+>
+> “Nonmaterial and revered by the gods.”
+
+This expressly dismisses the suggestion that it is merely a distinguished world within a cosmic egg. Likewise
+
+> न तस्य प्राकृता मूर्तिः ।
+>
+> “His form is not constituted by primordial matter,”
+
+establishes a substance different from the material. No contrary evidence exists. The pair of manifestations—pure and impure—is therefore securely established.
+
+Another objection asks why they should be called respectively **eternal** and **noneternal**. There are eternal realities here too, such as the nature of the individual self; and in the eternal realm the particular bodies assumed by will may not all be eternal. The response is “according to predominance”: the distinction reflects a predominance of what is eternal or noneternal. Earth-like entities and divine embodiments in the eternal realm are not subject to creation and cosmic dissolution in the manner of those here. The *Mahābhārata* says:
+
+> नित्यं हि नास्ति जगति भूतं स्थावरजङ्गमम् । ऋते तमेकं पुरुषं वासुदेवं सनातनम् ॥
+>
+> “In the world no produced moving or unmoving being is eternal, except that one eternal Person, Vāsudeva.”
+
+Here “being” refers to the **produced aspect** of a composite. Statements about the individual self's dissolution are therefore figurative; the word *Vāsudeva* denotes the Supreme distinguished by His transcendent divine body. The bare self-nature of individuals is also eternal, so the passage cannot mean that only Vāsudeva's unqualified self-substance endures. Since the dissolution of a composite is applicable even to Vāsudeva as characterized by the universe, the assertion of His eternal divine embodiment also indicates the lasting reality of what accompanies that embodiment.
+
+The opponents insist that the causal passages first say “one alone,” then describe a will to become many; thus even the celestial abode should be called “eternal” only conventionally, as gods are called immortal though their bodies pass away. The reply is “before creation.” The assertion of unity at the time of dissolution is relative to the **world to be created** in the subsequent act of creation and designated “this” at the time of the instruction. At dissolution it has unseparated names and forms. This is precisely the difference between unity and multiplicity indicated in:
+
+> तद्धेदं तर्ह्यव्याकृतमासीत्तन्नामरूपाभ्यां व्याक्रियत ।
+>
+> “At that time this was undifferentiated; it became differentiated by names and forms.”
+
+But what if the opponent insists on the literal identity of all individual selves and everything else with Brahman before creation? The author asks “otherwise ... farewell to creation.” Leaving aside such direct texts as
+
+> प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि ।
+>
+> “Know that both material nature and the person are beginningless,”
+
+this reading defeats the opponent's own doctrine. Those who explain the world through *māyā* do not accept that *māyā* perishes at dissolution. Those who explain difference through conditioning factors do not accept the destruction of the condition that produces distinction. “And the like” includes those who speak of three powers—conscious, unconscious, and divine—under a doctrine of inherent difference-and-nondifference. If they were all to accept that their *māyā*, limitations, and powers utterly disappear, Brahman accompanied by them could never again produce the world; and Brahman entirely without them is not admitted by the opponents to produce such effects. Scriptural passages on causation, beginning with the will to become many, would become barren and useless. The ironic benediction “farewell!” brings out this consequence. Thus ends the demonstration of the existence of the eternal manifestation (verse 61).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 61 — Introduction of the eternal divine realm (*nitya-vibhūti*)**
+
+The fifth substance, *nitya-vibhūti*, is now examined. So far the course of the creation of the world composed of impure, three-guṇa nature has been described. The Supreme Lord is eternally pure, and yet the creation constituted by the three guṇas, whose conditions are mixed with impurity, is under his governance. There is, however, another reality, called *śuddha-sattva*, concerning which scripture declares the special eternal abode of the Lord:
+
+> **तद्विष्णोः परमं पदम्।**
+>
+> That is the supreme abode of Viṣṇu.
+
+The same teaching is found in remembered tradition, including the *Mahābhārata*, which describes a divine, undecaying, immeasurable place:
+
+> **दिव्यं स्थानमजरं चाप्रमेयम्।**
+>
+> A divine abode, undecaying and immeasurable.
+
+In that realm there are forms, bodies and other conditions, but the changes affecting them are exceedingly small compared with the manifold alterations of the world of the three guṇas. It is therefore known as the **eternal manifestation**, *nitya-vibhūti*.
+
+**Objection:** What of scriptural passages saying that before creation there was only one? For example:
+
+> **सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्।**
+>
+> Dear one, in the beginning this was Being alone, one only, without a second.
+
+**Reply:** Such texts speak from the standpoint of those things that later undergo creation. They do not deny the existence of things which are themselves never brought into existence at the beginning of a cosmic cycle. The claim of prior unity must therefore be understood in the appropriate context.
+
+If the opponent objects that this restricts a seemingly universal scriptural statement, he faces a similar difficulty in his own doctrine. The *māyā* or limiting adjunct which he postulates must itself either exist before creation or perish. If it is made to dissolve absolutely in a manner that leaves no cause for manifestation, there can be no ensuing world-creation in the manner his theory requires. Thus the opponent cannot secure creation simply by forcing every prior-unity statement into an unqualified denial of all coexistent realities.
+
+The scriptural description of the supreme abode speaks of the eternal seers as **always** beholding it. If it must be seen at all times, that realm must exist at all times; it cannot be an occasional product. The nature of these eternally liberated beings has been discussed earlier. It is true that the inhabitants of the eternal realm are described as assuming bodies according to their wishes, and that such descriptions appear to require some emergence of a new bodily form. Yet the relevant changes are comparatively few, whereas what constitutes the eternal realm is predominantly unchanging and eternal. Thus it is called *nitya-vibhūti*. In the realm of divine play (*līlā-vibhūti*), by contrast, transformations of material nature are constant and numerous, and non-eternal conditions predominate despite the presence there of eternal individual selves. Consequently it is not called the eternal realm.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.61 — The eternal realm is distinct from the created material universe**
+
+**Sanskrit mūla**
+
+> शुद्धस्याशुद्धसृष्टिक्रम इति कथितः शुद्धसत्त्वे तु तत्त्वे  
+> स्थानं नित्यं श्रुतं तत् स्मृतमपि कलया तत्र देहाद्यवस्थाः ।  
+> सृष्टेः प्राक् एकमेवेत्यपि निगमवचः स्रक्ष्यमाणव्यपेक्षं  
+> नो चेत् स्वाभीष्टमायोपाधिमुखविलये स्वस्ति विश्वप्रसूत्यै ॥ ६१ ॥
+
+**English translation of the verse**
+
+The process of creating the impure material order by the ever-pure Lord has already been explained. With regard to the principle of pure sattva, however, scripture teaches an eternal abode, and Smṛti likewise remembers it; there, by portions or modes of that pure reality, divine bodies and other forms exist. Even the Vedic statement that before creation “one alone” existed is relative to the plurality that was yet to be created. Otherwise, if every non-Brahman entity were absent before creation, the māyā, upādhi, powers, and the like accepted by rival schools would also disappear—and with them all explanation of the world's production.
+
+**English translation of the commentary**
+
+In this verse Svāmi establishes the eternal realm called *nityavibhūti*, Śrī Vaikuṇṭha. From this verse to the end of the sāra he turns mainly to matters accepted positively in our own siddhānta.
+
+Up to verse 60 the Nāyaka-sāra explained Īśvara, His possession of auspicious qualities, the reality of the world, and related matters. In the final twenty verses Svāmi discusses the non-material realm, Śrī Vaikuṇṭha, and the matters connected with it.
+
+The Lord is eternally pure, untouched by defects in every state and place and endowed with all auspicious qualities. The preceding discussion concerned the creation of the impure material order through *prakṛti*. Now the mode pertaining to the pure-sattva reality, the non-material realm, must be explained.
+
+What proof is there for a non-material realm called *nityavibhūti*? Scripture says:
+
+> तद् विष्णोः परमं पदं सदा पश्यन्ति सूरयः ।
+
+“The seers always behold that supreme abode of Viṣṇu.”
+
+The use of *sadā*, “always,” points to a realm in which the Lord is continuously directly experienced by the eternal attendants. Such uninterrupted vision is not possible for embodied beings in the material world.
+
+Other passages are cited:
+
+> आदित्यवर्णं तमसः परस्तात् ।
+
+“Radiant like the sun, beyond darkness.”
+
+and:
+
+> क्षयन्तमस्य रजसः पराके ।
+
+“Dwelling beyond this realm of rajas.”
+
+A passage from the Śāṭyāyana branch is also cited:
+
+> सहस्रस्थूणे दृढे उग्रे यत्र देवानामधिदेव आस्ते ।
+
+“In the firm, mighty abode of a thousand pillars, there sits the God above the gods.”
+
+The work called *Ṣaḍarthasaṅkṣepa* summarizes the proof through expressions of distinction, superiority, and residence: the phrase “the supreme abode of Viṣṇu” indicates an abode related to but distinct from Viṣṇu as its possessor; “beyond darkness” indicates a place beyond material nature; and the language of dwelling indicates an actual abode. Thus there is established an abode of the Lord distinct from *prakṛti* and from the Lord Himself as its indwelling possessor.
+
+The word *tat* in the verse—“that abode”—also suggests that this realm is already well known from revelation. The Mahābhārata similarly refers to Śrī Vaikuṇṭha as:
+
+> दिव्यं स्थानम् अजरम् ।
+
+“the divine, undecaying abode.”
+
+A question is raised about the names “eternal manifestation” (*nityavibhūti*) and “non-eternal manifestation” (*anityavibhūti* or līlāvibhūti). In both realms there are eternal entities such as selves and cognition, while one might suppose that other entities are non-eternal in both. What then justifies the distinction?
+
+The answer is that the eternal realm contains, in a predominant and distinctive way, entities that do not undergo origination and destruction. The divine bodies of Bhagavān and the eternal attendants, the non-material elements, abodes, towers, halls, and enjoyable objects there do not undergo the continual transformations characteristic of material entities. In the līlāvibhūti material things are subject to transformation; in Śrī Vaikuṇṭha the corresponding non-material realities are not. Hence the name *nityavibhūti*.
+
+Another objection appeals to causal passages saying that before creation one reality alone existed and later resolved to become many. Would this not imply that even nityavibhūti did not exist before creation, and that statements calling it eternal merely mean that it lasts a very long time, as gods may sometimes be called “eternal” comparatively?
+
+The reply is that the text *sadā paśyanti* directly establishes an eternally existing non-material realm. Therefore the word *eka*, “one,” in the causal texts must be understood without contradicting that revelation. It negates the manifested plurality of things that were about to be created, not every eternal reality distinct in mode from Brahman.
+
+Before creation, material entities lacked differentiated names and forms; after creation they possess those differentiated names and forms. This is clarified by:
+
+> तद्धेदं तर्ह्यव्याकृतमासीत् तत् नामरूपाभ्यां व्याक्रियत ।
+
+“Then this was undifferentiated; afterward it was differentiated by name and form.”
+
+Thus “one” and “many” concern the absence and presence of name-and-form differentiation in the material creation. They do not teach that eternal selves, time, or nityavibhūti were nonexistent.
+
+If one insists that “Brahman alone existed” means that absolutely everything other than Brahman was absent, rival systems suffer the same or worse difficulty. In Śaṅkara's doctrine avidyā would have to be absent; in Bhāskara's doctrine the upādhi would have to be absent; in Yādavaprakāśa's doctrine the powers would have to be absent. Without those principles their own explanations of creation could not begin. Therefore the causal texts must be understood as denying the manifest plurality of produced effects, not all eternal dependent realities.
+</details>

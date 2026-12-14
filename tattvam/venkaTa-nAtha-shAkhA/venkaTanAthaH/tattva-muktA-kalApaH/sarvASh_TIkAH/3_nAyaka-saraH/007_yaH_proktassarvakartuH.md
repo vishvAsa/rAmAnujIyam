@@ -705,3 +705,189 @@ iv) जडम् अजडम् अपि - जडमाऩ पॊरुळु�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.152. Nāyaka-sara, verse 7**
+
+**Mūla — Devanāgarī**
+
+> यः प्रौक्तस्सर्वकर्तुः परमखिलतनोर्नापरं किञ्चिदस्तीत्यस्यैव स्यादनुक्त्योत्तरतरकथनं न त्वितोऽन्यस्य बाधात् ।  
+> विश्वव्याप्तस्य तस्योचितमुपधिपरिच्छेदनादुन्मितत्वं  
+> स्वस्यैव प्रापकत्वादशिथिलचिदचिद्धारणाच्चैष सेतुः ॥ ७ ॥
+
+**Translation of the verse**
+
+When scripture says “there is nothing higher or lower than Him,” it is speaking of the very One already declared to make everything and to have the entire universe as His body. Its subsequent mention of “what is still higher” must likewise refer to Him, because the existence of something higher than that One is contradicted. His apparent limitation is appropriate to a prescribed focus of meditation, even though He pervades the universe. He is called the bridge because He Himself leads one to the goal and because He securely sustains sentient and insentient things.
+
+**Translation of Vedānta Deśika's commentary**
+
+One may object that the passage extending from:
+
+> यस्मात् परं नापरमस्ति किञ्चित् ।
+
+‘Beyond whom there is nothing higher or lower,’
+
+through:
+
+> तेनेदं पूर्णं पुरुषेण सर्वम् ।
+
+‘All this is filled by that Person,’
+
+recalls the Person famous from the *Puruṣasūkta* and other sources, but that the following expression:
+
+> ततो यदुत्तरतरम् ।
+
+‘That which is still higher than that,’
+
+teaches knowledge of something beyond Him as the means to immortality; that higher being would thus be the Supreme Lord. The author answers with “the one declared ...”. The Person's universal agency is established by recognition of the teaching of the *Puruṣasūkta*. His possessing everything as His body is indicated by “all this is filled by that Person,” just as by:
+
+> पुरुष एवेदं सर्वम् ।
+
+‘The Person alone is all this.’ The former declaration is to be construed as “there is nothing higher than Him, nor is anything lower [outside His governance]”; it recalls the import of:
+
+> न तत्समश्चाभ्यधिकश्च दृश्यते ।
+
+‘No one is seen to equal or surpass Him.’ Thus the later “what is higher” must describe that same omnipresent One, who is without an equal or superior, with a reason for employing the further expression. In fact “formless, free from illness” and similar subsequent descriptions teach another aspect of Him. The verse therefore says “not of another,” recalling that no separately established entity exists for the phrase “what is higher” to resume.
+
+Moreover “those who know this become immortal, while others arrive only at suffering” applies to that Person. Otherwise it conflicts with the *Puruṣasūkta*'s unequivocal restriction:
+
+> नान्यः पन्था अयनाय विद्यते ।
+
+‘There is no other path for attaining [the goal].’ Both can deny that knowledge of another brings release only if their object is the same. The term “contradicted” indicates further conflicts: because the earlier passage denies a superior, the later passage cannot, according to the rule that the beginning controls interpretation, assert precisely the contrary. Later descriptions of His having faces, heads, and necks everywhere recognize the very One earlier described by:
+
+> सहस्रशीर्षा पुरुषः । सहस्रशीर्षं देवम् ।
+
+‘The thousand-headed Person’; ‘the thousand-headed God.’ Hence there is no reason to attribute greater transcendence to another entity. Doing so would also contradict countless supplementary statements, such as:
+
+> न त्वत्समोऽस्त्यधिकः कुतोऽन्यः ।
+
+‘There is none equal to You; how could there be another superior?’
+
+An opponent objects that texts such as:
+
+> पादोऽस्य विश्वा भूतानि ।
+
+‘All beings constitute a quarter of Him,’
+
+and:
+
+> एष त आत्माऽन्तर्हृदयेऽणीयान् व्रीहेर्वा यवाद्वा ।
+
+‘This self within your heart is smaller than a grain of rice or barley,’
+
+speak of the causal Person as limited, implying another, unlimited being who surpasses Him. The words “of Him who pervades the universe” answer this: wherever scripture speaks of limitation it also declares universal pervasion. The limitations therefore arise through particular adjuncts adopted for different meditations.
+
+Another critic argues that describing the Person as a bridge (*setu*) implies another bank or destination beyond Him. The author says “He Himself is the one who brings [one to the goal].” If, in:
+
+> अमृतस्यैष सेतुः ।
+
+‘He is the bridge of immortality,’
+
+*immortality* denotes Brahman as it does elsewhere in the Veda, the passage simply teaches that He is the means of attaining Himself. If the term means liberation, being the means to liberation still does not permit the inference of some yet higher being. In:
+
+> एष सेतुर्विधरण एषां लोकानामसंभेदाय ।
+
+‘He is the bridge, the support preventing these worlds from mixing,’
+
+*setu* is derived from the root meaning to bind; it means that He maintains the world undivided within Himself as its substrate. This also provides no higher object. In:
+
+> एतं सेतुं तीर्त्वा ।
+
+‘Having crossed this bridge,’
+
+the following statement that a blind person becomes sighted and similar descriptions do not designate some goal beyond the Person. Here “to cross” means “to attain.” Similarly, expressions beginning “this bridge ...” cannot, merely because the figure can be understood differently, justify inventing another supreme destination (verse 7).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 7 — There is no reality superior to the Supreme Puruṣa (scans 188–190)**
+
+The author addresses several passages which at first sight appear to imply a reality beyond Nārāyaṇa. First, the Śvetāśvatara passage declares that the whole world is pervaded by the *Puruṣa*, and then speaks of something “higher.” Is this an entity beyond that Puruṣa? The commentator attends closely to the preceding assertion that **nothing higher or lower exists beyond him**:
+
+> **यस्मात्परं नापरमस्ति किञ्चित्।**
+>
+> “Beyond whom there is nothing higher, nor anything lower.”
+
+In the subsequent wording *tato yad uttarataram*, the commentator interprets *tataḥ* as “therefore” or “accordingly,” not “than him.” The text thus continues an account of **that very unsurpassed reality**, rather than abruptly contradicting its previous denial of another superior being. If it were read as introducing something beyond the unsurpassable, the same scriptural paragraph would make contradictory assertions. The connection of the sentences must govern the interpretation.
+
+Second, the Purusha-sūkta refers to portions or 'quarters' of the Supreme, as in expressions concerning his *pāda*. Does such language attribute divisible material limbs and spatial limitation to the all-pervading Lord? The response distinguishes the Supreme's unlimited presence from the **restricted standpoint of an adjunct or location** through which that presence is described. Just as all-pervasive space may be spoken of as “space within a pot,” so the omnipresent Lord may be described with reference to the heart or another specified condition without literally becoming spatially confined by that designation.
+
+Third, scripture calls the Supreme a **bridge (*setu*) to immortality**. Does this imply that the ultimate immortal destination lies beyond him, as a riverbank lies beyond an ordinary bridge? No: the Lord himself is both the end to be reached and the efficacious giver of access to that end. Moreover, as the one who steadfastly **maintains the orderly relation of sentient and insentient realities**, he is rightly described by a word suggesting sustaining and binding together. The designation 'bridge' therefore does not demand another higher terminus beyond the Supreme. The three apparent objections are thus resolved, and verse 7 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.7 — There is no reality higher than the Supreme Person already taught**
+
+**Sanskrit mūla**
+
+> यः प्रोक्तः सर्वकर्तुः परमखिलतनोर्नापरं किञ्चिदस्ती-  
+> त्यस्यैव स्यादनूक्त्योत्तरतरकथनं, नत्वितोऽन्यस्य बाधात् ।  
+> विश्वव्याप्तस्य तस्योचितमुपधिपरिच्छेदनादुन्मितत्वम्  
+> स्वस्यैव प्रापकत्वादशिथिलचिदचिद्धारणाच्चैष सेतुः ॥ ७ ॥
+
+**English translation of the verse**
+
+The Person of whom it has already been declared that nothing higher exists - He who creates all and whose body is the whole universe - is the very one referred to again when scripture speaks of “that which is still higher”; it cannot denote someone other than Him, because that would contradict the preceding teaching. For Him who pervades the universe, being spoken of as limited in measure is fitting when the limitation belongs to an adjunct. And He is called the “bridge” because He brings one to Himself and because He firmly holds conscious and insentient beings apart without confusion.
+
+**English translation of the commentary**
+
+The preceding verse established Nārāyaṇa's superiority over all deities. This verse answers the objection that scripture itself appears to teach a reality higher than Viṣṇu. The issue is the same one discussed in the Brahmasūtras under the topic beginning with the sūtra **परमतः सेतुन्मान...**, concerning expressions such as “higher,” “bridge,” and “measure.”
+
+**Syntactical explanation.** Of the Supreme Person who is **सर्वकर्तुः**, creator of all, and **अखिलतनुः**, one whose body is the totality of all entities, it has been said **अपरं परं किञ्चित् नास्ति**, “there is nothing else higher than Him.” Therefore **उत्तरतरकथनम्**, a subsequent statement speaking of something “still higher,” must be **अस्यैव अनूक्त्या**, a reiteration referring to this very same Person. Because of contradiction with the preceding teaching, it cannot refer to **अन्यस्य**, some other reality beyond Him. In the case of **विश्वव्याप्तस्य तस्य**, Him who pervades the universe, being **उन्मितत्वम्**, spoken of as possessing a finite measure, is appropriate when that limitation results **उपधिपरिच्छेदनात्**, from the limiting adjunct connected with a meditative locus. And **एषः सेतुः**, He is called a bridge or dam, because **स्वस्यैव प्रापकत्वात्**, He brings the aspirant to Himself, and because **अशिथिलचिदचिद्धारणात्**, He securely sustains conscious and insentient entities without allowing their natures to collapse into one another.
+
+A Śvetāśvatara passage first says, beginning with:
+
+> यस्मात् परं नापरमस्ति किञ्चित्
+
+“There is nothing whatsoever higher than Him,”
+
+and continuing to the effect that through Him all this is filled. The Person described here is the same Supreme Person taught in the Puruṣasūkta and related passages. Later, however, the Upaniṣad says:
+
+> ततो यदुत्तरतरं तदरूपमनामयम् ।  
+> य एतद्विदुरमृतास्ते भवन्ति अथेतरे दुःखमेवापियन्ति ॥
+
+“That which is beyond that, still higher, is formless and free from affliction. Those who know this become immortal; others attain only sorrow.”
+
+Taken superficially, this might seem to say that there is some entity higher than the Person. Yet the Puruṣasūkta has already described that Person as creator of the universe and as the inner Self of all things, and the Śvetāśvatara itself has just said that there is nothing equal to or higher than Him. How, then, could a later sentence suddenly introduce another being superior to Him and make knowledge of that other being the means to liberation?
+
+The expression **ततः** should therefore not be taken as “than that Person.” It should be taken in the sense “therefore” or “on that account.” The passage means: “Therefore, the reality that has just been established as supremely exalted is that which is free from gross form and affliction.” The earlier sentence **यस्मात् परम्...** has established the supreme reality; it has also taught that this reality has the universe as its body. The later expression **ततो यदुत्तरतरम्** reiterates that same reality and adds further characteristics such as **अरूपम्** and **अनामयम्**.
+
+If some entity other than that Supreme Person were the real means to liberation, the Puruṣasūkta statement
+
+> नान्यः पन्था विद्यतेऽयनाय
+
+“There is no other path for going [to the supreme goal],”
+
+would be contradicted, for that passage presents knowledge of the Puruṣa as the means. There would also be contradiction within the Śvetāśvatara itself: earlier it recalls the Puruṣa of the Puruṣasūkta and declares that none is equal or superior to Him, while immediately after the disputed passage the sentence
+
+> सर्वाननशिरोग्रीवम्
+
+“having every face, head, and neck,”
+
+again recalls the **सहस्रशीर्षा पुरुषः**, “the thousand-headed Puruṣa,” of the Puruṣasūkta. Hence there is no higher reality distinct from the Puruṣa, the Lord of Śrī, taught in that hymn.
+
+**Question.** Scripture sometimes describes Brahman with reference to a definite measure. Does that not show that the causal Brahman is itself limited, leaving room for another immeasurable reality beyond it?
+
+**Answer.** In order to facilitate meditation upon the immeasurable Brahman, scripture sometimes teaches Him with reference to a particular locus and therefore with the apparent measure of that locus. Brahman has no intrinsic finite measure. There is no fault in scripture's speaking of Him as small for meditative purposes. For example, because Bhagavān is to be meditated upon in the region of the heart, scripture speaks of Him as though He possessed the measure of the heart as an *upādhi* or limiting meditative adjunct. This does not restrict His all-pervasiveness.
+
+**Question.** Bhagavān is called **सेतुः**, “bridge” or “dam,” as in:
+
+> अमृतस्यैष सेतुः
+
+“This is the bridge to immortality.”
+
+A bridge normally leads one to another shore. Does this not prove that there is some further reality, distinct from Bhagavān, to which Bhagavān as bridge conducts the aspirant?
+
+**Answer.** No. The scripture means that He Himself is both the means and the goal: He causes the aspirant to attain Himself. The word *setu* also suggests that He holds together and keeps distinct within Himself all conscious and insentient entities, preventing confusion of their natures, just as a dam maintains boundaries.
+
+The scriptural phrase
+
+> एतं सेतुं तीर्त्वा
+
+should not be interpreted as “crossing beyond this bridge called Bhagavān” to something else. Here **तीर्त्वा** is to be understood in the sense “having attained” or “having reached.” Only this interpretation remains harmonious with the other scriptural declarations. Thus neither the language of “higher,” nor the finite meditative measure, nor the designation “bridge” establishes any supreme entity beyond Bhagavān.
+</details>

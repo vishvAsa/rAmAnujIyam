@@ -936,3 +936,210 @@ title = "003 वाच्यत्वं वेद्यताम्"
 
 इत्य् अवाच्यत्वावेद्यत्व-परिहारः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.148. Nāyaka-sara, verse 3**
+
+**Mūla — Devanāgarī**
+
+> वाच्यत्वं वेद्यतां च स्वयमभिदधति ब्रह्मणोऽनुश्रवान्ता  
+> वाक्चित्तागोचरत्वश्रुतिरपि हि परिच्छित्त्यभावप्रयुक्ता ।  
+> नो चेत् पूर्वापरोक्तिस्ववचनकलहस्सर्ववेदान्तबाधस्तत्सिद्धिर्हेतुभिश्चेत् प्रसजति विहतिर्धर्मिसाध्यादिशब्दैः ॥ ३ ॥
+
+**Translation of the verse**
+
+The Upaniṣads themselves declare that Brahman can be denoted by words and known. Revelations stating that speech and thought cannot reach Him are directed only to His immeasurability. Otherwise earlier and later passages, and one's own statements, would conflict, and the entire Vedānta would be contradicted. If His ineffability is to be proved instead through reasons, the terms for the subject, the thesis, and the like would entail contradiction.
+
+**Translation of Vedānta Deśika's commentary**
+
+It is objected that the assertion “known through revelation” is unjustified, because Brahman is established as self-luminous. If He cannot be an object of knowledge at all, how can He be known through words? Both being known and being expressible are denied, it is said, by such revelations as:
+
+> यतो वाचो निवर्तन्ते अप्राप्य मनसा सह ।
+
+‘From whom words turn back, together with the mind, without reaching Him,’
+
+and:
+
+> यद्वाचाऽनभ्युदितम् ।
+
+‘That which is not expressed by speech.’
+
+The author replies “expressibility.” The point is that being self-luminous is perfectly consistent with being known by scripture, just as the same object can be apprehended both through sight and touch. But suppose self-luminosity means being knowable by no other knowledge. Then how does the opponent establish that characteristic from self-luminosity? If it is inferred from knowledge of His unavailability to any other cognition, one must ask what apprehends that very unavailability. It cannot simply be Brahman's own nature, since that nature is neutral regarding its status as knowable or unknowable by other means; otherwise doubt and other mental states concerning that very question could never occur. Nor can particular mental cognitions establish the absence of Brahman's knowability, whether or not they apprehend Brahman. The same reasoning should be applied to alleged apprehension by the witness-consciousness of its own unknowability. If the opponent allows something to be known while remaining inaccessible to different kinds of cognition, pots and other things too would become “unknowable,” since they are not grasped by instruments other than those proper to them.
+
+The very Upaniṣads invoked to prove ineffability themselves explicitly teach expressibility, assigning names to Brahman in such statements as:
+
+> तस्योदिति नाम । अथ नामधेयं सत्यम् ।
+
+‘Its name is *ut*’; ‘Its designation is Truth.’ They likewise describe Brahman as knowable through verbal teaching and by other means:
+
+> सर्वे वेदा यत्रैकं भवन्ति ।
+
+‘In whom all the Vedas become one’;
+
+> यो वेद निहितं गुहायां परमे व्योमन् ।
+
+‘Whoever knows Him hidden in the cave, in the supreme space’;
+
+> यत्प्रयन्त्यभिसंविशन्ति तद्विजिज्ञासस्व ।
+
+‘That into which they enter on departing—seek to know that’;
+
+> येनाक्षरं पुरुषं वेद सत्यं प्रोवाच तां तत्त्वतो ब्रह्मविद्याम् ।
+
+‘He taught accurately that knowledge of Brahman by which one knows the imperishable, true Person.’
+
+If so, does the passage “from whom words turn back” lack an object? The author explains its purpose with “speech and mind.” When that passage is read with the subsequent inquiry beginning:
+
+> सैषाऽऽनन्दस्य मीमांसा भवति ।
+
+‘This is an inquiry into bliss,’
+
+its intention is understood to communicate the unboundedness of Brahman's bliss, not the absolute impossibility of knowing or expressing Brahman. Otherwise it would contradict the preceding and following statements:
+
+> ब्रह्मविदाप्नोति परम् । आनन्दं ब्रह्मणो विद्वान् ।
+
+‘The knower of Brahman attains the highest’; ‘Knowing the bliss of Brahman,’
+
+and would even contradict its own verbal activity. That is what is conveyed by “otherwise.” Moreover the entire body of scripture teaching Brahman would be deprived of an object; this is indicated by “the entire Vedānta.” That expression includes countless supplementary traditional explanations. Passages such as:
+
+> वेदैश्च सर्वैरहमेव वेद्यः । वचसां वाच्यमुत्तमम् ।
+
+‘By all the Vedas I alone am to be known’; ‘The supreme object expressible by words,’
+
+reinforce the need to interpret the apparent denials in another sense.
+
+An opponent may concede that scripture does not prove inexpressibility or unknowability but attempt to establish it by inference. The verse says “if its proof is through reasons” and answers, “there follows a contradiction.” One must frame an inference such as “Brahman is inexpressible [or unknowable], because it possesses this specified reason.” Does the word *Brahman* convey the subject that is supposed to possess the conclusion? If it does, how can the conclusion opposed to its being conveyed be established? If it does not, the word is meaningless and a predicate has been asserted without any bearer. Does the predicate-term refer to the same entity as the subject-term? If so, it identifies its own subject while denying that this can be done—a remarkable contradiction. If not, the assertion lacks the required relation between subject and predicate. The term for the inferential reason also refers to the subject in its function of naming a characteristic present in the subject; otherwise the grammatical part expressing that characteristic could not denote presence in that particular subject. Hence a reason whose expression identifies and characterizes a subject cannot establish a predicate denying the possibility of identifying it.
+
+The same defect must be recognized in arguments offered in support of this inference, in the terms for the subject to which an unacceptable consequence is applied and for the consequence itself. There is also the opposing inference: “The disputed entity is knowable and expressible, because it is manifest.” It is no objection that this reason deviates in relation to particulars, since both universals and particular instances will later be shown to be expressible; the opponent does not in fact dispute that particular entities are referred to by words.
+
+Someone might argue that the subject-term does not refer primarily to its subject, because the very status under dispute is yet to be established, and that admitting figurative or indirect designation would undermine the required conclusion. This is not so: a use of language mutually admitted by both parties suffices to formulate the inference, even before the precise category of its expressibility is settled. The concluding verse states:
+
+> दुस्साधं क्वचिदप्येवमवाच्यत्वादि कस्यचित् । किं पुनः सर्ववचसां प्रतिष्ठा यत्र तत्र तु ॥
+
+‘It is difficult to prove that anything whatever is inexpressible by words in this way; all the more so in regard to Him upon whom all words ultimately depend.’ Thus ends the answer to the assertions of inexpressibility and unknowability (verse 3).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 3 — The Supreme can be spoken of and known, though not exhaustively (scans 183–184)**
+
+The Upaniṣads themselves declare Brahman to be the subject of their teaching:
+
+> **सर्वे वेदा यत्पदमामनन्ति।**
+>
+> “That goal which all the Vedas proclaim.”
+
+The opponent appeals to sentences saying that speech and thought cannot reach Brahman:
+
+> **यतो वाचो निवर्तन्ते अप्राप्य मनसा सह।**
+>
+> “From which words return, together with the mind, without attaining it.”
+
+Taken absolutely, the denial would contradict the very scriptural sentences that undertake to describe Brahman. The commentator explains that words and thought do not **completely encompass** Brahman, because the divine excellence is unlimited. This is different from saying that nothing whatsoever may correctly be predicated of, spoken about, or understood concerning him. What is incomprehensible without remainder is not thereby wholly unknowable.
+
+If a sentence saying “Brahman cannot be known” genuinely communicates something about Brahman, the existence of that very communication contradicts the claim of absolute uncommunicability. It resembles the self-defeating utterance “My mother is barren” if its literal application is allowed to negate the conditions of its own assertion. The entire Upaniṣadic body of instruction would lose its intelligible subject if every use of words in relation to Brahman were without meaning.
+
+A further inference alleges that Brahman, as pure consciousness, cannot become the object of another cognition: things known as objects, such as pots, are insentient, and therefore an object of knowledge must be insentient. But in stating the inference the opponent already designates Brahman as the subject, employs attributes and reasons concerning it, and expects the listener to understand those terms. If the words convey nothing at all, the inference cannot be formulated; if they communicate its intended point, the absolute claim of unknowability is lost. Consciousness is not rendered insentient merely by being correctly known. The consistent conclusion is that Brahman **can be known truly but not comprehended exhaustively**. Verse 3 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.3 — Brahman is both denoted by words and knowable**
+
+**Sanskrit mūla**
+
+> वाच्यत्वं वेद्यतां च स्वयमभिदधति ब्रह्मणोऽनुश्रवान्ताः  
+> वाक्चित्तागोचरत्वश्रुतिरपि हि परिच्छित्यभावप्रयुक्ता ।  
+> नो चेत् पूर्वापरोक्तिस्ववचनकलहः सर्ववेदान्तबाधः  
+> तत्सिद्धिर्हेतुभिश्चेत् प्रसजति विहतिर्धर्मिसाध्यादिशब्दैः ॥ ३ ॥
+
+**English translation of the verse**
+
+The Upaniṣads themselves declare both that Brahman is denoted by words and that Brahman is an object of knowledge. The revelation saying that Brahman is beyond speech and mind is intended to deny limitation by them. Otherwise there would be conflict with preceding and subsequent scriptural statements, contradiction within one's own speech, and the invalidation of all Vedānta. And if one tries to establish Brahman's inexpressibility or unknowability by reasons, contradiction follows from the very words used for the subject, the probandum, and the rest.
+
+**English translation of the commentary**
+
+The preceding verse explained that there is no defect in saying that Brahman is established by the Veda as the creator of the universe. This verse refutes Advaitins who say that Brahman is not the referent of any word and is not an object of cognition.
+
+**Syntactical explanation.** **अनुश्रवान्ताः**, the concluding portions of the Veda, namely the Upaniṣads, **स्वयम् अभिदधति**, themselves declare, **ब्रह्मणः वाच्यत्वम्**, that Brahman is denoted by words, and **वेद्यतां च**, that Brahman is an object of knowledge. Even the revelation that teaches **वाक्चित्तागोचरत्वम्**, that Brahman is beyond the reach of speech and mind, is **परिच्छित्त्यभावप्रयुक्ता**, intended to deny that Brahman is circumscribed or measured by speech and mind. **नो चेत्**, if this were not so, there would arise **पूर्वापरोक्तिस्ववचनकलहः**, conflict with earlier and later scriptural statements and contradiction in one's own utterance, as well as **सर्ववेदान्तबाधः**, the nullification of all Vedānta. If, however, one says that Brahman's inexpressibility and unknowability are established **हेतुभिः**, by inferential reasons, then **धर्मिसाध्यादिशब्दैः विहतिः प्रसजति**, contradiction follows from the very terms used to designate the inferential subject, the probandum, and so forth.
+
+Advaitins say that Brahman is not an object of cognition and is not the referent of any word. They interpret the Upaniṣadic statement
+
+> यतो वाचो निवर्तन्ते अप्राप्य मनसा सह
+
+“Whence words turn back, together with the mind, not having reached It,”
+
+as meaning that Brahman is altogether inaccessible to cognition and speech. Non-objectivity to cognition is called *avedyatva*; non-denotability by words is called *avācyatva*. The objection, therefore, is: if so, how can it be correct to say that Brahman is known through the Veda? This verse supplies the reply. Svāmi explains a similar answer in the Buddhi-sāra when rejecting the claim that cognition itself is non-objectifiable.
+
+The full technical explanation of this verse is difficult to render briefly in Tamil, and only one well acquainted with the śāstras can fully grasp it. The commentator therefore gives the essential point in summary.
+
+Vedānta statements repeatedly say that Brahman is indeed an object of knowledge and indeed the referent of words. The sentence
+
+> ब्रह्मवित् आप्नोति परम्
+
+“One who knows Brahman attains the Supreme,”
+
+plainly presents Brahman as an object of cognition. The Upaniṣadic statement
+
+> सर्वे वेदाः यत्पदमामनन्ति
+
+“That goal which all the Vedas proclaim,”
+
+presents Brahman as that which is expressed by scriptural words. Likewise the expressions
+
+> वचसां वाच्यम् उत्तमम्
+
+“the supreme referent of words,”
+
+and the smṛti statement
+
+> वेदैश्च सर्वैरहमेव वेद्यः
+
+“By all the Vedas, I alone am to be known,”
+
+clearly teach both that Brahman is the referent of language and that Brahman is the object of cognition produced by the Veda.
+
+Using the scriptural teaching on the differentiation of names and forms (*nāmarūpa-vyākaraṇa*), Śrī Bhāṣyakāra establishes both in the *Śrībhāṣya* and in the *Vedārthasaṅgraha* that all words ultimately denote Brahman and that Brahman is the primary ground of reference for all words. It is therefore wrong to say that Brahman is not denoted by language.
+
+**Question.** But does not the revelation **यतो वाचो निवर्तन्ते** explicitly say that Brahman is not an object of speech or mind?
+
+**Answer.** That passage teaches that the bliss of Brahman cannot be measured or delimited by speech and mind. It does not mean that Brahman is wholly absent from their range as an object of knowledge or verbal reference. If such absolute non-objectivity were accepted, the passage would conflict with statements immediately before and after it. Earlier we have:
+
+> अस्ति ब्रह्मेति चेत् वेद सन्तमेनं ततो विदुः
+
+“If one knows, ‘Brahman exists,’ they know him thereby as truly existent.”
+
+There Brahman is explicitly made an object of cognition. After **यतो वाचो निवर्तन्ते**, one finds:
+
+> आनन्दं ब्रह्मणो विद्वान्
+
+“Knowing the bliss of Brahman.”
+
+There too the bliss of Brahman is presented as something known. Hence **यतो वाचो निवर्तन्ते** must be interpreted in harmony with the preceding and following statements: speech and mind do not exhaustively delimit Brahman, not that they have no cognitive or linguistic relation to Brahman at all.
+
+Moreover, the very sentence **ब्रह्म अवाच्यम्**, “Brahman is inexpressible,” defeats itself. If Brahman were not the referent of any word, why employ the word **ब्रह्म** to refer to Brahman? And if Brahman were utterly beyond verbal reference, every Vedānta sentence that teaches Brahman would become useless.
+
+**Question.** Could not one establish by inference that Brahman is not denotable by words?
+
+**Answer.** No. One would have to frame an inference such as:
+
+> ब्रह्म अवाच्यम्, स्वप्रकाशत्वात्
+
+“Brahman is not denotable, because Brahman is self-luminous,”
+
+and similarly:
+
+> ब्रह्म अवेद्यम्, स्वप्रकाशत्वात्
+
+“Brahman is not an object of cognition, because Brahman is self-luminous.”
+
+The intended claim is that, because Brahman is self-revealing, Brahman cannot be the object of another cognition, and because Brahman is self-revealing, Brahman cannot be taught by a word.
+
+But in such an inference Brahman is the *pakṣa*, the subject of inference, while *avācyatva*, non-denotability, is the *sādhya*, the property to be established. The inference is self-defeating. If the word **ब्रह्म** does not denote Brahman, its use as the subject-term is pointless. Further, the word **अवाच्यम्** itself designates the probandum. If words are being used to identify Brahman as the very subject in which “non-denotability” is to be proved, Brahman has already been verbally referred to. Thus one attempts to establish by words, in a verbally designated subject, the property of not being designated by words - an evident contradiction. Similar defects arise in inferences meant to establish that Brahman is not an object of cognition.
+
+Nor is there any rule that what is self-luminous cannot become the object of another cognition. Disciples understand their teacher's cognition and act accordingly. The teacher's cognition thus becomes an object of the disciple's cognition. Therefore self-luminosity does not entail absolute non-objectivity. A fuller treatment of this subject is to be found in works such as the *Śrutaprakāśikā* on the *Śrībhāṣya*.
+</details>

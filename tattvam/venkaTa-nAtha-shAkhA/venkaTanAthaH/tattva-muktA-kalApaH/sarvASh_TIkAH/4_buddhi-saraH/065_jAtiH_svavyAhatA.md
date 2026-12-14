@@ -193,3 +193,65 @@ title = "065 जातिः स्वव्याहता"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.290. Buddhi-sara, verse 65**
+
+**Mūla — Devanāgarī**
+
+> जातिः स्वव्याहता वागुपधिनियतिभिर्भिद्यतेऽनेकधा सा  
+> युक्तत्यागस्त्वयुक्तग्रहणमविषये वृत्तिरप्यत्र दोषाः ।  
+> स्वव्याघातोऽनुवृत्तश्छलमपि वचसां कल्पितार्थे निषेधस्तत्तद्वृत्तिप्रभेदादिदमपि विविधं विस्तरेणालमत्र ॥ ६५ ॥
+
+**Translation of the verse**
+A *jāti* is an answer contradicting itself, and under different qualifying conditions it takes many forms. Among its faults are relinquishing what is correct, adopting what is incorrect, and applying an objection where it is irrelevant; contradiction of oneself runs through all its kinds. A *chala* is a denial based on a fabricated meaning of another's words; its several varieties depend upon the ways words function. No lengthy exposition is needed here.
+
+**Translation of Vedānta Deśika's commentary**
+He now explains the definitions and divisions of *chala* and *jāti*. Earlier two variant definitions of *jāti* were reported: “a reply that contradicts itself,” and “a reply incapable of proving the defect it alleges.” By “According to qualifying conditions” he indicates that these rejoinders divide into many forms, such as the counter-property argument (*pratidharmasamā*) and the other customary varieties, each distinguished by subsidiary definitions.
+
+The specific faults in such rejoinders are abandoning a sound element of an argument, adopting an unsound element, and extending an objection to a subject to which it does not apply. But the common defect running through every *jāti* is self-contradiction. The verse then defines *chala*: an assertion of a supposed refutation based on a fabricated interpretation of the speech under attack. It is threefold according to the primary, figurative, and intended usages of words—differences in the means through which utterances convey their meanings. Since this classification is well known from numerous works, there is no need to elaborate it here. Thus concludes the definitions and divisions of *jāti* and *chala* (65).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 65 — Specious replies, quibbling, and occasions of defeat**
+
+The commentary considers occasions where a participant is defeated in debate, called *nigrahasthāna*. Defeat can arise when a speaker violates his own assertion, abandons what his previously accepted procedure requires, asserts what he had agreed not to assert, or fails to answer an appropriate challenge. The details depend on the rules governing the exchange. Some opponents falsely raise objections where there is no defect; others fail to identify an actual defect even when capable of doing so. These conditions are differentiated from genuinely successful criticism.
+
+A *jāti* is described in connection with a self-defeating or specious counterargument that relies on formal resemblance or manufactured qualifications rather than a sound objection. *Chala* involves exploiting ambiguity or a change of meaning to misrepresent what has been asserted. Quibbling can proceed through the principal sense of a word, a figurative sense, or the intended purport of the utterance. A speaker may exploit differences among these to attribute a claim that the other speaker did not make. Other procedural defects include false statements and raising an objection at an inappropriate stage of the discussion.
+
+The commentary does not pursue every traditional subdivision here, referring to the fuller expositions in works of logic. The central requirement is that a person must not employ a contradiction of established means of knowledge either to prove his own claim or to defeat another's. The participants and any adjudicating assembly must observe that requirement. The author remarks on conventional allowances for a finite number of erroneous utterances in certain debates, but such conventions do not convert contradictions into valid arguments. The rules of debate protect the possibility of finding the truth rather than abolishing it.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.65 — Jāti and chala**
+
+**Sanskrit mūla**
+
+> जातिः स्वव्याहतावाक् उपधिनियतिभिः भिद्यतेऽनेकधा सा  
+> युक्तत्यागः त्वयुक्तग्रहणमविषये वृत्तिरप्यत्र दोषाः ।  
+> स्वव्याघातोऽनुवृत्तश्छलमपि वचसां कल्पितार्थे निषेधः  
+> तत्तद्वृत्तिप्रभेदादिदमपि विविधं विस्तरेणालमत्र ॥ ६५ ॥
+
+**English translation of the verse**
+
+A *jāti* is a rejoinder that recoils in self-contradiction; according to its particular conditions it is divided into many kinds. Abandoning what is relevant, introducing what is irrelevant, and operating where the attempted establishment is inapplicable are among its defects, while self-contradiction runs through them all. *Chala* is the rejection of an invented meaning imposed upon the opponent's words. Because words function through different modes such as direct denotation and secondary signification, chala too is manifold. Detailed treatment is unnecessary here.
+
+**English translation of the commentary**
+
+Gautama treats *chala, jāti,* and *nigrahasthāna* as separate topics, but Svāmi here includes *jāti* and *chala* among grounds of defeat.
+
+A *jāti* is a specious counterargument that ultimately contradicts the person who raises it. The stock illustration of direct self-contradiction is the sentence **माता मे वन्ध्या**, “my mother is barren.” Its content undermines the very conditions of its utterance.
+
+Jātis are numerous. They may involve omitting some requirement essential for the intended proof, accepting an irrelevant factor as though it were required, or attempting a line of reasoning in a domain where it cannot apply. Though their detailed structures vary, *svavyāghāta*, self-opposition, recurs throughout them.
+
+*Chala* is verbal trickery. The objector assigns to the opponent's words a meaning contrary to the speaker's intended meaning and then asks how that artificial meaning could possibly be true. Since words may convey meaning through primary denotation (*śakti*), secondary indication (*lakṣaṇā*), and figurative or transferred usage (*gauṇī-vṛtti*), verbal trickery may exploit one mode in place of another.
+
+For example, if the opponent intends a primary meaning, the trickster may construe the sentence through a secondary meaning and then attack the result. Gautama distinguishes three kinds of chala. A standard example of *vāk-chala* is the expression **नवकम्बलक माणवकः**, intended to mean “the student possessing a new blanket.” Taking **नव** perversely as “nine,” the objector asks why only one blanket is visible. The defect lies not in the speaker's statement but in the deliberately distorted construal.
+
+The full classifications of *jāti* and *chala* belong to specialized Nyāya works; Svāmi does not expand them further here.
+</details>

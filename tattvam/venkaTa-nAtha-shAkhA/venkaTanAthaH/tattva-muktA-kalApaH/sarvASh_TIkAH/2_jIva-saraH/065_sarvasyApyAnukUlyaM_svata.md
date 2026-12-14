@@ -694,3 +694,101 @@ FOB
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.135. The liberated person's knowledge of the world without sorrow (verse 65)**
+
+**Mūla — Devanāgarī**
+
+> सर्वस्याप्यानुकूल्यं स्वत इह जगतो वासुदेवात्मकस्य  
+> व्यक्तिं तन्मुक्तिकाले भजति भवकृतज्ञानसङ्कोचहानेः ।  
+> प्राचीनप्रातिकूल्यक्रमविषयधिया नैष दुःख्येत्तदानीं  
+> प्रागप्येतत्स्वकर्मोपधिकृतभगवन्निग्रहैकप्रयुक्तम् ॥ ६५ ॥
+
+**Translation of the mūla**
+
+Since the entire world has Vāsudeva as its Self, everything in it is in its own nature favorable to the liberated person. That favorableness becomes manifest at liberation, when the contraction of knowledge caused by embodied existence ceases. On remembering the succession of former experiences of what was unfavorable, the liberated person does not suffer, since even that former unpleasantness was produced solely by the Lord's restraint conditioned by one's own karma.
+
+**Translation of the author's commentary**
+
+An objection is raised: If a liberated soul is omniscient, how can it avoid sorrow? Even for someone in bondage, seeing particular objects causes pain: suffering does not arise without some prior awareness of what occasions it. One cannot answer that liberated awareness concerns only favorable things, for scripture says, “The seer sees everything,” and we do not concede a contraction of that awareness. If the previously cited statement, “He does not see death, does not see disease, nor sorrow,” is taken as requiring a restriction, this cannot be accepted: all the causes capable of contracting knowledge have been entirely destroyed. The light of knowledge naturally possessed by a self cannot lose some of its illumination without a cause—any more than an ordinary lamp, by having particles of neem or turmeric upon it, would somehow generate blindness. Conversely, the perception of what is unpleasant in something formerly pleasant requires a definite cause, just as applying frog-fat to the eyes can occasion the mistaken sight of snakes in bamboo. If, in liberation, an unfavorable object were to appear favorable through a comparable adventitious condition, that continuing false appearance would make the continued operation of karma and its consequences impossible to exclude. Accordingly statements suggesting misplaced fear among the eternally free or liberated must be interpreted with reference to some other subject. Since liberated knowledge cannot be either restricted or unrestricted on the opponent's premises, it would be better, the opponent says, to accept a liberation resembling the insensibility of a stone.
+
+The response begins with “since everything.” The world is the body of Vāsudeva and belongs to him. If everything, when seen in its true character as belonging to its inherently favorable Lord, is itself favorable, why does it not appear so even during bondage? “Becomes manifest” supplies the reason: this character shines forth once its obscuring impediment disappears. How, one may ask, can the world, having Brahman as its Self and therefore having a favorable nature, now be apprehended by some as unfavorable? The cognition of persons whose awareness is covered by karma varies according to their karma. Thus it has been said:
+
+> वस्त्वेकमेव दुःखाय सुखायेर्ष्यागमाय च । कोपाय च यतस्तस्माद्वस्तु वस्त्वात्मकं कुतः ॥
+
+“One and the same thing gives rise to suffering, pleasure, jealousy, and anger; therefore how could a thing's significance be fixed simply by the thing taken in isolation?” Likewise:
+
+> तदेव प्रीतये भूत्वा पुनर्दुःखाय जायते । तदेव कोपाय यतः प्रसादाय च जायते ॥
+
+“The very thing which occasions affection subsequently occasions distress; that which provokes anger can also bring satisfaction.” Hence, when the condition obstructing awareness disappears, its naturally proper manifestation is reasonable.
+
+But does the liberated soul see or not see the unfavorable conditions of hell and the distress it formerly experienced in saṃsāra? If it sees them, pain might arise again, just as a lamp extinguished by dust or stone particles may be rekindled. If it does not see them, we have conceded restricted cognition; and, given the opponent's assertion of an invariable connection between these things and sorrow, distress could supposedly arise nevertheless. “On remembering the former succession” answers this. The word “succession” indicates the earlier continuous series of experiences, or the sequence immediately consequent on karma. “At that time” means at liberation. A person who has received the royal anointing is not distressed by remembering a former stay in prison. Furthermore, *enjoyment* is properly the direct realization of pleasure and similar conditions actually present in their own substratum. The familiar saying applies:
+
+> प्राप्तानि दुःखान्यपि दण्डकेषु संचिन्त्यमानानि सुखीबभूवुः ।
+
+“Even sufferings undergone in the Daṇḍaka forest became sources of happiness when remembered.” Lastly, “even before” indicates that the previous apparent unfavorableness depended on the Lord's corrective restraint conditioned by that person's own karma; when its cause has ceased, the same unfavorableness cannot continue. Thus the unconditioned experience of Brahman is free of sorrow and filled with unsurpassable bliss. [End of verse 65.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 65 — The world does not inherently cause suffering to the liberated self (scans 169–170)**
+
+The opponent turns to another possible cause of sorrow. The liberated self retains knowledge of the world and its former experiences. Since so much of the world previously caused him suffering, will the recollection and perception of those very objects not continue to disturb him? The commentator answers by explaining the world's relation to Vāsudeva.
+
+Everything is the manifestation or domain of the Supreme, whose presence inwardly supports it. In its fundamental status as belonging to the Supreme, the world is not in itself hostile to the self. During bondage the individual's **own karma** brings about circumstances of punishment or restriction ordained by the Lord, and accordingly objects appear painful and undesirable. This painfulness is not an independent unchanging essence of the objects. When bondage ends, the contraction of consciousness imposed by karma disappears, and the soul perceives the world in its proper relation to the Supreme. Nothing compels it to interpret its earlier experience in the same afflicted way.
+
+A prince rejoices in the grandeur of his father's kingdom; he does not see the riches and possessions under his father's rule as an alien and threatening territory. So too the released soul beholds the manifested universe as evidence of the Lord's power and magnificence. The school of Rāmānuja does not counsel liberation simply as a fearful flight from an intrinsically evil creation. Worldly existence is painful to the bound person **because of ignorance and karma**. The world itself is a manifestation of the Lord's sovereignty. It becomes a field for joyful knowledge when those impediments are gone.
+
+The commentator rejects the crude supposition that material objects are inherently and invariably sources of either happiness or pain. Their experienced relation to the individual is conditioned by previous action and the Lord's consequent intentions. With that limiting condition removed, recollection of former painful circumstances does not reinstate pain. Verse 65 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.65 — Why omniscience does not make the liberated self suffer**
+
+**Sanskrit mūla**
+
+> सर्वस्याप्यानुकूल्यं स्वत इह जगतो वासुदेवात्मकस्य  
+> व्यक्तिं तन्मुक्तिकाले भजति भवकृतज्ञानसंकोचहानेः ।  
+> प्राचीनप्रातिकूल्यक्रमविषयधिया नैष दुःख्येत् तदानीम्  
+> प्रागप्येतत् स्वकर्मोपधिकृतभगवन्निग्रहैकप्रयुक्तम् ॥ ६५ ॥
+
+**English translation of the verse**
+
+“Everything in this world, whose inner self is Vāsudeva, is by its own nature conducive. At liberation this fact becomes manifest when the contraction of knowledge produced by saṃsāra has ceased. The liberated one is not pained then by knowledge of the sequence of former experiences of what was unfavorable, for even their former capacity to cause suffering arose solely from the Lord's restraining dispensation occasioned by his own karma.”
+
+**English translation of the commentary**
+
+The previous verse established that service to the Lord does not cause suffering in liberation. A new question arises from the mukta's omniscience.
+
+Scripture says of the liberated self:
+
+> सर्वं ह पश्यः पश्यति ।
+
+“He who sees, sees all.”
+
+If the mukta knows all things, he must know things that were disagreeable and painful in saṃsāra. If knowledge of disagreeable objects caused pain before, why should omniscience not expose him to pain in liberation as well? One cannot say that he knows only pleasant things. Nor can one say that he mistakes unpleasant things for pleasant ones, for that would make him subject to error and would reintroduce the karmic conditions associated with saṃsāra. If both pleasure and pain remained in liberation, what meaningful difference would remain between the liberated and the bound? The opponent suggests that the Vaiśeṣika conception of an insentient, stone-like liberation might then be preferable.
+
+Svāmi replies that all entities are, in their intrinsic constitution, suitable and favorable, because the entire universe has Vāsudeva as its inner self and exists as His body. The apparent opposition of things to particular persons in saṃsāra is not an intrinsic property of those things.
+
+For bound beings, their own merit and demerit cause some objects to be experienced as desirable and others as undesirable. In liberation merit and demerit no longer operate, and therefore objects no longer manifest as sources of hostile or painful experience.
+
+The commentator cites:
+
+> वस्त्वेकमेव दुःखाय सुखायेर्ष्यागमाय च ।  
+> कोपाय च यतः तस्माद् वस्तुवस्त्वात्मकं कुतः ॥
+
+“One and the same object becomes a cause of sorrow, pleasure, jealousy, or anger. Therefore how could such painfulness or pleasantness belong intrinsically to the object itself?”
+
+Svāmi elsewhere uses milk as an illustration of the same principle, and the commentator points to the discussion in the *Ubhayaliṅgādhikaraṇa* of the *Śrībhāṣya*.
+
+A further objection asks whether the mukta's memory of formerly painful objects and experiences will itself cause sorrow. It will not. A person who has now been crowned king does not necessarily suffer merely because he remembers an earlier imprisonment. Once the adverse condition has ended, recollection of it need not reproduce the former pain.
+
+Thus the painfulness of objects during saṃsāra came from the Lord's punitive or restrictive dispensation in accordance with the individual's own karmas. It was not the intrinsic nature of those objects. When karma has disappeared, omniscience does not entail suffering.
+</details>

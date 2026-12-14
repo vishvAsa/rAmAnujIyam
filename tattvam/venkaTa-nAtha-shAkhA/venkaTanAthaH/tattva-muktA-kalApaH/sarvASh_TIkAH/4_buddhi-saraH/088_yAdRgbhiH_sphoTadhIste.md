@@ -165,3 +165,68 @@ title = "088 यादृग्भिः स्फोटधीस्ते"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.313. Buddhi-sara, verse 88**
+
+**Mūla — Devanāgarī**
+
+> यदृग्भिः स्फोटधीस्ते भवति भवतु तैरर्थधीरेव वर्णैः  
+> वर्णेषूक्तो विकल्पस्समगतिरुभयोर्यौगपद्यक्रमादिः ।  
+> वाक्यस्फोटेऽपि तुल्यं तदिदमिह पदैरक्षरैर्वाऽवगम्ये  
+> स्फोटे तद्बुद्धिबोध्ये सति च न घटते तत्तदध्यासकॢप्तिः ॥ ८८ ॥
+
+**Translation of the verse**
+Whatever audible letters are supposed to generate cognition of the *sphoṭa* may simply generate cognition of meaning itself. Every dilemma posed concerning letters applies equally to the opponent's manifestation of *sphoṭa*: simultaneity, succession, and the rest. The same is true of sentence-*sphoṭa*. Moreover, if *sphoṭa* is supposed to become known through words or letters, it is inconsistent to invent successive superimpositions upon it.
+
+**Translation of Vedānta Deśika's commentary**
+Having rejected direct perception of *sphoṭa*, he now refutes the very need to posit it through a parallel difficulty, beginning with “Whatever letters.” The same letters that, on the opponent's theory, make a *sphoṭa* known can make the intended meaning known directly. The alternative questions posed against conveying meaning by individual letters or by their collection apply without change to their supposed manifestation of *sphoṭa*. “For both” refers either to proponent and opponent or to the two competing accounts. The problems involving simultaneity and sequence remain the same.
+
+The objections made against word-*sphoṭa* also apply to sentence-*sphoṭa*, as “With sentence-*sphoṭa*” declares. There is an additional problem. According to the opponent, the sentence-*sphoṭa* is manifested by its words, and the word-*sphoṭa* by its letters; *sphoṭa* is then apprehended by the cognition that grasps it. If that entity is genuinely known, why suppose that the various sounds are superimposed upon it, or that the distinctions of all audible words must be explained as imaginary overlays? Such a construction is incongruous: an entity clearly experienced should not be made the ground of arbitrary superimpositions.
+
+Perhaps the *sphoṭa* is itself only a conceptual construction. On what is this construction imposed? If on a “word-Brahman,” what is this word-Brahman supposed to be apart from the audible letters? The things apprehended by hearing as words are the letters themselves; and *sphoṭa* has been rejected for lack of apprehension. No further substrate remains. Thus concludes the refutation of *sphoṭa* as a postulated entity (88).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 88 — Why the sound sequence is sufficient for comprehension**
+
+**Objection:** “Since the individual sounds occur successively, the first has vanished before the last is heard. How could the sounds jointly reveal a meaning?”
+
+**Reply:** Impressions left by the earlier sounds persist and cooperate with the presently heard sounds. The relevant ordered series becomes available to cognition through remembrance and recognition. There is therefore no need for all the individual sounds to coexist as present auditory sensations. A person's ability to understand a word or sentence after hearing a sequence is familiar. The cognitive operation is explained by the learned order and the connected impressions.
+
+If a *sphoṭa* is postulated as the cause of meaning, one must still explain how the listener apprehends it from those same sounds. Whatever ability the sounds and their impressions have to reveal an additional entity can be used to explain how they reveal the meaning directly under the known linguistic relation. The extra postulate is explanatory surplus. The order of letters and their functions should therefore be retained instead of being replaced with an occult indivisible word.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.88 — Sphoṭa adds no explanatory power**
+
+**Sanskrit mūla**
+
+> यादृग्भिः स्फोटधीस्ते भवति, भवतु तैरर्थधीरेव वर्णैः  
+> वर्णेषूक्तो विकल्पः समगतिरुभयोः यौगपद्यक्रमादिः ।  
+> वाक्यस्फोटेऽपि तुल्यं तदिदम्, इह पदैरक्षरैर्वावगम्ये  
+> स्फोटे तद्बुद्धिबोध्ये सति च न घटते तत्तदध्यासक्लृप्तिः ॥ ८८ ॥
+
+**English translation of the verse**
+
+Whatever phonemes are sufficient to produce in you the cognition of sphoṭa may just as well directly produce cognition of the meaning. The alternatives concerning whether phonemes function simultaneously, successively, individually, and so on confront both theories alike. The same difficulty recurs for sentence-sphoṭa. Moreover, if sphoṭa is manifested by words or phonemes and is itself distinctly cognized as sphoṭa, the proposed superimposition of those very phonemes upon it is untenable.
+
+**English translation of the commentary**
+
+The preceding verse showed that sphoṭa is not perceptually established. This verse argues that positing it adds needless complexity.
+
+If the audible phonemes can somehow produce cognition of a hidden sphoṭa, those same phonemes may simply be accepted as directly producing cognition of the meaning. The sphoṭa does no indispensable work.
+
+The grammarian asks how the several phonemes produce one cognition of meaning. Do they function all at once, successively, or does each contribute separately? But these alternatives arise just as forcefully on the sphoṭa theory. If the phonemes are supposed to manifest the sphoṭa, one must still explain whether they manifest it simultaneously, successively, one by one, or collectively. Thus the theory does not escape the difficulty it was introduced to solve.
+
+Exactly the same reasoning applies to the proposed sentence-sphoṭa. If words manifest the sentence-sphoṭa, one must explain how the many words combine in that manifestation. The problem has merely been moved one step farther away from the observed linguistic facts.
+
+The sphoṭa theorist sometimes says that the audible phonemes or words are superimposed upon sphoṭa. But if sphoṭa is itself what is manifested by those phonemes and is distinctly cognized as sphoṭa, such superimposition is difficult to explain. A lamp that manifests a pot is not thereby superimposed upon the pot. Likewise, if an object is distinctly cognized as a shell, one cannot at the same moment explain a cognition of silver there by saying that the shell is already clearly known as shell. The posited structure therefore fails to cohere.
+
+There is consequently no reason to posit sphoṭa in addition to the phonemes, words, and the semantic capacities already admitted.
+</details>

@@ -1313,3 +1313,138 @@ title = "022 द्रव्यैक्यं प्रत्यभिज्ञ
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.22. Recognition, changing size, and the untenability of an independently arising whole**
+
+**Mūla — Devanāgarī**
+
+> द्रव्यैक्यं प्रत्यभिज्ञा प्रथयति परिमित्यन्तरेऽन्याप्रतीतेर्
+> अंशूत्कर्षक्षयादिक्षममपि च ततो राशिवत्स्थूलमेकम् ।
+> नो चेदश्रान्तचण्डानिलजलधिधुनीदन्तिदावानलाद्यैः
+> क्षोणीयं क्षुद्यमाना क्षणमपि चरमामण्ववस्थां न जह्यात् ॥ २२ ॥
+
+**Translation of the mūla**
+
+Recognition establishes the identity of the substance even when its dimensions differ, because no other substance is perceived. Accordingly a single gross thing, like a heap, can accommodate the removal, addition and diminution of fibres and similar changes. Otherwise this earth, constantly broken apart by violent winds, ocean currents, rivers, elephants, forest fires and the like, would not for a moment cease to exist in the final atomic condition.
+
+**Translation of the author's commentary**
+
+The preceding discussion has refuted the distinctness of threads and cloth and has explained in other ways the supposed proofs of their difference. Someone may still ask: what is the evidence that they are not distinct? To him the author responds that the very means of knowledge which establishes the continuing identity of a thing establishes it here: “Recognition establishes the identity of the substance.” The words “even when dimensions differ” must be supplied in interpreting the verse. Such dimensional differences stand for all the other proposed proofs of difference. For example, what has been extended appears long and what has been contracted appears short. A compressed lump of cotton looks small, while a loosened lump looks large. The same reasoning applies when roundness, squareness or other particular configurations are perceived.
+
+Why? Because “no other [substance] is perceived”: no distinct substance makes an appearance to cognition. If someone boldly maintains that in every instance whatsoever of a changed state a different substance must be admitted, what reply could one make to such an arbitrary assertion? The *Nyāyavārttikatātparyaṭīkā* itself admits that no new substance comes into being through the closing and opening of a lotus.
+
+Moreover, the opponent accepts that cloth and similar products are ultimate composite wholes. Suppose several such alleged ultimate wholes, themselves consisting of unbroken parts, are combined to make one cloth. Is another composite whole produced or not? If so, the previous wholes were not ultimate. If not, the same answer is available concerning combinations of threads, since there is no relevant difference. Let some other whole be the ultimate one, it may be said. No: in every instance one can similarly imagine a product fashioned through other auxiliary conditions. There are agents capable of producing what people like us cannot make, and ultimately there is the Lord himself.
+
+Again consider a gateway tower declared to be an ultimate composite whole. If someone joins a further part to it by means of plaster, does the previous tower persist or perish? If it persists, in what sense was it the ultimate whole? If it perishes, its disappearance conflicts with uncontradicted perception. Moreover destruction without any destroying cause would be inexplicable.
+
+Again suppose a person uses a needle to draw one fibre out of the middle of a lump of cotton. No reduction in its observed bulk may appear, nor is the lump destroyed. Yet the opponent must assume that it perishes, either through destruction of a non-inherent cause or through departure of a constituent in which it inheres. On the aggregate theory, however, merely adding or withdrawing constituent parts does not by itself cause the birth or destruction of an independent substance: there is only increase or decrease, as with heaps of beans. Thus “capable of removal and diminution of fibres, etc.” illustrates the superiority of the aggregate account, because it conforms to what is observed. The words “and the like” also include tearing and rejoining portions.
+
+If every particular separation of constituents required the destruction of the earlier thing and the origination of another composite thing, the author draws an unwelcome consequence with “otherwise.” Where distinctions of location are not fixed, the actions of innumerable separate agents would break up dyads and bring about the successive dissolution of larger compounds up to the entire earth. Once that happened, the conjunctions that happened to remain would furnish no opportunity for the earth's production all over again. The force of the example is even clearer with the sea and the other things mentioned in the verse.
+
+There is also the following conception of the opponent: the first composite substance is produced from exactly two atoms, since a single atom cannot produce it for want of a non-inherent cause. Conjunction cannot arise from a thing joined with itself. If a first composite were made from many atoms, it would acquire gross magnitude and would become visible. If, notwithstanding many constituents, one allowed it to remain minute, the same assumption could be applied indiscriminately. Its size could not be produced by any specified number of constituent parts, nor by accumulation of their grossness, which does not yet exist. Eternal size cannot serve as a productive cause; and since the productive size is supposed to surpass that of what produces it, the consequence would even be the production of a smaller magnitude contrary to the assumed rule.
+
+The number two is held to be generated by the comparative cognition of the omniscient Lord; even without an independently assigned destructive factor it is perishable, since it is produced. Then precisely three dyads are said to produce the visible dust mote (*trasareṇu*), since only that number permits the acquisition of gross magnitude. If only two dyads produced it, there would be no further cause in the form of an accumulation of parts or grossness: size would not arise and the resulting substance would remain invisible. This dust mote is nevertheless held to be perceptible and to possess visible colour despite being constituted from imperceptible parts. Alternatively, one says that it is perceived through the superimposition of a different visible colour. Thus Udayana states:
+
+> दृश्यमेव ह्यालोकरूपमारोप्य पिञ्जरस्त्रसरोणोश्चालोच्यत ।
+
+“For it is by superimposing the visible colour of light that the tawny dust mote comes to be seen.” [The quotation is given here in the reading of the supplied transcript.]
+
+Later composite wholes, it is then said, may arise from an indeterminate number of parts. And although every positive thing is held to require inherent, non-inherent and efficient causes, a prior nonexistence brought to an end—the destruction of a thing—is alleged to be produced by an efficient cause alone. Those well versed in the sciences do not regard such a mass of hypotheses highly. Thus the sūtra says:
+
+> अपरिग्रहाच्चात्यन्तमनपेक्षा ।
+
+“And because [this doctrine] is not accepted, it is entirely without a basis for reliance.” [The transcript's concluding sūtra is textually uncertain; this translation reflects the probable sense rather than asserting an independently verified critical reading.]
+
+Thus ends section 22: the refutation of the theory of a separate composite whole.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 22 — Recognition of the underlying identity, and the impossibility of perpetual destruction of wholes (scans 38–39)**
+
+**Recoverable opening expression in Devanagari:**
+
+> द्रव्यैक्यं प्रत्यभिज्ञा प्रथयति परिमित्यन्तरेऽप्यन्याप्रतीतेः ।
+
+**Translation:** Recognition makes the unity of the substance evident, for even when its measurements or configuration differ, it is not apprehended as an altogether different thing.
+
+**Translation of the Subodhinī.** Having rejected the substantial difference of cause and effect, the author now provides positive grounds for their non-difference. The familiar judgment of recognition (*pratyabhijñā*), “This is that very thing,” establishes their underlying identity in spite of alterations of extent and appearance. When cloth is folded up, one does not think that an entirely different object has come into being merely because its configuration has changed. Likewise, someone who has seen loose threads in the morning can recognize the cloth woven from those threads in the afternoon: “These very threads have become this cloth.” The difference is one of condition (*avasthā-bheda*), not of the original substance.
+
+For the same reason the coarse or extended aggregate remains one identifiable thing through the addition or subtraction of small portions, as in the case of a heap of grain. If a little grain is added to a heap or removed from it, we continue to recognize the same heap, with only a quantitative change. But if the whole were a different newly existing substance in addition to its constituents, then the loss or addition of even a few constituents would destroy the former whole and necessitate the origination of an entirely new one. Such a result is contrary to ordinary experience.
+
+Another absurd consequence follows. If every loss or addition of particles necessarily destroys one whole and replaces it with another, consider the earth. It is continuously struck by powerful winds, seas and rivers, and by the actions of living beings and fires. On that hypothesis its constitutive atoms would constantly be disturbed or separated. No stable globe could arise or persist: its state would perpetually return toward the final atomic condition without ever sustaining a recognizable whole, even for a moment. Since the earth does persist as an identifiable thing in spite of continual disturbances, the alleged production of a numerically new whole by every rearrangement must be rejected. One substance endures through varying conditions. This ends verse 22.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.22 — Recognition establishes the material identity of cause and effect**
+
+**Mūla**
+
+> द्रव्यैक्यं प्रत्यभिज्ञा प्रथयति परिमित्यन्तरेऽन्याप्रतीतेः अंशूत्कर्षक्षयादिक्षममपि च ततो राशिवत् स्थूलमेकम् ।  
+> नो चेत्, अश्रान्तचण्डानिलजलधिधुनीदन्तिदावानलाद्यैः क्षोणीयं क्षुद्यमाना क्षणमपि चरमामण्ववस्थां न जह्यात् ॥ २२ ॥
+
+**Translation of the verse**
+
+Recognition establishes the identity of the substance despite difference in dimensions, since no other substance is apprehended. Therefore one extensive thing, like a heap, can undergo diminution through the drawing out of threads and the like, as well as augmentation. Otherwise this earth, continually battered by fierce winds, the ocean, rivers, elephants, forest fires, and other agencies, could not abandon, even for an instant, the terminal condition of being atoms.
+
+**Translation of the commentary**
+
+In this verse Svāmi explains the identity of cause and effect. Earlier he refuted their purported distinctness and explained that arguments offered to establish a distinction can be accommodated even when their material identity is admitted. Here he establishes that identity positively. The Buddhists maintain that substance is momentary. The adherents of the Veda establish the persistence of substance through recognition (*pratyabhijñā*). Svāmi uses that very cognition to establish the identity of cause and effect.
+
+**परिमित्यन्तरे प्रत्यभिज्ञा द्रव्यैक्यं प्रथयति**: the dimensions of a cause and of an effect may differ. A lump of clay has one shape and measure; a pot another. Nevertheless the recognition “The clay that was present this morning has now become the pot” establishes the identity (*aikya*) of the underlying clay and the pot. I employ the Tamil word for “unity” or “identity” here as the equivalent of **ऐक्यम्**.
+
+**Question.** Surely difference in size is itself a reason for establishing difference of substance?
+
+**Answer.** Although dimensions differ, **अन्याप्रतीतेः**, because no other substance besides the clay is perceived, recognition establishes identity. We admit alteration of states (*avasthās*), but changing states do not entail changing substances. The logicians themselves, in Vācaspati Miśra's *Tātparyaṭīkā*, admit that the lotus remains one and the same through the contrary states of opening and closing. The first quarter therefore means: **परिमित्यन्तरे सत्यपि**, even where dimensions differ, **अन्याप्रतीतेः**, because a different substance is not perceived, **प्रत्यभिज्ञा द्रव्यैक्यं प्रथयति**, recognition discloses the identity of substance.
+
+The second quarter—**अंशूत्कर्षक्षयादिक्षममपि च ततो राशिवत् स्थूलमेकम्**—explains that the whole (*avayavin*) is an assemblage of parts and is not different from them. Let us ask whether a piece of cloth is accepted as a final whole (*antyāvayavin*). The logicians describe as a final whole something which, through union with another entity, does not generate a further whole. If cloth is joined to a second cloth, does a new cloth-whole arise or not? If so, the first cloth was not a final whole. If no new whole arises from joining cloths, we may equally say that threads do not generate a new substantial whole on joining other threads.
+
+That would abandon the theory of a new whole-substance. If it is maintained that threads generate a cloth which is the final whole, but that it can later combine with another cloth to generate yet another final whole, the earlier cloth will turn out not to have been final. In fact no final whole could ever be identified. The question applies to pots, towers, and all other things. Even when human beings cannot construct another whole from such an entity, Īśvara can; the notion of an absolutely final whole would thus resemble the horn of a hare, something nonexistent.
+
+Consider a tower, supposedly a final whole. If limewash is applied, another component, lime, is added. Does the preceding tower persist? If it does, how was it earlier pronounced the last whole when it can now receive an additional part? If one instead says the old tower has perished, that contradicts experience. How could destruction occur without any cause of the old tower's destruction?
+
+Again, imagine pulling a thread from the middle of a heap of cotton with a needle. We do not observe a perceptible change in the size of the heap, nor has the heap been destroyed. Yet the logicians would need to accept its destruction: the relation among threads that constituted the non-inherent cause (*asamavāyi-kāraṇa*) has been altered, while a constituent thread belonging to the inherent or material cause (*samavāyi-kāraṇa*) has been removed. Since each thread is part of the inherent cause, removal of even one takes away that cause as it stood, and its associated non-inherent cause must also cease. Such strained constructions are unnecessary in our doctrine. When a few pulses are added to or taken away from a heap of pulses, its magnitude increases or decreases. Similarly, when a few threads join or leave an assemblage called cloth, that collection increases or diminishes. There is no reason to manufacture distinct cloth-substances at every alteration.
+
+Thus **ततः**—from the parts—**स्थूलम् एकम्**, one gross or perceptible assemblage takes the place of the separate whole postulated by you. Like a **राशि**, a heap of pulses, it is **अंशूत्कर्षक्षयादिक्षमम्**, capable of diminution from the pulling away of a thread (*aṃśu*) and, by **आदि**, increase from the addition of further threads. Perceptible objects are termed *sthūla*. The assembly of such components is precisely what the logicians call a whole. **स्थूलमेकम्** can describe a single visible aggregate, or a single assemblage of visible constituents.
+
+In the latter part Svāmi shows a further inconsistency if the removal or addition of a part is always said to destroy one substance and produce an entirely new one:
+
+> नो चेत् अश्रान्तचण्डानिलजलधिधुनीदन्तिदावानलाद्यैः क्षोणीयं क्षुद्यमाना क्षणमपि चरमामण्ववस्थां न जह्यात् ।
+
+“Otherwise this earth, constantly struck by violent winds, seas, streams, elephants and forest fires, could never leave the ultimate condition of atoms even for a moment.”
+
+If a whole were generated as a further substance from the conjunction of components, and any subtraction or addition caused that whole's destruction, the earth, constantly assailed by numerous forces, would never become anything beyond its atomic condition. When one part falls away, all composite wholes successively built upon that part would be destroyed, with only the ultimate atoms remaining. According to the logicians a new whole would then have to arise successively from dyads (*dvyaṇukas*), triads (*tryaṇukas*), and so forth. But because loss of constituents is continual, the earth would go on perishing before this reconstruction could be established; it would remain no more than atoms. Grammatically, **नो चेत्** is “otherwise”; **अश्रान्त** “unceasing”; **चण्डानिल** “violent wind”; **जलधि** “ocean”; **धुनी** “river”; **दन्ति** “the directional elephants”; **दावानलाद्यैः** “by forest fires and other agencies”; **क्षुद्यमाना** “being battered”; **इयं क्षोणी** “this earth”; **क्षणमपि** “even for a moment”; **चरमाम् अण्ववस्थाम् न जह्यात्** “would not escape its final atomic state.”
+
+Thus from the earlier verse beginning **कार्यं नैवारभेरन्** onwards Svāmi refuted the logicians' position and established our doctrine. In the *Sarvārthasiddhi* he points out further defects not mentioned in the *Śrībhāṣya*. The logicians offer the following detailed theory. Two atoms first produce a dyad. Atoms themselves are eternal and not produced. One atom does not generate a dyad by itself. For a positive entity (*bhāva-padārtha*) to be produced, conjunction among the inherent causes, called the non-inherent cause, is required. An atom may be an inherent cause, but without another atom how could the conjunction constituting a non-inherent cause arise? Yet, if the first produced substance arose from more than two atoms, the logicians think it would at once possess greatness (*mahattva*), making it perceptible.
+
+They cannot simply say that a substance made from many atoms is not large; by the same reasoning a pot made from numerous components might have to be pronounced minute. They therefore explain that the dimensions of a dyad do not arise from the minuteness of the constituent atoms. They arise from the number of atoms, specifically the numerical property “twoness” (*dvitva*). If the minuteness of the material constituents produced the dyad's dimensions, its dimensions would become still more minute; thus atomic minuteness is rejected as the determinant. The numerical property of twoness, say the Vaiśeṣikas, arises through the Lord's *apekṣā-buddhi*.
+
+**अपेक्षाबुद्धिः** means a cognition attending to entities successively as “this is one, this is one.” The Lord knows the atoms in the form **इदमेकम्, इदमेकम् इति अनेकयोः एकत्वज्ञानम्**, “this is one, this is one,” a cognition of singleness with reference to several objects. Accordingly the property of twoness arises between them and determines the size of the dyad. **Question.** But the Lord's knowledge is eternal. Would not the twoness produced by his eternal cognition also become eternal? **Their answer.** Twoness is a produced positive quality and therefore non-eternal, despite arising from an eternal cognition belonging to Īśvara.
+
+Similarly three dyads produce a triad, which possesses greatness and therefore becomes perceptible. Its constituent dyads are not perceptible. [**Textual note:** The transmitted Tamil at this point appears to call the triad and its colour “eternal”; the context discusses their *perceptibility*, and the continuation specifically disputes the perceptibility of colour. The likely intended reading is “perceptible.”]
+
+One school among the logicians maintains that even though a triad is visible, its colour is imperceptible. Udayanācārya, among the foremost Nyāya teachers, says:
+
+> दृश्यमेव ह्यालोकरूपमारोप्य पिञ्जरस्त्र्यसरेणुरालोच्यते ।
+
+“A yellowish three-particle mote is seen only through the attribution to it of the visible colour of light.” [**Editorial note:** The source's Sanskrit appears as **दृश्यमेव ह्यालोकरूपमारोग्य पिञ्जरः त्र्यसरेणुरालोच्यते**; **आरोप्य** is a contextual correction of its corrupt **आरोग्य**.]
+
+The point is that the triad's own colour is not perceptible, since the colours of its imperceptible constituent dyads would likewise not be perceived. Why, then, does the triad appear yellow? The visible colour of the light is superimposed upon it, so that it is visually cognized as yellow.
+
+According to the logicians, production of a positive entity requires three causes: inherent, non-inherent, and efficient (*samavāyi*, *asamavāyi*, and *nimitta-kāraṇa*). I have already explained these names. Destruction (*dhvaṃsa*), an absence (*abhāva*) also called *nāśa*, is produced, but does not require the first two kinds of causes. It requires only an efficient cause. To produce the absence constituted by the destruction of a pot, for example, a stick or another implement that breaks it suffices.
+
+In this manner the logicians elaborate many parts of their system. Its procedures, however, rest only on conjectural construction and do not have the support of the Veda. Hence Vyāsa formulates the aphorism:
+
+> अपरिग्रहाच्चात्यन्तमनपेक्षा ।
+
+“Because [this doctrine] has not been accepted [by authoritative persons], it is to be entirely disregarded.”
+
+An objection alleges a fault of broken metrical pause (*yati-bhaṅga*) in the verse, and the *Ānandadāyinī* commentary explains why this is not a defect.
+
+Svāmi has presented the logicians' own manner of reasoning, expounded their position and then refuted it. These arguments are difficult for someone without familiarity with Nyāya. I have conveyed them in Tamil as far as I have been able.
+</details>

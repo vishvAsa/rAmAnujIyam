@@ -151,3 +151,69 @@ title = "079 सिध्येद्वा विश्ववृत्तेर
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.439. Guṇa-sara, verse 79**
+
+**Mūla — Devanāgarī**
+
+> सिध्येद्वा विश्ववृत्तेरनितरफलतास्थापनाद्यैरदृष्टं  
+> तत्सत्ताज्ञप्तिमात्रात्तदुचितनियतानुष्ठितिर्नैव सिध्येत् ।  
+> तस्माच्चर्याविशेषे श्रुतिरिह शरणं स्वर्गमोक्षादिहेतौ  
+> सैवादृष्टखरूपं प्रथयतु बहुधा तत्तदुक्ताद्विविक्तम् ॥ ७९ ॥
+
+**Translation of the verse**
+Even if an unseen principle were established through the claim that the course of the world cannot be fruitless or through similar arguments, knowing merely that it exists would never determine the exact practice suited to particular results. Therefore scripture alone is our guide to the rites and disciplines producing heaven, liberation, and other ends, and it may disclose the unseen principle as something distinct from the many rival theories.
+
+**Translation of Vedānta Deśika's commentary**
+Having already established that scripture determines *adṛṣṭa*, he makes a further concession for argument's sake. Let a general unseen causal factor be inferred through considerations such as “the entire activity of the world cannot be without appropriate fruits.” Knowledge that some such factor exists does not tell us which specific acts should be performed in order to obtain a given result. The infinite variety of potential fruits, including heaven, dominion, or liberation, cannot be correlated with their exact practices, accessories, and procedures by that inference alone. For determining specific observances, the distinct means to particular fruits, and their required subsidiary elements, scripture is therefore indispensable. Scripture must also be allowed to disclose the nature of the unseen factor itself, independently of the Sāṅkhya account as a modification of the inner instrument, the Buddhist account as a latent impression, and the other proposed identifications. On the author's preferred account the intermediary is the Lord's own resolve in relation to action. Thus even conceding a general inference of the unseen, its determinate form and practical application require revealed authority.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 79 — Why inference cannot specify heaven, liberation, or religious obligation**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> सिध्येद्वा विश्ववृत्तेरनितरफलतास्थापनाद्यैरदृष्टं तत्सत्ताज्ञप्तिमात्रात्तदुचितनियतानुष्ठितिर्नैव सिध्येत् । तस्माच्चर्याविशेषे श्रुतिरिह शरणं स्वर्गमोक्षादिहेतौ सैवादृष्टस्वरूपं प्रथयतु बहुधा तत्तदुक्ताद्विविक्तम् ॥ ७९ ॥
+
+**English translation of the root verse:** Even if unseen causation could be established through the order of the world and the restriction of results to particular causes, its mere existence would not tell us which specific acts should be undertaken. For the practices leading to heaven, liberation, and other fruits, the Veda must therefore be authoritative; it also clarifies which form of unseen efficacy, if any, is meant in a given context.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+A general argument for unseen reward may be drawn from people's persistent and well-regulated religious activity: devout persons would not undertake such disciplines if no corresponding efficacy existed. Inferences of this kind occur in works such as the *Nyāyakusumāñjali*. Grant, for the sake of argument, that they indicate a causal principle not obvious to the senses. They still do not establish *which* acts produce *which* transcendent ends, which ritual details must be observed, how the conditions differ, or what the precise nature of each consequence is.
+
+The knowledge needed for undertaking a rite intended to lead to heaven, or practices leading to liberation, concerns just these particulars. Reasoning from common activities cannot provide them; Vedic revelation must therefore be the refuge. Once scripture has to be consulted for the distinctive causal forms, there is no necessity to reject its teaching in favor of a separately imagined metaphysics of *adṛṣṭa*. Scripture may disclose aspects of the unseen cause unlike those assumed by the schools mentioned earlier.
+
+The commentary adds that the Veda has a distinctive capacity to regulate aspirations beyond ordinary human perception. The traditional classification of certain schools as Veda-accepting and others as non-Veda-accepting is invoked: an acknowledgement of a future life alone is not equivalent to acknowledging the Veda's authority over the supernatural. Even a thinker who disagrees about divine agency can, under this traditional designation, count as accepting the Veda. On extraordinary matters no merely human evidential substitute has equal standing.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.79 — Particular duties and their fruits are known from śruti**
+
+**Sanskrit mūla**
+
+> सिद्धयेद्वः विश्ववृत्तेः अनितरफलतास्यापनाद्यै रदृष्टं  
+> तत्सत्त्वज्ञप्तिमात्रात् तदुचितनियतानुष्ठति र्नैव सिद्ध्येत् ।  
+> तस्मात् चर्याविशेषे श्रुतिरिह शरणं स्वर्गमोक्षादिहेतौ  
+> सैवादृष्टस्वरूपं प्रययतु बहुधा तत्तदुक्ताद्विविक्तम् ॥ ७९ ॥
+
+**English translation of the verse**
+
+Let a general unseen principle be inferred, if one wishes, from the conduct of the world and from the inability of immediately visible fruits to explain all action. Mere knowledge that such an unseen exists cannot determine which specific act is to be performed for which result. Therefore śruti is the refuge in determining the particular courses of conduct that lead to heaven, liberation, and other fruits; let that same śruti disclose the true nature of the unseen, distinct from the many speculative accounts offered by rival schools.
+
+**English translation of the commentary**
+
+Udayanācārya and others argue that the persistent performance of costly and difficult religious acts cannot always be explained by immediately visible worldly gain. This may suggest some unseen result or causal factor. Svāmi grants, for argument's sake, that such reasoning can establish a very general *adṛṣṭa*.
+
+But this does not tell us what to do. From the bare proposition “there is an unseen moral causal order,” one cannot infer that this particular rite produces heaven, that this discipline aids liberation, that this prohibition leads to sin, or that this expiation removes a specified fault.
+
+Those determinate connections are disclosed by scripture. Śruti tells us which acts are causes of heaven, purification, liberation, or other fruits, and which are prohibited. Consequently, scripture should also be allowed to determine what the relevant unseen connection actually is rather than subordinating revelation to speculative constructions developed by Sāṃkhya, Buddhist, Jain, Mīmāṃsā, or Nyāya thinkers.
+
+For this tradition, the remote efficacy of action is ultimately grounded in the divinely governed moral order—explained in the following verses through the will, favor, and displeasure of Bhagavān.
+</details>

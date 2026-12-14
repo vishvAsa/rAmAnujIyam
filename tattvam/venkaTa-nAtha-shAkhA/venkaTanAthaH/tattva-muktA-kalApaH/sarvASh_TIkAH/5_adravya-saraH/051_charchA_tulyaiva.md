@@ -222,3 +222,72 @@ title = "051 चर्चा तुल्यैव"
 स एव [[मेद|भेद]] इति सर्वम् अवदातम् ॥  
 इति [[पृथक्त्वा|पृथक्त्व-]]रूप-गुणान्तर-[[??]] ॥ ५१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.411. Guṇa-sara, verse 51**
+
+**Mūla — Devanāgarī**
+
+> चर्चा तुल्यैव भिन्नं पृथगितरदिति प्रत्यये तत्पृथक्त्वं  
+> भेदाख्यो नीलपीतप्रभृतिरभिमतः किं मुधाऽन्यस्य कॢप्तिः ।  
+> नाप्यज्ञातावधीनां पृथगिदमिति धीर्नापि भिन्नादिवाचां  
+> साकं क्वापि प्रयोगो न च पृथगिति धीर्द्रव्य एवेति सिद्धम् ॥ ५१ ॥
+
+**Translation of the verse**
+The same analysis applies to judgments of something as different, separate, or other. Separation is merely the difference constituted by such particular characteristics as blue and yellow; why uselessly imagine yet another property? No one calls something separate without cognizing that from which it is separate. Nor do expressions meaning “separate” and “different” jointly designate distinct properties, and separateness is not cognized exclusively in substances.
+
+**Translation of Vedānta Deśika's commentary**
+After examining magnitude, he examines the supposed special quality of separateness (*pṛthaktva*). Actual linguistic and cognitive usage is the starting point for distinguishing categories: what is called *bhinna* (different) is also called *pṛthak* (separate), and what is called separate is called *itara* (other). Since these words express the same distinction, there is no ground for inventing an independent quality named separateness in addition to difference. Difference itself is already understood through distinctive characteristics such as blueness and yellowness, which distinguish their subjects from others. Once this accounts for judgments of separation, an extra quality is redundant. The opponent might respond that separateness is a positive quality requiring no contrasting term, whereas difference essentially requires another thing from which something differs. The verse denies the alleged contrast. Nobody asserts “this is separate from that” without some apprehension of the contrasting term or limit. Further, if separateness and difference were genuinely separate properties, they should be jointly predicable of one subject as distinct qualifications, but speakers do not ordinarily accumulate “separate” and “different” in the required way; these are alternate expressions of the same distinction. Finally, the judgment of separateness is not confined to substances. We also cognize qualities and other categories as distinct or separate. Therefore every thing's differentiating particular characteristic supplies the basis for separateness; that characteristic is its mark of difference. Thus no additional independent quality of separateness is established.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 51 — Separateness (*pṛthaktva*) is not a new quality beyond difference**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> चर्चा तुल्यैव भिन्नं पृथगितरदिति प्रत्यये तत्पृथक्त्वं भेदाख्यो नीलपीतप्रभृतिरभिमतः किं मुधाऽन्यस्य कॢप्तिः । नाप्यज्ञातावधीनां पृथगिदमिति धीर्नापि भिन्नादिवाचां साकं क्वापि प्रयोगो न च पृथगिति धीर्द्रव्य एवेति सिद्धम् ॥ ५१ ॥
+
+**English translation of the root verse:** The judgment 'different,' 'separate,' or 'other' involves the same inquiry. Separateness is difference, recognized through distinctive characteristics such as blue and yellow; why posit yet another entity? Nor does one judge something separate without knowing what it differs from; the words expressing separation and difference do not require independent simultaneous predications. Moreover, such judgments extend beyond substances.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The author now examines *pṛthaktva*, separateness. Three familiar expressions are brought together: 'This is different from that' (*bhinna*), 'This is separate from that' (*pṛthak*), and 'This is another than that' (*itara*). The Vaiśeṣika claims that the experience conveyed by 'separate' differs from the experience conveyed by 'different', and concludes that difference and separateness belong to distinct categories.
+
+The commentary asks why the same inference would not establish a third category for 'otherness'. If *bhinna* and *itara* are acknowledged to have the same meaning despite being different words, the mere difference of word in the case of *pṛthak* supplies no reason for an additional entity. A blue thing's distinction from a yellow thing is already explained by the differentiating characteristic of blueness. Why posit a further, unseen quality of 'separateness' in addition to the established difference?
+
+**Objection:** Difference is an absence, which requires apprehension of a counterpositive (*pratiyogin*); separateness is positive and does not depend on such a counterpositive. **Reply:** One cannot intelligibly apprehend 'This is separate' in the relevant comparative usage unless the other thing from which it is separate is recognized. The actual expression is effectively 'This is separate *from that*'. Thus knowing the counterpart is common to both judgments.
+
+There is also a linguistic test. Words expressing genuinely different characterizations may be used together, as in 'blue pot'; people ordinarily do not predicate exact synonyms together merely to repeat the same meaning, as in treating *ghaṭa* and *kalaśa* as independent qualifications. The absence of an ordinary independent conjunct use of *bhinna* and *pṛthak* supports their synonymy in the contexts at issue.
+
+Finally, judgments of separateness are made about qualities too: 'Color is distinct from taste'. If separateness were a quality capable of inhering only in a substance, such a judgment would have no suitable bearer in the rival system, which denies that one quality bears another quality. The accepted explanation is that separateness expresses the already established difference, not an extra quality. That concludes verse 51.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.51 — Pṛthaktva is not a separate quality**
+
+**Sanskrit mūla**
+
+> चर्चा तुल्यैव भिन्नं पृथग् इतरत् इति प्रत्यये तत् पृथक्त्वम्  
+> भेदो यो नीलपीतप्रभृतिरभिमतः, तकं मुधाsन्यस्य क्लृप्तिः ।  
+> नाप्यज्ञातावधीनां पृथगिदमिति धीः, नापि भिन्नादिवाचाम्  
+> साक्तं क्वापि प्रयोगो, न च पृथगिति धीः द्रव्य एवेति सिद्धम् ॥ ५१ ॥
+
+**English translation of the verse**
+
+The analysis is the same in the cognitions “different,” “separate,” and “other.” What is called separateness is simply the difference constituted, in each case, by such distinguishing features as blue, yellow, and the like; there is no purpose in positing another entity. Nor does the cognition “this is separate” arise for one who does not know that from which it is separated; nor is *pṛthak* regularly conjoined in usage with words such as *bhinna* as though it denoted another independent property. Finally, the cognition of separateness is not confined to substances alone. Hence no separate quality called *pṛthaktva* is established.
+
+**English translation of the commentary**
+
+The Naiyāyika-Vaiśeṣikas enumerate *pṛthaktva*, separateness, as an independent quality. Svāmi rejects that multiplication of entities. Cognitions expressed by “the pot is different from the cloth,” “the pot is separate from the cloth,” and “the pot is other than the cloth” have the same structure. The supposed *pṛthaktva* therefore does not present anything over and above *bheda*, difference.
+
+In this siddhānta, difference is grounded in the distinctive constitution of the things themselves. The difference of a blue thing from another object may be made manifest through its blue character; that of a yellow thing through its yellow character, and so on. To add a further quality called separateness merely repeats what is already given.
+
+Moreover, just as difference is not known without some awareness of the counter-correlate (*pratiyogin*)—that from which the thing differs—separateness too is not known in its absence. This shows their common structure. Nor does ordinary speech require a separate property by consistently joining *bhinna* and *pṛthak* as two independent predicates.
+
+There is a further difficulty for the Vaiśeṣika view. If *pṛthaktva* is a quality and qualities reside only in substances, one should not speak of one non-substantial property as separate from another. Yet one can say that cow-ness is separate from horse-ness, even though universals such as these are not substances. Thus the universal use of “separate” is better explained by difference itself. The same reasoning applies to *itaratva*, otherness.
+</details>

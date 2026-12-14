@@ -176,3 +176,69 @@ title = "124 मुक्तास्त्वत्पक्षकॢप्त�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.484. Guṇa-sara, verse 124**
+
+**Mūla — Devanāgarī**
+
+> मुक्तास्त्वत्पक्षकॢप्ता न हि निगम[दृशां]विदां तादृशाण्वादयो वा  
+> येषामन्योन्यभेदी गजतुरगनयात्कल्प्यतेऽन्यो विशेषः ।  
+> जात्यैक्याद्वः पृथक्त्वैरिह न यदि फलं स्याद्विशेषैः कथं तत्  
+> तेषामप्यस्त्युपाधिस्सम इति न भिदाऽस्त्यत्र संरम्भमात्रात् ॥ १२४ ॥
+
+**Translation of the verse**
+The liberated beings imagined by your school are not those known to the students of the Veda, nor are your atoms established as described. Your inference invents another particularizer for supposedly similar things. But if their own distinctness is inadequate because every distinctness is included in one class, how could your additional particularizers help? They too share an equivalent common determination.
+
+**Translation of Vedānta Deśika's commentary**
+The Vaiśeṣika opponent proposes an inference: atoms or liberated selves that share a universal require mutually differentiating features, because they are substances, like visibly different pots or animals. Deśika first points out that the allegedly indistinguishable liberated beings are products of the opponent's system, not the liberated selves established by Vedāntic scripture; the same caution applies to the supposed atoms. Further, the thing's own numerical distinctness (*pṛthaktva*) already serves the intended purpose, so proving that a distinct thing is distinct proves what was granted. The opponent replies that distinctnesses themselves are comprehended under the common character of being distinctness and therefore cannot differentiate their respective bearers. Deśika responds by exact parallel: the supposedly ultimate *viśeṣas* would likewise be comprehended under the common account or defining character of being particularizers. If belonging to a common kind cancels their ability to differentiate, it must cancel that ability for the proposed particularizers as well. If their sharing a description does not cancel their differentiating function, it likewise does not cancel the differentiating efficacy of distinctness itself. Thus the multiplication of particularizers supplies no solution that is unavailable without it.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 124 — The suggested special differentiator proves nothing further**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> मुक्तास्त्वत्पक्षकॢप्ता न हि निगम(दृशां)विदां तादृशाण्वादयो वा येषामन्योन्यभेदी गजतुरगनयात्कल्प्यतेऽन्यो विशेषः । जात्यैक्याद्वः पृथक्त्वैरिह न यदि फलं स्याद्विशेषैः कथं तत् तेषामप्यस्त्युपाधिस्सम इति न भिदाऽस्त्यत्र संरम्भमात्रात् ॥ १२४ ॥
+
+**English translation of the root verse:** The liberated selves imagined by the opponent do not correspond to the selves known through Scripture, and neither do atoms or comparable entities necessitate an extra differentiator as though distinguishing an elephant from a horse. If sameness of kind and already admitted separateness do not suffice for distinguishing them, a further 'particularity' will not solve the problem, for it too has a determinate character and requires an account of its individuation.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The opponent says that two radically similar substances need a non-common differentiator, just as an elephant and a horse are different. The commentator replies that the kinds of eternal atoms and self-entities envisaged by the opponent are not simply accepted in that form by the Vedāntic system. An entity that has not been established on the accepted ontology cannot serve as evidence that an inaccessible additional kind of differentiator must exist.
+
+There is a further internal objection. Vaiśeṣika already admits separateness (*pṛthaktva*) and its significance in judgments of difference. If that fact is wholly incapable of distinguishing the individuals, why should the proposed *viśeṣa* do what it cannot do? If the reason is that separateness has an associated common characterization, the newly proposed particularities are also described together by a common delimiting concept, the designation *viśeṣatva*. Simply declaring the new items particularities does not make their distinguishing efficacy self-evident. The dependence upon the real nature of each individual cannot be avoided by placing a new word between recognition and its object.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.124 — Pṛthaktva already performs the work assigned to viśeṣa**
+
+**Sanskrit mūla**
+
+> मुक्तास्त्वत्पक्षक्लृप्ता न हि निगमविदां तादृशाण्वादयो वा  
+> येषामन्योन्यभेदी गजतुरगनयात् कल्प्यतेऽन्ये विशेषः ।  
+> जात्यैक्याद्वः पृथक्त्वैरिह न यदि फलं स्याद्विशेषैः कथं स्यात्  
+> तेषामप्यस्त्युपाधिस्सम इति न भिदाऽन्यत्र संरम्भमात्रात् ॥ १२४ ॥
+
+**English translation of the verse**
+
+The liberated selves imagined in your system, and atoms and the like of that kind, are not accepted in that form by the knowers of the Veda; yet it is only for such entities that you posit a further particularizer to produce mutual difference, as in the distinction between elephant and horse. If separateness fails to distinguish because all instances share one common character, how will your particularizers do so? They too must possess some common limiting feature. There is therefore no genuine difference here apart from mere insistence.
+
+**English translation of the commentary**
+
+Vaiśeṣikas posit *viśeṣa* in eternal substances - liberated selves, atoms, direction, time, and ether - in order to account for numerical difference among members of the same class. An elephant and a horse are distinguished by their manifest properties. But all liberated selves, according to the Vaiśeṣika conception, share the same *ātmatva*, and all earth-atoms share the same earth-universal. The Vaiśeṣika therefore assigns a unique *viśeṣa* to each eternal entity so that one may be different from another.
+
+Svāmi first notes that Vedāntins do not accept the opponent's atoms, nor do they accept liberated selves in precisely the featureless manner presupposed by the Vaiśeṣika argument. The problem is therefore not forced upon the siddhānta in the form in which the opponent states it.
+
+More importantly, mutual difference can be known through *pṛthaktva*, separateness. The opponent objects that separatenesses themselves are all instances of the common character “separateness-hood”; therefore one separateness will not differ sufficiently from another to produce determinate cognition of difference.
+
+But the same objection applies to the supposed *viśeṣas*. If the opponent refuses to admit a universal called “viśeṣatva,” he must nevertheless admit some common description or limiting condition by which all these entities are collected under the term *viśeṣa*. Thus they too are alike in some respect. If shared character prevents *pṛthaktva* from distinguishing one thing from another, it should equally prevent *viśeṣa* from doing so.
+
+Accordingly, introducing *viśeṣa* does not solve a problem that cannot already be handled through ordinary distinctions and separateness. The multiplication of the category therefore amounts to little more than insistence on a preferred terminology.
+</details>

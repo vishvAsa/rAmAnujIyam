@@ -329,3 +329,77 @@ title = "053 साध्याभावो विपक्षे"
 इतरेभ्यो भिद्यत इत्य् अभाव-विषय इति भेदः ॥  
 इति केवल-व्यतिरेकि-भङ्गः ॥ ५३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.278. Buddhi-sara, verse 53**
+
+**Mūla — Devanāgarī**
+
+> साध्याभावो विपक्षे कथमिव विदितस्तस्य साध्याप्रसिद्धेर्भावात्मन्यप्यमुष्मिन् प्रतिभटवपुषा ह्यत्र ते व्याप्तिसिद्धिः ।  
+> इत्यज्ञातान्वयेऽस्मिन् कथमिव सुशकः स्यादभावो नियन्तुं  
+> हेतौ सारोऽन्वयोऽतः क्वचिदनुपधिकः केवलान्वय्यपीष्टः ॥ ५३ ॥
+
+**Translation of the verse**
+How could the absence of the probandum be known in the negative instance when the probandum itself has never been established? Even when the supposed negative instance is described as something positive, the establishment of pervasion still requires apprehending it as opposed to the probandum. Thus a negative relation cannot be determined without a known positive relation. Positive concomitance is the substantial element in inference; we therefore also admit a purely positive reason when it has been shown to lack a limiting condition.
+
+**Translation of Vedānta Deśika's commentary**
+To make the preceding argument clearer, the author repeats a point already made: in an allegedly purely negative inference, the absence of the reason from negative instances cannot be comprehended through an ascertained negative pervasion. The opening words are “How could absence of the probandum be known?” Since the probandum has not been established, its exclusion from a negative instance cannot be known.
+
+Some propose a distinction. If the probandum is a positive entity, grasping its absence requires previous apprehension of the counterpositive, and that counterpositive has not been established in the subject or elsewhere. In such a case negative pervasion cannot be known. But where the probandum is itself an absence, its negation is positive; being positive, that negation supposedly needs no prior cognition of a counterpositive. Thus purely negative inference can be established in the latter case. Their example is: “A cow differs from things other than itself because it possesses a dewlap and the like.” Here the difference from non-cows is a mutual absence having those other things as its counterpositives. Since the intended probandum is an absence, its own negation is positive; they claim that this can be known independently and so can yield an apprehension of concomitance with the absence of the reason.
+
+The author dismisses this as a trick upon simple villagers, answering with “Even when positive.” For even if the negation is positive in nature, to state the negative pervasion it must be described precisely as the **absence of the probandum**: “Whatever does not differ from other things does not possess a dewlap and the like.” Without grasping its opposition to the proposed conclusion, it cannot function in a negative concomitance. Thus whether the entity offered as the negative counterpart is positive or negative in its own character, one must know it as opposed to the probandum. If the probandum has not been established, that opposition cannot have been grasped; and, as already stated, the probandum has not been established in the subject or in any positive instance.
+
+Accordingly negative concomitance can never be known when positive concomitance is unknown. “In this” means in the allegedly purely negative inference. Having rejected it, the author affirms the genuinely probative form involving positive and negative concomitance: “In the reason, the essence is positive concomitance.” This means that positive concomitance supported by negative concomitance is the stable and substantial component of a reason. Hence the positive-and-negative kind is primary; by its two forms of concomitance the character of reality is decided.
+
+The purely positive kind is also accepted in certain cases—where, through supporting hypothetical reasoning, it is determined to be without a limiting condition, as in inferring expressibility from knowability. It is not rejected merely because no separate negative instance can be presented. Conversely the allegedly purely negative reason does not establish its conclusion, whether the probandum is an absence or a positive property. “This is a cow” expresses a positive property; “It differs from other things” expresses absence. Such is the intended distinction. Thus ends the refutation of purely negative inference (53).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 53 — Negative pervasion presupposes an intelligible affirmative relation**
+
+The author returns to the general defect of a purely negative proof. To know that the absence of a proposed predicate entails the absence of the reason, one must know what the proposed predicate is and understand its relation to the reason. If the predicate is entirely unestablished, its absence cannot be a meaningful member of a recognized relation. Hence, where affirmative concomitance is not even intelligible, the opponent cannot securely establish negative concomitance alone.
+
+There can certainly be negative formulations of valid generalizations. The absence of fire, for example, is accompanied by the absence of smoke under the appropriate relation. But this negative determination depends on the already meaningful relation between smoke and fire; it is not a free-standing method for generating an entity of which one has no positive grasp. The author therefore treats affirmative pervasion as primary and negative pervasion as capable of assisting and confirming it.
+
+One may consequently classify valid inferential reasons as those with both affirmative and negative concomitance and those with exclusively affirmative concomitance where no independent negative instance exists. The exclusively negative class is not upheld as a third autonomous instrument. The preceding objections to an inference introducing an unknown substance show why simply making negative assertions cannot replace positive establishment of the inferred property.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.53 — Negative pervasion presupposes prior knowledge of the probandum**
+
+**Sanskrit mūla**
+
+> साध्याभावो विपक्षे कथमिव विदितः तस्य साध्याप्रसिद्धेः  
+> भावात्मन्याप्यमुष्मिन् प्रतिभतवपुषाह्यत्र ते व्याप्तिसिद्धिः ।  
+> इत्यज्ञातान्वयेऽस्मिन् कथमिव सुशकः स्यादभावो नियन्तुम्  
+> हेतौ सारोऽन्वयोऽतः क्वचिदनुपधिकः केवलान्वय्यपीष्टः ॥ ५३ ॥
+
+**English translation of the verse**
+
+If the probandum itself is unestablished, how could its absence be known in a negative instance? Even when that “absence of the probandum” happens to have a positive ontological form, your pervasion is established only insofar as it is apprehended precisely as the absence of that probandum. Thus, when affirmative concomitance has never been known, how can one securely establish the required relation between absences? Hence affirmative pervasion is the essential element in a reason; negative pervasion is auxiliary. Therefore, where no restricting condition intervenes, a purely affirmative reason too is admissible.
+
+**English translation of the commentary**
+
+The previous verse rejected *pariśeṣa* as a purely negative inference. Here Svāmi states the more general defect in *kevala-vyatirekin*: the negative pervasion claimed by the opponent cannot be learned in the proposed way unless the probandum has already been positively known.
+
+In a *kevala-vyatirekin* inference, no positive case is available in which reason and probandum are jointly apprehended. The opponent therefore relies on the negative rule: where the probandum is absent, the reason is absent. But if the probandum itself has never been established outside the very subject under dispute, how is its absence in a counter-instance to be cognized? Knowledge of an absence normally requires some cognition of what is absent.
+
+The opponent gives an example in which the probandum is itself negative:
+
+> गौः इतरभेदवती सास्नावत्त्वात्
+
+“A cow is different from things other than cows because it possesses a dewlap.”
+
+Here the probandum, “difference from others,” has the form of an absence. Its absence—absence of difference—may be a positive identity. The opponent therefore says that perhaps knowledge of the probandum itself is not required for knowing its absence.
+
+Svāmi replies that even if **इतरभेदाभावः**, absence of difference from others, is ontologically positive in some analysis, it must still be cognized *as the absence of the stated probandum* in order to function as the negative correlate in a *vyatireka-vyāpti*. It must be apprehended as opposed to “difference from others.” Without cognition of the probandum there is no cognition of its absence *as its absence*. Thus prior acquaintance with the probandum remains necessary.
+
+But if the probandum is already known somewhere, one can establish an affirmative relation between it and the reason. This shows that affirmative pervasion is primary and negative pervasion only assists it.
+
+In the *kevalānvayin* inference **इदं वाच्यं प्रमेयत्वात्**, “this is denotable because it is knowable,” no negative pervasion is available because absence of denotability is itself unestablished. Yet no *upādhi* defect arises: the reason is not shown to occur without the probandum. Hence an inference relying on affirmative pervasion alone can be valid. This confirms that *anvaya* is the principal element of inferential cognition.
+</details>

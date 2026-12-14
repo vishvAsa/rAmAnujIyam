@@ -303,3 +303,94 @@ title = "036 सत्त्वाद्यैरक्षगम्यं वि
 अन्यथा धर्मादयः [[कस्यचिचाक्षुः,|कस्यचिच् चाक्षुषाः,]] स्पार्शनाः  
 इत्य् आदिकम् अपि वक्तुं शक्येत ॥ ३६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.261. Buddhi-sara, verse 36**
+
+**Mūla — Devanāgarī**
+
+> सत्त्वाद्यैरक्षगम्यं विमतमिति वदन् वक्तु बाधं विपक्षे  
+> श्रुत्यालम्बे तु सैव प्रसजति शरणं तादृशादृष्टसिद्धौ ।  
+> अध्यक्षं लौकिकं चेदधिगतिविहतं भावनोत्थं न युक्तं  
+> नित्यं त्वक्षानपेक्षं निरुपधिरिह ते दुर्वचोऽक्षप्रकर्षः ॥ ३६ ॥
+
+**Translation of the verse**
+
+One who argues from existence and other reasons that disputed things must be perceived by some sense should identify what disproves the opposite possibility. If he relies upon scripture for that, scripture itself must be his authority for establishing such otherwise unseen powers. If the perception asserted is ordinary, experience refutes it; if it arises from meditation, the claim is not established. An eternal apprehension needs no senses, while an unrestricted perfection of the senses is difficult for you to establish.
+
+**Translation of Vedānta Deśika's commentary**
+
+Having rejected the theory that every cognition is pervaded by words, the author now refutes the claim that every object whatsoever can be perceived. Its defender argues that a series of inferences such as “Dharma and the like are perceptible to someone because they exist” establishes that dharma and other imperceptible things are objects of perception. Hence perception by yogins is established. The author reports and rejects the claim with “From existence and the like.”
+
+Is the inference intended to establish mere perceptibility, or specifically perceptibility through sense organs? If merely perceptibility, the conclusion does not establish yogic perception, because the direct cognition of the Lord already accounts for it. If specifically sensory perception, the opponent has not shown an absurd consequence should the conclusion be denied; therefore the inference does not establish what it seeks. If the opponent says that denying this possibility conflicts with scripture and smṛti, he must rely on scripture and the other received authorities themselves. Why bring in the inference? This is what is indicated by “If grounded in scripture.”
+
+The author also subjects the intended perceptual cognition to alternatives in “Perception.” Is it ordinary perception, perception born of intense contemplation, or an eternal perception? If ordinary, the assertion conflicts with experienced facts: nobody encounters ordinary perception of dharma and the like. It would also conflict with the sūtra defining perception as the production of cognition through contact of a person’s senses with what exists, cognition which does not depend on an inferential sign because it apprehends something present. The second alternative, perception born of contemplation, is likewise unestablished. Nothing has been seen to arise from meditative clarity over and above the resulting distinctness or vividness of a mental presentation. Mārīca's apparent vision of Rāma and others through absorbed attention was a mistaken cognition caused by the weight of fear, expressed in “I see him in every tree.” Apparent visions of a beloved face arising through passion and similar emotions must be interpreted similarly.
+
+An eternal perception, finally, cannot depend upon producing causes. Even proving such perception would not establish the special alleged perception of yogins. The opponent may try a different inference: whatever is capable of increasing must reach an unsurpassable culmination. Just as increasingly large sizes, from the size of a blue water lily through that of an āmalaka fruit and a bilva fruit, reach a condition of maximal magnitude, so increasingly powerful senses should culminate in omniscience. The mental perception of yogins would thereby come to embrace all objects. The answer “Without limiting conditions” rejects this. Increasing the excellence of sight and touch does not give them the capacity to apprehend absolutely every object; similarly an increase in the capacity of the mind cannot justify universality. Otherwise the same reasoning would allow one to say that dharma and the like are visible to somebody's eyes or tangible to somebody's skin. Thus ends the argument of verse 36.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 36 — Not everything is an object of perception**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> सत्त्वाद्यैरक्षगम्यं विमतमिति वदन् वक्तु बाधं विपक्षे श्रुत्यालम्बे तु सैव प्रसजति शरणं तादृशादृष्टसिद्धौ । अध्यक्षं लौकिकं चेदधिगतिविहतं भावनोत्थं न युक्तं नित्यं त्वक्षानपेक्षं निरुपधिरिह ते दुर्वचोऽक्षप्रकर्षः ॥ ३६ ॥
+
+**English translation of the root verse:** If one infers that a disputed thing is perceptible because it exists, counterexamples defeat the inference. If scripture is invoked to establish extraordinary perception, scripture rather than that inference becomes the authority for it. An ordinary perception extended without limits contradicts experience; a perception supposedly born of imagination does not solve the problem. If a perpetual, sense-independent cognition is intended, it cannot be explained as a mere improvement in ordinary sense power.
+
+
+
+An opponent attempts to establish that all existent things are perceptible: “Whatever exists is perceived by someone, at some time, or under some condition. Therefore even things beyond the ordinary senses are objects of perception.” The author challenges both the alleged reason and the type of perception being asserted. If the reason is merely existence, the necessary concomitance between existence and perceptibility has not been proved. Indeed, to infer that something must be perceived because it exists presupposes precisely the universal relation under dispute. One cannot support it with examples that do not exhibit it.
+
+The opponent may cite scripture indicating persons with extraordinary powers of perception. But then the asserted extraordinary facts would rest upon that scriptural testimony, not upon the inference intended to make testimony unnecessary. Moreover, what kind of perception is in view? If it is ordinary sense-perception, universal perceptibility is contradicted by experience. If it is an extraordinary vision arising through intense concentration or imagination, apparent visions can be mistaken and the class cannot simply be assumed invariably true. If it is the Lord's eternal cognition, that cognition is not produced through sense-contact, so it cannot establish that every thing becomes perceptible to a finite sensory organ.
+
+People do exhibit varying degrees of acuity: one sees at a distance what another fails to see. But diversity in the strength of sight does not imply that a sufficiently acute eye can taste flavors. The differences in range operate within limits associated with each organ's proper field. A totally unlimited sensory power has not been established merely by extrapolating from known variations. Consequently the suggested universal perceptibility is not proved.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.36 — Inference cannot establish a universal yogic perception of all entities**
+
+**Sanskrit mūla**
+
+> सत्त्वाद्यैरक्षगम्यं विमतमिति वदन् वक्तु बाधं विपक्षे  
+> श्रुत्यालम्बे तु सैव प्रसजति शरणं तादृशादृष्टसिद्धौ ।  
+> अध्यक्षं लौकिकं चेत्, अधिगति विहतम्, भावनोत्थं न युक्तम्  
+> नित्यं त्वक्षानपेक्षम्, निरुपधिरिह ते दुर्वचोऽक्ष प्रकर्षः ॥ ३६ ॥
+
+**English translation of the verse**
+
+He who argues that the disputed entities are perceptible through senses because they exist and so forth must state what contradiction follows in the counter-instance. If he depends upon scripture, then scripture itself, rather than that inference, becomes the refuge for establishing such unseen perception. If the alleged perception is ordinary sensory perception, experience refutes it; if produced by repeated contemplation, it is not reliable merely for that reason. If it is eternal, it does not depend upon sense-organs. Thus an unlimited enhancement of sensory power, free of restricting conditions, is difficult for you to establish here.
+
+**English translation of the commentary**
+
+This verse rejects the theory that ultimately every cognition is a kind of perception and, more specifically, the Naiyāyika attempt to infer a yogic perception embracing entities beyond ordinary sense-experience.
+
+The logician argues: everything that exists is perceptible to someone. Merit (*dharma/puṇya*) and other supersensible entities, though not perceptible to us, must be directly perceptible to a yogin because they are entities just as pots and other familiar things are. Thus one may establish a special yogic perception, and no real entity need be wholly beyond perception.
+
+Svāmi replies that if one merely wishes to say that what is imperceptible to us is directly known to someone, one could just as well say that it is directly known to Īśvara. How does the inference specifically establish a yogin's sensory perception?
+
+The opponent says that all things are objects of perception produced by some sense faculty; therefore things not accessible to our senses are grasped by the heightened senses of yogins.
+
+But the premise that every entity must be an object of a sense-organ is itself unproved. The inference lacks the reasoning needed to exclude counterexamples.
+
+The opponent invokes śruti and smṛti in support of the inference **धर्मादयः प्रत्यक्षाः सत्त्वात्**, “merit and the like are perceptible because they exist.”
+
+Svāmi answers that if scripture is required to establish that merit is perceptible to a yogin, then scripture itself is the real authority for that fact. The inference becomes unnecessary. What is established only by scripture should not be presented as independently proved by inference.
+
+If one says that merit is perceptible in the ordinary sensory sense, this contradicts experience. Jaimini too excludes ordinary perception as the means of knowing dharma, stating in substance that ordinary sense-born cognition reveals presently existing objects and cannot serve as the source for supersensible dharma. To make dharma an ordinary perceptual object would therefore conflict with Mīmāṃsā itself.
+
+The opponent next appeals to cognition produced by intense contemplation (*bhāvanā*). Mārīca, for example, continually thought of Rāma and is described as seeing him everywhere—**वृक्षे वृक्षे च पश्यामि**, “I see him in every tree.” Perhaps merit and other supersensible things likewise become directly perceived through prolonged contemplation.
+
+The answer is that Mārīca's seeing Rāma everywhere is an erroneous or distorted cognition, not a new veridical perception generated by meditation. Repeated contemplation can make a cognition vivid or clear; by itself it does not transform what is not an object of perception into a veridically perceived object. The details are discussed in the Nyāyapariśuddhi, Śrībhāṣya, Śeśvara-Mīmāṃsā, and related works.
+
+The opponent may say that perception of merit is eternal. But a yogin's cognition is not eternal in this sense. If one admits an eternal perception, one has moved away from yogic sensory perception and toward the omniscient cognition of the Lord, which does not depend on organs.
+
+Finally the opponent argues by gradation. An āmalaka fruit has a small magnitude; other objects have greater magnitudes, and the series can culminate in maximal magnitude. Likewise, our senses have limited powers while some beings have stronger senses; perhaps this gradation culminates in an unlimited sensory power amounting to omniscience. On that basis a yogin's mind might directly apprehend everything.
+
+Svāmi replies that enhancement of a sense does not erase the natural restriction of its field. However acute the eye becomes, it does not taste flavor; however powerful speech becomes, it does not see color. In the same way, however refined a yogin's mind becomes, mere increase of power does not enable it to apprehend what is not naturally its object. Otherwise the same form of reasoning might “prove” that merit becomes visible to someone's eye. Thus supersensible merit is not established as an object of yogic mental perception by this inference.
+</details>

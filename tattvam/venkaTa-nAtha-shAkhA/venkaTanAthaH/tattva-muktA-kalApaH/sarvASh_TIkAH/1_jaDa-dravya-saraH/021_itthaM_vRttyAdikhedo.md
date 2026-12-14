@@ -2876,3 +2876,241 @@ title = "021 इत्थं वृत्त्यादिखेदो"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.21. The aggregate account and the alleged need for a distinct whole**
+
+**Mūla — Devanāgarī**
+
+> इत्थं वृत्त्यादिखेदो न भवति न च नः कल्पनागौरवं स्याद्
+> वस्त्रे दीर्घैकतन्तुभ्रमणविरचिते वस्त्रधीर्नापि बाध्या ।
+> देशाधिक्यं समेतेष्वणुषु न हि ततः स्थूलधीबाधशङ्का
+> संसर्गादेर्विशेषादवयविपरिषद्राशिवन्यादिवादः ॥ २१ ॥
+
+**Translation of the mūla**
+
+On this explanation we encounter no difficulty concerning the occurrence [of a whole in its parts] and the like, nor are we burdened by excessive assumptions. Nor is the cognition of cloth defeated when a cloth is fashioned by repeatedly turning a single long thread. Atoms joined together occupy a larger region of space; therefore there is no fear that cognition of something gross will be invalid. Talk of wholes, assemblies, heaps, forests and the like is justified by particular forms of conjunction and other conditions.
+
+**Translation of the author's commentary**
+
+Having shown that the objections urged against the opposing account do not apply to his own, the author affirms its soundness, beginning with “thus.” On the explanation that no more than a change of state is involved, there is no difficulty about the manner in which a whole occurs in its parts. If, according to the opponent, the whole inheres indivisibly in the parts, it should be perceived whenever even one part is perceived, like a universal in each of its substrates. But if it occurs divisibly, through parts distinct from its constituent parts, an infinite regress follows. It will not do to say that, where powerful evidence establishes a thing, the difficulty of its manner of occurrence simply disappears as in accepted cases: the supposed strength of that evidence has already been refuted here. The words “and so forth” include difficulties about production and destruction.
+
+For example, as a very broad cloth is being made, does a succession of two-threaded and other progressively constituted cloths come into existence, or not? If not, it is established that differences of cognition, designation and the like arise merely through changed states. If such successive cloths do arise, do the earlier ones remain when the three-threaded and subsequent cloths begin to be produced? If they remain, the later wholes cannot be produced, since parts that have already produced their effects do not at that moment originate yet another composite whole. Nor can it reasonably be maintained that a two-threaded cloth, combined with an additional thread, produces a three-threaded cloth: that conflicts with the opponent's own accepted usage that a cloth resides “in the threads.”
+
+> पूर्वसिद्धपटैस्सार्धं तन्तुभिः पटसंभवे । पटपङ्क्तिस्समीक्ष्येत क्रमादाधिक्यशालिनी ॥
+>
+> प्राक्सिद्धानां पटादीनामुत्तरोत्तरजन्मनि । अहेतुको विनाशश्च स्थिरपक्षे न युज्यते ॥
+
+“If a cloth could arise from threads together with already established cloths, one would observe a series of cloths increasing step by step in number. And the destruction, without any cause, of earlier established cloths whenever later ones are born is inadmissible in a system that holds things to be stable.”
+
+If the preceding wholes do not remain, the opponent must postulate a series of destructions contrary to what is perceived. Correspondingly, if one, two, three or more threads are withdrawn, he must invent a laborious succession of the births and destructions of fragments. The simpler thesis that the thing is an aggregate, in the manner of a heap, entails no such difficulty.
+
+It might be objected: if the fear of multiplying entities justifies rejecting the composite whole, why not follow the Buddhists, invoke the particular natures of the threads, and dispense even with their conjunction? To this he replies by “nor.” We accept an observed state of conjunction which the opponents themselves regard as a non-inherent cause; no new conjectured entity is introduced by us. How, then, could there be an objection on the ground of excessive assumptions? Even the proponent of an aggregate of independent particulars has to admit some special feature, such as uninterrupted proximity; otherwise there would be no erroneous cognition of unity or cognition of a heap different from the mere sight of things far apart.
+
+The opponent himself admits that both ubiquitous substances and eternal atoms can, under different causes, enter different states. Why may those who teach the permanence of the underlying substances with changing states not say the same? A state of conjunction is itself a transformation. How, then, do we distinguish eternal from noneternal? We distinguish the permanence of the substance from the changing character of its states. And, when the intention is to speak of the substance under the specification of a particular condition, ordinary speech calls that qualified manifestation noneternal.
+
+One may say: your settled view, expressed in the sūtra beginning “and like cloth,” is that threads under a special arrangement are precisely the cloth. But how, then, can the cognition of cloth arise in an object made by repeatedly folding or winding one long thread, where there is no aggregate of many threads? In response the author says “in a cloth.” We do not decree that unity, duality or plurality belonging to threads is the necessary basis of the cognition of a cloth. All these arrangements are possible as observation warrants. The opponent has wrongly transferred the defects of his theory to ours. It has already been pointed out, in the case of making an ornament from one metal sheet, that a single part cannot, on his account, originate a whole. Consequently it is his theory, rather than ours, on which the recognition of cloth in this instance is invalidated. If he allows one part to produce a composite whole, the resulting overextension of his principle is his own difficulty.
+
+It might further be said: if a distinct composite whole is denied, even mountains and similar things must ultimately be nothing but assembled atoms. But atoms are imperceptible. Accordingly one cannot avoid the statement attributed to Akṣapāda that “nothing would be perceived, since the whole is not established.” Without a gross substance, there could not even be an illusory ascription of grossness to an aggregate of atoms. This is answered with “greater extent of place.”
+
+The intention is as follows. Does “cognition of grossness” mean cognition of an independent composite whole, or cognition of a particular magnitude, or cognition of perceptibility, or cognition of occupying a greater spatial extent than each component? It cannot mean the first: we accept the consequence that there is no perception of a separate whole. It cannot mean the second, because a different magnitude can be generated simply through the new configuration of aggregated components, just as the opponent thinks it is produced in a whole. If he asks how gross magnitude can belong to atoms which are minute, we ask how duality and other numbers can belong to the very things that are loci of unity. If he says that expectations or comparative cognitions, acting upon the things combined, account for number, he should also recognize that actual configurations, independent of such cognitions, account for additional magnitude.
+
+Nor can he mean the third. Even if each component is individually imperceptible, an aggregate can become visible: individual hairs or flakes of snow at a great distance may not be seen, while a group of them is visible. If it is said that each hair is perceptible when sufficiently close and is therefore inherently capable of perception, the same may be said of atoms understood as minute particles of the size of a visible dust mote, when appropriate conditions are present.
+
+Nor can he mean the fourth, because heaps of beans and similar collections are plainly found to occupy different spatial extents according to how many constituents are assembled. But, it may be urged, unless one admits a composite substance possessing the appropriate dimensions, there is no adequate explanation of a greater or smaller occupied region arising from dimensions. Not so. Relative increase of spatial extent is not established only through establishing an additional whole: it can also be accounted for by increases and decreases among related constituents, just as scent and the quality of being fragrant are spoken of in relation to things. If one says that material things cannot be treated this way, consider the two conjoined atoms in the moment before a dyad is produced. Their combined spatial extent must already exceed that of either atom separately. Otherwise all atoms would occupy an identical place, resulting in difficulties already stated.
+
+If the opponent proposes that this is a region delimited by a different dyad, that cannot be right: the dyad would not be able to occupy it simultaneously; otherwise it would not supply the intended delimitation. If he asks how there is additional occupied space without an inhering or conjoined spatial bearer, we reply that it is accounted for by differentiation of regions of space, ether and the like. If he asks how partless space can have regions, he should ask himself: he posits different auditory organs as delimited portions of ether conditioned by ear cavities; he explains sounds of drums and similar things by the successive origination of sound in contiguous spatial locations, in the manner of waves; and there are commonly recognized specific portions associated with flute holes and the like.
+
+If it is claimed that ether is imperceptible and hence a comparative extent of its regions cannot be perceived, the reason fails against one who accepts direct perception of space. The opponent, moreover, admits that a mountain, which in his view is a composite, occupies more space than a bean. If he says that the greater spatial extent consists in different regions of a mass of light, light itself is observed to extend over lesser and greater portions of ether. If he says that only greater size, not greater space, is perceived in mountains, we ask whether the greater occupation of space, even if not perceived, exists or does not exist. If it exists, why cannot the same be conceded to an aggregate? If it does not, a mountain could not obstruct the passage of sight and other things through the different places it occupies. Otherwise something occupying a small space would obstruct everything everywhere. Consequently, when minute particles come together and maintain mutually non-overlapping spatial regions, their greater spatial extent is entirely intelligible. The applicable notion of place may be light, ether or something else according to the case. Thus the objection that grossness cannot be superimposed upon atoms without an independent fundamental whole has been disposed of.
+
+Someone might nevertheless object: if threads in conjunction themselves constitute cloth, every mere pile of threads would be cognized as cloth. The author replies with “through particular conjunction and so forth.” The opponent himself does not accept just any conjunction of threads as the non-inherent cause of cloth. Otherwise the work of a weaver and others would be unnecessary. Therefore, if the opponent says that a whole arises from one determinate kind of conjunction, why should we not say that threads qualified by that same distinctive conjunction *are* the cloth? The first “and so forth” covers the constituent substances, their place and their time; the second includes groups, rows, circles, armies, battle formations, full and square arrangements and similar instances. Assemblies and the like are introduced as illustrations. Even possessive constructions can differ according to whether one intends a unit or its constituent collection, as in “an army possessing brave men.”
+
+> भिन्नानामेव संश्लेषे संघातैक्यानुसारतः । संयुक्तौ द्वाविति प्रख्या राशिद्वित्वनयाद्भवेत् ॥
+
+“When distinct things come together, the cognition 'these two are joined' arises by considering the unity of the aggregate, just as one speaks of two heaps.”
+
+> महत्त्वैकत्वयुक्तत्वप्रभृतेरपि राशिवत् । संयुक्तद्रव्यनिष्ठत्वान्न संयोगं प्रसञ्जनम् ॥
+
+“Magnitude, unity, the state of being joined and the like reside in the conjoined substances, as with a heap; no additional conjunction need be postulated on that account.”
+
+> घनत्वश्यामतादीनां वनैकाधिकरण्यतः । न स्याद्वृक्षबहुत्वादेर्घनत्वाद्यैर्विशेषणम् ॥
+
+“If the single forest is the locus of density, darkness of colour and other properties, that does not prevent the many trees from being qualified by density and the other properties.”
+
+> तन्तवः सितरक्ताद्याः पटचित्रानुयायिनः । अवयव्यनपेक्षत्वं चूर्णसंहतिचित्रवत् ॥
+
+“Threads which are white, red and so forth account for the variegated appearance of the cloth; an additional whole is unnecessary, as with a coloured arrangement of powders.”
+
+> रूपादीनामचित्रेऽपि वदन् वैषम्यदर्शनम् । अपह्नुवीत वैयात्यात्खपुष्पादेरदर्शनम् ॥
+
+“A person who obstinately claims that no colour differences are observed even in a non-variegated object could with equal audacity deny the non-perception of sky-flowers and the like.”
+
+> या चासौ धारणाकृष्ट्योरुपपत्तिरसूत्र्यत । तादृग्भूतावयव्यर्थे संघाते सा भविष्यति ॥
+
+“The explanation advanced for holding and pulling will apply to an aggregate constituted in the manner of what the opponent calls a whole.”
+
+> गाढावयवसंश्लेषरहितेऽवयविन्यपि । धारणाकर्षणे न स्तस्तथा चाभ्युपगच्छसि ॥
+
+“Even in a supposed whole whose constituent parts are not firmly joined, holding and pulling do not occur in the requisite way; and you admit this.”
+
+> धारणाकर्षणे चात्र धृताकृष्टानुबन्धतः । दृढावयवसंश्लेषसहितेऽवयविन्यपि ॥
+
+“In the present case, holding and pulling occur through the connection of what is held and drawn, even in a supposed whole possessing closely joined parts.”
+
+> अंशान्तरेषु तेऽस्माकं सिद्धे जतुगृहीतवत् । तृणोपलादिजतुसंगृहीतं यदुदाहृतम् ॥
+
+“What you seek to establish with respect to the remaining parts is already intelligible on our view, as with objects held together by lac; consider the example of grass and stones bonded with lac.”
+
+> तत्राप्यवयवी नेष्टः कश्चिज्जतुतृणादिषु । पाशाद्यैरपि पश्वादेर्धारणाकर्षणे क्षमे ॥
+
+“No new composite whole is admitted in the lac, grass and the like. Yet, when a noose and similar things can hold or drag an animal, [their joint action is possible].”
+
+> किं तत्र पशुपाशादिष्ववयव्यभ्युपेयते । संग्रहप्रभवं चात्र धारणाद्यनुभाष्य तु ॥
+
+“Must one then assume a new composite whole comprising the animal, the noose and the other things? Here one need only describe holding and so forth as arising from their being bound together.”
+
+> पक्षिलस्तन्मतस्थो वा नोत्तरं सम्यगब्रवीत् । आरब्धकार्यैरारम्भो मिथस्सप्रतिघत्वतः ॥
+
+“Neither Pakṣila [Vātsyāyana] nor an adherent of his position has supplied an adequate reply. The production [of a further whole] by parts that have already produced their effects is blocked by their mutual corporeal obstruction.”
+
+> न्यायवार्तिकटीकादौ क्षिप्तस्संमतिरत्र नः । प्रत्यक्षातीन्द्रियोपात्ते प्रत्यक्षत्वं च दुर्भणम् ॥
+
+“This is also rejected in works such as the *Nyāyavārttikatātparyaṭīkā*; to that extent there is agreement with us. And it is difficult to explain the perceptibility of something allegedly made from imperceptible parts.”
+
+> चाक्षुषाचाक्षुषद्रव्यसंयोगे चाक्षुषत्ववत् । मुधा चोदाहृतं कैश्चिद्धिमवत्परमाणुकम् ॥
+
+“Some have uselessly cited a Himalaya-sized aggregation of atoms, comparing it with the visibility of a conjunction involving a visible and an invisible substance.”
+
+> टीकाकारस्तु तत्राह सूक्ष्मद्रव्योपलक्षणम् । विशेषानुपलम्भेऽपि राश्येकत्वमतिर्यथा ॥
+
+“The author of the *Ṭīkā*, however, there speaks of an indication of minute substances; though their distinctions are not perceived, a cognition of unity can arise with respect to a heap.”
+
+> वृक्षादिष्वपि तद्वत्साद्यथादृष्टि व्यवस्थितेः । एकदेशे समस्ते च वृक्षलक्षणसंभवे ॥
+
+“So too with trees and the like, according to the facts observed. Since the definition of a tree can apply both to a single portion and to the tree as a whole,”
+
+> वृक्षधीरुपपद्येत संग्रहाच्चापृथङ्मतिः । "सर्वाग्रहणमवयव्यसिद्धेरिति सूत्रयन्" ॥
+
+“the cognition 'tree' is explicable, as is a non-differentiating cognition due to the aggregation. One who formulates the claim 'nothing would be perceived if the composite whole were not established'”
+
+> प्रत्यक्षव्यतिरिक्तान्तकॢप्तिदौस्थ्यपराहतः । "सेनावनवदित्यादावप्रत्यक्षाणुसूत्रणम्" ॥
+>
+> त्रसरेण्ववधिस्थाणुस्थापकेषु न शोभते ॥
+
+“is overwhelmed by the difficulty of postulating an imperceptible terminus beyond perception. The proposition about imperceptible atoms in expressions such as 'army' and 'forest' is particularly unconvincing when directed against those who take the visible dust mote as the lower limit.” Thus ends section 21.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 21 — Advantages of understanding a whole as a condition of its constituents (scans 36–38)**
+
+The author proceeds to show the coherence of the view that whole and parts are one underlying substance subject to a change of condition.
+
+**Selected Sanskrit phrases clearly expressed by the commentary:**
+
+> इत्थं वृत्तावभेदो न भवति न च नः कल्पनागौरवं स्यात् ।
+
+**Translation:** On this account, no unwanted difference of the whole from its parts has to be postulated, nor are we burdened by excessive hypotheses.
+
+**Translation of the Subodhinī.** By rejecting a separate whole, we avoid the defects that arise for the contrary position and do not incur the burden of additional assumptions (*kalpanā-gaurava*). Those who suppose an additional whole must answer a question: is the whole present in each part individually, or only in all the parts collectively? On the first alternative the entire cloth ought to be found in each thread. If it is said that each thread contains only a portion of the cloth, the supposedly unitary and indivisible whole is no longer such a whole. On the second alternative one has to explain how something absent from every constituent taken individually suddenly becomes present in their aggregate; the opponent must introduce further explanatory assumptions.
+
+None of these complications afflicts the established position. Moreover, one can have a correct cognition of “cloth” even where an unusual fabric is produced from one single long thread. Such a fabric does not require the sorts of conjunction between several distinct threads which the Vaiśeṣika account would demand for the coming into existence of a separate whole. The common cognition of cloth is nevertheless unimpeded.
+
+A new question arises. If cloth is not substantially distinct from thread, thread is not substantially distinct from cotton, and so on, it seems that no large thing could ever be different from the finest constituent. How could coarse visible cloth arise from constituents that are extremely fine? **The answer is a difference of occupied extent brought about by aggregation.** Elements that are individually minute take up a larger aggregate extent when collected and arranged together. Hence it is entirely possible to cognize the resulting thing as large; this does not establish an additional whole as a separate substance.
+
+The analogies of an assembly, a heap, and a forest make the point clear. A gathering of people may be called an assembly, a collection of grains a heap, and an aggregation of trees a forest. The assembly is not another person over and above the people; the heap is not an additional grain; and the forest is not a separate tree or substance added to its constituent trees. Even the Vaiśeṣikas do not normally admit an additional entity for these cases. Still, everyone acknowledges their distinctive names, uses, and the manner in which they are perceived. The same principle should be applied consistently to threads and cloth. This concludes verse 21.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.21 — No difficulty in the doctrine of a cause undergoing a new state**
+
+**Mūla**
+
+> इत्थं वृत्त्यादिखेदो न भवति न च नः कल्पनागौरवं स्यात् वस्त्रे दीर्घैकतन्तुभ्रमणविरचिते वस्त्रधीर्नापि बाध्या।  
+> देशाधिक्यं समेतेष्वणुषु न हि ततः स्थूलधीबाधशङ्का संसर्गादेर्विशेषादवयविपरिषद्राशिवन्यादिवादः ॥ २१ ॥
+
+**Translation of the verse**
+
+In our account no such difficulties concerning the inherence of a whole and the like arise, nor do we incur a burden of additional suppositions. Nor is the judgment “cloth” invalidated in the case of a cloth fashioned by winding a single long thread. When atoms come together they occupy a greater extent of space; hence there is no reason to suspect that cognition of their aggregate as gross or extended is contradicted. Expressions such as “whole,” “assembly,” “heap,” and “grove” arise from differences in conjunction and other circumstances.
+
+**Translation of the commentary**
+
+The Vaiśeṣikas, here called logicians, argue that a whole (*avayavin*) exists as something different from its parts (*avayavas*). Our established position is that parts brought together themselves account for ordinary expressions such as “pot” and “cloth”; an additional entity called a whole is unnecessary. Having pointed out defects in the logicians' doctrine, Svāmi explains through this verse that our doctrine is free from them. **इत्त्थं वृत्त्यादिखेदो न भवति**—the inconsistencies alleged in your position do not arise in ours [the quoted word is **इत्थं**]. The aggregate of causes characterized by a particular state (*avasthā-viśeṣa*) is itself the effect. Therefore arguments advanced by the logicians to establish a difference between cause and effect could establish, at most, a difference between a material cause under one state and the same material under another state. That distinction we willingly accept. (Here “logicians” conventionally refers to the Vaiśeṣikas; I have adopted that usage, although advocates of our established position also reason logically. Likewise the word “parts” has one significance in our doctrine and another in theirs.)
+
+What are the contradictions denoted by **वृत्त्यादिखेदः**? *Vṛtti* means residing or being present. According to their theory, the whole resides in its parts, and this cannot be coherently explained. If the entire whole is present in each part, then on perceiving just one part one ought to perceive the entire whole. Just as a universal (*jāti*, a generic attribute) is perceived in its substratum in its entirety, so the whole ought to be apprehended completely in any part that supports it. Alternatively, if only a portion of the whole resides in each part, that account also fails: it would require postulating still other parts of the purported whole, different from the parts originally under discussion. We could then ask whether the whole resides wholly or partly in each of these newly imagined parts, and continuing to invent further parts would lead to *anavasthā*, infinite regress.
+
+**Question.** Regarding conjunction (*saṃyoga*), too, one might ask whether the relation is wholly or partly present in each of two related objects. Nevertheless we accept the relation between both objects in accordance with the testimony of perception. Why not do likewise with the relation of a whole to its parts?
+
+**Answer.** No comparably strong means of knowledge establishes a whole as a further substance different from its parts.
+
+The contradiction mentioned in the preceding verse—**सप्रतिघत्वविरोध**, the impossibility of parts and a separate whole occupying the same place—also falls under **वृत्तिखेद**. Our position avoids it.
+
+The word **आदि** in **वृत्त्यादिखेदः** indicates, in addition, that on the logicians' account the production and destruction of wholes cannot be satisfactorily explained.
+
+When a large cloth is woven, are successive small cloths produced along the way? That is, does one cloth arise when two threads meet, a larger cloth on the addition of a third thread, and so on until the large cloth is produced? Do the logicians admit such a succession or not?
+
+If they do not, they themselves have abandoned the production of an effect different from its material cause. If they do admit successive cloths, one asks whether the two-thread cloth still exists when a three-thread cloth comes into being. If it does, how can more than one whole reside in the same part? How can the same parts, after producing one whole, produce another? The logician cannot escape by saying that the two-thread cloth joins another thread and produces the three-thread cloth, so that two wholes are not resident in a single part. It is precisely the ordinary assertion **इह तन्तुषु पटः**, “The cloth is in these threads,” that motivates their view that the whole is in its parts; they do not say that one cloth resides in another cloth. Thus their proposal that the earlier cloth, by joining another thread, becomes the substratum for a further whole is untenable. Concerning the origin and destruction of a whole, Svāmi offers two verses:
+
+> पूर्वासिद्धपटैः सार्धं तन्तुभिः पटसंभवे ।  
+> पटपतिः समीक्ष्येत क्रमादाधिक्यशालिनी ॥  
+> प्राक्सिद्धानां पटादीनां उत्तरोत्तरजन्मनि ।  
+> अहेतुको विनाशश्च स्थिरपक्षे न युज्यते ॥
+
+“If cloths arise from threads together with cloths not previously produced, a sequence of cloths successively increasing in extent ought to be observed. Moreover, when later cloths are successively produced, the causeless destruction of previously established cloths is inadmissible in a doctrine of enduring entities.” [**Editorial note:** The transmitted **पटपतिः** in the first quotation appears corrupt; the meaning given in the Tamil commentary requires a term for a succession or series of cloths. The original reading is retained rather than silently replaced.]
+
+That is, if a cloth initially arises from threads, and new cloths are then generated by adding further threads, we should see, during weaving, a succession of cloths gradually increasing in size. We have no such experience. One might argue instead that the first cloth, made from two threads, perishes when a second cloth appears on adding another thread. But then the earlier cloth would be destroyed without a cause. Causeless destruction is the position of Buddhists who regard all entities as momentary, not of these logicians. Hence the argument that only one cloth is ever visible because each earlier cloth perishes as the next arises is invalid.
+
+**Question.** If earlier cloths perish because later cloths appear, why would their destruction be without cause (*ahetuka-vināśa*)?
+
+**Answer.** The Buddhist says that an earlier moment vanishes when the next appears without requiring an additional cause of destruction. The suggested account of cloths effectively imports that theory: the arrival of each new cloth would be associated with the uncaused disappearance of the preceding cloth. But the logicians affirm the persistence of substances (*sthira-pakṣa*); such a supposition contradicts both their view and experience. It entails a series of imagined destructions. Nor can we readily explain how removing one thread at a time must result in the production of new cloth-substances and the destruction of their predecessors. Our position has none of these difficulties because the assemblage of threads itself is cloth.
+
+The defender of the established doctrine does not admit an effect substantially different from its cause. **Objection.** If this is so, why should you admit the relation of conjunction among threads as a separate factor? You call threads a cloth owing to a distinctive relation among them; why admit even that relation? **Reply: न च नः कल्पनागौरवं स्यात्**—we have not made a burdensome new supposition. We recognize the very conjunction which the logicians themselves admit as a *non-inherent cause* (*asamavāyi-kāraṇa*) as accounting for the new state of being an effect. The Buddhists, too, acknowledge uninterrupted adjacency (*nairantarya*) between their momentary entities. And the logicians acknowledge various states (*avasthās*) both of all-pervasive entities, such as ether, and of eternal atoms. In our doctrine all substances are enduring and undergo different states. An *avasthā* is a newly acquired attribute inseparable from its possessor:
+
+> आगन्तुकोऽपृथक्सिद्धधर्मोऽवस्थेति गीयते ।
+
+“A state is said to be a newly arisen property inseparably established in its substratum.”
+
+This is stated in the *Tattvaṭīkā*. Thus we are not multiplying hypotheses.
+
+If cloth consists of an assemblage of threads, **question:** how can a fabric formed by coiling or weaving one long thread alone be rightly known as cloth? Svāmi answers:
+
+> वस्त्रे दीर्घैकतन्तुभ्रमणविरचिते वस्त्रधीर्नापि बाध्या ।
+
+“Even for cloth made by the turning of a single long thread, the cognition ‘cloth’ is not invalid.”
+
+The distinctive condition of being cloth may arise whether there is one thread or a plurality. The number of material factors is not an indispensable condition of that state. It is your theory, not ours, which requires more than one material cause for a substantial effect. We have already illustrated the making of an earring from a single leaf. You are therefore wrongly attributing to our position the difficulty belonging to yours. The judgment “cloth” about a fabric of one long thread is perfectly valid.
+
+**Question.** If there is no separate whole, a pot and similar things must merely be aggregates of atoms. Individual atoms are supersensible (*atīndriya*), not perceptible. Would not their aggregates also be imperceptible? If your doctrine accepts nothing besides atomic components, there would be no genuinely gross thing; and to judge atoms collected together as gross, grossness should be established somewhere else as a familiar characteristic. But in your position there is no separate gross substance.
+
+Svāmi replies through:
+
+> देशाधिक्यं समेतेष्वणुषु न हि ततः स्थूलधीबाधशङ्का ।
+
+“When atoms have come together, there is greater spatial extent; hence there is no suspicion that cognition of grossness is contradicted.”
+
+Although each minute atom may escape perception, their multitude need not do so. Single tiny drops of dew may be invisible while a collection of them becomes visible. An atomic aggregate requires a greater spatial region (*deśa*) than any one atom. Consequently we can cognize that aggregate as extended or gross (*sthūla*), in the sense of occupying a larger place. **समेतेषु अणुषु** means “when the atoms are assembled”; **देशाधिक्यम्** is the possession of greater spatial extent; therefore there is **no doubt of the invalidity of the cognition of grossness** for a pot and the like. This is the purport of the quarter. The *Sarvārthasiddhi* develops the matter at greater length. The objection was that, since our theory has supposedly established grossness nowhere, we must be falsely superimposing it upon atomic aggregates. The answer is that what we call grossness is simply increased spatial extent. Such extent is recognized in experience; there is no imaginary superimposition. Nor is there inconsistency in calling individual atoms minute and an extensive collection of them gross in this sense.
+
+**Question.** If the assemblage of threads itself is a garment, why not call any heap of threads a garment? Ordinary usage does not do that.
+
+The reply is provided in:
+
+> संसर्गादेर्विशेषादवयविपरिषद्राशिवन्यादिवादः ।
+
+“Because conjunction and other conditions differ, one speaks variously of a whole, an assembly, a heap, a grove, and the like.”
+
+Not every collection of threads receives the name “cloth.” Threads arranged in a particular distinctive configuration do; particular threads, place, and time may also be relevant to the usage. The logicians call conjunction (*saṃyoga*) the non-inherent cause of a cloth. They, too, must distinguish ordinary conjunctions of threads from the special conjunction capable of producing cloth. If they may distinguish special conjunction, we may equally say that an assemblage of threads conjoined in the required special manner is cloth. According to differences in the association of constituent things, the same sort of collection may be called an assemblage or a whole. Thus the effect is not another substance different from its material cause.
+
+Specifically **संसर्गादेः विशेषात्** means “owing to differences in conjunction and related conditions.” Terms such as **अवयवी** (an organized whole), **परिषत्** (assembly of persons), **राशि** (heap), **वन्या** (a stand or collection of trees), and expressions for a row or an army are applied to collections according to the differing relations obtaining among their constituents. **Question.** If the assembly is not different from the assembled individuals, how can one say **शूरवती सेना**, “an army possessing heroes”? The possessive suffix seems to distinguish the army from the heroes it possesses. **Answer.** The expression is formed by deliberately considering the members and the collection under different descriptions; it does not establish a distinct collective substance.
+
+The import of the verse, then, is as follows. We ask the logicians how a separate whole can reside in its parts. That question does not arise against us. **इत्थम् वृत्त्यादिखेदः न भवति**—the difficulties involved in the residence, production, and destruction of an alleged whole do not arise. If being an effect is recognized as a state of the cause, **नः कल्पनागौरवं न स्यात्**—no additional burden of supposition belongs to our position. A fabric made by circling a single long thread is still rightly cognized as cloth, because we do not require plurality of causal substances for a newly appearing state. Since joined atoms occupy more space, there is no obstacle to recognizing a gross aggregate. Differences in relations, the related components themselves, time, and place account for such usages as “whole,” “assembly,” “heap,” and “grove.” Each is in reality a collection of things, described differently in accordance with its organization and relations.
+
+Gautama argues in several ways in the *Nyāya-sūtras* that the whole is different from its parts. None of those arguments is contrary to our system: they may establish an organization or special condition, not the independent whole-substance that the logicians wish to prove. In the explanation of this verse Svāmi supplies many further verses demonstrating that the material cause in a distinctive condition is the effect, without any defect in this position. They are not explained here because of the length that would result.
+
+**Question.** Even in your doctrine, the state called “being an effect” did not previously exist. It arises newly in the material cause through the activity of operative causes (*kārakas*). Does this not amount to accepting the doctrine that the effect was previously nonexistent (*asatkāryavāda*)?
+
+**Answer.** States indeed may be previously nonexistent and newly arise. Nevertheless the underlying substance remains one and the same; that is our doctrine of the pre-existence of the effect (*satkāryavāda*). The explanation should be studied in the *Ārambhaṇādhikaraṇa* of the *Śrībhāṣya*.
+</details>

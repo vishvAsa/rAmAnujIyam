@@ -582,3 +582,104 @@ title = "027 कश्चिच्चेन्नित्यबद्धः क
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.97. Whether some selves remain bound eternally (verse 27)**
+
+**Mūla — Devanāgarī**
+
+> कश्चिच्चेन्नित्यबद्धः किमयमहमिति स्यान्मुमुक्षोरुपेक्षा  
+> मैवं युक्तस्य मुक्तिर्भवति दृढमिति प्रत्ययात्तत्प्रवृत्तेः ।  
+> नो चेत्स्यामन्त्यमुक्तः किमहमिति न केऽप्यद्य मुक्तौ यतेरन्  
+> सर्गस्थित्यादिसन्तत्यविरतिरत इत्येवमेकेऽन्यथाऽन्ये ॥ २७ ॥
+
+**Translation of the mūla**
+
+“If someone remains bound forever, might an aspirant think, ‘Could that be I?’ and abandon the quest?” No, for he acts from the conviction that one possessing the necessary qualifications will certainly be released. Otherwise someone might likewise ask, “Could I be the last one ever released?” and no one would strive for liberation today. Some scholars thus maintain an unbroken succession of cosmic creation and maintenance; others take a different view.
+
+**Translation of the author's commentary**
+
+Some philosophers within and outside our community hold that, as in the past, certain souls will fail to obtain the conditions for liberation and so will never be released. They appeal to scriptural and traditional declarations, including a phrase about not lifting one foot for the sake of divine play, a passage concerning continuous death and birth, and the Lord's statement about repeatedly casting wicked persons into lower births without reaching him. “If someone” raises the possible objection to this position. “No” responds that even under uncertainty about which subjects will eventually be freed, endeavor remains rational.
+
+One may doubt whether the needed conditions will occur although one's nature is suited to liberation:
+
+> विमुक्तिर्मम सिध्येद्वा न वेति विचिकित्सते ।
+
+“He hesitates whether liberation will or will not come to him.”
+
+> अनिर्धार्यापि यः कश्चित्तथ्यमात्ममनोरथः । पाक्षिके फलभूयस्त्वे सांयात्रिकवदीहते ॥
+
+“Even without certainty that one's heartfelt aim will be fulfilled, one acts, like a merchant embarking on a voyage, when the possible reward is great.”
+
+> यथाकथंचिदारब्धेऽप्यापवर्गिकवर्त्मनि । प्रसीदन्नीश्वरो बुद्धिं प्रयच्छेन्निश्चलाम् ॥
+
+“Even when the path to liberation has been begun imperfectly, the Lord, becoming gracious, may bestow unwavering understanding.”
+
+Someone may act without doubt because he trusts the prescribed means and finds himself qualified to follow them; that is the force of “one possessing the qualifications.” Otherwise awareness that certain endeavors fail would prevent anyone from cultivating crops or performing other ordinary actions. “Otherwise” presents a parallel objection: if one thought “Perhaps I am destined to be the final person liberated, so no one after me will be,” would all therefore stop seeking liberation? An opponent could say that scripture assures that one who performs a certain part will gain the corresponding fruit even if he doubts his position. But that same reasoning applies to a world in which some persons remain bound forever: one who finds himself qualified for the means has reason to pursue them.
+
+On the eternal-bondage view, texts speaking of uninterrupted cycles of creation, subsistence, and dissolution retain a direct application. “Some say thus” prevents the mistaken assumption that this is stated as the sole settled doctrine. “Others differently” reports another position: all selves naturally qualified for release will eventually receive favorable auxiliaries, as Śuka did. The saying “then the weariness of the deluded traveler through saṃsāra comes to rest” contains no restriction excluding any otherwise qualified individual. [End of verse 27: Alternative positions about eternal transmigrators.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 27 — Whether there are souls destined to remain eternally bound (scan 125; continues)**
+
+A customary division speaks of bound souls, liberated souls, and eternally free souls. The bound are subject to karma; the liberated have escaped it; those such as Ananta, Garuḍa, and Viṣvaksena, who have never been subject to such bondage, are called *nitya-sūris*. Some maintain a further class of *nitya-saṃsārins*, individuals who can never be liberated. The author asks what practical consequences would follow if such permanently bound persons exist.
+
+An objection is that a seeker might wonder, “Perhaps I am one of those eternally bound beings.” Such doubt, even after desire for liberation arose, might discourage all effort. It might therefore seem necessary to deny any permanently bound class in order to preserve the motivation of seekers. The reply rejects that inference. The aspirant may undertake the path with the firm conviction, “If I perform the appropriate means and attain the required fitness, liberation will certainly follow.” The mere logical possibility of a permanently bound class need not destroy faith in the effectiveness of the means.
+
+Otherwise, even on a theory that every person is ultimately liberated, not everyone can obtain freedom at once. The aspirant could worry, “What if I am the very last person to obtain release?” That possibility would be equally capable of encouraging despair. Practical uncertainty about one's position in a cosmic sequence does not show that striving is meaningless. The extended argument is continued in the next source page.
+
+**Verse 27, concluded — The question of souls permanently in saṃsāra (scan 126)**
+
+The argument continues. If there are no eternally bound selves and all beings ultimately attain liberation, the process of creation, maintenance, and dissolution must at some point have no bound subjects remaining. Yet the teaching that the Creator orders the world as before describes the cosmic succession as without a final terminus. The defenders of the class of permanently bound souls use this consideration to explain why creation and maintenance continue. They hold that some selves are eternally in bondage, while others reject the existence of such a class and insist that every soul is eligible for liberation.
+
+These views raise a question which must be formulated correctly. The crucial matter is whether all selves are *eligible* for liberation, not whether all selves in fact obtain it. Merely being able to pursue a goal does not guarantee attainment. Nor is it appropriate to assign souls intrinsically different natures, some capable of release and some incapable, when no such disparity has been established in the essential character of the selves themselves. The text now turns to the supposed logical contradictions of both positions. With that, verse 27 is concluded.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.27 — On the possibility of eternally bound jīvas**
+
+**Sanskrit mūla**
+
+> कश्चिच्चेन्नित्यबद्धः किमयमहमिति स्यान्मुमुक्षोरुपेक्षा  
+> मैवं, युक्तस्य मुक्तिर्भवति दृढमिति प्रत्ययात् तत्प्रवृत्तेः ।  
+> नो चेत्, स्यामन्त्यमुक्तः किमहमिति न केऽप्यद्य मुक्तौ यतेरन्  
+> सर्गस्थित्यादिसन्तत्यविरतिरत इत्येवमेकेऽन्यथाऽन्ये ॥ २७ ॥
+
+**English translation of the verse**
+
+“If some self is eternally bound, would not a seeker of liberation become indifferent through the thought, ‘Perhaps I am that one’? Not so, because one acts from the firm conviction that liberation certainly comes to one who is properly qualified and engaged in its means. If no one were eternally bound, one could instead think, ‘Perhaps I am destined to be the very last to be liberated,’ and then no one would strive for liberation today. Some therefore hold that the endless continuation of creation, maintenance, and the rest requires such eternally bound selves; others hold otherwise.”
+
+**English translation of the commentary**
+
+This verse and the next investigate whether there is a class of *nitya-saṃsārins*, jīvas who remain forever in saṃsāra. Svāmi presents reasoning for both the view that such beings exist and the view that they do not.
+
+One line of argument says that a nitya-saṃsārin is possible. Just as a particular jīva has failed, throughout beginningless past time, to acquire the complete cause of liberation, it is possible that the requisite cause may likewise never arise for it in the future.
+
+**Objection.** There is no scriptural authority for such a class.
+
+**Reply.** Statements of the Bhagavad-gītā such as:
+
+> क्षिपाम्यजस्रमशुभान्
+
+“I cast those inauspicious ones down again and again,”
+
+and expressions to the effect that they fail to attain the Lord are taken as supporting evidence.
+
+**Objection.** If eternally bound jīvas exist, a seeker may think, “Perhaps I am one of them,” lose hope, and make no effort for liberation.
+
+**Reply.** By studying the śāstra that teaches the means to liberation and recognizing in himself the qualifications and engagement appropriate to that path, a person can act with confidence that one who properly adopts the means certainly attains liberation. Mere abstract uncertainty does not rationally cancel effort. Otherwise, because agriculture sometimes fails, everyone would refrain from farming out of fear that “Perhaps my crop too will fail.”
+
+Conversely, if there are no eternally bound jīvas and all will eventually be liberated, someone might think, “Perhaps I shall be the very last person liberated; my present effort is therefore unnecessary,” and on that basis no one would strive now. Thus the mere possibility of doubt cannot settle the issue.
+
+A further argument for eternally bound selves is that, if eventually every jīva attained liberation, creation, maintenance, dissolution, and the rest of the Lord's cosmic activity would one day cease altogether. To preserve the beginningless and endless succession of these processes, some thinkers admit nitya-saṃsārins.
+
+Other authorities reject that class. According to them every jīva is in principle eligible for liberation; some have not yet been liberated only because the requisite assisting conditions have not yet converged. At some time those jīvas too may attain liberation. Svāmi records both views rather than decisively settling the issue in this verse.
+</details>

@@ -482,3 +482,119 @@ title = "044 निर्दिष्टो निष्प्रपञ्ची
 तद् इदम् अभिप्रेत्याह - तच् च नित्यम् इति ॥ ४४ ॥  
 इति निष्प्रपञ्चीकरण-नियोग-वाद-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.114. Against an injunction to make the world disappear (verse 44)**
+
+**Mūla — Devanāgarī**
+
+> निर्दिष्टो निष्प्रपञ्चीकरणविधिरसौ गौडमीमांसकाप्तैर्दृष्टो न क्वापि दुर्निर्वहमपि करणाद्यत्र साध्याविशेषात् ।  
+> मुक्तिर्नैयोगिकी चेज्जगदपि न मृषा नश्वरी सापि ते स्यात्  
+> ध्वंसात्मत्वेऽपि तस्या न च वदसि भिदां ब्रह्मणस्तच्च नित्यम् ॥ ४४ ॥
+
+**Translation of the mūla**
+
+The supposed injunction to render the world devoid of plurality, posited by certain followers of the Gauḍa-Mīmāṃsā approach, is nowhere found, nor can its means and other elements be coherently stated, since means and goal would become the same. If liberation is produced through an injunction, the world would not be unreal and liberation itself would be perishable. Even calling liberation the destruction of the world does not rescue a claim of identity with Brahman, which is eternal.
+
+**Translation of the author's commentary**
+
+Others suggest that although nondual Brahman is eternally pure, the world appears in it like an illusory city of celestial musicians seen in the sky; a person should perform an injunction to “make it free of the world,” thereby producing a special duty or *niyoga* through which ignorance and its appearances disappear. “The supposed injunction” refutes the claim. The description of its proposers as authorities in the Gauḍa-Mīmāṃsā tradition indicates that they invent something unsupported by, and contrary to, the scripture they supposedly follow. “Nowhere” means nowhere in revelation or tradition. Could the instruction “One must not see the seer of seeing” not serve as such an injunction? No. It does not order the destruction of the seer. It can mean that one should not contemplate the individual's conditioned form as ultimate, or that one should look to the intrinsically omniscient Lord rather than regard an instrument-dependent individual knower as supreme; other contextual readings are possible. Scriptural negations elsewhere have other purposes and do not create the proposed injunction.
+
+“Cannot be coherently stated” provides an independent objection. An injunction requires an account of the action accomplishing it and of the manner of execution. If the proposed action is the annihilation of the world, that annihilation would both accomplish the injunction and be the very result accomplished through it, producing mutual dependence. If the special obligatory action is dropped as useless and mere contemplation of the world's absence is said to make it disappear, the position becomes self-dependent: it presupposes the absence it purports to generate. With no coherent action, no coherent procedure can be supplied. The person who is to act cannot rationally undertake a prescribed operation whose end is his own destruction; moreover the maxim that scripture's promised fruit belongs to the person performing it would fail. Could the fruit belong instead to pure Brahman? No, for pure Brahman is accepted as entirely free from error and superimposition, without desire for the proposed result, and is not an agent addressed by an injunction.
+
+“If liberation is injunction-produced” shows contradiction with the opponent's premises. Whatever disappears through an unseen power created by obligation has not been shown merely illusory and cancellable by true cognition, so the reality of the world is conceded. But whatever is produced by an injunction is, on the opponent's own theory of imagined products, impermanent; liberation too would perish and bondage reappear, or the destruction of that destruction would become a positive state and further destructions would have to be imagined without end. No reason is given for such a series. Perhaps destruction, like the expiation-induced disappearance of sin, has no terminal limit, so liberation would endure. “Even if destruction” asks whether the resulting liberation is different from Brahman or identical with it. If different, a product such as the destruction of a pot or of a dream appearance remains something subject to sublation by the opponent's principles; if it is not sublated, real plurality remains even in release, defeating absolute nondualism. One cannot deny plurality elsewhere once a genuine difference is admitted here, and objections used against other differences would apply to this too. If the destructive liberation is identical with Brahman, the claim is impossible because the destruction is produced at a time whereas Brahman is eternal. “And that is eternal” expresses this decisive disparity. [End of verse 44.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 44 — The “world-erasing injunction” and the demand to specify its object (scan 145; continues)**
+
+The next verse explicitly investigates the view of certain earlier Mīmāṃsā-oriented nondualists that scripture commands the elimination of the experienced world (*niṣprapañcīkaraṇa*). The proposal treats the world as something which is to be made nonmanifest through the force of an injunction. The author asks where an appropriate scriptural injunction with that exact purpose has actually been established and how its performance could be specified. An injunction ordinarily relates an eligible performer, something to be done, and an intelligible result. If the putative “world-erasing” injunction lacks a proper action or result, the ritualist analogy is empty.
+
+The full analysis of the components of such an injunction continues on the following page. In particular, the text presses the difficulty of showing how an act, prescribed as something to be *done*, could make the whole universe of experienced things nonexistent when the opponent simultaneously describes that universe as only an appearance of ignorance.
+
+**Verse 44, concluded — Why an injunction cannot produce an unreal world’s removal (scans 146–147)**
+
+The author continues the criticism of the proposed injunction to make Brahman “worldless.” The view under examination says that the world is an unreal appearance superimposed upon Brahman, so that the Brahman which appears with this world is called *sa-prapañca*, and the very same Brahman, once the appearance has disappeared, is designated *niṣprapañca*. Meditation is then alleged to generate an obligatory force bringing about the removal of the appearance. In this account removal of the world-illusion constitutes liberation.
+
+But scripture nowhere directly enjoins “Make Brahman, which now appears with the universe, devoid of the universe.” General instructions such as “one should meditate” cannot be converted into that unusual command without warrant. Further, an injunction ordinarily involves a task to be completed, a means of completion, and subsidiary procedures. In “One desirous of heaven should perform the Agnihotra,” ritual theorists can distinguish heaven as the desired result, the offering as the instrument, and its associated procedures as accessories.
+
+What corresponding distinction is possible in the proposed injunction to remove the entire universe? The “result” is Brahman existing without the appearance, while the contemplated “means” is the very same unworldly Brahman as the content of meditation. The supposed means and the goal collapse into a single state, and no suitable act with determinate accessories has been specified. This does not satisfy the structure of an intelligible injunction.
+
+Another dilemma arises. If removal of the world and the liberated condition really **come about** through the special causal force of an act, liberation is a produced effect; like heaven or another ritual result, it should be non-eternal. A produced effect cannot claim to be timeless simply because the author prefers it to be permanent. If the opponent replies that liberation is merely Brahman, which is eternally real, the reply removes precisely its status as a newly accomplished result: eternal Brahman is already established and cannot be the product of an injunction. A difference in time and causal status between what is eternal and what is to be produced cannot be dissolved by naming them one thing. This excludes the *niṣprapañcīkaraṇa-niyoga* theory. The commentator wryly identifies its debt to the speculative “injunction” theorists of older ritual Mīmāṃsā. This completes verse 44.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.44 — Refutation of the injunction to “de-world” Brahman**
+
+**Sanskrit mūla**
+
+> निर्दिष्टो निष्प्रपञ्चीकरणविधिरसौ गौडमीमांसकाप्तैः  
+> दृष्टो न क्वापि, दुर्निर्वहमपि करणाद्यत्र साध्याविशेषात् ।  
+> मुक्तिर्नैयौगिकी चेत्, जगदपि न मृषा, नश्वरी सापि ते स्यात्  
+> ध्वंसात्मत्वेऽपि तस्या न च वदसि भिदां ब्रह्मणस्तच्च नित्यम् ॥ ४४ ॥
+
+**English translation of the verse**
+
+“The supposed injunction to make Brahman free from the world, proposed by those Advaitins likened to the Gauḍa Mīmāṃsaka, is nowhere actually seen in scripture. Moreover, the required means, auxiliaries, qualified agent, and the like cannot coherently be specified, because the proposed act and its result collapse into the same destruction. If liberation were something produced through such an injunction, then the world too could not be called unreal, and liberation itself would become perishable. Even if liberation is defined as a destruction, you do not admit it to be different from Brahman - but Brahman is eternal.”
+
+**English translation of the commentary**
+
+The preceding verse rejected the view that meditation generates an unseen merit that later produces a direct realization. This verse rejects another theory, *niṣprapañcīkaraṇa-niyoga-vāda*.
+
+Some Advaitins say that, just as heaven is produced through an action enjoined by the Veda, liberation is produced through a Vedic injunction to perform *niṣprapañcīkaraṇa*: to make Brahman, which is currently apprehended as associated with the manifold world, free from that manifoldness. Śrī Bhāṣyakāra refutes this position at length in the *Samanvayādhikaraṇa*.
+
+Svāmi sarcastically compares its proponents to a “Gauḍa Mīmāṃsaka,” someone said to mistake an ordinary sentence for Veda merely because it is chanted with Vedic accent, and thus to invent as Vedic what is not found in the Veda and even conflicts with it. The intended criticism is that the Advaitin has fabricated an injunction that scripture nowhere gives.
+
+The proposed command would amount to something like: “Brahman is in reality pure and one. You now cognize it as associated with the world; therefore make it free from the world - just as one might say, ‘You imagine a city of Gandharvas in the sky; now apprehend the sky as free of that imagined city.’” The opponent claims that carrying out this injunction produces an unseen potency that removes the world and avidyā.
+
+No such injunction is actually found in Veda or smṛti.
+
+**Objection.** Is there not a passage such as:
+
+> न दृष्टेर्द्रष्टारं पश्यः
+
+“You do not see the seer of seeing,”
+
+which might mean “Do not perceive a knower distinct from Brahman and do not perceive the known world”?
+
+**Reply.** The text does not command one to destroy a knower distinct from cognition or destroy the world. Its sense is that the jīva should not be understood as a knower dependent in its essence upon ordinary sense-generated cognition; in truth the self is a knower whose capacity is not exhausted by those limited modes. In the Antaryāmin context it may also be read as distinguishing the Supreme Inner Self from the finite jīva that knows through bodily senses. Śrībhāṣya gives additional explanations. Thus the passage does not establish an injunction to eliminate the world.
+
+**Objection.** What of:
+
+> नेह नानास्ति किञ्चन
+
+“There is no plurality whatsoever here”?
+
+**Reply.** It teaches that nothing can exist independently, separated from Brahman. All entities are inseparably dependent upon Him and form His body. It does not command their destruction.
+
+Even if the imagined injunction were granted, Mīmāṃsā requires specification of the principal means (*karaṇa*), subsidiary procedure (*itikartavyatā*), qualification of the enjoined agent (*niyojya-viśeṣaṇa*), and other components. These cannot be consistently supplied. If “destruction of the world” is both what is done and the resulting liberation, the instrumental and result structures collapse into one another.
+
+There is also the rule:
+
+> शास्त्रफलं प्रयोक्तरि
+
+“The fruit taught by śāstra belongs to the performer.”
+
+But the performer of the alleged de-worlding act is himself part of the world to be destroyed. If he is destroyed in accomplishing the act, to whom does liberation accrue?
+
+**Objection.** The fruit belongs to the pure Brahman that remains.
+
+**Reply.** Pure Brahman did not perform the injunction. On Advaita's own account Brahman is never deluded and is not an agent. So the fruit cannot simply be transferred to Brahman.
+
+If liberation is produced by an unseen potency in the same way as heaven, then it is a causally produced result. The world removed by such a causal force would, correspondingly, have to be treated as a real object of causal destruction, not as an unreal appearance removed merely by knowledge.
+
+Further, Advaita itself normally treats all results produced through injunctions and unseen merit as conditioned and non-eternal. If mokṣa is produced in the same manner as heaven, it too becomes non-eternal. When that produced liberation ceases, saṃsāra would return.
+
+**Objection.** Liberation is the destruction (*dhvaṃsa*) of the world, and a destruction need not itself be destroyed. Therefore saṃsāra does not return. Expiation that removes sin offers an analogy.
+
+**Reply.** Is this destruction of the world different from Brahman or not? If it is different, then a reality other than Brahman has been admitted and, as a produced entity, it is subject to cessation. If it is identical with Brahman, another contradiction follows: the destruction of the world is something produced, whereas Brahman is eternal. The produced cannot simply be identical with the unproduced eternal Brahman.
+
+Thus liberation is not a special result like heaven generated by obeying an imagined injunction to destroy or negate the world. The fuller refutation is found in Śrībhāṣya and related texts. The commentary notes that neither this *niṣprapañcīkaraṇa-niyoga-vāda* nor the previously discussed *dhyāna-niyoga-vāda* is necessarily Śaṅkara's own position; they are views of other Advaitins.
+</details>

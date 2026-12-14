@@ -395,3 +395,123 @@ title = "067 कालस्योत्पत्तितः प्राक्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.67. The contradiction in making time originate and perish**
+
+**Mūla — Devanāgarī**
+
+> कालस्योत्पत्तितः प्राक् परमपि च लयात् कालनास्तित्ववादी स्वोक्तिव्याघातभग्नो न वदति यदि तत्को वदेत्कालसृष्टिम् ।
+> आप्तस्तत्सृष्टिवादस्तदुपधिपरिणत्यादिभिस्सार्थकस्स्यान्नोचेत्तत्रापि पूर्वापरवचनहतिर्दुर्निवारप्रसङ्गा ॥ ६७ ॥
+
+**Translation of the mūla**
+
+The person who says that time did not exist before its production or after its destruction contradicts himself by those very words. If he declines to make that assertion, who remains to assert the creation of time? Trustworthy accounts of time's creation may be interpreted as describing the production or transformation of its determining conditions; otherwise the contradiction inherent in speaking of what was before or after would be unavoidable even for those texts.
+
+**Translation of the author's commentary**
+
+Some followers of other systems hold that the principle of time, like intellect and the subsequent categories, is produced and destroyed. The verse rejects their claim. When someone says “time does not exist before its birth or after its destruction,” does he take the words “before” and “after” to be meaningless or meaningful? If meaningless, his assertion incurs the recognised disputational fault of speech without meaning. If meaningful, their meaning necessarily invokes time, and the assertion that there is no time on either side contradicts itself.
+
+Should the opponent say that it is only *within time* that there is no time, then the period between creation and dissolution would also become a time without time, and time could never be established at all. Suppose he avoids the words “before” and “after” and remains silent: he has not thereby denied our position, and no reply is required. If another person supplies the assertion on his behalf, the same defect applies. That is the meaning of “who then would speak of time's production?” The passages beginning:
+
+> सदेव सोम्येदमग्र आसीत् ।
+
+“This was Being alone, dear one, in the beginning,”
+
+and:
+
+> नासदासीन्नो सदासीत्तदानीम् ।
+
+“Then there was neither nonbeing nor being,”
+
+also form part of the scriptural context relevant to the objection.
+
+But scripture sometimes says:
+
+> विद्याकालौ भवत्कृतौ ।
+
+“Knowledge and time were created by you.”
+
+How is that reconciled? The verse answers “the trustworthy statement of its production.” Just as scriptural descriptions of the arising of instants, days, fortnights, months, and years, or of the appearance and disappearance of particular periods, become intelligible through the origination of the conditions that distinguish them, their conjunctions and transformations, or their presiding deities, so statements about the creation of time can be interpreted accordingly. Otherwise they too incur the contradiction of speaking about a “before” and “after” in which time supposedly did not exist.
+
+“Contradiction with statements about before and after” may also refer to conflict between earlier and later passages of the same scriptures. For texts on creation presuppose a time of dissolution and then describe the production of the transformations of primordial matter. A supplementary verse says:
+
+> कालोपश्लिष्टवेषेण ह्यभूदस्तिभविष्यतीन् ।
+> प्रयुञ्जतेऽर्थभेदेषु सदा चास्तिमनेहसः ॥
+
+“Through forms associated with time one continually employs ‘was,’ ‘is,’ and ‘will be’ for different objects; time itself remains.”
+
+Here ends the rejection of the creation and destruction of time as an underlying principle.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 67 — Refutation of the view that time is non-eternal (scans 91–92)**
+
+The author addresses certain Śaiva disputants who deny both the eternity and the all-pervasiveness of time. Their assertion that time was absent before its production and will be absent after its destruction defeats itself by the very words in which it is presented. “Before time arose” contains the expression *before*, which signifies a temporal relation. If that sentence has meaning, a temporal relation has already been admitted before the alleged origination. Similarly, “after the destruction of time” contains *after*, and therefore admits the very temporality denied in the assertion.
+
+An opponent may avoid these consequences by refusing to say that there was any “before” the production of time. But then what meaning remains in alleging the production of time at all? If he acknowledges that time already existed, no one can maintain its production in the required sense. It is replied that authoritative statements occasionally speak of the production of time. Such language concerns the appearance of temporal determinations and of changing limiting adjuncts, not the production of the eternal underlying substance. A day, a month, or an epoch begins when the associated motions and conditions begin. The created condition may be spoken of as created time by reference to what measures or manifests time.
+
+If, on the contrary, the assertion of creation is taken to mean that time itself came into being out of an earlier state devoid of time, the same contradiction reappears. “Earlier” and “later” have again been introduced into the alleged absence of all time. Indeed, on the assumption that time is created, the creation would need its own earlier and later, and hence a preceding time; the attempted explanation would either contradict itself or produce an infinite regress. Thus expressions about the creation or dissolution of time must be understood through its changing adjuncts. The substance time is eternal. This completes verse 67.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.67 — Time Has No Beginning or End**
+
+**Mūla**
+
+> कालस्योत्पत्तितः प्राक् परमपि च लयात् कालानास्तित्ववादि  
+> स्वोक्तिव्याघात भग्नो न वदति यदि तत् को वदेत् कालसृष्टिम् ।  
+> आप्तः तत्सृष्टिवादः तदुपधिपरिणत्यादिभिः सार्थकः स्यात्  
+> नो चेत्, तत्रापि पूर्वापरवचनहतिः दुर्निवारप्रसङ्गा ॥६७ ॥
+
+**Translation of the verse**
+
+Anyone asserting that time did not exist before its own origination or after its destruction is defeated by contradiction in his own words. If he does not assert this, who can meaningfully claim that time was created? Trustworthy statements speaking of its creation are intelligible as referring to the origination of its limiting conditions, their transformations, and similar things. Otherwise those very passages incur the unavoidable difficulty of speaking about “before” and “after.”
+
+**Translation of the commentary**
+
+This verse establishes that time is eternal and has no origination. Some advocates of Yoga doctrine say that time is produced, like *mahat* and other principles. When someone says that time did not exist before its production or after its destruction, what do the words “before” and “after” refer to? If they refer to nothing, those words are meaningless (*nirarthaka*), an occasion for defeat in debate (*nigrahasthāna*). If one employs meaningless expressions in argument, the judge of the debate declares the speaker defeated. But if “before” and “after” have meanings, their referent is time itself, so the speaker has conceded time's existence. To say, “There was no time before time was produced” is to presuppose time in the very act of denying it, contradicting one's own words.
+
+**Question.** How could time exist *in* time? A thing cannot inhere in itself. Accordingly “there was no time before or after” need only mean that time was not located in time; no contradiction follows.
+
+**Answer.** If time can be said not to exist before creation or after dissolution merely because it cannot reside within itself, one could just as well say that time does not exist in the interval between creation and dissolution, for there too it cannot reside within itself. The explanation would absurdly deny time throughout its alleged existence. A person who refrains from asserting that time is absent before creation and at dissolution has, in effect, admitted our position that time is beginningless and eternal. If, to avoid contradiction, one ceases to deny time before and after its supposed existence, how can another person consistently speak of its nonexistence then? Moreover, scriptural descriptions of the pre-creation condition employ words meaning “before” and “at that time,” thereby clearly indicating time's persistence:
+
+> सदेव सोम्येदमग्र आसीत् ।
+
+“O dear one, this [world] was Being alone in the beginning.”
+
+> नासदासीत् नो सदासीत् तदानीम् ।
+
+“At that time neither nonbeing nor being existed.”
+
+These expressions **अग्रे** (“earlier”) and **तदानीम्** (“then”) presuppose the reality of time even in cosmic dissolution.
+
+**Question.** The statement
+
+> विद्याकालौ भवत्कृतौ ।
+
+“Knowledge and time were made by you,” is evidence that time is produced and not eternal.
+
+**Answer.** Scripture declares:
+
+> सर्वे निमेषा जज्ञिरे विद्युतः पुरुषादधि ।  
+> कला मुहूर्ताः काष्ठाश्चाहोरात्राश्च सर्वशः ॥
+
+“All blinks, portions of time, *muhūrtas*, *kāṣṭhās*, and days and nights arose from that radiant Puruṣa.” This teaches the production of time's limiting conditions and subdivisions, not necessarily the origination of time itself. Even one who admits time's origination must distinguish the production of those conditions. Similarly, passages on the “creation of time” can refer to transformations of time, such as instants and days. A third explanation is also possible: they refer to the creation of the deity presiding over time, such as Yama in certain contexts.
+
+If one instead insists on literal origination of time's own nature, the language of “before its production” and “after its destruction” is defeated. Śruti passages discussing dissolution and the subsequent creation of *prakṛti*'s modifications also presuppose a time prior to the production of those effects; to deny this time would contradict the very passages concerned.
+
+Svāmi quotes another verse:
+
+> कालोपश्लिष्टवेषेण ह्यभूदस्तिभविष्यतीन् ।  
+> प्रयुञ्जतेऽर्थभेदेषु सदा चास्तिमनेहसः ॥
+
+The purport of this verse is to answer the question: if time has neither creation nor destruction, how do expressions such as **अभूत्** (“it was”), **अस्ति** (“it is”) and **भविष्यति** (“it will be”) arise? Things connected with time undergo production and destruction; the very nature of time does not. People use the past, present and future forms to distinguish the production and other states of different objects. Time itself is always spoken of as existing.
+
+**Syntactical explanation.** One who claims time is non-eternal and says **कालस्य उत्पत्तितः प्राक्**, before time's creation, and **लयात् परमपि**, after its dissolution, **काल-नास्तित्ववादी**, that time does not exist, is **स्वोक्तिव्याघातभग्नः**, defeated by the contradiction in his own speech. The nature of the contradiction was explained above. **यदि न वदति**, if he does not say that time was absent before creation and after destruction, **तत् कालसृष्टिं को वदेत्**, who can then say time was created? If its nonexistence at those stages is denied, its eternity is admitted. **आप्तः तत्सृष्टिवादः**, a reliable scriptural statement about the creation of time, **तदुपधिपरिणत्यादिभिः सार्थकः स्यात्**, is meaningful when understood as referring to its limiting conditions, their transformations—such as instants or days—or, in some places, Yama. It does not teach the origination of time's own nature. **नो चेत्**, otherwise; **तत्रापि पूर्वापरवचनहतिः दुर्निवारप्रसङ्गा**, even those scriptural passages would incur an unavoidable contradiction through their expressions of prior and subsequent times.
+</details>

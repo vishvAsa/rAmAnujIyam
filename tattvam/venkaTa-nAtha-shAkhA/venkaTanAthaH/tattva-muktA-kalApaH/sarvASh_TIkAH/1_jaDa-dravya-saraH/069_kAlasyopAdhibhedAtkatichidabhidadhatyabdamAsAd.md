@@ -962,3 +962,127 @@ title = "069 कालस्योपाधिभेदात्कतिचि�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.69. Time's divisions, modifications, pervasiveness, and causality**
+
+**Mūla — Devanāgarī**
+
+> कालस्योपाधिभेदात्कतिचिदभिदधत्यब्दमासादिभेदं तत्तद्रूपेण कालः परिणमत इति प्राहुरेके तदा तु ।
+> ये तत्रोपाधयः स्युस्त इह परिणतिं प्राप्नुयुस्सानुबन्धाः नित्यो व्यापी च तादृक्परिणतिभिरसौ सर्वकार्ये निमित्तम् ॥ ६९ ॥
+
+**Translation of the mūla**
+
+Some explain years, months, and other divisions of time by differences in its limiting conditions; others say time itself transforms into those successive forms. On this latter account, the relevant conditions and their associated features also undergo transformation. Time is eternal and pervasive, and through transformations of this kind is an instrumental cause in the production of every effect.
+
+**Translation of the author's commentary**
+
+If time is one eternal thing, an objector asks, how can it have many limited forms such as months and years? The author first records a familiar explanation: differences of condition, including those determining past and future, account for the varied designations. An eternal time may have distinct states as other enduring substances do. On the simpler view, the states consist only in connections with limiting conditions.
+
+He then records another account: time itself changes into momentary and other temporal forms. This was also accepted by Yādavaprakāśa, who describes time as beginningless and endless, continuously transforming through moments, divided into *muhūrtas*, days and nights, and serving as a cause of the transformations and movements of everything. On this interpretation, time continually develops momentary states, whose numbers and increasing magnitudes determine *muhūrtas* and other measures. The beginnings and endings of years and similar units are explained by those series, avoiding the objection that the very first instant of their production would require a prior instant. Different individuals may begin their reckoning of years at different chosen instants.
+
+The proponent of this theory asks how relations to external conditions could distinguish parts of time if no distinctions were already present in time itself. If conditions relate to time as one undivided whole, they could not qualify this part rather than another. If they relate only to its parts, divisions have already been admitted. An objection to the transformation theory invokes the problem of whether a new form belongs to the whole or one part of the substrate, together with a regress if each transformation requires a preceding one. The answer is that a quality may occupy one portion of its underlying bearer, and a series of transformations can be explained on the same principle. Supporters of the mere-qualification theory maintain that the same reply is equally available to them.
+
+Further verses reject a different suggestion that time must be atomic to support a succession of movements:
+
+> स्पन्दसन्ततिसिद्ध्यर्थं कालस्याणुत्वकल्पनम् ।
+> आशावसानतोकानां दुराशामात्रजृम्भितम् ॥
+
+“The postulation that time is atomic to establish a sequence of motions is merely the vain hope of those whose resources are exhausted.”
+
+> क्रियासन्ततिवत्काले परिणामपरम्परा ।
+> किं न स्यात्स्वप्रकर्षाद्यैः परत्वादिप्रसाधिका ॥
+
+“As there is a succession of actions, why should there not be in time a succession of transformations whose varying degrees establish before and after?”
+
+> एकाश्रयक्रियासंख्या काल इत्याप्तभाषितम् ।
+> कालोपाधिविशेषाणां सर्वेषामुपलक्षणम् ॥
+
+“The authoritative saying that time is a count of actions having one bearer is an indication of the entire class of distinguishing conditions of time.”
+
+Returning to the verse, “then, however” explains that, even if time itself transforms, its determining conditions also vary. “Associated features” includes seasonal signs and similar phenomena. The sequence of such conditions establishes their connection with successive effects. Seasonal signs, however, do not stand as uniformly indispensable causes of particular things merely because the temporal series occurs.
+
+Against Śaivas and others who deny its eternity, pervasiveness, or universal causal role, the verse says “eternal.” The particular momentary state may newly arise, but time as underlying entity does not perish. In this context eternity means absence of final destruction, not existence throughout a separate higher-order time, for no independent time beyond time is admitted. Pervasiveness belongs even to the momentary order, because some simultaneous effects occur everywhere. Scripture has already supported time's eternality. Its extent is also indicated by passages to the effect:
+
+> कालं स पचते तत्र न कालस्तत्र वै प्रभुः ।
+
+“There the Lord governs time; time does not govern him there.”
+
+The passage concerns the absence, in that state, of transformations governed by time such as those associated with the three-guṇa manifestation. Time is the material basis of its own changes and an instrumental condition of other transformations, as declarations such as:
+
+> कालः पचति भूतानि ।
+
+“Time ripens beings,”
+
+indicate. It is present wherever those effects occur.
+
+An objection draws on statements:
+
+> अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः ।
+
+“Nārāyaṇa remains pervading all that, within and without.”
+
+And:
+
+> सर्वव्यापी सर्वभूतान्तरात्मा ।
+
+“All-pervading, the inner self of all beings.”
+
+Since one supreme self is said to pervade everything, how could time, which is pervaded by him, also be pervasive? The answer is that being pervaded does not necessarily mean occupying less space than the pervader. Otherwise two entities could not have an equal extent. If the opponent says they might pervade one another in that case, what fault would result? We do not imagine that either literally enters the other through motion. Nothing conflicts with two entities being in contact with everything. The sense in which Brahman pervades time is that wherever time exists, the supreme self is present. An analogous point applies to the Lord's attributive knowledge. Statements about the world existing in one portion of the supreme self concern particular relations and cannot be generalized to his intrinsic knowledge and bliss, lest these too become confined to parts. Individual selves, however, cannot be declared all-pervasive by such an argument, since scriptural teachings of their minuteness forbid it.
+
+Finally, some object that if time is eternal and omnipresent, one cannot observe its presence and absence at different locations or moments; therefore even its causal status, much less its causality regarding all effects, is unproved. But this objection has already been resolved by the very authority establishing its relevant nature. Even in ordinary life people learn the causal roles of things from reliable instruction. If being a cause is defined as being present regularly before an effect, one might insist that this entails the absence of the cause wherever and whenever the effect is absent, impossible for an eternal omnipresent thing. Yet the intended restriction can be established through a hypothetical dependence: “If this cause were absent, none of these effects would arise.” It does not mean “At a place or time where this cause is absent, nothing exists there,” since such places and times are not admitted. Thus the statement that eternal pervasive time is a condition of all effects is properly understood.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 69 — How a single time receives the divisions of years, months, days, and instants (scans 93–94)**
+
+Is time one or many? The commentator distinguishes two explanations of the divisions of time. According to the first, which he associates with the Vaiśeṣikas, time is one continuous substance, while such differences as year, month, and day arise through the difference of its limiting adjuncts (*upādhi*). According to the other explanation, time itself passes through the respective conditions designated “year,” “month,” “day,” and the like: the differences are treated as modes or transformations (*pariṇāma*) of time.
+
+Under the first explanation the language is readily understood by analogy with ether. The same ether is called “pot-ether” when bounded by a pot and “house-ether” when related to a house. The distinguishing names do not establish several utterly independent ethers. So with temporal names: differences in conditioning factors permit us to distinguish different portions or periods while retaining one temporal substance.
+
+But, asks an objector, what need is there to introduce limiting conditions if time itself undergoes the transformations called days and months? The answer is that even this second explanation cannot make a determinate transformation arise without causes or conditions. Different months all receive the same generic appellation “month,” yet the course of one may be very different from the course of another. Heat and cold, and the weather characteristic of particular seasons, vary extensively. Such determinate variation cannot be attributed to an unconditioned and purposeless succession of forms.
+
+The motion of the sun and the factors governing its alteration, together with the consequences of those motions—rainfall, frost, heat, and other seasonal effects—have to be accounted for. These are precisely the phenomena assigned the role of adjuncts in the first account. They cannot be dispensed with simply by saying that time is transformed. In the second account also they supply the conditions under which the specific transformation takes place and proceeds through its successive developments.
+
+Thus time is one, eternal, and all-pervading; its modes, in their connection with changing conditions, become instrumental causes (*nimitta-kāraṇa*) of the world's many activities. The explanation does not sacrifice time's eternity by treating day or month as a real designation. With this the discussion of verse 69 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.69 — The Divisions, Transformations and Causal Role of Time**
+
+**Mūla**
+
+> कालस्योपाधिभेदात् कतिचिदभिदधत्यब्दमासादिभेदम्  
+> तत्तद्रूपेण कालः परिणमत इति प्राहुरेके, तदा तु ।  
+> ये तत्रोपाधयः स्युः त इह परिणतिं प्राप्नुयुः सानुबन्धाः  
+> नित्यो व्यापी च तादृक्परिणतिभिरसौ सर्वकार्येनिमित्तम् ॥ ६९ ॥
+
+**Translation of the verse**
+
+Some explain distinctions such as years and months through differences among time's limiting adjuncts. Others say that time itself transforms into those respective forms; on this latter account the things functioning as adjuncts in the former account undergo change together with their associated conditions. Eternal and all-pervading time, through transformations of that kind, is an instrumental cause of every effect.
+
+**Translation of the commentary**
+
+The preceding verse declared time directly perceptible. This verse explains the divisions of time, its all-pervasiveness (*vibhutva*) and its causal role. Although Svāmi has treated these matters extensively in the *Sarvārthasiddhi*, I shall write about them here briefly.
+
+Time is one. Why, then, are there distinctions such as year and month? Some answer that these arise because of differences in limiting adjuncts (*upādhis*). This is the view of the logicians. Such adjuncts include the motions of the sun. For example, a particular movement can be divided into four equal portions and the time associated with each of those portions called an instant (*kṣaṇa*). Similarly, the time connected with a process extending from one sunrise to the next is called a day and night (*ahorātra*).
+
+Others say that time itself changes or develops (*pariṇamate*) into forms such as instants, days and months. Even on this theory the limiting conditions undergo changes, so time can be described as undergoing transformations in conjunction with them.
+
+**Question.** If time itself transforms on the second view, what need is there to assign transformations to limiting adjuncts?
+
+**Answer.** What are called *upādhis* in the first view can function as *avacchedakas*, delimiters, in the second. (1) An *upādhi* is a short-lived associated object that helps us recognize a portion of time even though time is itself without spatial parts. (2) An *avacchedaka* is an object enduring for a day or a month that enables us to recognize a collected set of instants, which are transformations of time, as “a day” or “a month.” In other words, instants associated with that object receive the name day or month.
+
+In the first account, a “month” can be explained through an object persisting for thirty days. In the second, the aggregate of temporal transformations associated with that object is called a month. If we remove the reference to that associated object and say that a month is simply the transformations of time, we are left with an unspecified collection of instants. We still need a delimiting object lasting thirty days to identify the extent of that collection. There is no difficulty if we call precisely the collection of instants connected with that object a month.
+
+Likewise, the season called spring is identified through seasonal signs (*ṛtuliṅgas*) persisting for two months, such as the appearance of fresh flowers. Time is said to take on its seasonal transformation in association with these distinguishing signs.
+
+Eternal, all-pervading time, possessed of transformations of this sort, serves as the instrumental or efficient cause (*nimittakāraṇa*) of all effects.
+
+**Syntactical explanation.** **कालस्य उपाधिभेदात्**, because of differences in limiting adjuncts such as solar movements, **अब्दमासादिभेदम्**, distinctions of years, months, days and the like, **कतिचित् अभिदधति**, are proposed by some, namely Naiyāyikas. **तत्तद्रूपेण कालः परिणमते इति एके प्राहुः**, others declare that time itself transforms into years and corresponding forms. **तदा तु**, on the latter account, **ये तत्र उपाधयः स्युः**, those things serving as adjuncts in the first account, **ते इह सानुबन्धाः परिणतिं प्राप्नुयुः**, undergo relevant changes here too, together with their accompanying indicators or conditions. **नित्यो व्यापी असौ**, this eternal, all-pervading time, **तादृशपरिणतिभिः**, through transformations such as instants, **सर्वकार्ये निमित्तम्**, is the efficient cause in all produced effects.
+</details>

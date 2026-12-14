@@ -183,3 +183,74 @@ title = "033 अन्ये स्नेहम्"
 [[अतस्ततद्|अतस् तत्तद्]]-वस्तु-नियत-रूप-विशेषाद्य्-अतिरेकेण स्नेहो नाम कश्चिन् नास्तीत्य् [[अपरेषा|अपरेषां]] पक्षः ॥  
 इति स्नेहस्य रूप-विशेषान्तर्भाव-पक्षः ॥ ३३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.393. Guṇa-sara, verse 33**
+
+**Mūla — Devanāgarī**
+
+> अन्ये स्नेहं तु रूपं किमपि निजगदुः स्निग्धवर्णोक्त्यबाधात्  
+> दृष्टत्वात् दुस्त्यजं तद्भवति खलु भिदा काऽपि गन्धादिकेऽपि ।  
+> अप्त्वादेः पांसुसङ्गस्सुगममिदमयस्कान्तजात्यादिनीत्या  
+> न ह्यन्यत्तत्र कॢप्तं न च न दृढमितं पार्थिवे पिच्छिलत्वम् ॥ ३३ ॥
+
+**Translation of the verse**
+Others, however, declare cohesion to be a particular kind of color, because references to an oily or glossy appearance are established and cannot be rejected. There are distinctive varieties even among smells and the other familiar qualities. The adhesion of dust is readily explained through the special nature of water, just as an iron-attracting kind of magnet operates without an additional posited quality. Furthermore, stickiness is certainly observed in earthly substances.
+
+**Translation of Vedānta Deśika's commentary**
+He turns to the opposing view with **“Others.”** Those thinkers reason as follows: expressions referring to an oily, glossy color or appearance are intelligible and warranted by experience, so what is called *sneha* may be understood as a particular form of a familiar sensible quality rather than as an entirely separate class. **“Because it is seen”** supports that explanation. Someone protests that the quality called *sneha* exhibits differences not accounted for by the general category of color. He replies by pointing to analogous diversity elsewhere: smells themselves differ greatly, as do the scents of musk and dung; the touch of different flowers and substances varies, as do tastes. One cannot manufacture a new overarching category merely whenever varieties appear within a recognized class. But how can water gather dust without an additional quality of cohesion? The response is **“through waterhood and the like.”** You yourself accept that waterhood and cohesion occur in the same substrate; let the nature or special class of water account for the gathering of particles. That a particular universal or kind can govern a distinctive effect without a separately hypothesized quality is illustrated by the lodestone: a particular type of magnet gathers iron without requiring the invention of a new independent property beyond its established specific nature. And although advocates of a separate *sneha* tend to restrict it to water, a sticky or viscous condition is clearly observed in earthly matter too. According to this other group, there is consequently no need to posit a special independent quality called *sneha* over and above the distinctive sensible and natural characteristics of the materials concerned. Thus the alternative inclusion of *sneha* within recognized properties is stated.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 33, opening — The alternative account of *sneha***
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> अन्ये स्नेहं तु रूपं किमपि निजगदुः स्निग्धवर्णोक्त्यबाधात् दृष्टत्वात् दुस्त्यजं तद्भवति खलु भिदा काऽपि गन्धादिकेऽपि ।  
+> अप्त्वादेः पांसुसङ्गस्सुगममिदमयस्कान्तजात्यादिनीत्या न ह्यन्यत्तत्र कॢप्तं न च न दृढमितं पार्थिवे पिच्छिलत्वम् ॥ ३३ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Others hold that *sneha* is a variety of visible quality, in accord with speech about an unctuous appearance; even among smells the perceived differences cannot simply be ignored. Dust adhering to water and the like can be understood through familiar attraction, as in the case of magnets; no new category is thereby proved. Stickiness is directly recognized among earthly things as well.
+
+
+Other teachers construe certain uses of *sneha* as characterizations of visible form or color. Expressions such as “a lustrous, pleasing complexion” and analogous descriptions in the Rāmāyaṇa employ *snigdha* in relation to an experienced visual quality. That usage is not to be ignored; it may point to a kind of *rūpa* rather than to an otherwise unobserved, independently added attribute. The ensuing page continues the analysis of the different contexts in which the term is employed.
+
+---
+
+***Adravya-sara*: Cohesion, Liquidity, Weight, Number, Magnitude and Conjunction (scans 456–475)**
+
+**Verse 33, conclusion — Is *sneha* a separate quality?**
+
+**Objection.** If what is described as *sneha* in the expression “a lustrous color” is really an aspect of form or color, how can it be so different from whiteness and other commonly named colors? **Reply.** Substantial differences are found even between instances of one generally recognized sensory class. The fragrance of musk differs markedly from that of a campaka blossom, though both are genuinely smell. Likewise several determinate modes of visible form may be recognized without each becoming an entirely independent category. Calling a complexion *snigdha* may therefore identify a peculiar visual aspect rather than compel acceptance of a new ontological property.
+
+**Objection.** If the additional quality *sneha* is denied, how can water bind dust into a cohesive lump? **Reply.** Water itself may perform that function through the qualities it actually has. Moreover, the view that *sneha* is a special form of color does not assert that no condition described by that name occurs; it refuses only to multiply the categories without adequate reason. Nor must the same result follow from every use of the name *snigdha*. The powers of different things differ. A magnet attracts iron while it does not attract every other object, although one may describe other objects under broad common categories. The peculiar ability of water to make earth into a mass can be accepted as specific to the relevant material association. No further independent entity, beyond the recognized things and their capacities, is thereby proved. Earthy things also display conditions called *sneha*, which prevents treating it as a characteristic exclusively possessed by water.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.33 — Sneha need not be a separate quality**
+
+**Sanskrit mūla**
+
+> अन्ये स्नेहं तु रूपं किमपि निजगदुः स्निग्धवर्णोक्त्यबाधात्  
+> दृष्टत्वाद् दुस्त्यजं तत् भवति खलु भिदा कापि गन्धादिकेऽपि ।  
+> अप्त्वादेः पांसुसङ्गः सुगममिदमयस्कान्तजात्यादिनीत्या  
+> न ह्यन्यत्तत्र कॢप्तं न च दृढमितं पार्थिवे पिच्छलत्वम् ॥ ३३ ॥
+
+**English translation of the verse**
+
+Others describe *sneha* as a particular mode of color, since expressions such as “unctuous color” are unobstructed and such a distinction is experienced. There are likewise innumerable subordinate differences within smell and other qualities. The binding of powder may be explained from water-ness itself, just as a magnet acts through its own kind without an additional quality. No further property is established there; nor is a distinct “slipperiness” in earthy substances firmly established as an independent quality.
+
+**English translation of the commentary**
+
+Some thinkers do not accept *sneha* as a separate quality. They treat it as a special mode within another sensible quality, the commentary emphasizing expressions such as **स्निग्धवर्णः**, “an unctuous or glossy color.” Since such directly experienced differences occur within colors, there is no necessity to multiply independent ontological categories.
+
+The same holds for smell and touch. Musk and sandal do not have identical fragrances, and different plants do not have identical tactile characters, yet we do not posit a wholly new quality-class for each nuance. We treat them as subordinate varieties of smell or touch. *Sneha* may be handled in the same way.
+
+The further claim that a separate *sneha* is needed to explain why water binds flour into a lump is also unnecessary. Water-ness itself may account for that capacity. A magnet attracts iron through its own nature as a magnet; one does not posit an additional independently perceived “iron-attracting quality” over and above the relevant nature. Likewise the capacity of water to produce cohesion need not require a separate quality named *sneha*.
+
+One may point to the sticky or viscous tactile character (*picchilatva*) of ghee and related earthy substances. The commentator says that such a tactile mode is certainly experienced, but it still does not force the admission of *sneha* as a wholly separate ontological quality. The precise classification can remain subordinate to the established sensible properties.
+</details>

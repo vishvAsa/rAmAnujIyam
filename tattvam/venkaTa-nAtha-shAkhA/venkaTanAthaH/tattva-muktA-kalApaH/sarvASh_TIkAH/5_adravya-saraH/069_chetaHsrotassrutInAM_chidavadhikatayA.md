@@ -184,3 +184,67 @@ title = "069 चेतःस्रोतस्स्रुतीनां चि
 वादाधिकार एव न स्याद् इति [[खप्रवृत्ति-विरोधः|स्व-प्रवृत्ति-विरोधः]] ॥  
 इति राग-द्वेषादि-मिथ्यात्व-मत-भङ्गः ॥ ६९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.429. Guṇa-sara, verse 69**
+
+**Mūla — Devanāgarī**
+
+> चेतःस्रोतस्स्रुतीनां चिदवधिकतया चैत्तसङ्केतभाजां  
+> रागद्वेषादिकानामभिदधतु कथंभावमस्थेमभावाः ।  
+> एतेषां हेतुसाध्यक्रमनियतिमतां सर्वचित्साक्षिकाणां  
+> कथ्येतातथ्यभावे कथमिव कथकद्वन्द्वयुद्धावतारः ॥ ६९ ॥
+
+**Translation of the verse**
+How can advocates of momentariness coherently assert the existence of attachment, aversion, and other “mental factors” as states following a stream of momentary consciousness? Yet if they deny these factors entirely, how could they dismiss realities whose causal sequences are regular and which all conscious beings attest? If they are unreal, how could disputants even enter into philosophical debate?
+
+**Translation of Vedānta Deśika's commentary**
+He examines the Buddhist distinction between *citta* and *caitta*. In that division, *citta* is a stream or series of cognitions, and *caittas* are associated mental factors, such as attachment and aversion, accompanying or depending upon that stream. Deśika asks how this division can be maintained consistently by theorists who say that every cognition ceases as soon as it arises. If no moment of cognition remains, there is no enduring cognitive bearer capable of undergoing an additional, associated mental state in the way presupposed by the explanation. But to escape that difficulty by denying the existence of the mental factors themselves is equally untenable. Attachment, aversion, and the like enter recognizable patterns of cause and effect, and the Buddhist opponent himself treats causal efficacy as a criterion of reality. Moreover, they are attested in immediate experience by conscious subjects, and they have not been overthrown by any valid defeating cognition. One cannot simply dismiss what is thus experienced as unreal, even by claiming the superior apprehension of an omniscient observer. Finally, if desires, aversions, and other motivating or cognitive factors were wholly unreal, what would account for the actual undertaking of debate by two disputants? The denial would make the opponent's own philosophical activity unintelligible. Hence neither the momentary-stream explanation nor outright dismissal establishes the unreality of these mental experiences.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 69 — Against the Buddhist account of mental factors**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> चेतःस्रोतस्स्रुतीनां चिदवधिकतया चैत्तसङ्केतभाजां रागद्वेषादिकानामभिदधतु कथंभावमस्थेमभावाः । एतेषां हेतुसाध्यक्रमनियतिमतां सर्वचित्साक्षिकाणां कथ्येतातथ्यभावे कथमिव कथकद्वन्द्वयुद्धावतारः ॥ ६९ ॥
+
+**English translation of the root verse:** Desire, aversion, and related mental modes are recognized as determinate manifestations in the stream of consciousness, governed by causes and effects and attested to in everyone's experience. If their reality were denied, how could disputants meaningfully engage in a debate about them or maintain any ordered account of their causes and results?
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Certain Buddhist theorists distinguish *citta*, consciousness, and *caitta*, mental factors, treating attraction, aversion, and related occurrences as waves or modifications belonging to a stream of momentary consciousness. But the proponent of thoroughgoing momentariness cannot easily explain how a persisting cognition is modified in varied ways: the alleged bearer is different at every moment, rather than one continuing subject under different conditions.
+
+If the factors and their ordered occurrence are dismissed as simply unreal, the explanation destroys its own empirical basis. Ordinary experience recognizes regular causal patterns between circumstances, liking, dislike, efforts, and their outcomes. The disputants themselves rely on meaningful knowledge and on the regulated relationship between argument and conclusion. To declare all these evident conditions false without an adequate account of the experience used to justify one's theory undermines the very possibility of a reasoned debate. The earlier criticisms of a theory that terminates in universal voidness apply here.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.69 — Buddhist “mental factors” do not escape the problem**
+
+**Sanskrit mūla**
+
+> चेतः स्रोतः श्रुतीनां चिदवधिकतया चैत्तसंकेतभाजाम्  
+> रागद्वेषादिकानां अभिदधतु कथं भावमस्थेम भावाः ।  
+> एतेषां हेतुसाध्यक्रमनियतिमतां सर्वचित्साक्षिकाणां  
+> कथ्येतातथ्यभावे कथमिव कथक द्वन्द्वयुद्धावतारः ॥ ६९ ॥
+
+**English translation of the verse**
+
+How can advocates of momentariness consistently account for the existence of desire, aversion, and the other so-called “mental factors,” which are said to arise from the stream of consciousness and are named *caittas* because they depend upon cognition? These states are experienced, and ordered causal relations among them are acknowledged. If they are declared unreal, how could Buddhist disputants even enter into debate with one another, for the very cognitions, intentions, and responses required for disputation would lose reality?
+
+**English translation of the commentary**
+
+Buddhists too connect desire, aversion, and related states closely with cognition. They distinguish *citta*—the cognitive stream or consciousness—from *caittas*, mental factors such as desire and aversion that depend upon it. Yet their doctrine of universal momentariness creates a difficulty.
+
+If the causal cognition exists only for a single instant and perishes in the next, how can a later mental factor be genuinely produced by it? The alleged cause no longer exists when the later state arises. Nor can the Buddhist deny that such mental factors arise, persist for their moment, and stand in causal sequences, because those causal relations are themselves part of experience and of Buddhist explanatory practice.
+
+For many Buddhist theories, causal efficacy is precisely a mark of what counts as real. Desire, aversion, and related states display ordered causal roles and are witnessed in cognition. Calling them simply unreal therefore conflicts with the school's own criterion.
+
+Finally, if the mental states involved in assertion, objection, intention, understanding, and response were wholly false, meaningful philosophical debate would itself become impossible. A Buddhist disputant cannot coherently use these states in order to argue that they lack reality.
+</details>

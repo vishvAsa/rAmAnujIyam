@@ -252,3 +252,90 @@ title = "082 जीवं देवादिशब्दो"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.307. Buddhi-sara, verse 82**
+
+**Mūla — Devanāgarī**
+
+> जीवं देवादिशब्दो वदति तदपृथक्सिद्धभावाभिधानान्निष्कर्षाभावयुक्ताद् बहुरिह च दृढो लोकवेदप्रयोगः ।  
+> आत्मासंबन्धकाले स्थितिरनवगता देवमर्त्यादिमूर्तेर्जीवात्मानुप्रवेशाञ्जगति विभुरपि व्याकरोन्नामरूपे ॥ ८२ ॥
+
+**Translation of the verse**
+Words such as “god” also signify the individual self because they communicate a bodily state inseparably established in that self and are not being used to abstract that state. This is firmly supported by numerous usages of ordinary and Vedic language. A divine or human bodily form has not been found to remain in the same state when wholly unconnected with a self; and the Lord Himself differentiated names and forms by entering them through the individual selves.
+
+**Translation of Vedānta Deśika's commentary**
+Having explained that words for universals and qualities can denote a bearer, the author now shows that words for substances, such as “god,” reach the self that bears the relevant body. This begins with “The self.” A term such as “god” denotes the individual soul because it denotes a bodily condition inseparably related to that soul, and because the speaker has no intention to extract or exclude the self from the body's designation.
+
+What proves this? The verse says “Many.” When determining the meanings of words it is actual usage concerning a qualified thing that is decisive. Ordinary discourse contains expressions such as “a god,” “a human,” “an animal,” or “a deer,” where it is the living individual that is being designated through its bodily condition. Vedic discourse is similar, for example:
+
+> चत्वारः पञ्चदशरात्रा देवत्वं गच्छन्ति ।
+
+“Four fifteen-night rites lead to the condition of divinity.”
+
+And:
+
+> वाचिकैः पक्षिमृगताम् ।
+
+“Through faults of speech one attains the condition of a bird or wild animal.”
+
+[The second quotation is transmitted here as a fragment.] Such usages concern the self that enters the divine, animal, or other bodily condition, not merely a lifeless physical configuration.
+
+The determinant governing these usages is precisely the body's inseparable existence as a qualification of the embodied self. The text indicates this by saying that a divine, human, or similar bodily figure is not found to persist as that very bodily condition in utter separation from the self. Indeed, on death the body does not remain even for a moment in exactly the same configuration and state as before. This consideration is offered to show the bodily form's dependence upon the embodied person.
+
+There is also a Vedic basis beyond ordinary speech. The Lord differentiated names and forms by entering them through the individual soul, as in the scriptural statement “Having entered with the individual self, I shall differentiate names and forms.” Therefore the insentient has the individual self as its embodied possessor, while the Lord has both insentient things and individual selves as His body. Accordingly words for both conscious and unconscious things may ultimately reach the Supreme Lord who is their embodied Self. Thus concludes the extension of divine and similar body-names to the indwelling self (82).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 82 — Words denoting bodies can also convey the embodied self**
+
+The inquiry now takes a doctrinally significant turn. Ordinary words such as “god,” “man,” and other names apparently connected with a body are used of living persons. They do not merely refer to an inert body considered apart from the conscious being whose body it is. In actual usage the word may denote the embodied self in virtue of the relation between the body and its owner or inner controller.
+
+**Objection:** “Such an extension from the body to its possessor is only a figurative or secondary usage.”
+
+**Reply:** The consistency and immediacy of common use do not support such a universal reduction to figurative language. The body and the living self are distinguishable, but their relation is not one of two entirely unrelated objects that happen accidentally to be mentioned together. The name is used for the conscious being as qualified through embodiment. A sentence about a living person is ordinarily about the person, not merely about a collection of unconscious physical materials.
+
+The commentary recalls scriptural descriptions of the Lord entering the created bodies as their inner self and of the differentiation of names and forms. The relation by which the embodied self is designated provides a basis for understanding how the bodies of all beings are related to a deeper inner self. These points will be connected with the special doctrine of the universe as the body of Brahman.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.82 — Body-denoting words extend to the embodied self**
+
+**Sanskrit mūla**
+
+> जीवं देवादिशब्दो वदति तदपृथक्सिद्धभावाभिधानात्  
+> निष्कर्षाभावयुक्तात् बहुरिह च दृढो लोकवेदप्रयोगः ।  
+> आत्मासम्बन्धकाले स्थितिरनवगता देवमर्त्यादिमूर्तेः  
+> जीवात्मानुप्रवेशाज्जगति विभुरपि व्याकरोत् नामरूपे ॥ ८२ ॥
+
+**English translation of the verse**
+
+Words such as “deva” denote the individual self, because they denote what is inseparably existent with that self and are not used in an abstracting sense. Numerous firm usages in both ordinary speech and the Veda establish this. A divine, human, or other body is not known to continue as that body at a time when it has no relation to a self. And the all-pervading Lord differentiates names and forms in the world by entering through the individual self.
+
+**English translation of the commentary**
+
+Svāmi now applies the same principle to words that directly describe bodies. Just as a universal such as cowhood is inseparably connected with the individual cow and quality-words can reach the qualified substance, body-denoting terms can extend to the self that possesses the body.
+
+Words such as **देवः**, “deva,” **मनुष्यः**, “human,” and **राक्षसः**, “rākṣasa,” immediately characterize particular kinds of bodies. Yet because those bodies are inseparably connected with the selves whose bodies they are, and because these expressions are not used as abstracting (*niṣkarṣaka*) terms, they also directly denote the embodied jīva.
+
+By contrast, words such as **शरीरम्**, “body,” **तनुः**, “form/body,” and similar expressions may be used specifically to extract and speak of the body alone. Such expressions are *niṣkarṣaka*: the speaker does not intend them to extend to the substratum. But **deva**, **manuṣya**, and the like are not normally used in that restricted manner. Their semantic reach extends to the self bearing the corresponding body.
+
+This is confirmed by numerous worldly and Vedic usages. In **ब्राह्मणो यजेत**, “a Brāhmaṇa should sacrifice,” the word “Brāhmaṇa” cannot mean the physical body alone, because the body as such is not the responsible agent who performs the sacrifice. The word denotes the jīva qualified by a Brāhmaṇa body and status. Ordinary expressions such as “this man is a Brāhmaṇa” work in the same way.
+
+One might object that a self can exist without its present body, and after death the body seems to remain for some time without the self. How, then, can body and self be said to stand in an inseparable relation? The reply is that what is properly a body does not remain for even a moment as that living body once its self has departed. The corpse seen after death is the material complex already undergoing disintegration; it is no longer the living body in the strict relational sense intended here.
+
+Svāmi also adduces Vedic usage concerning rites such as the *pañcadaśarātra*, where those who perform the rite are said to “attain deva-hood.” If **deva** denoted merely a divine body, the syntax and the promised attainment would be inappropriate. It is the conscious self that attains the divine condition through acquiring the corresponding body.
+
+Finally, the scriptural statement
+
+> अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि
+
+“Having entered through this individual self as the self, I shall differentiate names and forms,”
+
+together with the Brahmasūtra **चराचरव्यपाश्रयस्तु स्यात्**, establishes that the Supreme Lord enters the jīva and, through that relation, differentiates worldly names and forms. The doctrine ultimately supports the conclusion that all words, through the inseparably related body and self, can extend still further to the Supreme Self who is the inner Self of all.
+</details>

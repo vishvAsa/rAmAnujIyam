@@ -165,3 +165,66 @@ title = "075 संसारे नास्ति"
 तत्र दृष्टान्तम् आह क्ष्वेलेति ॥  
 इति सांसारिक-सुखस्य दुःखत्वोक्ति-निर्वाहः ॥ ७५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.435. Guṇa-sara, verse 75**
+
+**Mūla — Devanāgarī**
+
+> संसारे नास्ति किञ्चित् सुखमिति कतिचित्तद्धटेतोपचारान्नो चेद्व्युत्पत्तिहीनं सुखपदमधिकं तत्सुखं नाभिदध्यात् ।  
+> तस्माद् दुःखोत्तरत्वप्रभृतिभिरिह तद्दुःखमित्युक्तमाप्तैः  
+> क्ष्वेलोपश्लेषदुष्टे मधुनि विषमिति व्याहृतिः किं न दृष्टा ॥ ७५ ॥
+
+**Translation of the verse**
+Some declare that there is no pleasure whatsoever in transmigratory existence. That must be understood figuratively; otherwise the word “pleasure” would never have acquired its familiar meaning and could not designate the extraordinary pleasure of liberation either. The wise therefore call worldly pleasure “pain” because it is followed and attended by suffering. Do we not commonly call honey mixed with poison “poison”?
+
+**Translation of Vedānta Deśika's commentary**
+Some authorities say that there is no pleasure at all in embodied life. Deśika explains this as an intentional, secondary manner of speaking. If there were literally no recognizable experience of pleasure in the world, people could never have acquired the ordinary linguistic understanding of the word “pleasure.” In that case the word could not subsequently be used to designate the supramundane bliss of liberation, since its meaning would lack an established basis. Why, then, do reliable spiritual teachers repeatedly describe mundane existence as consisting of suffering? Because its apparent pleasures are followed by, accompanied by, or enveloped in pain, and are therefore spoken of as pain for their practical and spiritual consequences. The illustration is honey contaminated by poison: even though it remains sweet honey in one respect, one calls the mixture “poison” because its harmful component governs its effect. Likewise the reality of ordinary pleasurable experience is not denied, but its fragility and subordination to suffering justify the stronger language employed by teachers. Thus the description of worldly pleasure as pain is properly interpreted.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 75 — Why scripture sometimes describes all worldly experience as pain**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> संसारे नास्ति किञ्चित् सुखमिति कतिचित्तद्घटेतोपचारान्नो चेद्व्युत्पत्तिहीनं सुखपदमधिकं तत्सुखं नाभिदध्यात् । तस्माद् दुःखोत्तरत्वप्रभृतिभिरिह तद्दुःखमित्युक्तमाप्तैः क्ष्वेलोपश्लेषदुष्टे मधुनि विषमिति व्याहृतिः किं न दृष्टा ॥ ७५ ॥
+
+**English translation of the root verse:** Some declare that there is no happiness at all in worldly existence; this can be understood as figurative speech. Otherwise the word 'happiness,' established through experience, could not denote even the higher happiness. Trustworthy teachers call worldly pleasures painful because of their intimate connection with suffering and its consequences, just as honey contaminated by poison may itself be called 'poison.'
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Some teachers say that no pleasure exists in worldly existence. The commentator explains that this need not be understood as a literal denial of all experienced happiness. Were there no worldly instance of happiness at all, the meaning of the word *pleasure* could not first be learned from ordinary experience, and it would be difficult to understand its extended use concerning transcendent happiness.
+
+Worldly pleasures are called suffering because they are mixed with pain, arise at the price of pain, disappear, or result in further pain. In those respects they are frequently described by the name of what attends or follows them. The example is honey contaminated by poison: one may call the mixture “poison,” although the honey has not ceased to have its sweetness. Such an expression is contextually intelligible but does not mean that sweetness is utterly nonexistent. Similarly, speaking of all ordinary pleasure as suffering is explanatory or figurative; it does not require denial of the distinctions recognized earlier.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.75 — Why scripture sometimes calls worldly life wholly painful**
+
+**Sanskrit mūla**
+
+> संसारे नास्ति किञ्चित् सुखमिति कतिचित् तद् घटेतोपचारात्  
+> नो चेत्, वयुत्पत्तिहीनं सुखपदमधिकं तत्सुखं नाभिदध्यात् ।  
+> तस्मात् दुःखोतरत्व प्रभृतिभिरिह तद् दुःखमित्युक्तमाप्तैः  
+> श्वेलोपश्लेषदुष्टे मधुनि विषमिति व्याहतिः बिन्न दृष्टा ॥ ७५ ॥
+
+**English translation of the verse**
+
+Some say that there is no pleasure at all in saṃsāra. Such a statement is intelligible only as secondary usage. Otherwise the word “pleasure” would have no worldly basis from which its meaning could be learned and could not even be extended to the higher bliss of liberation. Worldly pleasure is called pain by trustworthy teachers because it ends in pain, is mixed with pain, and has similar defects—just as honey contaminated by poison may simply be called “poison.”
+
+**English translation of the commentary**
+
+Some Buddhist and ascetic formulations say that saṃsāra contains only suffering. Svāmi does not accept this literally. Ordinary embodied life does contain experiences correctly called pleasure; otherwise the word *sukha* could never acquire its meaning in common usage.
+
+Linguistic learning begins from experienced instances. If no worldly instance of pleasure existed at all, one could not first learn what “pleasure” means and then understand scriptural descriptions of the immeasurably greater bliss of liberation. The very intelligibility of those descriptions presupposes a genuine, though limited, worldly referent.
+
+Why then do reliable teachers call worldly pleasure “pain”? Because worldly pleasure is unstable, ends in pain, is mixed with pain, produces attachment, and brings other defects. The usage is evaluative and secondary, not a denial that a pleasurable experience occurred.
+
+The example is honey contaminated with poison. One may warn, “This is poison,” even though the mixture genuinely contains sweet honey, because the poisonous admixture determines how it should be treated. In the same way, saṃsāric pleasure can be called suffering without denying its experiential pleasantness.
+</details>

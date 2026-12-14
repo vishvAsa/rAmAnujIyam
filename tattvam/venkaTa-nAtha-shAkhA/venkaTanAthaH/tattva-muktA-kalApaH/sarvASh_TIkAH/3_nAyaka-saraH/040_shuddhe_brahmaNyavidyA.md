@@ -559,3 +559,265 @@ title = "040 शुद्धे ब्रह्मण्यविद्या"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.185. Nāyaka-sara, verse 40**
+
+**Mūla — Devanāgarī**
+
+> शुद्धे ब्रह्मण्यविद्या न यदि न घटते तस्य जीवैक्यवादस्तस्मान्निर्दोषतोक्तिर्निरुपधिदशया निर्वहेदित्ययुक्तम् ।  
+> प्रत्यक्षादिप्रमाणानुगुणबहुविधश्रुत्यबाधेन नेतुं  
+> शक्येऽप्यैक्यादिवाभ्ये बहुगुणनिधये ब्रह्मणेऽसूयसि त्वम् ॥ ४० ॥
+
+**Translation of the verse**
+
+“If ignorance cannot reside in stainless Brahman, the teaching that Brahman is identical with the individual self would fail; therefore the declaration of flawlessness must apply only to Brahman in its unconditioned state”—this is untenable. Numerous scriptural teachings, in harmony with perception and other means of knowledge, allow identity statements and the like to be interpreted without contradiction. Yet you bear resentment against Brahman, the treasure-house of innumerable auspicious qualities.
+
+**Translation of Vedānta Deśika's commentary**
+
+The objection is introduced by “in stainless Brahman.” If there were never any ignorance in the Brahman declared completely free from defect, the scriptural instruction identifying it with the individual self could not be explained. Therefore, the opponent proposes, the assertion of flawlessness must refer to that nature of Brahman in which ignorance has been removed, as the opponent imagines to be the case with the liberated individual self.
+
+The reply is “this is untenable.” Scriptural texts represent the supreme Brahman as always distinct from the self subject to karma, even when the latter undergoes the conditions of bondage and liberation. For example:
+
+> स एष देवः कृतभूतभावनः स्वयं विशुद्धो विरजाः प्रकाशते ।
+>
+> “This divine Lord, who has brought beings into being, shines forth, Himself entirely pure and free from passion.”
+
+In view of this testimony, it would be rash to devise two conditions for the supreme Brahman, one defective and the other defectless.
+
+How then should one understand “That thou art,” “This self is Brahman,” and the scriptural negations of difference? The answer begins “perception and other means of knowledge.” Even if one contemplated explaining an isolated statement of difference between the individual self and the Supreme by attributing it to two different states, in fact scripture teaches that the Supreme is distinct from the individual in **each** state separately.
+
+In waking consciousness it says:
+
+> तयोरन्यः पिप्पलं स्वाद्वत्ति अनश्नन्नन्यो अभिचाकशीति ।
+>
+> “Of the two, one eats the sweet fruit; the other, not eating, looks on.”
+
+This is expressed also by the *Brahma-sūtra*:
+
+> स्थित्यदनाभ्यां च ।
+>
+> “And because of remaining [as witness] and eating.”
+
+Scripture further says:
+
+> समाने वृक्षे पुरुषो निमग्नोऽनीशया शोचति मुह्यमानः । जुष्टं यदा पश्यत्यन्यमीशमस्य महिमानमिति वीतशोकः ॥
+>
+> “Immersed in the same tree, the person grieves, bewildered by powerlessness. When he sees the other, the Lord who is worshipped, and His greatness, he becomes free from sorrow.”
+
+In the dream state, too, it says:
+
+> य एषु सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः ।
+>
+> “He who stays awake while these sleep, fashioning each desired object.”
+
+There the *sūtra* indicates the difference between what is independent and what is dependent:
+
+> पराभिध्यानात्तु तिरोहितं ततो ह्यस्य बन्धविपर्ययौ ।
+>
+> “But [its true nature] is obscured through attending to the Supreme; for from Him come its bondage and the reverse of bondage.”
+
+In deep sleep and at departure from the body there are the declarations:
+
+> प्राज्ञेनात्मना संपरिष्वक्तो न बाह्यं किञ्चन वेद नान्तरम् ।
+>
+> “Embraced by the discerning Self, he knows nothing external or internal.”
+>
+> प्राज्ञेनात्मनान्वारूढ उत्सर्जन् याति ।
+>
+> “Supported by the discerning Self, he departs, letting go [of this body].”
+
+The *Brahma-sūtra* applies here too:
+
+> सुषुप्त्युत्क्रान्त्योर्भेदेन ।
+>
+> “Because difference is indicated in deep sleep and at departure.”
+
+Difference is taught even in liberation:
+
+> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ।
+>
+> “He enjoys all desires in company with the all-knowing Brahman.”
+
+If the text speaks of companionship between enjoyers, their difference is manifest. But even if, in conformity with the explanation of the word *brāhmaṇa* in the surrounding passage, it speaks of companionship in the objects enjoyed, the natural distinction between enjoyer and enjoyed cannot be negated. The word *para* (“higher”) in the passage supports the same understanding. There are also texts such as:
+
+> परात्परं पुरुषमुपैति दिव्यम् ।
+>
+> “He attains the radiant Person who is higher than the high.”
+
+And the *sūtra*:
+
+> मुक्तोपसृप्यव्यपदेशाच्च ।
+>
+> “Also because He is declared to be the One approached by the liberated.”
+
+The declaration “One who knows Brahman becomes Brahman itself” must be read through the contextual teaching about liberation:
+
+> निरञ्जनः परमं साम्यमुपैति ।
+>
+> “Free from stain, he attains supreme likeness.”
+
+It consequently signifies **supreme likeness**, not numerical identity. The *sūtra* limits that likeness:
+
+> भोगमात्रसाम्यलिङ्गाच्च ।
+>
+> “And because of the indication that the likeness is only in enjoyment.”
+
+Another scriptural passage says “He becomes like that,” and the same interpretive principle applies to phrases such as “having become Viṣṇu Himself.” In the *Mokṣadharma* one finds:
+
+> परेण परधर्मी च भवत्येष समेत्य वै ।
+>
+> “Having united with the Supreme, this person acquires qualities corresponding to the Supreme.”
+
+Such statements illustrate supreme likeness; even the aspiration of one desiring liberation is described as a wish to acquire that likeness. The Lord Himself says:
+
+> मम साधर्म्यमागताः ।
+>
+> “They have attained similarity of nature with Me.”
+
+The *Brahma-sūtra* considers the unwanted consequence of treating the individual and Brahman as identical:
+
+> इतरव्यपदेशाद्धिताकरणादिदोषप्रसक्तिः ।
+>
+> “Because the other [individual] is designated, there would follow the defect of failing to do what benefits [oneself], and so forth.”
+
+Its answer is:
+
+> अधिकं तु भेदनिर्देशात् ।
+>
+> “But [Brahman] is greater, because difference is taught.”
+
+Scripture explicitly distinguishes the creator and what is created:
+
+> अस्मान्मायी सृजते विश्वमेतत्तस्मिंश्चान्यो मायया सन्निरुद्धः ।
+>
+> “From this the possessor of *māyā* creates this whole universe; within it another is bound by *māyā*.”
+
+Statements of difference thus retain their natural sense as affirmed by the explicit *sūtras*. Unlike the opponent's desired account, they are not contradicted by perception or other means of knowing, but positively accord with them. Numerous uncontradicted scriptures independently convey that difference; the statements of shared reference and the negations of difference can be interpreted consistently with them. When, despite this, the opponent exhibits ignorance and other defects as belonging to Brahman, the reservoir of flawless auspicious excellences, he exhibits only his own hostility toward Brahman.
+
+The *Mokṣadharma* has already settled that the Supreme cannot fall into bondage, whereas the other self undergoes bondage and liberation:
+
+> तत्र यः परमात्मा तु स नित्यो निर्गुणो मतः । स तु नारायणो ज्ञेयः सर्वात्मा पुरुषो हि सः ॥
+> न लिप्यते कर्मफलैः पद्मपत्रमिवाम्भसा । कर्मात्मा त्वपरो योऽसौ मोक्षबन्धैः स युज्यते ॥
+>
+> “The supreme Self there is regarded as eternal and without the [material] qualities; He is to be known as Nārāyaṇa, the Person who is the Self of all. The fruits of action do not cling to Him, just as water does not cling to a lotus leaf. The other self, bound up with action, is joined to bondage and liberation.”
+
+Thus ends the rejection of the supposed scriptural implication requiring ignorance to be postulated in Brahman (verse 40).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 40 — The unity passages do not require imagining avidyā in Brahman (scans 227–228)**
+
+The opponent claims that an ignorance obscuring Brahman is indispensable to the meaning of **“That thou art” (*tat tvam asi*)** and similar texts. If Brahman is always perfectly pure while the embodied individual is ignorant and limited, the two seem impossible to identify. Therefore, says the opponent, the one pure Brahman must become known as a finite *jīva* through an unreal limiting condition. With the removal of the condition, the individual realizes identity with the original Brahman. A text describing Brahman as faultless is then interpreted as referring only to the **unqualified state after abstraction of ignorance**.
+
+The commentator rejects this as unnecessary and misleading. The unity sentences can be interpreted **without contradicting direct perception, inference, or the many passages teaching real distinctions**. In the qualified-nondual doctrine, the words “that” and “thou” can converge upon the Supreme who indwells the individual self, without abolishing the real dependence of the individual or transforming the divine essence into a deluded finite consciousness. The same Supreme is the innermost Self of the universe and of the individual, yet the dependent self is not numerically the Supreme in every respect.
+
+Accordingly, no scriptural need requires the postulation of a beginninglessly false ignorance actually resting in faultless Brahman. The commentator ends with an emphatic rebuke: when a coherent interpretation exists which preserves the other authoritative statements and the Supreme's countless excellent attributes, the urge to strip the Lord of every perfection looks like **unwarranted ill will toward the divine attributes**, not an unavoidable conclusion of the scriptures. The polemical point is that one should not introduce a pervasive metaphysical defect merely to maintain an exclusive reading of a single set of sentences. Verse 40 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.40 — Identity-texts do not require avidyā or a qualityless Brahman**
+
+**Sanskrit mūla**
+
+> शुद्धे ब्रह्मण्यविद्या न यदि न घटते तस्य जीवैक्यवादः  
+> तस्मान्निर्दोषतोक्तिर्निरुपधिदशया निर्वहेदित्ययुक्तम् ।  
+> प्रत्यक्षादिप्रमाणानुगुणबहुविधश्रुत्यबाधेन नेतुं  
+> शक्येऽप्यैक्यादिवाक्ये बहुगुणनिधये ब्रह्मणेऽसूयसि त्वम् ॥ ४० ॥
+
+**English translation of the verse**
+
+It is unreasonable to say that unless avidyā is admitted in pure Brahman, scripture cannot teach Brahman's identity with the jīva, and that declarations of Brahman's faultlessness apply only when Brahman is free from that limiting condition. Statements of identity can be interpreted without contradicting the many scriptural passages that accord with perception and other means of knowledge; yet you begrudge Brahman, the treasury of countless auspicious qualities, precisely those qualities.
+
+**English translation of the commentary**
+
+Svāmi here rejects the argument that the scriptural identity between Brahman and the jīva can be explained only by admitting avidyā in Brahman.
+
+The Advaitin argues: avidyā must be associated with Brahman. Otherwise statements such as:
+
+> तत्त्वमसि ।
+
+—“That thou art,”
+
+and
+
+> अयमात्मा ब्रह्म ।
+
+—“This self is Brahman,”
+
+cannot be explained. Brahman is qualityless, whereas the jīva appears to possess characteristics directly opposed to Brahman. In order to teach their identity, those individual characteristics must be unreal superimpositions, and avidyā is required as the defect responsible for the superimposition.
+
+Accordingly, the Advaitin says, scriptural declarations that Brahman is faultless apply to Brahman in the state free of avidyā. Other texts teach identity, and texts such as:
+
+> नेह नानास्ति किञ्चन ।
+
+—“Here there is no plurality whatsoever,”
+
+deny difference. Without avidyā, the identity of the apparently opposed jīva and Brahman could not be established.
+
+Svāmi rejects this line of reasoning. Scripture itself repeatedly teaches a distinction between the jīva and Brahman in every relevant state. In the waking condition it says:
+
+> तयोरन्यः पिप्पलं स्वाद्वत्ति ।
+
+“Of the two, the one eats the sweet fruit.”
+
+In connection with dream it says:
+
+> य एष सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः ।
+
+“That Person who remains awake among those who sleep, fashioning desire after desire...”
+
+In deep sleep and in the soul's departure from the body it says:
+
+> प्राज्ञेनात्मना संपरिष्वक्तो न बाह्यं किञ्चन वेद ।
+
+“Embraced by the intelligent Supreme Self, he knows nothing external,”
+
+and:
+
+> प्राज्ञेनात्मनाऽन्वारूढ उत्सर्जन् याति ।
+
+“Mounted upon or accompanied by the intelligent Supreme Self, he departs when leaving the body.”
+
+Even in liberation scripture says:
+
+> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ।
+
+“He enjoys all desired objects together with the omniscient Brahman.”
+
+Thus scripture clearly preserves the distinction between the jīva and Brahman in all states. The proposal that difference exists only in bondage but absolute identity arises in liberation is therefore not acceptable.
+
+When scripture says:
+
+> ब्रह्म वेद ब्रह्मैव भवति ।
+
+—“He who knows Brahman becomes Brahman,”
+
+the intended non-difference is similarity or attainment of likeness, as confirmed by texts such as:
+
+> परमं साम्यमुपैति ।
+
+—“He attains supreme likeness,”
+
+and:
+
+> मम साधर्म्यमागताः ।
+
+—“They have attained similarity of nature with Me.”
+
+Scripture also explicitly distinguishes the effect from the causal Brahman:
+
+> अस्मान्मायी सृजते विश्वमेतत् तस्मिंश्चान्यो मायया सन्निरुद्धः ।
+
+“From this the wielder of māyā creates the entire universe; in it another is bound through māyā.”
+
+Perception, inference, the ritual portion of the Veda, and numerous scriptural passages teaching qualified Brahman all support real distinction. It is therefore unreasonable to interpret a comparatively limited class of identity-statements in a way that overturns this entire body of evidence. The identity-passages can be explained without denying Brahman's attributes and without contradicting the texts teaching distinction.
+
+To attribute defects to a person who possesses qualities is called *asūyā*, malicious disparagement. Brahman is the treasury of countless auspicious qualities. To insist that He has no qualities at all, in the face of scriptural testimony, is precisely such disparagement, says Svāmi.
+</details>

@@ -355,3 +355,72 @@ title = "087 न ह्यक्षैः"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.312. Buddhi-sara, verse 87**
+
+**Mūla — Devanāgarī**
+
+> न ह्यक्षैः केऽपि वर्णाभ्यधिकमिह विदुर्वाचकं सावधानाः  
+> शब्दादर्थं प्रतीमस्त्विति च जनवचो नैकमन्यद्व्यनक्ति ।  
+> सामग्र्यैक्यादिनीत्या भवति मतिरियं तादृशे वर्णसंघे  
+> संभेदे वा पदानामिति न तदधिकः कोऽपि शब्दोऽपरोक्षः ॥ ८७ ॥
+
+**Translation of the verse**
+No attentive observer directly apprehends a signifying word over and above audible letters. The ordinary statement “We know a meaning from a word” does not reveal some additional unitary entity. Cognition of a collection of letters, or of collections of words, is accounted for by their common causal setting and their unity within apprehension. No further *sphoṭa* is therefore directly perceived.
+
+**Translation of Vedānta Deśika's commentary**
+Having established that Brahman is ultimately denoted by every word, the author now investigates the nature of a word itself. The theorists of *sphoṭa* say that letters, being many, cannot convey meaning. We nevertheless speak of understanding a meaning “from a word,” as though the word were one. Therefore they posit a single, unchanging *word-sphoṭa* distinct from the letters, which conveys the word's meaning; similarly they posit a *sentence-sphoṭa* distinct from the separate words, which conveys the complete sentence meaning.
+
+They further say that unity cannot belong merely to a collection of letters or words. The separate sounds lack identity both in place and time. Letters articulated through movements of the palate and other organs do not occur at a single place. If the fact that all are heard through one ear were enough to establish their spatial unity, every sound heard by that ear would form one word. Nor are the letters simultaneous, since speech successively articulates them. Accordingly, the *sphoṭa*-theorists posit a unitary word and a unitary sentence directly apprehended beyond the audible elements.
+
+The answer is that letters which have been learned through grammar and other instruction as communicating one meaning are gathered by a single cognition into a composite: that composite is the word. Similarly, words which communicate their respective parts of a single connected sentence meaning compose the sentence. The relevant unity concerns items assembled into a unity in cognition; it does not require identity of physical location or simultaneity. Hence no conflict arises, since neither a word-sphoṭa nor a sentence-sphoṭa distinct from these collections has been apprehended, and awareness of unity can otherwise be explained.
+
+Moreover, if letters and words collected in cognition were incapable of communicating meanings, they would equally be incapable of manifesting the alleged *sphoṭa*. The opponent would have to ask whether each letter manifests the *sphoṭa* separately or whether the collection does so, precisely the dilemma he raised against our account of conveying meaning. If he resolves this difficulty by accepting the cognitive combination of letters, why imagine a *sphoṭa* which has never been experienced? The known combined letters can convey the meaning directly.
+
+The verse sums up all this with “No one apprehends.” Does direct perception reveal the *sphoṭa*? No; no such perception occurs. Nor may it be supplied as something required to explain the phenomenon: the statement “From a word we understand a meaning” is already intelligible through combinations apprehended together. The analogy is with a causal complex (*sāmagrī*), where one need not invent some further separate causal thing beyond the collection of cooperating causes. Likewise, no unitary word- or sentence-sphoṭa need be imagined beyond the grouped letters or words. Thus ends the rejection of the alleged perceptibility of *sphoṭa* (87).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 87 — Against the doctrine of a separate indivisible *sphoṭa***
+
+The discussion turns back to language and the doctrine of *sphoṭa*. Some grammarians posit a unitary word-entity different from the successive audible letters. The letters arise one after another and disappear; the theorist claims that none singly, nor the temporal collection considered merely as a collection, can reveal a unitary word-meaning. A separate indivisible *sphoṭa* is therefore posited as the true revealer of meaning.
+
+The author objects that no such additional entity is experienced. What is heard are distinct letters and their ordered occurrence. The hearer learns their combination and recognizes the conventional expression, producing awareness of the associated meaning. The cognition “We understand the meaning from these sounds” does not show an independently apprehended entity beyond the sounds.
+
+A group can have an effect that an isolated member cannot bring about, because the conjunction, succession, and remembered relation of the members provide the relevant conditions. The inability of one isolated syllable to convey the entire meaning does not justify inventing a new imperceptible word apart from the series. The alleged *sphoṭa* lacks the needed independent proof.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.87 — No perceptible sphoṭa exists apart from phonemes**
+
+**Sanskrit mūla**
+
+> न ह्यक्षैः केऽपि वर्णाभ्यधिकमिह विदुर्वाचकं सावधानाः  
+> शब्दादर्थं प्रतीमस्त्विति च जनवचो नैकमन्यद्व्यनक्ति ।  
+> सामग्र्यैक्यादिनीत्या भवति मतिरियं तादृशे वर्णसंधे  
+> संभेदे वा पदानामिति न तदधिकः कोऽपि शब्दोऽपरोक्षः ॥ ८७ ॥
+
+**English translation of the verse**
+
+No attentive observer apprehends by the senses any meaning-bearing entity over and above the phonemes. Nor does the ordinary statement “we understand a meaning from a word” reveal some single thing different from familiar sounds. As in the cognition of one causal complex, the cognition of unity can arise with respect to a collection of phonemes or a connected collection of words. Therefore no additional word-entity beyond them is perceptually established.
+
+**English translation of the commentary**
+
+Svāmi now turns to the nature of the linguistic sound itself. Grammarians who advocate the doctrine of *sphoṭa* posit a word-entity distinct from the successively heard phonemes. They speak of *pada-sphoṭa*, a unitary word-sphoṭa, and *vākya-sphoṭa*, a unitary sentence-sphoṭa. According to them, the audible phonemes merely manifest sphoṭa, and sphoṭa itself conveys the meaning.
+
+Their argument runs as follows. The phonemes in a word are many. It appears difficult to say that several distinct sounds such as the phonemes of **घट** jointly constitute the single word that denotes a pot. Ordinary people nevertheless say, “We know the meaning from the word,” and experience the word as one. Hence, they argue, the many phonemes must reveal one unitary *pada-sphoṭa*, which then reveals the word-meaning. Likewise the several words of a sentence reveal a unitary *vākya-sphoṭa*, which reveals the sentence-meaning.
+
+They add that a mere “collection” of phonemes cannot account for the unity, because collections ordinarily possess unity through occupying one place or one time. The phonemes of a word are produced at different articulatory locations and arise successively, so they are neither all in one place nor simultaneous. Thus a distinct sphoṭa is allegedly required.
+
+Svāmi answers that no such entity is perceived. What grammar and linguistic practice identify as a word is a certain collection or ordered series of phonemes recognized as conveying one meaning; similarly, a sentence is a suitable complex of words. Our cognition of “one word” is explainable without positing a separately existing sphoṭa.
+
+A causal complex (*sāmagrī*) is spoken of as one even though it is nothing over and above its constituent causes. In the same way, a complex of phonemes may be cognized under a unitary description. Alternatively, the cognition of unity can take the collection itself as its object. On the first account the constituent phonemes are what we call the word; on the second, their ordered complex is so called. The particle **वा** in the verse allows these two explanatory possibilities.
+
+The sphoṭa theorist must also answer whether each phoneme individually manifests sphoṭa or whether all of them do so collectively. The same problems concerning succession and collectivity that he raises against the ordinary account reappear within his own theory. Since sphoṭa is not independently perceived, the mere cognition of unity in linguistic experience cannot establish it.
+</details>

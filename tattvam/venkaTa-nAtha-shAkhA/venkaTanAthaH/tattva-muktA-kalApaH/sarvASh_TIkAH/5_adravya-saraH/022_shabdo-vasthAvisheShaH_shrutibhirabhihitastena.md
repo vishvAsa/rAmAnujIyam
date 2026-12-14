@@ -237,3 +237,97 @@ title = "022 शब्दोऽवस्थाविशेषः श्रुत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.382. Guṇa-sara, verse 22**
+
+**Mūla — Devanāgarī**
+
+> शब्दोऽवस्थाविशेषः श्रुतिभिरभिहितस्तेन नैष स्वनिष्ठो  
+> व्योमादेश्चाविभुत्वात् क्वचिदपि न तु तत्सन्निधिस्तद्विदूरे ।  
+> साक्षादक्षाप्तिसाक्षात्कृत इति घटवद् द्रव्यमित्यप्यसारं  
+> साध्यात् प्राग्धेत्वसिद्धेर्न हि परमतवन्नाभसं श्रोत्रमत्र ॥ २२ ॥
+
+**Translation of the verse**
+Scripture teaches sound as a particular state, so it is not an independent substance. Since space and the other supporting realities do not reach every place in the relevant manner, their absence elsewhere explains why the corresponding sound is absent there. The inference “Sound is a substance like a pot because it is directly apprehended by a sense” is also unsound: the proposed reason is not established before the conclusion, for we do not accept the opponent's theory that the ear itself is space.
+
+**Translation of Vedānta Deśika's commentary**
+Other philosophers deny that sound is a **quality** at all and maintain that it is a **substance** in its own right. Deśika cites their opinion:
+
+> वर्णात्मकाश्च ये शब्दा नित्यास्सर्वगतास्तथा । पृथग्द्रव्यतया ते तु न गुणाः कस्यचिन्मताः ॥
+>
+> “Sounds consisting of phonemes are eternal and all-pervading; they are held to be distinct substances in themselves, not qualities of anything.”
+
+This assertion is contrary to scriptural, epic and Purāṇic accounts of sound as a **particular state of air or another material support**, and should therefore be rejected. “Not resting in itself” means that sound is **not an independent substantive bearer**. The limited extent of sound in a given location can be accounted for through the absence of the appropriate supporting matter in other locations. The fact that a particular sound is not heard everywhere is not a defect in this account, since the supporting space, air or other element in the relevant condition is not present in every location in just the same manner. It was explained earlier that the eternal realm may have sound even where ordinary material space is absent, because the relevant supporter there is not ordinary three-guṇa matter.
+
+An opponent proposes an inference: “Sound is a substance, because it is directly apprehended through contact with a sense organ, like a pot.” The author rejects this as insufficiently grounded. On the opponent's account, direct sensory contact of this special kind is secure **only if sound's independent substantiality is already established**; yet sound's substantiality is precisely what the inference is supposed to prove. The reason and conclusion thus depend on each other.
+
+Perhaps the opponent avoids the circle by invoking the Nyāya account: the **ear is space**, and sound is a quality of space, so sound stands in the needed immediate relation to the auditory faculty regardless of its substantiality. But then the establishment of the reason would rest on sound's being a **quality of space**, which contradicts the intended conclusion that sound is an independent substance. In either case the argument fails.
+
+In Deśika's own system the ear is **not identical with space** as assumed by that opposing theory. Hence the claimed direct relation in the proposed sense cannot be established by simply borrowing Nyāya's description of the auditory organ. This is the force of “For hearing is not spatial in that manner here.” Thus concludes the refutation of the substantiality of sound (22).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 22 — Against treating sound as an independently existing substance**
+
+**Sanskrit root verse (independent Rāmānujīyam Devanāgarī recension; readings require collation with the Kannada print):**
+
+> आत्मख्यातौ मतीनां मिथ इतरतया संविदन्या न सिध्येदन्योन्यार्थानभिज्ञाः कथमिव च धियो वादजल्पादि कुर्युः । मानाभासादिसीमा न कथमपि भवेद् ग्राह्यमिथ्यात्वसाम्यात् सर्वं तत्संवृतेश्चेन्न खलु सदितरा साऽपि तत्तन्नियन्त्री ॥ २२ ॥
+
+**English translation of the root verse:** On a theory that cognitions reveal only themselves, one cognition cannot establish any other cognition, and cognitions unaware of one another could not ground debate or communication. The boundary between valid and seeming evidence would likewise collapse if all objects were equally unreal. Invoking mere convention does not help, for such convention cannot determine these distinctions unless it has a real and intelligible basis.
+
+
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> शब्दोऽवस्थाविशेषः श्रुतिभिरभिहितस्तेन नैष स्वनिष्ठो व्योमादेश्चाविभुत्वात् क्वचिदपि न तु तत्सन्निधिस्तद्विदूरे ।  
+> साक्षादक्षाप्तिसाक्षात्कृत इति घटवद् द्रव्यमित्यप्यसारं साध्यात् प्राग्घेत्वसिद्धेर्न हि परमतवन्नाभसं श्रोत्रमत्र ॥ २२ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Scripture describes sound as a particular state, not an independently existing substance. Since space and the other relevant things are not established as omnipresent in the manner alleged, mere proximity cannot explain sound heard from afar. Nor does direct sense apprehension make sound a substance like a pot: the inferential reason is not established prior to its conclusion, and the ear is not thereby proved to be spatial substance.
+
+
+The author now addresses the Mīmāṃsaka position associated here with the Bhāṭṭa school. The Vedic descriptions treat sound as a condition, alteration, or characteristic of an underlying entity. They do not describe sound as a sixth element independently produced in creation. The cosmological descriptions enumerate space and the other elements, while passages grouping sound with touch, form, taste, and smell display it among sensory qualities. This supports the conclusion that sound depends upon another thing as its bearer, whereas a substance is understood as capable of functioning independently in the relevant sense.
+
+**Objection.** On this view space is not infinitely pervasive and is not present everywhere. If sound requires an elemental support, should sound not be absent wherever space and its associated conditions are absent? **Reply.** Precisely: a worldly material sound is not admitted there where its material supports are unavailable. In the supreme abode there may be nonmaterial sound, distinct from sound produced by primordial matter; this does not make *material* sound universally present.
+
+A further inference is proposed: “Sound is a substance, because it is grasped by a sense through immediate contact, like a pot.” The author replies that the reason is not established independently of the desired conclusion. Whether the relation of auditory cognition to sound is immediate or mediate depends upon whether sound is a substance or a dependent quality. If sound is a non-substance, perception may occur through a chain of relation to its support. To declare the connection immediate in advance is to assume the very point being proved. If the reason is defended solely by the same inference, the argument becomes circular.
+
+**Objection.** The Naiyāyika holds that sound is a quality of space and that the ear, too, is an instance or delimitation of space. In that case there is an immediate relation between sound and its auditory organ. **Reply.** This is not our account of the ear. The eleven sense organs arise in the system of material evolution from *ahaṃkāra*, as explained earlier; the auditory faculty is not literally a portion of space in the Naiyāyika sense. The inference therefore cannot import the rival theory of the organ while claiming to prove sound's independent substantiality on our accepted premises. The purported immediate connection remains unestablished, and the conclusion does not follow.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.22 — Sound is a state of a substance, not an independent substance**
+
+**Sanskrit mūla**
+
+> शब्दोऽवस्थाविशेषः श्रुतिभिरभिहितस्तेन नैष स्वनिष्ठः  
+> व्योमादेश्चाविभुत्वात् क्वचिदपि न तु तत्सन्निधिस्तद्विदूरे ।  
+> साक्षादक्षाप्तिसाक्षात्कृत इति घटवद्द्रव्यमित्यप्यसारम्  
+> साध्यात् प्राग्धेत्वसिद्धेर्न हि परमतवन्नाभसं श्रोत्रमत्र ॥ २२ ॥
+
+**English translation of the verse**
+
+Scripture presents sound as a particular state of a substance; hence it does not subsist independently. Since ether and the other relevant substrates are not all-pervasive in the required sense, sound need not be present where the supporting substance is absent. Nor does the fact that sound is directly apprehended through the sense prove that it is a substance like a pot, for the proposed reason is unestablished before the conclusion. In this system the ear is not simply a portion of ether as in the rival doctrine.
+
+**English translation of the commentary**
+
+Mīmāṃsakas cited in the commentary maintain that sound is an independent substance. A verse expressing their view is:
+
+> वर्णात्मकाश्च ये शब्दाः नित्याः सर्वगतास्तथा ।  
+> पृथग्द्रव्यतया ते तु न गुणाः कस्यचिन्मताः ॥
+
+“The sounds whose nature is constituted by phonemes are eternal and all-pervading; they are separate substances and not qualities of anything.”
+
+Svāmi rejects this. Sound is a particular state (*avasthā-viśeṣa*) of a substance, as known from Veda, Purāṇa, smṛti, and itihāsa. It does not exist unsupported.
+
+A further objection argues that, if sound resides in ether, the absence of ordinary material ether in the supreme realm would imply the absence of sound there. This does not follow. In this tradition the material ether of the created world is not the sole possible support of sound; the eternal realm has its own non-material “supreme ether” (*paramākāśa*), and sound can exist there in the appropriate non-material form.
+
+The Mīmāṃsaka also argues that sound must be a substance because it is directly apprehended through immediate contact with the sense of hearing, just as a pot is directly perceived. Svāmi replies that the inference is circular or suffers from an unestablished reason. The relevant kind of direct relation would itself become established only after sound's substantiality were already proved. It therefore cannot function as an independent reason establishing substantiality.
+
+Nyāya avoids part of this difficulty by treating the organ of hearing as ether itself, but that is not the present system. Here the auditory organ is a product of sāttvika ahaṃkāra, whereas material ether is a product of tāmasa ahaṃkāra. Thus the Nyāya account of the relation between ear and sound cannot simply be imported. Sound remains a non-substantial state of an appropriate bearer.
+</details>

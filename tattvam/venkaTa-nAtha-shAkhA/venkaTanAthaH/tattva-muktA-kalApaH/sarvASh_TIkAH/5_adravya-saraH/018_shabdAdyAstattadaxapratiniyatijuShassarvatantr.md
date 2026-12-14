@@ -186,3 +186,73 @@ title = "018 शब्दाद्यास्तत्तदक्षप्र�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.378. Guṇa-sara, verse 18**
+
+**Mūla — Devanāgarī**
+
+> शब्दाद्यास्तत्तदक्षप्रतिनियतिजुषस्सर्वतन्त्रप्रसिद्धास्तैरेकद्व्यादिसंख्यैर्द्युपवनहुतभुग्वारिभूम्यस्समेताः ।  
+> पञ्चीकारादिनैषां विनिमितगुणता व्योमनैल्पादिबोधे  
+> तद्योगात्तत्र तत्तद्गुणजनिरिति चेन्नान्यथाऽत्रोपपत्तेः ॥ १८ ॥
+
+**Translation of the verse**
+Sound and the other sensible qualities, each determined by its own sense faculty, are acknowledged by all schools. Space, air, fire, water, and earth bear them in successively greater numbers. Through the processes of fivefold combination and the like, one element can present qualities associated with others. The appearance of blue in the sky does not require an intrinsic blue property to arise there merely through contact with another element; it has a different adequate explanation.
+
+**Translation of Vedānta Deśika's commentary**
+The author next establishes the regular relations between the qualities beginning with **sound**, the senses that apprehend them, and their substantive supports; he also indicates how apparently foreign qualities may be experienced under adventitious conditions.
+
+All schools acknowledge that **sound is apprehended by hearing**, and the remaining sensible qualities by their corresponding faculties. The five elements beginning with space and ending with earth bear successively increasing numbers of those qualities; this distribution is supported by scripture and by observation. Where an elementary component appears to have a quality ordinarily associated with another, **fivefold combination** (*pañcīkaraṇa*) and related processes account for its presence in compounded bodies.
+
+As an example, the **blue appearance of the sky** can arise because of the association of the perceived region with gross material elements such as compounded earth. One should similarly analyze expressions such as “warm water” or “fragrant air”: they describe a special association with something that actually carries the heat or fragrance. There is no reason in these instances to invent a **new intrinsic property of the other element** supposedly produced there merely because of the association. That would multiply causal assumptions without necessity.
+
+Consequently ordinary expressions such as “red sky” or “smoky directions” are **conditioned** or dependent upon adjuncts (*aupādhika*), not straightforward accounts of fundamental elemental properties. A supplied illustration compares the expression “dirty cloth” with the perception “yellow conch”: a conch that is not yellow in itself may appear yellow because of a distorting condition. Likewise the apparent heat of water or the apparent color of a region does not automatically establish the new intrinsic property attributed to it. Thus concludes the regular distribution of sensible qualities and their instruments of perception (18).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 18 — The five sensory qualities and their arrangement among the elements**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> शब्दाद्यास्तत्तदक्षप्रतिनियतिजुषस्सर्वतन्त्रप्रसिद्धास्तैरेकद्व्यादिसंख्यैर्द्युपवनहुतभुग्वारिभूम्यस्समेताः ।  
+> पञ्चीकारादिनैषां विनिमितगुणता व्योमनैल्यादिबोधे तद्योगात्तत्र तत्तद्गुणजनिरिति चेन्नान्यथाऽत्रोपपत्तेः ॥ १८ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Sound and the other sense qualities, recognized across philosophical systems, correspond to their respective senses; space, air, fire, water, and earth possess them in increasing combinations. Their qualities are not fabricated anew merely by the process of fivefold combination. Appearances such as blue sky can be accounted for without assuming that sky actually possesses blue color.
+
+
+Sound, touch, visible color or form, taste, and smell are each apprehended by their appropriate sense organ; the differentiation of senses according to their objects is acknowledged throughout the philosophical traditions. These sensory qualities are assigned to the five elements in progressively increasing numbers. Space (*ākāśa*) is associated with sound. Air is associated with sound and touch. Fire bears sound, touch, and visible form. Water bears those three and taste. Earth possesses all five, including smell. This is the customary sequence of one, two, three, four, and five sensory qualities.
+
+Yet experience raises a question. We speak of the blueness of the sky and seem to apprehend qualities in elements to which the above arrangement does not originally assign them. This does not overturn the order of elements and qualities. Through *pañcīkaraṇa*, the mutual combination of elemental constituents, and through close contact among the elements, a quality that belongs originally to one may be presented in conjunction with another. The apparent blue color of the sky is explained by the relevant composite conditions; similarly, an odor apprehended in connection with other elements can arise from their contact with earth's constituents.
+
+**Objection.** Why not say simply that contact with another element produces the corresponding new quality in the contacted element itself? **Reply.** There is no need to multiply basic qualities in contradiction of the cosmological sequence if elemental combination already explains the perceptual facts. The established ordering follows the manner of creation; a circumstance arising from admixture need not destroy that distribution. Thus the systematic distinction is preserved without denying what the senses present.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.18 — The elemental qualities and pañcīkaraṇa**
+
+**Sanskrit mūla**
+
+> शब्दाद्यास्तत्र दक्षप्रतिनियतिजुषः सर्वतन्त्रप्रसिद्धाः  
+> तैरेकद्व्यादिसंख्यैर्द्युपवनहुतभुग्वारिभूम्यः समेताः ।  
+> पञ्चीकारादिनैषां विनिमितगुणता व्योमनैल्यादिबोधे  
+> तद्योगात् तत्र तत्तद्गुणजनिरिति चेन्नान्यथात्रोपपत्तेः ॥ १८ ॥
+
+**English translation of the verse**
+
+Sound and the other sensible qualities, each restricted to its appropriate sense-organ, are recognized by all systems. Ether, air, fire, water, and earth possess them respectively in sets of one, two, three, four, and five. Through pañcīkaraṇa and related processes, portions of one element occur within another, so that qualities belonging to those portions may be cognized there, as in the cognition of blue in the sky. It is not necessary to say that a new quality is produced in the host element merely through contact with another element, for the cognition can be explained otherwise.
+
+**English translation of the commentary**
+
+The previous verse discussed properties known principally through śāstra. Here Svāmi treats the familiar sensible qualities of the five elements.
+
+Sound, touch, color, taste, and smell are known through their respective senses and are accepted across philosophical systems. Ether possesses sound; air possesses sound and touch; fire possesses sound, touch, and color; water possesses those three plus taste; earth possesses all five, including smell.
+
+Because of *pañcīkaraṇa* and related processes of elemental combination, a gross element contains portions of other elements. This explains why a quality naturally belonging to one element can be cognized in a composite dominated by another. The commentary gives the example of the apparent blueness of the sky: the color belongs to the earthy or other material component present in the gross composite, not to pure ether as such. Similarly heat experienced in water, or yellow seen in a conch under certain conditions, can be explained through the qualities of associated material components.
+
+It is therefore unnecessary to posit that contact with another element literally produces a new intrinsic quality in the host element. One can preserve the established restriction of the elemental qualities while explaining such mixed cognitions through the presence and apprehension of the relevant constituent. Thus the traditional assignment of sound and the other qualities to their respective elements remains intact.
+</details>

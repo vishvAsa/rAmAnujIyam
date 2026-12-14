@@ -202,3 +202,70 @@ title = "096 सत्याद्युक्तिः प्रकृष्ट
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.321. Buddhi-sara, verse 96**
+
+**Mūla — Devanāgarī**
+
+> सत्याद्युक्तिः प्रकृष्टद्युतिरुदुपतिरित्यादिवद्वस्तुमात्रं  
+> ब्रूते लक्ष्मोक्तिभावादिति यदि न तथा स्वोक्तिबाधादिदोषात् ।  
+> रोधस्सद्वाक्यभावाद्भवति च कथितोदाहृतिस्साध्यहीना  
+> प्रश्नोक्तेश्चाविशिष्टं न विषय इति नापृष्टजल्पोपहासः ॥ ९६ ॥
+
+**Translation of the verse**
+The opponent may say that statements beginning “Truth…” merely state an entity without distinctions, since they are definitions, like “The brilliantly shining one is the moon.” Not so: the proposal contradicts itself and is exposed to other objections. It is opposed by valid affirmations of qualified meaning, while the alleged example does not possess the property to be proved. Nor can the opponent complain that the reply describes what was never asked: the original question itself concerns a differentiated object.
+
+**Translation of Vedānta Deśika's commentary**
+Unable to accept the preceding reasoning, the illusionist opposes it by an inference: “The scriptural expression beginning with ‘Truth’ conveys an indivisible, undifferentiated thing, because it is a defining sentence, just as ‘The brilliantly shining one is the moon’ is a defining sentence.” He adds that the latter cannot fail to refer to the very essence of the moon, because brilliance belongs to that very thing. Furthermore, if someone asks “Which is the moon?” the answer must be to the question actually asked; otherwise one would commit the fault exemplified by “Asked about mangoes, he speaks about *kovidāra* trees.” The opening of the verse, through “If,” reports this argument.
+
+The response is “Not so,” because of the contradiction between the opponent's own expressions. To call an utterance a **definition** is to admit that it teaches a distinctive property, whereas to claim that it communicates a mere entity devoid of features denies distinctive properties. A definition makes known an uncommon identifying character; how could an expression communicating that character signify something without any characteristics whatsoever? The expression “and the rest” includes contradictions with the opponent's own teachers and with scripture.
+
+There are also opposing inferences, such as “The statement beginning with ‘Truth’ communicates a qualified entity because it is a meaningful sentence,” and related arguments. These enjoy the support of appropriate reasoning and accordingly either obstruct the proposed inference or directly defeat it. The alleged example is itself without the proposed property: “The brilliantly shining one is the moon” certainly communicates an entity qualified by its distinctive luminosity. Otherwise the relation of an identifying mark would not operate and the hearer would never come to know which object is meant by “moon.”
+
+What about the allegation of answering an unasked question? The answer is that no such fault occurs. The questioner already understands generally what the term “moon” signifies and seeks the **distinctive property** that identifies the moon among other things. The speaker supplies that very property. Both question and answer therefore concern a qualified entity. The same holds of explanatory statements about Brahman: they do not communicate a contentless entity by enumerating the marks through which it is known. Thus concludes verse 96.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 96 — Common reference does not disclose an utterly featureless reality**
+
+A related nonqualified nondualist argument says that because two different expressions refer to one thing, the differences conveyed by them must ultimately be eliminated, leaving a featureless substrate. The author rejects this conclusion. Ordinary coreference does not require the abolition of the qualifications through which the common referent is recognized. “Blue pot” is not understood as an entity from which both blue and pot-character have vanished. The existence of one qualified substance is perfectly compatible with distinguishable real attributes.
+
+The opponent's proposed reading would transform ordinary statements into sources of undetermined content and make differences between expressions disappear. If the words conveyed only an undifferentiated something, the distinctions that make one sentence informative and another false would be lost. The ordinary experience of a qualified object is therefore an inappropriate example for a supposedly featureless being revealed by removing every qualification.
+
+The same objection applies to attempts to treat declarative statements about a thing as if they communicated only bare reality without their stated determinations. The meaning of a word and the intention of its utterance depend upon the features actually disclosed. A doctrine of an entirely unqualified object cannot be supported by examples whose intelligibility depends on qualification.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.96 — Definitional sentences do not reveal a bare, qualificationless reality**
+
+**Sanskrit mūla**
+
+> सायाद्युक्तिः प्रकृष्ट द्युति रुहुपतिरित्यादिवत् वस्तुमात्रम्  
+> ब्रूते लक्ष्मोक्तिभावादिति यदि, न तथा, स्वोक्तिबाधादि द्दोषात् ।  
+> रोधः सद्वाक्यभावात् भवति च कथितोदाहृतिः साध्यहीना  
+> प्रश्नोक्तेश्चाविशिष्टं न विषय इति नापृष्टजल्पोपहासः ॥ ९६ ॥
+
+**English translation of the verse**
+
+If one says that expressions such as “satya,” because they form a statement of definition, denote the bare entity alone, just as “the lord of the night is of surpassing brilliance” is said merely to identify the moon, this is not so. Such a view is afflicted by contradiction with one’s own statements and other defects; it is opposed by the contrary thesis that these are meaningful sentences; the example adduced lacks the very property to be proved; and the question itself does not concern an unqualified entity. Hence there is no occasion for the ridicule that an answer is speaking of what was not asked.
+
+**English translation of the commentary**
+
+The preceding discussion rejected in general the Advaita claim that co-referential sentences ultimately convey a distinctionless reality. Here Svāmi addresses the more specific contention that sentences such as **सत्यं ज्ञानमनन्तं ब्रह्म** are definitional statements and therefore reveal only Brahman’s bare essence.
+
+The objection runs as follows. A definition such as **प्रकृष्टप्रकाशः चन्द्रः**, “the moon is that which possesses extraordinary brilliance,” is said merely in answer to “what is the moon?” Its purpose, the Advaitin argues, is simply to point out the thing itself. So too “Brahman is reality, knowledge, infinity” should reveal only Brahman’s bare essence and not real qualifying attributes. Otherwise the reply would go beyond the question, like the proverbial answerer who, when asked about mangoes, begins speaking about another fruit.
+
+Svāmi rejects this reasoning. To call a sentence a *lakṣaṇa-vākya*, a definitional sentence, while also claiming that it conveys no distinguishing feature is self-contradictory. A definition functions precisely by stating what distinguishes its object. Even to say that the “essence” is what is revealed already attributes to that essence the property of being revealed; thus the attempt to exclude all qualification defeats itself.
+
+The view also conflicts with the teaching of the Advaitin’s own predecessors wherever they acknowledge meaningful predicates, and more importantly with śruti passages that explicitly present Brahman as possessed of attributes. Against the thesis that the *satya* sentence reveals a qualificationless Brahman there is also a *satpratipakṣa*: the contrary inference that, being a meaningful and well-formed sentence like ordinary meaningful sentences, it conveys a qualified object. The arguments for qualified reference are moreover strengthened by ordinary linguistic usage and are therefore not weaker than the proposed Advaita inference.
+
+The example of the moon does not help. The sentence “the moon is of extraordinary brilliance” succeeds in identifying the moon precisely by connecting the moon with the distinguishing feature stated in the definition. If no such relation were conveyed, the sentence could not generate knowledge of which object is intended.
+
+Nor does the reply introduce something that was not asked. The questioner already knows the moon in a general way and asks for the differentiating characteristic by which it is to be singled out. The answer therefore supplies exactly what was sought. Both the question and the answer concern a qualified object, not an absolutely indeterminate essence. Thus these Vedic definitional statements too reveal Brahman as qualified.
+</details>

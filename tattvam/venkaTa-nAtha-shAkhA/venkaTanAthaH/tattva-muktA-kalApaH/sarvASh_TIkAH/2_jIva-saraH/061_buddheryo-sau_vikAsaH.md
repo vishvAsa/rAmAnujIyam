@@ -679,3 +679,72 @@ title = "061 बुद्धेर्योऽसौ विकासः"
 
 इति [[मुत्तधीविकासस्य|मुक्त-धी-विकासस्य]] नित्यत्वम् ।
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.131. Why liberated knowledge remains infinitely expanded (verse 61)**
+
+**Mūla — Devanāgarī**
+
+> बुद्धेर्योऽसौ विकासः कबलितनिखिलोपस्कृतब्रह्मतत्त्वः  
+> स प्राक्चेन्नित्यमुक्तिर्न यदि कथमसौ नश्वरत्वं न गच्छेत् ।  
+> मैवं प्रध्वंसवत्ते स खलु मम तथा शौनकाद्युक्तनीत्या  
+> शान्ताशेषापराधे न च भवति पुनस्तत्र सङ्कोचहेतुः ॥ ६१ ॥
+
+**Translation of the mūla**
+
+“If the expansion of knowledge embracing Brahman with every perfection already existed before liberation, liberation would have existed eternally. If it begins then, how can it escape destruction?” Not so. Even your doctrine recognizes destruction as beginning at a time without subsequently ending. In ours, as taught by Śaunaka and others, once every offense is appeased no further cause remains to constrict the expanded knowledge.
+
+**Translation of the author's commentary**
+
+The soul travels the divine path and experiences Brahman qualified by every perfection through the fully expanded state of its knowledge. An objector asks whether that expansion is beginningless or newly attained. If beginningless, it would never have been bound. If newly attained, whatever begins must perish and the supposed release would be temporary. “Not so” replies that this confuses the opponent's premises with our doctrine. The opponent himself accepts that a destruction begins at a given time but has no end; why, then, may a positive condition not also begin and continue? If the opponent claims that only destruction can have that temporal character by logical necessity, the contrary scripture that would be violated by perishable liberation supplies a corresponding necessity in our account. We also understand what is called absence in terms of distinct positive states rather than an independent annihilating entity.
+
+“Śaunaka and others” refers to tradition that knowledge, once every opposing factor is removed, remains permanently manifest with the capacity to know everything according to the Lord's intention. Scripture about the liberated declares that he beholds the highest Person and sees all things; no limiting clause restricts the duration of that vision. Cognition's continuous exercise follows naturally when no contracting obstruction remains. Could the freed person generate fresh actions that again contract knowledge? “Every offense appeased” replies that action producing a new contraction presupposes karma; someone from whom all karma has ceased cannot create such an obstruction. [End of verse 61: Permanence of the liberated soul's expanded knowledge.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 61 — Why the expansion of knowledge in liberation is everlasting (scan 165; continues)**
+
+The attainment of the Supreme Lord is followed by the full expansion of the liberated self's **attributive consciousness** (*dharma-bhūta-jñāna*). The Lord, possessed of both his manifestations or domains (*ubhaya-vibhūti*), becomes available to the fully unobstructed experience of the self. An opponent poses a dilemma: if this unrestricted cognition existed in the same form from the beginning, there never would have been bondage and all selves would eternally be liberated. But if the expansion arises only upon liberation, is it not a new acquisition which, like every new condition, can eventually cease? In that case liberation would not be an unsurpassable and permanent end.
+
+The reply rejects the inference that everything commencing at a particular time must later perish. Even the opponent recognizes, in the example of *pradhvaṃsābhāva* (subsequent nonexistence), a state said to begin after the destruction of a thing without necessarily having its own later destruction. Further, the commentator appeals to an illustration attributed to Śaunaka in the Viṣṇu Purāṇa: **brightness is natural to a jewel or mirror**, yet while dirt covers it the brightness cannot manifest fully. Removal of the dirt does not manufacture a new intrinsic nature of luminosity; rather, what naturally belonged to the thing becomes clear and unobstructed.
+
+Similarly the individual self naturally possesses consciousness. During bondage its range is constricted by the obstructive force of karma. When all such obstruction is removed, consciousness expands into its natural fullness. The expansion is not a new unrelated property acquired from outside, and there is no reason for it to fade as though it were a perishable imposed condition. The commentator adds that once **all offenses and their binding effects are quieted**, the original cause of contraction is absent; it cannot simply return without a new cause. The sentence and its proof continue on the following scan.
+
+**Verse 61 — Conclusion: nothing remains to recontract liberated knowledge (scan 166)**
+
+When every offense and the karmic causes of bondage have been removed, there is no remaining condition capable of contracting the liberated self's knowledge. Knowledge is by nature illuminating. Light from a lamp naturally spreads, though a wall may prevent its rays from reaching beyond that wall. The obstacle is adventitious; illumination and expansion belong to the nature of light. Likewise consciousness naturally expands, whereas *karma* imposes an obstruction during embodied existence. Once that obstruction has been eliminated through the appropriate means, the natural expansion endures permanently. No new bondage arises to impose contraction. This completes the account of everlasting liberation in verse 61.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.61 — The expansion of knowledge in liberation does not perish**
+
+**Sanskrit mūla**
+
+> बुद्धेर्योऽसौ विकासः कबलितनिखिलोपस्कृतब्रह्मतत्त्वः  
+> स प्राक् चेन्नित्यमुक्तिर्न यदि कथमसौ नश्वरत्वं न गच्छेत् ।  
+> मैवं प्रध्वंसवत्ते स खलु मम तथा शौनकाद्युक्तरीत्या  
+> शान्ताशेषापराधे न च भवति पुनस्तत्र संकोचहेतुः ॥ ६१ ॥
+
+**English translation of the verse**
+
+“That expansion of knowledge which apprehends Brahman together with all the realities that qualify Him—if it existed previously, eternal liberation would follow; if it did not previously exist, how could it avoid being perishable? Not so. Just as, in your own system, a destruction may arise and yet not itself be destroyed, so too in mine, according to the teaching of Śaunaka and others. Once every offense has been brought to an end, there is no further cause there for a contraction of knowledge.”
+
+**English translation of the commentary**
+
+Svāmi now explains the character of the complete Brahman-experience attained by one who reaches liberation. Mokṣa is described as the full expansion (*vikāsa*) of the jīva's dharmabhūta-jñāna, by which Brahman is experienced together with all the realities that form His modes or attributes.
+
+An objection is raised. Did this unrestricted expansion of knowledge exist before liberation or not? If it already existed, the jīva should always have been liberated and there would have been no bondage. If it did not exist before and comes into existence only through upāsanā and liberation, then, like anything produced, it should be liable to destruction. How then can liberation be eternal?
+
+Svāmi replies that being newly manifested does not by itself require later destruction. The opponent himself accepts cases in which a state comes about but does not subsequently disappear—for example, *pradhvaṃsa*, the posterior absence or destruction of something, which is held to begin after the destruction of its counter-positive and thereafter to continue.
+
+Similarly, in the Siddhānta, the expansion of the jīva's knowledge becomes manifest when the karmic obstruction has been removed and nevertheless need never contract again. This is supported by the teaching of Śaunaka and other authorities.
+
+The reason is decisive: contraction of the jīva's knowledge in saṃsāra is caused by karma, sin, and the Lord's corresponding restrictive dispensation. In liberation all such offenses and karmic causes have been completely extinguished. Once the cause of contraction no longer exists, there is nothing that could again produce contraction. Therefore the expansion of knowledge may have a beginning as a manifested state without having an end, and renewed saṃsāra does not follow.
+</details>

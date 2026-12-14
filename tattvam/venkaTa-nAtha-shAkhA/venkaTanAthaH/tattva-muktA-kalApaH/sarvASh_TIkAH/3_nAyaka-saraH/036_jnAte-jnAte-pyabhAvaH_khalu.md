@@ -620,3 +620,93 @@ title = "036 ज्ञातेऽज्ञातेऽप्यभावः ख
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.181. Nāyaka-sara, verse 36**
+
+**Mūla — Devanāgarī**
+
+> ज्ञातेऽज्ञातेऽप्यभावः खलु दुरवगमस्संविदस्ते न [वेद्यं] भावः  
+> स्यादज्ञानं यदीहाप्यपरिहृतमिदं तद्विरोधादिसाम्यात् ।  
+> तुल्यैवाकारभेदात् परिहृतिरुभयोः कॢप्तिरत्राधिका ते  
+> मुग्धोऽस्मीत्यादिसाक्षात्कृतिरपि नियतं तत्प्रतिद्वन्द्विगर्भा ॥ ३६ ॥
+
+**Translation of the verse**
+
+You say: “The absence of cognition is difficult to establish whether cognition is already known or remains unknown; therefore ignorance must be a positive entity.” But that difficulty persists in your own theory, because of the same requirements concerning opposition and the like. Both positions can answer the difficulty by distinguishing the relevant forms of cognition; yours alone adds an unnecessary postulate. Even the immediate awareness expressed in “I am bewildered” necessarily involves the cognition opposed to the bewilderment.
+
+**Translation of Vedānta Deśika's commentary**
+
+An objection is introduced: “The ignorance manifested directly to the witnessing self must be positive in nature, for the prior absence of knowledge cannot readily be apprehended.” This is indicated by “whether [knowledge is] known.” The proposed reasoning is as follows. An absence is determined through its locus and its counterpositive, that whose absence is asserted. Here the counterpositive is knowledge. The absence of **all** knowledge could never be apprehended at any time, for both the cognition of that absence and the cognitions of its locus and counterpositive would themselves exist. If instead one proposes that the prior absence of a different cognition restricted to some particular object is readily apprehended, that too is questioned: the presence or absence of the particular cognition itself makes the apprehension of its absence difficult. Moreover, how could an absence established by the sixth means of knowledge, *anupalabdhi* (nonapprehension), become the object of immediate awareness? In the case of an ignorance that is positive, by contrast, there would supposedly be no conflict between being and nonbeing and none of these further objections.
+
+The verse indicates the opponent's expected success with “therefore,” but answers that the same difficulty attends the opponent's own postulate: “here too.” The reason is “because of opposition and the like.” Positive ignorance, too, is opposed to knowledge, since it is admitted to be destroyed by knowledge. The expression “and the like” includes its dependence on a particular object and on the corresponding relational terms. In other schools, an absence, too, can be the object of immediate awareness. Even if nonapprehension is called a sixth *pramāṇa*, the alleged incompatibility works equally against the positive theory: nonapprehension, treated there as a means of knowledge, must itself be ascertained by some means of knowledge. And if the prior absence of knowledge is apprehended by that means, how can it exist while there are cognitions of its locus and counterpositive?
+
+One might reply that no such apprehension of the absence of knowledge takes place even through that means. This will not do: someone who argues that the absence of knowledge is hard to apprehend has already apprehended the very absence of knowledge about which he argues. Otherwise how could he later take a particular valid cognition as the subject of the inference, “it is preceded by something other than its own prior absence,” or take Devadatta's valid cognition as the subject and speak of what is other than its absence in Devadatta?
+
+The opponent asks: “When apprehending positive ignorance, what need is there for a cognition of something other than it? It does not depend upon a counterpositive and so forth.” This also fails. When something is apprehended **as ignorance**, whether it is conceived as other than knowledge, opposed to knowledge, or as its absence, the apprehension cannot be independent of the contrasted cognition and its relevant relational terms.
+
+A further proposal distinguishes generic and specific apprehension. An object in general, serving to delimit ignorance, is said to be apprehended by the consciousness of the witness, which embraces both what is known and what is unknown; a particular valid cognition, by apprehending that object specifically, destroys the positive, beginningless ignorance. The reply is “the answer is the same through the distinction of forms.” The absence-theory also recognizes a corresponding cognition of the counterpositive, distinguished in just this manner; there is therefore no contradiction peculiar to it. If both accounts can meet the difficulty, why reject the other and adopt this one? “Your postulation is additional”: the account through absence must be accepted on grounds of simplicity, rather than multiplying entities needlessly.
+
+Perhaps the opponent will say: “The foregoing reciprocal objection applies only when a counterpositive is necessarily required. But ignorance is immediately disclosed by the witness in its own nature in such experiences as ‘I am bewildered’ (*mugdho 'smi*) and ‘I am confused’ (*mūḍho 'smi*); hence there is no difficulty.” The answer is “I am bewildered, and the like.” Words such as *moha* (bewilderment) are established in these contexts as signifying a lack of cognition. Their meaning is therefore delimited by a counterpositive cognition directed toward an object. The mere absence of an overt negative particle from the word does not establish independence from such a cognition—any more than analogous words such as “dissolution” could do so. Thus ends the refutation of the alleged direct perception of positive ignorance (verse 36).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 36 — Ignorance alleged to be a positive entity is not established by experience (scans 222–223)**
+
+Some nondualists say that ignorance must be a **positive thing (*bhāva-rūpa-ajñāna*)**, not a mere absence of knowledge. They appeal to the recollection after deep sleep, “I did not know anything.” An absence of knowledge, they argue, could be known only through awareness of the absent cognition as its counterpositive; but if such a cognition had been present, one could not remember complete ignorance. Thus deep sleep seems to reveal a special positive condition called ignorance.
+
+The commentator answers that when a person says **“I knew nothing”**, what is denied is knowledge of **external objects**, not the permanent reality of the self. A sleeper, a person who has fainted, or someone impaired by a condition of stupor does not manifest awareness of external particulars; afterward that person may correctly remember the absence of such object-cognition. Nothing requires a positively existing ignorance distinct from the lack or contraction of the self's **attributive consciousness (*dharma-bhūta-jñāna*)**. The self itself remains self-revealing; the failure is in the cognitive presentation of external objects.
+
+The opponent also invokes coexistence of cognition and ignorance: one can be conscious of an inability to know objects. But this does not show that **one and the same cognition** simultaneously possesses an object and is ignorant of that object in the same respect. The object of the awareness that one lacks external knowledge differs from the external object whose knowledge is lacking. Nor has a supposed universal positive darkness of consciousness been established. According to the nondualist's own account, no separate *dharma-bhūta-jñāna* is recognized as a real attribute of the self, and therefore the positive ignorance would threaten to qualify the very self whose pure consciousness is said to exclude all opposing conditions. The inference from deep-sleep recollection fails to prove the required positive ignorance. Verse 36 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.36 — Perception does not establish avidyā as a positive entity**
+
+**Sanskrit mūla**
+
+> ज्ञातेऽज्ञातेऽप्यभावः खलु दुरवगमः संविदस्तेन भावः  
+> स्यादज्ञानं यदीहाप्यपरिहृतमिदं तद्विरोधादिसाम्यात् ।  
+> तुल्यैवाकारभेदात् परिहतिरुभयोः क्लृप्तिरत्राधिकाते  
+> मुग्धोऽस्मीत्यादिसाक्षात्कृतिरपि नियतं तत्प्रतिद्वन्द्विगर्भा ॥ ३६ ॥
+
+**English translation of the verse**
+
+If it is argued that the absence of cognition cannot be apprehended whether the relevant cognition is known or unknown, and that ignorance must therefore be a positive entity, the same difficulty remains even on that theory because the questions concerning its opposition to knowledge and its locus are parallel. The solution through a distinction of modes of apprehension is equally available to both positions, while your theory adds an unnecessary entity. Even direct awareness such as “I am confused” invariably contains reference to what stands opposed to knowledge.
+
+**English translation of the commentary**
+
+In this verse Svāmi argues that perception does not establish an ignorance or avidyā that is a positive entity (*bhāvarūpa*).
+
+Advaitins treat avidyā as a positive entity. One may initially object that *avidyā* means the absence of *vidyā* or knowledge and should therefore be an absence (*abhāva*), not a positive thing. The Advaitin replies as follows.
+
+If ignorance were merely the absence of knowledge, then in the direct awareness “I am ignorant” (*ahaṃ ajñaḥ*), the absence of knowledge could not be perceived unless both its counterpositive—the relevant knowledge—and its locus were in some sense known. To perceive an absence, knowledge of the absent counterpositive and the locus is ordinarily required. But if the knowledge itself is already known and present, how can one at that very time apprehend “knowledge is absent”? Therefore, they say, the direct awareness of ignorance must apprehend a positive ignorance rather than a mere absence.
+
+Vedāntins here do not accept that conclusion. The *ajñāna* directly apprehended is not the Advaitin's special entity called *avidyā*. It is the absence of knowledge—either the prior absence of a particular cognition (*jñāna-prāgabhāva*) or the destruction of a cognition (*jñāna-dhvaṃsa*), according to the situation.
+
+Moreover, if ignorance is treated as a positive entity, the same questions arise. Is the consciousness that is its object known or not known? Is consciousness as its locus known or not known? If consciousness is known in its full nature, how can ignorance—which is supposed to be opposed to that knowledge—remain while the knowledge is present? If consciousness is not known at all, how could a bare ignorance, divorced from the consciousness that is its object and locus, be directly perceived? Thus the difficulties are not removed by making ignorance positive. This is what the phrase *tadvirodhādi-sāmyāt* indicates.
+
+The Advaitin may answer that although ignorance is positive, its object and locus—consciousness—are first known only under a general aspect; ignorance ceases only when they are known under the relevant specific aspect. But precisely the same kind of answer is available if ignorance is treated as an absence. One can say that before the perception of the absence, knowledge as counterpositive and its locus are known in a general way, while the specific knowledge opposed to that absence is not yet present. Thus the alleged difficulty does not force the invention of a positive avidyā.
+
+What about direct experiences such as:
+
+> अहं मुग्धः ।
+
+—“I am confused” or “I am deluded”?
+
+Does this not reveal confusion as a positive thing? No. Delusion always concerns some object. For example, *diṅmoha* is confusion regarding direction. Likewise the expression *mugdho'smi* presents ignorance or delusion in relation to the person who is its locus. The cognition still concerns a state opposed to knowledge; it does not establish the Advaitin's positive avidyā.
+
+Advaitins sometimes attempt to say that ignorance is “not an absence” without straightforwardly calling it a positive entity. But there is no third ontological category outside positive existence and absence. Udayanācārya therefore says:
+
+> परस्परविरोधे हि न प्रकारान्तरस्थितिः ।
+
+“When two alternatives are mutually contradictory, there is no third mode standing outside them.”
+
+The fuller analysis of this issue is best studied in the *Śrībhāṣya* and related works.
+</details>

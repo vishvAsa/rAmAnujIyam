@@ -540,3 +540,81 @@ title = "048 प्राक्प्रत्यक्त्वादिभे�
 
 नः - ईश्वरम् इच्छतां गौरव-भीतानां चेति यावत् ॥ ४८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.48. Directions, distance, and the unnecessary postulation of a separate direction-substance**
+
+**Mūla — Devanāgarī**
+
+> प्राक्प्रत्यक्त्वादिभेदं भजतु वियदिदं भानुयोगादिभेदादस्यैवोपाधिभेदादधिकदिश इव स्तां परत्वापरत्वे ।
+> व्योमोत्तीर्णेऽपि देशे प्रभवतु तदुपाध्यन्वितैस्तत्तदर्थैर्दूरत्वादिव्यवस्था स्वयमुत विभुना ब्रह्मणा किं परैर्नः ॥ ४८ ॥
+
+**Translation of the mūla**
+
+Let this very space acquire the distinctions of east, west, and so forth by its different relations to the sun. Let greater and lesser distance arise from distinctions in its limiting conditions, just as they are said to do through a separately postulated direction. Even in a region beyond ether, the arrangement of distance and the like may be established through other things furnished with the relevant conditions—or by all-pervading Brahman itself. What need have we of additional entities?
+
+**Translation of the author's commentary**
+
+The author next rejects the separately postulated, all-pervading substance called direction (*diś*) and explains the relevant phenomena without it. If the substance is imagined only to make possible cognitions and expressions such as “east,” already admitted ether may serve instead, diversified by limiting conditions such as the rising of the sun. East, south, west, and the other designations can be determined by such conditions. The same appeal to conditions is necessary whether the underlying thing is the familiar entity ether or a new, additional entity direction. Moreover, if direction itself is imperceptible, it is difficult to account for how perceptible conditions delimit its parts and are apprehended as such. If sunlight qualified by sunrise and similar features already supports the required usages, what is gained by imagining another bearer? The relation of sunlight to sunrise can be recognised, as in the example of showing the moon by pointing to a branch. Nor does this make the word “direction” merely synonymous with sky, sunlight, or sunrise, since it designates what is qualified by them.
+
+Another objection appeals to comparative distance and proximity, or temporal-spatial “farther” and “nearer.” These are allegedly determined by a greater or smaller number of successive conjunctions and require something all-pervading to mediate those relations. The verse responds “from the conditions of this very thing.” The newly imagined direction-substance itself could not produce far- and near-relations without being qualified by such conditions. Those conditions can qualify existing ether just as well. The word “additional” hints at the greater burden of the rival theory.
+
+But on our position ether has a limited extent. How are distance and proximity accounted for beyond it? The verse replies “even in places beyond ether.” *Mahat* and other admitted principles, qualified by the relevant conditions, can suffice. Mentioning what is beyond ether also includes regions occupied by combinations of ether with other substances. If the opponent says that appealing to many different substances is more cumbersome than introducing one universal direction, the answer is that relying on many already established entities is lighter than inventing even one new unestablished substance.
+
+If one insists on a single all-pervading ground of directional usage, the supreme self, who is present everywhere and is the cause of all, can perform that function, with the different conditions as auxiliaries. Alternatively, the conditions themselves are directly perceived, and their direct or indirect relations to comparative distance are also experienced; once those relations explain the result, even a separately qualified bearer is unnecessary. We should not posit an additional thing wherever the particular effect has an adequate explanation from known things. Thus “what use have we of others?” means either “others besides the all-pervading Lord” or “others besides the relevant conditions.” We who accept God and wish to avoid unnecessary hypotheses have no need of them.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 48 — Direction and distance need not be separately existing substances (scans 73–74)**
+
+The Vaiśeṣika treats direction (*dik*) as an independent and all-pervasive substance. The author argues that the familiar directional usages can be accommodated without adding such a substance.
+
+**Translation of the Subodhinī.** Distinctions such as east and west may be understood as spatial distinctions of ether specified through particular conditioning relations (*upādhis*). Even in the Vaiśeṣika account the same one directional substance is spoken of as many directions solely because different conditions are applied to it. A place connected with the rising sun is called east; one connected with its setting is called west; the place corresponding to Mount Meru is described as north, with south in the opposite direction. It is the particular specification by these relations, not an independent plurality of directional substances, that accounts for the usages. If the conditions themselves do the explanatory work, why is another all-pervasive substance required?
+
+A similar question concerns relative remoteness and nearness, called spatial *paratva* and *aparatva*. The Vaiśeṣika says that these require direction. The reply is that the difference of intervening regions and their relation to a specified observer can account for nearness and distance just as well. Even after admitting a separate direction one would still require the very same differentiating conditions. The work may therefore be assigned to ether, already admitted, without introducing a new category.
+
+An objection follows: the established doctrine takes ether to be produced and spatially limited, unlike the Vaiśeṣika's eternal all-pervasive ether. How are directions and comparisons of nearness and distance to be understood before the production of ether or where ether does not reach? They can be referred to other existing realities under appropriate conditions. More simply, the eternal and all-pervasive Supreme Brahman, already accepted, supplies a universal basis for such spatial designations where one is required. One need not devise another all-pervasive reality for their sake. Time too is accepted as a distinct, subtle reality on independent grounds; its recognition does not entail admitting a corresponding independent substance called direction. This concludes verse 48.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.48 — Direction Is Not an Independent Substance**
+
+**Mūla**
+
+> प्राक्प्रत्यक्त्वादिभेदं भजतु वियदिदं भानुयोगादिभेदात् अस्यैवोपाधिभेदादधिकदिश इव स्तां परत्वापरत्वे । व्योमोत्तीर्णेऽपि देशे प्रभवतु तदुपाध्यन्वितैस्तत्तदर्थैः दूरत्वादिव्यवस्था स्वयमुत विभुना ब्रह्मणा किं परैर्नः? ॥ ४८ ॥
+
+**Translation of the verse**
+
+Let this very ether take on the distinctions of east, west and the like through differing relations to the sun; let remoteness and nearness likewise be determined by its varying limiting conditions, as though by a separate entity called direction. Even in a region beyond ether, let the determination of distance and similar matters arise through the appropriate things connected with that region; or let it arise through Brahman Himself, who is all-pervasive. What need have we for other entities?
+
+**Translation of the commentary**
+
+Up to the preceding verse Svāmi explained ether. Here he refutes an independently existing principle called *dik*, direction. Ether is accepted by us on the authority of scripture; a further substance called direction is unnecessary. If there is no separate direction, how will the distinctions east, west and the like be explained? The divisions are produced through differences in relation to the sun. Ether associated with sunrise is called east; the direction associated with sunset is called west. These distinctions can be explained by those relations without a direction-substance apart from ether.
+
+**Objection.** “We describe a distant thing as *para* and a near thing as *apara*. We must admit direction to explain these expressions. When more intervening regions lie between us and something, we call it distant; when fewer regions intervene, we call it near. The locus in which the relations to those regions reside is direction. Here a ‘region’ means a thing or location: there are several things between the speaker and what lies near or far, each entering separately into a relation with direction. According to the logicians, a thing involving a greater number of conjunctions with direction is described as far away, and one with fewer such conjunctions as near. Does this not require direction as a distinct principle?”
+
+**Answer.** No distinct substance is needed. Conjunctions involving ether can explain the expressions “near” and “far.”
+
+**Further objection.** “Your doctrine does not admit that ether is all-pervasive. How then will east, west and the other directions be intelligible where ether does not exist?”
+
+**Answer.** Directional language can also apply in regions beyond the extent of ether, where it has no connection. There the relevant things associated with those regions—solar radiance, time and others—can account for such expressions in place of ether. A principle of reasoning says:
+
+> धर्मिकल्पनातो वरं धर्मकल्पना ।
+
+“It is preferable to posit a property rather than posit a further substrate possessing properties.”
+
+Thus, instead of inventing an entirely new substance called direction, we can use already accepted entities—ether, time and sunlight—to explain ordinary directional language.
+
+**Objection.** “You have one explanation for directions and distances within ether, and another, relying on time and other things, beyond ether. Would it not be simpler to accept one independent principle, direction, everywhere?”
+
+**Answer.** If the objection requires a single everywhere-present principle to explain east and west, near and far, we can use the Supreme Brahman, who is already admitted to be all-pervasive. There is still no need for a separate *dik*.
+
+The older logicians accepted direction as a separate substance, but later logicians do not. According to the older explanation, nearness and remoteness depend on the number of intermediate objects whose relations are located in direction: where the relevant connections are many, the object is far, and where they are few, it is near. The later logicians reject this. Why say that a nearby region is related to direction, that the next region is related to the first and again to direction, that the next is likewise connected, and so on? We can explain relative proximity and distance simply by the smaller or larger number of intervening objects and their relations, without inserting direction as a separate substance between them. Therefore an independent *dik* is unnecessary.
+
+Now the verbal construction: **इदं वियत्**, this very ether, **भानुयोगादिभेदात्**, through the different relations to the sun, **प्राक्प्रत्यक्त्वादिभेदं भजतु**, may receive the distinguishing designations east, west and so forth; **अधिकदिश इव**, just as if there were a distinct direction-substance, **अस्यैव उपाधिभेदात्**, through differences in the limiting conditions of ether itself, **परत्वापरत्वे स्ताम्**, remoteness and nearness may be determined. **व्योमोत्तीर्णेऽपि देशे**, even in a region beyond ether, **तदुपाध्यन्वितैस्तत्तदर्थैः**, through the relevant things, such as time, connected with that region, **दूरत्वादिव्यवस्था प्रभवतु**, the distinction of distance and related terms can arise. **उत**, alternatively, **स्वयं विभुना ब्रह्मणा**, through the all-pervasive Brahman Himself, the distinction may be explained. **नः परैः किं?** What need have we of any other substances?
+</details>

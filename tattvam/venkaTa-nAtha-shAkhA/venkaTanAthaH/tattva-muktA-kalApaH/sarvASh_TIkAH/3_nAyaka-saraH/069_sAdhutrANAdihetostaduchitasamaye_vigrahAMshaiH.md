@@ -355,3 +355,102 @@ title = "069 साधुत्राणादिहेतोस्तदुच�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.214. Nāyaka-sara, verse 69**
+
+**Mūla — Devanāgarī**
+
+> साधुत्राणादिहेतोस्तदुचितसमये विग्रहांशैः स्वकीयैः  
+> स्वेच्छातस्सत्यरूपो विभुरवतरति स्वान् गुणौघाननुज्झन् ।  
+> व्यूहे संकर्षणादौ गुणनियतिरभिव्यक्तिवैषम्यमात्राद्वृद्धिहासाद्यभावात् स हि भवति सदा पूर्णषाड्गुण्यशाली ॥ ६९ ॥
+
+**Translation of the verse**
+
+For the protection of the good and similar purposes, at suitable times the all-pervading Lord, in truly existent forms that are His own portions, descends of His free will without relinquishing any of His abundant qualities. In the emanations beginning with Saṅkarṣaṇa, the assignment of particular qualities is merely a difference in their prominence of manifestation. Since He neither increases nor diminishes, He invariably possesses all six divine qualities in their fullness.
+
+**Translation of Vedānta Deśika's commentary**
+
+Although the Lord's auspicious qualities and divine forms are real, the objection is that the six divine excellences cannot be present throughout all His manifestations. Some incarnations appear to exhibit the opposite of particular qualities, and in the emanations beginning with Saṅkarṣaṇa the texts associate particular pairs such as knowledge and strength with individual forms. The author answers with “for the protection of the good,” recalling the well-known declaration:
+
+> अजोऽपि सन्नव्ययात्मा ।
+>
+> “Although unborn and of imperishable nature ...”
+
+He then explains the restriction to particular pairs of qualities. A supplementary verse says:
+
+> निगूहनं चतुष्काणां द्वन्द्वानां च प्रकाशनम् । षड्गुणस्य तथाभूतसमाधिस्थोपयोगतः ॥
+>
+> “The four [qualities] are held concealed while the two are manifested, for the benefit of a meditator who contemplates the sixfold excellence in that form.”
+
+Even in incarnations that employ a power of bewilderment and may appear to belong to the same class as human beings, the full six divine excellences are already established. How much more must that be true of the emanations! Every form is declared wholly divine and complete. The prescription to contemplate a particular pair in Saṅkarṣaṇa and the other emanations is justified by the fact that those pairs are made manifest while the other four are not equally manifest in that particular mode.
+
+The author supports the absence of increase or decrease, and hence the fullness of qualities in every form, through scriptural and remembered passages:
+
+> न कर्मणा वर्धते नो कनीयान् । — “He is not increased by action nor made less.”
+>
+> स न साधुना कर्मणा भूयान् नो एवासाधुना कनीयान् । — “He is not made greater by a good deed nor lesser by an evil deed.”
+>
+> अन्यूनश्चाप्यवृद्धश्च । — “Neither diminished nor increased.”
+
+Therefore each manifestation, from the highest form through the emanations and other modes of manifestation, possesses the complete sixfold excellence. Thus ends the explanation of the Lord's full six qualities in all His forms (verse 69).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 69 — The Lord retains all six principal qualities in every manifestation**
+
+The commentator next teaches that the Lord remains complete in the six glorious qualities even in his incarnations and differentiated manifestations. For the protection of the virtuous and for other purposes, the Supreme manifests himself at the appropriate time through his own will. He assumes a true form appropriate to his divine purpose, but he does not surrender or diminish any of his qualities. His descending into the world is not the assumption of a perishable body compelled by previous karma. His form is constituted by divine *śuddha-sattva*, and his appearance occurs in accordance with his own independent intention.
+
+The three principal *vyūha* forms, Saṅkarṣaṇa, Pradyumna and Aniruddha, are sometimes described with particular pairs of qualities especially manifest in each. This does not mean that the other divine qualities are absent. It means that, for the specific functions and contemplative disciplines attached to each form, certain qualities are **prominently disclosed**. Because increase and decrease cannot occur in the Lord's essential nature or in his glorious attributes, he remains perpetually complete in all six.
+
+Although the auspicious qualities of the Lord are innumerable, six are here principal: knowledge (*jñāna*), power (*śakti*), strength (*bala*), sovereignty (*aiśvarya*), energy or heroic capacity (*vīrya*), and splendor (*tejas*). The Lord's manifestations are classed as five: *para*, *vyūha*, *vibhava*, *antaryāmin* and *arcāvatāra*. The supreme form is called Parabrahman or Para-Vāsudeva. Saṅkarṣaṇa, Pradyumna and Aniruddha are the *vyūha* manifestations. Rāma and the other incarnations belong to the *vibhava* class. The indwelling form presides over the essential nature, existence and activity of every thing. Images worshipped in temples belong to the *arcā* manifestation.
+
+In every form the Supreme remains endowed with all his knowledge, powers and glory. The **degree of manifestation** of an attribute, however, accords with the function of the particular manifestation; certain powers are specially prominent in one mode, others in another. All six are always fully manifest in the supreme Vāsudeva form. An analogy is drawn from human action: when a person sleeps, his power to move about has not ceased to exist, and when he is walking, his ability to write has not been destroyed. The powers are not equally manifest in each condition, but they are not lost. In the Lord's case there can be no real deficiency, only a distinction in expression for the benefit of devotees. This concludes the exposition of verse 69.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.69 — The Lord's avatāras are real and always possess the full six divine qualities**
+
+**Sanskrit mūla**
+
+> साधुत्राणादिहेतोः तदुचितसमये विग्रहंशैः स्वकीयैः  
+> स्वेच्छातः सत्यरूपो विभुखतरति स्वान् गुणौघान् अनुज्ज्ञन् ।  
+> व्यूहे संकर्षणादौ गुणनियति राभिव्यक्तिवैषम्यमात्रात्  
+> वृद्धिहह्रासाद्यभावात् स हि भवति सदा पूर्णषाड्गुण्यशाली
+
+**English translation of the verse**
+
+For the protection of the good and similar purposes, at the appropriate times the all-pervading Lord descends by His own will, with forms that are His own, possessing a real form and never abandoning the multitude of His unique qualities. In the Vyūhas beginning with Saṅkarṣaṇa, the restriction of qualities is only a difference in the degree of their manifestation; for, being free from increase, decrease, and the like, He always possesses the complete sixfold divine excellence.
+
+**English translation of the commentary**
+
+In this verse Svāmi teaches that Bhagavān is always complete in the six divine qualities.
+
+For protecting devotees and destroying the wicked, Bhagavān descends upon earth at the times appropriate to those purposes, with His own divine body and solely by His own will. During His incarnations He does not abandon His unique nature. Śrī Rāmānuja says in the *Gītā-bhāṣya*:
+
+> अजहत्स्वस्वभावः ।
+
+“Without abandoning His own nature.”
+
+Likewise, He does not abandon His divine auspicious qualities. Even in an avatāra He remains opposed to every defect (*heyapratyanīka*).
+
+The word *satyarūpaḥ*, “possessing a real form,” is used to reject the Śaṅkara position according to which the appearances of the Lord as Rāma, Kṛṣṇa, and the other avatāras are *mithyā*. Bhagavān possesses real forms and bodies, and His essential nature too is real.
+
+It is also incorrect to say that in the three Vyūhas—Saṅkarṣaṇa, Pradyumna, and Aniruddha—only two of the six qualities exist in each, while only Vāsudeva possesses all six qualities, namely knowledge, power, strength, lordship, energy, and splendor (*jñāna, śakti, bala, aiśvarya, vīrya, tejas*).
+
+In Saṅkarṣaṇa and the other Vyūhas, two particular qualities are especially manifest. The remaining qualities are also present, though their manifestation is less prominent. Therefore Bhagavān, in every state, remains completely endowed with all six qualities.
+
+Scripture too says:
+
+> न कर्मणा वर्धते नो कनीयान् ।
+
+“He does not increase through action, nor does He become less.”
+
+Thus there is no increase or diminution in Bhagavān. Vāsudeva and all the other Vyūhas possess the same complete sixfold divine excellence.
+</details>

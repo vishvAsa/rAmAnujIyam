@@ -666,3 +666,109 @@ title = "059 वर्णानां तादृशत्वादतिकठ
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.59. Gold, silver, and the predominance of earth**
+
+**Mūla — Devanāgarī**
+
+> वर्णानां तादृशत्वादतिकठिनतया गौरवस्यापि भूम्ना धात्रीभागैः प्रभूतैस्स्फुटमिह घटिता धातवो हाटकाद्याः ।
+> तादृक्त्वेऽपि स्फुरत्ताद्यनितरसुलभं किञ्चिदन्वीक्ष्य तज्ज्ञैः व्याख्यातं तैजसत्वं विधितदितरयोस्तन्त्रसौकर्यसिद्ध्यै ॥ ५९ ॥
+
+**Translation of the mūla**
+
+Because of their colours, exceptional hardness, and considerable weight, metals such as gold plainly contain a predominance of earthly components. Even so, recognising their distinctive lustre and certain other properties not readily found elsewhere, knowledgeable authorities classify them as fiery for the convenience of applying prescribed rules and their corresponding prohibitions.
+
+**Translation of the author's commentary**
+
+The assertion that gold and related metals are of the nature of fire is found in a statement to the effect that tin, lead, iron, silver, and gold are fiery, while their becoming liquid through association with fire is shared with water. This was already answered by establishing that the manifest world consists of combinations of all five elements. A more particular response is now given to the opponent's description.
+
+The colours of gold, silver, and similar metals resemble those of mica, shells, and other objects admitted to be earthly. Otherwise why would people sometimes confuse them? Their hardness is especially great, and hardness intrinsically belongs to earth, as indicated by descriptions beginning “that which, being hard, supports.” Their heaviness too is especially pronounced, whereas simple fire does not exhibit it to the same degree. Water may have weight, but never in this distinctive degree in the relevant comparison; and the opponent does not classify these metals as water.
+
+Accordingly, within the manifested world produced by fivefold combination, the earthly constituent in these metals must be substantial. Otherwise it would be hard to make sense of traditional expressions beginning “in a *niṣka*, a truthful statement ...” If they are substantially earthly, why are they still remembered as fiery? The verse answers “even so.” The exceptional brilliance of their colour, their natural purity, and similar features resembling fire lead those familiar with them to designate their fiery character prominently. This designation enables a convenient common treatment of materials called fiery in injunctions and prohibitions.
+
+An objector notes that the liquidity produced by heat in substances such as clarified butter, lac, and beeswax is lost through intense heating, whereas gold retains liquidity. Perhaps gold is therefore not earthly. But that difference does not exclude its being watery either. No accepted example establishes that the particular liquidity of gold must make it fiery; whereas earth-character through liquefaction induced by processing has accepted examples in butter and the like. Gold's sustained liquidity is present even in the earthly component supporting its transformation: otherwise that component would remain hard at that time. Consequently the purported inference rests on a characteristic confined to disputed cases and opposing examples, and its reason is contradictory.
+
+Additional verses say:
+
+> अवान्तरविशेषाच्च नातज्जातीयता भवेत् ।
+> अतिप्रसङ्गसाम्राज्यादशेषापह्नवेन वा ॥
+
+“A minor specific difference does not remove membership in a class; otherwise unrestricted consequences or wholesale denial would prevail.”
+
+> न च हेमादिशब्दानां युक्तं दृष्टप्रमाणतः ।
+> अलोकव्यवहारार्हे कुत्रचिद्वृत्तिकल्पनम् ॥
+
+“Nor, against the evidence of perception, is it reasonable to imagine that words such as ‘gold’ apply to something outside the range of ordinary usage.”
+
+Here ends the explanation of the authoritative statements ascribing fiery nature to gold and other metals.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 59 — Gold is predominantly earthy, not a separate fiery element (scans 83–84)**
+
+The Vaiśeṣika classification sometimes assigns gold (*suvarṇa*, *hāṭaka*) to *tejas* rather than to earth. This is rejected.
+
+**Translation of the Subodhinī.** Gold and related metals possess the characteristics of the earth element. Their colors, including yellow coloration, resemble colors of earthy objects; they display hardness and substantial weight. These marks are familiar characteristics of *pārthiva* substances. Gold and similar metals are therefore made up predominantly of parts belonging to earth. Their distinctive shine and luster do not require treating them as a wholly different elemental substance.
+
+Some learned authorities nevertheless speak of the “fiery” nature (*taijasatva*) of gold and similar metals. Such language is motivated by special brightness, brilliance, refining properties, or the convenience of explaining their behavior. Where their luster or their purification by heat is at issue, speaking of *tejas* can serve a definite purpose, even when the metal is in the principal ontological sense earth-derived. The correct explanation must distinguish that contextual designation from a denial of the material's predominant earthy constitution. This concludes verse 59.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.59 — Gold and Other Metals Belong to the Earth Element**
+
+**Mūla**
+
+> वर्णानां तादृशत्वात् अतिकठिनतया गौरवस्यापि भूम्ना धात्रीभागैः प्रभूतैः स्फुटमिह घटिता धातवो हाटकाद्याः । ताक्त्वेऽपि स्फुरत्ताद्यनितर सुलभं किञ्चिदन्वीक्ष्य तज्ज्ञैः व्याख्यातं तैजसत्वं विधि तदितरयोः तन्त्रसौकर्यसिद्ध्यै ॥५९॥
+
+**Translation of the verse**
+
+Because their colours are of that kind, because they are extremely hard, and because they possess great weight, metals such as gold are plainly constituted predominantly of particles of earth. Nevertheless, those knowledgeable in such matters, observing certain distinctive features such as brilliance, have described them as *taijasa*, belonging to fire, for the convenience of a common expression in injunctions and their opposites, prohibitions.
+
+**Translation of the commentary**
+
+In this verse Svāmi refutes the ancient logicians' assertion that gold (*suvarṇa*) belongs to the fire element (*tejas*). The Vaiśeṣika-sūtra says:
+
+> त्रपुसीसलोहरजतसुवर्णानां तैजसानामग्निसंयोगाद्द्रवत्वमद्भिः सामान्यम् ।
+
+“For tin, lead, iron, silver and gold, regarded as fiery substances, fluidity through contact with fire is a feature shared with water.” [Editorial: punctuation and compound spacing have been normalized in this quotation; its transmitted wording is retained substantially as supplied.] In this sūtra Kaṇāda calls gold *taijasa*. That is not correct. The colours of gold, silver and other such things resemble those of shells and mica (*abhraka*), which all accept as earthy. Mica is a mineral substance acknowledged to belong to earth; a form of it has a colour like that of gold. Since these are varieties of earth, gold and related metals are varieties of earth as well. If gold and similar metals did not belong to earth, how could the mistaken perception of gold or silver arise in such materials? Error through confusion requires some resemblance. That resemblance is possible because both belong to earth.
+
+Furthermore, gold and related metals are hard, and hardness is a characteristic of earth. A Purāṇic statement also says:
+
+> काठिन्यवान् यो बिभर्ति तस्मै भूम्यात्मने नमः ।
+
+“Salutation to him who, assuming earth as his body, possesses hardness.” Does this not teach that the Supreme Self possesses hardness through earth, which is his body? Again, gold and similar metals have considerable heaviness (*gurutva*, weight). If they were fire, how would they have that property? Water also has weight, but nobody on that account calls gold water; gold is much heavier than water.
+
+Accordingly, the matter should be resolved as follows. After the process of fivefold combination (*pañcīkaraṇa*) has taken place among the five elements, all produced things contain portions of all five elements. Although every object has a connection with every element, earth predominates in gold, while the portion of fire is comparatively small. A thing is designated according to the element that predominates in it. Consequently gold and similar metals are earth.
+
+Moreover, a scriptural rule relating to a gold coin or *niṣka* says:
+
+> निष्के तु सत्यवचनं वाच्यम् नापह्नवः कार्योऽधिकदोषात् ।
+
+“In the matter of a *niṣka*, the truth must be told; it must not be denied, because the fault would be greater.” Were gold fire, it would not possess weight and would not appropriately be called a *niṣka*. Thus the Dharmaśāstra's use of *niṣka* indicates that it is an earthy substance. Weightless radiance, which belongs to fire, is not termed a *niṣka*; gold, which possesses weight, is. That is fitting for earth. This is another reason gold must be regarded as earth.
+
+**Question.** If gold and similar substances are indeed earth, why do Dharmaśāstras designate them *taijasa*, transformations of fire?
+
+**Answer.** The colour and natural purity of fire are also found in gold and other such metals. The Dharmaśāstras therefore sometimes call them *taijasa*. But why employ that name merely on account of a slight resemblance? The reason is that grouping gold, silver and other metals under a single term makes it possible to state prescriptions and prohibitions economically. For example:
+
+> भुञ्जीत तैजसे पात्रे ।
+
+“One should eat from a *taijasa* vessel.” This one rule teaches eating from vessels made of metals such as gold and silver. Similarly:
+
+> न हरेत् तैजसं विद्वान् ।
+
+“A learned person should not steal *taijasa* [metallic valuables].” This one prohibition applies to stealing gold and related metals. To issue a separate prescription and prohibition for each kind of metal would be cumbersome. Hence authors of Dharmaśāstra grouped those metals under the term *taijasa*, with reference to their colour and natural purity.
+
+**Question.** Earthen things such as ghee lose their liquidity when heated intensely. Gold, however, does not lose its capacity to become liquid even when heated thoroughly. Therefore it is not earth.
+
+**Answer.** Even the fluidity present in the earthy constituent of gold is not destroyed, yet you admit that this constituent is earth. Therefore that inference does not succeed. It would be difficult to explain this subject fully in Tamil, so I have not written out that extended discussion.
+
+**Syntactical explanation.** **वर्णानां तादृशत्वात्**, because of the likeness of their colours; **अतिकठिनतया**, because of their exceptional hardness; **गौरवस्यापि भूम्ना**, because of their great heaviness; **प्रभूतैः धात्रीभागैः घटिताः हाटकाद्याः धातवः**, mineral substances such as gold are constituted from a preponderance of earthy constituents. **इह स्फुटम्**, this is clear in the present case of gold. **तादृक्त्वेऽपि**, despite their being earthy; **स्फुरत्तादि अनितरसुलभं किञ्चित् अन्वीक्ष्य**, taking account of certain special features, including the brilliance and natural purity characteristic of fire; **तज्ज्ञैः**, by the Dharmaśāstra authors familiar with the matter; **विधि-तदितरयोः**, in prescriptions and prohibitions; **तन्त्रसौकर्यसिद्ध्यै**, to make a single, convenient formulation possible; **तैजसत्वं व्याख्यातम्**, the designation of gold and similar metals as *taijasa* was explained.
+
+[Editorial note: The transcript's Sanskrit mūla reads **ताक्त्वेऽपि**, while the Tamil word-by-word explanation expressly has **तादृक्त्वेऽपि**; the latter is followed for the English sense, without silently changing the printed mūla.]
+</details>

@@ -368,3 +368,73 @@ title = "054 सन्त्यक्तावीतहेतोरभिदु�
 साध्यः  
 इति लक्षण-सार्थक्य-निरूपणम् ॥ ५४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.279. Buddhi-sara, verse 54**
+
+**Mūla — Devanāgarī**
+
+> संत्यक्तावीतहेतोरभिदुरमखिलं लक्षणाभावतः स्यात्  
+> मैवं लक्ष्यैव भेदस्तदवगमकमित्याप्तवाक्ये तदुक्तिः ।  
+> यद्वा गन्धादिरत्त्वप्रभृतिविरहितेष्वेव दृष्टो घटादिष्वाज्यादावन्वयी स्यादयमिव विमतेष्वेकलक्ष्मण्यपोहः ॥ ५४ ॥
+
+**Translation of the verse**
+If a purely negative reason is abandoned, everything will seem undifferentiated because definitions no longer establish distinctions. Not so: the distinctive mark itself constitutes the difference; in the speech of trustworthy teachers the term “definition” is applied to what makes that mark known. Alternatively, like the inference concerning ghee and other disputed objects from the familiar cases of pots, a distinction can be established through positive concomitance where properties such as possessing smell are found in objects already recognized as other than water and the rest.
+
+**Translation of Vedānta Deśika's commentary**
+An objection is raised: if purely negative inference is unavailable, every definition will be pointless. The purposes of a distinctive mark are either to establish exclusion from other things or to regulate linguistic usage, and both of these supposedly depend upon purely negative inference. This is indicated by “If abandoned.” “Undifferentiated” means that without a valid inference establishing distinction, things would be left indistinguishable.
+
+He rejects this: “Not so.” The reason is “The distinctive mark itself is difference.” Difference consists in the possession of opposed properties, and distinctive marks are precisely such properties. Therefore awareness of the distinguishing mark is already awareness of the difference; nothing remains to be established by another inference. To try to establish cognition of the distinctive mark by that very cognition would entail self-dependence. The opponents themselves say that the possession of incompatible properties either is difference or constitutes its cause. The distinctive mark thus qualifies as difference on their own formulation. Although some of them admit a difference additional to the differentiating qualities, we reject that additional entity as useless.
+
+How, then, can a definition itself be difference, since a definition is often a sentence and a sentence is not a difference? He answers, “What makes it known.” In calling the reliable teacher's sentence a definition, the name is used figuratively: it strictly belongs to the distinctive feature which the sentence communicates.
+
+Alternatively, a definition functions as inference, but one involving positive concomitance. In pots and similar objects, already recognized as distinct from water and other things, possession of smell and related attributes is observed. Using those recognized objects as positive instances, one establishes distinction from water and the like in disputed cases such as clarified butter. This is a positive inference. Indeed, this is the preferable view. In everyday life, ordinary people and learned investigators alike receive instruction in identifying marks associated with established verbal practice and then decide the character of disputed things according to those marks. It is an occurrence acknowledged throughout the world. To use a definition to establish an exclusion is therefore a result of positive inference. Once this procedure has been recognized in one inference, throughout the employment of definitions one can account for distinguishing entities by positive inferential reasoning. “Like this” indicates the extension. Thus concludes the account of defining marks (54).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 54 — A defining characteristic already makes the difference known**
+
+**Objection:** “How is the difference between earth and water, or between one kind and another, to be known if not through a negative inference? When one wishes to exclude another category, no positive instance outside the subject seems available.”
+
+**Reply:** Difference is not a separate entity over and above the specific natures of things. The absence of darkness may be spoken of through the presence of light under the circumstances concerned. Similarly, the absence of cloth-character from a pot is known through the pot's own distinctive character, and the difference of earth from water through the particular marks that distinguish earth. In this account *abhāva* is not set forth as an additional self-standing substance or category: negation is understood through the pertinent positive reality and its determinations. The specific definition of a thing makes its difference from what lacks that character intelligible.
+
+A pot's pot-character occurs in the pot and not in cloth; hence the pot's difference from cloth need not be proved by constructing a new category of difference. Likewise the possession of smell, as an assigned characteristic of earth, distinguishes it from water and other elements under the accepted classification. If the characteristic is already known, the relevant difference is thereby known. The term “definition” or *lakṣaṇa* can also refer, by a common linguistic extension, to the sentence that states the defining characteristic, even though the actual characteristic and its sentence are not identical.
+
+Where the subject itself is understood through a different feature, the absence of a distinguishing property can be used affirmatively in relation to other known cases. For instance, the assertion that a certain subordinate deity is not the supreme creator may be supported by showing the absence of the distinctive property of being the ultimate cause of the world, as in ordinary created beings. This also illustrates that the distinction sought does not force one to posit a wholly separate exclusively negative inference.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.54 — Definitions do not require a purely negative inference to distinguish their objects**
+
+**Sanskrit mūla**
+
+> संत्यक्तावीतहेतोः अभिदुरमखिलं लक्षणाभावतः स्यात्  
+> मैवं लक्ष्मैव भेदः तदवगमकमित्याप्तवाक्ये तदुक्तिः ।  
+> यद्वा, गन्धादिरप्त्वप्रभृतिविरहितेष्वेव दृष्टो घटादि-  
+> ष्वाज्यादौ अन्वयी स्यात् अयमिव विमतेष्वेक लक्ष्मण्यपोहः ॥ ५४ ॥
+
+**English translation of the verse**
+
+It may be objected that, if the purely negative reason is abandoned, all things will become indistinguishable because definitions can no longer establish their difference from everything else. Not so. The defining characteristic itself is the relevant difference, and because a statement reveals it, the statement too is called a definition. Or, a mark such as odor is observed in pots and similar things that lack waterhood and the like; therefore, when earthhood is inferred in ghee and similar doubtful cases, the mark functions affirmatively. In the same way, even when a characteristic is unique, exclusion of what is other can be established in disputed cases without admitting a purely negative inference.
+
+**English translation of the commentary**
+
+An objection is raised. The purpose of a definition (*lakṣaṇa*) is to distinguish its definiendum from other things. This is often called inference of difference from others (*itarabhedānumāna*). If *kevala-vyatirekin* inference is rejected, how can a definition establish that its object differs from all non-instances? Without such differentiation, would not all things collapse into indistinction?
+
+Svāmi first replies that the defining characteristic itself constitutes the relevant differentiating feature. One does not always need a further inference whose conclusion is “this differs from everything else.” Because an authoritative sentence reveals that defining feature, the sentence is itself conventionally called a *lakṣaṇa*.
+
+Even if one insists that a definition must produce cognition of difference from others, no purely negative inference is required. Take **गन्धवत्त्वम्**, possession of odor, as a characteristic of earth. Odor is observed in pots and other earthy things that lack waterhood and the other rival elemental characters. If one doubts whether ghee is earthy, the presence of odor can support an ordinary inference to earthhood. Pots supply an affirmative example and water supplies a negative example. The inference is therefore *anvaya-vyatirekin*, not *kevala-vyatirekin*.
+
+The purpose of the defining mark is thus to resolve uncertainty in cases such as ghee—“is this earth or not?”—and, through establishing the relevant nature, to exclude rival classifications.
+
+The opponent asks about a definition exemplified in only one unique entity, where no second positive instance seems available. How can it establish difference from everything else without purely negative reasoning?
+
+The reply is that even there an ordinary positive inference can often be formulated from the absence of the defining characteristic in rival candidates. For example, when “being the cause of the universe” is given as a definition of Brahman, one may establish that Caturmukha and other finite beings are not Brahman because they lack the required causal status. Pots and other acknowledged non-Brahman entities can function as positive instances for an inference from absence of world-causality to non-Brahmanhood. Thus even a unique characteristic can exclude alternatives without requiring *kevala-vyatirekin* inference.
+
+The source repeats the Brahman example at the end of this section; the repetition has been rendered once rather than duplicated.
+</details>

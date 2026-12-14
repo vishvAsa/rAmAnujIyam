@@ -410,3 +410,89 @@ title = "038 यन्नित्यं तन्न"
 उक्त-व्यतिरिक्तेषु निष्फलतया नित्य-कर्म-निवृत्ति-[[प्रक्षङ्ग|प्रसङ्ग]] इत्य् अत्राह - तद्-इतर इति ॥ ३८ ॥  
 इति नित्य-कर्मणां विद्याङ्गत्वाश्रमाङ्गत्वादि ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.108. An action can serve both obligatory duty and meditation (verse 38)**
+
+**Mūla — Devanāgarī**
+
+> यन्नित्यं तन्न कार्यं तदपि न तदिति स्थापिते कर्मभेदेऽप्येकं विद्याश्रमाङ्गं भवति हि विनियुक्त्यन्तरेणोपपत्तेः ।  
+> तत्रानुष्ठानतन्त्रं विदुषि तु घटते कर्तृकालाद्यभेदात्  
+> प्राजापत्यादिलोकार्थिनि च तदितरोऽनर्थरोदाय तद्वान् ॥ ३८ ॥
+
+**Translation of the mūla**
+
+Although obligatory action and action for desired fruits are separately defined, a single rite can be an auxiliary both of meditation and of the stage of life through different assignments. For a knower the one performance serves both, since agent, occasion, and other requisites coincide. It may likewise have another intended fruit, such as Prajāpati's world; for the person seeking neither, it still averts misfortune.
+
+**Translation of the author's commentary**
+
+An objection asks how obligatory action can assist meditation. Failure to perform an obligatory duty is blameworthy, but failure to undertake a desire-motivated auxiliary is not; how then can one rite simultaneously be obligatory and optional? “Though there is a difference” replies that distinct ritual assignments allow this. The particle “indeed” marks an established possibility. Two mnemonic verses explain:
+
+> ज्योतिष्टोमाग्निहोत्रादौ विनियोगपृथक्त्वतः । नित्यकाम्यस्वरूपत्वं दृष्टं तद्वदिहास्तु नः ॥
+
+“In the Jyotiṣṭoma, Agnihotra, and similar rites, distinct assignments establish both obligatory and desired-fruit characters; let it be the same here.”
+
+> विध्यैक्येऽपि क्वचिद्दृष्टा काम्यनैमित्तिकात्मता । विधिभेदे तु किं न स्यादत्र कैमुतिकी गतिः ॥
+
+“Even under one injunction a rite may sometimes be both desired-fruit and occasion-bound; with distinct injunctions, how much more readily may this occur!” At times a threefold characterization must be admitted. Does that require performing the same rite twice, once for knowledge and once for stage-duty? “One performance” invokes the established principle of *tantra*: a single performance simultaneously fulfills two purposes when the person, time, and other conditions coincide. “Prajāpati's world” gives another case in which an obligatory act also serves a desired result without losing its obligatory status. “The other” covers someone without such intentions: if obligatory duties seemed fruitless for him, they might be abandoned, so the prevention of unwanted consequences is properly recognized as their function. [End of verse 38.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 38 — Obligatory and optional actions; one act may have several prescribed functions (scans 138–139)**
+
+The commentator distinguishes obligatory rites (*nitya-karman*) from acts undertaken for particular desired results (*kāmya-karman*). The daily duties, such as *sandhyāvandana*, are not transformed into optional reward-seeking acts simply by the fact that an aspirant also employs them in the service of Brahma-vidyā. Equally, a rite established as optional does not become obligatory in every circumstance. These categories retain their distinct rules.
+
+Yet the same prescribed act may fulfill more than one function according to the intention and employment of the act. The author invokes a Mīmāṃsā rule concerned with distinct applications (*viniyoga-pṛthaktva*). When an injunction grants a particular sacrifice alternative desirable fruits, undertaking the performance with respect to one fruit does not automatically give all the other possible fruits; different applications must be distinguished. This shows that the function of an act can vary in relation to its prescribed objective.
+
+One might then ask whether an aspirant must perform the same daily act twice: once as an obligation of the āśrama, and again as an accessory to contemplative knowledge. The reply is that in this instance the performer, the time, the prescribed sequence, and the outward performance coincide. For an aspirant established in Brahma-vidyā, the same required undertaking can discharge the duty and assist the higher discipline. It is not necessary to duplicate a materially identical act simply because it carries two legitimate purposes.
+
+A different person may also perform the daily duty while desirous of a particular promised world, such as the realm of Prajāpati. Those without such a separate hope or established Brahma-vidyā must still perform the obligatory act in order to avoid the fault of omission. The distinction among its possible functions does not dissolve its obligatory character. This completes verse 38.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.38 — The same act can be nitya and also an auxiliary or desire-motivated act**
+
+**Sanskrit mūla**
+
+> यन्नित्यं तन्न काम्यं, तदपि न तत् इति स्थापिते कर्मभेदेऽ-  
+> प्येकं विद्याश्रमाङ्गं भवति हि विनियुक्त्यन्तरेणोपपत्तेः ।  
+> तत्रानुष्ठानतन्त्रं विदुषि तु घटते कर्तृकालाद्यभेदात्  
+> प्राजापत्यादिलोकार्थिनि च तदितरोऽनर्थरोधाय तद्वान् ॥ ३८ ॥
+
+**English translation of the verse**
+
+“Although it is established that what is nitya is not thereby kāmya, and what is kāmya is not thereby nitya, one and the same act can nevertheless be both a limb of vidyā and a duty of the āśrama, because different injunctions can assign it those distinct functions. For the knower, a single performance can serve both purposes because the agent, time, and other factors coincide; likewise for one desiring the Prajāpati-world or another stated result. One who desires neither still performs the nitya act in order to prevent the evil arising from omission.”
+
+**English translation of the commentary**
+
+An objection is raised concerning Agnihotra and similar rites. They are nitya-karmas: omission produces sin. Yet the same acts are said to be performed daily as auxiliaries to Brahma-vidyā and therefore with the aim of attaining that vidyā. If an act is done for a desired result, is it not kāmya? How can the very same Agnihotra be both nitya and kāmya?
+
+There is no contradiction. The applications or *viniyogas* are distinct. When one performs an act under the injunction of obligatory duty, with the intention of avoiding the fault of omission, it has its nitya application. When one performs it as an auxiliary to vidyā or for some separately stated fruit, it has that additional application. Distinct scriptural injunctions can assign distinct roles to the same external performance.
+
+Svāmi's supporting verse is quoted:
+
+> ज्योतिष्टोमाग्निहोत्रादौ विनियोगपृथक्त्वतः ।  
+> नित्यकाम्यस्वरूपत्वं दृष्टं तद्वदिहास्तु नः ॥
+
+“In Jyotiṣṭoma, Agnihotra, and the like, because the applications are distinct, the same rite is seen to have obligatory and desire-motivated forms. Let the same principle apply here.”
+
+He further says:
+
+> विध्यैक्येऽपि क्वचित् दृष्टा काम्यनैमित्तिकात्मता ।  
+> विधिभेदे तु किं न स्यात् अत्र कैमुतिकी गतिः ॥
+
+“Even under a single injunction, one sometimes sees both kāmya and naimittika character. When the injunctions themselves are distinct, how much more readily can both functions be admitted here?”
+
+The Vaiśvānara iṣṭi, for example, may be required on a particular occasion and also be associated with desired fruits. If one rite enjoined in one context can bear more than one ritual classification, there is still less difficulty when distinct injunctions assign Agnihotra both an obligatory āśrama function and a role as an auxiliary to vidyā.
+
+Nevertheless, when the agent, time, materials, and external performance coincide, the worshipper need not perform two separate Agnihotras at the same moment. A single performance can satisfy the two relevant applications. This is called *tantra*: one performance serving more than one purpose.
+
+Similarly, if a householder desires a stated world such as the Prajāpati-world, the same nitya rite can at once serve as his obligatory act and as the act connected with that desired fruit. A person who desires neither the special world nor Brahma-vidyā still performs the nitya rite simply to avoid the defect incurred through omission.
+</details>

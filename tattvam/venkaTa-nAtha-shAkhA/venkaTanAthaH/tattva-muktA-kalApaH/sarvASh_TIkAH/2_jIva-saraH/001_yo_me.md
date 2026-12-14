@@ -3233,3 +3233,113 @@ T
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.71. The self is other than the aggregate of bodily members (Jīva-sara, verse 1)**
+
+**Mūla — Devanāgarī**
+
+> यो मे हस्तादिवर्ष्मेत्यवयवनिवहाद्भाति भिन्नस्स एकः  
+> प्रत्येकं चेतनत्वे बहुरिह कलहो वीतरागो न जातः ।  
+> तत्सङ्घातातिरिक्तेऽप्यवयविनि कथं तेष्वसिद्धा मतिस्स्यात्  
+> सङ्घातत्वादिभिर्वा घट इव तदचित्स्यान्ममात्मेत्यगत्या ॥ १ ॥
+
+**Translation of the mūla**
+
+That single subject which appears as distinct from the collection of limbs when one says, “My hand,” or “My body,” is the self. Were each member individually conscious, there would be numerous persons within one body and conflict among them; no creature is born altogether free of attachment. Even if a whole distinct from the combined members be postulated, how could cognition, absent from its members, appear in it? Alternatively, because the body is an aggregate and for similar reasons, it must be unconscious like a pot. Hence, being unable otherwise to account for our experience, we say, “My self.”
+
+**Translation of the author's commentary**
+
+Now the individual self is examined as the inward or subjective reality. First he states evidence that even the Cārvāka cannot easily deny, beginning with “That which.” “Body consisting of hands and the like” means the bodily organism constituted by hands and other members; the expressions “my hand and so forth” and “my body” may also be taken separately. A cognition distinguishing owner from owned certainly occurs. It cannot be that one individual member thinks “the other members are mine”; no such cognition is found, and nothing would determine which member did so. Moreover, the possessive judgment includes every bodily member. Nor does a supposed whole claim the members as its own, because the theory of a whole [distinct from its parts] has already been rejected. Nor does a collection claim its constituent items: their conjunction cannot be a claimant, while the constituents have already been dealt with. Thus, when numerous parts are taken as owned, the single owner, appearing in an uncontradicted cognition of “I,” must be distinct both from hands and the other members and from their aggregate. This is the force of “that one.” The traditional statement likewise says:
+
+> पिण्डः पृथग्यतः पुंसश्शिरःपाण्यादिलक्षणः ।
+
+“The bodily mass, marked by the head, hands, and the like, is distinct from the person.” [The supplied citation is abbreviated.] One should also consider that amid the growth, reduction, and destruction of limbs, the same person is recognized as “I”; he remains identical across different times. Otherwise, after a hand is cut off, its previous experience could not be remembered, since one person cannot remember another's experience. It is no answer that impressions of one experience pass to another subject. That would entail that an embryo remembers experiences of its mother and similar absurdities. Nor may a difference of connectedness be invented without a principle determining it. Impressions sometimes ‘pass’ in the sense that a material substance, such as musk, enters cloth; that is not what the opponent admits here. Qualities themselves never migrate in that manner. The illustration of wood drawn along by grass or hair also fails, for then pain and other experiences would likewise have to be produced in the same fashion. Nor is there any observed restriction determining these imagined cases.
+
+> सर्वबोधैश्च हृत्कोशे संस्काराधानमित्यपि । न दृष्टं न च तत्कॢप्तौ लिङ्गं किमपि दृश्यते ॥
+
+“That all cognitions deposit impressions in a receptacle within the heart is not observed, nor is any inferential sign available for inventing it.”
+
+> स च संस्कारकोशस्ते सङ्घातात्मा प्रतिक्षणम् । प्रचयापचयाभ्यां स्याद्भिन्नः स्मर्ताऽत्र को भवेत ॥
+
+“And your supposed repository of impressions, being an aggregate, would change from moment to moment through accretion and diminution. Who, then, could be the remembering subject?”
+
+“Individually” introduces another objection to consciousness residing separately in each member. Even when many conscious beings associate for some common undertaking, jealousies, envy, and conflicts occur among them. Nothing of that kind occurs among bodily members. Why, moreover, would each help the others? Not for an unseen future result, which the materialist refuses to recognize. Nor for mutually advantageous cooperation such as occurs among residents of one village, for no corresponding independent intentions occur among the members of the body. Rather, everyone's immediate experience is: “I, one person, employ all my appropriately controlled limbs for my own purposes.” The proposal that one's hands simply happen, through natural causation or chance, to be altruistic and wholly without jealousy is answered by “without attachment.” If a conscious being were genuinely devoid of attractions and aversions, its activity and cessation of activity would not be explained as alleged. A further interpretation is that a newborn already seeks milk and takes steps to obtain it. Such desire and aversion at birth cannot be explained without the awakening of impressions from another birth. Hence a self must be distinct from the body and its parts. Likewise, differences of judgment and preference among people arise from distinct impressions of previous births operating through their respective unseen karmic circumstances.
+
+He next allows, for argument's sake, the theory of a whole: “Even in a whole additional to that aggregate.” Those who recognize composite wholes themselves hold that the specific qualities of a whole arise from corresponding qualities in its parts. But consciousness in each individual part has been refuted. One might say that consciousness in tiny parts is too faint to be observed, whereas in the larger whole it is manifest. No: creatures the size of dust motes exhibit purposive activity, and on this reasoning the much larger parts of humans, elephants, and the like would themselves act from their own separate intentions. Nor can the consciousness of the parts be called unmanifest, because merely unmanifest consciousness would not produce manifest consciousness.
+
+The teacher of the gods is credited with the aphoristic assertion:
+
+> पृथिव्यापस्तेजो वायुरिति तत्त्वानि, तेभ्यश्चैतन्यं किण्वादिभ्यो मदशक्तिवत् ।
+
+“The principles are earth, water, fire, and air; consciousness arises from them just as the power of intoxication arises from fermenting ingredients.” This was already answered by distinguishing individual substances from their collection and the other available alternatives. A capacity to intoxicate occurs in the individual fermenting substances under particular conjunctions; similarly a poisonous capacity is found in acids, camphor, and the like. Mixtures such as turmeric with powdered materials that yield a color change must be understood in the same way. Another objection is that consciousness is no additional quality requiring a substratum: the assemblage of causal conditions that we call the means of consciousness itself constitutes consciousness, and supposing an intervening quality would be unnecessarily complicated, because speech and activity can be accounted for through that assembly. This fails, because that assembly, containing perceptible and imperceptible factors, is not itself immediately apprehended; whereas “I know” is directly experienced. Nor can that experience be merely an inference: the materialist disallows inference to supersensible things in the first place, and “I know” is experienced even while outward activity is absent.
+
+> देहधातुविशेषो वा विकासो वाऽस्य कश्चन । ज्ञानमित्यपि वक्तुं ते न युक्तं तददर्शनात् ॥
+
+“Nor may you call knowledge a particular bodily constituent, or some unfolding of the body, because neither is experienced as knowledge.”
+
+The medical statement that a particular form of bile situated in the heart illuminates is concerned with something else. Against those who interpret the term *āyata* in *Lokāyata* to include inference under perception or as a result of perception, further inferences are presented in the phrase “because it is an aggregate and so forth.” “That” refers to the body; “unconscious” means “not a locus of consciousness.” The disputed body is unconscious, because it is composite, just as a pot is. “And so forth” includes being apprehended by external senses, being visible, being an elemental product, possessing color, and similar reasons. Again, a disputed cognition has as its object something different from its knower Caitra, because it is a cognition, like Maitra's cognition. These are not contradicted by perception: bodily-self-identification can receive another explanation, and the cognition of difference is stronger. An opponent says that the possessive expression “my self,” used despite identity, shows that possessive cognition cannot establish difference. The reply, announced by “Hence,” is that “my hand” and “my body” indicate real distinction, like “my house.” In “my self,” just as in “the very nature of the pot,” the expression is accepted, where necessary, as abstracting one aspect of a thing from its qualified presentation, without positing a second substance. One cannot extend that exceptional analysis to all possessive judgments without absurd consequences. [End of verse 1.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Introductory division and verse 1 — The self is other than the physical body (scans 96–97)**
+
+Among the six substances previously distinguished, *prakṛti* and time are insentient. The four remaining substances are the individual self (*jīva*), the Lord (*Īśvara*), the eternal realm (*nitya-vibhūti*), and consciousness functioning as an attribute (*dharma-bhūta-jñāna*). Of these four, the first to be examined is the individual self. The general position is introduced by the statement that the self is other than the body, the sense faculties, the mind, the vital breath, and even the cognition that belongs to it.
+
+The first step is to reject identity with the body. In familiar speech one says, “my hand,” “my foot,” and “my body.” The person designated “I” is distinguished from the hand and foot that are referred to as that person's limbs. Likewise, when one says “my body,” one distinguishes the subject who owns or refers to the body from the collection of limbs and other bodily components. The subject thus indicated is a single, noncomposite self different from the body.
+
+If the opponent nevertheless claims that the collection of bodily members itself is conscious, one must ask whether each member is conscious separately. If every component were itself a conscious agent, a single body would contain many persons. Just as several independent kings ruling one kingdom would have conflicting desires and judgments, the several supposed agents within one body would repeatedly encounter conflict in intention and action. The ordinary coordinated agency of a person would become inexplicable. One cannot simply postulate that every supposed bodily self always had identical wishes; the very differences of desire would have to be explained, and desires themselves presuppose the conscious agents whose identity is in dispute.
+
+It may instead be proposed that no separate limb possesses consciousness and that consciousness belongs only to the entire body, considered as a whole distinct from the limbs. But if the individual constituents are altogether devoid of consciousness, on what ground can consciousness arise as the property of the whole solely by their combination? Even allowing that a whole (*avayavin*) is distinct from its parts, its relevant features must be explicable in relation to the component causes. Here no constituent provides the proposed consciousness. Moreover, the body is a collection and a made thing, like a pot. To that extent it shares the defining marks of what is insentient. It cannot establish its claim to be a conscious self merely by being an organized aggregate.
+
+An objection based on the expression “my self” does not decide the matter. If “my body” proves that the self and body are different, should not “my self” prove that the speaker is different from the self? The answer is that both parties must accept familiar figurative or nonliteral uses of the possessive form. In “my self,” *ātman* can be used in the sense of the mind, or the possessive can signify a relation that does not entail two really different things; an accepted illustration is “the head of Rāhu.” A possessive construction does not everywhere prove real distinction. The direct evidence of referring to the body as an object belonging to oneself therefore remains. This ends verse 1.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.1 — The self is distinct from the body and its limbs**
+
+**Sanskrit mūla**
+
+> यो मे हस्तादिवर्ष्मेत्यवयवनिवहात् भाति भिन्नः स एकः  
+> प्रत्येकं चेतनत्वे बहुरिह कलहो वीतरागो न जातः ।  
+> तत्सङ्घातातिरिक्तेऽप्यवयविनि कथं तेष्वसिद्धा मतिः स्यात्  
+> सङ्घातत्वादिभिर्वा घट इव तदचित् स्यान्ममात्मेत्यगत्या ॥ १ ॥
+
+**English translation of the verse**
+
+The one who appears as distinct from the aggregate of limbs when we say, “my hand,” “my body,” and the like, is a single self. If consciousness belonged separately to each limb, there would be many selves here and consequently conflict, for no embodied being is born altogether free of desire. Even if one posited, in addition to the aggregate, a whole constituted by those parts, how could cognition arise in that whole when it is absent from the parts? Or, because that body is an aggregate and has the other marks of an inert object, it would be insentient like a pot. The expression “my self” must therefore be explained in another way.
+
+**Supplementary invocation in the source**
+
+> वेङ्कटेशपदासक्तचेताः वेङ्कटनायकः ।  
+> स्वभावस्य प्रकाशाय धीप्रसारं प्रयच्छतु ॥
+
+“May Veṅkaṭanāyaka, whose mind is attached to the feet of Veṅkaṭeśa, grant an expansion of understanding for the illumination of the true nature of the self.”
+
+**English translation of the commentary**
+
+The first portion of the *Tattvamuktākalāpa*, the *Jaḍa-dravya-sāra*, which explains inert entities, has been completed. Thereafter the non-inert substances - the individual self (*jīva*), Īśvara, and cognition - are explained. After those, the non-substances or qualities, such as sattva and rajas, are treated. In a pearl necklace, the strand that follows the first may be slightly larger than the preceding one; correspondingly, in this work also the number of verses gradually increases from one *sāra* to the next.
+
+At the beginning of this *sāra* it is established that the self is distinct from the body, the senses, the mind, the vital breath, and cognition. Following the celebrated statement of Śrī Āḷavandār:
+
+> देहेन्द्रियमनःप्राणधीभ्योऽन्योऽनन्यसाधनः
+
+“[The self] is other than the body, the senses, the mind, the vital breath, and cognition, and is not established through anything else as its substitute,”
+
+the first two verses show that the self is distinct from the body and that the body is not the self. I shall first give the syntactical connection of the two verses and then explain them following Svāmi's *Sarvārthasiddhi*.
+
+**Syntactical explanation.** In the expression **(मम) मे हस्तादिवर्ष्म**, “my hand and the rest, my body,” the possessor who appears as **अवयवनिवहात् भिन्नः**, “different from the aggregate of limbs,” is **स एकः**, one and the same self. The sixth case in “my” indicates difference between possessor and possessed.
+
+If, however, **प्रत्येकं चेतनत्वे**, consciousness were admitted separately in each limb, then **इह बहुकलहः भवेत्**, there would be many centres of agency and conflict within one body. **वीतरागः न जातः**: no embodied creature is born entirely devoid of desire; thus differing desires would make such internal conflict unavoidable.
+
+Even if one accepted an **अवयविन्**, a composite whole distinct from the collection of limbs, **तेषु असिद्धा मतिः कथं स्यात्?** - how could cognition arise in that whole when it is absent from the insentient constituent limbs? And in the doctrine that identifies the body with the self, the body, because it is an aggregate, externally perceptible, possessed of colour, and so forth, would have to be insentient like a pot: **सङ्घातत्वादिभिर्घट इव तदचित् स्यात्**.
+
+One may object that, if the cognition “my body” proves that the self differs from the body, the cognition **मम आत्मा**, “my self,” would similarly prove that the self differs from itself. The answer is indicated by **अगत्या**, “for want of any other way.” In the expression “my self,” *mama* refers to the self qualified by body and other adjuncts, while *ātman* refers to the pure self. The genitive is therefore employed with a difference intended between the qualified self and the pure self. This use is not primary in the same manner as “my body.”
+</details>

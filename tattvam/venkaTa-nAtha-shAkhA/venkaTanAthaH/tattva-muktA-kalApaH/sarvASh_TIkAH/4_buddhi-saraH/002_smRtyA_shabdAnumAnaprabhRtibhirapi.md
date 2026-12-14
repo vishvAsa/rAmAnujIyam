@@ -407,3 +407,94 @@ title = "002 स्मृत्या शब्दानुमानप्रभ
 न तु शुद्धम् इत्य्-आदिकम् अपि दुराशा-मात्रम् ॥  
 इति बुद्धेर् [[अवेद्यत्वम् अङ्गः|अवेद्यत्व-भङ्गः]] ॥ २ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.227. Buddhi-sara, verse 2**
+
+**Mūla — Devanāgarī**
+
+> स्मृत्या शब्दानुमानप्रभृतिभिरपि धीर्वेद्यते स्वप्रकाशा  
+> धीत्वादेस्तामवेद्यामनुपधि वदतः स्वोक्तिबाधादयः स्युः ।  
+> वेद्यत्वे सा जडा स्यादिति च विहतिमद्व्याप्तिभङ्गश्च नो चेच्छिष्याचार्यादिसर्वव्यवहृतिविरहाञ्जातमौनं जगत्स्यात् ॥ २ ॥
+
+**Translation of the verse**
+
+Although self-luminous, cognition is known through memory, verbal testimony, inference, and other means. Whoever declares it absolutely unknowable because it is cognition and so forth incurs contradiction of his own assertion and other faults. The argument “if cognition were knowable, it would be insentient” is both self-defeating and invalid through failure of concomitance. Otherwise, teachers, pupils, and everyone else would be deprived of communication, and the world would fall silent.
+
+**Translation of Vedānta Deśika's commentary**
+
+Others, seeking to preserve cognition's self-luminosity, deny that it can be **known as an object**. The author addresses them with the verse beginning “By memory.” Here “self-luminous” repeats an element admitted by the opponent, precisely to show that self-luminosity is not opposed to being knowable. Memory, to begin with, is observed in expressions such as “I saw Devadatta.” Every word that denotes cognition makes cognition known. Other people's cognitions are inferred from their undertaking activities and similar signs; a person even infers a future cognition of his own and accordingly listens in preparation for it. “And other means” includes yogic perception and the like, or any further instruments of knowledge posited by an opponent.
+
+The author dismisses the opponent's inference with the expression “because it is cognition and so forth.” The term “and so forth” embraces such alleged grounds as self-luminosity and being denoted by a word meaning cognition. Cognition can indeed be unknown to certain persons or at certain times; it is not unknowable to **everyone at all times**. Hence “absolutely” or “without qualification” is added. The other faults alluded to in the verse include contradiction with one's own cognition and with one's doctrinal commitments.
+
+Consider first the **contradiction of one's own speech**. When one argues “Experience is self-luminous, because it is experience,” do the terms denoting the subject, the proposed property, and the reason make experience known or not? If they do, the assertion that experience is not knowable is defeated. If they do not, how can the stated inference establish what the opponent wishes? Suppose it is known only through illusion, not in reality. Then a knowability established by illusion is conceded and cannot be denied in that form. If absolutely real knowability has never been established anywhere, it likewise provides no legitimate object for a specific refutation. Moreover, since the universal absence of such real knowability is already accepted everywhere on the opponent's theory, the reason purported to establish it in the subject alone would occur in recognized positive instances and fail to have the exclusive probative character claimed for it. “I know another person's cognition” contradicts the opponent's own awareness; the assertion that scripture exists to disclose Brahman, whose essence is cognition, contradicts his own doctrine.
+
+The author also challenges the alleged supporting argument: “If it were knowable it would be insentient.” Does the person making this argument admit that cognition is **verbally knowable** through a statement associating the inferential ground and the property to be inferred? If so, the argument contradicts itself. If not, the entire statement is useless. Further, what exactly is meant by the “insentience” supposed to follow from knowability? Is it simply being knowable; existing only by being established through a cognition directed at itself; lacking self-luminosity; having periods in which it is not known; or some other characteristic?
+
+Not the first, since the consequence would be acceptable to us, and the antecedent would not differ from the consequent. Not the second, since knowledge's existence without requiring another cognition is supported by inference and other arguments, and its being known as an object has also been observed: the universal connection alleged by the opponent breaks down. For the same reason, the third, which merely renames the second, fails. Not the fourth, since its consequence is also accepted in the relevant sense. We do not maintain that any individual cognition is known **by some additional cognition at every moment of its existence**. If the opponent instead means periods in which it does not shine in any respect, the Vedāntins do not admit even ordinary objects to be always completely outside all manifestation, while accepting that a particular cognition may at a particular time be unmanifest to a particular person. Nor does a fifth interpretation help: any alleged incompatible property actually found in cognition invalidates the universal concomitance as before; one not incompatible either gives an acceptable consequence or lacks a universal connection with the proposed antecedent.
+
+After rejecting this argument, the author supplies a **counter-consequence**: “Otherwise the world would fall silent.” Surely a teacher and a student are not each unaware of the other's thoughts. Otherwise there could be no questions and replies. Similarly, disputants and their opponents could not debate, nor could ordinary people converse, if each person's cognition were altogether unavailable to others. The objection may be made that only the modifications of inner instruments are mutually known and that all communication can arise from those modifications. Not so: external instrumental operations, and equally the operations of an inner instrument, do not constitute cognition merely by being instrumental operations. If such operations are simply called cognition, there is no justification for separately postulating consciousness in addition to them. By the same reasoning, the claim that consciousness *limited by* an inner-instrument modification is knowable, while pure consciousness is not, remains an empty hope. Thus ends the refutation of the absolute unknowability of cognition (verse 2).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 2 — Self-manifestation does not exclude being known by another cognition**
+
+**Sanskrit mūlam (parallel Devanāgarī witness; original source and electronic editions may differ):**
+
+> स्मृत्या शब्दानुमानप्रभृतिभिरपि धीर्वेद्यते स्वप्रकाशा धीत्वादेस्तामवेद्यामनुपधि वदतः स्वोक्तिबाधादयः स्युः ।  
+> वेद्यत्वे सा जडा स्यादिति च विहतिमद्व्याप्तिभङ्गश्च नो चेच्छिष्याचार्यादिसर्वव्यवहृतिविरहाज्जातमौनं जगत्स्यात् ॥ २ ॥
+
+
+
+Some philosophers, particularly the supporters of an absolutely featureless consciousness, reason that because cognition is self-luminous it can **never** be the object of another cognition. The commentator rejects this alleged implication. Knowledge is indeed self-revealing, yet it may be known through memory, verbal testimony, inference and other means of apprehension.
+
+We remember a past act of knowing. The ordinary use of the word “knowledge” can produce understanding concerning a previous cognition. By observing another person's behavior, intention or efforts, we infer that cognition has arisen in that person. In all these cases **knowledge itself becomes the object** of a further act of knowledge. Therefore the conclusion that cognition is utterly unknowable by another is contradicted by ordinary experience and communication.
+
+Nor does being known by a different cognition render a thing insentient. It was already explained that **knowability** and **insentience** are not coextensive properties. The attempts to infer insentience from the former fail to establish the proposed universal relation. The essential self can be known, and yet it is conscious; a self-manifesting cognition can similarly become an object without losing its character.
+
+If no cognition could ever be conveyed or apprehended by another person, the entire relationship between teacher and disciple would collapse. The teacher could not meaningfully communicate understanding, the disciple could not receive it, and no learned instruction could be transmitted. The world would fall silent. This consequence contradicts the manifest facts of teaching, language and remembrance.
+
+When a cognition occurs, therefore, it is self-manifesting. In certain other circumstances it can also be represented in memory, communicated in speech and become an object of inferential or other awareness. At the very least, the proposition “knowledge is self-luminous” itself takes knowledge as its object. Hence the two characteristics are fully compatible.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.2 — Self-manifesting cognition can also become the object of another cognition**
+
+**Sanskrit mūla**
+
+> स्मृत्या शब्दानुमान प्रभृतिभिरपि धीर्वेद्यते स्वप्रकाशा  
+> धीत्वादेस्तामवेद्यामनुपधि वदतः स्वोक्तिबाधादयः स्युः ।  
+> वेद्यत्वे सा जडा स्यात् इति च विहतिमत्, व्याप्तिभङ्गश्च नो चेत्  
+> शिष्याचार्यादिसर्वव्यवहृतिविरहात् जातमौनं जगत् स्यात् ॥ २ ॥
+
+**English translation of the verse**
+
+A self-manifesting cognition is nevertheless knowable through memory, verbal testimony, inference, and the like. One who says without qualification, on the ground of its being cognition and so forth, that it is never knowable incurs contradiction by his own statement and other defects. The contention, “If it is knowable, it would be insentient,” is likewise self-defeating; and if no failure of the alleged pervasion were admitted, the world would become mute because all dealings between pupil and teacher and the like would disappear.
+
+**English translation of the commentary**
+
+The preceding verse established that cognition is self-manifesting. The present verse answers the objection that cognition cannot be self-manifesting because it becomes an object of another cognition. Svāmi replies that being the object of another cognition is fully compatible with being self-manifesting.
+
+**Syntactical explanation.** **स्वप्रकाशा धीः**, a cognition that manifests itself, is **वेद्यते**, also known, **स्मृत्या**, by memory, and **शब्दानुमानप्रभृतिभिरपि**, through verbal cognition, inference, and other means of knowledge. One who says that **ताम्**, that cognition, is **अनुपधि अवेद्याम्**, absolutely and in every case unknowable, because of **धीत्वादेः**, its being cognition and similar grounds, incurs **स्वोक्तिबाधादयः**, contradiction by his own assertion and other defects. The claim **वेद्यत्वे सा जडा स्यात्**, “if that cognition were knowable, it would be insentient,” is also **विहतिमत्**, contradicted; and **व्याप्तिभङ्गः**, the alleged invariable concomitance between knowability and insentience, is broken. **नो चेत्**, if cognition could never become the object of another cognition, then, through the absence of all interpersonal dealings between pupil and teacher, disputant and opponent, and others, **जातमौनं जगत् स्यात्**, the world would become mute.
+
+Advaitins say that, if cognition is self-manifesting, it can never become the object of another cognition. This is wrong. A self-manifesting cognition can at another time be the object of another cognition. A cognition becomes the object of memory; it becomes the object of the verbal cognition produced by the word **बुद्धि**; and it may also be known inferentially. Therefore, although cognition is self-manifesting, it can also be the object of another cognition.
+
+Some argue by the inference:
+
+> अनुभूतिः अनुभाव्या न, अनुभूतित्वात्
+
+“An experience is not something that can itself be experienced, because it is an experience.”
+
+On that basis they say that one cognition cannot become the object of another. This is incorrect. Such an inference suffers from contradiction with one's own statement and similar defects. Having designated the thing by the word **अनुभूतिः**, “experience,” how can one then say that it is not an object of cognition? Only if one has cognized it can one employ the expression “experience.” Does the verbal cognition generated by this very statement cognize the cognition called **अनुभूतिः**, or not? If it does, one must admit that the cognition designated as “experience” is the object of that verbal cognition. The claim that an experience is not the object of another experience also contradicts one's own experience.
+
+The Advaitin raises another objection: if cognition becomes the object of another cognition, it would be *jaḍa*, insentient—that is, something other than cognition. This too is wrong. The very sentence “if it is knowable, it would become insentient” makes cognition known. If cognition were not known, the use of such a sentence would be pointless. If it is known by the sentence, the thesis contradicts itself. If the sentence produced no cognition at all, it would be useless. If it does produce cognition, that cognition takes the earlier cognition, indicated by **सा**, as its object, and the contradiction is evident.
+
+There is no pervasion between “being an object of cognition” (*vedyatva*) and “being insentient” (*jaḍatva*). The cognition that is the subject of the inference **अनुभूतिः अनुभाव्या न, अनुभूतित्वात्** itself becomes an object of cognition through the inferential sentence. Yet it is not insentient. Therefore one cannot establish that wherever knowability is present, insentience must also be present.
+
+If cognition could never become the object of another cognition, ordinary dealings between teacher and pupil would cease. If one person could never know another person's cognition, how could a question be asked or an answer given? Debate between a proponent and an opponent would likewise be impossible. A pupil approaches a teacher precisely because he infers that the teacher possesses knowledge. Hence the claim that one cognition can never be the object of another cognition is untenable.
+</details>

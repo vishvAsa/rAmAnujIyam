@@ -280,3 +280,78 @@ title = "125 पूर्वं श्यामत्वमात्राद्
 न [[पुन:|पुनः]] (न तु) [[तद् वाक्य-गौरवादित्यर्थ|तद्-वाक्य-गौरवाद् इत्य् अर्थः]] ॥  
 इति [[स्मृतियाथापपत्तिः|स्मृति-याथार्थ्योपपत्तिः]] ॥ १२५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.350. Buddhi-sara, verse 125**
+
+**Mūla — Devanāgarī**
+
+> पूर्वं श्यामत्वमात्राद्भवति न हि मितिः पाकरक्तेऽपि तद्धीस्तत्ताभानं तथा चेत् प्रसजति तदिदं प्रत्यभिज्ञादिकेऽपि ।  
+> याथार्थ्यं पारतन्त्र्यान्न च गलति न चेदभ्युपेतातिवृत्तिर्वेदे मानैस्सहोक्ता स्मृतिरपि विफला त्वक्षपादाद्यनुक्तिः ॥ १२५ ॥
+
+**Translation of the verse**
+A present judgment of blackness regarding something now reddened by cooking is not knowledge merely because it was formerly black. Memory's reference to its former condition is not like that judgment; otherwise recognition and related cognitions would be equally invalid. Dependence on another cognition does not destroy validity; if it did, the consequences would contradict what is already admitted. The Veda enumerates memory alongside other means of knowledge, and failure by Akṣapāda or others to mention it separately is immaterial.
+
+**Translation of Vedānta Deśika's commentary**
+The author further establishes the correctness of memory, already defended, by rejecting an opponent's stated reason and adducing a distinct scriptural authority. The opponent reasons that to think of something formerly black as black after it has become red through cooking is not a correct cognition. Similarly, memory supposedly ascribes an earlier condition to a thing whose former condition has ceased and so cannot be valid.
+
+This, the author replies, is a failure to examine what memory actually presents. Memory does **not** apprehend the previous condition as now existing after that condition has ended. If it did, it would say “This [present object is black]” instead of indicating a remembered past condition. It presents precisely what was formerly the case **as formerly the case**. A cognition of blackness in an object now turned red through cooking, on the other hand, wrongly presents a discontinued blackness as **present**. The analogy therefore fails.
+
+“The apprehension of its being that” shows the same point by parity. If it were argued that a memory presents former identity as present identity, then **recognition** too, which refers a present object back to something formerly apprehended, would become erroneous. The word “and so forth” includes the recollective use of demonstratives in reporting what was previously said. Expressions such as “that” are frequent there as well. The distinction between a remembered past property and a wrongly ascribed present property must be maintained.
+
+The opponent may instead contend that memory is invalid because it **depends** upon an earlier cognition. “Validity does not perish through dependence” rules this out. To deny it would contradict the opponent's own admissions. Inference is not rendered false because it depends upon perception; testimony is not rendered false because it depends upon an antecedent inference; recognition is not made false because it depends on latent impressions. Other comparable examples can readily be supplied.
+
+Reasoning thus establishes that memory can be valid. The author also cites a statement in scripture: “स्मृतिः प्रत्यक्षमैतिह्यमनुमानं चतुष्टयम्” (“Memory, perception, traditional report, and inference constitute a fourfold group”). Memory is named first among the means of cognition there. Why, then, does Akṣapāda not independently enumerate memory as a means of knowledge? “That omission is ineffectual” is the response: Akṣapāda, Kaṇāda, Kapila and similar authorities are not to be accepted solely on the ground of their names. A statement is accepted when accompanied by adequate reasoning, not merely out of reverence for the person who uttered it. Thus concludes the justification of memory's validity (125).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 125: Objections to the validity of memory**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> पूर्वं श्यामत्वमात्राद्भवति न हि मितिः पाकरक्तेऽपि तद्धीस्तत्ताभानं तथा चेत् प्रसजति तदिदं प्रत्यभिज्ञादिकेऽपि ।  
+> याथार्थ्यं पारतन्त्र्यान्न च गलति न चेदभ्युपेतातिवृत्तिर्वेदे मानैस्सहोक्ता स्मृतिरपि विफला त्वक्षपादाद्यनुक्तिः ॥ १२५ ॥
+
+
+**Objection.** A pot that was formerly black but has become red through firing must not now be known as black. The formerly true condition is no longer a true description of its present condition. In the same way, memory of an object's past situation lacks present truth. Furthermore, people sometimes remember where they saw something, go there, and fail to find it; memory can therefore produce unsuccessful action and should not be counted as valid cognition.
+
+**Reply.** A recollection states the earlier condition as earlier. Remembering correctly that a pot was black is not the same as falsely affirming that it is black now. Where remembrance accurately represents what was formerly encountered, the cause of error alleged by the opponent is absent. That some memories are mistaken does not show that all are mistaken: the same is true of perception, which sometimes errs while other perceptions remain sound. Similarly, a later failure to find an object does not by itself make false a memory of its previous location, since the object may have moved or conditions may have changed.
+
+If memory were rejected merely for being directed toward a former experience, the same argument would threaten *pratyabhijñā*, recognition: the judgment “This is the same person or object that I saw before.” Recognition necessarily draws upon a previous encounter. If recognition were without authority, the continuing identity of things could no longer be established, and one would be driven toward the momentariness doctrine refuted earlier.
+
+Nor does memory's dependence upon an earlier experience destroy its validity. Dependent origin is common to cognition generally: perceptions depend upon sense conditions, and inferences depend on previously apprehended relations. A cognition is not false merely because it has causes. Scripture itself names remembrance alongside other instruments of cognition. The omission of a separate category of memory in the enumeration of Gautama and others cannot erase its acknowledged cognitive function. Thus memory remains admissible as knowledge when its content is faithful to the former experience.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.125 — Memory can be veridical even though it depends on prior cognition**
+
+**Sanskrit mūla**
+
+> पूर्वं श्यामत्वमात्रात् भवति न हि मितिः प्रकरक्तेऽपि तद्धीः  
+> तत्राभानं तथा चेत् प्रसजति तदिदं प्रत्यभिज्ञादिकेऽपि ।  
+> याथार्थ्यं पारतन्त्र्यात् न च गलति, न चेत्, अभ्युपेतातिवृत्तिः  
+> वेदे मानैः सहोक्ता स्मृतिरपि विफला त्वक्षपादाद्यनुक्तिः ॥ १२५ ॥
+
+**English translation of the verse**
+
+A cognition “it is black” is not true of a pot that, though formerly black, has become red through firing. But if one therefore says that the “that” element in the memory of “that black one” is false because the former condition is no longer present, the same objection would apply to recognition such as “that is this.” Dependence upon another cognition does not destroy veridicality; otherwise accepted cases of dependent knowledge would also fail. The Veda mentions memory together with recognized means of knowledge, and its omission from the lists of Akṣapāda and others has no power to nullify that.
+
+**English translation of the commentary**
+
+An objection argues that memory cannot be true because what is remembered may no longer possess the remembered property. A pot may have been black before firing and red afterward. If one now remembers “that black pot,” the pot is no longer black. How, then, can the memory be true?
+
+The answer is that memory does not assert that the past property exists now. It presents the object under a past temporal qualification: “that pot which was black then.” The demonstrative element referring to the past is not falsified merely because the present time and place are different.
+
+The same reasoning is already required for recognition. In **सोऽयं देवदत्तः**, “this is that Devadatta,” the “that” relates the presently perceived person to an earlier time and place. If the mere non-presence of the earlier time made the cognition false, recognition itself would become impossible. Yet recognition is accepted as valid. One enduring object can stand in different temporal and spatial relations successively.
+
+Memory is admittedly dependent upon prior experience. But dependence does not by itself destroy truth. Inference depends on prior perceptual cognition of pervasion, and verbal cognition depends on previously learned linguistic conventions and other conditions. We do not reject them merely because they depend on something else.
+
+The commentary invokes the maxim sometimes expressed as the “borrowed ornament” reasoning: one cannot deny a cognition’s validity merely because it receives indispensable support from an earlier cognition.
+
+It also cites a Vedic enumeration in which memory appears alongside recognized sources of knowledge. The fact that Akṣapāda or another system-builder does not list memory separately cannot cancel a status supported by śruti. Hence true memory is to be accepted as a valid cognition, even though it is not a wholly independent pramāṇa in the same sense as perception, inference, and testimony.
+</details>

@@ -215,3 +215,70 @@ title = "052 तन्त्वादीनां पटादिव्यवह
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.412. Guṇa-sara, verse 52**
+
+**Mūla — Devanāgarī**
+
+> तन्त्वादीनां पटादिव्यवहृतिनियता दृश्यते काऽप्यवस्था  
+> सा चेद् द्रव्यस्वरूपं भवति विफलता कारकव्यापृतीनाम् ।  
+> तत्रासंयुक्तवुद्धिः कथमिव च भवेत् स्थैर्यवादस्थितानां  
+> नैरन्तर्यं च भावो मम तदघटितं मध्यमेवान्तरं च ॥ ५२ ॥
+
+**Translation of the verse**
+Threads and other causes are observed to acquire a state designated by the word “cloth.” If that state were nothing but the prior essence of the substance, the activity of the producing factors would be pointless. And for those who hold things to endure, how could cognition of previously unconnected things arise? If conjunction means absence of an interval, that interval too is a positive thing on our view; therefore the proposed reduction does not work.
+
+**Translation of Vedānta Deśika's commentary**
+He establishes conjunction (*saṃyoga*) as indispensable by refuting a Buddhist proposal that it consists in nothing more than the absence of an intervening gap. Threads undergo an observable change of state which warrants speaking of cloth. According to the Vedāntin, the cloth is precisely a state of the threads; philosophers who posit a separate composite substance must also concede a special condition of its causal components as an instrumental or non-inherent cause. Either way the state of conjunction is recognized. If an objector says that this state is simply the original essence of the substances and no genuinely new condition, all activity of weaving and other causal operations becomes fruitless. In addition, if no previously absent condition of conjunction is admitted, how can a proponent of enduring substances explain the cognition of threads as *not yet joined* before weaving? The threads endure, and their previously unjoined state must be distinguishable from their subsequently joined state. Appealing to the production of entirely new threads at every instant would invoke the doctrine of momentariness already refuted. The objector may instead say that conjunction is mere uninterrupted adjacency, meaning the absence of something in between, and that absence is utterly void. But an absence apprehended through a valid cognition of negation is not sheer unintelligible nothingness. On our account, what is called absence can be explicated through a contrasting positive reality; uninterrupted adjacency can also be positively characterized. Nor is the intervening interval a metaphysical void: the intervening place between two positive objects is itself understood through them. Thus conjunction cannot be dismissed as a nonexistent or merely empty relation. Its objective basis remains established.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 52 — The reality of conjunction (*saṃyoga*)**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> तन्त्वादीनां पटादिव्यवहृतिनियता दृश्यते काऽप्यवस्था सा चेद् द्रव्यस्वरूपं भवति विफलता कारकव्यापृतीनाम् । तत्रासंयुक्तबुद्धिः कथमिव च भवेत् स्थैर्यवादस्थितानां नैरन्तर्यं च भावो मम तदघटितं मध्यमेवान्तरं च ॥ ५२ ॥
+
+**English translation of the root verse:** A definite new condition of threads gives rise to the ordinary designation 'cloth.' If that condition were just the previous nature of the substance, the activity of its causes would be pointless. For those who accept persistence, how could one still judge the threads to be unjoined? Their contact is a real state; an interval between separated things is also intelligible as a positive spatial state.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The exposition turns to conjunction (*saṃyoga*). One sees that threads and similar materials undergo a definite new condition when woven into a cloth. The same threads existed earlier, yet ordinary people then did not call them a cloth. If the new cloth-condition were simply identical with the previously existing condition of the threads, the activity of the loom and other causes would accomplish nothing. The weaver's operation must make a real difference.
+
+**Objection:** Perhaps the post-weaving threads are entirely different from the earlier threads, so no real joining is needed. **Reply:** The radical momentariness implied by such an account has already been rejected. The continuing threads undergo a new relation and configuration; they are not replaced with new substances at every moment. We can therefore account for cloth-production by real conjunction rather than by positing an entirely new whole separate from the threads.
+
+**Another objection:** Could conjunction be merely the absence of an intervening interval (*nairantarya*), rather than a positive relation? **Reply:** In the accepted interpretation, absence is understood with reference to real, determinate conditions. In the case of two things apart, an intervening spatial region can be understood as a positive condition. When the things are brought together, a different actual relation is present. The ordinary judgment that the threads were previously unjoined and are now joined presupposes such a change, not a newly invented nonexistent object. The discussion affirms real conjunction while denying a separate ontological category of sheer absence.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.52 — Conjunction must be admitted as a real state**
+
+**Sanskrit mūla**
+
+> तन्त्वादीनां पटादिव्यवहृतिनियता दृश्यते काsयवस्था  
+> सा चेत् द्रव्यस्वरूपं, भवति विफलता कारकव्यापृतीनाम् ।  
+> तत्रासम्युक्ताबुद्धिः कथमिव च भवेत् स्थैर्यवादस्थितानाम्  
+> नैरन्तर्य च भावो मम, तदघटितं मध्यमेवान्तरं च ॥ ५२ ॥
+
+**English translation of the verse**
+
+A definite state of threads and the like is observed to ground the usage “cloth” and so forth. If that state were simply the substance itself, the activity of the producing agents would become fruitless. For those who admit enduring things, how could there otherwise be first a cognition that the threads are unconjoined and later the opposite cognition? Nor can conjunction be reduced to mere absence of interval; on our view even such non-interval is a positive condition, while the “interval” itself is simply the intervening region not constituted by their conjunction.
+
+**English translation of the commentary**
+
+All major realist schools admit conjunction (*saṃyoga*) in some form. Buddhists attempt to avoid an independent conjunction by saying that conjunction is merely absence of an interval (*antarālābhāva*). Svāmi argues that experience requires a real state.
+
+This siddhānta has already rejected a whole (*avayavin*) existing as an entity over and above its parts. A cloth is not a second substance distinct from the threads. Nevertheless, bare threads do not at every time produce the cognition “cloth.” Only threads that have acquired a definite mutual arrangement and conjunction are called cloth. Thus the threads themselves, in the new state constituted by their conjunction, are the cloth.
+
+If conjunction were simply identical with the substances without any new state, the cognition of cloth should arise merely on seeing the threads before the weaver has done anything. The work of the weaver and the other causal operations would then be useless. Their activity is meaningful precisely because it brings about a new state of conjunction among the threads.
+
+The Buddhist objection that no conjunction is separately perceived does not succeed. We undeniably have the cognition “these threads are not joined” at one time and “these threads are joined” later. If the threads endure, the changed cognition calls for a changed state in those very threads. A Buddhist may evade this by momentariness—saying that the earlier unconjoined threads and the later joined threads are numerically different momentary entities—but momentariness has already been refuted in the Jaḍa-dravya-sāra.
+
+The Buddhist then says that the later cognition needs only absence of interval: formerly there was space between the threads and later there is none. The reply is that, in this system, an absence is itself grounded in a positive state; moreover, what is the “interval” whose absence is invoked? It is simply the intervening region occurring when the two things are not conjoined. To explain conjunction as absence of that interval therefore gives no simpler account. A real state of conjunction must be admitted.
+</details>

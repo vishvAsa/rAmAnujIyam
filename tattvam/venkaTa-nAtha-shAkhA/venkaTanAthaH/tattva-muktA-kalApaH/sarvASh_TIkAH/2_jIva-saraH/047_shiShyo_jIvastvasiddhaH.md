@@ -473,3 +473,74 @@ title = "047 शिष्यो जीवस्त्वसिद्धः"
 
 इत्य् आत्माद्वैतिन उपदेशानुपपत्तिः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.117. On the impossibility of teaching absolute identity (verse 47)**
+
+**Mūla — Devanāgarī**
+
+> शिष्यो जीवस्त्वसिद्धः किमु तव यदि वा भ्रान्तिसिद्धो मितो वा  
+> नासिद्धायोपदेशो भ्रमविषयमितौ नोपदेशार्हताऽस्य ।  
+> भेदेनैक्येन वाऽन्त्यः कथमुपदिशतु ज्ञातभेदोऽप्यभेदं  
+> तादात्म्ये जागरूके सति किमुपदिशेत्स्वात्मने तद्विदे सः ॥ ४७ ॥
+
+**Translation of the mūla**
+
+Is the individual who is instructed unestablished for you, or established only by illusion, or correctly known? One cannot teach someone who is not established; a merely imagined person is not a fit recipient. If correctly known as different, how can the teacher teach identity? If correctly known as identical, why should someone who already knows that identity instruct his own self as though it lacked the knowledge?
+
+**Translation of the author's commentary**
+
+Having shown that teaching cannot produce direct perception, the author now argues that, under the opponent's assumptions, the act of teaching itself cannot be explained. Is the hearer, as apprehended by the speaker, entirely unknown, known as an illusory appearance, or known by valid cognition? In the first case, how would the speaker know whom to instruct? “Not to an unestablished person” rejects that alternative.
+
+If the pupil is recognized as illusory, two further problems arise. If the speaker does not know the pupil's illusory nature, he is not a knower of reality and is unfit to teach it. If he does know it, how could he rationally teach a supposed illusion? Such a pupil is not fit to receive instruction; nor, acting in that manner, is the teacher fit to offer it. “Not a fit recipient” applies to both. The reply also refutes the idea that teaching may continue toward a sublated illusion just as an afterimage remains visible: one does not knowingly and rationally instruct a mirror reflection or an illusory person.
+
+In the third alternative the pupil is correctly known. Does the teacher know the pupil as really distinct or as identical? If he truly knows difference yet teaches identity, he would be practicing deceit. If he truly knows identity, a pupil initially conceived under ignorance would already be sublated or would appear as identical to the instructor. Teaching him would then amount to continually instructing one's own self. Moreover, perceiving the pupil's identity with one's own knowing self would entail knowing the pupil to be already in possession of the requisite knowledge. What could remain to teach? [End of verse 47: The nondualist's problem of instruction.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 47 — The teacher and pupil in a doctrine of absolute identity (scan 150)**
+
+The problem of instruction under absolute nondualism is revisited more analytically. A teacher directs the sentence “You are that” to a pupil. What is the epistemic and ontological status of the pupil in the proposed theory? Does the pupil not exist at all, exist only through illusion, or exist as a subject established by an authoritative means of knowledge?
+
+If the pupil does not exist, no one is available to receive the teaching. If the pupil exists only through illusion, either the teacher recognizes that status or does not. If the teacher does not know the pupil is merely illusory, the teacher has failed to acquire the very final knowledge he proposes to communicate. If the teacher does know it, he is knowingly addressing someone whom his own supposedly conclusive knowledge denies to exist. His instruction lacks a real recipient.
+
+If instead the pupil is established by valid cognition, is he known as different from the teacher or identical with him? If known as genuinely different, why would the teacher communicate an absolute nondifference at variance with that knowledge? If known as identical, the teacher would be attempting to teach his already known identity to himself, although he has no distinct student requiring the lesson. The very roles of knower of truth and recipient of instruction presuppose an intelligible distinction. The teaching procedure, which the nondualist himself employs, thus cannot be accommodated by the proposed elimination of all difference. This reinforces the argument made in verse 14 and completes verse 47.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.47 — On Advaita, genuine instruction cannot coherently occur**
+
+**Sanskrit mūla**
+
+> शिष्यो जीवस्त्वसिद्धः किमु, तव यदि वा भ्रान्तिसिद्धः, मितो वा  
+> नासिद्धायोपदेशः, भ्रमविषयमितौ नोपदेशार्हतास्य ।  
+> भेदेनैक्येन वान्त्यः, कथमुपदिशतु ज्ञातभेदोऽप्यभेदम्  
+> तादात्म्ये जागरूके सति किमुपदिशेत् स्वात्मने तद्विदे सः ॥ ४७ ॥
+
+**English translation of the verse**
+
+“In your system, is the jīva who is to be instructed wholly unestablished, or is he established merely through error, or is he known by a valid means? There can be no instruction to what does not exist. If the teacher knows the disciple to be only an object of error, neither teacher nor such a disciple is fit for genuine instruction. If the disciple is really known, is he known as different or as identical? If the teacher knows him as different, how can he teach non-difference? If identity is already manifest, what can he teach to a self that is none other than himself and already knows that identity?”
+
+**English translation of the commentary**
+
+Svāmi again argues that instruction itself cannot be made coherent within strict Advaita. A related point was made earlier in verse 14 against one-jīva theories. There the question was how one jīva could teach itself. Here the challenge is broader: if nothing genuinely exists apart from Brahman, who is the disciple to whom Brahman or an enlightened teacher addresses **तत्त्वमसि**?
+
+Three alternatives are examined.
+
+First, perhaps the disciple is not established at all. But one cannot teach a non-entity.
+
+Second, perhaps the disciple exists only as an illusory appearance, like silver imagined in mother-of-pearl. Then one must ask whether the teacher knows this disciple to be illusory. If he knows the supposed disciple is not really there, what meaningful instruction can he direct toward him? A merely illusory disciple has no genuine capacity to receive instruction. If the teacher does not know that the disciple is illusory, then the teacher himself lacks the alleged non-dual knowledge and is not qualified to teach it.
+
+Third, suppose the disciple is genuinely known. Is he genuinely known as distinct from the teacher, or as identical with him? If as distinct, the teacher possesses a true cognition of difference; how can he honestly teach that no difference exists? To do so would make his teaching deceptive.
+
+If, on the other hand, the disciple is truly known as non-different from the teacher, then the teacher recognizes the disciple as his own self. And if the disciple is none other than that enlightened self, he is already a knower of the identity. What remains to be taught? One does not need to instruct oneself in a truth already manifest.
+
+Thus, on strict identity theory, the roles of teacher, disciple, act of teaching, and acquisition of knowledge cannot all be consistently maintained. The argument can be understood as showing defects both in Brahman as alleged instructor, in the human teacher as instructor, and in the jīva as recipient of instruction.
+</details>

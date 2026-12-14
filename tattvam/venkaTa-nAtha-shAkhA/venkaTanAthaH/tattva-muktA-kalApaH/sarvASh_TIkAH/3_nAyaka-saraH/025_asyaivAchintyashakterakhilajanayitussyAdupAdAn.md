@@ -346,3 +346,88 @@ title = "025 अस्यैवाचिन्त्यशक्तेरखि�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.170. Nāyaka-sara, verse 25**
+
+**Mūla — Devanāgarī**
+
+> अस्यैवाचिन्त्यशक्तेरखिलजनयितुस्स्यादुपादानभावस्सूक्ष्माव्यक्तादिदेहः परिणमति यतोऽनेकधा स्थूलवृत्त्या ।  
+> निष्कृष्टेऽस्मिन् शरीरिण्य[खि]मलगुणगणालङ्कृतानन्दरूपे  
+> संपद्यन्ते समस्तास्समुचितगतयो निर्विकारादिवादाः ॥ २५ ॥
+
+**Translation of the verse**
+
+The very Maker of all, whose power is beyond thought, may also be the material cause: the subtle, unmanifest, and other conditions forming His body develop in many ways into manifest gross states. When the embodied Lord Himself is distinguished from those states—He whose blissful nature is adorned by a multitude of flawless qualities—all scriptural declarations that He is changeless and the like receive their appropriate meaning.
+
+**Translation of Vedānta Deśika's commentary**
+
+Having established the universal Maker through scripture, the author introduces the further scriptural doctrine that He is the material cause as well, with “of this very One.” The expression “this very Maker of all” calls attention to the apparent difficulty of assigning both kinds of causality to one Being; “whose power is inconceivable” already contains the basis for answering it. To avoid conflict with scriptural passages denying change and subjection to an undesirable result in Brahman, the Lord's material causality must be understood through what constitutes His body, just as the same individual in his boyhood and youth is said to undergo transformation without thereby confusing the self with bodily modifications. Hence “whose body is subtle ...”: the subtle and gross conditions are mentioned to account for the relation of cause and effect. “In manifold forms” marks the difference of the developed state from the prior causal condition spoken of in sayings beginning:
+
+> तम एकीभवति ।
+
+‘It becomes united as one with darkness.’ The words “when He is distinguished” show why scripture can deny change in the Lord whose body undergoes change. The ever-blissful embodied One, endowed with unblemished qualities, is distinguished from His changing body and therefore retains His proper changelessness (verse 25).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 25 — The Supreme is both the efficient and the material cause without undergoing corruption (scans 210–211)**
+
+Having examined the limitations of inference, the commentary turns to a central doctrine of qualified nonduality: **Brahman is not merely the intelligent maker (*nimitta-kāraṇa*) of the world but also its material cause (*upādāna-kāraṇa*)**. An opponent says that a material cause changes into its product—clay into a pot, for example—and hence Brahman would become mutable and perishable if it were the material ground of the universe.
+
+The reply identifies the **qualified Brahman (*viśiṣṭa-brahman*)** of scripture. Brahman eternally possesses as his body the conscious and nonconscious realities which are sustained and internally ruled by him. At dissolution these realities are present in a **subtle, undifferentiated condition**; after creation they possess gross, articulated names and forms. Because their inner ruler is the one Brahman, the Lord may be described before creation as bearing the subtle universe as his body and after creation as bearing the manifest universe as his body.
+
+The kind of change varies with the subject. In **nonconscious material reality**, the modifications concern the thing's own material configurations. In conscious selves, the operative change is the contraction or expansion of their attributive knowledge and their condition under karma, not destruction of the self's essence. In the Supreme, the corresponding change is in the **condition of what he indwells**—the transition from being the inner ruler of the subtle body of the cosmos to being the inner ruler of its manifest body. His essential blissful nature, divine perfections, and independent sovereignty are not corrupted.
+
+A particular lump of clay loses its former shape and becomes a pot: such change is a transformation of the clay's own configuration. By contrast, the Supreme does not lose the defining nature of the divine self when the beings that constitute his body change their condition. The same reality qualified by its prior state is the material ground of that reality qualified by its later state. Thus the **universe qualifies Brahman in both conditions**, and he is rightly called its material cause without suffering ordinary material decay. The doctrine preserves both the real creation taught by scripture and the Lord's freedom from defects. Verse 25 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.25 — Brahman is the material cause through the transformation of His body, not His essential nature**
+
+**Sanskrit mūla**
+
+> अस्यैवाचिन्त्यशक्तेरखिलजनयितुः स्यादुपादानभावः  
+> सूक्ष्माव्यक्तादिदेहः परिणमति यतोऽनेकधा स्थूलवृत्त्या ।  
+> निष्कृष्टेऽस्मिन् शरीरिण्यमलगुणालङ्कृतानन्दरूपे  
+> संपद्यन्ते समस्ताः समुचितगतयो निर्विकारादिवादाः ॥ २५ ॥
+
+**English translation of the verse**
+
+Since this very Lord of inconceivable power, the producer of all things, whose body consists in the subtle unmanifest and the rest, undergoes manifold transformation through their gross states, material causality belongs to Him. When He Himself, the indwelling Self, is distinguished from those bodily states—His nature being bliss, adorned with stainless auspicious qualities—all scriptural declarations such as those affirming His changelessness obtain their proper and mutually consistent sense.
+
+**English translation of the commentary**
+
+It has been said that Īśvara is known only through the Veda. A question now arises: how can Īśvara be the material cause (*upādāna-kāraṇa*)? A lump of clay may change into a pot, but scripture repeatedly and decisively declares that there is no transformation (*vikāra*) in Īśvara. The text
+
+> निष्कलं निष्क्रियं शान्तं निरवयं निरञ्जनम् ।
+
+means that He is without parts, without activity in the sense of undergoing change, peaceful, without constituent members, and stainless. Many other scriptural texts speak in the same way. How, then, can He be the material cause of the universe? This verse answers that question.
+
+The syntactical sense is as follows. Because the Supreme Self, having subtle *avyakta* and the like as His body, undergoes manifold transformation through their gross states, material causality belongs precisely to Him, the cause of everything. When this Lord is distinguished as the substantive, the embodied Self of all things—His nature being bliss, opposed to all defects and adorned by the multitude of auspicious qualities—all the scriptural statements that call Bhagavān changeless and the like acquire a proper, non-contradictory application.
+
+The point is this. The Vedāntin holds that Bhagavān is both the material and the efficient cause of all effects. How is that possible? Just as clay turns into a pot, would Bhagavān have to turn into the world? Yet He has no alteration in His essential nature. Scripture says:
+
+> निष्कलं निष्क्रियं शान्तं निरवयं निरञ्जनम् ।
+
+And Smṛti says:
+
+> अविकाराय शुद्धाय ।
+
+—“To Him who is changeless and pure.”
+
+The answer is that Bhagavān's power is beyond the reach of our thought; He can indeed be the material cause. Bhagavān has *prakṛti* in its unmanifest condition, the individual selves, time, and the rest as His body. When His body, *prakṛti*, is subtle, Bhagavān qualified by subtle *prakṛti* and the other entities is the causal state. That very Lord, when He has gross *prakṛti* and the rest as His body, is the effect-state. The transformations belong to Bhagavān's body; there is no transformation in Bhagavān's own essential nature.
+
+In the causal condition, *prakṛti* exists in such inseparable relation to Bhagavān that differentiated usages such as “this one is a god,” “this one is a human,” “this is Mukunda,” or “this is Govinda,” do not yet arise with respect to the differentiated forms of the world. Bhagavān is spoken of as undergoing transformation through *prakṛti*; He does not undergo transformation directly in His own nature.
+
+Likewise, while the individual self is in saṃsāra, changes occur through its *dharmabhūta-jñāna*; there is never transformation in the essential nature of the jīva itself.
+
+In the verse, *anekadhā sthūlavṛttyā* means “in many ways through gross states,” that is, through the attainment of the various names and forms.
+
+Because Brahman's own nature is changeless, scriptural statements declaring Him changeless teach Him in their primary sense itself. There is no need here to resort to *lakṣaṇā*, *gauṇī-vṛtti*, or other secondary functions of words. Thus the changeless Brahman can still be the material cause. The matter is explained in greater detail in the *Prakṛtyadhikaraṇa*, the *Śrutaprakāśikā*, and related works.
+</details>

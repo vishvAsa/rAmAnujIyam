@@ -207,3 +207,75 @@ title = "126 बन्धं नाध्यक्षयामस्समधि
 तद् इदम् आह "आपतेद् अन्यद् एव" इति ॥  
 इति [[समवायातिरेक-भङ्ग|समवायातिरेक-भङ्गः]] ॥ १२६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.486. Guṇa-sara, verse 126**
+
+**Mūla — Devanāgarī**
+
+> बन्धं नाध्यक्षयामस्समधिकमपृथक्सिद्धयोस्तत्स्वरूपात्  
+> कल्प्ये तस्यातिरेके तदुपरि च तथेत्यप्रकम्प्याऽनवस्था ।  
+> ताभ्यामेष स्वभावाद्धटित इति कृता भक्तिरस्त्वेतयोस्ते  
+> नो चेत् ज्ञानादिकानां विषयविषयिताद्यापतेदन्यदेवम् ॥ १२६ ॥
+
+**Translation of the verse**
+We do not perceive an additional relation, beyond the natures of the two things that cannot be established separately. If one is postulated, another will be needed to connect that relation to its terms, producing an unavoidable regress. If the relation is held to connect its terms by its own nature, allow the two terms themselves to be connected by their natures. Otherwise an additional relation would have to be imagined even between cognition and its object.
+
+**Translation of Vedānta Deśika's commentary**
+Having rejected the Vaiśeṣika category of ultimate particularity, Deśika proceeds to the category of inherence (*samavāya*). When a quality and its bearer, a whole and its parts, or a universal and its instances are not established separately, no distinct relation called inherence is perceived in addition to the two relata. Therefore the claim that inherence is directly perceived fails. If one argues that a distinct inherence must be inferred because otherwise qualified cognition and usage would be inexplicable, the same difficulty arises again: inherence must itself be related to the quality and its bearer, and another inherence will have to be imagined for that connection. Yet a further one will connect this second relation, and the series has no terminus. To arrest the regress the opponent may say that inherence connects its two terms by its own essential nature, without a fresh relation. Deśika replies that precisely the same allowance can be made at the outset for the quality and its bearer, the parts and whole, or the universal and particular: their definite relationship follows from their respective natures. There is then no work left for a separate entity called inherence. If this natural connection is refused for the original terms, it cannot consistently be granted to the alleged relation. Moreover the same reasoning would demand further relations between knowledge and its object to account for the relation of subject and object (*viṣayin–viṣaya*). Thus treating inherence as an additional existent is unnecessary and generates an infinite regress.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 126 — Inherence (*samavāya*) and inseparable existence**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> बन्धं नाध्यक्षयामस्समधिकमपृथक्सिद्धयोस्तत्स्वरूपात् कल्प्ये तस्यातिरेके तदुपरि च तथेत्यप्रकम्प्याऽनवस्था । ताभ्यामेष स्वभावाद्घटित इति कृता भक्तिरस्त्वेतयोस्ते नो चेत् ज्ञानादिकानां विषयविषयिताद्यापतेदन्यदेवम् ॥ १२६ ॥
+
+**English translation of the root verse:** In cases of inseparable dependence we do not perceive a bond over and above the natures of the related entities. Positing a separate inherence would require a further relation joining inherence to its terms, resulting in an unavoidable regress. Their own nature suffices to establish the connection; otherwise cognition and its object and countless other pairs would likewise require yet another independent relation.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The author next examines *samavāya*, the Vaiśeṣika relation of inherence, which is held to connect quality and qualified substance, universal and individual, or an effect and its inherent cause. The preferred account grants that these pairs can be inseparably related but denies that the relation requires a third independently existent thing over and above their natures. Such inseparability is called *apṛthaksiddhi*: the relevant dependent reality is not established as subsisting separately from its bearer.
+
+**Objection:** Without the special relation of inherence, how can one item belong to the other? **Reply:** If inherence itself is a third thing, does it require another relation to join it to its own bearers? If so, a second inherence must join the first inherence to the substance; then another must join that, and the regress never ends. If the opponent answers that inherence belongs to its relata through its own nature without another connector, the same answer can be applied immediately to the quality and its bearer. The positing of a third relation becomes needless.
+
+The explanation is not that every pair of things is joined without distinction. The actual dependent natures determine the appropriate relationships. Cognition and its object, a quality and the thing qualified, and other cases do not all express the same dependence. Their real differences can be acknowledged without treating *samavāya* as a single intermediary substance or category that has to be separately perceived.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.126 — A separate relation of samavāya is unnecessary**
+
+**Sanskrit mūla**
+
+> बन्धं नाऽध्यक्षयामः समधिकमपृथक्सिद्धयोस्तत्स्वरूपात्  
+> कल्प्ये तस्याऽतिरेके तदुपरि च तथेत्यप्रकम्प्याऽनवस्था ।  
+> ताभ्यामेष स्वभावाद् घटत इति कृता भक्तिरस्त्वेतयोस्ते  
+> नो चेज्ज्ञानादिकानां विषयविषयिताद्यापतेदन्यदेवम् ॥ १२६ ॥
+
+**English translation of the verse**
+
+We do not perceive any bond over and above the very nature of two things that are inseparably established. If such an additional relation is imagined, another relation connecting that relation to its terms must again be posited, producing an inescapable regress. If you say that this relation connects with the two terms by its own nature, then let the same commitment be made directly regarding those two terms themselves. Otherwise further relations would also have to be invented for cognition and its object, and so on.
+
+**English translation of the commentary**
+
+Having rejected the Vaiśeṣika category of *viśeṣa*, Svāmi now turns to *samavāya*, inherence, which the Naiyāyikas and Vaiśeṣikas count as a distinct relation and, in the Vaiśeṣika system, as a separate category.
+
+The Vaiśeṣika sūtra is cited in the form **इह इदमिति यतः कार्यकारणयोः स समवायः**, and the relation is described as that which accounts for the cognition “this is here” between entities that stand as inseparable substratum and superstratum. The siddhānta does not deny that substance and property are inseparably connected; it denies that an additional entity called *samavāya* must be placed between them.
+
+What is directly experienced is the inseparability itself: the quality and the substance are given as a qualified whole. This is what the siddhānta calls *apṛthaksiddhi*. It is not an independently existing third relation.
+
+If one nevertheless posits a separate *samavāya* between a quality and its substance, a further question arises: by what relation is *samavāya* itself related to the quality and to the substance? If yet another inherence is introduced to connect the first inherence with its terms, the same question recurs indefinitely. This produces *anavasthā*, infinite regress.
+
+The opponent may stop the regress by saying that *samavāya* is connected with its terms by its own nature and does not need another relation. But then precisely the same explanation should be accepted for the original property and substance: by their natures they are inseparably connected. The extra entity called *samavāya* becomes redundant.
+
+Moreover, once every relation is reified as a separate connecting entity, many further relations must be invented - the object-objective relation between cognition and its object, the counterpositive-locus relation between a thing and its absence, and so forth. The siddhānta avoids this needless proliferation by accepting the natural inseparable relation of qualified entities themselves.
+
+The commentator notes that Śrī Bhāṣyakāra examines this matter at length in the Śrībhāṣya and that the fuller determination may be studied there.
+</details>

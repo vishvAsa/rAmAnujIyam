@@ -288,3 +288,68 @@ title = "061 यस्सर्वं नाभ्युपेयात्"
 इति [[शिव्यानामुपदिश्यते|शिष्याणाम् उपदिश्यते]] ॥  
 इति कथानधिकारादिः ॥ ६१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.286. Buddhi-sara, verse 61**
+
+**Mūla — Devanāgarī**
+
+> यस्सर्वं नाभ्युपेयात् स्वपरमतविदा केन किं तस्य साध्यं  
+> प्रश्नोऽसावुत्तरं नः कथमनधिकृते कल्पनीयाः कथाः स्युः ।  
+> मध्यस्थोऽप्येतदेवं यदि न न मनुते योजयेन्नात्र वादं  
+> नो चेन्माध्यस्थ्यहानिः परमनधिकृतिस्त[त्र]स्य शिष्याय वाच्या ॥ ६१ ॥
+
+**Translation of the verse**
+What is there for someone versed in both positions to establish to a man who accepts nothing whatsoever? This is the question; our answer is: how could debate be arranged with one who is not qualified to participate? If an impartial arbiter understands the same, he will not convene debate with such a person; if he does, his impartiality is lost. One should explain the opponent's disqualification to a student instead.
+
+**Translation of Vedānta Deśika's commentary**
+After describing the character of sound hypothetical reasoning, he considers the disqualification from debate of someone who rejects everything by relying upon bad reasoning. A question is posed: what can any person knowing his own and another's doctrines establish for someone who refuses to acknowledge every distinction between proof and refutation, proponent and opponent, his own thesis and the other thesis? This is the import of “One who accepts nothing.” It is not itself a formal refutation, since it supplies no inferential reason. If it supplied one, the assertion that he accepts nothing would not apply to the very reason and related premises he accepts. The statement is therefore best understood as a student's question.
+
+“Our answer” introduces the response: “How could debates be arranged with one unqualified?” Competent disputants do not conduct debates with infants, people incapable of speech, or those who are deranged. In declining to do so they suffer no diminution of their intellectual merit. Likewise they are in no way at fault for declining to enter into debate with one who admits no conditions of discussion.
+
+If the opponent protests that this is merely one's own assertion and that the decision of the impartial arbiter alone is authoritative, the verse answers with “Even the arbiter.” If the arbiter rightly thinks that such a person, speaking confusedly like one deranged, is unqualified to debate—and the double negative in the Sanskrit makes precisely this affirmative point—he will not institute the debate. Arbiters do not ordinarily compel debate with persons incapable of rational exchange. If, out of partiality, he does institute it, then he ceases to be impartial. This is “Otherwise.”
+
+A further objection says: if the disqualification is proclaimed to the very person excluded, the critic has himself granted him standing to debate, since he is addressing him in an argument. If proclaimed to another, how can the refutation of a third person's position occur? Without articulating a defect the person's right to debate cannot, it is said, be removed. The response is “Rather.” Students and others are instructed that those who, like the deranged, claim everything to be indefinable or refuse all principles of discussion are not entitled to take part in debate. One need not conduct a debate with the disqualified person to explain that disqualification. Thus concludes the account of disqualification from debate (61).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 61 — Conditions for a useful reductio**
+
+The commentary lists features of successful reasoning by an undesirable consequence. The assumption should be recognizable in the opponent's view. The unwanted consequence must follow according to an accepted relation, rather than being a merely dramatic assertion. The consequence must be unacceptable to the person against whom the argument is directed, so that the conflict is real. The proposed dependence of the consequence upon the assumption needs demonstration. Finally, the reasoning must not itself be immediately defeated by an equally established contrary condition.
+
+In the example about smoke and fire, the position “There is no fire” is paired with the consequence “There is no smoke.” This conflicts with the opponent's accepted observation of smoke. If smoke depends upon fire, he cannot preserve that observation and his denial together. The illustration clarifies both why the reasoning is effective and why its conditions differ from the direct production of a new perception.
+
+The author also discusses various attempts to formulate the reasoning with additional statements. Such amplification may be useful in a complicated dispute, but the underlying logical point should not be obscured. The matter is not the sheer number of sentences, but the relation between the conceded premise, the consequence, and the cognition whose validity is being defended.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.61 — One who rejects all pramāṇas is not qualified for rational debate**
+
+**Sanskrit mūla**
+
+> यस्सर्वं नाभ्युपेयात्? स्वपरमतविदा केन किं तस्य साध्यम्  
+> प्रश्नोऽसावुत्तरं नः कथमनधिकृते कल्पनीयाः कथाः स्युः ।  
+> मध्यस्थोऽप्येतदेवं यदि न न मनुते, योजयेन्नात्र वादम्  
+> नो चेत्, माध्यस्थ्यहानिः, परमनधिकृतिः तत्र शिष्याय वाच्या ॥ ६१ ॥
+
+**English translation of the verse**
+
+“What is to be proved to one who accepts nothing at all, and by whom, if one understands both one's own and the opponent's systems?”—that is the question. Our answer is: how can forms of debate properly be undertaken with one who lacks the qualifications for them? If the neutral adjudicator recognizes this lack of qualification, he should not arrange debate with such a person. If he does, he loses neutrality. Still, the opponent's disqualification should be explained for the sake of one's students.
+
+**English translation of the commentary**
+
+Having explained proper reasoning, Svāmi now states what follows when someone embraces destructive sophistry and refuses the very foundations of rational inquiry.
+
+The disciple asks: what should a discriminating person do with someone who refuses to accept pramāṇa, prameya, or any shared epistemic ground at all?
+
+The answer is that such a person is not qualified for *kathā*, regulated philosophical debate. A neutral moderator should not organize a debate with one who rejects the conditions that make debate possible. If a moderator knowingly treats such a person as a proper disputant, the moderator himself fails in neutrality and judgment.
+
+Why, then, do our works refute nihilistic or radically skeptical positions at all? Not because such a person is a suitable partner for formal debate, but for the sake of our own students. By exposing the defects of those positions and protecting the siddhānta, we prevent students from being misled and help them understand the truth.
+
+The Mīmāṃsakas express a similar point concerning nihilists: one who accepts no means by which a thesis could be established lacks the proper qualification for debate. This verse therefore marks the distinction between one who is a legitimate philosophical opponent and one who has removed the very conditions of reasoned controversy.
+</details>

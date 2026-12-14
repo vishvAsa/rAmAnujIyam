@@ -706,3 +706,126 @@ title = "069 विश्वैर्वैशेषिकैस्तैर्�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.139. Refutation of a liberation devoid of consciousness (verse 69)**
+
+**Mūla — Devanāgarī**
+
+> विश्वैर्वैशेषिकैस्तैर्भवति विरहितो नाशितादृग्गुणत्वाज्जीवात्मा जन्मकाले घटवदिति यदि स्यादिहाम्नायबाधः ।  
+> दृष्टान्तस्साध्यहीनः क इव निगमविल्लिप्सते मुक्तिमेतां  
+> धीर्नित्येच्छादयस्तत्परिणतय इति स्याच्च हेतोरसिद्धिः ॥ ६९ ॥
+
+**Translation of the mūla**
+
+“If the soul, because its special qualities are perishable, must at some time be without all those particular qualities, as a pot is at its moment of production”—then the inference is contradicted by revelation; the example lacks the property it is meant to prove. Who, knowing scripture, would seek such liberation? Moreover, knowledge is eternal, and desires and other states are its modifications, so the inferential reason itself is unestablished.
+
+**Translation of the author's commentary**
+
+Wishing to reject the stone-like liberation described by the Vaiśeṣikas and allied schools, the author first sets out their inference: “Souls, atoms of earth, and ether are at some time completely devoid of their particular distinguishing qualities, because they possess noneternal particular qualities, like a pot at the instant of its origination.” The proponent says the example is not deficient: according to his doctrine, qualities of a produced substance must arise after their substrate is produced, since simultaneous origination would prevent an intelligible distinction between the material cause and what is produced from it. Moreover, nothing positive originates without a material or inherence-related cause.
+
+A counter-inference might say that the soul always possesses some particular quality because it is a soul, just as the Supreme Lord always does. The opponent rejects this on the ground that atheistic disputants will not accept the purported example. He next challenges advocates of consciousness in liberation: Is the cognition of the liberated soul produced or unproduced? If produced, it requires instruments and is perishable. If unproduced, it should be perceived even now. One and the same person cannot have two distinct cognitions at the same instant, he adds. Does the eternal cognition manifest itself in release or not? If it manifests through itself, the position contradicts the doctrine that cognition requires another manifestation; if through another cognition, an unnecessary additional cognition is introduced, which again can be challenged as produced or unproduced. If the eternal cognition does not manifest, is it without an object or does it have an object? The first conflicts with the opponent's theory of awareness; the second leads to further alternatives. Is it cognition of all objects or restricted to some? If it knows everything, countless beginningless omniscient souls must be admitted. If the answer is that omniscience first arises in liberation, the opponent argues that such a Vedāntic theory has not been established on his premises. If only certain objects are eternally known, fixing an eternal boundary for them is as difficult as fixing the objects of God's eternal cognition, since restriction of cognition ordinarily depends on a varying set of conditions.
+
+What, then, is the object of liberated cognition? If bliss, is that bliss produced or unproduced? Not produced, because that is not what the defender accepts and no cause for it can be specified. Not unproduced, the objector argues, because it should be enjoyed even now. If enjoyment is presently impossible because cognition and bliss lack their requisite relation, does that relation consist simply in their natures or is it something additional? On the former alternative, their relation should have obtained without beginning. On the latter, an additional existent has come into being and so is liable to destruction. Someone may reply that some produced entities never perish, but this is not observed and lacks warrant.
+
+The scriptural saying that Brahman's nature is bliss and that bliss becomes manifest in liberation does not, the opponent maintains, settle whether “bliss” refers to the individual soul or to the Supreme. When a person's own bliss is directly experienced, is it perceived as having a substratum or as independent of one? If it has a substratum, the claim that bliss alone is cognized fails. If it has none, no awareness “I am happy” occurs, and mere manifestation of bliss does not establish the person's own enjoyment of a desirable end. Enjoyment properly consists in direct awareness of pleasure and similar states as inhering in oneself. Let this point rest.
+
+The opponent further considers a Mīmāṃsaka inference: “The time of Devadatta's liberation possesses his cognition, because it is a time.” This is inconclusive in the case of Devadatta's deep sleep and comparable times. If those times too are included in the subject, the same dilemmas of objectless or object-directed cognition then arise. For this reason, the claim expressed in the verses,
+
+> निजं यत्त्वात्मचैतन्यमानन्दोऽध्यक्ष्यते च यः । यच्च नित्यविभुत्वादि तेनात्मा नैव मुच्यते ॥
+
+“By what is simply the self's own consciousness, by bliss that is perceptible, and by such attributes as eternity and all-pervasiveness, the self does not thereby become liberated,”
+
+and the instruction that the soul is perceived by an internal perception mediated through mind are, he says, not credible. He also rejects the teaching of some that a soul manifests as mere consciousness, without knowerhood or related distinctions, as lacking proof. On these grounds the opponent claims that his inference of a soul stripped of every special quality remains secure.
+
+The author's reply starts with “there would be [contradiction].” If the intended proposition is that the soul at some time wholly lacks the knowledge which is its attribute, the Vedic testimony to the permanence of that knowledge contradicts it. If the intended claim is only that the soul lacks some specific modifications of knowledge, the statement may establish what is already conceded when it means the absence of an immediately present manifestation. If it means absence even as a mediate or enduring substratum, scripture contradicts it, and the proposed entity's status is not even established by the opponent's own account. “The example lacks the property” faults the pot at the instant of production: the doctrine of substances that first emerge out of absolute nonexistence has already been rejected, and with the disappearance of that supposed mode of origination, this example loses its foundation. The eternal substance constituted by the three *guṇas*, by contrast, possesses some special attribute at every time.
+
+“Who would seek this?” gives the counterconsideration. According to knowledgeable observers of ordinary purposes, no one acts solely to remove suffering without hoping for some subsequent happiness: attempts to end suffering normally aim at positive well-being. Even granting exceptions to that psychological generalization, scripture provides a more decisive reason. In the account of Prajāpati's teaching, when the self in deep sleep is put forward, Indra objects:
+
+> न ह खल्वयमेवं संप्रत्यात्मानं जानात्ययमहमस्मीति नो एवेमानि भूतानि विनाशमेवापीतो भवति नाहमत्र भोग्यं पश्यामि ।
+
+“In this state he does not know himself as ‘I am this,’ nor does he know these beings; he has approached utter destruction. I see nothing here that can be enjoyed.” Prajāpati proceeds to teach a released condition marked by freedom from evil and extending to true or unfailing resolve, a state comparable in excellence with Brahman. Thus, knowing that liberation cannot merely mean cessation of pain with the loss of consciousness, why would anyone pursue the opponent's alleged release?
+
+The phrase “knowledge is eternal” examines the inferential reason “possessing perishable particular qualities.” Does this describe knowledge itself as a noneternal quality of the soul, its successive modifications, or the adventitious consciousness and other qualities accepted in the opponent's own theory? On the first, knowledge as such is eternal, making the asserted reason unestablished. On the second, the soul does not have those modifications as independently produced, perishable intrinsic qualities of the stipulated kind. “Desire and the rest” shows that the reason, so construed, does not genuinely hold of the subject under either account. On the third, the Vedāntin does not admit the adventitious consciousness alleged by the opponent, so the reason is again unestablished relative to that disputant; no separate discussion is needed.
+
+The same principles defeat the inference “The continuum of suffering is completely annihilated, because it is a continuum, like the continuum of a flame.” Everlasting continua certified by revelation make the reason inconclusive; a supposed continuum of flame-substances is not an acceptable illustrative case for those who do not accept a distinct enduring flame-whole; and the continuity of states, as such, need not cease. A succession of the condition of being a lamp does not prove the annihilation of all sequences of conditions. Thus the theory of liberation as a stone-like state is refuted. [End of verse 69.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 69 — Refutation of the Vaiśeṣika account of liberation (scans 173–174)**
+
+The Vaiśeṣika philosophers describe liberation as the **complete cessation of the self's special qualities**, including cognition, pleasure, pain, desire, and aversion. Their inference holds that because these special qualities are impermanent, a self that possesses them may finally be wholly without them, just as a pot, at the supposed first instant of its production, exists without acquired qualities. From this analogy they infer that the liberated self can exist stripped of everything that makes conscious life possible.
+
+Several objections arise. First, scriptural passages speak of the liberated as having unconstrained vision and knowledge; their view of a wholly insentient released self conflicts with this evidence. Second, the pot example is **not agreed upon**. The commentator does not accept that an existent produced pot occupies an initial instant utterly devoid of qualities. A valid *dṛṣṭānta* in an inference must display the property to be proved and be accepted as such by the disputants; a mere theoretical allegation that a first instant is qualityless cannot establish the point. The inference thus suffers from an unproved example (*dṛṣṭānta-asiddhi*).
+
+Third, anyone who understands the Veda's description of liberation as unsurpassed happiness will not desire an outcome resembling inert stone. A result that no rational seeker would pursue as blessedness cannot convincingly be set forth as the highest human end. Fourth, the Vaiśeṣika reason itself is not established according to the present doctrine. **Knowledge as a characteristic belonging to the self is enduring**, while particular acts of willing and the varying conditions of consciousness can be understood in relation to that fundamental attribute. It has not been demonstrated that the self's essential cognitive nature is a merely adventitious impermanent quality which final release must destroy.
+
+Thus the proposed reason—being the bearer of wholly impermanent special attributes—does not apply in the stipulated way. With an unproved reason, an unaccepted example, scriptural contradiction, and an undesirable result, the complete extinction of knowledge and pleasure cannot be established as liberation. This completes verse 69.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.69 — Refutation of the Vaiśeṣika conception of liberation**
+
+**Sanskrit mūla**
+
+> विश्वैर्वैशेषिकैस्तैर्भवति विरहितो नाशितादृग्गुणत्वात्  
+> जीवात्मा जन्मकाले घटवदिति यदि स्यादिहाम्नायबाधः ।  
+> दृष्टान्तः साध्यहीनः क इव निगमविल्लिप्सते मुक्तिमेताम्  
+> धीर्नित्येच्छादयस्तत्परिणतय इति स्याच्च हेतोरसिद्धिः ॥ ६९ ॥
+
+**English translation of the verse**
+
+“If it is argued that the jīva at liberation becomes devoid of all those special qualities, because they are perishable qualities, like a pot at the moment of its production, this is contradicted by revelation. The example lacks the property to be proved; and what knower of the Veda would desire such a liberation? Moreover, cognition is eternal, while desire and the rest are transformations of that cognition; hence the proposed reason is itself unestablished.”
+
+**English translation of the commentary**
+
+Having explained the Siddhānta concerning mokṣa, Svāmi now examines rival accounts. This verse rejects the Vaiśeṣika or older Nyāya-Vaiśeṣika conception of liberation.
+
+According to the Vaiśeṣika position described here, the liberated self possesses none of its special qualities—no cognition, pleasure, pain, desire, and so forth. In mokṣa the jīva would therefore be insentient like a stone. Their reasoning is that if pleasure is admitted in liberation, one might seem forced, from ordinary experience, to admit pain as well, since worldly pleasure is observed together with susceptibility to pain. They therefore remove all special qualities from the liberated self.
+
+The Tārkikas enumerate twenty-four qualities. Among them fifteen are classed as special qualities:
+
+> रूपं, गन्धः, रसः, स्पर्शः, स्नेहः, सांसिद्धिकद्रवत्वं, बुद्धिः, सुखं, दुःखं, इच्छा, प्रयत्नः, धर्मः, अधर्मः, शब्दः, संस्कारः (भावना)
+
+“Color, smell, taste, touch, viscidity, natural fluidity, cognition, pleasure, pain, desire, effort, merit, demerit, sound, and disposition or impression.”
+
+Of these, eight special qualities beginning with cognition are attributed to the jīva; the others belong to earth, water, ether, and other substances. The Vaiśeṣika position described here is that all eight special qualities of the self are absent in liberation.
+
+The intended inference is approximately:
+
+> जीवाः कदाचिदशेषविशेषगुणशून्याः, अनित्यविशेषगुणवत्त्वात्, उत्पत्तिक्षणे घटवत् ।
+
+“Jīvas are at some time devoid of all special qualities, because they possess perishable special qualities, like a pot at the first moment of its production.”
+
+The *Nyāyabhūṣaṇa* is noted as presenting another view, namely that liberation is the manifestation of eternal pleasure (*nityasukha-abhivyakti*); the Vaiśeṣikas under discussion do not accept that position.
+
+Svāmi raises several objections.
+
+First, this conception of mokṣa contradicts śruti. In the teaching of Prajāpati to Indra, the condition in deep sleep is criticized because the sleeper does not know himself or other beings. Indra explicitly refuses to accept such a state as the desirable nature of the self. Prajāpati then teaches the liberated self as possessing its natural auspicious attributes, beginning with freedom from sin. Scripture describes it as:
+
+> अपहतपाप्मा, विजरो, विमृत्युः, विशोकः, विजिघत्सः, अपिपासः, सत्यकामः, सत्यसंकल्पः ।
+
+“Free from sin, free from old age, free from death, free from sorrow, free from hunger, free from thirst, of true desire, and of true resolve.”
+
+Thus liberation cannot be a state devoid of cognition and every positive quality.
+
+Second, the example of a newly produced pot is disputed. The Vaiśeṣika maxim **उत्पन्नं द्रव्यं क्षणमगुणं निष्क्रियं च तिष्ठति**—“a newly produced substance remains for one moment without qualities and without activity”—is not accepted by the opposing schools. Therefore the example does not establish the intended universal premise.
+
+Third, the inferential reason itself is unestablished. The jīva does not possess only perishable special qualities. Its dharmabhūta-jñāna is eternal. Śruti indicates this with expressions such as:
+
+> जानात्येवायं पुरुषः ।  
+> अनुच्छित्तिधर्मा ।
+
+“This person indeed knows”; “its nature is not subject to severance.”
+
+Desire, effort, and similar states may be non-eternal, but in the Siddhānta they are transformations or modes of cognition. If cognition is taken as the special quality intended by the reason, the predicate “non-eternal” does not apply to it, and the reason fails. If desire and other transient cognitive modes are intended, those modes are not separate qualities inhering in the self in the Vaiśeṣika manner assumed by the inference. The reason then suffers from *svarūpāsiddhi*, absence of the reason in the subject.
+
+The commentator concludes that the *Sarvārthasiddhi* discussion of this verse is difficult to render fully in Tamil and would itself be difficult to understand without familiarity with older Nyāya. He therefore states that his Tamil exposition gives the essential purport of the verse. The English translation here follows the scope of that supplied Tamil exposition and does not silently add the omitted larger discussion.
+</details>

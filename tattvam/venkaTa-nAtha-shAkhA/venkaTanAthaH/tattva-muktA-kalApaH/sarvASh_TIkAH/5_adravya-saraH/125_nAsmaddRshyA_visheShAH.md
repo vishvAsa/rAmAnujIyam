@@ -229,3 +229,68 @@ title = "125 नास्मद्दृश्या विशेषाः"
 
 इति [[वैशेषिकक्लप्स विशेवैियर्थ्यम्|वैशेषिक-क्लृप्त-विशेष-वैयर्थ्यम्]] ॥ १२५
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.485. Guṇa-sara, verse 125**
+
+**Mūla — Devanāgarī**
+
+> नास्मद्दृश्या विशेषाः प्रणिहितमनसां तद्धियां क्वोपयोगस्तत्तद्वस्तुप्रकाशस्सुलभ इह पुनर्भिन्नधीरस्तु मा वा ।  
+> वि[श्वं]श्व स्रष्टुर्विशिष्टप्रमितिमिह न ते कुर्वते नित्यसिद्धां  
+> तस्मात्तत्सिद्ध्यसिध्योर्न फलमनुमया नागमोऽप्यत्र तादृक् ॥ १२५ ॥
+
+**Translation of the verse**
+The alleged ultimate particularities are not perceived by persons like ourselves. Nor would knowing them serve any purpose for beings of disciplined insight, who can already apprehend things as they are, with or without a separate cognition of difference. They cannot cause the creator's eternally established differentiated knowledge. Accordingly their proof or disproof by inference yields no result, and revelation establishes no such entities.
+
+**Translation of Vedānta Deśika's commentary**
+He now adds that the proposed ultimate particularizers have no demonstrable epistemic function. Ordinary observers do not perceive them, so they cannot assist in our discriminations. If one says that they aid yogins with concentrated minds, why would they? Yogins are said to know the objects themselves through their exceptional insight. The distinctness of those objects may be apprehended through the objects' own particular characters, their mutual absence, or their already acknowledged distinctness, without any extra constituent. The verse's dismissive “whether or not” denies the usefulness of a supplementary cognition of difference, not the reality of difference itself. Perhaps, finally, these particularizers furnish the knowledge by which the creator distinguishes things. But the Lord's determinate and differentiated knowledge is eternally established; it is not produced by additional particularities. Thus the postulated entities serve no required explanatory end for ordinary persons, yogins, or God. An inference purporting to establish them is therefore fruitless, and no corresponding scriptural statement supports them. References to distinctions of qualities, kinds, or other observed features cannot be converted into proof of the Vaiśeṣika's separately hypothesized ultimate *viśeṣa*. This concludes the criticism of that category.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 125 — No distinct epistemic purpose for particularity**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> नास्मद्दृश्या विशेषाः प्रणिहितमनसां तद्धियां क्वोपयोगस्तत्तद्वस्तुप्रकाशस्सुलभ इह पुनर्भिन्नधीरस्तु मा वा । वि(श्व)श्वं स्रष्टुर्विशिष्टप्रमितिमिह न ते कुर्वते नित्यसिद्धां तस्मात्तत्सिद्ध्यसिद्ध्योर्न फलमनुमया नागमोऽप्यत्र तादृक् ॥ १२५ ॥
+
+**English translation of the root verse:** These supposed ultimate particularities are not objects of ordinary perception. What use would they serve in the cognition of a concentrated mind, when the relevant object is already apprehended? Nor do they produce in the creator a new differentiated cognition, since divine knowledge is eternally established. Accordingly neither inference nor Scripture proves a philosophical benefit in admitting the extra category.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The posited particularities are not seen by ordinary people. Would they be required by yogic knowers? These are credited with knowledge of the real individual objects themselves. If they can apprehend those objects and their relevant characteristics, a second epistemic instrument in the form of an invisible *viśeṣa* accomplishes nothing. If someone insists that yogic apprehension knows the objects but not their difference, the claim must be justified rather than taken as a definition; the yogis' recognized cognitive powers are not made more intelligible by the addition.
+
+The Supreme Lord's cognition likewise does not await a particularity in order to discover distinction. His knowledge is eternally present and already apprehends things with their determinations. Therefore neither ordinary perception, nor inference, nor scriptural testimony establishes an independently existing category of ultimate particularity. The proposed metaphysical item has no demonstrated practical or explanatory task.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.125 — The postulation of viśeṣa has no demonstrable use**
+
+**Sanskrit mūla**
+
+> नाऽस्मद्दृश्या विशेषाः प्रणिहितमनसां तद्धियां कोपयोग-  
+> स्तत्तद्वस्तुप्रकाशस्सुलभ इह पुनर्भिन्नधीरस्तु मा वा ।  
+> विश्वस्रष्टुर्विशिष्टप्रमितिमिह न ते कुर्वते नित्यसिद्धां  
+> तस्मात् तत्सिद्ध्यसिद्ध्योर्न फलमनुमया नाऽऽगमोऽप्यत्र तादृक् ॥ १२५ ॥
+
+**English translation of the verse**
+
+The supposed particularizers are not perceptible to people like us; and for those of concentrated mind, what use would cognition of them have, since those yogins can readily apprehend the respective things themselves? Whether ordinary people have distinct cognition of the eternal entities or not makes no difference. Nor do particularizers produce the Creator's determinate cognition of them, for His cognition is eternally established. Thus whether these particularizers are proved or not yields no result; inference serves no purpose here, and there is no scriptural revelation of such entities either.
+
+**English translation of the commentary**
+
+Svāmi now argues that even if the Vaiśeṣika *viśeṣa* were posited, it would perform no necessary function.
+
+The eternal substances in which these *viśeṣas* are supposed to reside are not ordinarily perceptible to people like us. Consequently their particularizers are certainly not objects of our perception. One might reply that yogins directly perceive the *viśeṣas*. But a yogin whose mind is so concentrated that he can directly perceive subtle eternal entities can apprehend the entities themselves without needing an additional imperceptible mediator called *viśeṣa*. The separate category therefore adds nothing to the yogin's cognition.
+
+As for ordinary worldly cognition, whether we can or cannot form determinate cognitions distinguishing one imperceptible atom from another is of no practical significance. The category of *viśeṣa* does not supply us with an actual perceptual cognition that we otherwise lack.
+
+Nor can it be justified through the cognition of the Supreme Lord. The Lord's knowledge is eternal. His determinate knowledge of all things, including their mutual differences, is not produced by newly encountered *viśeṣas*. Thus the existence of such entities cannot be defended as a cause of divine discrimination either.
+
+Accordingly, proving *viśeṣa* by inference accomplishes nothing. There is likewise no scriptural passage establishing such a category in the required Vaiśeṣika sense. The supposed particularizer is therefore both unproved by the relevant means of knowledge and explanatorily unnecessary.
+</details>

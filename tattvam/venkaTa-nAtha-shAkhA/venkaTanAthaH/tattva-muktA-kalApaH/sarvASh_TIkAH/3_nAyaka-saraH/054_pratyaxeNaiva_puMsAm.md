@@ -523,3 +523,117 @@ title = "054 प्रत्यक्षेणैव पुंसाम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.199. Nāyaka-sara, verse 54**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्षेणैव पुंसां भवति दृढतरो देह एवात्ममोहो  
+> ज्वालैक्यप्रत्यभिज्ञाद्युभयमपि च तद्बाध्यते ह्यागमाद्यैः ।  
+> तस्मादक्षादिसिद्धं श्रुतिभिरपि जगद्बाध्यतामित्ययुक्तं  
+> सन्देहार्हेषु शक्तं यदिह न खलु तद्दोषदूरेष्वपि स्यात् ॥ ५४ ॥
+
+**Translation of the verse**
+
+“People obtain from perception a deeply rooted illusion that the body itself is the self; so also the recognition of one flame as identical with another. Yet these are contradicted by scripture and other means of knowledge. Why, then, should not the world established by perception be sublated by scripture?” This is untenable. What can overcome cognition in cases reasonably open to doubt need not overcome cognition free from the defects that provoke doubt.
+
+**Translation of Vedānta Deśika's commentary**
+
+The opponent argues that perceptual cognitions are sometimes contradicted by other perceptions or even by indirect sources of knowledge; scripture might similarly contradict the world's apparent reality. The verse first cites identification of the self with the body. Intelligent people as well as animals experience an identification with a physical organism qualified by humanity, bulk, and other characteristics. The word “deeply rooted” indicates that this misidentification recurs, even against a person's will and after it has been corrected, whenever the relevant circumstances of waking or dream experience arise before liberation or a state of sustained concentration. It resembles the reappearance of an illusion in someone gazing into a mirror despite having recognized the reflective surface.
+
+This case is extended to the recognition of successive flames as numerically one, and the particle “also” marks the intended possibility of correcting a perception. “And” includes errors involving the small apparent sizes of the sun and moon and the like. “Scripture and so forth” embraces inference, postulation, and other means accepted by the opponent. The bodily misidentification is corrected by inference and scripture; the recognition of flame identity by inference. The opponent applies the examples to the present case: the reality of the world established by perception might likewise be sublated by scripture.
+
+The author responds that the examples are dissimilar. The relevant correction works only where there is an appropriate ground for doubt. We unmistakably speak of “**my** body,” as we speak of “my field” or “my ornament,” distinguishing a person from what is possessed. The expression “my self,” by contrast, is generally accepted as indicating one's own nature, like “the pot's own nature,” not a second entity possessed by a self. The distinction of self and body is also rendered plausible by reflections on differences among births, experiences of dispassion, and other considerations. When two distinct substances, body and conscious self, are associated through conditions that occasion error, one may mistakenly transfer bodily bulk to the self and consciousness to the body, just as heat is mistakenly ascribed to an iron ball uniformly heated by contact with fire. The everyday body-self identification is therefore already tainted by genuine grounds of doubt; even though it may recur constantly, it is properly rejected through flawless scriptural cognition.
+
+Recognition of unity among successive flames can be explained by resemblance, proximity of place, and failure to apprehend change. A new flame appears where the previous flame was consumed; the inferential cognition which establishes this succession appropriately corrects the impression of identity. Perceptions of the small size of the sun or moon also involve recognized factors such as distance, and correction by sound inference or scripture is consequently reasonable.
+
+By contrast, none of the proposed defects allegedly affecting the various means of cognition of the world's reality has been established. There is therefore no ground for assuming that scripture sublates those cognitions. Thus ends the distinction between perceptions eligible and ineligible for correction by indirect evidence (verse 54).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 54, concluding portion — The alleged strength of scriptural negation**
+
+The surviving text resumes in the middle of an objection based upon passages such as:
+
+> **अथात आदेशो नेति नेति।**
+>
+> Now, therefore, the instruction is: “Not this, not this.”
+
+The nondualist argues that these words negate everything and therefore show that nothing exists apart from Brahman. The reply is that the same context begins by speaking of two forms of Brahman:
+
+> **द्वे वाव ब्रह्मणो रूपे।**
+>
+> There are indeed two forms of Brahman.
+
+It then describes the embodied or formed (*mūrta*) and the unformed (*amūrta*) aspects: space and related entities are included on one side, and earth and related entities on the other. After these forms have been described, the words “not this, not this” deny that the infinite nature of Brahman is exhausted by precisely these forms. They express that Brahman's reality extends beyond this limited statement; they do not mean that there is no real thing other than an undifferentiated Brahman.
+
+Were the proposed absolute denial the correct interpretation, it would conflict with perception. It would also conflict with other Vedic texts describing creation, with the immediately preceding teaching in which the five elements are declared forms of the Supreme, and with the subsequent affirmation of the reality of life expressed in the words:
+
+> **प्राणा वै सत्यम्।**
+>
+> The vital beings or life-principles are indeed real.
+
+The nondualist may say that scriptural testimony is stronger than perception when the two conflict, and consequently that scripture can cancel the world's reality even though it is given in experience. The commentator rejects the unrestricted form of that claim.
+
+A person's identification of the body as the self can be extremely firm and can even arise through ordinary perceptual experience: one says, “I am fat,” for example. There is also the recognition “This is the very same lamp-flame,” although an inference based on its continual changes may oppose such recognition. Scriptural teaching corrects identification of the self with the body; inferential knowledge can likewise correct mistaken recognition of identity. Why, the opponent asks, should scriptural teaching not cancel the apparent reality of the world in the same fashion?
+
+The answer is that a correction justified in a domain where error can be shown does not authorize negation in a domain where that error is absent. Even in ordinary speech one says “my body” as well as “I am dark.” The assertion “my body” prevents the judgment identifying self and body from being unassailable. Reasons can also be supplied to explain the weakness of the alleged recognition of one unchanging lamp-flame. But the perception of the world's existence exhibits none of these specific defects. Nor can the scriptural sentences be properly construed in direct opposition to that valid perception. Therefore scripture does not establish that the world is false.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.54 — Cases where scripture or inference correct perception do not show that all perception can be globally sublated**
+
+**Sanskrit mūla**
+
+> प्रत्यक्षेणैव पुंसां भवति दृढतरो देह एवात्ममोहः  
+> ज्वालैक्यप्रत्यभिज्ञाद्युभयमपि च तत् बाध्यते ह्यागमाद्यैः ।  
+> तस्मादक्षादिसिद्धं श्रुतिभिरपि जगद् बाध्यतामित्ययुक्तं  
+> सन्देहार्हेषु शक्तं यदिह न खलु तत् दोषदूरेष्वपि स्यात् ॥ ५४ ॥
+
+**English translation of the verse**
+
+People may indeed have through perception the powerful error that the body itself is the self, and they may recognize numerically distinct flames as one continuous flame; these cognitions are corrected respectively by scripture and inference. But it does not follow that the entire world established by perception and the other means of knowledge can be sublated by scripture. A defeating cognition can operate where the validity of the first cognition is reasonably doubtful; it cannot thereby overturn cognitions remote from any such defect.
+
+**English translation of the commentary**
+
+Having rejected the claim that scripture directly proves the world's unreality, Svāmi now answers the argument that scripture and inference can in fact defeat perception, and may therefore defeat perception of the world.
+
+The opponent gives two examples. First, ordinary people directly identify the body with the self: “I am stout,” “I am thin,” and so forth. This appears perceptual, yet scripture teaches that the self is distinct from the body and thereby corrects the bodily-self error.
+
+Second, although the fuel, wick, and other causal conditions of a flame change from moment to moment, people recognize a continuously burning lamp as “the same flame.” An inference based on the difference of the causal material can establish that the later flame is numerically distinct from the earlier one and thereby correct the apparent recognition of identity.
+
+If perception can be defeated by scripture in the first case and by inference in the second, why can scripture not likewise defeat the perception that presents the world as real?
+
+Svāmi replies that the examples are not parallel. In the case of the body and self, perception itself supplies reasons for doubt. One has the cognition:
+
+> मम देहः ।
+
+—“My body,”
+
+which clearly distinguishes the possessor from the possessed. There is likewise the expression:
+
+> मम आत्मा ।
+
+—“My self,”
+
+though this latter does not imply a genuine difference between the speaker and the self in the same way. On the other hand, one also says:
+
+> अहं स्थूलः ।
+
+—“I am stout,”
+
+which transfers a bodily property to the self. Thus ordinary cognition itself presents materials for both distinction and apparent identity between body and self. The validity of the identity-cognition is therefore open to doubt. In that context scripture can settle the matter by teaching the real distinction.
+
+Similarly, in recognizing a flame as “the same,” there is room for doubt because the earlier flame may have gone out and another flame may have arisen, or because the wick and fuel that sustained the earlier flame are no longer numerically the same. Competing perceptual and inferential considerations make the identity-cognition doubtful; inference can then establish numerical difference.
+
+No comparable defeater exists for the ordinary perception of the world's existence. Perceptions such as “this pot exists,” when produced by functioning senses in the absence of defects and defeating cognition, have no antecedent reason for doubting their validity. They are not analogous to the body-self confusion or the recognition of successive flames as one.
+
+A cognition capable of correcting a perception whose validity is independently doubtful does not thereby gain the power to overthrow perceptions free from any such defect. Therefore the examples do not establish that scripture can globally sublate the perceptually known world.
+</details>

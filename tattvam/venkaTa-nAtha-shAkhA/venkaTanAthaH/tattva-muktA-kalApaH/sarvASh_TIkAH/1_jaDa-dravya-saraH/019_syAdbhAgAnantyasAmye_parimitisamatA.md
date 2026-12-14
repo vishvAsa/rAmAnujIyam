@@ -515,3 +515,145 @@ title = "019 स्याद्भागानन्त्यसाम्ये 
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.19. Infinite divisibility and the supposed necessity of ultimate atoms**
+
+**Mūla — Devanāgarī**
+
+> स्याद्भागानन्त्यसाम्ये परिमितिसमता सर्षपक्ष्माभृतोश्चेन्मैवं भागेष्वनन्तेष्वपि समधिकता स्थौल्यहेतुर्गिरेः स्यात् ।  
+> व्यक्त्यानन्त्येऽपि जात्योः परतदितरता पक्षमासाद्यनन्तं श्रौतोपादानसौक्ष्म्यं न भवदभिमतं तत्प्रथिम्नश्श्रुतत्वात् ॥ १९ ॥
+
+**Translation of the verse**
+
+If it is objected that a mustard seed and a mountain would have equal magnitudes because both have infinitely many parts, the answer is no: even where parts are infinite, a greater abundance of them may account for the mountain's greater size. Universals are considered higher or lower although the individuals in which they occur are without numerical limit; likewise a fortnight and a month may differ in extent even where their series are infinite. The subtlety taught by scripture of the world's material cause does not mean the smallest magnitude imagined by you, because scripture also declares that cause's greatness and vast extension.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+**Objection:** If everything has an infinite number of constituent parts, there would be no variety of magnitudes, such as that between a mustard seed and a mountain. This objection is expressed by **“स्यात्”** (“there would be”). The author answers **“मैवम्”** (“not so”), because the consideration offered does not actually establish the alleged consequence. Even where parts are infinite in number, their being more or fewer in the relevant comparison can account for inequality of magnitude. This is the meaning of **“भागेषु”** (“among the parts”). The reply applies equally to those who themselves accept infinitely many parts and to those who try to drive them into a contradiction.
+
+> अण्वंशानामनन्तत्वे गन्तॄणां तदतिक्रमः ।  
+> कदाऽपि न स्यात्किं न स्याद्वेगातिशयवैभवात् ॥
+
+“If the minute portions [of a distance] are endless, a traveller could never cross them. Why not, through the extraordinary power of speed?”
+
+> द्युमणेरातपस्सर्पन्नुदयाद्रिशिखामणेः ।  
+> तत्क्षणं किं न निर्भाति पश्चिमाद्रिशिखण्डकः ॥
+
+“Does not the sun's light, spreading from the crest of the eastern mountain, illuminate at that very instant the peak of the western mountain?”
+
+How can there be a greater or lesser number where both sets are infinite? To answer this, the author says **“व्यक्ति”** (“individuals”). All universals, from existence itself down to such species as potness, occur in infinitely many individuals across the three periods of time. In that respect they are alike, and yet you yourselves construct the distinction of higher and lower universals on the basis of the more extensive or less extensive occurrence of a universal. The same reasoning applies here.
+
+Other examples are supplied by **“पक्षम्”** (“fortnight”). Fortnights and months form endless series, and yet twice as many fortnights as months must be acknowledged. The additional expression includes measures of time ranging from instants to enormous periods such as a *parārdha*. Other examples should also be supplied by the reader: an aggregate of pots as against an aggregate containing pots and cloths; the southern region below the Himālaya as against the larger southern region below Mount Meru; and the suffering of one individual self as against that of endlessly many selves.
+
+**Objection:** The material cause of the world is said in scripture to be supremely subtle:
+
+> नित्यं विभुं सर्वगतं सुसूक्ष्मं तदव्ययं यद्भूतयोनिं परिपश्यन्ति धीराः ।
+
+“That eternal, pervasive, all-present, exceedingly subtle and imperishable reality, which is the source of beings, is beheld by the wise.”
+
+Therefore we cannot avoid accepting an ultimate atom that eludes the perception of people like us. In answer the author says **“श्रौत”** (“scripturally declared”). In the passage cited, *subtlety* does not mean possessing the absolutely smallest possible magnitude, for that would contradict the same passage's **“all-present”** and other scriptural declarations. Nor can the expression be taken to refer to a species or class, for scripture presents **one** thing as the material cause of everything, and the passage concerns the all-pervading, inherently omniscient maker of the world.
+
+Moreover, the word *subtle* is not restricted to a particular size. The Sāṅkhyas themselves, speaking of the pervasive primordial matter and the much larger categories beginning with *mahat*, say:
+
+> सौक्ष्म्यात् तदनुपलब्धिः ।
+
+“It is not apprehended because of its subtlety.”
+
+**Objection:** Texts on crafts and the Dharmaśāstras, which are accepted authorities, and the Vedic passages underlying them, speak of the ultimate atom as the eighth or sixth part of a dust-mote. They therefore establish atoms. **Reply:** No, because those works have no independent purpose of proving ultimate atoms. Their actual purpose is to fix specific standards of measuring, weighing, and similar operations. Their statements about ultimate atoms are therefore repetitions of explanatory formulations introduced for that purpose. Whether or not something finer than the observed dust-mote exists is beside the point. The intention is to accomplish the task of measurement through something with an observable starting point.
+
+Even if an ultimate atom were established in some instance by a scriptural statement that could be interpreted in no other way, the rejection of the opponent's **inference** would still defeat his claimed means of knowledge, just as an inference of the Sāṅkhyas to primordial matter fails even where primordial matter is accepted on scriptural grounds.
+
+> शास्त्रैकविषयत्वे च परमाणोर्न सिध्यति ।  
+> नित्यस्पर्शादियोगित्वं भूतानां विकृतित्वतः ॥
+
+“Even if the atom were known solely through scripture, that would not establish that it eternally possesses touch and other such properties, since the elements are transformations.”
+
+> अस्पर्शाण्वंशसंघत्वात्कतिचित्प्रकृतेरतः ।  
+> एकैकाण्वंशभागेऽपि भागानन्त्यं प्रचक्षते ॥
+
+“Because primordial matter is an aggregate of minute parts without touch, some accordingly teach an infinity of parts even in each minute constituent portion.”
+
+> निरंशा प्रकृतिस्सैव परिणामविभागिनी ।  
+> अनन्तांशात्मिका चेति व्याहतं साङ्ख्यभाषितम् ॥
+
+“The Sāṅkhya statement is inconsistent when it says that primordial matter is partless, that this same matter admits division through transformation, and that it consists of infinitely many parts.”
+
+> अत्यन्तभिन्नसत्त्वादिद्रव्यसंघात्प्रधानतः ।  
+> यथांशं विश्वसृष्टौ च न स्यात्त्रिगुणता क्वचित् ॥
+
+“If creation proceeded part by part from *pradhāna* as an aggregate of the absolutely distinct substances sattva and the others, no resulting part of the universe would possess all three guṇas.”
+
+Thus ends section nineteen: **the rejection of a theory that postulates ultimate atoms as the necessary material causes of the world**.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 19 — On the alleged need to posit atoms in order to explain differences of magnitude (scans 34–35)**
+
+The Vaiśeṣika may still urge that atoms must be acknowledged because, without an ultimate limit to division, there would be no means of accounting for why one thing is large and another small. This argument is now rejected.
+
+**Selected recoverable Sanskrit expressions from the verse:**
+
+> भागानन्त्यसाम्ये सर्षपक्ष्माभृतोः परिमितिसमता स्यात् ।  
+> मैवम् । भागेष्वनन्तेष्वपि समधिकता गिरेः स्थौल्यहेतुः स्यात् ।
+
+*[These phrases have been separated editorially from the continuous metrical verse; the full Sanskrit verse requires collation against a reliable Sanskrit printing.]*
+
+**Translation.** “If both the mustard seed and the mountain were alike in having infinitely many parts, their magnitudes would have to be equal.” Not so: even where the parts cannot be enumerated, the greater number belonging to the mountain may account for its greater size.
+
+**Translation of the Subodhinī.** Suppose that the succession of parts has no terminus, so that both the mustard seed and the mountain contain innumerably many parts. The opponent argues that the two should then be equal in magnitude. What is it that makes the mountain greater than the mustard seed? Ordinarily one says that the mountain contains more units than the mustard seed; but, it is alleged, such an answer is possible only if the division of matter ends somewhere. Otherwise one cannot say of the former, “This has more parts,” and of the latter, “This has fewer.”
+
+The reply is *maivam*—this is not correct. Even where the parts are beyond enumeration, a greater abundance of parts can account for the mountain's greater bulk. An illustration is taken from the relation between more general and more particular classes. The individuals falling under either of two classes may be beyond counting, yet one class is acknowledged to be more comprehensive (*para-jāti*) and the other less comprehensive (*apara-jāti*). Another illustration is supplied by periods of time: no one needs to count all the moments in a fortnight to know that two fortnights make a month, and that a month is longer than a fortnight.
+
+The class “pothood” is confined to pots, whereas “earthhood” extends to other earthen things besides pots. Though no one has inspected every pot in the world, one can still know that earthhood is more extensive than pothood. Similarly, one knows that a fortnight comprises fifteen days and that a month exceeds it, without calculating the number of momentary instants in either. Thus immeasurability or innumerability does not by itself erase differences of magnitude. The parts of a mustard seed and of a mountain may be beyond calculation, and still the size of the mountain is greater by reason of a greater aggregate. The difference is manifest in perception. It is accordingly legitimate to terminate one's analysis at the perceptible *tryaṇuka*, without inventing an imperceptible and partless atom merely for the sake of comparative magnitude.
+
+A further attempt to defend atoms appeals to the śruti. The relevant quotation is:
+
+> अणोरणीयान् महतो महीयान् ।
+
+**Translation:** “Smaller than the small, greater than the great.”
+
+The scriptures describe the cause of the world as subtler than what is minute, but this does not mean that they establish a Vaiśeṣika *paramāṇu*. The same passage speaks of that reality as greater than the great. Consequently “smaller than the small” refers to an extraordinary subtlety—not to a physical unit of the opponent's prescribed dimensions, but to the nature of the reality that is not readily comprehended. The imagined supersensible atom, and the view that these atoms are the material cause of the universe, receive no support from that scripture. This concludes verse 19.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.19 — Infinite parts and differences in magnitude**
+
+**Sanskrit mūla**
+
+> स्याद्भागानन्त्यसाम्ये परिमितिसमता सर्षपक्ष्माभृतोश्चेत्  
+> मैवं भागेष्वनन्तेष्वपि समधिकता स्थौल्यहेतुर्गिरेः स्यात् ।  
+> व्यक्त्यानन्त्येऽपि जात्योः परतदितरता पक्षमासाद्यनन्तं  
+> श्रौतोपादानसौक्ष्म्यं न भवदभिमतं तत्प्रथिम्नः श्रुतत्वात् ॥१९॥
+
+**English translation of the verse**
+
+If it is said that, because both have infinitely many parts, a mustard seed and a mountain would have equal dimensions, that does not follow. Even when the parts are infinite, a greater plurality of parts can account for the mountain's greater bulk, as higher and lower universals differ despite the infinity of their instances, and as the numbers of fortnights and months do. The subtlety of the material cause taught in revelation is not the atomic minuteness that you propose, for its very greatness and pervasiveness are also taught.
+
+**English translation of the commentary**
+
+The logicians argue that gradations in magnitude must terminate somewhere. In worldly experience, they say, series of greater and lesser things end at a limit; similarly the descent through smaller dimensions must terminate in the atom, which is the ultimate minimum in size.
+
+If one does not accept such a termination, they ask, and the mountain Meru and a mustard seed both have an unlimited number of parts, how can their great difference in magnitude be explained?
+
+Svāmi replies through **भागानन्त्यसाम्ये**. Even if they are alike in the number of their parts being unbounded, **सर्षपक्ष्माभृतोः**, of a mustard seed and a mountain, it does not follow that there is **परिमितिसमता**, equality of size. **मैवं**, “Not so.” Even when the parts in each are infinitely many (**अनन्तेष्वपि भागेषु**), the mountain can possess a greater number or extent of parts (**समधिकता**) accounting for its greater bulk (**स्थौल्यहेतुः**).
+
+The mountain possesses more constituent parts and the mustard seed fewer, although both are spoken of as having uncountably or infinitely many. The point is that their relative numerical magnitude can still differ.
+
+An illustration is provided from the logicians' own doctrine. Substantiality (*dravyatva*) is a universal (*jāti*), said to reside in all nine categories of substance. Earthhood (*pṛthivītva*) is another universal, residing only in earth-substances. The latter is therefore called a lower universal (*aparajāti*), while substantiality is a higher universal (*parajāti*) because it has more kinds of instances.
+
+The particular things in which earthhood resides are beyond numerical enumeration, and so are the instances of substantiality. Nevertheless the logicians distinguish a higher universal from a lower one. Just so, even if both a mustard seed and a mountain have infinite parts, it is possible to recognize that one has more parts than the other; there is no necessity to make them equal in size.
+
+**व्यक्त्यानन्त्येऽपि**: although the individual instances are inexhaustibly numerous, **जात्योः**, the two universals such as substantiality and earthhood, are distinguished by **परतदितरता**, higher and lower standing.
+
+The same kind of comparison is found in **पक्षमासादि**: fortnights and months are both endless in their succession, yet the number of fortnights is recognized as twice that of months. The *ādi* in “months and the like” includes smaller temporal units. For example, moments are more numerous than *nimeṣas* even though the series of both is without end.
+
+In the fourth quarter Svāmi again rejects the theory that atoms are the material cause of the universe. An opponent cites the *Muṇḍakopaniṣad* expression **सुसूक्ष्मम्**, “exceedingly subtle,” concerning the cause of the world, and argues that this proves the world is produced from atoms.
+
+But **श्रौतोपादानसौक्ष्म्यं भवदभिमतं न**: the subtlety of the material cause stated in revelation is not the minute atomic magnitude desired by the logician. For the same cause is described in revelation as **विभुम्**, “all-pervading.” Its greatness and pervasiveness (**प्रथिमा**) are scripturally established. It is no objection to ask how the cause of the whole world can be simultaneously subtle and pervasive: Brahman, though all-pervading, is subtle because it is not grasped by the ordinary senses. Thus its scriptural subtlety does not imply the small spatial size of a Vaiśeṣika atom.
+</details>

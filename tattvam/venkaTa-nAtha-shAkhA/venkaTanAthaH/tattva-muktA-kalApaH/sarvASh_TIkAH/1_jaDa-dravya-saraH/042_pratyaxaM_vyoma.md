@@ -869,3 +869,93 @@ title = "042 प्रत्यक्षं व्योम"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.42. The direct perception of ether or space**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्षं व्योम नीलं नभ इति हि मतिश्चक्षुषैवास्मदादेः कूपोऽसौ रन्ध्रमेतत्पतति खग इहेत्यादिधीश्चात्र मानम् ।
+> आधारोऽत्रातपादिर्यदि भवति कथं तस्य चेहेति बोधस्तस्यांशैश्चेत् त्र्यणौ तच्छिथिलगति न च व्योमवागातपादौ ॥ ४२ ॥
+
+**Translation of the mūla**
+
+Ether is directly perceived: ordinary persons form, through sight itself, the cognition “the sky is blue.” Cognitions such as “there is a well,” “this is an opening,” and “a bird is falling here” also furnish evidence. If the locus meant by “here” is merely sunlight or another such thing, why do we say that the sunlight itself is *here*? If its parts are invoked as the locus, this explanation fails for a triad of atoms; and the word “sky” is not applied merely to sunlight.
+
+**Translation of the author's commentary**
+
+After considering the senses, the discussion turns to the elements. The author begins with a special means of knowledge for ether that even the materialists should acknowledge: direct perception. He explains this through the example “the sky is blue.” This also covers perceptions of smokiness and similar appearances. An objector may maintain that the apparent colour or darkness of the sky is merely superimposed, like the idea that it possesses an underlying flat surface. Is this superimposition visual or not? If visual, its underlying subject must likewise be visual; otherwise there is no restriction upon what might appear as a visual superimposition. If it is not visual, it cannot explain why the appearance does not arise when one's eyes are closed. The suggestion that blue is imposed upon an independently inferred sky is rejected for the same reason.
+
+One cannot deny that people cognise “the sky is blue,” for that would contradict universal experience. Nor can one classify it as non-visual, since it accompanies the activity of ordinary eyesight. If it is asserted that the eye merely apprehends the dark quality belonging to earthly particles spread through the sky, this neglects the cognition reaching a substance—*the sky*—rather than a colour alone. Here expressions such as “blue” indicate a coloured bearer. The alternative claim of merely forgetting an earlier memory of blue is rejected on the same ground.
+
+It might be said that ether in itself possesses no blue colour; even after the fivefold combination of elements (*pañcīkaraṇa*), any blue component belongs only to its portion of earth. The eye, therefore, perceives that portion alone. But that portion is not what “sky” denotes. The situation is like seeing a blue cloth. Consider also the cognition “the sky is red” at sunrise. If this is merely an apprehension of reddish sunlight, what does “sky” designate? It cannot be assumed that the word has a number of unrelated referents, and no common, appropriately restricted feature such as elevation above the earth will explain its usage.
+
+An opponent proposes that, abstracting from particular moonbeams and other visible things, “sky” means merely material things scattered sparsely. Yet ordinary language distinguishes the two: “the moonbeams are sparse *in the sky*.” Moreover, even recognising sparsity requires awareness of the intermediate region as space. Sparsity means that particular intervening regions are not touched by the scattered things. Those intervening regions are therefore perceived. If it means merely the absence of conjunction between things, that description would equally apply to things existing at different times and to qualities, with inappropriate results. If it is restricted to currently existing material things occupying neighbouring places without conjunction, that still brings into view the intervening locations occupied by ether, as when particles of light are dispersed in moonlight. How could we distinguish sparse from sparser distributions if all lacked conjunction equally, without noticing smaller and greater intervening regions? If the distinction is attributed to greater or lesser distance, ether is nevertheless perceived as the region determining that distance.
+
+If direction rather than ether is made the requisite spatial region, its perceptibility is subject to the same considerations, even when conceived as distinct from the conditions that delimit it. Perhaps remoteness and nearness consist simply in being capable of being touched with a longer or a shorter implement; no separate apprehension of a region would then be needed. This too fails: if these features simply constitute the intrinsic nature of the objects, objectionable extensions result, and if they are distinct features they cannot be known without apprehending the objects as situated in specific locations.
+
+The verse provides another instance of visible spatial perception with “there is a well.” Wells, holes, and openings are directly recognised by everyone as particular places. We shall later reject the identification of them with mere absence of coverings. We also perceive the sky as the place through which a bird falls. The opponent may try to explain “here” by another basis. In this discussion a basis means whatever is perceived through the expression “here.” The author answers: if sunlight, for example, is itself the basis, how do we still distinguish it as “sunlight *here in the sky*”? Because sunlight and sky are separately named, the sunlight cannot supply the referent of “here.”
+
+An explanation associated with Udayana appeals to parts of the sunlight: one part would serve as the locus of another. The verse answers by invoking a triad of atoms (*tryaṇuka*): the opponent himself admits that a three-atom composite is supported by an imperceptible two-atom composite. Consequently his appeal to perceived parts cannot explain the appearance of location in that case. If he avoids this by treating an aggregate of triads as “here” and attributing the condition to each triad, the author appeals to the resistance of ordinary speech to so strained an interpretation. Expressions such as “a triad is here in the sky” or “sunlight is here in space” plainly refer by the synonyms of sky to something other than the triads, their aggregates, or sunlight. Overriding the perception and usage of all people would be recklessly destructive of established discourse. The particle “and” in the verse may indicate the objection or simply emphasis.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 42 — Ether is established by immediate experience (scan 66)**
+
+Having dealt with the senses, the author turns in order to *ākāśa*, ether or space, and begins by identifying the means of knowledge that establishes it.
+
+**Recoverable Sanskrit expressions:**
+
+> प्रत्यक्षं व्योम ... नीलं नभ इति मतिś् चक्षुषैवास्मदादेः ।  
+> कूपोऽसौ रन्ध्रमेतत् पतति खग इहेत्यादिधीश्चात्र मानम् ॥
+
+*[The consonant in “मतिः” has been normalized to Devanagari in the commentary below; the complete verse still requires collation.]*
+
+**Translation of the Subodhinī.** People commonly have the visual cognition “The sky is blue.” Since this is an immediate cognition through the eye, it supplies a ground for saying that *ākāśa* is directly perceived. Ordinary cognitions such as “This is a well,” “Here is a hole,” or “A bird flies here” supply additional evidence. A hole and the interior of a well are not understood merely by mentioning their solid sides; the expressions indicate the intervening open expanse, a particular spatial situation. In saying “the bird flies here,” the word “here” designates the space in which the movement is taking place. Space is therefore presented as the object of ordinary experience.
+
+An opponent proposes that the apparent spatial basis in such judgments is simply light, for example sunlight, rather than a separate *ākāśa*. But sunlight itself can be designated as existing **here**; if the visible light is the spatial basis, what provides the basis for this judgment about the light? One cannot evade the issue by endlessly appealing to the physical constituents of the light. With a smallest visible aggregate, the explanation would eventually require one to point to imperceptible constituent dyads as the immediately designated location, which is contrary to the character of the actual experience.
+
+Nor should light be identified with *ākāśa*. Light belongs to the category of *tejas*, while ether is a distinct element. Ordinary expressions of place, presence, and movement cannot adequately be reduced to visible rays of sunlight. Thus the author holds that *ākāśa* is established through direct experience. This concludes verse 42.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.42 — Ether is directly perceived**
+
+**Mūla**
+
+> प्रत्यक्षं व्योम नीलं नभ इति हि मतिश्चक्षुषैवाऽस्मदादेः कूपोऽसौ रन्ध्रमेतत् खग इह पततीत्यादिधीश्चात्र मानम् ।  
+> आधारोऽत्राऽऽतपादिः यदि भवति कथं तस्य चेहेति बोधः तस्यांशैश्चेत्त्र्यणौ तत् शिथिलगति न च व्योमवाक् आतपादौ ॥ ४२ ॥
+
+**Translation of the verse**
+
+Ether is directly perceived, for we and others have with our eyes the cognition “The sky is blue.” The judgments “There is a well,” “This is an opening,” “A bird flies here,” and the like also provide evidence. If it is alleged that sunlight or something similar supplies the spatial substratum here, how is that light itself apprehended as being “here”? If one appeals to its parts, that account breaks down at the triad; moreover the word “ether” is not used to mean sunshine or light.
+
+**Translation of the commentary**
+
+Svāmi establishes here that ether (*ākāśa*) is perceptible. Having dispelled misconceptions about the senses in the preceding verses, he begins examining the elements. The first element is ether. The initial doubt concerning it is that it is not an object of direct perception. The logicians and others deny its perceptibility. Svāmi refutes that doubt here.
+
+Our ordinary experience itself establishes perception of ether: with our own eyes we have the cognition **नीलं नभः**, “The sky is blue.” Moreover, we say “That is a well,” “This is a hole,” or “A bird flies here”: **असौ कूपः, एतद्रन्ध्रम्, इह खगः पतति**. Expressions such as “that,” “this,” and “here” involve our direct apprehension of an open spatial region. These cognitions therefore also support the perceptibility of ether.
+
+**Objection from the logicians.** Ether is not really perceived. In such experiences the substratum indicated by “here” is sunlight or illumination. Thus direct perception has light, not ether, as its object.
+
+**Answer.** Our experiences of a well or of a bird in a place are undeniable. If their locative substratum is really sunlight or the heat of the sun (*sūryātapa*), what is itself apprehended as the substratum in the cognition **इह सूर्यातपः**, “Sunlight is here”? What is the “here” in which sunlight is located?
+
+One might say that the parts of a luminous body supply the location of the whole. For a composite regarded as made of larger constituents, one might provisionally describe the larger body as occupying a location furnished by its smaller parts. If a four-unit aggregate of light is being observed, the opponent might make a smaller triad its locative support. But what of a luminous triad itself? The logicians hold that a triad has constituents called dyads, and that dyads are imperceptible. How could the direct cognition “Here is a triad of sunlight” directly apprehend its imperceptible dyads as the location “here”? Their account fails at this point.
+
+Svāmi is arguing here according to the logicians' *own* scheme in order to refute them. Our doctrine does not accept their account of independently existing dyads and triads as distinct whole-substances produced from imperceptible atoms. Their doctrine that two atoms first form a dyad and three dyads a triad was explained and criticized earlier, particularly around verses 18 and 19. The present question is directed specifically to those who deny perception of ether while accepting those atomic theories.
+
+**Further objection.** In **इह आतपः**, “Sunlight is here,” perhaps **इह**, “here,” refers to an aggregate of illumination, while **आतपः**, “sunlight,” refers to a portion of it. We need not say that an imperceptible dyad is directly apprehended as the support. **Answer.** Even so, the word **आकाश** cannot mean sunlight or heat. If ether were merely sunlight, the scriptural statement
+
+> आकाशाद्वायुः ।
+
+“From ether arises air”
+
+would have to mean that air arises from sunlight, which is unacceptable. Ordinary usage likewise does not apply the word *ākāśa* to sunlight or heat. Ether must therefore remain a perceptible spatial reality distinct from those particular luminous objects.
+
+In grammatical order: **नीलं नभः इति मतिः अस्मदादेः चक्षुषैव**, we ourselves cognize “the sky is blue” through sight. Other evidences are **असौ कूपः, एतद्रन्ध्रम्, इह खगः पतति**, cognitions of wells, openings and flying birds with their locative determination. If the **आधारः**, supporting locus, is **आतपादिः**, light or sunlight, **तस्य इहेति बोधः कथं भवति**, how does the further cognition of that very light as being *here* arise? If it is by **तस्य अंशैः**, its parts, **त्र्यणौ तत् शिथिलगति**, that solution fails at the triad whose constituents are not perceptible by the logicians' own admission. **न च व्योमवाक् आतपादौ**, nor does the ordinary or scriptural word “ether” mean sunlight and similar things. Consequently ether is established as an object of direct perception.
+</details>

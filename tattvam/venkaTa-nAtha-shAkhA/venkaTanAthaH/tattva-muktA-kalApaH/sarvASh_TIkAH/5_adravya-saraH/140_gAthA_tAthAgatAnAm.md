@@ -186,3 +186,115 @@ title = "140 गाथा ताथागतानाम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.500. Guṇa-sara, verse 140**
+
+**Mūla — Devanāgarī**
+
+> गाथा ताथागतानां गलति गमनिका कापिली क्वापि लीना  
+> क्षीणा काणादवाणी द्रुहिणहरगिरस्सौरभं नारभन्ते ।  
+> क्षामा कौमारिलोक्तिर्जगति गुरुमतं गौरवाद् दूरवान्तं  
+> का शङ्का शङ्करादेर्भजति यतिपतौ भद्रवेदीं त्रिवेदीम् ॥ १४० ॥
+
+**Translation of the verse**
+The discourses of the followers of the Tathāgata fall away; the Sāṅkhya system of Kapila has vanished from sight; Kaṇāda's teaching has been weakened; the words of Brahmā and Śiva cannot unfold their fragrance. Kumārila's exposition has grown faint, and Prabhākara's doctrine has been driven far away by the weight of its own claims. What doubt could remain concerning Śaṅkara and the others when the three Vedas take refuge in the auspicious altar of Yatipati?
+
+**Translation of Vedānta Deśika's commentary**
+To secure every auspicious result at the completion of the treatise, Deśika concludes with praise of the revered Rāmānuja, the teacher of all ācāryas in this doctrinal succession. He describes Rāmānuja as removing the darkness constituted by all opposing philosophical positions and employs the verse's series of images to celebrate that achievement. The Buddhist tradition (*Tathāgata*), the Sāṅkhya philosophy associated with Kapila, the Vaiśeṣika doctrine associated with Kaṇāda, doctrines associated with Brahmā and Śiva, the Bhāṭṭa exegesis of Kumārila, the Prābhākara teaching of Guru or Prabhākara, and the Advaita interpretation associated with Śaṅkara are each represented as losing their power before the proper establishment of Vedic meaning by Yatipati. The “three Vedas” or *trayī* are poetically represented as taking their place upon the auspicious sacrificial platform of Rāmānuja's teaching. Deśika's auto-commentary supplies no further detailed rebuttals here: it explicitly identifies the stanza as an *ācārya-stuti*, a concluding hymn of praise to Śrī Rāmānuja, and relates its purpose to the attainment of all auspiciousness through completion of the work.
+
+**Concluding colophon — Devanāgarī**
+
+> ॥ इति कवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य श्रीमद्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु सर्वार्थसिद्धिसमेते तत्त्वमुक्ताकलापे अद्रव्यसरः पञ्चमः ॥
+>
+> ॥ समाप्तश्चायं निबन्धः ॥
+
+**Translation of the colophon**
+Thus ends the fifth *sara*, the *Adravya-sara*, of the *Tattva-muktā-kalāpa* accompanied by the *Sarvārtha-siddhi*, among the works of Śrī Veṅkaṭanātha, the Vedāntācārya, who is independent in all systems of learning and is the lion among poets and logicians. And this treatise is concluded.
+
+---
+
+**Coverage stops at 5.500. The complete numbered text is represented; line-level collation remains outstanding.**
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 140 — The final homage to the tradition and the defeat of opposing doctrines**
+
+**Sanskrit mūlam (independent Devanāgarī witness; spelling variants remain subject to critical collation):**
+
+> गाथा ताथागतानां गलति गमनिका कापिली क्वापि लीना क्षीणा काणादवाणी द्रुहिणहरगिरस्सौरभं नारभन्ते ।  
+> क्षामा कौमारिलोक्तिर्जगति गुरुमतं गौरवाद् दूरवान्तं का शङ्का शङ्करादेर्भजति यतिपतौ भद्रवेदीं त्रिवेदीम् ॥ १४० ॥
+
+
+The final stanza praises the victory of the path taught by the lord among ascetics, understood in the Kannada commentary as Śrī Rāmānuja. In its deliberately elaborate imagery, the verse says that the teachings of the followers of the Buddha melt away; the course traced by Kapila's Sāṃkhya disappears into a corner; the language of Kaṇāda's Vaiśeṣika becomes enfeebled; the fragrance or attractiveness of doctrines linked with Yoga and Pāśupata thought fails to spread. Kumārila's position grows faint, and the heavy doctrine attributed to the *Guru* or Prābhākara tradition is thrown far away. The author concludes rhetorically that, if even these views cannot withstand the established Vedāntic path, still less can the teaching associated with Śaṅkara that denies the Lord's real attributes, form, and manifestations.
+
+*Textual note:* The complete Devanāgarī verse above is a reading supported by the independent Sanskrit witness and compared with the Kannada-script verse on the final scanned page. Some consonant clusters and editorial punctuation still require a critical edition-level collation; it is not represented as a definitive critical text.
+
+The text then announces the completion of *Adravya-sara*, and the colophon attributes the *Tattva Muktā Kalāpa* to Śrī Veṅkaṭanātha, known as Vedāntācārya, *Kavitārkikasiṃha*, and *Sarvatantrasvatantra*. The traditional verse of salutation reads:
+
+> कवितार्किकसिंहाय कल्याणगुणशालिने ।  
+> श्रीमते वेङ्कटेशाय वेदान्तगुरवे नमः ॥
+
+“Homage to the lion among poets and disputants, possessed of auspicious qualities, the venerable Veṅkaṭeśa, teacher of Vedānta.”
+
+The Kannada translator's concluding statement declares the *Subodhinī* explanation complete and ends with a verse naming Navamaṅgala Varadārya in connection with the clarification of the meaning of the *Tattva Muktā Kalāpa*, in obedience to the instruction of the distinguished teacher of the Rāmānuja tradition. The closing Sanskrit line is damaged by the available scan/OCR and remains to be collated; it is not silently replaced by an invented metrical reconstruction.
+
+**Here ends the surviving printed text of this scanned volume.**
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.140 — Final praise of Rāmānuja and the victory of Vedānta**
+
+**Sanskrit mūla**
+
+> गाथा ताथागतानां गलति गमनिका कापिली क्वाऽपि लीना  
+> क्षीणा काणादवाणी द्रुहिणहरगिरः सौरभं नाऽऽरभन्ते ।  
+> क्षामा कौमारिलोक्तिः जगति गुरुमतं गौरवाद् दूरवान्तं  
+> का शङ्का शङ्करादे: भजति यतिपतौ भद्रवेदीं त्रिवेदीम् ॥ १४० ॥
+
+**English translation of the verse**
+
+When Yatipati adorns the auspicious dais of the three Vedas in this world, the discourse of the Buddhists collapses; Kapila's path hides away somewhere; Kaṇāda's speech grows feeble; the words of Brahmā and Hara spread no fragrance; Kumārila's teaching becomes emaciated; the doctrine of Guru Prabhākara, burdened by its own heaviness, retreats far away. What doubt, then, can remain concerning Śaṅkara and the rest?
+
+**English translation of the commentary**
+
+The work concludes auspiciously with praise of Bhagavat Rāmānuja, the sovereign among teachers.
+
+Śrībhāṣyakāra Rāmānuja expounded the Vedānta in accordance with the three Vedas and thereby protected the Vedic revelation. His establishment of Vedānta is poetically represented as his ascending and adorning an auspicious throne made of the three Vedas. In his presence, rival systems lose their power.
+
+The verse names several traditions. Buddhist discourse falls away. The path associated with Kapila's Sāṃkhya hides itself. The speech of Kaṇāda's Vaiśeṣika becomes weak. The teachings connected with Brahmā and Hara fail to spread their fragrance. Kumārila's teaching becomes thin and exhausted. The *Guru-mata*, the system of Prabhākara, withdraws to a distance under its own “weight” - an intentional play on the word *guru*. If these traditions are thus eclipsed when Rāmānuja occupies the Vedic throne, the verse asks rhetorically what need there is even to raise a separate doubt concerning Śaṅkara and similar teachers.
+
+The commentator remarks that the epithets attached to the respective systems are especially apt and full of literary force. A complete explanation of all of their nuances would become lengthy. The principal meaning is that all rival doctrines lose their effective force when Śrībhāṣyakāra expounds and protects Vedānta.
+
+The commentary also recalls the opening benedictory verse of the work beginning **लक्ष्मीनेत्रोत्पलश्रीसततपरिचयादेष संवर्धमानः**. At the beginning, Svāmi meditated upon Kṛṣṇa, identified in the commentary through the name Rāmānuja in its devotional context; at the conclusion he praises Rāmānuja the ācārya. Thus the composition is brought to a fitting close through remembrance of the sacred lineage.
+
+**Closing remarks of the Tamil commentator**
+
+The Tamil commentator then turns from Deśika's text to his own work of exposition.
+
+He states that the special reason he undertook to write this Tamil explanation was the grace of his own revered teacher, the venerable Nāvalpākkam Śrī U. Ve. Ayyāvagattu Svāmi, one worthy of remembrance at dawn. At that teacher's sacred feet, he says, he remains unable adequately to express gratitude, recalling the traditional sentiment that even Māran could find no recompense sufficient for the guru's grace.
+
+He has explained the treatise only to the extent reached by his limited understanding. Because various lapses of attention affected him from time to time, and because he considers himself naturally lacking in intellectual capacity, many errors may have entered the work. Typographical errors too may have escaped his notice. He prays that Lord Tirumalaiyappan, present in the form of Svāmi Deśika, forgive all such faults.
+
+He further records his gratitude to the great saint who commanded him to write the work in Tamil, Villivalam Śrīmad Aḻagiyasingar, described in the conventional honorific style as a *paramahaṃsa* and a treasury of knowledge, detachment, and disciplined observance. Having been accepted through that teacher's boundless compassion, the commentator submits his gratitude at the teacher's sacred feet in accordance with the authoritative tradition.
+
+He closes with the following Sanskrit verse:
+
+> यतिपतिहृदयस्थं तत्त्वमानेतुम् उर्व्यां  
+> प्रभवति भगवन्तं वेंकटेशं विना कः ।  
+> गुरुवररसनाग्रस्थस्य तस्य प्रसादात्  
+> कथमपि विवृतिर्मे पूर्तिमेतीति मोदः ॥
+
+**English translation**
+
+Who other than the blessed Veṅkaṭeśa could bring down to this earth the truth abiding in the heart of Yatipati? By the grace of that Lord who dwells upon the tip of the tongue of my most excellent teacher, this explanation of mine has somehow reached completion - and in that I rejoice.
+
+---
+
+**End of the Fifth Sāra - Adravya Sāra**
+
+**End of the supplied Tamil exposition of Tattvamuktākalāpa.**
+</details>

@@ -228,3 +228,70 @@ title = "058 कार्यैर्वा कारणैर्वा"
 सर्वस्या अपि प्रवृत्तेर् अनुमान-मूलत्वा(रनुमानाङ्गत्वा)द् अनुमानस्य चोक्त-प्रकारेणावान्तर-विभागानादरेण वस्तु-स्वरूप-प्रामाणिकत्व-मात्रावलम्बि(लम्बन)त्वाद् इति ॥  
 इति प्रतिज्ञादेर् लोक-सिद्धानुसारित्वम् ॥ ५८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.283. Buddhi-sara, verse 58**
+
+**Mūla — Devanāgarī**
+
+> कार्यैर्वा कारणैर्वा स्वगुणत उत वा किञ्चिदस्तीति सिद्धं  
+> पक्षीकारादियोग्यं समयनियमितव्यक्तिभेदो न दोषः ।  
+> सिद्धान्तास्पृष्टचित्तैरिति खलु पशुभिः पामरैर्वाऽनुमेयं  
+> नो चेद्रोचेत कस्मै विषमितमनसे वादसंग्रामकेलिः ॥ ५८ ॥
+
+**Translation of the verse**
+A thing known to exist through effects, causes, its own attributes or other means can appropriately be made an inferential subject. The distinct character attributed to it by different schools does not spoil that common basis. Even animals and uneducated people, untouched by learned doctrines, infer in this way. Otherwise, what pleasure could anyone take in the contest of disputation, where minds differ so widely?
+
+**Translation of Vedānta Deśika's commentary**
+The opponent says that inferential statements cannot be made at all, because disputants have accepted numerous mutually incompatible doctrines. Kumārila's followers say sound is an eternal substance; others hold that it is an impermanent quality; grammarians may understand words such as “tree” as modifications of the word-Brahman; some Purāṇic interpreters take sound as a quality of the five elements; the followers of Ulūka, as well as those of Akṣapāda, assign it to ether. Consequently an inference proving sound's impermanence cannot be jointly formulated: the very subject acknowledged by one disputant is refused by another. If so, there is a failure to establish the reason or its locus for one of the parties, and discourse about inference would fall silent. This doubt is answered with “By effects.”
+
+The intention is that the disputant and opponent need only share the recognition of the subject in a general way. Their failure to agree upon the particular nature attributed to it does not deprive the subject—already known under a common aspect—of the status of a subject. Where the subject is established by perception, there is no difficulty. Where it is known inferentially, it is enough to establish that **something exists** through its effect, its cause, its own attribute, or another reason whose pervasion is secure, even when that reason is different from the first-mentioned types. Such a known something can appropriately become a subject. Similarly, positive and negative instances may be placed in their respective classes insofar as they are known through means of knowledge; this is indicated by the expression “fit for being treated as a subject, and so forth.” What holds of these cases holds likewise of the reason and the remaining elements of the inference.
+
+The fact that different doctrinal conventions supply different specific accounts of the same known subject is therefore not a defect. This is “Differences established by convention.” And this way of inferring is common not merely to philosophers but also to animals and ordinary people without any knowledge of learned systems. That is why the verse mentions those untouched by doctrines. If the distinction between commonly known objects and their contested theoretical interpretations were denied, disputants would not even be able to begin debating; ordinary people would likewise be deprived of their determinate activities. Every practical activity depends upon inference, and the latter depends on the evident reality of things without insisting upon every school's detailed classifications. Thus concludes the conformity of inferential theses to common experience (58).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 58 — Establishing a subject acceptable to both disputants**
+
+A dispute may arise about how the *pakṣa*, the subject of inference, is to be presented when the parties have different accounts of its precise nature. One considers sound, for example, a quality; another may dispute its ontological category. Can they then agree on “sound” as the subject when one seeks to prove that sound is impermanent?
+
+The reply is that each side can refer to the common object established by experience and use its agreed features to identify the subject. Whatever is shared—its being heard, its coming to awareness, its relation to a recognized effect or cause—can serve to designate it for the purposes of discussion. The proposition “Sound is impermanent because it is produced” does not initially require that the disputants agree about every other quality or substratum of sound. Those may be precisely what other arguments aim to decide.
+
+Variations of terminology and specialized categories stipulated within each school do not destroy the possibility of a common inferential subject. Knowledge arising from an effect or sign is not restricted to highly trained philosophers: ordinary people, and even animals through their appropriate responses, act upon recognized signs and causes. The argumentation used to communicate such knowledge is an extension of a familiar process. Otherwise, if no common subject whatsoever could be acknowledged, debate itself would be impossible, and the opponent's proposed refutation would have no accepted object either.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.58 — Debate remains possible despite doctrinal disagreement about the subject itself**
+
+**Sanskrit mūla**
+
+> कार्यैर्वा कारणैर्वा स्वगुणत उत वा किञ्चिदस्तीति सिद्धम्  
+> पक्षीकारादियोग्यं, समयनियमितव्यक्तिभेदो न दोषः ।  
+> सिद्धान्तास्पृष्टचित्तैरिति खलु पशुभिः पामरैर्वानुमेयम्  
+> नो चेत्, रोचेत कस्मै विषमितमनसे वादसंग्रामकेलिः ॥ ५८ ॥
+
+**English translation of the verse**
+
+Whatever is established as existing through its effects, through its causes, or through some distinctive quality of its own can serve as a subject, reason, or probandum in debate. Differences in how that entity is specifically characterized by rival systems do not obstruct discussion when the procedural reference has been agreed upon. Even animals and unlearned persons, whose minds are untouched by philosophical systems, make inferences in this way. If such common experience were not admitted, who with a sane and even mind could take pleasure in the contest of debate?
+
+**English translation of the commentary**
+
+The members of a formal inference are used especially in debate. An objection arises: how can one employ *parārthānumāna* against an opponent when the disputants do not even agree about the nature of the entity serving as the inferential subject?
+
+Suppose one wishes to argue **आत्मा नित्यः**, “the self is eternal.” Before discussing eternality, the opponent may ask what the self is: body, cognition itself, mind, or something distinct from all these? If the very subject “self” is not mutually established, how can one investigate whether it is eternal?
+
+Svāmi answers that full agreement about the metaphysical analysis of the subject is unnecessary. It is enough that the entity be fixed through something both parties recognize—its effect, its cause, or a distinctive feature.
+
+Even if there is no prior agreement whether the self is body, consciousness, mind, or a distinct substance, both sides can refer to “that which is the substrate of cognition and related qualities” and debate whether it is eternal. Likewise, ether may be referred to as “whatever is the causal or substrative condition connected with sound” without first settling every theory about its essence. Cognition can be referred to through its relation to the self and its manifest function. Once the referent is fixed in an agreed way, its further nature can be debated.
+
+Thus doctrinal disagreement concerning the precise nature of self, ether, cognition, and other entities does not prevent them from serving as inferential subjects, provided that an agreed causal, effectual, or distinctive description identifies what is under discussion.
+
+Even animals and philosophically untrained persons engage in inference. They may not possess explicit doctrinal concepts such as “the self is the substrate of cognition,” but they identify things through practical effects and characteristic behavior and infer what they need. If animals had no inferential capacity at all, they could not reliably pursue food, avoid danger, and engage in purposive action.
+
+Debate itself presupposes shared experience. If one refuses to accept ordinary experience and every commonly established point of reference, meaningful disputation becomes impossible. Only one willing to acknowledge such shared epistemic ground can rationally take part in the “battle-play” of debate. Therefore there is no defect in beginning from a subject that is established in some mutually accessible manner while its deeper nature remains disputed.
+</details>

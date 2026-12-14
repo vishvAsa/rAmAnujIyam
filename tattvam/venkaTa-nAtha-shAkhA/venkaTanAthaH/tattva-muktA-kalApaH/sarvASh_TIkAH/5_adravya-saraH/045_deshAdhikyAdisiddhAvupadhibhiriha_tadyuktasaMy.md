@@ -145,3 +145,72 @@ title = "045 देशाधिक्यादिसिद्धावुपध�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.405. Guṇa-sara, verse 45**
+
+**Mūla — Devanāgarī**
+
+> देशाधिक्यादिसिद्धावुपधिभिरिह तद्युक्तसंयोगभेदात्  
+> देशव्याप्तिप्रभेदः परिमितिरिति चेन्नोपधीनां मितत्वात् ।  
+> देशैस्तन्न्यूनतादौ प्रसजति हि मिथस्संश्रयस्तत्स्वतस्सा  
+> मन्तव्या क्वापि राशिप्रभृतिषु तु परं देशसंबन्धभेदः ॥ ४५ ॥
+
+**Translation of the verse**
+Someone may say that magnitude is merely diversity in the spatial extension of things joined to various limiting adjuncts: an increase of occupied space results from those conditions. Not so; the adjuncts themselves have magnitude. Explaining their being smaller or larger through further places creates mutual dependence. Some magnitude must therefore be admitted as intrinsic somewhere, whereas the measurement of heaps and other aggregates may depend merely on their special spatial relationships.
+
+**Translation of Vedānta Deśika's commentary**
+An interlocutor claims that, just as expressions of number can be explained through differences of adjuncts, all expressions of size among substances can be explained through spatial conditions, without a naturally present attribute of magnitude. Pots, small vessels, and other adjuncts differentiate larger and smaller regions of space; objects occupying such differentiated regions are accordingly called large or small. Hence magnitude is merely a difference in the extent of space with which they are connected. Deśika rejects this with **“Not so.”** Those very pots, vessels, and other supposed limiting adjuncts already possess their own bounded size. Therefore size cannot everywhere be explained in terms of a borrowed spatial condition: at least in some things it must be intrinsic. If one attempts to establish even the adjuncts' extent from the spaces they occupy, an unacceptable mutual dependence results. The measure of the adjunct is explained by its associated region of space, while the extent of the region of space is explained by that adjunct. Accordingly a self-established magnitude must be acknowledged in some non-aggregate substance. In heaps and similar aggregates, by contrast, numerical size and spatial extension can be predicated on account of relations among their constituents. The fact that an expression is figurative or conditioned in certain cases does not establish that it is so everywhere. This proves magnitude where intrinsically warranted.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 45 — Magnitude or measure (*parimāṇa*) is not always reducible to the space occupied**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> देशाधिक्यादिसिद्धावुपधिभिरिह तद्युक्तसंयोगभेदात् देशव्याप्तिप्रभेदः परिमितिरिति चेन्नोपधीनां मितत्वात् । देशैस्तन्न्यूनतादौ प्रसजति हि मिथस्संश्रयस्तत्स्वतस्सा मन्तव्या क्वापि राशिप्रभृतिषु तु परं देशसंबन्धभेदः ॥ ४५ ॥
+
+**English translation of the root verse:** If measure is taken to be only the varying extent of occupied regions, as determined by the differing contact of delimiting objects, the explanation fails because the delimiting objects themselves possess measure. Explaining their smaller or greater extent solely through space and space solely through them entails mutual dependence. Magnitude must therefore be intrinsic in some cases; for heaps and similar collections, the difference may instead lie in their spatial relations.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+Here the question concerns *parimāṇa*, measure or magnitude. Some propose to explain differences of smallness and largeness solely through the regions of space occupied by different objects. A pot occupies a smaller spatial region than a building or monastery hall; accordingly, the judgment 'The pot is small' or 'The hall is large' might be attributed entirely to the distinct spaces occupied through their respective contacts. On that proposal there would be no intrinsic magnitude in the object; a varying relation to space would do all the work.
+
+The author replies that the delimiting objects—the pot, hall, and so forth—already have determinate measures of their own. To explain why the pot occupies less space by saying that the occupied region is smaller, while explaining the smallness of the region by saying that the pot is smaller, is to establish a mutual dependence (*anyonyāśraya*). The question 'Why does the pot not occupy the same region as the hall?' has not been explained; it has merely been pushed from object to region and back again.
+
+Therefore some magnitude must be admitted as inherent in certain objects. This does not mean that every expression of magnitude demands an intrinsic numerical measure in an additional composite whole. For instance, the designation 'a large heap of grain' can rest upon how its grains are collected and the region they occupy. The commentary records that Vaiśeṣikas distinguish a pot, which they treat as a whole distinct from its parts, from a collection of grain. Since this work rejects the additional composite substance (*avayavin*), it cannot simply borrow that distinction unchanged.
+
+Nevertheless the decisive point is not lost. The commentary intends to establish intrinsic measure at least for partless material entities, such as an atom; other magnitudes can be explained according to the actual condition of the collection or formed object. It is therefore false that every instance of size is reducible exclusively to spatial occupancy.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.45 — The reality of dimension**
+
+**Sanskrit mūla**
+
+> देशाधिक्यादिसिद्धावुपधिभिरिह तद्युक्तसंयोगभेदात्  
+> देशव्याप्तिप्रभेदः परिमितिरिति चेन्नोपधानां मितत्वात् ।  
+> देशैस्तन्न्यूनतादौ प्रसजति हि मिथः संश्रयस्तत्स्वतः सा  
+> मन्तव्या क्वापि राशिप्रभृतिषु परं देशसम्बन्धभेदः ॥ ४५ ॥
+
+**English translation of the verse**
+
+If dimension were nothing more than variation in the extent of spatial contact belonging to delimiting things such as pots, that explanation would fail because the delimiters themselves are already apprehended as having measures. If their greater and lesser measure were itself derived from spatial regions, mutual dependence would follow. Therefore dimension must in some cases be natural to the bearer. In heaps and similar collections, however, talk of size may rest merely on differences in spatial relation.
+
+**English translation of the commentary**
+
+Svāmi now turns from number to *parimāṇa*, dimension or measure.
+
+An opponent proposes that there is no distinct quality called dimension. A pot occupies one amount of spatial region, a monastery or hall a larger amount. Therefore “small” and “large” may simply express the amount of space with which an object is connected; no intrinsic dimension-quality is needed.
+
+The reply is that the limiting objects themselves - the pot, hall, and so on - are already apprehended as measured. If their measure is explained only by the spatial regions they contact, while those spatial regions are themselves delimited and described through the objects, mutual dependence results: the object's measure depends on the region, and the region's measure depends on the object.
+
+Hence genuine dimension must in some cases be admitted as intrinsic to the measured entity, not merely borrowed from external spatial delimitation. In a loose collection such as a heap, however, one can indeed explain “larger” and “smaller” through the amount of space occupied by the collection without positing a single independent dimension belonging to a separately existing whole.
+
+The verse therefore distinguishes primary dimension from merely derivative measurement of aggregates.
+</details>

@@ -216,3 +216,70 @@ title = "089 कृत्युद्देश्यं सुखादि"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.449. Guṇa-sara, verse 89**
+
+**Mūla — Devanāgarī**
+
+> कुत्युद्देश्यं सुखादि स्वत इह न परं स्यादनन्यार्थवेद्यं  
+> कॢप्तिश्चान्यस्य हेतोरपि च परिहृतं तत्परत्वं श्रुतीनाम् ।  
+> नित्ये चापूर्वतोऽन्यत् फलमनघगिरस्सस्मरुर्दुस्त्यजं तन्नो चेत् स्वस्मिन्नियोगायुतमपि निपुणान्नैव शक्तं नियोक्तुम् ॥ ८९ ॥
+
+**Translation of the verse**
+Pleasure and other desired results, not a mysterious “obligatory task,” are intrinsically ends to be sought. The supposed independently significant *apūrva* is known only through reference to those ends. In obligatory observances the faultless teachers also declare results distinct from *apūrva*, which cannot be discarded. Otherwise even innumerable commands would be powerless to impel anyone toward a duty.
+
+**Translation of Vedānta Deśika's commentary**
+He rejects the claimed primacy of the entity supposedly denoted by an injunction. The Prābhākara formula says: **“कृतिसाध्यं प्रधानं यत् तत्कार्यमभिधीयते”**—“What is principal and to be accomplished through action is called the task.” But pleasure, happiness, and similar desired ends are what are intrinsically sought; *apūrva* itself is never encountered as a primary goal independent of them. Indeed even the theorists who insist that the word directly signifies *apūrva* have imagined it only because they want a means for attaining heaven and other later results. Hence it is something subsidiary, inferred through a more basic end. The author has already rejected the premise that an injunction has authority only insofar as it denotes a special “task.” Another problem arises with obligatory rites. Even though the opponent describes them as unmotivated by a desired reward, reliable sages teach results such as avoiding the fault incurred through their omission and retaining eligibility for subsequent religious duties. These consequences are distinct from the supposed *apūrva*, and the opponent cannot simply dismiss them. If one refused every such beneficial end, the bare fact of injunction could not itself impel practical effort: an injunction which offers no relation to the agent's welfare, or to what is desirable, cannot motivate merely by being repeated, even thousands of times. The supposed *apūrva* is thus not established as an ultimate independent object of action.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 89 — A means to happiness is not itself the highest end**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> कृत्युद्देश्यं सुखादि स्वत इह न परं स्यान्नन्यार्थवेद्यं कॢप्तिश्चान्यस्य हेतोरपि च परिहृतं तत्परत्वं श्रुतीनाम् । नित्ये चापूर्वतोऽन्यत् फलमनघगिरस्सस्मरुर्दुस्त्यजं तन्नो चेत् स्वस्मिन्नियोगायुतमपि निपुणान्नैव शक्तं नियोक्तुम् ॥ ८९ ॥
+
+**English translation of the root verse:** Pleasure and similar goods are themselves the objectives of action; no unrelated object must be invented as their goal. Neither the positing of a further cause nor the claim that Scripture chiefly teaches such a produced intermediate entity is needed. For obligatory rites, pure scriptural statements themselves indicate results other than apūrva. Otherwise even innumerable injunctions could not induce someone to pursue an action as an end in itself.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Human actions are undertaken for happiness or for the removal of suffering. These are ends in view, whereas an activity described as an obligation normally functions as a means to them rather than as a separately desired ultimate object. Consequently the proposal that a newly postulated *kārya* is intrinsically primary, while the promised happiness is secondary, reverses the practical relation.
+
+Daily obligations also cannot be dismissed as entirely devoid of fruit. The sages connect regular and occasional duties with the exhaustion of sin and with the avoidance of negative consequences; the commentary recalls the sentiment expressed in passages on the wearing away of demerit through these observances. If intelligent agents were given no reason whatsoever for performance, simply repeating a command countless times would not by itself explain practical engagement. The purpose of the injunction is not rescued by manufacturing a special object that commands are alleged to signify.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.89 — Apūrva cannot be the ultimate object of action**
+
+**Sanskrit mūla**
+
+> कृत्युद्देश्यं सुखादि स्वत इह न परं स्यादनन्यार्थवेद्यं  
+> क्लृप्तिश्चाऽस्याऽन्यहेतोरपि च परिहृतं तत्परत्वं श्रुतीनाम् ।  
+> नित्ये चापूर्वतोऽन्यत् फलमनघगिरस्सस्मरुर्दुस्त्यजं तन्  
+> नो चेत् स्वस्मिन्नियोगायुतमपि निपुणान्नैव शक्तं नियोक्तुम् ॥ ८९ ॥
+
+**English translation of the verse**
+
+Pleasure, freedom from pain, and similar ends are naturally objects of effort; an apūrva is not independently known as a self-standing human goal. It is postulated only for the sake of explaining some further result, and the claim that scripture primarily aims at such a kārya has already been refuted. Moreover, faultless sages teach fruits of obligatory and occasional rites distinct from apūrva. If no independently desirable fruit were present, even ten thousand “injunction-entities” could not motivate an intelligent person to act.
+
+**English translation of the commentary**
+
+The Prābhākara calls apūrva both *kārya* and *niyoga* and treats it as the principal object toward which Vedic effort is directed. Svāmi asks why a person would ever value such an entity in itself. What people naturally pursue is happiness or freedom from suffering. Apūrva is not independently experienced or desired as a human end.
+
+Even in systems that postulate it, apūrva is introduced only to connect a present rite with a later desirable fruit such as heaven. It is therefore subordinate to that fruit, not the ultimate purpose of action.
+
+The semantic thesis that the Veda's main purport is an abstract *kārya* has already been criticized in the Buddhi-sāra and in the preceding discussion. Scripture can directly inform us about existing realities and desired results; it need not reduce every meaningful sentence to an injunction about apūrva.
+
+Nor can obligatory and occasional rites be said to have apūrva as their only fruit. Smṛti states, for example, **नित्यनैमित्तिकैरेव कुर्वाणः दुरितक्षयम्**, teaching destruction of sin through performance of nitya and naimittika duties. Such fruits are distinct from a self-sufficient apūrva.
+
+Finally, an intelligent agent is not moved merely by being told that a mysterious “obligation-entity” exists. Unless it is connected with something genuinely valuable, even countless niyogas could not motivate action. The siddhānta instead understands the unseen efficacy through divine favor and displeasure connected with scripturally prescribed conduct.
+</details>

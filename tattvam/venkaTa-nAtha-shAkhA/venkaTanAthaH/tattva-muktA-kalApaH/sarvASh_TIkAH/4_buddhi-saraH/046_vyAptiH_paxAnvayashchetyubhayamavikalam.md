@@ -667,3 +667,107 @@ title = "046 व्याप्तिः पक्षान्वयश्चे
 अतो वक्रानुमानस्य नानुमानत्व-प्रसङ्ग इति ॥  
 इति हेतु-[[तदाभामादि|तदाभासादि]]-विभागः ॥ ४६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.271. Buddhi-sara, verse 46**
+
+**Mūla — Devanāgarī**
+
+> व्याप्तिः पक्षान्वयश्चेत्युभयमविकलं यस्य हेतुस्स सम्यङ्ङाभासौ तद्विहीनौ तदुभयविततिस्स्यादनैकान्तिकादिः ।  
+> तत्तद्वक्रानुमोत्प्रेक्षणमपि घटते न क्वचित् साध्यसिद्ध्यै  
+> स्वव्याघातादिदोषादविषयनियतेर्वाच्छितालाभतश्च ॥ ४६ ॥
+
+**Translation of the verse**
+A reason is sound when both its invariable concomitance and its occurrence in the subject are unimpaired. When either fails, we have fallacies of reason; the numerous forms of inconclusiveness and related defects arise from failures affecting those two requirements. Ingeniously contrived, crooked inferences never establish their proposed conclusions, because they contradict themselves, lack a determinate range of application, and fail to secure the particular result desired.
+
+**Translation of Vedānta Deśika's commentary**
+Having explained how to remove limiting conditions (*upādhi*) from inferences, he now sets forth the divisions of valid reasons and their semblances, beginning with “Invariable concomitance.” The two components of inference already mentioned are *vyāpti*, invariable concomitance, and *pakṣadharmatā*, the presence of the reason in the subject. Concomitance itself appears in two forms, positive and negative. Positive concomitance (*anvaya*) is the occurrence of the property to be established wherever the reason occurs; negative concomitance (*vyatireka*) is the absence of the reason wherever the property to be established is absent.
+
+In positive concomitance, when a reason is found in every positive instance, its connection with the probandum is universal: for example, “Sound is impermanent because it is produced.” When a reason is present in only some positive instances, it connects with the probandum in a portion of them: thus “having parts” occurs in pots and similar objects but not in actions, although those too are impermanent. Negative concomitance, on the other hand, has just one form, because it consists in the reason's exclusion from every negative instance. Accordingly, wherever an inference possesses both positive and negative concomitance, it is universally acknowledged as an inference of the combined positive-and-negative kind. What happens when one of these is unavailable will be explained later.
+
+Having established the soundness of a reason through concomitance and presence in the subject, he declares its unsoundness when either is absent, with the words “The semblances.” In the absence of concomitance there is failure to establish the reason's being pervaded by the probandum; in the absence of presence in the subject there is failure to establish the reason's own character in that subject. All the many varieties of fallacious reasons, beginning with inconclusiveness, ultimately rest upon a failure of these two conditions. Thus, where the reason occurs in negative instances, concomitance fails. Even when it occurs only in the subject and the negative instances, the same defect is present. Where positive instances exist but the reason is confined to the subject, concomitance has not been demonstrated; since the reason is absent from positive instances as well as negative ones, negative concomitance cannot be ascertained either.
+
+The defect traditionally called “advanced when the time has passed” likewise entails the failure of concomitance. Some explain this by saying that the reason then occurs where the probandum is absent, defeating its pervasion. Others say that, since a disproved conclusion is no more doubtful than a conclusion already established, the status of the subject itself is impaired. Similar differences occur concerning the counterbalanced reason (*prakaraṇasama*). Some maintain that the opposed reason destroys the ascertainment of the probandum in the subject and thus defeats concomitance. Others regard the possibility of a contrary determination—even where it overcomes an ordinary doubt—as equivalent to an actual defeater of the conclusion, and accordingly treat the subject-condition as broken. Still others assign both defects to it, since concomitance and presence in the subject are both disturbed.
+
+But how, one may ask, can doubt be described as a component of inference? Doubt is of two kinds. The first, natural doubt prior to inferential determination, is common to all inference and can prompt it. The second arises upon the presentation of a contrary inference. It is not a constituent of the original inference: it is occasioned by another inference opposed to an earlier inference that was already undertaken to remove a doubt. Thus prior doubt belongs to the conditions of inquiry, whereas later counter-doubt belongs among the obstacles to inference because it proceeds from a counter-inference.
+
+The absence of supporting hypothetical reasoning undermines concomitance, for such reasoning is a basis for determining it. Opposing hypothetical reasoning does the same, since the absence of opposing reasoning is as important for concomitance as the presence of supporting reasoning. The faults of dependence upon oneself and similar defects make the reason itself unestablished; a merely undesirable consequence advanced against an argument, by contrast, attacks its concomitance. A reason qualified by a limiting condition also lacks genuine concomitance, since concomitance must be unconditional. The same defective reason is described by the expressions “dependent on something else,” “irrelevant,” and related terms.
+
+When the reason itself is unestablished, or its qualification is unestablished, or its locus is unestablished, all are ultimately forms of failure to establish the reason's own nature. Thus all fallacious reasons can be subsumed under *asiddhi*, non-establishment, because even failure to establish pervasion is described as a failure of establishment. Some logicians include defects of the instance among defects of reasons, insofar as their analysis is directed to the inferential reason. Failure through ignorance, too, ultimately belongs here. This is the meaning of “the extensive series affecting both”: every defect is an inferential defect because it attacks concomitance, occurrence in the subject, or both.
+
+On this account, if concomitance and presence in the subject remain secure, not only the inference with positive and negative instances but also a purely positive inference is admitted. Does it follow that a crooked inference (*vakrānumāna*), being purely positive, must also be admitted? To reject that conclusion he says “Those various crooked inferences.” None of them assists in establishing its chosen conclusion. The words “Because of self-contradiction” identify one fault; “because it has no determinate domain” identifies another. Merely substituting words into an inference designed to establish impermanence can make an inference of the same apparent pattern establish permanence. Its self-contradiction is thus manifest. Moreover, a crooked inference may establish something general without establishing the specific matter intended. The wished-for particular conclusion has not been gained.
+
+Consequently the crooked inference, although formally of the purely positive kind, is only a *jāti*, an argumentative semblance, because it defeats itself. Such semblances are of two kinds: a semblance of proof, exemplified by the so-called *mahāvidyā*, and a semblance of refutation, exemplified by the “counter-property” and related moves. This is the settled judgment of competent dialecticians. Their treatment is given extensively in the *Viḍambana*. Hence no conclusion follows that crooked inference is genuine inference. Thus concludes the classification of reasons and their semblances (46).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 46 — Sound inferential reasons and fallacious reasons**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> व्याप्तिः पक्षान्वयश्चेत्युभयमविकलं यस्य हेतुस्स सम्यङ्ङाभासौ तद्विहीनौ तदुभयविततिस्स्यादनैकान्तिकादिः । तत्तद्वक्रानुमोत्प्रेक्षणमपि घटते न क्वचित् साध्यसिद्ध्यै स्वव्याघातादिदोषादविषयनियतेर्वाञ्छितालाभतश्च ॥ ४६ ॥
+
+**English translation of the root verse:** A sound reason possesses both unrestricted pervasion by the probandum and occurrence in the subject. Without these conditions one obtains seeming reasons and varieties of fallacy, including inconclusiveness. Ingenuously constructed arguments that violate their own presuppositions or fail to delimit their object cannot establish the intended conclusion merely by taking the outward shape of inference.
+
+
+
+A sound inferential reason, *saddhetu*, requires two conditions: a genuine relation of pervasion by the property to be established, and the occurrence of the reason in the subject of the proposed inference (*pakṣadharmatā*). A purported reason lacking the needed pervasion or absent from the subject fails. The familiar categories of fallacious reasons, including the inconclusive or *anaikāntika*, unfold from defects of these essential requirements.
+
+**Objection:** “Elaborate artificial inferences, sometimes satirically termed *mahāvidyā* in debates about exclusively affirmative reasons, can appear to possess both pervasion and presence in the subject. If so, one might prove whatever one wished.”
+
+**Reply:** Highly contorted demonstrations may be vitiated by internal contradiction, by the failure to identify a determinate subject and predicate, or by their inability to establish what the proponent actually seeks. The mechanical reproduction of a verbal pattern does not itself establish a sound inference. The author contrasts the plain inference “Sound is impermanent because it is produced” with a deliberately convoluted version formulated through exclusions, relations to things other than the subject, and circumlocutions referring indirectly to impermanence. The point of the latter verbal maneuver is to confuse the opponent and win a debate rather than to present a clear means of knowledge. Such twisted proofs must be tested for genuine pervasion and the inferential purpose they claim to serve; they are not made valid merely by their elaborate grammar.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.46 — Sound reasons, fallacious reasons, and “crooked” inferences**
+
+**Sanskrit mūla**
+
+> व्याप्तिः पक्षान्वयश्चेत्युभयमविकलं यस्य हेतुः स सम्यङ्  
+> आभासौ तद्विहीनौ तदुभयविततिः स्यादनैकान्तिकादिः ।  
+> तत्तद्वक्रानुमोत्प्रेक्षणमपि घटते न क्वचित् साध्यसिद्ध्यै  
+> स्वव्याघातादिदोषात् अविषयनियतेः वाञ्छितालाभतश्च ॥ ४६ ॥
+
+**English translation of the verse**
+
+A reason is sound when both pervasion and presence in the subject are intact. Apparent reasons lacking either of these are fallacious, and the various forms of such failure include the inconclusive and the rest. Nor do ingenious “crooked inferences” ever securely establish the desired probandum, because they suffer from self-contradiction and related defects, lack a fixed probandum, and fail to yield what is actually intended.
+
+**English translation of the commentary**
+
+Having completed the discussion of *upādhi*, Svāmi now states the broad distinction between sound and fallacious inferential reasons.
+
+A genuine *hetu* possesses two essential features: *vyāpti*, invariable pervasion by the probandum, and *pakṣānvaya*, presence in the inferential subject. These two are called its requisite equipment (*parikara*). If either is absent, the alleged reason is a *hetvābhāsa*—something that appears to be a reason but is not a genuine reason.
+
+Thus fallacious reasons can be broadly understood according to failure of pervasion or failure of occurrence in the subject. The logicians ordinarily enumerate five principal fallacies; Gautama gives such a classification, while Kaṇāda's Vaiśeṣika-sūtra gives three. Later works such as the Nyāyavārttika and its ṭīkā enumerate well over a hundred refined defects. *Anaikāntika*, the inconclusive or deviant reason, is one that does not occur only where the probandum occurs; it is also called *vyabhicarita*, deviant.
+
+Svāmi then rejects artificial “crooked inferences” (*vakrānumāna*), also called *mahāvidyā*. Vādīndra discusses and refutes such constructions in the *Mahāvidyā-viḍambana*. Advaitins such as Citsukha and logicians such as Gaṅgeśa employed sophisticated forms of such inference. These often belong to the class of purely affirmative (*kevalānvayin*) reasoning but are formulated in an excessively indirect manner.
+
+Instead of the straightforward inference:
+
+> शब्दः अनित्यः शब्दत्वात्
+
+“Sound is non-eternal because it has soundhood,”
+
+one might formulate a highly contorted inference such as:
+
+> शब्दः शब्दतदितरोभयावृत्त्यनित्यवृत्तिधर्मवान् प्रमेयत्वात्
+
+“Sound possesses a property occurring in non-eternal things and absent from both sound and what is other than sound, because it is knowable.”
+
+The intended property eventually reduces to non-eternality itself through a web of exclusions. Svāmi argues that this manner of inference is defective.
+
+First there is *self-opposition*. By modifying the same construction one could equally “prove” eternality instead of non-eternality. If the inferential form can be turned symmetrically toward contradictory conclusions, it does not establish the intended one.
+
+Second, there is no determinate subject-matter or probandum. Minor alterations of the phrasing allow the same device to establish non-eternality where the system itself accepts eternality, such as in the case of ether. The inferential machinery does not uniquely constrain its result.
+
+Third, when the suspicion arises that the reason may be present without the intended probandum (*aprayojaka-śaṅkā*), no adequate counterfactual reasoning is available to block the possibility.
+
+Fourth, the construction does not establish the desired property directly *as that property*. The intended goal is to establish **अनित्यत्वस्य अनित्यत्वत्वेन साधनम्**, “non-eternality precisely under the character of non-eternality.” The crooked formulation reaches at best an excessively indirect descriptive property rather than the intended conclusion in its own form. This is the defect called **वाञ्छितालाभः**, failure to obtain what is desired.
+
+Hence such crooked inferences are not to be accepted as sound instruments for proving a thesis.
+</details>

@@ -246,3 +246,76 @@ title = "129 तत्तद्भावैरभावव्यवहृति�
 बोधकस्यापि [[महकारि-भेदेन|सहकारि-भेदेन]] नानार्थ-बोधकत्वं [[योयुज्यत|युज्यत]] इति भावः ॥  
 इति अभाव-प्रमाणान्तर्भावः ॥ १२९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.354. Buddhi-sara, verse 129**
+
+**Mūla — Devanāgarī**
+
+> तत्तद्भावैरभावव्यवहृतिनियतौ मानमन्यत् किमर्थं  
+> स्मर्तव्यस्मृत्यभावात् परमनुमिमते प्रातरश्वाद्यभावम् ।  
+> स्यादक्षाद्भावधीवद्विमतिविषयधीरन्वयादेस्समत्वात्  
+> भावग्राहिण्यभावं तदुचितसहकार्यागमे बोधयन्ति ॥ १२९ ॥
+
+**Translation of the verse**
+When dealings concerning absence can be fixed through the presence of appropriate other realities, why seek another means of knowledge? From the failure to remember something that would have been remembered, one can infer the absence, for instance, of an elephant seen in the morning. Knowledge of an absence may also arise from the senses, just as knowledge of presence does, since it follows their positive and negative operation. A faculty capable of apprehending positive things can, with the appropriate assisting circumstances, also disclose their absence.
+
+**Translation of Vedānta Deśika's commentary**
+Another opponent proposes that even if *arthāpatti* is not a separate means, a special means called **non-apprehension** or awareness of absence ought to be recognized. The author replies that the absence of one item is established through other positive states and relations, and a means already capable of apprehending what exists requires no additional counterpart merely for establishing absence.
+
+Some introduce another means in order to know, for example, that a particular elephant was not present in a place during the morning. The relevant fact may instead be **inferred from the absence of a memory** which would be expected had one seen it. The inference is: “The disputed location was not experienced by me in the morning as containing an elephant, because—under conditions in which it would be remembered—it is not now remembered by me as containing one.” From the absence of the expected memory one infers the absence of the corresponding experience, and from that the absence of the supposed elephant from that place at the specified time. No separate means is required.
+
+The author also supplies an inference for something widely acknowledged, namely the **sensory origin of a cognition of absence**: a cognition of absence is produced by a sense faculty because it varies with the operation or nonoperation of that sense, just as ordinary visual knowledge does. How could a faculty commonly described as apprehending positive beings also apprehend absence? A cause may produce different effects when joined with different cooperating circumstances. Similarly a cognitive instrument that discloses the presence of an object may disclose its absence when the relevant absence-apprehending conditions are present. Thus concludes the reduction of a separate means for nonexistence to the already accepted means (129).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 129: Non-apprehension and absence**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> तत्तद्भावैरभावव्यवहृतिनियतौ मानमन्यत् किमर्थं स्मर्तव्यस्मृत्यभावात् परमनुमिमते प्रातरश्वाद्यभावम् ।  
+> स्यादक्षाद्भावधीवद्विमतिविषयधीरन्वयादेस्समत्वात् भावग्राहिण्यभावं तदुचितसहकार्यागमे बोधयन्ति ॥ १२९ ॥
+
+
+Another school proposes *anupalabdhi*, non-apprehension, as a distinct means by which an absence is known. But the absence of a pot can, under suitable conditions, be known through the same sensory faculty that would see the pot if it were there. What need is there to create a separate means of knowledge?
+
+Consider the objection often raised: someone visited a place in the morning. Asked at noon whether a horse was present there, he can answer, “There was no horse,” although he paid no special attention to horses in the morning. At noon the place is too remote for present perception; and, since he did not explicitly attend to a horse's absence in the morning, a remembered judgment of that absence seems unavailable. Does this not demonstrate direct knowledge of absence by a distinct *pramāṇa*?
+
+**Reply.** The person reasons that, had a horse been noticed there, he would remember it; he has no such remembrance and therefore concludes that he did not see a horse there. The reply is inferential rather than an appeal to an independent faculty of absence. More generally, direct knowledge of absence can also be sensory under its proper conditions. Presence is perceived when the sense functions and its object is available; perception of absence likewise depends upon a functioning sense with the appropriate auxiliary condition, notably the non-apprehension of the object in circumstances favorable to perceiving it. This can be expressed in the inference that knowledge of an absence is sense-generated because its presence and absence follow the operation or non-operation of the sense, just as direct knowledge of presence does.
+
+**Objection.** If the eye perceives both a pot and its absence, should it not perceive the absence of a pot whenever it sees a pot? **Reply.** Different perceptual results require different auxiliary conditions. The same eye perceives a substance through one form of contact and a quality through another relevant relation. When a pot is before one, the condition of its non-apprehension is missing. Where a pot is absent and conditions for seeing it would otherwise be fulfilled, that auxiliary condition is available. Accordingly, the sensory account does not make contradictory perceptions arise together, and non-apprehension need not be elevated into a separate means of knowledge.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.129 — Anupalabdhi is not a separate pramāṇa**
+
+**Sanskrit mūla**
+
+> तत्तद्भावैरभावव्यवहृतिनियतौ मानमन्यत् किमर्थम्  
+> स्मर्तव्यस्मृत्यभावात् परमनुमिमते प्रातरश्वाद्यभावम् ।  
+> स्यादक्षाद् भावधीवद् विमतिविषयधीरन्वयादेः समत्वात्  
+> भावग्राहीण्यभावं तदुचितसहकार्यागमे बोधयन्ति ॥ १२९ ॥
+
+**English translation of the verse**
+
+If determinate judgments of absence can be regulated by the relevant positive conditions themselves, what need is there for another pramāṇa? From the absence of the memory that ought to occur, one later infers the morning absence of a horse or similar object. Cognition of a disputed absence may also arise from the senses, just like cognition of a positive entity, because the same patterns of presence and absence of causal conditions obtain. The very senses that apprehend positive entities apprehend absence when the appropriate co-operating conditions are present.
+
+**English translation of the commentary**
+
+The opponent now proposes *anupalabdhi*, non-apprehension, as a separate pramāṇa for absence. Svāmi rejects the need for an additional category.
+
+In the Viśiṣṭādvaita ontology, absence is itself a real state belonging to a locus. Therefore one need not invent a wholly different instrument merely because the object cognized is an absence rather than a positive presence.
+
+Some absences are known inferentially. The commentary gives a case in which one later concludes that a horse was absent in the morning because, had it been perceived then, a corresponding memory should now be present; since the expected memory is absent, one infers absence of the earlier experience and from that the absence of the horse.
+
+Many absences, however, are directly perceived. When an appropriate sense organ is present and the conditions for perception are favorable, one directly sees that a place is empty of a pot or other visible object. The cognition varies with the presence and absence of the relevant sense conditions just as ordinary perceptual cognition does; this supports treating it as sense-generated.
+
+The objection asks how a sense whose function is to grasp positive entities can grasp an absence. The answer is that a single principal cause can produce different effects depending upon its auxiliaries. The same sense faculty, aided by the appropriate conditions - including what later schools may call *yogyānupalabdhi*, the non-perception of something that would be perceptible if present - can apprehend the absence of the object.
+
+Thus absence is known either by perception or, in suitable cases, by inference. No independent pramāṇa called anupalabdhi is required.
+</details>

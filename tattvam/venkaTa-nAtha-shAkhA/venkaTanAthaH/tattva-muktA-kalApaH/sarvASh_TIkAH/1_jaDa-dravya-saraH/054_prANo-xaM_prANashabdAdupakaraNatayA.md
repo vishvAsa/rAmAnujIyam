@@ -546,3 +546,65 @@ title = "054 प्राणोऽक्षं प्राणशब्दाद
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.54. Why vital breath is not itself a sense organ**
+
+**Mūla — Devanāgarī**
+
+> प्राणोऽक्षं प्राणशब्दादुपकरणतया क्षेत्रिणश्चेत्ययुक्तं शब्दैक्यं ह्यैकजात्यं व्यभिचरति न च प्राणताऽक्षेषु मुख्या ।
+> देहस्यानक्षभावेऽप्युपकृतिरधिका तत्समाक्षोक्त्यदृष्टिर्न प्राणे सात्त्विकाहंकरणविकृतितालक्षणं तद्धि तेषाम् ॥ ५४ ॥
+
+**Translation of the mūla**
+
+The claim that *prāṇa* is a sense organ because it shares the name *prāṇa* with the senses and serves the embodied self is untenable. Identity of wording does not establish identity of kind, and the senses are not primarily called *prāṇas*. The body greatly assists the self without being a sense organ, and the absence of a designation as “sense” applies to vital breath just as to the body. The characteristic of the senses is their derivation as transformations of sāttvika egoity; that does not belong to vital breath.
+
+**Translation of the author's commentary**
+
+Some point out that discussions such as the dialogue of the vital functions enumerate vital breath alongside the senses; the word *prāṇa* is used for both, and both help the individual self. They conclude that vital breath is a sense organ. The verse repeats this argument and rejects it. Merely being enumerated together does not prove belonging to the same class. Nor does a common word prove that *prāṇa* is a sense: otherwise words with several meanings would have to be abolished. Here the word *prāṇa* applies primarily in some contexts and figuratively in others. If a common word alone established common nature, the differences between things throughout the world would disappear; hence “and the name *prāṇa* is not primary in the senses.”
+
+The claim from serving the embodied self also has exceptions. The body serves the self very greatly, yet is not thereby admitted as a sense. If it is answered that the body is not a sense simply because it is never called a sense, the verse responds that this absence of a sense-designation applies equally to *prāṇa*. Accordingly vital breath too is no sense. The withdrawal of the distinctive criterion of sensehood removes the application of the term in its proper sense. The author identifies the criterion as material derivation from *sāttvika ahaṃkāra*, since the rival definitions fail.
+
+Consider, for example, the definition “that which, when connected with the body, is a direct instrument of cognition.” Even setting aside that it excludes the organs of action, it improperly includes a fan and its wind, which directly make one aware of the coolness of sweat and similar effects. If one stipulates a body-connected supersensible organ, the visual fiery particles are said to diffuse like scattered powder. Their original mass, remaining connected to the body, does not perform the direct cognition; their forward part, which does so, is not connected with the body. Thus neither part satisfies both proposed conditions. Allowing merely indirect connection makes the criterion overinclusive. No evidence other than an inherited school opinion establishes that, at precisely the instant of sight extending toward the moon, a new composite organ with parts reaching from observer to moon is produced.
+
+Furthermore, good qualities of the senses, as well as their defects, can be directly connected with the body and contribute to cognition; they too furnish exceptions to the proposed definition. Even if the opponent's definitions were purified, they would not prove that the present vital breath is a sense. Here ends the demonstration that vital breath is not a sense organ.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 54 — Vital breath is not one of the eleven senses (scans 79–80)**
+
+An opponent argues that vital breath should count as a sense, because scriptural or ordinary usage sometimes applies the word *prāṇa* to the senses, and because vital breath is an instrument assisting the embodied self. Both arguments are rejected.
+
+**Translation of the Subodhinī.** The identity of a word does not imply identity of the things designated by it. One word may be applied in very different senses: *go*, for instance, is used in several meanings, including cow and ray. The mere occurrence of the word *prāṇa* in contexts referring to the senses therefore does not mean that the vital air is a sense faculty of the same class. In the case of the senses that usage is not the primary or exclusive sense of the word; it can be understood figuratively or secondarily.
+
+Nor does assisting the embodied self suffice to define an organ of sense. The gross body itself supports the embodied self in many indispensable ways, yet that does not turn the body into a twelfth or comprehensive sense. If the opponent tries to make a special exception for the vital functions, a more decisive criterion remains: the senses have the characteristic origin from *sāttvika ahaṃkāra* established earlier in the discussion of creation. Vital breath does not originate as one of those faculties from that source; it is a particular mode of air. Hence it is not one of the eleven senses. This concludes verse 54.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.54 — Vital Breath Is Not a Sense Organ**
+
+**Mūla**
+
+> प्राणोऽक्षं प्राणशब्दात् उपकरणतया क्षेत्रिणश्चेत्ययुक्तम् शब्दैक्यं ह्यैकजात्यं व्यभिचरति न च प्राणताक्षेषु मुख्या । देहस्यानक्षभावेऽप्युपकृतिरधिका तत्समाऽक्षोक्त्यदृष्टिः न प्राणो सात्विकाहङ्करणविकृतिता लक्षणं तद्धि तेषाम् ॥ ५४ ॥
+
+**Translation of the verse**
+
+It is wrong to say that vital breath is a sense organ because it bears the name *prāṇa* and serves as an instrument for the embodied self. Sharing a name does not establish membership in a single class, and the designation *prāṇa* is not primary when applied to the senses. The body, though not a sense organ, serves the self even more extensively; the failure to designate it a sense organ applies equally to vital breath. Vital breath is not an evolution of *sāttvika ahaṃkāra*, whereas that is the defining mark of the senses.
+
+**Translation of the commentary**
+
+The previous verse established that *prāṇa* is a special form of air rather than a separate principle. This verse replies to the claim that vital air is itself a sense organ. **Objection.** Vital breath is a sense organ because the scriptural word *prāṇa* is sometimes employed for the senses and because vital air, just like the other sense organs, is of assistance (*upakāra*) to the individual self.
+
+**Reply.** Scripture also enumerates sense organs together with vital breath. If the two are mentioned together, why assume that they are exactly the same? Their separate enumeration normally indicates their difference. If they were one, a double expression would be unnecessary. The mere fact that scripture calls the senses *prāṇas* does not establish that vital air is one of the senses. One name may designate different things: the single word *Hari*, for instance, can refer to Viṣṇu and to other beings; that does not make all those referents one thing. The word *prāṇa* refers primarily to vital air and only in a secondary sense to the senses.
+
+Nor does serving the embodied self prove that vital breath is a sense organ. The body provides even greater assistance to the self, yet it is not called a sense organ. **Objection.** “The body is not a sense organ because the term *indriya* is not employed of it.” **Reply.** Exactly the same consideration applies to vital air: the designation *indriya* is not employed of it either.
+
+There is, moreover, a positive distinguishing characteristic of the senses: they originate from *sāttvika ahaṃkāra* (*sāttvikāhaṃkāropādānakatva*). Vital air, which arises from the subtle element of touch (*sparśa-tanmātra*), lacks this characteristic. Vital air is therefore not a sense organ. Other proposed definitions of the senses occur in logical writings such as the *Tārkikarakṣā* and *Tattvacintāmaṇi*. Their inadequacy is examined in the *Śrīnyāyasiddhāñjana* and *Sarvārthasiddhi*.
+
+The construction is: **प्राणशब्दात् क्षेत्रिणः उपकरणतया च प्राणः अक्षम् इति अयुक्तम्**—it is wrong to make vital breath a sense organ because the word *prāṇa* can designate senses and because breath assists the embodied self. **शब्दैक्यम् ऐकजात्यं व्यभिचरति**, a common name does not invariably imply a common nature or category. **अक्षेषु प्राणता न मुख्या**, the name *prāṇa* is not employed primarily of the senses. **देहस्य अनक्षभावेऽपि अधिका उपकृतिः**, although the body is not a sense organ it renders greater assistance. **तत्समा अक्षोक्त्यदृष्टिः**, its lack of designation as a sense organ is paralleled in vital breath. **प्राणः सात्विकाहङ्करणविकृतिता न**, vital air is not produced from *sāttvika ahaṃkāra*. **तद्धि तेषां लक्षणम्**, for that origination is the defining characteristic of sense organs.
+</details>

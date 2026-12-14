@@ -306,3 +306,86 @@ title = "047 साध्येन व्याप्तिमेके"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.272. Buddhi-sara, verse 47**
+
+**Mūla — Devanāgarī**
+
+> साध्येन व्याप्तिमेके जगदुरिह सकृद्दर्शनेनैव गम्यां  
+> शङ्कानिर्धूतिमात्रं फलमिति च परं भूयसां दर्शनानाम् ।  
+> धूतोपाधिस्तु योगः स्फुरति बहुविधैर्दर्शनैरेव पश्चात्  
+> तञ्जात्याधारभावाद्युगपदखिलमप्यक्षसंबन्धि तत्र ॥ ४७ ॥
+
+**Translation of the verse**
+Some say that the pervasion of the probandum is known from a single observation, and that repeated observations serve only to dispel doubt. An association freed from limiting conditions, however, comes to light after manifold observations; there all individuals, as qualified through their common universal and its supporting relation, enter into the range of sense-contact at once.
+
+**Translation of Vedānta Deśika's commentary**
+Looking back to an earlier objection concerning the possibility of apprehending invariable concomitance, which was previously answered, the author now answers it again by another method, beginning with “With the probandum.” The tradition of the logicians holds that concomitance is grasped through repeated observation. Certain representatives of the school, however, say it is grasped through the very first observation. Why, then, undertake repeated observations? The verse answers, “To dispel doubt.” The first observation itself apprehends concomitance; the subsequent observations merely remove the fear that there might be an exception.
+
+What function remains for hypothetical reasoning? He answers with “The association freed from limiting conditions.” On this account the first observation grasps concomitance, subsequent observations remove a doubt about deviation, and hypothetical reasoning removes the limiting condition which gives rise to that doubt. That is the division of functions. Let us provisionally accept this sequence. Still, does the apprehension of pervasion comprise every individual case, or only some? On the second alternative it cannot be a universal concomitance at all. On the first, if every individual is included, how can a sense organ apprehend all individuals when it is not directly related to all of them? In reply he says “through the basis of its universal,” and so on.
+
+The meaning is as follows. A sense organ is related to a nearby individual; through the universal inhering in that individual it has a relation to the universal; and through the universal, understood as a qualification of the other individuals, it has a relation to all those individuals as qualified. Consequently all individuals are connected with the sense organ by way of a qualifier connected with it. Therefore the grasp of concomitance comprehending all individuals is possible.
+
+What proves this? The otherwise inexplicable occurrence of inferential activity among everyone from children to cowherds. Does inference not occur in everyday life? Could it occur without concomitance? Could concomitance, even unknown, act as a component of inference? Is there some different possible means of knowing concomitance? Or does the critic say that neither another method nor the present method makes it possible? The first option contradicts what is observed in common life. The second would permit an effect to arise without its cause. For the same reason the third fails, since inference is not encountered in the absence of knowledge of concomitance. The fourth fails because the supposed alternative procedure could be attacked by precisely the same defects as those advanced against ours. The fifth would abolish all inference: without any means of knowing concomitance there would be no concomitance for the purpose of inference. The very opposing inference or hypothetical argument brought forward to destroy concomitance would itself fail through its inability to establish the concomitance on which it relies. If arguments lacking knowledge of concomitance can refute, similarly arguments lacking that knowledge can establish. And if the critic says our account still does not establish concomitance, the same criticism returns against his own account.
+
+Perhaps, since universals and all their individuals are included, awareness of the pervasion between knowability and expressibility would make us omniscient. But by the same reasoning it would make the opponent omniscient: how, otherwise, could he know enough to make that allegation? Suppose he says merely that nothing whatsoever would remain unknown to us. Does he mean no detail about any entity whatever would remain unknown, or simply that some matters concerning some entities would be known? The latter is not omniscience. If the former is what he asserts about all entities, he too must be omniscient to assert it. Should he reply, “I know everything under a general description, but not in its particularity,” the same answer is open to us. The resolution is equal on both sides.
+
+Knowledge of concomitance under the aspect of a universal is therefore common to disputant and opponent; neither can blame only the other for accepting it. If the opponent will accept apprehension of concomitance upon perceiving only some individuals and thereupon offer a contrary inference or hypothetical argument, we can employ the same procedure. Inference thus stands on a sound footing. Thus concludes the manner of apprehending concomitance (47).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 47 — How pervasion comes to be known**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> साध्येन व्याप्तिमेके जगदुरिह सकृद्दर्शनेनैव गम्यां शङ्कानिर्धूतिमात्रं फलमिति च परं भूयसां दर्शनानाम् । धूतोपाधिस्तु योगः स्फुरति बहुविधैर्दर्शनैरेव पश्चात् तज्जात्याधारभावाद्युगपदखिलमप्यक्षसंबन्धि तत्र ॥ ४७ ॥
+
+**English translation of the root verse:** Some argue that even a single instance suffices to grasp concomitance and that further observations serve only to remove doubt. But it is through a variety of experiences that a conjunction becomes recognized as free from limiting conditions. In apprehending that relation, the senses may disclose together the objects, their kinds, supports, and other relevant differentiations. Repetition and comparison therefore have a real place in the ascertainment of pervasion.
+
+
+
+Some logicians say that observing the inferential sign and what it indicates together even once is enough to apprehend their pervasion. Multiple later observations, on this view, serve only to remove doubts about possible counterexamples. Thus the first observation of smoke accompanying fire supplies the relation, additional observations weaken the suspicion that it might fail, and reasoning removes the remaining doubt that an unnoticed limiting condition is operating.
+
+The reply examines the danger in treating one observed conjunction as sufficient for a universal relationship. Two events may occur together accidentally. If merely seeing fire and smoke together once established an unrestricted pervasion, one would wrongly conclude both that smoke necessarily implies fire and that every fire necessarily implies smoke. The second generalization is defeated by fire in heated iron without smoke. Later observations may indeed expose an unwarranted generalization; they cannot be treated as wholly dispensable from the task of securing the true relation.
+
+The author indicates that the position introduced as the opinion of “some” is not his preferred account. Repeated observation, supported by investigation, is necessary for excluding relevant irregularity, while reasoning removes suspected *upādhis*. This does not require one's individual eyes to survey every instance of smoke or fire that ever exists. Recognition of a common class-character connects previously and subsequently encountered individuals: when one sees another pot one may judge, with regard to the recurring character, that one has already seen this kind before, though this numerical pot is new. Similarly, the universal relation concerning smoke and fire is grasped with respect to appropriate recurrent characters and not by personally inspecting all individual objects of the class in all three times. Thus a defensible account of pervasion need not collapse into either an arbitrary first-example generalization or an impossible demand for omniscience.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.47 — How pervasion is apprehended**
+
+**Sanskrit mūla**
+
+> साध्येन व्याप्तिमेके जगदुरिह सकृद्दर्शनेनैव गम्याम्  
+> शङ्कानिर्धूतिमात्रं फलमिति च परं भूयसां दर्शनानाम् ।  
+> धूतोपाधिस्तु योगः स्फुरति बहुतरेदर्शनेऽप्येष तर्कैः  
+> तज्जात्याधारभावात् युगपदखिलमप्यक्षसम्बन्धि तत्र ॥ ४७ ॥
+
+**English translation of the verse**
+
+Some say that pervasion by the probandum is cognized here from a single observation; the sole function of many subsequent observations is to remove doubt. Yet even after numerous observations, the relation free from a restricting condition becomes manifest through reasoning that eliminates the suspected *upādhi*. In that cognition, all relevant instances are connected with the sense at once through their being substrates of the same class-character.
+
+**English translation of the commentary**
+
+The preceding verse distinguished sound and fallacious reasons and rejected artificial crooked inferences. Svāmi now discusses how *vyāpti*, the invariable relation between reason and probandum, is known.
+
+Some philosophers hold that a single observation of smoke together with fire is enough to disclose the smoke-fire pervasion. Later repeated observations do not first create knowledge of pervasion; they merely remove the doubt that smoke might sometimes occur without fire. Such doubt is called *vyabhicāra-śaṅkā*, suspicion of deviation.
+
+The ordinary Nyāya tradition, however, often says that pervasion is grasped through repeated observation. On the first view, the initial encounter already presents the relation, repeated encounters remove suspicion of deviation, and reasoning eliminates suspicion of an *upādhi*. Reasoning can also directly remove the doubt that there might be smoke without fire. The role of *tarka* in removing suspected restricting conditions has already been explained.
+
+A further question arises. A genuine cognition of pervasion must range over all relevant instances of smoke and fire; otherwise how can it establish an unrestricted rule? But no finite observer has direct sensory contact with every individual smoke and fire. How then can the cognition be perceptual in character?
+
+The answer appeals to a relation through the universal or class-character (*sāmānya*). All individual fires possess firehood, which is present in the particular fire directly connected with the eye. Through this common character, all fires become indirectly related to the sense in the cognition of pervasion; similarly for smoke. The logicians call this **सामान्यलक्षणा प्रत्यसत्ति**, sensory connection through a universal characteristic.
+
+Svāmi explains in the Sarvārthasiddhi that such a relation may be admitted in our own system as well. Through the universal character present in the perceptually contacted individual, the cognition can range over the class as such rather than only over the one individual before the observer.
+
+Some later Naiyāyikas, including Śiromaṇi and others, explain cognition of pervasion and inference without accepting *sāmānya-lakṣaṇā-pratyāsatti*. Some say that the cognition “all smoke-possessing loci are fire-possessing” is not itself direct cognition of pervasion but has inferential status. Even within our own tradition some do not accept the special relation. Nevertheless Svāmi argues for it at length in this context.
+
+The commentator adds an important qualification. Although the present verse reports the view that pervasion is grasped in the first perception and that repeated observations only remove doubt, comparison with works such as the Nyāyapariśuddhi shows that this is not Svāmi's final preferred account. His own settled view is that repeated observation plays a genuine role in the ascertainment of pervasion.
+</details>

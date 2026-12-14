@@ -684,3 +684,118 @@ title = "061 नालोकाभावमात्रं तिमिरमव
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.61. Darkness is not merely an absence of illumination**
+
+**Mūla — Devanāgarī**
+
+> नालोकाभावमात्रं तिमिरमविरतं नीलमित्येव दृष्टेर्नैल्यं त्वारोपितं चेत्कथमिव न भवेत्क्वापि कस्यापि बाधः ।
+> आरोपे चात्र नैल्यं न भवति नियतं भास्वरान्यत्वसाम्यान्नात्रादृष्टं नियन्तृ प्रतिनियतगुणारोपकॢप्तेर्गुरुत्वात् ॥ ६१ ॥
+
+**Translation of the mūla**
+
+Darkness is not merely the absence of light, for it is continually perceived as dark blue or black. If that colour is said to be superimposed, how is it that nobody, anywhere, at any time finds it contradicted? Nor, on the proposed superimposition, would this particular colour invariably appear, since all other non-luminous colours share the alleged resemblance to what is opposed to light. One should not posit unseen merit or demerit to determine the colour projected, since assuming such a universal and fixed error is excessively burdensome.
+
+**Translation of the author's commentary**
+
+Some contend that what is actually an absence of light is perceived as “blue darkness,” having become coloured through an imposition of remembered blue. That memory, they say, is awakened by a shared characteristic: opposition to luminosity. The absence's being denoted by a word without a negative particle is explained by analogy with words such as “dissolution.” The author replies through “not merely absence of light.” His reason is the uninterrupted apprehension of dark blue that has never been contradicted.
+
+The opponent asks whether colour might not be superimposed upon something absent without contradicting its being an absence. The verse responds “how then?” Superimpositions are overcome by correction at some time or for some observer; the emphasis on uninterrupted apprehension makes this point. An attempted counter-inference says that darkness is not blue because it is seen by sight in the absence of light. But the example lacks the property to be established. If the example is the very absence of light, the rival makes subject and example identical; on our account an absence wholly distinct from a positive entity is not established in the manner presupposed. Moreover, blue things can be seen without ordinary illumination by such creatures as owls, as already explained; differences in the nature of the organ and the object can determine suitability. Restricting the inference to ordinary human eyesight therefore does not rescue it. If the opponent instead uses the very blackness belonging to darkness as his example, that is a contradictory reason for denying it. Imaginary cases of falsely attributed blue, silver in mother-of-pearl, or horns on a hare are inadmissible as unrefuted examples. Genuine, unimposed blue would admittedly be seen by ordinary sight under illumination; but the opponent cannot assume at the outset the error that is in dispute.
+
+The opponent may try to infer false superimposition simply from the supposed impossibility of direct vision without light. Yet that would establish the reason only after showing the superimposition and would show the superimposition only through the reason: it is mutual dependence. Other proposed objections, from lack of apprehended touch and similar matters, have already been answered.
+
+The verse offers a further objection based on the exclusive insistence that darkness is perceived *as blue*. If this is superimposition, how can it be limited to that quality? On the rival theory an absence has no intrinsic qualitative difference; whether apprehended or not, it lacks an independent feature capable of explaining a superimposition. The opponent proposes that, since light is luminous and its absence is opposed to it, and a black substance is also non-luminous, the resemblance between the two permits blackness to be projected. But red, yellow, and other dark or non-luminous things share the same general absence of luminosity. Why are their qualities not equally imposed? The Vaiśeṣika principle that one looks for an explanatory condition after an actual superimposition has occurred does not help: the postulated projection is itself unestablished and the alleged condition is too general to explain it.
+
+Similarly, if an illusion of a snake can occur on a rope, why should there not also sometimes be the illusion of a stream of water or something else on the same rope? Claiming that the relevant causal complex exists while its effect never appears is neither consistent with common experience nor sound reasoning. Finally, some postulate unseen merit and demerit to select the one alleged illusion. The verse rejects this by “no unseen determinant here.” Unseen causal results differ greatly among living beings; to invent a further common and extraordinarily persistent unseen cause that produces the same determinate misperception in every person is an extreme multiplication of suppositions. Here ends the refutation of the reduction of darkness to absence of illumination by arguments from visual experience.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 61 — The perceived darkness cannot be explained as a universal illusion (scans 86–87)**
+
+The argument against treating darkness as sheer nonexistence continues. We consistently experience darkness with a definite dark coloration. An opponent may propose that the coloration is falsely superimposed upon an absence of light. The commentator asks what could justify a permanently uniform error of this kind.
+
+**Translation of the Subodhinī.** When a person mistakes a rope for a snake, that error can be corrected, and the person may subsequently judge, “This is not a snake.” If the black or dark-blue character of darkness were an illusion superimposed upon a colorless absence, some appropriate experience should likewise cancel that appearance. Yet the conviction that darkness has its familiar dark character recurs consistently for people generally, and no comparable universal correction is furnished.
+
+Even granting a superimposed color, it is unexplained why darkness is invariably perceived as black or dark instead of as some other color. The absence of light, considered simply as an absence, does not distinguish black from red, yellow, and the rest in a way that would necessitate the proposed appearance. It is excessively burdensome to postulate that vast numbers of people, at all relevant times, undergo one and the same particular false superimposition without an independently identified cause governing its uniformity.
+
+Illusions ordinarily affect some observers on some occasions; a rope need not look like a snake to every person who sees it. One cannot account for this universal and specific appearance simply by assigning the entire matter to invisible merit or *adṛṣṭa*. That would merely rename the problem without providing a determinate explanatory rule. Hence the perception “It is dark” or “The darkness is black” is not to be dismissed as a common illusion. Darkness is treated as a positive material reality. This concludes verse 61.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.61 — Against Defining Darkness as the Mere Absence of Light**
+
+**Mūla**
+
+> नालोकाभावमानं तिमिरमविरतं नीलमित्येव दृष्टेः  
+> नैल्यं त्वारोपितं चेत् कथमिव न भवेत् क्वापि कस्यापि बाधः ।  
+> आरोपे चात्र नैल्यं न भवति नियतं भास्वरान्यत्वसाम्यात्  
+> नात्रादृष्टं नियन्तृप्रतिनियतगुणारोपकॢप्तेर्गुरुत्वात् ॥ ६१ ॥
+
+**Translation of the verse**
+
+Darkness is not merely the absence of illumination, since it is invariably perceived as dark blue. If that blueness is said to be superimposed, why does no one anywhere experience a cognition cancelling it? If it were superimposed, there would be no restriction that blueness alone should appear here, for other things likewise differ from what shines. Nor can unseen merit or demerit be the determining cause in this case, because it would be excessively burdensome to posit the same specific superimposition of a property for everyone.
+
+**Translation of the commentary**
+
+In this verse the logicians' position that darkness is only the absence of illumination (*ālokābhāva*), that it is not a substance but has the nature of negation (*abhāva*), is refuted. The previous verse also rejected opposing positions, but it is worth observing that the logicians' account receives particular examination and refutation here.
+
+**General purport.** Some say darkness is the nonexistence of light. If that were all darkness is, how could we have the cognition “dark-blue darkness” (**नीलः तमः**)? Nonexistence, the absence of light, cannot have the property of blackness, which belongs to a substance.
+
+The opponents reply as follows. The absence of light has the characteristic of being opposed to light (*virodhitva*); the colour black, too, is opposed to light. When the absence of illumination, possessing that characteristic, is perceived, it recalls blackness, which possesses the same characteristic. Just as an absence of light does not exist in the presence of light, so blackness is also considered not to appear in its presence. From the similarity of being absent in light, blackness is remembered. The absence of light is then apprehended as if it possessed blackness, and so people say **नीलं तमः**, “black darkness.”
+
+**Question.** If darkness is a kind of negation, why is it not expressed using negative particles such as **न**? How can what is merely absence be conveyed by the affirmative term **तमः** without any such particle?
+
+**Answer proposed by the opponent.** Negation can be conveyed either through words such as **न** or through a positive-looking word. The destruction of the world is called *pralaya*. It too is a kind of absence, yet is indicated by the affirmative word **प्रलयः**. Thus the opponents maintain that darkness is simply the absence of illumination, appearing as if endowed with blackness.
+
+Svāmi rejects this position. In what way does an imputed black colour contradict the *nature of an absence* (*abhāvatva*)? A colour actually present in an absence might be disallowed, but a colour merely superimposed upon it would not conflict with its being an absence. Nothing in that nature alone could exclude superimposition. More importantly, if blackness were merely superimposed on the absence of light, does anybody at any time have a correcting cognition (*bādhajñāna*) that darkness is *not* black? Nobody does. If a property absent from a thing were merely imposed upon it, cognition exposing that absence ought eventually to occur. Therefore the supposition of imputed blackness is erroneous.
+
+**Question.** By the inference **तमो न नीलम् आलोकाभावे सति चक्षुषा गृह्यमाणत्वात्**—“Darkness is not blue or black, because it is perceived by the eye in the absence of light”—one can ascertain that blackness does not actually belong to darkness. Thus the blackness must be superimposed.
+
+**Answer.** That inference has the defect of lacking an example (*dṛṣṭānta*).
+
+**Question.** Let the absence of light itself serve as the example; then the defect disappears.
+
+**Answer.** The absence of light is already the subject of the inference (*pakṣa*). It cannot also be its corroborating example. If subject and example are the same, either the thing to be established is already known in the subject, leading to the fault of establishing what is established (*siddhasādhana*), or it is not yet known and cannot function as an example. An example is a case where both the proposed property (*sādhya*) and its reason (*hetu*) are securely ascertained. Furthermore, the opponent's reason is present in dark-coloured things seen by an owl without light, while the proposed conclusion is not. Thus the reason is inconclusive (*anaikāntika*): it is found where the property it was meant to prove is absent.
+
+**Question.** The inference should be refined. In **तमो न नीलम् असति आलोके चक्षुषा प्रतीयमानत्वात्**—“Darkness is not black, because it appears to the eye even when there is no illumination”—the criterion should specify **असति आलोके अस्मदादिचक्षुषा प्रतीयमानत्वात्**, “because it is perceived without illumination by the eyes of ordinary people such as ourselves.” An owl may see truly black things without light, but nothing other than darkness can be seen as black by our ordinary eyes in the absence of illumination. There is therefore no defect.
+
+**Answer.** Just as you allow blackness to exist in what the owl sees without illumination, one may frame the restriction in terms of what ordinary people can or cannot perceive without light *apart from darkness itself*. Such a qualification does not disprove that darkness is black; there is no fault in affirming its actual black colour.
+
+**Question.** Why not use the blackness present in darkness as the illustrative example? It does not have another blackness besides itself.
+
+**Answer.** To try to establish that darkness has no black colour, while using precisely that colour as an example, commits a contradiction. Nyāya writers say:
+
+> सिद्धान्तमभ्युपेत्य तद्विरोधी विरुद्धः ।
+
+“An argument is contradictory when, after accepting a position, it conflicts with that very position.”
+
+**Question.** Then let the *superimposed* blackness of darkness be the example.
+
+**Answer.** How can something nonexistent, like a hare's horn, provide an example? A property held not to be present in darkness cannot furnish the required reason. Nor does the mark “perceived without light” apply to the black colour of ordinary pots and similar objects; yet, according to the opponent, blackness would not really be present in darkness at all.
+
+There is another objection to the theory that blackness is imposed on the absence of illumination. The opponents say that absence (*abhāva*) has no separate property called “absencehood” (*abhāvatva*) standing apart from it. Therefore, when an absence is cognized, its very nature is also cognized. To lack black colour is part of what the supposed absence is. Hence knowing an absence already involves knowing that it is not black. Just as silver cannot be superimposed on a shell when its own particular nature as shell is recognized, so blackness cannot be superimposed upon an absence so recognized.
+
+Moreover, illumination is something bright, whereas an absence of illumination is its opposite. A black thing is also not luminous, and in that respect resembles the absence of illumination. Yet from this resemblance alone there is no reason why blackness should be imposed only on darkness. Why should one not also superimpose the colour black upon a yellow or red object and then cognize **इदं नीलम्**, “this is black”?
+
+The defender of our doctrine can put two questions to the opponent. First, if blackness is imposed wherever an object differs from what is luminous, why should it not be imposed upon red and other coloured things as well? This has already been mentioned. Secondly, even if an imposition occurs, what specifically restricts it to *black* rather than another colour? Saying that unseen merit and demerit (*adṛṣṭa*) determines it is unsatisfactory: innumerable individual souls possess differing unseen karmic dispositions, and it would be burdensome to suppose that all of them invariably generate precisely the same erroneous black cognition in the presence of darkness.
+
+**Syntactical explanation.** **अविरतं नीलमित्येव दृष्टेः तिमिरं आलोकाभावमात्रं न**, since darkness is invariably seen as black, it cannot be mere absence of light, for an absence cannot possess colour. **नैल्यं तु आरोपितं चेत्**, if it is claimed that the blackness is unreal and only superimposed; **क्वापि कस्यापि बाधः कथमिव न भवेत्**, why does nobody anywhere obtain the cognition that cancels this colour? Had it been false, some cognition exposing its falsity would occur somewhere.
+
+**आरोपे भास्वरान्यत्वसाम्यात् नैल्यं नियतं न भवेत्**: if blackness were imposed, no rule could require it to be imposed just here, for other things too are different from a self-luminous thing. Another explanation of this part is also possible: difference from luminosity is common to the absence of light and blackness, but red and other colours also differ from luminous light. Why, then, should only blackness, rather than these other colours, be superimposed on the absence of illumination?
+
+At this point the logicians say:
+
+> आरोपे सति निमित्तानुसरणं, न तु निमित्तमस्तीत्यारोपः ।
+
+“When a superimposition occurs, its cause is sought; the mere existence of a cause does not necessitate an actual superimposition.” On this principle, they say, one cannot demand that red and other colours must be superimposed too. Svāmi answers that where the requisite causal conditions are complete, there is nothing improper in asking why the resulting effect does not occur. One can legitimately ask why, just as a snake is imposed upon a rope, something else should not also be imposed.
+
+The opponent again objects that the operation of *adṛṣṭa* determines which imposition occurs, so it is wrong to insist that alternatives must likewise appear. Svāmi's reply is **नात्रादृष्टं नियन्तृ**: in this matter *adṛṣṭa* is not the determining cause, for **प्रतिनियतगुणारोपकॢप्तेः गुरुत्वात्**—it would require the extraordinarily burdensome supposition that all souls, despite differing unseen karmic conditions, possess a uniformly acting *adṛṣṭa* producing the imposition of this one colour on darkness.
+
+[Note by the Tamil commentator: In the main explanation I have given one interpretation of **आरोपे चात्र नैल्यं नियतं न भवति**. In the syntactical explanation I have included both that interpretation and another offered by the commentators.]
+</details>

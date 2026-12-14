@@ -194,3 +194,79 @@ title = "124 अर्थे पूर्वानुभूते"
 अतीतानागतानुमानागम-योगि-प्रत्यक्षेषु [[नष्ट-विषयत्वेपि|नष्ट-विषयत्वे ऽपि]] [[याथार्थ्य|याथार्थ्यं]] भवान् एवाङ्गीकरोतीत्य् अर्थः ॥  
 इति स्मृति-हेतु-विभागादि ॥ १२४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.349. Buddhi-sara, verse 124**
+
+**Mūla — Devanāgarī**
+
+> अर्थे पूर्वानुभूते सहमितसदृशख्यात्यदृष्टप्रमेदैस्संस्कारानुग्रहे या परिणमति मतिस्सा स्मृतिस्त्रिप्रकारा ।  
+> याथार्थ्येऽपि स्वपूर्वानुभवमनुसरेद्बाह्यशून्या न चैषा  
+> हेतुश्चार्थक्रियादेः स्मृतिवदनुभवोऽप्यस्ति नष्टादिकेषु ॥ १२४ ॥
+
+**Translation of the verse**
+When latent impressions are awakened by something perceived together with a formerly experienced object, by something resembling it, or through unseen causes, the resulting cognition of that previously experienced object is memory. It is threefold according to such differences. In being correct, too, it follows its former experience; it is not therefore without an object. Memory can also lead to action and other effects; and even original experience, like memory, can have things now destroyed or otherwise absent as its objects.
+
+**Translation of Vedānta Deśika's commentary**
+Having explained the procedures for establishing the validity of knowledge, the author next introduces the production of memory in order to refute the view that memory is invariably erroneous. The words “Of a previously experienced object” define memory as a cognition arising when an earlier impression (*saṃskāra*) is revived in relation to something that has already been experienced.
+
+Impressions may be awakened by several circumstances: encountering something that was **perceived together with** the earlier object, seeing something **similar** to it, or through some **unseen influence** such as an exceptional causal condition. The text accordingly describes memory as threefold, owing to these varieties in its sources. Alternatively the threefold classification may be derived from the character of the cognition from which the latent impression arose: prior valid knowledge, prior erroneous apprehension, or prior doubt. In that case the resulting memory itself takes on the corresponding character.
+
+An opponent says that **every** memory is false. Preparing to answer more fully in the next verse, the author points out that memory faithfully follows earlier experience, “Even in being true.” The force of “even” is this: just as a memory can reproduce a previous erroneous experience, it can reproduce a previous **true** experience. The mere fact that it is memory does not make it false.
+
+Perhaps memory is inaccurate because its object is absent outside the mind when it occurs. “Nor without an external object” rejects this: the thing remembered existed at its own appropriate time. Memory is also capable of motivating action and bringing about other practical results, and such effectiveness supplies another reason not to dismiss it.
+
+“But memory concerns objects that have perished; a perished object no longer exists, so how can a memory of it be true?” Deśika replies by parity: the opponent himself accepts inference concerning past or future matters, scriptural statements about things no longer present, and yogic awareness directed toward past objects. The absence of the object **at the moment of cognition** thus cannot establish falsehood, whether for these other kinds of knowledge or for memory. Thus concludes the classification of the causes of memory and related issues (124).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 124: The nature, causes, and authority of memory**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> अर्थे पूर्वानुभूते सहमितसदृशख्यात्यदृष्टप्रभेदैस्संस्कारानुग्रहे या परिणमति मतिस्सा स्मृतिस्त्रिप्रकारा ।  
+> याथार्थ्येऽपि स्वपूर्वानुभवमनुसरेद्बाह्यशून्या न चैषा हेतुश्चार्थक्रियादेः स्मृतिवदनुभवोऽप्यस्ति नष्टादिकेषु ॥ १२४ ॥
+
+
+The discussion turns to memory (*smṛti*) as a means of knowledge. Memory is a cognition arising when a trace (*saṃskāra*) produced by earlier experience is awakened. The awakening may occur through seeing something formerly seen along with the remembered object, through seeing a resembling thing, or through a particular unseen condition (*adṛṣṭa*). These are different occasions for the return of an earlier impression. The original experience may have been valid cognition, an error, or doubt. In this way memory, too, can be distinguished into three corresponding classes; a memory is not rendered valid merely by being a memory, but a memory that faithfully follows an earlier valid experience can be valid.
+
+A memory of a formerly experienced thing is not without an object merely because the thing is not now immediately before the senses. Memory also guides effective action. A person remembers where something has been kept, goes there, and retrieves it. The recollection concerns a determinate object and can be successful in practice.
+
+**Objection.** What if the remembered object has already perished? How can the cognition be produced by a present object that no longer exists?
+
+**Reply.** Inference and other cognitions can likewise concern events in the past or future. If knowledge of a past object were declared wholly objectless simply because the object was not present at the time of cognition, one would have to make the same unreasonable declaration about inferences involving past and future circumstances. The object of memory is what was experienced earlier, related to its earlier time. Memory should therefore be recognized as a form of cognition capable of validity.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.124 — Memory arises from a prior experience through an awakened saṃskāra and remains object-directed**
+
+**Sanskrit mūla**
+
+> अर्थे पूर्वानुभूते सहमितसदृशख्यात्यदृष्टप्रभेदैः  
+> संस्कारानुग्रहे या परिणमति मतिः सा स्मृतिस्त्रिप्रकारा ।  
+> याथार्थ्येऽपि स्वपूर्वानुभवमनुसरेत्, बाह्यशून्या न चैषा  
+> हेतुश्चार्थक्रियादेः स्मृतिवदनुभवेऽप्यस्ति नष्टादिकेषु ॥ १२४ ॥
+
+**English translation of the verse**
+
+When an object has previously been experienced, a cognition that later arises through the activation of the corresponding saṃskāra - aided by seeing something formerly associated with it, something similar to it, or by a special unseen factor - is memory, which is of three kinds. Even when true it depends upon its preceding experience; yet it is not devoid of an external object, for it can generate practical activity and other effects. Just as memory concerns past or absent things, direct cognition too can present objects that are no longer presently before one.
+
+**English translation of the commentary**
+
+After establishing perception, inference, and verbal testimony, Svāmi turns to memory (*smṛti*).
+
+Memory presupposes prior experience. An experience leaves a *saṃskāra*, a latent disposition. When that disposition is later awakened, it produces recollection of the previously experienced object.
+
+The commentary lists several ways in which the saṃskāra may be awakened. One may see something that had previously been experienced together with the remembered object: after having seen an elephant and its mahout together, seeing the mahout may awaken memory of the elephant. Or one may encounter something similar: seeing a shell may awaken the saṃskāra of silver because of perceived similarity. At other times a special unseen factor (*adṛṣṭa*) may awaken the saṃskāra even without an obvious associated or similar object.
+
+Memory is called threefold because it may arise from a prior true cognition, from a prior error, or from a prior doubt. Its epistemic quality follows the character of the original experience: when the prior cognition was true and the recollection faithfully reproduces it, the memory is true; if its basis was erroneous, the resulting memory may also be erroneous.
+
+Some philosophers deny object-directedness to memory because the remembered object may not be presently before the senses. Svāmi rejects this. Memory can motivate successful action and practical engagement, which would be inexplicable if it were entirely objectless. Moreover, absence of the object at the present moment does not make cognition objectless. One can cognize Daśaratha and other past persons through true historical or scriptural cognition even though they are not presently existing before one.
+
+The proper temporal qualification matters: memory presents an object as having been experienced at another time. If the object existed at the time under which it is remembered, the cognition need not be false merely because the object is absent now.
+</details>

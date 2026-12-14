@@ -189,3 +189,70 @@ title = "089 शब्दो ब्रह्मेति"
 [[अर्थाववोधक|अर्थावबोधक]]-शब्द-शक्ति-व्यतिरेकेण स्फोट-शब्द-वाच्यो ऽपि नास्तीत्य् अर्थः ॥  
 इति आगमिक-स्फोटादि-शब्द-[[निर्वाहा|निर्वाहः]] ॥ ८९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.314. Buddhi-sara, verse 89**
+
+**Mūla — Devanāgarī**
+
+> शब्दो ब्रह्मेति यत्तन्मुनिभिरभिदधे स ह्यचिद्भेद इष्टः  
+> सूक्ष्माकारस्तु सोऽर्थं न गमयति यतस्सत्तया नैष हेतुः ।  
+> स्फोटस्त्वं वर्णजुष्टस्त्विति यदभिहितं भारते साऽपि शक्तिः  
+> वर्णानां स्यात्तयाऽर्थः स्फुट इति घटते स्फोटशब्दोऽपि तस्याम् ॥ ८९ ॥
+
+**Translation of the verse**
+When sages speak of “word-Brahman,” the expression properly denotes an insentient kind of substance. Its subtle state, however, does not of itself disclose meaning, for the mere existence of a word cannot function as the cause of comprehension. And when the *Bhārata* says “You are *sphoṭa* clothed in letters,” that too may signify the letters' power of revealing meaning. Since meaning is disclosed by that power, the expression *sphoṭa* is fittingly applied to it.
+
+**Translation of Vedānta Deśika's commentary**
+The author now explains expressions containing *sphoṭa* and “word-Brahman” which occur in sacred authorities, beginning with “Word.” If sages speak of *śabda-brahman*, what do they mean? It denotes a variety of unconscious substance, namely verbal sound in such forms as the Ṛgveda and the other Vedas. Alternatively it designates a subtle condition of word-sound, a distinctive causal state prior to its manifestation. But sound in that subtle state does not actually generate comprehension of meanings: the **mere existence** of a word does not make something understood, and sound in the postulated subtle state is not even present as an audible object of apprehension. This is explained by “Its subtle form.”
+
+What, then, is meant by the statement in the *Bhārata*:
+
+> स्फोटस्त्वं वर्णजुष्टः ।
+
+“You are *sphoṭa*, accompanied by letters.”
+
+The answer is that the expressive power of letters is called *sphoṭa* because it reveals or unfolds a meaning (*artha-sphoṭakatva*). Thus there is no independent word-Brahman beyond the special form of insentient substance that manifests through the state of sound and its production. Nor is there an entity called *sphoṭa* beyond the semantic power of the audible letters themselves. The authoritative uses of these expressions can therefore be understood without accepting the grammarians' metaphysical *sphoṭa*. Thus concludes the explanation of scriptural occurrences of *sphoṭa* and related words (89).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 89 — Distinguishing the cognition of *sphoṭa* from the cognition of meaning**
+
+Suppose the opponent grants that the audible sounds first produce a cognition of *sphoṭa*, and that this cognition then produces knowledge of the meaning. The author asks why the meaningful relation cannot operate from the understood sound sequence itself. The proposed intermediate cognition is not independently apprehended in ordinary verbal understanding. Adding it multiplies the stages without establishing an additional object of experience.
+
+The opponent may describe *sphoṭa* as one and invariant despite variations in pronounced sounds; the reply distinguishes the recognized pattern of a word from an absolutely separate entity. Different speakers pronounce the same learned expression with varying length, pitch, and accents. The hearer can nevertheless recognize the word through learned resemblance and its distinguishing arrangement. Such recognition does not demonstrate a metaphysically indivisible word independent of all pronounced or remembered sounds.
+
+Nor does the existence of meaningful sentences require a sentence-*sphoṭa* separate from the individual words and their relations. The assembly of words, combined with grammar and contextual connection, produces understanding. The sequence of letters is adequate for explaining recognition of words; the relations among words are adequate for explaining the sentence. Thus neither word-*sphoṭa* nor sentence-*sphoṭa* is required.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.89 — Scriptural expressions about “śabda-brahman” do not establish sphoṭa**
+
+**Sanskrit mūla**
+
+> शब्दो ब्रह्मेति यत्तन्मुनिभिरभिदधे, स ह्यचिद्भेद इष्टः  
+> सूक्ष्माकारस्तु सोऽर्थं न गमयति, यतः सत्तया नैष हेतुः ।  
+> स्फोटत्वं वर्णजुष्टस्त्विति यदभिहितं भारते, साऽपि शक्तिः  
+> वर्णानां स्यात्, तथाऽर्थः स्फुट इति घटते स्फोटशब्दोऽपि तस्याम् ॥ ८९ ॥
+
+**English translation of the verse**
+
+When sages speak of “word-Brahman,” what is meant is an accepted mode of non-conscious reality, namely the Veda as sound, not a separate sphoṭa. In its subtle state that sound does not convey meaning, because mere existence of sound is not the cause of semantic cognition. And when the Mahābhārata speaks of *sphoṭatva* residing in phonemes, that can be understood as the semantic manifesting-power of the phonemes themselves; since through that power the meaning becomes manifest (*sphuṭa*), the word *sphoṭa* is appropriate to that power.
+
+**English translation of the commentary**
+
+An appeal to scriptural or smṛti expressions does not establish a metaphysically distinct sphoṭa.
+
+Sages sometimes speak of **śabda-brahman**, “the Brahman that is word/sound.” One might claim that this refers to a transcendent linguistic entity beyond ordinary phonemes. The reply is that such passages can refer to the Veda itself as a special form of non-conscious reality (*acit*), including its subtle state, without implying a grammarian's sphoṭa.
+
+Even if one speaks of sound in a subtle, unmanifest state, that subtle sound does not then produce cognition of its meaning. Semantic cognition requires the appropriate sound to become manifest and cognized. Mere ontological existence of sound is not by itself a sufficient cause of meaning-cognition. Therefore the subtle state does not establish a separate meaning-bearing sphoṭa.
+
+The Mahābhārata is also cited as saying something like **स्फोटत्वं वर्णसंश्रयः**, “sphoṭa-ness resides in the phonemes.” This need not refer to an entity distinct from them. It can simply denote the capacity present in phonemes by which they manifest or disclose meaning. Through that capacity the meaning becomes **स्फुट**, manifest or clear; hence the term *sphoṭa* can naturally be applied to this semantic manifesting-power.
+
+Thus neither “śabda-brahman” nor the Mahābhārata's language about sphoṭa supplies evidence for a word-entity separate from audible linguistic elements.
+</details>

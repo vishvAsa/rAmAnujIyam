@@ -302,3 +302,75 @@ title = "128 अर्थापत्तिः परोक्ता"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.353. Buddhi-sara, verse 128**
+
+**Mūla — Devanāgarī**
+
+> अर्थापत्तिः परोक्ता न पृथगनुमितेर्व्याप्तिबोधादिसाम्यादव्याप्यानामयुक्तिर्न हि भवति न चाव्यापकाः स्थापकाः स्युः ।  
+> जीवन् क्वापीति बोधो न गृह इति मतिं निश्चितां नोपरुन्धे  
+> नातस्तच्छान्तये सा न यदि सममिदं सम्मते चानुमाने ॥ १२८ ॥
+
+**Translation of the verse**
+The *arthāpatti* proposed by others is not separate from inference, because it too rests on knowledge of invariable concomitance and similar conditions. What has no necessary pervader does not become inexplicable through lacking one; nor can something be an explanatory necessity unless it pervades what it explains. Knowledge that a person lives somewhere does not contradict the settled judgment that he is not at home. There is therefore no clash of two means of knowledge for *arthāpatti* to resolve. Were it otherwise, the same result would follow for familiar inferences.
+
+**Translation of Vedānta Deśika's commentary**
+Just as comparison has been brought under other means of knowledge, so the author now includes **postulation** (*arthāpatti*) under inference. Postulation, in the account of its advocates, is a distinct cognition of what must be posited to explain an otherwise inexplicable known fact. But it exhibits the same essential structure as inference, including apprehension of a universal relation and the presence of a property in the subject to which that relation is applied.
+
+The conventional illustration is Devadatta: “Devadatta is alive, yet he is not at home; therefore he is outside.” In inferential form the subject is Devadatta and the reason is **being absent from home while still existing**. The concomitance is: a living person who is not at one particular place must be elsewhere. The rule referred to by “What has no pervader is not inexplicable” is that an alleged unexplained condition is not genuinely inexplicable unless it stands in a necessary relation to the proposed explanation. A pervaded property cannot hold without its pervader; likewise a supposed “explanatory necessity” must be the pervading condition required for the observed fact. What advocates call inexplicability (*anupapatti*) thus amounts to a relation of pervasion under another name.
+
+A further claim is that postulation alone can reconcile a **conflict between two means of knowledge**. Knowledge that Devadatta is alive supposedly establishes his existence even at home, whereas perception determines that he is not there; postulation is therefore needed to resolve the contradiction. The response is that there is **no genuine contradiction** to begin with. Knowledge that Devadatta is alive or exists in some location does not assert that he is inside this particular house. The settled cognition “He is not at home” therefore remains perfectly compatible with the knowledge that he lives somewhere. If two cognitions truly contradicted each other in the same respect, how could both have the standing of means of knowledge? The point was already made in the statement “न मानयोर्विरोधेऽस्ति” (“There is no conflict between two valid means of knowledge”).
+
+Since there is no contradictory cognition needing to be reconciled, a separate means called postulation is unnecessary. If one were nevertheless invented for this case, it could with equal plausibility be imposed upon ordinary inference from smoke to fire, thereby erasing the proposed distinction. This is the point of the earlier observation, “प्रसिद्धे चाप्यसौ समः” (“And the same would apply even in the familiar accepted case”). Thus concludes the subsumption of *arthāpatti* under inference (128).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 128: Presumption (*arthāpatti*) belongs with inference**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> अर्थापत्तिः परोक्ता न पृथगनुमितेर्व्याप्तिबोधादिसाम्यादव्याप्यानामयुक्तिर्न हि भवति न चाव्यापकाः स्थापकाः स्युः ।  
+> जीवन् क्वापीति बोधो न गृह इति मतिं निश्चितां नोपरुन्धे नातस्तच्छान्तये सा न यदि सममिदं सम्मते चानुमाने ॥ १२८ ॥
+
+
+Presumption is illustrated by the case of Devadatta: “Devadatta is alive; he is not at home; therefore he must be elsewhere.” Some regard the conclusion that he is outside as an independent means of knowledge called *arthāpatti*, since the known facts would otherwise be inexplicable. The commentator replies that the reasoning has the structure of inference. The concomitance involved is familiar: someone who is alive somewhere yet absent from home must be elsewhere. Thus the inferred conclusion can be stated as “Devadatta is outside, because he is alive and is not in the house.”
+
+What is established by the two premises is established through a relation of implication; without such a relation the proposed presumption could establish nothing. The situation is comparable to inferring fire from smoke: the smoke could not be present without fire under the recognized conditions. If, conversely, every such recognition of incompatibility or impossibility were called presumption instead of inference, the ordinary example of inference would also be absorbed into *arthāpatti*. The alleged difference would be no more than a choice of terminology.
+
+**Objection.** Being alive and not being in the house cannot form a single inferential reason, for the two notions are opposed. **Reply.** They are not opposed: “He is alive somewhere” is compatible with “He is not in this house.” Similarly, the general statement that there is a pot on the ground is not contradicted by the specific denial that a *red* pot is on the ground; the pot present may simply have another color. No new faculty is required to reconcile such statements. Thus presumption is not an additional *pramāṇa*.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.128 — Arthāpatti is a form of inference**
+
+**Sanskrit mūla**
+
+> अर्थापत्तिः परोक्ता न पृथगनुमितेर्व्याप्तिबोधादिसाम्यात्  
+> अव्याप्यानामयुक्तिर्न हि भवति, न चाव्यापकाः स्थापकाः स्युः ।  
+> जीवन् क्वापीति बोधो न गृह इति मतिं निश्चितां नोपरुन्धे  
+> नातस्तच्छान्तये सा, न यदि सममिदं सम्मते चानुमाने ॥ १२८ ॥
+
+**English translation of the verse**
+
+The *arthāpatti* taught by others is not separate from inference, because both depend on cognition of pervasion and the same other conditions. What lacks pervasion does not generate the relevant impossibility, and what is not pervasive cannot serve as the explanatory posit. The cognition “Devadatta lives somewhere” does not contradict the definite cognition “he is not in the house”; therefore arthāpatti is not needed to remove a conflict between those two. If this analysis is rejected, the same supposed defect would apply even to the inference accepted by both sides.
+
+**English translation of the commentary**
+
+Mīmāṃsakas and Advaitins treat *arthāpatti*, postulation, as a separate pramāṇa. The commentator says Svāmi follows Udayanācārya’s analysis in the *Nyāyakusumāñjali* to show that it is reducible to inference.
+
+The standard example is Devadatta. Suppose astrology has established that Devadatta will live for one hundred years, and one now knows that he is not in the house. One then concludes that the living Devadatta must be elsewhere. Mīmāṃsā calls his being alive while absent from the house the otherwise inexplicable fact (*anupapanna*), and his being outside the house the explanatory posit (*upapādaka*).
+
+Svāmi argues that the cognition can be formulated as an inference: “The living Devadatta is outside the house, because he is alive and is not in the house.” The required knowledge of pervasion and the presence of the reason in the subject are both available. What Mīmāṃsā calls “otherwise inexplicable” functions precisely by virtue of a pervasion; and the explanatory posit functions as the pervader. Thus the structure differs in name, not in epistemic type, from inference.
+
+A Mīmāṃsaka may say that arthāpatti uniquely resolves a conflict between two pramāṇas: one source says Devadatta is alive, while perception says he is not in the house. But there is no conflict. “Devadatta is alive somewhere” does not assert “Devadatta is in the house.” Only the latter would contradict the perception of absence. The postulation therefore does not reconcile two genuinely contradictory pramāṇas.
+
+If one nevertheless separates arthāpatti from inference merely because it discovers a previously unmentioned explanatory fact, ordinary smoke-to-fire inference could equally be reassigned to arthāpatti. The distinction would collapse.
+
+The commentary explicitly notes that this verse explains Udayanācārya’s reasoning. The siddhānta is therefore that arthāpatti is included within inference and need not be counted separately.
+</details>

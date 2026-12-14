@@ -502,3 +502,122 @@ title = "008 पुंसूक्तं सर्ववेदप्रपठन
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.153. Nāyaka-sara, verse 8**
+
+**Mūla — Devanāgarī**
+
+> पुंसूक्तं सर्ववेदप्रपठनमहितं यत्परत्वैकतानं  
+> तस्यैव श्रीपतित्वं विशदमभिदधे ह्युत्तरत्रानुवाके ।  
+> आम्नातश्चैष नारायण इति निखिलब्रह्मविद्यासु वेद्यस्तत्तद्विद्याप्रदेशश्रुतविविधपदप्रत्यभिज्ञप्तिपूर्वम् ॥ ८ ॥
+
+**Translation of the verse**
+
+The *Puruṣasūkta*, widely recited throughout the Vedas, is wholly devoted to the Supreme Person. The following anuvāka explicitly says that He is the Lord of Śrī. Moreover that One is repeatedly named Nārāyaṇa, to be known through every meditation on Brahman, by recognizing in their respective contexts the many expressions employed for Him.
+
+**Translation of Vedānta Deśika's commentary**
+
+Even after it is established through its particular ritual employment that the *Puruṣasūkta* concerns Nārāyaṇa, some doubt remains because individual names can be shared. The author resolves this by pointing to contextual evidence uniquely identifying the intended subject, saying “the *Puruṣasūkta* ...”. The phrase “honoured by recitation in all the Vedas” indicates its exceptional strength through widespread acceptance when the different sources concerning the supreme reality are thought to conflict and their relative authority must be weighed. This is stated in the *Mahābhārata*:
+
+> इदं पुरुषसूक्तं हि सर्ववेदेषु पठ्यते ।
+
+‘For this *Puruṣasūkta* is recited in all the Vedas.’
+
+The anuvāka that follows concerns the same Great Person described by the *Puruṣasūkta*, as recognition of the same meaning in expressions used in close context confirms. The Taittirīya reciters say:
+
+> ह्रीश्च ते लक्ष्मीश्च पत्न्यौ ।
+
+‘Hrī and Lakṣmī are Your consorts.’ The Vājasaneyins read:
+
+> श्रीश्च ते लक्ष्मीश्च पत्न्यौ ।
+
+‘Śrī and Lakṣmī are Your consorts.’
+
+One should not suspect that either recension concerns someone else because words meaning “creator” and *Prajāpati* appear there. Such a suggestion would apply equally to words such as *Viśvakarman* and *Tvaṣṭṛ*. Rather, in accordance with the most widely recognized distinguishing mark, the terms “creator” and the rest should be understood in their direct etymological sense.
+
+Moreover, the *Nārāyaṇa-anuvāka* first recognizes the very Person known from the *Puruṣasūkta* and all the other higher meditations by such descriptions as:
+
+> सहस्रशीर्षं देवम् ।
+
+‘The thousand-headed God,’
+
+and repeatedly identifies Him as Nārāyaṇa. Consequently, whenever descriptions such as Supreme Brahman, highest Reality, Supreme Light, and supreme Self occur, it is Nārāyaṇa alone who is intended. The word “taught” indicates that this one anuvāka is sufficient to determine the highest reality (verse 8).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 8 — The Supreme of the Puruṣa-sūkta is the Lord of Lakṣmī, Nārāyaṇa (scan 190)**
+
+The Puruṣa-sūkta, revered and recited in the Vedic traditions, praises a single supreme Puruṣa. Its continuation identifies that Supreme as the Lord of Śrī and Bhū, speaking of the divine consorts. The commentator cites the familiar declaration:
+
+> **ह्रीश्च ते लक्ष्मीश्च पत्न्यौ।**
+>
+> “Hrī and Lakṣmī are your consorts.”
+
+The subject praised in the sūkta is therefore the **Lord of Lakṣmī**, not an unspecified being whose identity could be replaced at will. The Nārāyaṇa passages then state directly:
+
+> **नारायणः परं ब्रह्म तत्त्वं नारायणः परः। नारायणः परो ज्योतिरात्मा नारायणः परः।**
+>
+> “Nārāyaṇa is the supreme Brahman; Nārāyaṇa is the highest reality. Nārāyaṇa is the supreme light; Nārāyaṇa is the supreme Self.”
+
+In various Brahma-vidyās the words *para-brahman*, *para-jyotis*, *paramātman*, and *para-tattva* occur in connected contexts. Their shared subject and the direct identifications allow the student to **recognize the same referent** (*pratyabhijñā*) across different passages. The commentator understands all such supreme worships as ultimately referring to Nārāyaṇa. This establishes the conclusion of verse 8.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.8 — The Puruṣa of the Puruṣasūkta is Nārāyaṇa, the Lord of Śrī**
+
+**Sanskrit mūla**
+
+> पुंसूक्तं सर्ववेदप्रपठनमहितं यत्परत्वैकतानम् ।  
+> तस्यैव श्रीपतित्वं विशदमभिदधे ह्युत्तरत्रानुवाके ।  
+> आम्नातश्चैष नारायण इति निखिलब्रह्मविद्यासु वैद्यः  
+> तत्तद्विद्याप्रदेशश्रुतिविविधपदप्रत्यभिज्ञप्तिपूर्वम् ॥ ८ ॥
+
+**English translation of the verse**
+
+The Puruṣasūkta, honored by being recited in all the Vedas and devoted solely to proclaiming the supremacy of that Puruṣa, explicitly declares in the following section that He is the Lord of Śrī. This very One, who is to be known in all the Brahma-vidyās, is taught as Nārāyaṇa, with recognition of the varied terms heard in the respective sections on those vidyās serving as the basis for that identification.
+
+**English translation of the commentary**
+
+The preceding verse established that the Puruṣa spoken of in the Puruṣasūkta is the Supreme Reality and that there is nothing higher than Him. This verse explains that the Puruṣa established by the Puruṣasūkta is none other than Nārāyaṇa.
+
+**Syntactical explanation.** The **पुंसूक्तम्**, Puruṣasūkta, is **सर्ववेदप्रपठनमहितम्**, highly honored because it is specially recited in all four Vedas, and is **यत्परत्वैकतानम्**, wholly devoted to declaring the supremacy of a particular Puruṣa. In the following *anuvāka*, **तस्यैव श्रीपतित्वं विशदमभिदधे**, that very Puruṣa is clearly declared to possess the distinctive status of being the Lord of Śrī. **एषः**, this same Person, is **निखिलब्रह्मविद्यासु वेद्यः**, the one to be known or meditated upon in all the Brahma-vidyās, and He is **नारायण इति आम्नातः**, expressly taught as Nārāyaṇa. This identification proceeds through **तत्तद्विद्याप्रदेशश्रुतिविविधपदप्रत्यभिज्ञप्तिपूर्वम्**, recognition of the various terms - *brahman*, *sat*, and others - heard in the respective passages teaching the several vidyās.
+
+The Puruṣasūkta teaches the Supreme Reality. Yet creation passages elsewhere often use general expressions such as *sat* and *brahman*, and those passages do not always state the uniquely distinguishing marks of Nārāyaṇa. How, then, can it be known that the Puruṣa of the Puruṣasūkta is Nārāyaṇa?
+
+The answer is that, among passages declaring the Supreme Reality, the Puruṣasūkta has exceptional authority and prominence. It is said:
+
+> इदं पुरुषसूक्तं हि सर्ववेदेषु पठ्यते
+
+“This Puruṣasūkta is indeed recited in all the Vedas.”
+
+Because it is preserved and recited across the four Vedas, it serves as a decisive passage for identifying the supreme causal reality. The Puruṣasūkta first describes the Mahāpuruṣa. Then, in the following *anuvāka*, a distinctive characteristic is supplied: He is the husband of Lakṣmī. The Taittirīya recension says:
+
+> ह्रीश्च ते लक्ष्मीश्च पत्न्यौ
+
+“Hrī and Lakṣmī are Your consorts,”
+
+while the Vājasaneya recension says:
+
+> श्रीश्च ते लक्ष्मीश्च पत्न्यौ
+
+“Śrī and Lakṣmī are Your consorts.”
+
+Thus the Mahāpuruṣa of the Puruṣasūkta is established as Lakṣmīpati, the Lord of Śrī.
+
+The Nārāyaṇa Anuvāka then recalls the same Puruṣa by the expression
+
+> सहस्रशीर्षं देवम्
+
+“the divine One with a thousand heads,”
+
+which unmistakably recalls the Puruṣasūkta, and repeatedly identifies Him as Nārāyaṇa. Consequently, wherever expressions such as **परब्रह्म**, “Supreme Brahman,” **परतत्त्व**, “the Supreme Reality,” **परज्योतिः**, “the supreme light,” and **परमात्मा**, “the Supreme Self,” occur in the relevant Brahma-vidyā passages, it is Nārāyaṇa who is being taught.
+
+Indeed, the Nārāyaṇa Anuvāka by itself is sufficient to determine the identity of the Supreme Reality. The point of this verse is therefore that general scriptural names such as *sat* and *brahman* ultimately refer to Nārāyaṇa in these contexts. His status as Lakṣmīpati is the uniquely distinguishing mark that removes ambiguity.
+</details>

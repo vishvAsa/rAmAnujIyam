@@ -153,3 +153,71 @@ title = "034 मासृण्यादिप्रभेदोपहितग�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.394. Guṇa-sara, verse 34**
+
+**Mūla — Devanāgarī**
+
+> मासृण्यादिप्रभेदोपहितगुरुतयाऽवादिनिम्नाभिमुख्यं  
+> माषव्रीह्यादिराशौ भवति च पतने तादृशं तारतम्यम् ।  
+> किंचादृष्टान्यकॢप्तिर्ज्वलनपवनयोर्न क्रियायां तथाऽस्मिन्नित्येकेऽन्ये तु दृष्ट्वा गुणमधिकमुशन्त्यादिमस्यन्दहेतुम् ॥ ३४ ॥
+
+**Translation of the verse**
+Some attribute the downward course of water and similar substances to heaviness conditioned by degrees of smoothness and related factors. Differences in the rate and mode of falling occur likewise among heaps of beans and rice. No additional quality is invented to explain the movements of fire and wind beyond unseen causes; these thinkers therefore deny a distinct quality of fluidity. Others, observing a special initiating cause of flowing, admit an additional quality.
+
+**Translation of Vedānta Deśika's commentary**
+He similarly sets out different positions concerning fluidity, beginning with **“Conditioned by smoothness.”** According to one group, the downward tendency of water and similar bodies is due to heaviness as qualified by their particular conditions of smoothness and the like. No independent quality called *dravatva* (“fluidity”) is needed to account for the movement. One observes different manners and rates of descent even in heaps of beans, grains of rice, and comparable dry materials. Yet no one invents a separate fluidity-quality simply to account for their falling or spreading. Again, when fire blazes upward and wind moves sideways, these philosophers do not posit an additional quality beyond unseen causal forces (*adṛṣṭa*) to produce the particular motion. Water's movement downward may likewise be explained without postulating a further distinct quality beyond the causal complex already admitted. He indicates this with **“Moreover”** and applies the examples to the point at issue with **“Likewise in this.”** Having finished the report of this school-internal position, he introduces another: **“Others, however.”** These philosophers take the observed distinctive commencement of flowing to establish an additional quality of fluidity. The section states both the inclusionist and the separate-quality accounts, without concealing their difference.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 34 — Is liquidity (*dravatva*) an additional quality?**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> मासृण्यादिप्रभेदोपहितगुरुतयाऽबादिनिम्नाभिमुख्यं माषव्रीह्यादिराशौ भवति च पतने तादृशं तारतम्यम् ।  
+> किंचादृष्टान्यकॢप्तिर्ज्वलनपवनयोर्न क्रियायां तथाऽस्मिन्नित्येकेऽन्ये तु दृष्ट्वा गुणमधिकमुशन्त्यादिमस्यन्दहेतुम् ॥ ३४ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** The downward tendency of water and other materials may be described by heaviness modified through smoothness and other differences. Even heaps of māṣa and rice grains fall at different rates. Some therefore explain this without positing an unseen quality separate from the processes observed in fire and wind; others insist on an additional quality that begins the motion.
+
+
+The analysis turns to liquidity. Movement downward or flowing toward a lower place can result from the weight and smoothness of the participating matter. A current of water can be explained through these concrete characteristics without positing an additional quality called liquidity as its independent causal basis. The behavior of heaps of pulses and rice provides an illustration. Different grains roll or fall at different rates according to their smoothness, mass, and the conditions of contact. In the same manner a fluid may run more readily or less readily according to its operative conditions.
+
+The author also notes that Vaiśeṣika explanations sometimes refer an element's characteristic motion to *adṛṣṭa*. Fire rises and air moves across directions; special unseen causal conditions are invoked for these movements. If such an explanation is acceptable there, the movement of water may also be understood without a distinct quality of liquidity. Some commentators therefore deny that an additional *dravatva* has been established.
+
+Others accept *dravatva* as a distinguishable property and describe it as the non-inherent cause of the original flow of a substance. The commentator records both analyses. There is no inconsistency in an earlier enumeration of ten general kinds of *adravya* while admitting indefinitely many particular qualities and modes. The short systematic list concerns principal divisions; the phenomenal variety of states and transformations has no similarly narrow upper limit. Earlier guidance recommends limiting detailed inquiry to what yields worthwhile knowledge, rather than laboriously examining every subtle variant. Thus different analyses of fluid behavior are recorded without treating every proposed additional entity as equally demonstrated.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.34 — Is fluidity a separate quality?**
+
+**Sanskrit mūla**
+
+> मासृण्यादिप्रभेदोपहितगुरुतयाऽबादि निम्नाभिमुख्यम्  
+> माषव्रीह्यादिराशौ भवति च पतने तादृशं तारतम्यम् ।  
+> किञ्चादृष्टान्यकॢप्तिर्ज्वलनपवनयोर्न क्रियायां तथास्मिन्  
+> इत्येकेऽन्ये तु दृष्ट्वा गुणमधिकमुशन्त्यादिमस्यन्दहेतुम् ॥ ३४ ॥
+
+**English translation of the verse**
+
+Some say that the downward tendency of water and similar substances can be explained by heaviness qualified by smoothness and related tactile conditions; just as heaps of black gram and rice differ in the degree of their falling, such gradation belongs to heaviness. Since the upward movement of fire and the transverse movement of air are not explained by positing distinct qualities beyond adṛṣṭa, the same economy may apply here. Others, however, infer an additional quality, fluidity, as the cause of the first flowing movement.
+
+**English translation of the commentary**
+
+One view denies fluidity (*dravatva*) as a separate quality. The downward motion of water and similar things can be explained through heaviness together with the tactile structure that prevents rigid cohesion. Just as a sack of black gram and a sack of rice may differ in weight while both are explained through the same general factor of heaviness, different degrees of flow need not require an entirely new quality-class.
+
+The argument from parsimony is reinforced by the Vaiśeṣika's own treatment of other motions. Fire rises upward and air moves transversely, yet they do not always posit a distinct perceptible quality corresponding to each direction of motion. Their own maxim says:
+
+> अग्नेरूर्ध्वज्वलनं वायोस्तिर्यग्गमनं अणुमनसोश्चाद्यकर्मेत्यदृष्टकारितम्
+
+“The upward flaming of fire, the transverse motion of air, and the initial motion of atoms and mind are produced by adṛṣṭa.”
+
+If adṛṣṭa can account for those characteristic motions, why may the flowing of water not similarly be explained without a separate quality called fluidity?
+
+The Naiyāyika-Vaiśeṣika answer is that a distinct quality *dravatva* is inferred as the cause of the first flowing motion of water, while subsequent flow is maintained by velocity. Svāmi records both approaches here; the next verses continue the analysis.
+</details>

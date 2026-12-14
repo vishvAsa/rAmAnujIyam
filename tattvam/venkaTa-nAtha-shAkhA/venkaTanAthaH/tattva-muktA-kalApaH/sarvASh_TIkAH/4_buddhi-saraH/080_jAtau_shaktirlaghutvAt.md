@@ -311,3 +311,67 @@ title = "080 जातौ शक्तिर्लघुत्वात्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.305. Buddhi-sara, verse 80**
+
+**Mūla — Devanāgarī**
+
+> जातौ शक्तिर्लघुत्वात् भवति च वचसां भाषणं जातिमात्रे  
+> भेदो निष्कर्षकेभ्यस्त्विह परमजहल्लक्षणाया निरूढिः ।  
+> इत्युक्तं कैश्चिदेवं यदि भवति तदोपाधिशब्देऽपि नीतिर्मन्दं वैषम्यमात्रं भवतु च नियतिः प्रत्ययैर्लक्षणायाः ॥ ८० ॥
+
+**Translation of the verse**
+Some say that restricting a word's primary power to the universal is simpler, and that the individual is then indicated by the established secondary usage of a term not expressly abstracted; in this manner a word such as “cow” differs from “cowhood.” If so, the same explanation would apply to expressions for relationally conditioned properties. The supposed distinction is weak. Let ordinary training determine where implication is required and where it is not.
+
+**Translation of Vedānta Deśika's commentary**
+Failing to appreciate the objection already stated, the proponent of indirect indication again defends his view by appealing to economy. “In the universal” introduces his claim: to assign primary denotative power only to the universal requires fewer distinct objects of signification, so words primarily signify the universal alone.
+
+What, then, distinguishes “cow” from “cowhood,” if both primarily designate cowhood? The opponent says “By difference from abstracting expressions.” The word “cowhood” presents the universal as the principal referent, while “cow,” being non-abstracting, has an established secondary indication which does not abandon the universal (*ajahallakṣaṇā*): while retaining cowhood, it makes known the cow which bears it. That, he maintains, is precisely the difference between abstracting and non-abstracting expressions.
+
+The author restates this position with “Some have said,” and rejects it by a parallel case in “If so.” The same method would have to be followed with words designating conditioned attributes (*upādhi*): one would say that their primary power rests only in the condition and their reference to the conditioned bearer is due to established indirect signification. The opponent may respond that terms for natural universals differ from those based upon conditions. That is a weak distinction, for when the underlying reasoning is the same, mere difference in the class of property is not explanatory. Just as an expression based on a conditioning property directly communicates the bearer where usage requires it, an expression based upon a natural kind need not abandon the bearer.
+
+How, then, are fixed cases of secondary indication, as in “A settlement on the Ganges,” explained? The verse says “Let the rule be fixed through learning.” Everywhere we must rely on actual comprehension. That comprehension depends on learned usage, and learned usage is regulated through the succession of instructors. The teachers impart “cow” as denoting an entity that is the locus of cowhood, while “cowhood” is taught as expressing the abstract state itself. This explains the distinction between abstracting and non-abstracting expressions without treating the direct qualified reference of “cow” as secondary. Thus concludes the rejection of the view that reference to an individual depends upon implication alone (80).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 80 — Rejection of a signifying power restricted to the universal alone**
+
+Another position states that, for economy, a general word should signify only the universal. The individual is then supposedly understood through secondary indication, because the universal cannot be encountered apart from an individual. On this proposal, direct signification is assigned to the class alone, and individual application is explained as an additional process.
+
+The author challenges the proposed economy. If an expression can communicate a qualified individual directly under its class-character, there is no need to insert a second process of indication every time an ordinary speaker uses a class-name. Moreover, speech is not ordinarily directed towards the bare universal alone. When someone speaks of a cow, the hearer understands a cow possessing cow-character, not a universal detached from any possible animal.
+
+The opponent invokes *ajahallakṣaṇā*, indication that retains the directly expressed content while conveying something more. Yet the author holds that such an operation should be invoked only when direct meaning fails in the context and a justified secondary relation is needed. It should not be assumed as an indispensable preliminary to all ordinary class-language. The resulting account is that the word conveys the thing characterized by the class, with no gratuitous split between two independent operations.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.80 — The appeal to an established ajahallakṣaṇā is unsuccessful**
+
+**Sanskrit mūla**
+
+> जातौ शक्तिर्लघुत्वात् भवति च वचसां भाषणं जातिमात्रे  
+> भेदे निष्कर्षकेभ्यस्त्विह परमजहल्लक्षणाया निरूढिः ।  
+> इत्युक्तं कैश्चित् एवं यदि भवति, तदोपाधिशब्देऽपि नीतिः  
+> मन्दं वैषम्यमात्रं भवतु च नियतिः प्रत्ययैर्लक्षणायाः ॥ ८० ॥
+
+**English translation of the verse**
+
+Some say: “For economy, the semantic power of class-words is placed in the universal alone; their difference from abstracting words lies only in a firmly established *ajahallakṣaṇā* that, without abandoning the primary meaning, carries the class-word to the individual.” If so, the same reasoning should apply to words denoting contingent qualifications. The mere slight difference between universals and such qualifications cannot establish the restriction. Whether a usage is primary or secondary must instead be fixed by cognition and experience.
+
+**English translation of the commentary**
+
+Svāmi continues the refutation of the Mīmāṃsaka theory that the individual is obtained from class-words only by secondary signification.
+
+The opponent says: in words such as **गौः**, the primary semantic power can be restricted to the universal cowhood. This is theoretically lighter than positing one semantic power whose object is the individual qualified by cowhood. The individual can then be reached by **अजहल्लक्षणा**, a form of secondary signification that does not abandon the primary meaning but carries it along into a wider qualified object.
+
+What, then, distinguishes **गौः**, “cow,” from **गोत्वम्**, “cowhood,” if both primarily denote the same universal? The opponent answers that **गोत्वम्** is an abstracting or *niṣkarṣaka* expression: it communicates the universal alone. **गौः**, though having the same universal as its primary meaning, has from beginningless usage an established secondary extension to the individual qualified by that universal. Thus the individual is always understood from **गौः**, not because it is directly denoted, but because this secondary usage is firmly established.
+
+Svāmi rejects this. Consider words like **पशुः**, which denote an animal characterized by contingent features such as hair, tail, and the like. Such features are not eternal universals; they are impermanent qualifications. Yet ordinary usage takes **पशुः** to denote the qualified animal directly. If one says that class-words primarily denote only eternal universals whereas words for contingent qualifications directly denote their qualified individuals, what principled basis establishes this sharp semantic difference? The mere fact that a universal is eternal while an adventitious qualification is non-eternal is not enough to prove that one construction is primary and the other secondary.
+
+The true distinction between primary denotation and secondary signification is known from established linguistic cognition and usage. One cannot manufacture an economy-based rule that forces *lakṣaṇā* precisely where experience presents direct denotation. The detailed logical discussions therefore reject the thesis that an individual is reached only secondarily from class-words.
+</details>

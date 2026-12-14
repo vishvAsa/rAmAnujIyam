@@ -1236,3 +1236,99 @@ title = "015 तोयाधारेषु दोषाकर"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.85. Against selves as reflections of Brahman (verse 15)**
+
+**Mūla — Devanāgarī**
+
+> तोयाधारेषु दोषाकर इव बहुधोपाधिषु ब्रह्म शुद्धं  
+> छायापन्नं विशेषान् भजति तनुभृतस्तत्प्रतिच्छन्दभूताः ।  
+> इत्यप्यत्यन्तदुःस्थं प्रसजति च तदा जीवनाशोपवर्गच्छायाच्छायावदैक्यं न भजति न च तद्दर्शनं ब्रह्मणस्ते ॥ १५ ॥
+
+**Translation of the mūla**
+
+“Just as the moon appears in many pools, pure Brahman takes on apparent diversity when reflected in differing adjuncts; embodied selves are those images.” That too is completely untenable. Each liberation would then destroy an individual self; no shadow ever merges with the object that casts it; and on your doctrine Brahman cannot be the observer of the supposed reflection.
+
+**Translation of the author's commentary**
+
+Here an alternative form of the plurality-of-selves theory is entertained. The eternally pure Brahman is not itself deluded. Just as the reflected moon exhibits imaginary differences corresponding to the waters reflecting it, so Brahman, appearing separately in the transformations of ignorance, seems to have the differing characteristics of many living beings. This should preserve the practical differentiation of bondage, liberation, instructor, and instructed. “That too” rejects the proposal. If all these differences are established by illusion, they are equally possible under the one-self theory, so why invent many selves and many ignorances? If the difference of reflected selves is needed because Brahman cannot itself become an individual soul, there is no contradiction in calling an individual self illusory; otherwise one would equally deny Brahman's status as the support of superimposition. The theory does not permit an illusion lacking a substratum. Indeed, having praised ignorance as inexplicable, why should its defender refuse to admit Brahman's involvement in it?
+
+There is a second defect. When the water that supports a reflection disappears, its indefinable reflected image disappears rather than becoming identical with the moon. Similarly, if an individual's ignorance ceased, on this account that particular self would perish. But liberation is alleged to mean union with Brahman, not destruction. “Shadow” replies: when the medium is removed or the erroneous reflection corrected, nobody experiences a shadow becoming numerically identical with its original. Nor does the case of two moons seen by a person with defective vision help: when the defect is corrected, the second apparent moon is not observed to merge into the first.
+
+Third, “nor is there an observer.” In the example of the moon and its reflections, or of multiple apparent moons, an observer distinct from the seen objects is established. Who is the observer in the proposed theological analogy? Brahman is admitted to be consciousness alone; ignorance cannot be an experiencing subject; and the supposed reflected selves cannot cause their own superimpositions. If the illusion is beginningless and without cause, why posit ignorance as its cause at all? If beginningless simply means a beginningless sequence, the individual selves become perishable, reducing the doctrine to a stream-of-cognitions theory and inviting the faults of receiving fruits of actions not performed and losing fruits of actions performed, besides contradicting scripture. To remove precisely such confusions the aphorism concerning the person awakened from sleep says:
+
+> स एव तु कर्मानुस्मृतिशब्दविधिभ्यः ।
+
+“It is indeed that same self, on account of karma, recollection, scriptural statement, and injunction.” [End of verse 15: Refutation of the reflection theory.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 15 — The reflection theory (*pratibimba-vāda*) does not establish individual selves (scans 111–113)**
+
+Another theory attempts to escape these difficulties by comparing individual selves to reflections of one moon in many bodies of water. The moon remains one, but pools, wells, and other waters reflect it differently according to the purity and movement of their surfaces. So, it is said, the one ever-pure Brahman becomes reflected in many internal organs and appears as many selves, each with differing experiences, conditions, and degrees of knowledge. When the conditioning organ disappears, the corresponding reflection ceases, and this is described as the individual's unification with the original Brahman in release.
+
+The analogy does not prove what is required. When a pool dries up, the reflection in it disappears; ordinary experience does not show that the reflected moon travels to, merges into, or becomes the real moon in the sky. If the jīva is precisely the reflection, its disappearance on the dissolution of the reflecting condition amounts to the **destruction of the jīva**, not to its enduring liberation. No person reasonably undertakes prolonged efforts merely to secure his own absolute extinction.
+
+It may be replied that the reflection had no separate real existence and that what is called merger means only the cessation of its appearance. But then the identity of a persistent individual who achieves liberation has not been preserved. Further, a reflection and that of which it is the reflection do not become one object by the disappearance of a mirror or pool. Their alleged coming together is not established in the example.
+
+There is an additional defect. The proposed original Brahman is conceived in this theory as devoid of the acts of knowledge through which a reflection is apprehended. How, then, does the comparison secure an actual presentation of Brahman as so many reflected conscious persons? The mere invocation of reflection avoids rather than answers the question of who experiences the apparent multiplicity and how it is known. The broader criticism of appeals to ignorance and reflection is reserved for later examination. This completes verse 15.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.15 — Refutation of the reflection theory of jīvas**
+
+**Sanskrit mūla**
+
+> तोयाधारेषु दोषाकर इव बहुधोपाधिषु ब्रह्म शुद्धम्  
+> छायापन्नं विशेषान् भजति, तनुभृतः तत्प्रतिच्छन्दभूताः ।  
+> इत्यप्यत्यन्तदुःस्थम्, प्रसजति च तदा जीवनाशोऽपवर्गः  
+> छाया छायावदैक्यं न भजति, न च तद्दर्शनं ब्रह्मणस्ते ॥ १५ ॥
+
+**English translation of the verse**
+
+“The doctrine that pure Brahman, like the moon reflected in many bodies of water, is reflected in many adjuncts and thereby assumes diverse particular conditions, while embodied selves are its reflections, is also utterly untenable. On that view the destruction of the jīva would become liberation. A reflection does not attain identity with that of which it is the reflection; and, according to you, Brahman itself does not have the cognition of such a reflection.”
+
+**English translation of the commentary**
+
+The preceding verses rejected the one-jīva theory and the view associated with *dṛṣṭi-sṛṣṭi*. This verse rejects the theory that many jīvas are produced as reflections of Brahman through avidyā.
+
+The opponent's position is as follows. The defects of the one-jīva theory do not arise if many jīvas are admitted. Brahman itself is not subject to error. Just as the pure moon, when reflected in different bodies of water, appears with differences determined by those reflecting media, so featureless Brahman, appearing in internal organs and other adjuncts projected by avidyā, seems different in each. Though Brahman is one, the various media make its reflections appear diverse; these reflected manifestations are the jīvas. This is known as *pratibimba-vāda*, the doctrine of reflection, and is discussed by Śrī Bhāṣyakāra in the *Ārambhaṇādhikaraṇa*.
+
+This position is also untenable. Bondage and liberation remain imagined and unreal on this account, so the fundamental problem of the preceding theory has not been escaped. If fictitious jīvatva may be superimposed on Brahman, there is no need to posit distinct reflected jīvas. It is only *real* jīvatva that would be incompatible with pure Brahman; an imagined jīvatva would create no greater difficulty than the rest of the imagined universe.
+
+If one refuses even to allow an imagined jīvatva in Brahman, how can Brahman nevertheless serve as the substrate upon which the whole imagined universe is superimposed? The opponent accepts that the world is projected and that it is projected upon Brahman. A merely superimposed jīvatva should therefore be no more objectionable. Advaitins do not normally accept illusion without a substrate, for a substrate-less illusion is associated with Buddhist positions.
+
+Some Advaitins say:
+
+> दुर्घटत्वमविद्यायाः भूषणम्
+
+“The very impossibility of making avidyā coherent is its ornament.”
+
+On this view, questions such as “why?” and “how?” cannot damage the theory of avidyā, because inexplicability itself is treated as characteristic of it. Svāmi presses the consequence: if avidyā is of that inexplicable sort, why may it not reside directly in Brahman? Why invent jīvas as its substrates? Whatever answer is offered to the objection “How can avidyā exist in pure Brahman?” would have to be reconciled with the claim that the inexplicability of avidyā is itself its ornament.
+
+There is another defect. If the reflection itself is the jīva, then when the reflecting medium disappears, the reflection disappears. In ordinary experience, when a mirror is destroyed or removed, the reflected image vanishes. Accordingly, when the adjuncts that are products of avidyā are destroyed, the reflected jīvas would also be destroyed. Liberation would then amount to annihilation of the jīva.
+
+**Objection.** We do not say that liberation is destruction of the jīva. When avidyā disappears, the jīva becomes one with Brahman.
+
+**Reply.** A reflection never becomes numerically identical with its original. Even when one understands that the reflected image has no independent existence, and even when the reflecting mirror is removed, ordinary experience does not present the reflection as merging into and becoming the original object.
+
+A person with defective vision may see two moons. When corrective cognition arises - “There are not two moons; there is only one” - no one says that the second moon which appeared has now become one with the first moon. Thus liberation cannot coherently be explained as a reflected jīva becoming numerically identical with Brahman.
+
+There is yet another difficulty. The opponent calls Brahman consciousness itself (*dṛk-svarūpa*) but denies it a distinct cognition as a property; in that sense Brahman does not perform an act of seeing. In every ordinary case of an original and a reflection there is also a third factor, a perceiver who sees the original and the reflection. If jīvas are reflections of Brahman, who is the perceiver of the reflection? Even in the illusion of two moons, someone sees the doubled appearance. In the proposed theory, pure Brahman cannot be that perceiver, avidyā is insentient, and the reflected jīva cannot coherently be the antecedent perceiver that produces its own very superimposition.
+
+**Objection.** The superimposition is beginningless, so no separate cause need be sought. There is no point asking whether Brahman or the jīva caused it.
+
+**Reply.** Then it should not require avidyā either. If a beginningless illusion needs no cause, avidyā is superfluous.
+
+**Objection.** The superimposition is not one single event. There is an endless succession of distinct errors from beginningless time, and therefore avidyā is required as their cause.
+
+**Reply.** If individual reflected jīvas arise within such a succession, the jīva becomes non-eternal. The detailed discussion is to be studied in the *Śrībhāṣya*, the *Śrutaprakāśikā*, and related works.
+</details>

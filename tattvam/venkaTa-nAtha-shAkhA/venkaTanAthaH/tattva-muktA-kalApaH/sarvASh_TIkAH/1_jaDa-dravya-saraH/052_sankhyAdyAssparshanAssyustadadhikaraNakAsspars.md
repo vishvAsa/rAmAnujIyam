@@ -444,3 +444,67 @@ title = "052 सङ्ख्याद्यास्स्पर्शनास�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.52. The qualities perceived in air**
+
+**Mūla — Devanāgarī**
+
+> संख्याद्यास्स्पर्शनास्स्युस्तदधिकरणकास्स्पर्शने गन्धवाहे तेषां द्रव्योपलम्भप्रतिनियतनिजाध्यक्षयोग्यत्वतश्चेत् ।
+> इ(ष्टंत्वं)ष्टस्त्वंशेन चात्मप्रभृतिषु सहते तैः प्रसिद्ध्यन्ति सर्वे तद्बाह्ये व्याप्तिरिष्टा यदि सततगतेरप्यसावस्तु बाह्ये ॥ ५२ ॥
+
+**Translation of the mūla**
+
+If it is objected that number and other qualities belonging to air must likewise be apprehended through touch, because their fitness for perception is tied to that of the supporting substance, we accept part of that consequence. The supposed invariable connection is not established universally: it fails in the self and similar instances, whose nature may be apprehended without all their qualities. If one insists on confining it to other substances, let the continually moving wind itself also fall under the acknowledged external cases.
+
+**Translation of the author's commentary**
+
+The objection to the direct perception of air proceeds as follows. If air is perceived by touch, the two-sense qualities belonging to it—number, size, and the like—must be perceived by touch at the same time. For such qualities are allegedly fit for apprehension precisely when the substance that supports them is fit to be apprehended. The verse concedes that part of the result is welcome. Just as one recognises a single flame or a single stream of water, one can recognise “this is one current of air.” In winds emerging from distinct openings, a careful observer who feels them can recognise two currents, their distinctness, and other quantitative relations.
+
+The extent of air in contact with a particular area of the tactile organ is indeed apprehended, as delimited by that contact. Even in touching a pot, the sense of touch does not reveal the size of those regions that lie outside the area contacted. When wind touches a person and then withdraws, conjunction and separation become evident. If several streams of air reach different parts of one body through openings in reeds or similar channels, relative distance and proximity can also be recognised. Its motion is apparent from the cognition “the wind blows”; otherwise we would have to deny that the flow of a river can be detected by touch. If number and similar qualities are not apprehended when air forms an indistinct or coalescent mass, corresponding failures occur with water too.
+
+The author also defeats the alleged universal rule. A person cognises “I am one,” yet does not thereby apprehend the size of the self; indeed this explains the dispute whether the self is minute, all-pervasive, or coextensive with the body. Other such exceptions occur. Even among external things, an object may be apprehended without one's detecting whether there are two or three. The opponent might restrict his rule to entities outside those acknowledged exceptions. The author responds, with a hint of irony, “then also in the continually moving thing”: according to what is actually experienced, wind too must be included among such external cases. Even the opponent cannot avoid determining these matters by the observed range of apprehension. Here ends the establishment of the direct perception of air.
+
+**Textual note:** The transcript `इ(ष्टंत्वं)ष्टस्त्वंशेन` is visibly corrupt. The English follows the commentary's explanation that part of the objection is admitted (*iṣṭam aṃśena*).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 52 — Not every quality of a perceptible substance must itself be perceived (scans 77–78)**
+
+A further objection is raised. If the tactile organ directly perceives air as a substance, then, the opponent says, its number, size, and other qualities ought to be perceived by touch at the same time. Since the full set of qualities is not experienced, direct perception of air should be rejected.
+
+**Translation of the Subodhinī.** Some parts of this consequence are acceptable. One may judge, for example, that a large gust has blown, so that magnitude and related determinations are experienced in appropriate circumstances. But there is no universal rule requiring that, whenever a substance is known, every single one of its qualities must simultaneously be known. Such a rule would fail even for the self. When the self is recognized in immediate inner awareness through the judgment “I,” not every one of the self's determinations and measures is at once explicitly revealed.
+
+If the opponent limits the proposed rule to external substances and exempted the self, he has no reason not to recognize air as a further legitimate exception. The conditions rendering each quality fit for perception vary. It is enough that the tactile sense presents the presence of air under the proper qualifications; an exhaustive simultaneous apprehension of its qualities is not required. Air is therefore known directly, not solely by an inference from touch to its supposed substrate. This concludes verse 52.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.52 — A Perceived Substance Need Not Have Every Property Perceived**
+
+**Mūla**
+
+> संख्याद्याः स्पर्शनाः स्युः तदधिकरणकाः स्पर्शने गन्धवाहे तेषां द्रव्योपलम्भप्रतिनियत निजाध्यक्षयोग्यत्वतश्चेत् । इष्टं त्वंशे नचात्मप्रभृतिषु सहते तैः प्रसिद्ध्यन्ति सर्वे तद्बाह्ये व्याप्तिरिष्टा यदि सततगतेरप्यसावस्तु बाह्ये ॥ ५२ ॥
+
+**Translation of the verse**
+
+“If the wind is perceived through touch, then its number and other attributes inhering in it should be tangible as well, since their fitness for direct perception is necessarily connected with perception of the substance.” We accept such a rule only in part: in the self and other cases, not all qualities are apprehended along with their bearer. If you restrict the rule to things other than the self, we may equally restrict it to things other than the ever-moving wind.
+
+**Translation of the commentary**
+
+In the preceding verse Svāmi showed that air is directly perceived by the external sense of touch. Here he establishes once more that there is no fault in acknowledging air's perceptibility.
+
+**Objection.** “If air itself is perceptible, its number (*saṃkhyā*), dimension (*parimāṇa*) and other attributes should also be perceived. The rule is that whatever sense perceives an underlying substance also reveals its qualities. Therefore the tactile sense which reveals air must reveal the number and other qualities residing in air. Since these qualities are not perceived, air must not be perceptible.”
+
+**Reply.** This rule holds in certain circumstances but not universally. The eye, apprehending a pot, also sees the pot's dimension and similar attributes; yet it does not see the pot's weight. Weight is not an attribute cognizable by sight, although it belongs to the pot which the eye perceives. Thus the rule already fails as an unrestricted statement. Moreover, everybody directly apprehends his own self as “I” (**अहम्**); there is no dispute about that experience. Yet the self's magnitude, and its merits (*puṇya*) and demerits (*pāpa*), are not directly perceived. They are known through scripture. Therefore it is false that perception of a possessor always implies perception of all its properties.
+
+**Further objection.** “May we not admit your exception for the self while retaining the rule for external objects? In your Vedāntic classification, moreover, weight (*gurutva*), size and similar things are not all independently classified as separate nonsubstances (*adravya*) in the way our system classifies qualities. You cannot therefore rely on the pot as a counterexample. Outside the self the proposed rule remains valid.”
+
+**Reply.** The number of the winds is itself perceptible in experience: we say “One gust of wind blew first; now a second gust is blowing.” Thus we can directly apprehend a numerical distinction in wind. Suppose you reject this experience and maintain that wind's number and other attributes are imperceptible, while confining your rule to everything other than the self. Why may we not restrict the rule further, excluding wind as well? If its operation can be confined to external objects as distinct from selves, it can be confined to external objects *other than wind*. Then wind itself can be directly perceived even if not every feature of wind is directly perceived. Hence there is no obstacle to our view.
+
+The construction is as follows. **गन्धवाहे स्पर्शने सति**, if air is apprehended by touch, **तदधिकरणकाः संख्याद्याः स्पर्शनाः स्युः**, the number and other qualities situated in it must, you say, be tactile, **तेषां द्रव्योपलम्भप्रतिनियत निजाध्यक्षयोग्यत्वतः**, because the direct apprehensibility of the qualities is supposedly bound up with apprehending their underlying substance. This gives the objector's rule. **अंशे तु इष्टम्**—we accept that rule in some cases. But **आत्मप्रभृतिषु ते सर्वे तैः सह न प्रसिद्ध्यन्ति**, in selves and comparable cases all the attributes—merit, demerit and others—are not apprehended together with the things possessing them. The universal rule is therefore unsound. **यदि तद्बाह्ये व्याप्तिरिष्टा**, if you restrict it to things outside the self, **सततगतेः बाह्येऽपि असौ अस्तु**, let us restrict it further to things other than the ever-moving wind. Thus the sensory apprehension of air is vindicated.
+</details>

@@ -219,3 +219,124 @@ title = "006 भेदादिर्दृश्यभावान्न दृ
 
 अयं [[गाव.|भावः ।]]
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.231. Buddhi-sara, verse 6**
+
+**Mūla — Devanāgarī**
+
+> भेदादिर्दृश्यभावान्न दृशि दृशितया दृश्यधर्मा न दृक् चेत्  
+> पूर्वस्मिन्नित्यताद्यैरनियतिविहती वाग्विरोधादि शेषे ।  
+> बाधश्चात्र द्वयोस्स्यात् स्वमत इह च यैस्साध्यते ये च साध्या  
+> नैते मिथ्या विरोधान्न दृशिरविमतेः स्यादभावोऽपि धर्मः ॥ ६ ॥
+
+**Translation of the verse**
+
+If it is argued that differentiation and the like do not belong to consciousness, because these are properties of what is seen, while seeing is not itself a seen object: in the first inference, the proposed reason is inconclusive and contradictions arise from such properties as eternity; in the latter, there is conflict with one's own statement and further defects. Both are also contradicted by valid evidence. Moreover, the properties by which your own thesis is proved, and the properties you seek to prove, cannot be unreal without contradiction. Nor is consciousness identical with them, since they are not undisputed; even an absence, if proposed instead, is a property.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author restates and replies to two forms of inference, affirmative and negative, advanced by the opponent to establish that consciousness is without distinctions or attributes: “Differentiation and the like.” The word “and the like” includes production and related states, and also such characters as being memory or direct experience. One inference runs: “The properties under dispute cannot reside in consciousness, because they are objects of awareness, as visible form and the like are.” Another runs: “Experience is without properties because it is experience.”
+
+He refutes the first by “in the former.” Consider its intended scope. Are such properties as eternity and self-luminosity included in the subject against which the inference is directed, or not? If they are excluded, those very properties, though themselves apprehended, are admitted by you to reside in consciousness. Your reason is accordingly inconclusive. If they are included, you yourself set about proving those properties of consciousness against Buddhists and others, and yet your present reasoning would disprove them. This contradicts your own established position.
+
+The second inference is rejected by “conflict with one's speech and the rest.” “The rest” includes an unestablished reason, contradiction by the evidence, and violation of the accepted doctrine. Here too the response proceeds by alternatives. When the opponent asserts that consciousness has no attributes, do the reason and the probandum—both themselves expressed as properties—inhere in consciousness, or do they not? If they do, the assertion contradicts the very words by which it is made. If they do not, the reason cannot qualify the subject and is therefore unestablished in that subject; the property to be established likewise fails to qualify it, and the conclusion is contradicted. By rejecting both properties, which are indispensable to his own established teaching, the opponent abandons that teaching as well.
+
+There is a further dilemma, expressed in the following Sanskrit verse:
+
+> सत्यधर्मनिषेधे स्याद्घटादेस्सत्यधर्मता ।  
+> सत्येतरनिषेधे तु दुस्तरं सिद्धसाधनम् ॥
+>
+> “If the denial concerns a real property, pots and other things would possess real properties. If it concerns a property other than a real one, the argument merely establishes what has already been conceded.”
+
+“And both are contradicted” means contradicted by perception, inference, and scripture. The author then returns to a dilemma common to both inferences, beginning “in your own position.” Those characteristics used as proofs or offered as conclusions in your doctrine—are they different from the nature of consciousness or not? If different, are they real or unreal? If real, the difficulties already stated return, whether you include or exclude them from the proposed denial. “They are not unreal” rejects the other alternative. That would entail the contrary properties, such as impermanence and insentience, and would violate your own system; “because of contradiction” points to these defects.
+
+“Nor is consciousness [identical with them]” dismisses the claim that they are not different from consciousness. “Since they are disputed” gives the reason, involving incompatible properties: the essential nature of experience is acknowledged on both sides, whereas attributes such as eternity are precisely the disputed propositions. These cannot simply be identical.
+
+An opponent may respond that all proposed proofs and probanda in this doctrine are merely **absences of the opposed properties**, not positive attributes; thus one may reason validly without compromising the attributelessness of consciousness. The author replies, “Even an absence may be a property.” Reasons and probanda consisting of particular absences fall under the same alternatives about their inclusion or exclusion from the thesis, their reality or unreality, and their connection or lack of connection to the subject; the appropriate defects recur. Thus ends the establishment that consciousness possesses properties (verse 6).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 6 — Consciousness possesses differentiating characteristics**
+
+**Sanskrit mūlam (parallel Devanāgarī witness; original source and electronic editions may differ):**
+
+> भेदादिर्दृश्यभावान्न दृशि दृशितया दृश्यधर्मा न दृक् चेत् पूर्वस्मिन्नित्यताद्यैरनियतिविहती वाग्विरोधादि शेषे ।  
+> बाधश्चात्र द्वयोस्स्यात् स्वमत इह च यैस्साध्यते ये च साध्या नैते मिथ्या विरोधान्न दृशिरविमतेः स्यादभावोऽपि धर्मः ॥ ६ ॥
+
+
+
+A further nondualist argument seeks to establish that consciousness can have no differences or other attributes. Its proponents distinguish the **seer** (*dṛk*), or consciousness, from the **seen** (*dṛśya*), everything appearing as its object. Difference and every other distinguishable property, they claim, are seen and therefore cannot belong to pure seeing. The proposed inference is “Difference and similar characteristics are not properties of consciousness, because they are seen.” Another formulation makes consciousness itself the subject: “Consciousness possesses no such characteristics, because it is the seer.”
+
+The underlying premise is that the seer cannot be seen and that the seen cannot be the seer. If consciousness possessed an attribute different from its own pure nature, that attribute would be among the seen and would supposedly be incompatible with the self-luminous seer. The commentator notes that the opponents use words such as *dṛk*, *saṃvit*, *anubhūti*, *cit* and *jñāna* for what they take to be the same featureless Brahman.
+
+These inferences fail. The opponent explicitly accepts consciousness as **eternal**. Eternity is a determinable characteristic; if the proposed rule excludes every determinable property from consciousness, it excludes eternity too. But if one admits eternity as an attribute of consciousness, the argument's universal claim is refuted by an accepted counterexample. If one denies that eternity belongs to consciousness, one's own premise that consciousness is eternal is contradicted.
+
+The second inference incurs a still more direct inconsistency. It mentions consciousness as its subject and predicates of it the proposed reason and conclusion. In making the assertion, the speaker thus uses precisely the distinctive relations which the assertion says can never pertain to consciousness. There is a conflict with the act of reasoning itself.
+
+Both inferences are also blocked by attributes the opponent cannot simply abandon: truth, eternity and, on the opponent's theory, unity. If he denies those, he relinquishes his own doctrine. If he calls them merely false, he renders the claimed truth or eternity of consciousness itself false, again contradicting his doctrine. If he claims that they are simply identical with consciousness, the issue under dispute has been assumed away: these are precisely the determinations whose status is contested. If one redescribes them as absences rather than positive properties—for example, eternity as absence of non-eternity—an absence still qualifies its subject. Even a negative determination is a determination. Hence consciousness is not proven to be wholly without attributes.
+
+**Collation from the independently transcribed Kannada page 231.** The first opposing inference is compromised by the opponent’s admission that consciousness has eternity as a characteristic: the presence of the proposed reason (*dṛśyatva*, being apprehensible as a determination) is compatible with the negation of the desired conclusion, producing deviation (*vyabhicāra*), or else the assertion conflicts with the opponent’s acknowledged doctrine (*virodha*). The second inference also uses consciousness as a specified subject and invokes both a reason and a property to be proved; thus its formulation itself defeats an absolute prohibition on determinations. Both are further contradicted by the admitted reality, eternity, and unity of consciousness, or by the impossibility of treating the opponent's own asserted reasons and conclusions as wholly unreal. Making their alleged qualifications negative rather than positive does not help: absence (*abhāva*) is still a characteristic predicable of a substrate.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.6 — Attempts to deny all attributes in cognition refute themselves**
+
+**Sanskrit mūla**
+
+> भेदादिर्दृश्यभावात् न दृशि, दृशितया दृश्यधर्मा न दृक् चेत्  
+> पूर्वस्मिन् नित्यताद्यैरनियतिविहती, वाग्विरोधादि शेषे ।  
+> बाधश्चात्र द्वयोः स्यात्, स्वमत इह च यैः साध्यते ये च साध्याः  
+> नैते मिथ्या विरोधात् न दृशिरविमतेस्स्यादभावोऽपि धर्मः ॥ ६ ॥
+
+**English translation of the verse**
+
+If it is argued, “difference and the like do not belong to cognition because they are objects of cognition; cognition, being the seer, cannot possess properties that are seen,” then the first inference is defeated by deviation through eternality and similar properties, while the second incurs contradiction with one's own words and related defects. Both are also contradicted in their very subject, for in one's own doctrine the reasons and the properties to be proved must themselves be admitted there. These cannot be dismissed as unreal without contradiction. Nor, since the nature of cognition itself is not in dispute, can these properties simply be identified with cognition; even absence would then have to be admitted as a property.
+
+**English translation of the commentary**
+
+In the preceding verse the objection that cognition cannot be many was answered by establishing that the cognition belonging to each self is distinct. Here Svāmi refutes a further Advaita argument: cognition itself is the self, there is no self distinct from cognition, cognition itself is Brahman, and Brahman has no attributes; therefore plurality and other properties cannot be admitted in cognition.
+
+**Syntactical explanation.** If it is said that **भेदादिः**, difference and other properties, are **न दृशि**, not present in cognition, because they have **दृश्यभावात्**, the status of being objects of experience and hence are insentient; and if it is further argued that **दृक्**, cognition, **दृशितया**, by virtue of being the seer or cognition, **दृश्यधर्मा न**, cannot possess properties that themselves are objects of cognition, then the first inference suffers **नित्यताद्यैरनियतिविहती**, deviation and contradiction with one's own doctrine because of eternality and similar properties. In the second inference there arise **वाग्विरोधादि**, contradiction with one's own assertion and related defects. Moreover, in both inferences there is **बाधः**, contradiction, because the very reasons by which the conclusions are proved and the very conclusions that are to be proved must, according to the Advaitin's own doctrine, in some sense be present in the subject, cognition. Nor may these be declared unreal, because that generates further contradiction. They also cannot simply be said to be the very essence of cognition, since the nature of cognition itself is not disputed. Even if eternality were construed negatively, as an absence, that absence would still have to be admitted as a property of cognition.
+
+The intended Advaita inferences are:
+
+> भेदादिः न दृग्धर्मः, दृश्यत्वात् ।
+
+“Difference and the like are not properties of cognition, because they are objects of cognition,”
+
+and
+
+> चैतन्यं न दृश्यधर्मवत्, दृक्‌त्वात् ।
+
+“Consciousness does not possess properties that are objects of cognition, because it is the seer.”
+
+By such inferences the Advaitin seeks to establish that cognition has no properties at all.
+
+Svāmi points out defects. In the first inference there is *vyabhicāra*, deviation, in such properties as eternality and unity. Advaitins themselves accept these as belonging to consciousness. In these cases the proposed conclusion—“this is not a property of cognition”—is absent, while the reason “being an object of cognition” is present. Hence the reason deviates.
+
+There is also **विहतिः**, contradiction with the opponent's own doctrine. If eternality and similar properties are admitted in the Advaitin's system but then proved not to belong to cognition, the inference directly conflicts with the very system in whose defense it is offered.
+
+The second inference, which seeks to establish that cognition has no properties that are objects of experience, is likewise defective. If cognition is admitted to be eternal, but eternality is denied to belong to it, one's own assertion is contradicted. Further, if the reason **दृक्‌त्वम्**, “being cognition or the seer,” is admitted to exist in the subject cognition, then by admitting that very property one has already admitted that cognition possesses a property. If it is not admitted, the reason is absent from the subject and there is *svarūpāsiddhi*.
+
+The same applies to the conclusion **दृश्यधर्माभावः**, “absence of properties that are objects of cognition.” If this absence is admitted in the subject, cognition is again admitted to possess a property. If the conclusion is not present in the subject, the inference suffers *bādha*, contradiction. Thus either way the argument fails.
+
+In short, whatever reasons are used and whatever conclusions are to be established must be admitted in the subject if the inference is to function at all. But then the assertion that cognition has no properties is already contradicted. If the reason is not present in the subject, there is non-establishment; if the conclusion is not present there, there is contradiction.
+
+The Advaitin may reply: we admit properties such as eternality in cognition and thus avoid deviation and the other defects. We also admit the proposed reason and conclusion in the subject. But all these properties are ultimately unreal. Therefore our doctrine that cognition possesses no real attributes is not contradicted, and the inferential defects do not arise.
+
+Svāmi answers that if eternality and the like are unreal in cognition, cognition would effectively be non-eternal. Likewise, if the conclusion “absence of insentient properties in cognition” is unreal, then insentient properties would have to be admitted in cognition.
+
+The opponent responds that eternality and the like are not different from cognition; they are simply cognition's own nature. Cognition therefore does not become non-eternal. Similarly, the conclusion “absence of cognized properties” is not a property distinct from the substantive cognition; it is cognition itself. Hence no contrary property need be imposed upon cognition.
+
+The answer is that if these so-called properties are identical with the very nature of cognition, there could be no dispute about whether cognition is eternal or non-eternal. The existence of cognition is already admitted by both parties; what is disputed is whether it possesses eternality or non-eternality. If eternality were simply cognition itself, it would be manifested whenever cognition is manifested, and the debate would never arise. Therefore cognition must be said to possess eternality as a property distinct in the relevant sense from its bare nature. In that case the defects already stated return.
+
+A final reply may be attempted: eternality is merely the absence of non-eternality, a negative entity. We deny only positive attributes in cognition, so admitting a negative property causes no problem.
+
+That does not help. Even if eternality is taken as an absence, admitting that negative entity in cognition still amounts to admitting that cognition is qualified by a property. This contradicts the thesis that cognition is wholly without properties. Nor is it the Advaitin's doctrine that every absence is simply identical with the substantive in which it occurs.
+</details>

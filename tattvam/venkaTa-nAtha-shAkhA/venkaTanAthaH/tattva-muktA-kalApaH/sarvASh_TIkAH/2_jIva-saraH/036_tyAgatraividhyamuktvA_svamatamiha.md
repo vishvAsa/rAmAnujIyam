@@ -421,3 +421,117 @@ title = "036 त्यागत्रैविध्यमुक्त्वा 
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.106. Sāttvika renunciation and obligatory action (verse 36)**
+
+**Mūla — Devanāgarī**
+
+> त्यागत्रैविध्यमुक्त्वा स्वमतमिह जगौ सात्त्विकं त्यागमीशस्तस्माद्वर्णाश्रमादित्यजनमपदृशां तामसं मोहमूलम् ।  
+> योगारूढस्य कर्भच्यवनमपि तदा सह्यमङ्ग्यर्थवाक्यैर्योगं त्वत्याश्रमिभ्यः परममिति वचो वक्ति मोक्षाश्रमेण ॥ ३६ ॥
+
+**Translation of the mūla**
+
+Having taught the three varieties of renunciation, the Lord declares *sāttvika* renunciation to be his own teaching. Hence abandonment of prescribed caste-and-stage duties is delusion-born *tāmasa* renunciation. If a yogin absorbed in meditation temporarily ceases external action, scriptural statements about the primacy of meditation tolerate this. A passage praising the discipline of those beyond ordinary stages refers to the superior liberation-discipline, not abandonment of duty.
+
+**Translation of the author's commentary**
+
+To refute the rival's proposal, the author distinguishes kinds of renunciation. The Lord's own view is expressed in the Gītā passage beginning:
+
+> एतान्यपि च कर्माणि ।
+
+“Even these actions ...” and the declaration beginning:
+
+> कार्यमेव ।
+
+“As obligatory duties alone ...” These prescribe renunciation of attachment rather than renunciation of prescribed duties. The saying that abandonment “from delusion is *tāmasa*” explains the faulty behavior of those who misunderstand scripture. What if one wholly absorbed in yogic concentration is unable even to notice the time for a rite and therefore omits it? “Of one established in yoga” answers that a mind completely withdrawn from external things is not deliberately abandoning duty. Such unintentional omission does not stain even someone who has emerged from contemplation; still less one in absorption. Statements that ritual is an ancillary of meditation establish the superiority of the principal aim. When principal and auxiliary cannot both be performed at a particular instant, loss of the auxiliary does not constitute an offense to the principal.
+
+The statement that a highest and purifying discipline was taught to persons transcending the stages is taken to praise a superior form of religious discipline found in the liberation-stage. Otherwise the qualifying words in the expression would be redundant. It does not teach universal abandonment of prescribed dharma. [End of verse 36.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 36 — Renunciation concerns attachment to fruits, not the abandonment of duty (scans 135–136)**
+
+A further objection proposes that those who seek nothing but Brahman should wholly abandon the prescribed duties of their life stations. The author replies by citing the Lord's own distinction among the three forms of renunciation: *sāttvika*, *rājasa*, and *tāmasa*. The preferred renunciation is the pure kind, in which an agent gives up appropriation of agency and desire for the reward, not the duty itself.
+
+**Cited Bhagavad Gītā passages:**
+
+> नियतस्य तु संन्यासः कर्मणो नोपपद्यते ।  
+> मोहात्तस्य परित्यागस्तामसः परिकीर्तितः ॥
+
+**Translation:** Abandonment of obligatory action is improper; its abandonment through delusion is declared dark or *tāmasa*.
+
+> कार्यमित्येव यत्कर्म नियतं क्रियतेऽर्जुन ।  
+> सङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः ॥
+
+**Translation:** When an obligatory act is performed simply because it ought to be done, with attachment and fruit renounced, O Arjuna, that renunciation is held to be pure.
+
+The Lord similarly declares that sacrifice, charity, and austerity should not be abandoned. Consequently a person who discards the prescribed acts merely because of misunderstanding is not thereby practicing spiritual renunciation, but the very form condemned as dark and arising from ignorance.
+
+What of a yogin who has entered a state of deep absorption and does not outwardly perform such actions during that period? In that condition he is actively engaged in the principal contemplative discipline; the subsidiary acts do not stand apart as immediately executable duties at every instant of absorption. That condition does not prove that the aspirant has rejected the rites in principle. They retain their recognized function as auxiliaries to the higher yoga.
+
+A passage of the Śvetāśvatara Upaniṣad referring to persons described as *atyāśramins* is sometimes taken to praise abandonment of all āśramas. The commentator considers the form of the word. It is not an expression meaning people “outside” all life stations; the compound may be understood as those possessing the foremost or excellent āśrama, with *ati* functioning as a term of praise. On this interpretation it designates renunciants in the recognized fourth āśrama rather than persons who abandon the scriptural order altogether. Thus neither the verse nor the cited Upaniṣadic expression establishes the unrestricted abandonment of prescribed duties. Such duties, as appropriate to the practitioner's condition, remain accessories of Brahma-vidyā throughout embodied life. This concludes verse 36.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.36 — Sāttvika renunciation does not mean abandoning prescribed duties**
+
+**Sanskrit mūla**
+
+> त्यागत्रैविध्यमुक्त्वा स्वमतमिह जगौ सात्त्विकं त्यागमीशः  
+> तस्माद्वर्णाश्रमादित्यजनमपदृशां तामसं मोहमूलम् ।  
+> योगारूढस्य कर्मच्यवनमपि तदा सह्यमङ्ग्यर्थवाक्यैः  
+> योगं त्वत्याश्रमिभ्यः परमिति वचो वक्ति मोक्षाश्रमेण ॥ ३६ ॥
+
+**English translation of the verse**
+
+“Having taught the threefold nature of renunciation, the Lord declared sāttvika renunciation to be His approved form. Therefore the abandonment of duties belonging to varṇa and āśrama by those of faulty understanding is tāmasa, because it is rooted in delusion. If one established in yoga happens at that time to omit an action, this is tolerable because the statements concerning the limbs are subordinate to the principal upāsanā. And the text that teaches the supreme yoga to the *atyāśramins* refers to those in the highest, liberative āśrama.”
+
+**English translation of the commentary**
+
+Svāmi reinforces the preceding conclusion that prescribed varṇāśrama duties are not to be abandoned, by explaining the meaning of sāttvika *tyāga*.
+
+**Objection.** Some texts say that exclusive devotees renounce karmas. Does that not conflict with the claim that karma is an auxiliary to vidyā?
+
+**Reply.** When paramaikāntins are said to renounce, the intended renunciation is sāttvika tyāga, not abandonment of the action itself. Sāttvika renunciation consists in relinquishing three notions: attachment to the fruit, the egoistic idea “I am the independent agent,” and possessiveness or the idea “this action and its result are mine.” Bhagavān approves this form of renunciation in the Gītā; He does not command abandonment of prescribed action.
+
+The Gītā says:
+
+> मोहात् तस्य परित्यागस्तामसः परिकीर्तितः
+
+“Abandonment of that duty through delusion is declared to be tāmasa.”
+
+And:
+
+> कार्यमित्येव यत्कर्म नियतं क्रियतेऽर्जुन ।  
+> सङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः ॥
+
+“That prescribed action which is performed simply because it ought to be done, O Arjuna, abandoning attachment and also the fruit - that renunciation is regarded as sāttvika.”
+
+Thus deliberate omission of varṇāśrama duties through delusion is tāmasa, whereas performance accompanied by the proper renunciation is an auxiliary to vidyā.
+
+**Objection.** When a yogin is absorbed in samādhi, he may lose awareness of time and fail to perform a prescribed act at its proper moment. Does this not show that abandonment of karma is unavoidable and therefore cannot always be called tāmasa?
+
+**Reply.** One absorbed in yoga is not intentionally rejecting the duty. His mind is withdrawn from external matters, and the omission is involuntary. An unintentional lapse of this kind does not have the character of deliberate tamasic abandonment. If involuntary omissions occurring even outside deep meditation do not carry the same blame as intentional rejection, still less does a lapse during samādhi.
+
+**Objection.** But if karmas are auxiliaries to vidyā, how can the principal yoga continue while its limbs are omitted?
+
+**Reply.** The scriptural statements make the karmas limbs of the clear, sustained upāsanā. When there is a practical conflict between an auxiliary and the principal state of yogic absorption, preserving the principal takes precedence; omission of the limb at that moment is therefore not a fault.
+
+**Objection.** A text says:
+
+> अत्याश्रमिभ्यः परमं पवित्रं प्रोवाच
+
+“He taught the supreme purifier to those beyond the āśramas.”
+
+Does this not show that Brahma-vidyā belongs to persons outside the varṇāśrama system, who therefore perform no such duties?
+
+**Reply.** Here *atyāśramin* does not mean one who has abandoned or stands outside all āśramas. It denotes one established in the highest āśrama, namely sannyāsa. Śrībhāṣya makes this clear. Hence prescribed duties remain auxiliaries to Brahma-vidyā, and they are to be performed with sāttvika renunciation.
+</details>

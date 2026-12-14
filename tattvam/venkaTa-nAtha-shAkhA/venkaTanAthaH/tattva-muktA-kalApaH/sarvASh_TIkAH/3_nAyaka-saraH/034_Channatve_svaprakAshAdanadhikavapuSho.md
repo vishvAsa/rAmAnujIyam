@@ -506,3 +506,107 @@ title = "034 छन्नत्वे स्वप्रकाशादनधि
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.179. Nāyaka-sara, verse 34**
+
+**Mūla — Devanāgarī**
+
+> छन्नत्वे स्वप्रकाशादनधिकवपुषो ब्रह्मणः स्यादभावो  
+> भावानां छादनं हि स्फुरणविलयनं तस्य वोत्पत्तिरोधः ।  
+> मिथ्या दोषाद्भूमोक्तौ कथमधिकरणं सत्यमित्येव वाच्यं  
+> नाधिष्ठानानवस्था भवतु तव यथा नास्त्यविद्याऽनवस्था ॥ ३४ ॥
+
+**Translation of the verse**
+
+If Brahman, whose essence is nothing beyond its own self-luminosity, were concealed, Brahman would cease to be. Concealment of an existent thing means either the destruction of its manifestation or prevention of manifestation from arising. If error is attributed to an illusory defect, why must the substrate alone be real? Just as you dismiss an infinite regress of ignorance, so you should not invoke an infinite regress of substrates.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author further criticizes the alleged concealment of Brahman. Pots and other objects, because their manifestation is distinguishable from their nature, may be concealed by causes that interrupt their being revealed. Brahman, however, is not so constituted. The words “concealment of existents” develop the consequence of nonexistence through a dilemma. Concealment may mean that a manifestation already arisen is destroyed or that a manifestation not yet arisen is prevented from arising. In the first case the self-luminosity of Brahman is destroyed; in the second there must be an illumination distinct from Brahman's inherent nature, which has yet to arise. Such a supposition cannot stand. If the opponent introduces an additional, cognition-dependent illumination, that too cannot be destroyed before its occurrence; only prevention of its arising could be meant. But if ignorance obstructs the arising of the very mental modification that is supposed to cancel ignorance, how could the modification arise? If ignorance has already been dispelled by something else, what is left for the modification to accomplish? To say that the mental modification comes into existence by itself removing the ignorance preventing its existence is circular: each is made the prior cause of the other.
+
+Having rejected concealment, the author likewise rejects the corresponding projection of an illusory world through “illusory.” In recognized cases of error the substratum and the causes of error are real, while the falsely superimposed object is not. Thus, when confronting a Buddhist advocate of groundless illusion, how can the non-dualist insist that every illusion must possess a real substratum but at the same time declare the defective condition that produces the illusion itself illusory? If the substratum is illusory, the opponent says, another substratum would be needed for its superimposition, leading to an endless regress. Yet the same argument applies if the condition of error is itself illusory: some further defect would be required to account for imagining it, and so on. If no unacceptable regress occurs in the case of the defect because ignorance is beginningless either in its own nature or as an uninterrupted succession, the very same explanation could be offered for the substrate. The regress cannot discriminate between them.
+
+The opponent might insist that Brahman's reality is not merely posited to prevent an illusion without a substrate, but is accepted because revelation declares:
+
+> सत्यं ज्ञानमनन्तं ब्रह्म ।
+
+‘Brahman is reality, knowledge, infinity.’ But then the material cause of the world which the opponent takes as a defect must likewise be accepted as real and enduring, since scripture teaches:
+
+> गौरनाद्यन्तवती सा जनित्री भूतभावनी ।
+
+‘That Cow, without beginning or end, is the productive mother who brings beings forth,’
+
+and:
+
+> अव्यक्तं कारणं यत्तन्नित्यं सदसदात्मकम् ।
+
+‘The unmanifest cause is eternal, consisting of existence and nonexistence [in its causal and effectual conditions].’ Such passages establish the endurance of material nature through different times. If a saying about the dissolution of the cosmic illusion at the end is cited as demonstrating its destruction, the actual point is the ending of a person's bondage to that nature, not the destruction of the nature itself. Nor does the word *māyā* mean falsity by its mere usage; it is intelligible as the cause of a marvellous creation. Otherwise statements such as:
+
+> देवमायेव निर्मिता । तेन मायासहस्रं तत् ।
+
+‘Formed as though by divine marvel’; ‘By him a thousand marvels ...’,
+
+would be contradicted. No recognized instance of shell-silver and similar perceptual error uses *māyā* as a direct synonym for falsehood. Nor do the authorities who compile Sanskrit vocabulary in ordinary or Vedic usage list *māyā* as equivalent to *mithyā*.
+
+In the phrase:
+
+> अनृतेन हि प्रत्यूढाः ।
+
+‘Indeed they are concealed by untruth,’
+
+the word *anṛta* does not refer to the material source of the world but to unrighteous action opposed to *ṛta*, which here means action without attachment to results. Even if the expression did concern the universal cause, it could be interpreted in another sense, just as the word *asat* applied to Brahman elsewhere is interpreted suitably. This also explains passages such as:
+
+> नासदासीन्नो सदासीत्तदानीम् । न सत्तन्नासदुच्यते ।
+
+‘There was then neither non-being nor being’; ‘That is called neither being nor non-being.’ They refer to the cessation of the individual divisions signified by those terms at dissolution; they do not justify treating the cause as unreal or absolutely unlike real being. Thus ends the demonstration that the proposed concealment and projection are untenable (verse 34).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 34 — The concealment and projection functions of avidyā (scans 220–221)**
+
+Two functions are attributed to *avidyā*: **concealment (*āvaraṇa*)** of Brahman's nature and **projection (*vikṣepa*)** of the world of differences. The commentator argues that neither function is coherent on the terms of the doctrine. A thing fails to appear either because the conditions for its manifestation are absent or because the thing does not yet exist. But Brahman is defined as **self-revealing consciousness**, and its existence is eternally established. If its self-revealing nature is removed so completely that it becomes hidden, what is left of the proposed pure consciousness? If its revelation is not removed, the concealment has not been achieved. Ordinary language of a covering object cannot be carried over unchanged to a reality which is allegedly nothing but continuous self-manifestation.
+
+The projected appearance creates a different difficulty. In a rope–snake error there is a genuine substratum, an erroneous imputation, a common feature, and some defect such as insufficient illumination. If a **completely unreal defect** is allowed to produce illusion without any real condition, why must the substratum itself be real? The opponent may answer that a false substratum would need a further real substratum, and that the process would then continue without end. But the critic points out that the proposed **false avidyā** faces exactly the same problem. If each instance of false ignorance is itself a projection requiring a further ignorance to project it, an infinite sequence follows. If the opponent permits avidyā itself to be unreal without a separate projector, the same concession appears available for the alleged substratum. The argument then threatens to empty even Brahman of demonstrable reality and approaches the radical negation associated with the Mādhyamika view.
+
+The opponent cannot arbitrarily declare one member of an imagined series unproblematic and another impossible when the underlying logic is the same. Thus neither concealment of an absolutely self-revealing Brahman nor projection through a wholly unreal ignorance has been adequately explained. Verse 34 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.34 — Concealment of pure self-luminosity would amount to the destruction of Brahman**
+
+**Sanskrit mūla**
+
+> छन्नत्वे स्वप्रकाशादनधिकवपुषो ब्रह्मणः स्यादभावः  
+> भावानां छादनं हि स्फुरणविलयनं तस्य वोत्पत्तिरोधः ।  
+> मिथ्यादोषाद् भ्रमोक्तौ कथमधिकरणं सत्यमित्येव वाच्यं  
+> नाधिष्ठानानवस्था भवतु, तव यथा नास्त्यविद्यानवस्था ॥ ३४ ॥
+
+**English translation of the verse**
+
+If Brahman, whose nature is nothing beyond self-luminosity, were concealed, Brahman's very non-existence would result. For the concealment of an existent thing is either the cessation of its manifestation or the prevention of that manifestation from arising. And if error is said to arise from a false defect, why must its substratum alone be declared real? Let there be no infinite regress in the case of an unreal substratum, just as on your own theory there is supposedly no infinite regress in the case of avidyā.
+
+**English translation of the commentary**
+
+This verse argues that concealment (*tirodhāna*) cannot coherently be attributed to Brahman.
+
+Brahman is self-luminous, and according to the Advaitin it possesses no real attributes or distinguishing features. If Brahman had additional features, one might try to say that avidyā concealed those features while Brahman's bare nature still appeared. Just as the shell itself may appear while its distinctive shell-nature does not, producing the error “this is silver,” perhaps Brahman's nature might appear while its special characteristics remain hidden and the world appears in error.
+
+But Brahman is supposed to be without distinctions. If Brahman itself is concealed, the result would be the destruction or non-manifestation of Brahman itself, because Brahman is nothing but luminosity on this account.
+
+For an existent thing, concealment can mean one of two things: either its manifestation ceases, or the arising of its manifestation is prevented. Since Brahman is itself of the nature of manifestation or luminosity, the cessation of its manifestation would amount to the cessation of Brahman. And since Brahman is eternal and self-luminous, its manifestation has no temporal origination that could be prevented. Thus neither sense of concealment applies.
+
+The claim that Brahman is concealed by avidyā and that error therefore arises is further problematic. If avidyā, the defect producing error, is real, then two realities—Brahman and avidyā—must be accepted, and Advaita is compromised. If the defect called avidyā is unreal, then why insist that the substratum (*adhiṣṭhāna*) of error must be real? One could equally say that the substratum itself is unreal.
+
+The Advaitin may object that if the substratum is imagined, another substratum is needed for that imagination; if that too is imagined, yet another is required, leading to infinite regress. Svāmi replies that whatever method the Advaitin uses to avoid infinite regress in the case of an unreal avidyā can equally be used for an unreal substratum. Advaitins themselves give several answers in order to avoid regress in the case of avidyā: they speak of avidyā as beginningless in its own nature, as itself the source of other superimpositions without needing another defect behind it, as something whose logical inexplicability is not counted as a fault, and as beginningless in a stream or succession. If such replies are allowed for avidyā, parallel replies could be made for an unreal substratum.
+
+The commentary directs the reader to recall the verse beginning with *svarūpānāditvam*, attributed to Ammāl, in this connection.
+
+In ordinary experience error arises from real defects. If one abandons that rule and admits an unreal avidyā as the defect producing error, then, contrary to ordinary rules, there is no principled reason not to allow the substratum of error to be unreal as well. That is the intended force of the verse.
+</details>

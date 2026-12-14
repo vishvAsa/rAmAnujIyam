@@ -735,3 +735,111 @@ title = "037 साङ्ख्यैस्त्रेधोक्तमन्�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.37. Why the internal organ is one, not three or four**
+
+**Mūla — Devanāgarī**
+
+> सांख्यैस्त्रेधोक्तमन्तःकरणमिह मनोबुद्ध्यहङ्कारभेदाच्
+> चित्तं चान्ये चतुर्थं विदुरुभयमसत्तादृशश्रुत्यभावात् ।
+> तत्तत्तत्त्वोक्तिमात्रं न हि करणभिदामाह कॢप्तिस्तु गुर्वी
+> बुद्ध्याद्याख्या निरूढा क्वचिदिह मनसो वृत्तिवैचित्र्ययोगात् ॥ ३७ ॥
+
+**Translation of the mūla**
+
+The Sāṅkhyas divide the internal instrument into three—mind, intellect and egoity; others recognize *citta* as a fourth. Neither account is established, because no scriptural testimony proves such a distinction. The mere naming of distinct principles does not show that they are different instruments, and their postulation as such is burdensome. Designations such as “intellect” are well established in certain contexts because of the diversity of the mind's operations.
+
+**Translation of the author's commentary**
+
+Among the senses already enumerated, there is truly only one internal organ. The Sāṅkhyas, however, say:
+
+> करणं त्रयोदशविधम् ।
+
+“The instrument is of thirteen kinds.”
+
+And:
+
+> अन्तःकरणं त्रिविधं दशधा बाह्यं त्रयस्य विषयाख्यम् ।
+
+“The internal instrument is threefold and the external is tenfold; the objects belong to the three.”
+
+Others speak of *citta* as yet another, fourth internal organ. The author repeats these positions in “according to the Sāṅkhyas” and rejects both as unsupported by evidence through “neither is valid.” Does scripture establish the difference, or must it be postulated by reasoning? As to the first possibility, the author denies the existence of a corresponding scriptural statement with “no such revelation.”
+
+Someone points out that these other three principles are listed after mind in the sequence of principles, alongside earth and the other categories, in the *Subāla Upaniṣad*. The author answers by “mention of the respective principles.” The mere mention of a thing in a list of principles, or merely listing it alongside mind, does not establish that it is a separate organ. Otherwise primordial matter and the other listed entities would also become organs.
+
+The second possibility—logical postulation—is rejected by “the assumption is burdensome.” Other thinkers, too, speak of distinct operations of a single mind, corresponding to memory and present experience, or to determination and uncertainty. And scripture says, beginning with desire and resolve:
+
+> कामः सङ्कल्पः ... एतत्सर्वं मन एव ।
+
+“Desire, resolve ... all this indeed is mind.”
+
+The common predication here is comparable to expressions such as “life is clarified butter.” Desire and determination are, in strict truth, attributes of the individual person. Thus differences in mental functioning, ordered by the varying causal conditions of the individual's cognitive states, do not justify postulating different internal instruments.
+
+An objector may cite the scripture which first enumerates the five cognitive organs, beginning “the eye and what is to be seen are Nārāyaṇa,” and then states:
+
+> मनश्च मन्तव्यं च नारायणः । बुद्धिश्च बोद्धव्यं च नारायणः । अहङ्कारोऽहङ्कर्तव्यं च नारायणः । चित्तं च चेतव्यं च नारायणः ।
+
+“The mind and what is to be thought are Nārāyaṇa; intellect and what is to be known are Nārāyaṇa; egoity and what is to be apprehended as 'I' are Nārāyaṇa; *citta* and what is to be mentally attended to are Nārāyaṇa.”
+
+Immediately afterward the organs of action are likewise taught. Since intellect and the others appear in the middle of a group of instruments, perhaps they should also count as such, by applying a principle of interpretation based on the predominant members of an enumeration. The author responds with “designated intellect and the like.” Thus the commentary states:
+
+> अध्यवसायाभिमानचिन्तावृत्तिभेदान्मन एव बुद्ध्यहङ्कारचित्तशब्दैर्व्यपदिश्यते ।
+
+“The very mind is designated by the terms *buddhi*, *ahaṃkāra* and *citta* on account of the differences in its operations of determination, self-reference and reflection.”
+
+Therefore even the listing of these items after mind and through *citta* among the principles can be understood as a listing of mind itself distinguished by particular operations. Nor is *citta* taught as an additional independent principle in scriptural accounts of creation and dissolution. The opening commentary on the first aphorism, which begins “It is this egoity that causes excessive pride of birth and contempt for others,” concerns a different issue: refuting the claim that the referent of “I” must be rejected. Even granting the alternative interpretation, there is no contradiction, since egoity may cause pride indirectly or merely by assisting in its production. Thus ends section 37: the rejection of a multiplicity of internal instruments.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 37 — There is one inner organ, mind, not three or four independent inner organs (scan 61)**
+
+After treating the external senses, the author turns to the internal organ (*antaḥkaraṇa*). The Sāṅkhya reckons three internal organs—mind (*manas*), intellect (*buddhi*), and ego-making (*ahaṃkāra*)—as separate categories. Certain teachers of Yoga add *citta* as a fourth inner organ. The commentary declares that neither enumeration is established as a collection of separately existing internal faculties.
+
+**Cited Sanskrit expressions:**
+
+> साङ्ख्यैस्त्रेधोक्तमन्तःकरणमिह मनोबुद्ध्यहङ्कारभेदात् ।  
+> चित्तं चान्यैश्चतुर्थं ... ।
+
+**Translation of the Subodhinī.** These divisions are not warranted by distinct scriptural testimony. A text may mention mind, thought, intellect, and what is to be thought, without thereby asserting that there must be a different material faculty for every designation. For example, passages of the *Subāla Upaniṣad* ascribe the mind and what is thought, or *citta* and what is cognized, to Nārāyaṇa; these statements enumerate functions and their objects, not separate internal substances. To multiply entities solely on the strength of differing names produces an unnecessary burden of postulation (*gaurava*).
+
+The different names arise from different activities and states (*vṛtti-bheda*) of mind. The śruti enumerates desire, resolve, doubt, faith, and further mental acts, and then says:
+
+> कामः सङ्कल्पो विचिकित्सा श्रद्धा ... सर्वं मन एव ।
+
+**Translation:** “Desire, determination, doubt, faith ... all of these are mind itself.”
+
+Consequently *buddhi* (discernment), *abhimāna* (self-appropriating or egoic judgment), *citta*, and the other designations refer to the varying operations of the one internal faculty. They are not additional organs with separately postulated substances. The inner organ is one: *manas*. This concludes verse 37.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.37 — Mind alone is the internal sense**
+
+**Mūla**
+
+> सांख्यैस्त्रैधोक्तमन्तःकरणमिह मनोबुद्ध्यहंकारभेदात् चित्तं चान्ये चतुर्थं विदुरुभयमसत् तादृशश्रुत्यभावात् ।  
+> तत्तत्तत्त्वोक्तिमात्रं न हि करणभिदामाह क्लृप्तिस्तु गुर्वी बुद्ध्याद्याख्या निरूढा क्वचिदिह मनसो वृत्तिवैचित्र्यमात्रात् ॥ ३७ ॥
+
+**Translation of the verse**
+
+The Sāṃkhyas speak of a threefold internal organ—mind, intellect and egoity—and others add consciousness or *citta* as a fourth. Both accounts are untenable, because scripture does not establish such a plurality of internal instruments. Naming the respective principles does not itself declare that they are different organs, and multiplying organs is an onerous supposition. Names such as “intellect” are conventionally applied in certain contexts merely because the functions of the mind are diverse.
+
+**Translation of the commentary**
+
+In the preceding verse Svāmi established that organs of action must be recognized along with cognitive senses. Here he explains that the mind alone is the internal sense (*antaḥkaraṇa*). The Sāṃkhyas classify the internal organ into three—*manas*, *buddhi* and *ahaṃkāra*. The Sanskrit word *indriya* is rendered “sense” or “sense organ” in English. Other senses are external instruments; the mind is the one internal instrument according to Vedānta.
+
+The Sāṃkhyas following Kapila regard mind, intellect and egoity as three different internal instruments. Yogins following Patañjali additionally recognize a fourth called *citta*. Neither enumeration is acceptable as an inventory of separate internal senses, because no scriptural means of knowledge establishes that multiplication.
+
+**Question.** The *Subālopaniṣad* names mind, intellect, egoity and *citta*. Are not all these then established by scripture? How can you insist on mind alone as the internal sense?
+
+**Answer.** We do not deny the existence of the principles denoted by mind, intellect and the other terms. Scripture certainly mentions them. But the mere mention of their names does not establish that each is a *different sense-organ*. The Sāṃkhyas may further argue that since ascertainment (*adhyavasāya* or *niścaya*) is an action, we should posit a distinct instrument called *buddhi* to cause it; similarly *ahaṃkāra* as the instrument of ego-identification or the notion “I,” *manas* as the instrument of forming intentions (*saṃkalpa*), and *citta* as the instrument of thought or recollective attention.
+
+Such a multiplication is an unnecessary and burdensome hypothesis. Intelligent persons prefer an economical explanation where it suffices. It would burden understanding to invent a different internal organ for each operation. Furthermore we would then need distinct internal organs for doubt (*saṃśaya*) and many additional forms of cognition. If such operations can be explained by the single mind, no additional organ is needed for doubt; by the very same reasoning there is no need for separate organs called intellect and the rest. Conventional usage applies names such as *buddhi* to the mind itself according to the variety of its functions (*vṛttis*).
+
+In the verse **अन्तःकरणम् त्रेधा ... सांख्यैः उक्तम्** states the Sāṃkhya threefold division into mind, intellect and egoity; **अन्ये चतुर्थं चित्तं च विदुः** states the Yogins' fourth; **उभयम् असत् तादृशश्रुत्यभावात्** rejects both as distinct inventories for want of scriptural proof. **तत्तत्तत्त्वोक्तिमात्रं ... करणभिदां न हि आह**: mere mention of the various principles does not proclaim a division into different sense organs. **कॢप्तिस्तु गुर्वी**: their separate postulation is cumbersome. **बुद्ध्याद्याख्या ... मनसो वृत्तिवैचित्र्यमात्रात् निरूढा**: names such as intellect are established in usage simply on account of the mind's diversity of functions.
+</details>

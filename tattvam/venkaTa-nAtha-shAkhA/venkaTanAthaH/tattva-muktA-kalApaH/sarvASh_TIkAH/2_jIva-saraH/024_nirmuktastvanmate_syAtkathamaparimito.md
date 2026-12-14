@@ -609,3 +609,70 @@ title = "024 निर्मुक्तस्त्वन्मते स्य
 
 इत्य् आत्मनो देह-परिमाणत्व-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.94. The released soul retains its natural magnitude (verse 24)**
+
+**Mūla — Devanāgarī**
+
+> निर्मुक्तस्त्वन्मते स्यात्कथमपरिमितो नित्यमूर्ध्वं प्रधावन्  
+> देहः कश्चित्तदानीमपि यदि नियतस्स्यात्तु तन्निघ्नताऽस्य ।  
+> इच्छातो देहमेकं विशति स परिमित्यर्थमेवेति हास्यं  
+> तस्मादास्माकनीत्या परिमितिरिह सा स्थायिनी या विमुक्तौ ॥ २४ ॥
+
+**Translation of the mūla**
+
+On your doctrine how could a released soul, eternally ascending, become immeasurable? If it necessarily retained some body even then, it would be dependent upon that body. To suppose it voluntarily enters a particular body merely to obtain a measurement is laughable. Therefore its measure is the one that persists in liberation, as our account teaches.
+
+**Translation of the author's commentary**
+
+Suppose one accepts the absurdity and allows the liberated soul to become all-pervading. Jain teachers nevertheless assert that the released soul travels eternally upward, perhaps only to the upper boundary of the worlds of light and space. If it were truly without finite extent, neither version of this motion would make sense. An opponent might say that it ascends with a special, invariably appointed body and thus retains a determinate size. But if it requires a body determined by karma, how can it count as liberated from dependence?
+
+One proposed distinction is that the four destructive karmas have been eliminated, while four nondestructive karmas still provide a body for the soul's ascent. At the final instant of abandoning this body, it is further imagined that all liberated selves enter a single uncovered body at the summit of the universe, or take separate bodies there, solely to regain a definite magnitude. “By its own desire” ridicules this suggestion: the opponent does not allow the liberated soul ordinary desire or enjoyment, let alone unrestricted freedom of action. It is a groundless invention, designed only to supply a measure. The better answer is that some natural fixed magnitude belongs to the self in liberation and also, therefore, throughout bondage. It is eternally atomic. Compare the aphorism:
+
+> अन्त्यावस्थितेश्चोभयनित्यत्वादविशेषः ।
+
+“Because of its final condition, there is no difference, since both [the self's nature and its measure] are eternal.” The two here are the essential being of the self and its measure. [End of verse 24: Refutation of body-measured selfhood.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 24 — A stable magnitude is required in release as well (scans 122–123)**
+
+A defender might reply that the soul has bodily dimensions during bondage but becomes all-pervading when liberated. The commentary compares this with Jain descriptions in which the released self goes continually upward. If the soul becomes all-pervading, how could it perform a movement upward? A thing which pervades everywhere cannot meaningfully change its location by proceeding from one place to another.
+
+The opponent may then suppose that the liberated self retains some body. In that case, if its dimension still depends upon embodiment, the proposed all-pervasiveness disappears; the self remains restricted to the extent of the body it has taken. It would be laughable to propose that a liberated being deliberately assumes a body solely in order to obtain a suitable measurable size. Bodies have practical functions in enabling the experience of embodied pleasures and pains. If the Jain account refuses such experiences in liberation, taking a new body for no other reason than to secure magnitude has no intelligible purpose.
+
+The correct conclusion is that the self possesses a definite, abiding magnitude which survives liberation. Its magnitude does not have to be remade from whatever bodily form happens to belong to it. The atomic magnitude taught in the present system therefore avoids the incompatible alternatives offered by the theory of body-corresponding size. This completes verse 24.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.24 — Further difficulty for the Jaina theory of the liberated self**
+
+**Sanskrit mūla**
+
+> निर्मुक्तस्त्वन्मते स्यात् कथमपरिमितो नित्यमूर्ध्वं प्रधावन्  
+> देहः कश्चित् तदानीमपि यदि नियतः स्यात्तु तन्निघ्नताऽस्य ।  
+> इच्छातो देहमेकं विशति स परिमित्यर्थमेवेति हास्यम्  
+> तस्मादास्माकनीत्या परिमितिरिह सा स्थायिनी या विमुक्तौ ॥ २४ ॥
+
+**English translation of the verse**
+
+“In your doctrine, how could the liberated self, if unlimited in extent, continue forever moving upward? If even then some determinate body were assigned to it, the self would again be dependent on that body. To say that it voluntarily enters one body merely in order to acquire a determinate measure is laughable. Therefore, according to our doctrine, the measure that should be accepted for the self is that which remains unchanged even in liberation.”
+
+**English translation of the commentary**
+
+The preceding verse showed that if the self's size depends on the body, then in liberation, where no karmically produced body remains, the Jaina must either leave the self without measure or make it all-pervasive. This verse presses the consequences of the second option.
+
+Jaina doctrine describes liberation as the self's unending upward movement. But if the liberated self has become spatially unlimited, how can an all-pervasive entity move upward at all? Movement presupposes departure from one region and arrival at another, which is impossible for what is already everywhere.
+
+One cannot solve this by assigning the liberated self a particular body and allowing that body to determine its size. If such a body were produced by merit or demerit, bondage would remain and liberation would not have occurred. Nor is it reasonable to say that the liberated self freely enters a body merely so that it may possess a determinate size. Why would one who has attained liberation need a body solely in order to acquire a measure?
+
+Therefore the Siddhānta is superior: the jīva is intrinsically atomic at all times. Its essential measure does not change between bondage and liberation. To assign one size in saṃsāra and another in liberation is unwarranted. With this, the Jaina account is rejected.
+</details>

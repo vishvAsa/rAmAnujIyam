@@ -4508,3 +4508,312 @@ title = "024 सन्ति प्रागप्यवस्थास्सद
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.24. Refutation of the Sāṅkhya interpretation of satkāryavāda**
+
+**Mūla — Devanāgarī**
+
+> सन्ति प्रागप्यवस्थास्सदितरकरणाप्राप्तनिष्पत्त्यदृष्टेः
+> शक्ताशक्तप्रभेदादिभिरपि यदि न स्वोचितात्कार्यदृष्टेः ।
+> तस्मिन्सत्येव तस्माज्जनिरपि नियता तन्निमित्तादिनीतेर्
+> व्यक्तिर्व्यक्ताऽनवस्थां भजति न च कृतामात्थ नैवं क्रतौ नः ॥ २४ ॥
+
+**Translation of the mūla**
+
+If [you say that] states too existed previously, because no nonexistent thing is produced, because production without a prior connection is not observed, and because causes differ as capable or incapable [of particular effects], and so on, [we answer:] No, because an effect is observed to arise from causes suited to it. Even with the existence of the underlying substance, origination from it is established by the principle governing efficient and other causes. Your doctrine of manifestation plainly incurs an infinite regress; nor can you attribute the same regress objection to our account of productive activity.
+
+**Translation of the author's commentary**
+
+The Sāṅkhya cannot tolerate a doctrine of the effect's preexistence framed in this way; therefore the author rehearses the arguments of the Sāṅkhya view that everything is absolutely eternal, beginning with “They exist.” If it were the underlying substance alone which was under discussion, the proposed thesis would establish what we already accept. The verse therefore specifically speaks of “states.” The Sāṅkhyas say:
+
+> असदकरणादुपादानग्रहणात्सर्वसंभवाभावात् । शक्तस्य शक्यकरणात्कारणभावाच्च सत्कार्यम् ॥
+
+“The effect exists [in its cause], because what is nonexistent cannot be produced; because a definite material cause is taken up; because everything does not arise from everything; because what is capable produces only what it is capable of producing; and because the effect is of the nature of its cause.”
+
+Among these, “because the production of what differs from the existent is not observed” is one reason. “Because the arising of something unconnected [with its cause] is not observed” is a second. What is meant here by “other than the existent” is antecedent nonexistence, not simply a sky-flower or something absolutely nonexistent. Let the absolutely nonexistent indeed remain unproduced. But the reply that the effect is merely previously nonexistent does not work for the Sāṅkhya: what is nonexistent at one time, he argues, would, like an absolute nonentity, have to be nonexistent at all times. Something nonexistent cannot later become existent, because the two are contradictory. Consciousness never becomes inert and the inert never becomes consciousness.
+
+By the same reasoning, if something is wholly other than another thing, it could never become that other thing. This would entail the absurd possibility that what is a reliable means of knowledge could at a different time be a non-means of knowledge. Not even the Lord, on this argument, could bring it about that something past became present, or the reverse. If existence and nonexistence are said to be the states of a thing, then the thing itself must already be without beginning. But a pot that already exists is not previously seen as a pot. Our account, however, has already explained nonperception by the presence of the unmanifest state. To say, “a nonexistent pot is not a pot,” is mere deception practised on children. If the intended absence is the absence of a particular counterpositive, one has described something opposed to what one meant; if mere absence is meant, the assertion becomes contradictory.
+
+The ground intended in “because a specific material cause is taken up” is set out contrapositively with “because production without prior connection is not observed.” A pot is not produced by a stick, wheel and other implements that are somewhere else and have no connection with it; nor is a cloth produced by similarly disconnected threads. From this, it is said, we understand that the appropriate efficient and material causes must be in prior connection with the thing which they bring about. And since a connection has two terms, the effect as well as its productive means must have existed before production. Thus the effect is existent.
+
+The wording “the distinction between capable and incapable” expresses the reason “because what is capable produces what it is capable of producing.” This answers the suggestion that even something nonexistent and not previously connected could nevertheless be produced, through the special powers of particular causes. The argument is this: if an effect that was nonexistent and unconnected with the causes could be produced, why should oil arise from sesame rather than from sand or other substances? If the reply is that sesame is capable of producing oil and sand is not, we have, says the Sāṅkhya, obtained just what we wanted. The capacity of sesame to yield oil is simply that oil is already contained in it, since no other explanatory basis is observed; and the incapacity of sand is the absence of such oil within it. Consequently oil must exist there even before its emergence.
+
+The words “and so on” include the other two reasons, “because it is of the nature of its cause” and “because everything does not arise from everything.” The former means that the effect is identical in nature with its cause. When the cause already exists, how can an effect that is not distinct from it be nonexistent at that time? Suppose one says: let the effect indeed be previously nonexistent, let it lack an antecedent connection with its causes, and let it neither inhere in them nor be identical with them; yet a particular cause may still produce a particular effect. The Sāṅkhya replies to this with the unwanted consequence that “everything would arise from everything,” and its converse. For if something previously nonexistent, neither connected with its causes nor residing in or identical with them, could arise, anything could arise from anything. But this is not observed.
+
+The author answers “No,” intending to show that all five reasons are specious. Against the first, he offers the observation of an effect; and against the others, the observation of an effect **from its own appropriate causes**. First, nobody can deny that things called products are observed: such denial would conflict both with everyone's experience and with the Veda. It would even leave the establishment of the manifestation itself without a subject. Nor is the observed effect unreal, since the doctrines of the Mādhyamikas and others are to be refuted. Nor can one claim that, though real, an effect is never cognized as distinct from its cause; the response to this has already been given, and otherwise the distinctions between original nature and its transformations would disappear. Therefore even the Sāṅkhya must concede, unwillingly, that an effect which is perceived as different from its cause in a particular form did not previously exist *in that form*. Once a thing has been produced in the form of a pot, the operations of stick and other implements are not needed to produce that very same pot-form all over again.
+
+Moreover, common usage establishes distinct applications of the words “produced effect” and “manifested object.” There is a distinction too between a producer and a revealer. A complete set of productive causes produces just one definite result. But a revealer supplied with appropriate aids makes manifest all the things of the relevant kind, grasped by the same sense and standing in the same region. Accordingly, if the instruments of merely manifesting a pot were sufficient, they should also reveal the little cups and other objects already supposedly contained in the lump of clay, just as they reveal the pot. Only after revealing has independently been established could one assume special revealers for each distinct object revealed. Nothing of that sort is available here. And without anything newly acquired, primordial matter, like the Sāṅkhya *puruṣa*, would remain wholly inactive. Then their theories of creation, dissolution and so forth would collapse, along with the scriptural accounts of creation and related processes.
+
+Further, if “the effect exists” is meant merely to prove that an effect possesses existence, it proves what is already accepted. If it is meant to prove that an effect exists *before* the productive activity, it presupposes that the producing activity itself was previously nonexistent. Again, in the reasons “because the nonexistent cannot be made” and “because the capable produces what it can,” if *making* is intended as the originating of something new, the argument contradicts its own thesis. If *making* instead means manifestation, then the effect would exist before it was manifested, and the stated reasons fail for want of agreement about their terms.
+
+One may urge that pots, oil and rice grains exemplify the manifestation of existing things, while no example of the production of a nonexistent thing is available. What follows from this? A mere example is not itself a means of proof; otherwise there would be no point in offering a logical reason. Nor does the absence of an example disprove the thesis, for then the determinate and particular nature of things could never be established anywhere. Furthermore, “because the nonexistent cannot be made” would amount to saying that an effect existed beforehand *because it is being made*. This places the proposition and its reason in conflict. As the reason is excluded both from the dissimilar case of the sky-flower and from every similar case of an already existent thing, it is a reason peculiar to no admitted comparable instance. If instead the thesis is that the effect previously exists merely because it is a positive entity, the argument still conflicts with perception. Otherwise there would be no obstacle to proving the eternal existence of absolutely nonexistent things by some analogous means.
+
+The previous Sāṅkhya point that “what is nonexistent cannot become existent” does not help. If absolute nonexistence is intended, the supposed nonexistence is not ascribed by us to effects. If antecedent nonexistence is intended, the opposition invoked is precisely the sort that allows the coming into existence of a product.
+
+> प्रागसत्तुच्छमेव स्यात् सच्च नित्यं सदित्यसत् । अयथादृष्टि निर्णेतुरशेषाभीष्टविप्लवात् ॥
+
+“‘What was previously nonexistent must be utterly unreal, while whatever exists must always have existed’ is false, for one who decides contrary to observation would undermine everything he himself wishes to establish.”
+
+> अन्योऽपि घटवान्कालः कालत्वादिति वादिनः । पक्षदृष्टान्तबाधादिप्रसङ्गः प्रणिधीयताम् ॥
+
+“One should reflect upon the contradictions affecting the subject, the example and the like for someone who argues, ‘Another time too must contain this pot, merely because it is a time.’”
+
+Next consider the alleged necessity that producing agents can produce only effects already connected with them. This is contradictory. And is it asserted because it is actually observed, or out of fear of an unrestricted production of effects? Not the first: no connection with the effect is observed beyond the fact that its own causes necessarily precede it, just as the interconnections among the causes themselves are observed. Even the Sāṅkhya does not observe a further connection. In this assertion, therefore, something inadmissible is introduced while a reasonable fact—antecedent nonexistence—is discarded. It might even imply that causal agents operate upon something which is no object at all: a relation belonging to the agents is being transported to something on the other side of an opposed condition.
+
+And the objection of unrestricted production applies just as much when connection is admitted. A rope and a pot, for example, can be connected, yet one does not produce the other. If the opponent says that an enduring connection is missing in such cases, enduring connection is likewise impossible between efficient causes and produced pots. If he says that enduring connection is required only of the material cause, we reply that, as with the efficient cause, it is unnecessary there too.
+
+Indeed, on the opponent's own assumptions one could reason: what is eternally connected with a thing cannot be a product formed from it, just as a thread [on his interpretation] is not a product of the cloth; the cloth is likewise eternally connected and therefore cannot be something made from threads. Nature and the conscious self are held by the Sāṅkhya to be eternally connected, yet neither is a material product of the other. Thus the inference would be: whatever is eternally connected with a thing is not produced from that thing, as with primordial matter and the self. How, then, could cloth, held to be eternally related to threads, arise from them?
+
+If it is objected that primordial matter and the self are not connected with each other, the objection contradicts the Sāṅkhya's own saying:
+
+> पङ्ग्वन्धवदुभयोरपि संयोगस्तत्कृतः सर्गः ।
+
+“The two are joined as are the lame and the blind, and creation is brought about through that [association].”
+
+On the theory of beginningless conjunction, too, ubiquitous things would have an enduring connection. And another textual account says:
+
+> व्याप्तिरूपेण सम्बन्धस्तस्याश्च पुरुषस्य च । दारुण्यग्निर्यथा ...
+
+“The relationship between that [primordial nature] and the self is in the form of pervasion, as fire [is related to] wood ...” [The transmitted quotation breaks off here.]
+
+Suppose it is said that the liberated self no longer remains connected with nature, in accordance with the text that she abandons the self after being enjoyed. That does not assist the theory. Even then, the opponent himself considers that only the cognition constituting the basis of mutually superimposing their respective properties ceases; he says:
+
+> या दृष्टाऽस्मीति पुनर्न दर्शनमुपैति पुरुषस्य ।
+
+“Having been seen, thinking ‘I have been seen,’ she does not again approach the sight of the self.”
+
+Hence antecedent connection with an effect is not a necessary constituent of its causes. Akṣapāda also says:
+
+> घटादिनिष्पत्तिदर्शनात्पीडने च व्यभिचारादप्रतिषेधः ।
+
+“There is no denial [of production], because the arising of pots and the like is seen, and because the rule is inconstant in the case of pressing.”
+
+In this formulation the words “through agents which were not previously connected with the product” are to be supplied. The old Sāṅkhya verse is refuted by the same argument:
+
+> असत्त्वान्नास्ति सम्बन्धः कार[कै]णैः सत्त्वसङ्गिभिः । असम्बद्धस्य चोत्पत्तिमिच्छतो न व्यवस्थितिः ॥
+
+“Because [the effect] is nonexistent, it can have no connection with productive agents that possess existence. Whoever accepts the production of something unconnected can establish no restriction [upon what is produced].”
+
+In our view the production of an effect is observed to proceed from a system of agents suitable to it and from the requisite connections among those agents. This strikes at the very root of the supposed unrestricted consequence. Similarly, attempts to infer that the disputed entity exists at earlier and later times “because it can be known,” or “because it exists,” like the self, or that a disputed time contains this pot because it is time, like the present time, are all defeated by perception and other means of knowledge accepted throughout the world.
+
+> कारकव्यञ्जकानां च व्यवहारव्यवस्थितिः । किंनिमित्तेति वक्तव्यं सर्वनित्यत्ववादिना ॥
+
+“One who holds that everything is eternal must explain the basis for the established difference in usage between agents that produce and agents that manifest.”
+
+> न हि व्यक्तौ विशेषोऽस्ति न चावरणवारणम् । तयोरपि भवत्पक्षे नित्यत्वात्साध्यता कथम् ॥
+
+“For there is no change in the thing supposedly manifested, nor is an obstruction removed. On your view both are eternal, so how can either be something to be accomplished?”
+
+> आवारकं च नित्यं चेन्नित्यमावरणं भवेत् । अन्यथा त्वपसिद्धान्तस्तत्तिरोधिश्च दुर्वचः ॥
+
+“If an obstructing thing is eternal, its obstruction too should be eternal. Otherwise your doctrine is abandoned, and its concealment is itself difficult to describe.”
+
+> तिरोधिं तन्निवृत्तिं च नानित्यौ तस्य मन्यसे । मिथश्चाभिभवाद्युक्तिर्गुणेष्वेवमनर्थिका ॥
+
+“You do not accept that concealment and its cessation are noneternal; and thus statements about the guṇas mutually overpowering one another become meaningless.”
+
+> समानदेशकालत्वमभावप्रतियोगिनोः । सहन्ते क्वाप्यगत्यैव न तथाऽत्रान्यथा गतेः ॥
+
+“In some cases one reluctantly admits sameness of place and time for an absence and its counterpositive; not here, however, where another explanation is available.”
+
+> अपि चाशेषनित्यत्वे पौर्वापर्यं न कुत्र चित् । व्यक्तिभोगापवर्गादिसाध्यतोक्तिरतो मुधा ॥
+
+“Moreover, if everything were eternal, nothing whatever would stand in a before-and-after relation; hence it would be pointless to speak of manifestation, enjoyment, release and the like as things yet to be accomplished.”
+
+> स्वप्रवृत्त्यादिनैष्फल्यं शास्त्रादेरप्यनुत्थितिः । सांख्यचार्वाकयोस्स्यातां साध्यसाधनबाधनात् ॥
+
+“The Sāṅkhya and Cārvāka would alike render their own activities purposeless and prevent scripture and the like from even arising, since the distinction between things to be attained and the means of attaining them would be abolished.”
+
+> अयोग्यत्वं तिरोधानं योग्यत्वं व्यक्तिरित्यपि । तन्नित्यानित्यताभ्यां ते विवक्षितविघातकृत् ॥
+
+“If you say that concealment is incapacity [for apprehension] and manifestation is capacity, then whether these are eternal or noneternal the position defeats what you intend.”
+
+> इन्द्रियप्रतिघातेन भागैर्भागान्तरावृतिः । यथाऽन्यत्र तथा नात्र कादाचित्कदशात्यजः ॥
+
+“Elsewhere one part may cover another by obstructing a sense organ. Nothing comparable is possible here for those who reject occasional changes of condition.”
+
+> असम्भवनिरस्तं च ग्रसनोद्ग्रसनादिकम् । मृत्पिण्डादिषु दुस्साधं शास्त्रमप्यनिदम्परम् ॥
+
+“Explanations in terms of swallowing, disgorging and the like are excluded by impossibility; they cannot adequately be established in lumps of clay and similar cases, nor does scripture specifically require them.”
+
+> अप्राप्तावव्यवस्थोक्ता प्राप्तावपि तवापतेत् । व्यक्तिवादोऽत एवेत्यप्ययुक्तं तन्निरासतः ॥
+
+“The unrestricted consequence you assert when there is no antecedent connection arises even if connection is admitted by you. Consequently an appeal to manifestation on this ground is also unwarranted, since the argument has been refuted.”
+
+> सत्त्वादिगुणभूयिष्ठभागभेदव्यवस्थितेः । त्रिगुणद्रव्यसम्बन्धः प्रवाहानादिरात्मनाम् ॥
+
+“Because of the different predominance of constituents endowed with sattva and the other qualities, the selves' association with three-guṇa matter forms a beginningless succession.”
+
+> सार्वज्ञ्यप्रागभावात्मा तिरोधिरपि कर्मिणाम् । संविद्विकाससङ्कोचप्रवाहान्नातिरिच्यते ॥
+
+“Even the concealment of omniscience in embodied beings, consisting in its antecedent absence, is nothing apart from the succession of expansions and contractions of consciousness.”
+
+> तत्तत्कर्मप्रवाहेण तयोरेवं व्यवस्थितेः । न हि स्वरूपतोऽनादेर्हेतुरस्माभिरिष्यते ॥
+
+“The conditions of those two are regulated by the succession of particular karmas. We do not hold that anything beginningless in its very nature must have a first originating cause.”
+
+As for the attempt to define the *power of a cause* as a subtle effect already residing within it, the author meets it by an analogous difficulty, beginning with “in it.” In the phrase “therefore,” too, one must specify “from its appropriate [causes].” Just as sesame seeds, and not every substance, are filled with oil through the power of their causes, so particular things are, by their individual natures, causes of their particular effects because they invariably precede those effects in the prescribed way. To deny this is to discard what is observed and invent what has not been observed.
+
+Having in view other analogous objections and internal contradictions, the author introduces “its efficient causes.” Do efficient and other causes possess a power to bring about a result, or not? If not, why are these causes called productive, while others are not? If they do, is this power a subtle condition of the effect itself, or something different? Not the first, for that would contradict the opponent's own doctrine: he allows the effect to exist in its *material* cause, not in efficient causes. Otherwise even the self, like primordial matter, would contain the world within it and become primordial matter. The Sāṅkhya holds that the self, like a magnet, is inactive yet acts as an efficient condition merely through its presence. On the proposed explanation, the difference between efficient and material causes would disappear.
+
+Consider, moreover, destructive agents. Does the thing destroyed reside in the destroyer or not? If it does, there is an inconsistency, as when one supposed that cotton already residing in fire could be destroyed by that very fire. If it does not, how is that destroyer specifically the destroyer of this object? A thing not residing in a given locus could be destroyed by it indiscriminately: mother-of-pearl would then be able to destroy the silver which is not in it, and the consequence would extend everywhere.
+
+Likewise, does an object to be refuted reside in the refutation, or not? In the first case, the refutation could not refute its own resident object, just as it cannot refute the status of being a refutation and similar attributes that belong to it. In the second, an unrelated pot or other thing, which does not reside in that refutation, should likewise be something refuted by it. If one replies that these relationships are regulated simply as observation warrants, exactly the same reply is available concerning the relationship of product and cause. This counterargument based on efficient causes and the rest therefore refutes both the charge of unrestricted production and the alleged identity of an effect with its cause.
+
+There remain the Sāṅkhya reasons offered for establishing the identity of a condition and the thing conditioned. One is “cloth is not different from threads, because it is a property of them.” Here the conflict between proposition and reason is evident; and no illustration establishes the necessary pervasion. If one says that a negative pervasion is available—whatever differs from a thing cannot be its property—that does not help, since the reason would also be excluded from the alleged similar instances, the threads themselves; it therefore cannot count as an inference by negative concomitance alone.
+
+Another argument is “cloth is not different from threads because it is produced from them.” The objection is the same. Does “produced from them” mean simply caused by them, being a modification of them, standing in a relation to them, being a property of them, being identical with them, or some further thing? Not the first: then the cloth would be identical even with its efficient causes. Not the second: the objection to the “property of them” argument applies; moreover an opposing argument is possible in both these cases: “The state of being a cloth is not of the nature of the threads, because it differs from them, as a pot differs from them.” The Sāṅkhya himself admits some difference between state and substratum.
+
+Not the third: there are other mutually related causes which are clearly different, so the proposed reason is inconclusive. Moreover, on the Sāṅkhya's own thesis it is not established: a person who maintains strict identity between attribute and substrate cannot coherently treat them as two relata. He does not admit inherence, and if one of the terms is a nonsubstance, conjunction is not available either. The fourth alternative was already refuted; the fifth merely repeats the very identity that has to be proved; and the sixth is unavailable because not even the Sāṅkhya has observed some further distinct property invariably implying identity.
+
+Yet another argument runs: “Cloth is identical with the threads because it lacks both a conjunction with them and the absence of contact with them.” If there were no identity, one reasons, either they would be conjoined like a bowl and the jujube placed in it, or they would lack contact like the Himālaya and the Vindhya. As both alternatives are absent, nonidentity must also be absent. This argument too is weak. Even without identity, conjunction can be absent because one term is not a substance; and absence of contact can be avoided because the state is by its nature a property of that particular thing. Thus the alleged reason can be explained otherwise and proves nothing. Otherwise one could argue in reverse that, just as identity is absent, there can be no relation of quality and qualified in the case of two distinct things such as a pot and a cloth. The absence of any effect of additional gravity rules out a separately produced substance; it does not establish that a condition is strictly identical with the bearer of that condition.
+
+Someone might object that *production* is itself only *manifestation*, since the grammatical list gives the root *jan* the meaning “to appear.” No. Common usage establishes a distinction between the words for birth and manifestation. The grammatical listing of “appearing” can also have production in view; and an effect to be brought into existence differs from something already there which is to be attained or revealed. What is produced is the object of a productive act; what is manifested is an already existing object made accessible. In descriptions of something becoming what it was not and in similar contexts, a thing's acquiring existence after its prior absence is indeed remembered. Even if the word *jan* be allowed to denote manifestation, the problem remains:
+
+> न व्यक्तिरुपलब्धिस्ते दृष्टादृष्टदशान्वयात् । अथोपलब्धियोग्यत्वं न तदव्यापकत्वतः ॥
+
+“Manifestation cannot be simply apprehension on your doctrine, for it pertains both to visible and invisible conditions. Nor can it be the capacity for apprehension, since that would not cover all the relevant cases.”
+
+> सत्स्वलक्षणपूर्तिश्चेदभिव्यक्तिस्तदप्यसत् । साऽपि वः प्राक्तनी नो चेन्न सिध्येद्धेतुरप्यसन् ॥
+
+“If manifestation means the fulfilment of the existent thing's own defining form, that too is unacceptable: either such fulfilment already existed or, if it did not, the argument for universal preexistence fails.”
+
+Moreover, is manifestation itself eternal or produced? If it is eternal, productive causes are as purposeless as on the first theory, and so are all agents of manifestation. If it is produced, the doctrine of preexistence is accepted only in part, an arbitrary compromise. Suppose manifestation too requires some productive operation to manifest it: then one has an infinite regress, which the author announces in “manifestation.” The words “nor can you say 'created'” have in view both the abandonment of the opponent's doctrine, if manifestation is produced, and the conflict with reasons such as “the nonexistent cannot be produced.”
+
+An objection is now raised against our side. The act of making a product cannot be simply the product itself: people say both “an effect is made” and specifically “a pot is made.” Thus an activity different from the object is admitted. Why then resent a production or manifestation which is likewise distinct? But is that very productive activity itself produced or manifested? On the first alternative an infinite regress follows; on the second the productive agents are pointless, and the established doctrine is abandoned. With manifestation the same problem arises: whether a manifestation is made or manifested, there is an infinite regress.
+
+The author answers, “Not so with our productive activity.” Productive action is an operation of the agents, and that operation is generated by other newly arising operations of its own causes. Those in turn are generated in the same way: this is indeed an infinite succession, but it is an admitted causal succession and not a defect. The opponent too must say that the act of an agent of manifestation is itself manifested through some further operation of another manifesting agent.
+
+One might say: manifestation is neither manifested nor produced, but the manifestation of effects is either eternally unmanifest or independently and eternally manifest. Neither alternative is possible. It would make the activity of agents directed toward it pointless; or it would make the effects eternally manifested. The opponent could object that *production* is either an inherence in existence or an inherence in its own causal agent, and that inherence is eternal. Why, then, is the activity of our agents directed toward something new, and how is the discussion any different? Because we do not admit the distinct relation of inherence. The author's use of “in our [action]” is intended to recall this.
+
+What, then, is production? It is productive activity itself. How can the property or activity of one thing be called the production of a different thing? Through figurative usage founded upon its purpose. When threads and other causes operate, people say that a cloth comes into being. Alternatively, the cloth's state of being a cloth, delimited by its first moment, can itself be called the production of the cloth. The commentary's dictum “that very thing is the production of the thing in that condition” can be read with the same intention. Thus the concurrent expressions “an effect is made” and “a pot is made” present no difficulty. There is no further production of a production in this sense. Whether, on account of acquiring a previously unestablished form, the word *production* is used figuratively or not, the causal operation is nonetheless for the production of a result. When that operation itself is being called production, the correct formulation is simply “the operation of productive agents is for the result”; other usages are secondary.
+
+> क्रियैव कारकाणां स्यात् प्रतिसम्बन्धिनीत्यसत् । प्राक्सत्त्वासत्त्वसंक्षोभस्तस्यामपि हि दुस्तरः ॥
+
+“‘Only the operation of the agents need be established as the relevant correlate’ is no escape; even in its case the difficulty about previous existence and nonexistence cannot be overcome.”
+
+> क्रियावद्भिः पटादेश्च कारकैस्तादृशोऽन्वयः । प्रधाने गगनिष्पत्त्या भागैरैक्याच्च भागिनः ॥
+
+“The same connection is asserted between cloth and active productive agents. But the claimed unity of wholes with parts, and the account of production from primordial matter, cannot thereby be established.” [The transmitted reading *गगनिष्पत्त्या* in the second half is uncertain; this rendering follows the immediate argumentative context.]
+
+> प्राक्सत्त्वं सर्वभावानां मिथश्चैक्यमिति त्वसत् । भिन्नांशपूर्वसत्त्वे हि नाभिन्नाद्भेदसम्भवः ॥
+
+“That every entity previously exists and that all are mutually identical is false. For if distinct portions already existed, difference could not arise from something wholly undifferentiated.”
+
+> भिन्नाभिन्नाद्यदि व्यक्तिर्भेदानां प्राक्तनी भवेत् । एकस्य प्रागसन् भेदो यदि स्यादस्मदिष्टवत् ॥
+
+“If the differences were previously manifested out of something both differentiated and undifferentiated, they would already be there. If instead a new distinction in one thing did not previously exist, the result is precisely what we accept.”
+
+> प्राक्सतोऽस्याप्यवस्था चेत्तथाऽप्यस्मदभीष्टवत् ॥
+
+“And if that is said to be a state of something previously existing, once again the result agrees with our own doctrine.”
+
+Thus ends section 24: the refutation of the Sāṅkhya formulation of *satkāryavāda*.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 24 — The Sāṅkhya claim that every condition of an effect pre-exists (scans 40–42)**
+
+Having rejected the Vaiśeṣika theory that a previously nonexistent, separate effect begins anew (*asat-kāryavāda*, *ārambhavāda*), the author turns to the account of *sat-kāryavāda* maintained by the Sāṅkhyas. There is a distinction here that must not be overlooked. The established teaching too affirms the continued identity of the underlying material cause; however, it does not say that every new condition of the material already existed, albeit imperceptibly, before production. When a lump of clay becomes a pot, the clay remains, while its condition as a lump ceases and the new condition of a pot begins. The Sāṅkhya, by contrast, maintains that even such conditions were present in an unmanifest subtle form and subsequently become revealed. It is this stronger assertion that is now examined.
+
+**Selected Sanskrit expressions in Devanagari:**
+
+> सदितरकरणादृष्टेः ।  
+> अप्राप्तनिष्पत्त्यदृष्टेः ।  
+> शक्त्यशक्तप्रभेदादिभिरपि ।  
+> व्यक्तिर्व्यक्तामनवस्थां भजति ।
+
+*[The complete metrical reading spans two scanned leaves and needs verification; these are identifiable argument phrases, not a replacement full mūlam.]*
+
+**Translation of the Subodhinī.** The Sāṅkhya begins by arguing that conditions must already be present before the apparent production of an effect. Nothing is seen to be produced from what is absolutely nonexistent: if a nonexistent thing could simply be made to exist, one might obtain oil from sand as readily as from sesame seeds. What is called origination must therefore be a manifestation of what is already present.
+
+Moreover, an effect is never observed to be produced by something wholly unrelated to it. Ask whether the cause produces an effect that is somehow connected with the cause, or one having no such connection. If the latter, the looms used for weaving cloth and the wheels used for making pots would be equally eligible to produce each other's products. We could not explain why a loom produces cloth rather than a pot. If the former, the Sāṅkhya says, a connection must already obtain between cause and effect and this requires the effect to pre-exist. Thus the cloth must be latent in the threads before weaving begins.
+
+The Sāṅkhya also appeals to the distinction between having and lacking a causal power (*śakti* and *aśakti*). Sesame has the capacity to yield oil; sand does not. This is common knowledge. The oil that can be obtained from sesame is thought of as already present within it in a subtle way, and that concealed presence is made the meaning of the power to produce it. On this account nothing new comes into existence; only what already existed becomes manifest. Such is the Sāṅkhya's reasoning for its version of *sat-kāryavāda*.
+
+The answer is that observed effects arise from their appropriate causes. This fact does not require that the later effect, with all of its distinctive conditions, should already exist in a concealed form in its material. The causal relationship is established by the rule of presence and absence (*anvaya-vyatireka*): when the appropriate cause is present under suitable conditions the effect occurs, and without it the effect does not occur. A potter's wheel is an instrumental cause of the pot even though no pot pre-exists hidden within the wheel. In just the same way, clay may be the material cause of a pot without already possessing the completed condition of pothood.
+
+Consider the proposed “manifestation” (*vyakti* or *abhivyakti*) itself. Was this manifestation already existent, or did it newly begin? If it was already manifest, the effect ought already to have been visible. If it did not pre-exist, then the Sāṅkhya has admitted a newly originating condition. One may say that the manifestation was first present subtly and that a second manifestation made it manifest. But then a third manifestation would be needed for the second, and so on indefinitely: an infinite regress ensues. If manifestation can newly arise, it is simpler to acknowledge that the pot condition itself can newly arise, as experience suggests.
+
+It may be objected in turn that the same regress attaches to origination: does origination itself originate, and must there be yet another origination to bring that about? The reply is that no such second production is required. The origination of the effect is already the relevant event, and there is no need to posit a distinct process called “the production of production.” Applying that explanation to the Sāṅkhya notion of manifestation would destroy its premise, because it would lead back to the requirement that the previously existent effect always be manifest or that a new manifestation is admitted.
+
+Thus the Sāṅkhya's claim that all the later conditions pre-exist is untenable. The established doctrine holds that the clay endures through the transformation while the lump condition passes away and the pot condition comes into being. Its qualified affirmation of *sat-kāryavāda* concerns the persistence of the underlying substance, **not** the eternal or previously accomplished existence of every condition. As has already been stated, a *dravya* is what undergoes and possesses differing conditions. This concludes the discussion of verse 24.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.24 — Against the Sāṃkhya doctrine of an eternally preexistent effect-state**
+
+**Mūla**
+
+> सन्ति प्रागप्यवस्थाः सदितरकरणाप्राप्तनिष्पत्त्यदृष्टेः शक्ताशक्तप्रभेदादिभिरपि यदि न स्वोचितात् कार्यदृष्टेः ।  
+> तस्मिन् सत्येव तस्माज्जनिरपि नियता तन्निमित्तादिनीतेः व्यक्तिर्व्यक्ताऽनवस्थां भजति; न च कृतामात्थ; नैवं कृतौ नः ॥ २४ ॥
+
+**Translation of the verse**
+
+If you maintain that even the states of things already exist before their manifestation—because the production of what is nonexistent, or of an effect not previously connected with its material cause, is never seen, and because of distinctions between capable and incapable causes and similar reasons—we deny it: effects are observed to arise from the causes appropriate to them. Precisely when that suitable cause exists, the production of the effect from it is regulated, as is understood also from instrumental causes and related examples. If manifestation itself must be manifested, an infinite regress follows. Nor can you claim that manifestation is produced; our account of productive activity incurs no such defect.
+
+**Translation of the commentary**
+
+In this verse Svāmi describes the Sāṃkhyas' version of *satkāryavāda* and establishes our own. In his commentary he discusses the Sāṃkhya literature carefully. We shall first explain the verse.
+
+The Sāṃkhyas argue as follows: just as the lump of clay exists already, the state of being a pot (*ghaṭatva*) likewise exists beforehand. That state is not produced anew. Consequently the nature of a pot is present even in the lump before it is fashioned. The potter and other operative agents (*kārakas*) help reveal or make manifest that already existing feature. A *kāraka* is a factor effecting action, defined in the *Nyāyamañjarī* as:
+
+> क्रियासंपादकं कारकम् ।
+
+“That which accomplishes an action is an operative cause.” [**Editorial note:** The source has a minor transcription slip in the spelling of **क्रिया**; the intended reading is clear.]
+
+Their arguments are five. (1) We do not observe the production of what previously had no existence. (2) A thing absent from a cause cannot be produced by that cause: the oil contained in sesame seeds is an effect of sesame, whereas something absent from sesame cannot be its effect. (3) Clay, possessing the capacity to produce a pot, produces that effect, whereas cotton, lacking the capacity, does not. Thus the effect must already reside in its cause. (4) Cause and effect are one, so when the cause is present how could the effect be absent? (5) If an effect altogether unrelated to its material cause could be produced, why could not cloth, equally unrelated to a lump of clay, be produced from that lump instead of a pot? Hence, say the opponents, *satkāryavāda* must be accepted precisely as the Sāṃkhyas formulate it.
+
+**Answer.** Experience establishes that a state which previously did not exist may newly arise. The previously existent thing, qualified by that state, is what becomes the effect. It would indeed contradict experience to suppose that an effect without any suitable causal relation simply appeared. Why, then, does milk not issue from sesame just as oil does? Svāmi replies with **स्वोचितात् कार्यदृष्टेः**: an effect is observed to arise from what is suited to it. Sesame is an appropriate source of oil but not of milk. We establish that a certain thing is fit to cause a certain effect by *anvaya* and *vyatireka*, agreement in presence and agreement in absence. A suitable cause has the requisite capacity. But the Sāṃkhya identification of that capacity with the subtle preexistence of the very effect, subsequently disclosed through manifestation, is unwarranted. From the fact that a pot arises from suitable clay and not from cotton, why conclude that potness already existed in a subtle state in the clay? We do not assume that the pot already exists subtly in the potter simply because he is an efficient cause; there is no greater necessity to posit it in the clay.
+
+**Question.** If potness is newly produced, does this not concede *asatkāryavāda*? Svāmi answers through **व्यक्तिर्व्यक्ताऽनवस्थां भजति**. The Sāṃkhyas say the already existent effect is merely made manifest (*abhivyakti*) through the activities of causal agents. But is manifestation itself manifested? If so, there will be an endless series of manifestations of manifestations. They cannot say that manifestation is simply produced, since their theory denies such origination. If manifestation is eternal, the pot ought to be manifest always and no causal operations would be required. **Counterquestion.** You say that a productive operation gives rise to a new state. Does that production have another production? Would there not be infinite regress on your side too? The answer is given in the *Ārambhaṇādhikaraṇa* of the *Śrībhāṣya*: states do not need, over and above their occurrence, further separately produced states of origination and destruction. This is the substance of the answer.
+
+We have given the general purport; now we shall explain selected passages of the *Sarvārthasiddhi*. That a substance exists before its effects is accepted alike by the Sāṃkhyas and ourselves. The Sāṃkhyas must therefore attempt to prove that its *states*, too, previously existed. Svāmi sets out their position by reference to the *Sāṃkhyakārikā*:
+
+> असदकरणात् उपादानग्रहणात् सर्वसंभवाभावात् ।  
+> शक्तस्य शक्यकरणात् कारणभावाच्च सत् कार्यम् ॥
+
+“Because the nonexistent is not produced; because a material cause is selected; because everything cannot arise from everything; because a capable cause produces only what it can produce; and because of the causal relation, the effect already exists.”
+
+Five reasons are given here. **(1) असदकरणात्.** Svāmi presents its sense as **सदितरकरणादृष्टेः**, “because we do not see production of what is other than existent.” The Sāṃkhyas conclude that states must preexist, since nothing wholly nonexistent can be produced. One may ask: while a hare's horn, which can never exist, cannot be produced, can we not produce a pot that did not previously exist? They respond: how could being arise now for something characterized essentially by nonbeing? If a pot naturally characterized by nonexistence could acquire existence, perhaps even a valid means of knowledge could acquire invalidity. Such is their argument.
+
+**(2) उपादानग्रहणात्.** Svāmi interprets this through **अप्राप्तनिष्पत्त्यदृष्टेः**: the pot is already in some way obtained or possessed by its material cause, the lump of clay; something not so possessed by that cause is never produced. The *Sāṃkhyatattvakaumudī* puts the point:
+
+> स्वाप्राप्तं कार्यं न निष्पादयति ।
+
+“A cause does not produce an effect it does not already possess.”
+
+An effect such as a pot, they say, is not produced by instrumental or material causes wholly unrelated to it. Hence their form of *satkāryavāda* is preferable.
+
+**(3) शक्तस्य शक्यकरणात्.** Svāmi combines this reason with two others in **शक्ताशक्तप्रभेदादिभिः**. The issue arises if someone says that there is no obstacle to producing a previously nonexistent effect or an effect not previously residing in its material cause, provided that the cause has the capacity to produce it. The Sāṃkhya asks: on that account what establishes the fixed rule that oil comes from sesame but not from sand? If it is answered that sesame has the capacity and sand lacks it, they interpret sesame's capacity to produce oil as nothing but the presence of the oil within it. The distinction between a capable and incapable cause—the sesame seed that has the potency and the sand that lacks it—is thus, for them, evidence that the effect already exists in the cause.
+
+**(4) कारणभावात्.** This means that the effect is one with its cause. If the cause is first present, and cause and effect are identical, how can one say that the effect was then absent and arose only afterward?
+
+**(5) The remaining argument.** An opponent might deny that the effect previously exists, belongs to or inheres in the cause as a subtle capacity, or is identical with the cause, while still maintaining that regular causal relations obtain. Sesame gives oil, not sand; so, the opponent says, this regularity is sufficient even for *asatkāryavāda*. The Sāṃkhyas answer with **सर्वसंभवाभावात्**: if the other four grounds are rejected, there would be no reason preventing everything from arising from everything. They therefore insist on the prior existence of the effect. This explains the part of Svāmi's verse **सन्ति प्रागप्यवस्थाः सदितरकरणाप्राप्तनिष्पत्त्यदृष्टेः शक्ताशक्तप्रभेदादिभिरपि यदि**.
+
+Svāmi then begins his settled reply with **न स्वोचितात् कार्यदृष्टेः**. None of the five Sāṃkhya arguments proves what is claimed. **कार्यदृष्टेः** indicates that effects possessing genuinely new states are actually observed to be produced; thus the first reason fails. **स्वोचितात्**, “from what is suitable to it,” defeats the four further grounds involving the cause's possession of, connection with, or identity to the effect, and the fear that otherwise anything might arise from anything. Potness (*ghaṭatva*) is indeed a state not previously present, brought into being by the operations of appropriate causes such as the potter and the clay. Nevertheless our position is not *asatkāryavāda* in the objectionable sense, for the underlying material itself is the effect. Cotton does not produce a pot because it is not a suitable material for that state. Clay is.
+
+Although the *Sarvārthasiddhi* refutes the Sāṃkhya system extensively, let us explain only what is necessary to understand this verse. A pot arises from a lump of clay, together with the potter's stick, wheel, and other implements. The clay is the material cause; the stick and wheel, efficient or instrumental causes. The causes have capacities relevant to the work and are therefore also called *kārakas*.
+
+The Sāṃkhya says that this causal capacity is the subtly existent effect, and consequently a previously existent effect merely becomes manifest (*abhivyakta*) afterward. The third quarter, **तस्मिन् सत्येव तस्माज्जनिरपि नियता तन्निमित्तादिनीतेः**, replies that although the pot does not preexist subtly in its cause, regular production from an appropriate material cause remains secure. **स्वोचिते तस्मिन् सत्येव** means “only while that appropriate lump of clay exists”; **स्वोचितात् तस्मात् जनिरपि नियता** means “production of the effect is fixed as arising from that material fitted to the state of potness.” Oil still comes specifically from sesame, not from sand.
+
+You may say that sesame has the causal capacity to yield the oil present within it, while innumerable other materials do not. We can equally establish by positive and negative concomitance that particular effects proceed from particular suitable causes, without assuming that their forms already dwell subtly in those causes. **तन्निमित्तादिनीतेः** offers a further comparison: we acknowledge efficient causes without asserting that their effects were previously contained in them in a subtle form. There is no need to demand preexistent effects as subtle capacities of material causes either. Indeed we should not assert this in the efficient causes, for then we would abolish the distinction between material and instrumental causation. The **आदि** in **निमित्तादि** indicates other considerations: cotton that is destroyed by fire is not thought to have previously existed within the fire as a subtly precontained destroyed object. Likewise the newly obtained state of an effect need not have existed within its material beforehand.
+
+Svāmi then explains the fourth quarter:
+
+> व्यक्तिर्व्यक्ताऽनवस्थां भजति; न च कृतामात्थ; नैवं कृतौ नः ।
+
+“If manifestation must itself be manifested, an infinite regress follows; nor can you call it produced; our case of productive action is not of that kind.”
+
+In the Sāṃkhya view the pot was already in the clay, and the potter's activities merely make it manifest. We ask whether manifestation is eternal or produced. If eternal, neither causal activities nor instruments of manifestation (*vyañjakas*) are necessary; something always manifest needs no producer. If manifestation is produced, their complete insistence on *satkāryavāda* is lost: they have conceded a newly existing manifestation, though denying the origination of pots themselves. Should they deny both alternatives by requiring another manifestation to manifest the first, and another for that one, there is infinite regress (*anavasthā*). Their commitment that what is nonexistent cannot be produced makes it contrary to their own established view (*apasiddhānta*) to pronounce a manifestation newly produced.
+
+**Counterobjection.** In the Vedāntin's expression **कार्यं क्रियते**, “an effect is produced,” is the activity of producing (*kṛti*) itself produced by another activity, or merely made manifest? If another activity produces it, there is infinite regress; if it is manifested instead, the same difficulty recurs.
+
+**Answer.** Here productive activity means the operations of operative causes. Although those operations may themselves depend on other causal operations, this is not the vicious regress alleged against the Sāṃkhyas. Some successions without an ultimate first member are acceptable in philosophical explanation; this kind is described as a succession according to the reasoning of seed and sprout (*bījāṅkura-nyāya*).
+</details>

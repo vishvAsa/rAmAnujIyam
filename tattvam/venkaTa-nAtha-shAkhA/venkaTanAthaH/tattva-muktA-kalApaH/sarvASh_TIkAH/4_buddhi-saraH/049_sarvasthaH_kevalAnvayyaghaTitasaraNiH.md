@@ -261,3 +261,85 @@ title = "049 सर्वस्थः केवलान्वय्यघटि
 तस्य च यद् उक्त-[[दूषणामासैर्|दूषणाभासैर्]] अपाकरण-शङ्का ऽपि नाङ्कुरतीति ॥  
 इति वादीन्द्र-विकल्प-वैयर्थ्यम् ॥ ४९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.274. Buddhi-sara, verse 49**
+
+**Mūla — Devanāgarī**
+
+> सर्वस्थः केवलान्वय्यघटितसरणिः स्यात् स्ववृत्तेर्विकल्पे  
+> साध्ये स्वस्मान्निवृत्ते भवति च स तदा साध्यहानेर्विपक्षः ।  
+> हेतोस्तद्वृत्त्यवृत्त्योरभिमतविहतिस्तत्र चैवं विकल्पादित्युत्प्रेक्षाविभागं विघटयतु न वा सर्वथा व्याप्तिसिद्धिः ॥ ४९ ॥
+
+**Translation of the verse**
+A purely positive reason said to occur everywhere has an untenable course if its presence in itself is subjected to alternatives. Should the probandum fail to belong to itself, it would become a negative instance, for then the probandum is absent. Whether the reason does or does not belong there produces the defeat of the thesis. Let such a multiplication of alternatives demolish the contrivance, or fail to do so: in any case, concomitance is established.
+
+**Translation of Vedānta Deśika's commentary**
+The opponent objects: if purely positive inference is admitted, the *mahāvidyā* argument must also be accepted, for it too is said to be purely positive. That would make the earlier rejection of it improper. Moreover, the so-called *mahāvidyā* is described as purely positive because the reason is present in all positive instances. But properties such as knowability and expressibility are supposed to occur everywhere and would then have to occur even in themselves. If they do not, their purely positive status is lost. The verse begins its response with “Present everywhere.”
+
+He elaborates with “In the probandum.” Does the probandum occur in itself or not? If it does, there is self-dependence; if it does not, it becomes a negative instance, for the probandum is then absent from that locus. That is what the verse says. Does the reason then occur in that locus, which has become a negative instance, or not? If it does, its occurrence in a negative instance destroys its being a valid reason. If not, the probandum, now lacking knowability, cannot maintain the character proposed for it. This is the point of “Of the reason.”
+
+Likewise, does the probandum occur in the reason, such as knowability, or not? If it does not, the reason itself becomes a negative instance. Does the reason occur in itself in that negative instance? If so, self-dependence ensues and there is deviation because the reason occurs in a negative instance. If not, how can the reason be purely positive, when its absence has been encountered somewhere? If the probandum does occur in the reason, the reason becomes a positive instance. The reason's occurrence in itself again seems to entail self-dependence; its nonoccurrence there would make the reason unestablished, through its lack of knowability. As both the reason and the probandum then stand as positive instances, their occurrence in one another threatens mutual dependence. If they do not so occur, how can the inference remain purely positive?
+
+Thus the alleged *mahāvidyā* proof seems incapable of standing up under this multitude of severe alternatives. “Such alternatives” refers to the many branches of the dilemma according to circumstances. Whether this contrived differentiation is overthrown or not, pervasion remains secure in genuine positive-and-negative inference. The words “or not” intimate that the attempt to destroy the differentiation has not succeeded. For the *mahāvidyā* has already been refuted through self-contradiction and similar faults, whereas knowability, when used to establish expressibility, can genuinely be purely positive. The semblances of objection just rehearsed do not so much as give rise to a suspicion of its refutation. Thus ends verse 49.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 49 — An objection to exclusively affirmative inference**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> सर्वस्थः केवलान्वय्यघटितसरणिः स्यात् स्ववृत्तेर्विकल्पे साध्ये स्वस्मान्निवृत्ते भवति च स तदा साध्यहानेर्विपक्षः । हेतोस्तद्वृत्त्यवृत्त्योरभिमतविहतिस्तत्र चैवं विकल्पादित्युत्प्रेक्षाविभागं विघटयतु न वा सर्वथा व्याप्तिसिद्धिः ॥ ४९ ॥
+
+**English translation of the root verse:** An opponent challenges the possibility of an exclusively affirmative inference when the probandum is held to occur everywhere. If the reason itself falls outside the alleged probandum, it supplies a counterinstance; if it does not, how is a contrasting case to be found? But arguments built from these imagined alternatives must still acknowledge the independently established relation of concomitance, rather than negate it through their own untested division of cases.
+
+
+
+The opponent alleges that a characteristic present everywhere cannot be said to inhere in itself, and that this prevents an inference using an all-pervasive property such as knowability. Take nameability as what is to be established and knowability as the reason. Does nameability occur within nameability itself? If one says yes, one permits an entity to be contained in itself; if no, nameability is present in a putative counterexample lacking nameability, a contradiction. A corresponding question about whether knowability occurs in knowability is offered to show that the inferential sign itself cannot remain uniformly pervasive. On these grounds the critic seeks to deny the category of exclusively affirmative inference.
+
+The reply warns that such verbal divisions cannot alter relations that are established by cognition and experience. One may debate whether a property is said to occur in itself and what precise sense is being assigned to occurrence. Even if the artificial category is contested, the actual concomitance among admissible knowable and nameable instances remains open to ascertainment. The author dismisses the attempted destruction of established pervasion through these merely verbal alternatives and proceeds to explain the correct distinction.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.49 — Objections to *kevalānvayin* do not destroy affirmative pervasion itself**
+
+**Sanskrit mūla**
+
+> सर्वस्थः केवलान्वय्यघटितसरणिः स्यात् स्ववृत्तेः विकल्पे  
+> साध्ये स्वस्मान्निवृत्ते भवति च स तदा साध्यहानेः विपक्षः ।  
+> हेतोस्तद्वृत्त्यवृत्त्योः अभिमतविहतिः तत्र चैवं विकल्पात्  
+> इत्युत्प्रेक्षा विभागं विघटयतु न वा सर्वथा व्याप्तिसिद्धिः ॥ ४९ ॥
+
+**English translation of the verse**
+
+If one analyzes whether a universally occurring *kevalānvayin* property occurs in itself, difficulties may be imagined. If the probandum is absent from itself, it becomes a counterinstance because the probandum is absent there; and whether the reason is present or absent there, what is intended is obstructed. Similar dilemmas may be raised about the reason itself. Let such speculative objections destroy the separate category if they can; in any event they do not destroy the establishment of affirmative pervasion.
+
+**English translation of the commentary**
+
+The previous verse accepted *kevalānvayin* inference. An objection now arises: if such inference is admitted, perhaps one must also admit the artificial “Mahāvidyā” inferences discussed earlier. Therefore, the opponent argues, the entire category should be rejected. Svāmi answers that even if a particular technical classification were challenged, affirmative pervasion itself remains established.
+
+A standard example is:
+
+> इदं अभिधेयं प्रमेयत्वात्
+
+“This is denotable by a word because it is knowable.”
+
+Here *abhidheyatva*, denotability, is the probandum and *prameyatva*, knowability, the reason. Both are said to occur universally, and therefore no ordinary negative instance exists. The inference is *kevalānvayin*.
+
+The opponent asks whether denotability itself is denotable. If it exists in itself, self-dependence (*ātmāśraya*) seems to follow: the property's own existence would depend upon itself as its substrate. If it does not occur in itself, then denotability itself becomes a locus in which the probandum “denotability” is absent, producing a counterinstance. How then can the probandum be called universally affirmative?
+
+The same dilemma is applied to the reason, knowability. If knowability is itself knowable, one may allege self-dependence. If it is not knowable, then the reason is absent somewhere, so it is not universally affirmative. If denotability is absent from knowability while knowability is present there, there is deviation; if both are absent there, the allegedly universally occurring reason has an exception.
+
+If the reason and probandum occur in each other, mutual dependence (*anyonyāśraya*) is alleged; if they do not, their universal occurrence seems lost. On the strength of such alternatives Vādīndra and others argue that properties cannot really be *kevalānvayin* in the demanded sense and that inference involving an exclusively affirmative reason and probandum should not be recognized as a distinct type.
+
+Svāmi's response is measured. Even if these speculations succeeded in undermining the formal category *kevalānvayin* as separately defined, they would not abolish *anvaya-vyāpti* itself. Those who accept cases in which only negative pervasion is available already distinguish types of pervasion according to what is available. Likewise, in a case such as **इदं अभिधेयं प्रमेयत्वात्**, where only affirmative concomitance is relevant, there is no obstacle to recognizing that affirmative relation.
+
+The “Mahāvidyā” or crooked inferences rejected in verse 46 suffer from independent defects—self-contradiction, absence of a determinate probandum, and failure to obtain the intended conclusion. Rejecting those artificial constructions does not require rejection of every inference grounded in affirmative pervasion alone.
+
+The objections concerning whether knowability and denotability occur in themselves are answered more directly in the next verse.
+</details>

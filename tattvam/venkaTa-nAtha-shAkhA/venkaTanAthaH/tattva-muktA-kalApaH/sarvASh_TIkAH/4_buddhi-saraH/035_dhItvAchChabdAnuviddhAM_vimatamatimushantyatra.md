@@ -292,3 +292,111 @@ title = "035 धीत्वाच्छब्दानुविद्धां 
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.260. Buddhi-sara, verse 35**
+
+**Mūla — Devanāgarī**
+
+> धीत्वाच्छाब्दानुविद्धां विमतमतिमुशन्त्यत्र शाब्दा न सत्त-  
+> त्तस्यार्थः स्मार्यभावात् स्युरतु च स कथं बालमूकादिबोधे ।  
+> सूक्ष्मा वाङ्मात्रकल्प्या न हि समधिगता तादृशी क्वापि संज्ञा  
+> वाचस्सूक्ष्भाद्यवस्थाकथनमपि विदुर्भावनाद्यर्थमाप्ताः ॥ ३५ ॥
+
+**Translation of the verse**
+
+Some grammarians infer that disputed cognition is always permeated by words because it is cognition. That is impossible, since the object must first be apprehended in order to recall the word. And how could a word thus be present in the apprehension of children, speechless persons, and others? No such name, allegedly present merely as subtle speech, has ever been established in that form. Authorities understand statements about the subtle and other stages of speech as intended for meditation and related purposes.
+
+**Translation of Vedānta Deśika's commentary**
+
+Some argue here that they establish, by inference alone, the interpenetration of words and all cognitions. The author restates their argument with “Because it is cognition.” He rejects the asserted conclusion by “That is not possible” and gives the reason in “Because the object is what makes the word remembered.” Only an object already perceived can call its corresponding word to mind. How, then, could that object first become manifest as identical in nature with the very word which its prior apprehension brings to memory?
+
+The phrase “And even granting that” raises the further obstacle presented by cognition in children, those unable to speak, and similar persons. An opponent may seek to escape it by teaching that speech occurs in four stages, called *sūkṣmā*, *paśyantī*, *madhyamā*, and *vaikharī*, so that a subtle form of speech is present even in children and speechless persons. The author replies with “Subtle.” A word in such an alleged state, incapable of designating anything and not functioning as a spoken sign, has no bearing on cognition at the moment of apprehension. He clarifies the point with “For.” Only the meaningful, denoting word is under discussion here.
+
+But why do various scriptural treatises speak of speech as having subtle and other conditions? The author answers “Of speech”: competent authorities understand the description of these stages as intended for the purposes of meditation and similar contemplative disciplines, not to establish that a subtle stage of speech serves as an actual signifier in every cognition. Therefore the inference that every apprehension is permeated by a word fails.
+
+The same answer disposes of the frequently cited statement:
+
+> न सोऽस्ति प्रत्ययो लोके यश्शब्दानुगमादृते ।  
+> अनुविद्धमिव ज्ञानं सर्वं शब्देन गृह्यते ॥
+
+“There is no cognition in the world without accompaniment by a word; all knowledge is apprehended as though penetrated by speech.” It cannot provide a decisive example for the opponent, since the alleged universal experience of such verbal accompaniment does not occur. Thus ends the refutation of the thesis that all cognitions are permeated by names (verse 35).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 35 — Knowledge is not always interwoven with a word**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> धीत्वाच्छब्दानुविद्धां विमतमतिमुशन्त्यत्र शाब्दा न सत्तत्तस्यार्थः स्मार्यभावात् स्फुरतु च स कथं बालमूकादिबोधे । सूक्ष्मा वाङ्मात्रकल्प्या न हि समधिगता तादृशी क्वापि संज्ञा वाचस्सूक्ष्माद्यवस्थाकथनमपि विदुर्भावनाद्यर्थमाप्ताः ॥ ३५ ॥
+
+**English translation of the root verse:** Some philosophers insist that every disputed cognition is permeated by a word simply because it is cognition. This is unfounded, since word-meaning remembrance is not universally present. How could such a claim explain the cognitions of infants and persons without speech? Nor is an unperceived subtle word legitimately imagined in every instance; authoritative descriptions of subtle stages of speech serve other purposes, such as meditation.
+
+
+
+The doctrine underlying *śabdādhyāsa* is the claim that all cognition is necessarily accompanied internally by a word, sometimes termed *śabdānuvedha*. Its advocates argue that a thing can be known only as something expressible, so that even when a thing is seen, the word that signifies it must also be involved in the awareness. The author denies that the claimed invariable relation has been established.
+
+Seeing an elephant may lead one to remember its keeper. That association does not prove that the thought of the keeper was already identical with the initial perception of the animal. Similarly, seeing a thing can prompt recollection of its name, but that recollection does not show that the name is present in every prior act of seeing. The order in which such cognitions arise must be respected.
+
+What of infants and persons unable to speak, who have not learned the words for the objects they nevertheless perceive? Their evident responses and discriminations cannot be explained by supposing that every one of their perceptions incorporates the corresponding audible word. To answer that a subtle, hidden word is present supplies an entity for which no evidence has been given. Nor is it enough to describe increasingly subtle stages of speech: a theory of subtle speech cannot simply be invented wherever the required verbal apprehension is missing. One must demonstrate its relevance to those perceptual acts. The alleged universal interweaving of word and cognition is therefore rejected.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.35 — The inference that every cognition is permeated by a word fails**
+
+**Sanskrit mūla**
+
+> धीत्वात् शब्दानुविद्धां विमतमतिमुशन्त्यत्र शाब्दाः, न सत् तत्  
+> तस्यार्थस्मार्यभावात्, स्फुरतु च स कथं बालमूकादिबोधे ।  
+> सूक्ष्मा वाङ् नात्र कल्प्या, न हि समधिगता तादृशी क्वापि संज्ञा  
+> वाचः सूक्ष्माद्यवस्थाकथनमपि विदुः भावनाद्यर्थमाप्ताः ॥ ३५ ॥
+
+**English translation of the verse**
+
+Some grammarians infer that the disputed cognition is always penetrated by a word because it is cognition. That inference is unsound, for the word is merely recalled by means of the object. How could such a word shine forth in the cognition of infants, mute persons, and the like? Nor should a subtle word be imagined there, for no such denoting subtle word is established anywhere. Reliable teachers understand the teaching of subtle and other stages of speech to serve purposes such as meditation.
+
+**English translation of the commentary**
+
+The previous verse rejected the thesis that every cognition directly apprehends a denoting word. The present verse rejects an attempted inference used to establish that thesis.
+
+Some grammarians formulate the inference:
+
+> विमतमतिः शब्दानुविद्धा धीत्वात्
+
+“The cognition under dispute is permeated by a word, because it is a cognition.”
+
+Svāmi replies that the word is ordinarily remembered *after* cognition of the object; the object prompts recollection of its name. Word and object are therefore not necessarily given together in one original act of cognition.
+
+Infants who have not learned words nonetheless cognize objects. Persons mute or deaf from birth may lack acquaintance with the relevant linguistic signs, yet they too cognize things. How could every such cognition apprehend a denoting word? Hence the universal thesis fails.
+
+The opponent proposes that a subtle form of speech (*sūkṣma-vāk*) occurs even in these cognitions, though not an externally articulated word.
+
+Svāmi rejects the move. Such a subtle entity has nowhere been established as a *denoting name* (*saṃjñā*) functioning in every cognition. Merely postulating an unobserved subtle word cannot rescue the inference.
+
+The grammarians traditionally distinguish four stages of speech: *parā, paśyantī, madhyamā,* and *vaikharī*. Speech is said first to arise, through vital air, in the navel region—the seat of prāṇa and apāna—at the stage called *parā*. As the process reaches the heart it is called *paśyantī*. Through the speaker's effort it becomes articulated in the relevant places of pronunciation—palate, tongue, and so forth—and is called *madhyamā*. Finally, when sound emerges so that others can hear it, it is *vaikharī*.
+
+The tradition connects these four stages with the Vedic statement:
+
+> चत्वारि वाक् परिमिता पदानि
+
+“Speech is measured out in four stages,”
+
+and with:
+
+> गुहा त्रीणि निहिता नेङ्गयन्ति तुरीयं वाचो मनुष्या वदन्ति
+
+“Three are hidden in the secret place and do not move outward; human beings speak the fourth form of speech.”
+
+In the present verse the most subtle stage, *parā*, is what the opponent would invoke.
+
+But the purpose of scriptural or traditional teaching about these stages is not to prove that every cognition literally contains a denoting word. The stages are taught for contemplative purposes and for understanding the process by which speech becomes manifest. This is the force of **भावनाद्यर्थम्**: *bhāvanā* means meditation, and “etc.” includes understanding the gradual manifestation and production of speech. The nature and production of sound are treated more fully in the Adravya-sāra.
+
+The commentator distinguishes the opponents in verses 34–35. In verse 34 both Buddhist and grammarian positions are in view. The Buddhist says that a word appears in savikalpaka cognition as though superimposed upon the object; because of that conceptual imposition, savikalpaka cognition is not genuine perception. Grammarians, by contrast, speak of a *tādātmya* relation between word and meaning and use it to explain denotation. Svāmi's point is not a blanket denial of all technical grammarian semantics, but a rejection of the claims that every cognition must apprehend a word and that word and object can be treated as simply one in the way required by the opponent's argument.
+
+**Editorial note.** The source transcript contains, after the commentary on this verse, an unrelated conversational passage headed “Mokṣa,” evidently inserted from another work or page sequence. As requested, this transcription noise has been omitted from the translation.
+</details>

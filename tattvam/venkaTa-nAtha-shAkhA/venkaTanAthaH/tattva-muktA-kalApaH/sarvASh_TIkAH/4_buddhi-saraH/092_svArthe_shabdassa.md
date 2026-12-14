@@ -257,3 +257,66 @@ title = "092 स्वार्थे शब्दस्स"
 अतो जघन्यस् त्वत्-पक्ष इत्य् आह शब्दैर् एवेति ॥  
 इति अन्विताभिधान-वादि-विहितः अभिहितान्वय-वाद-भङ्गः ॥ ९२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.317. Buddhi-sara, verse 92**
+
+**Mūla — Devanāgarī**
+
+> स्वार्थे शब्दस्स चासावपि मिलितमतौ व्यापृतावित्यनेकाः   
+> कल्प्यास्ते शक्तयः स्यु कथमपि न भवेत्तादृशी शक्तिरेका ।  
+> अर्थेषु स्मारितेषु प्रथममथ च तद्योग्यतादौ विमृष्टे  
+> शब्दैरेवान्विते धीर्मम भवति तव स्वार्थबोधव्यपेतैः ॥ ९२ ॥
+
+**Translation of the verse**
+The rival account would require separate powers in the word, in the meaning, and in the combined operation of the two; one power cannot serve all these roles in the proposed fashion. On our account meanings are initially recalled and then their compatibility and other relationships considered, but the understanding of their connection is brought about by the words themselves. On yours, the words cease to play that direct role once their separate meanings are known.
+
+**Translation of Vedānta Deśika's commentary**
+After establishing *anvitābhidhāna*, its defender turns to the objection against *abhihitānvaya*, beginning with “In its own meaning.” That rival theory needs to posit three powers: first, the power of words to communicate their individual meanings; second, the power of those meanings to generate awareness of their mutual connection; and third, a further power of the words to endow their meanings with the capacity to make the connection known. “The word and that” refers to the two relata, the word and the meaning. Since the capacity by which the meanings are rendered fit to convey their association must still be assigned to the words, even proponents of subsequent connection must admit that words participate in the production of the complete cognition.
+
+Perhaps they say that a single power both expresses a separate object and, through it, establishes connection. That is not possible on their own account, because the powers they have introduced have specifically different objects and distinct roles. This is “By no means can there be one such power.” Our account, by contrast, posits one power to express a word's meaning as suitably connected with the other meanings. This is more economical.
+
+First comes recollection, during which there is no new act of denotation. Then comes consideration of what is compatible, expected, and proximate, again without a fresh verbal act. The words operate as signifiers directly when the qualified relation is understood. Hence the cognition of the sentence-meaning is genuinely **verbal cognition** on our account. On the rival account, it is only indirectly called verbal cognition because the words first revealed the separate meanings; the actual grasp of their connection is attributed to the meanings themselves. This indirectness makes the opponent's account inferior in the present argument. “By the words themselves,” says the verse, precisely to emphasize the contrast. Thus concludes the criticism of *abhihitānvaya* (92).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 92 — The relations among stems, endings, and sentence-meaning**
+
+The commentary turns to grammatical form. A stem and its inflectional ending are apprehended together as contributing distinct but connected meanings. In a phrase naming a thing qualified by an action, number, relation, or case, the elements do not speak independently of all construction. The grammatical relation must be recognized; otherwise the same words in different arrangements could not produce appropriately different meanings.
+
+The author appeals to the ordinary understanding of familiar case-endings, including expressions corresponding to a pot and its grammatical role, to establish that the meaningful units are grasped together through their relations. The awareness is not a mere mechanical heap of sounds. Each word supplies an understood element in a connected whole. If the link were never apprehended, the new result conveyed by the sentence could not arise.
+
+The broader dispute concerns whether words signify meanings already joined to other meanings (*anvitābhidhāna*) or whether they first signify unconnected meanings that are subsequently joined (*abhihitānvaya*). The author proceeds to assess the consequences of each account rather than simply assuming that either grammar or word meanings can be dispensed with.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.92 — Objection to abhihitānvaya**
+
+**Sanskrit mūla**
+
+> स्वार्थे शब्दः स चासावपि मिलितमतौ व्यापृतावित्यनेकाः  
+> कल्प्यास्ते शक्तयः स्युः कथमपि न भवेत् तादृशी शक्तिरेका ।  
+> अर्थेषु स्मारितेषु प्रथममथ च तद्योग्यतादौ विमृष्टे  
+> शब्दैरेवान्विते धीर्मम भवति, तव स्वार्थबोधव्यवेतैः ॥ ९२ ॥
+
+**English translation of the verse**
+
+On your account, the word operates with respect to its own meaning, that meaning in turn operates in producing the cognition of the combined relation, and a further capacity must connect these operations. Thus several powers have to be posited; one and the same power cannot somehow perform all these distinct functions. On my account, after the meanings are first recalled and then their mutual fitness and other conditions are considered, cognition of the connected meaning arises from the words themselves. On yours, the words are separated from sentence-cognition by an intervening cognition of their individual meanings.
+
+**English translation of the commentary**
+
+Having supported *anvitābhidhāna*, Svāmi here states an objection against *abhihitānvaya*.
+
+On the Bhāṭṭa theory, three explanatory capacities appear to be required. First, each word needs a power by which it communicates its own isolated lexical meaning. Second, once those individual meanings have been produced, those meanings themselves must have some capacity to generate cognition of their mutual connection, the sentence-meaning. Third, if the earlier verbal operation is to be connected with that later relational cognition, a further explanatory capacity may be needed. Because the operations are distinct, one cannot simply declare that a single undifferentiated power performs all of them.
+
+By contrast, on the *anvitābhidhāna* account, after hearing the words the hearer first recalls their familiar meanings. The hearer then considers mutual expectancy, semantic compatibility, and the other sentence conditions. Neither of these preliminary stages is yet the final semantic operation of the sentence. Once those conditions are satisfied, the words themselves generate cognition of their meanings as mutually connected. Since that final cognition is directly produced through word-power, it is straightforwardly a *śābda-jñāna*, a verbal cognition.
+
+On the *abhihitānvaya* theory, however, the individual word-meanings are first produced by the words, and the final sentence-meaning is then generated by those meanings. The words are therefore separated from the final cognition by an intervening layer. This raises the question why the final cognition should still be called specifically “verbal” if its immediate cause is the already cognized objects rather than the words.
+
+Thus, as formulated here, *anvitābhidhāna* offers a more economical account of the specifically verbal character of sentence cognition.
+</details>

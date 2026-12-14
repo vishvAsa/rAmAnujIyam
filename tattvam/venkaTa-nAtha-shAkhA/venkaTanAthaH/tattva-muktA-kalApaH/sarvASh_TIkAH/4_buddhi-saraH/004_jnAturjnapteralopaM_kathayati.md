@@ -328,3 +328,148 @@ title = "004 ज्ञातुर्ज्ञप्तेरलोपं कथ
 अतः सुषुप्त्यादौ तस्याः [[खतः|स्वतः]] प्रकाश-योग्यत्वाभावात् न योग्यानुपलब्धिर् इति ॥  
 इति क्षेत्र-बुद्धेर् अपि स्व-रूप-नित्यत्वम् ॥ ४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.229. Buddhi-sara, verse 4**
+
+**Mūla — Devanāgarī**
+
+> ज्ञातुर्ज्ञप्तेरलोपं कथयति निगमः स्मर्यते चैवमेषा  
+> तस्मादेकत्वसिद्धौ प्रसरणभिदया तद्भिदैकत्र पुंसि ।  
+> योग्यादृष्टेरभावान्न च भवति सुषुप्त्याद्यवस्थासु बाधस्तत्तद्वस्तुप्रकाशक्षणविरहवती न प्रकाशेत बुद्धिः ॥ ४ ॥
+
+**Translation of the verse**
+
+Scripture declares that a knower's knowing is never lost, and remembered tradition says likewise. Consequently its essential unity is established; differences in the expansion of its scope account for its apparent differences within one person. No contradiction arises from deep sleep and comparable states, because the required kind of nonperception is absent. Knowledge need not reveal itself when its capacity to disclose a particular object is inactive.
+
+**Translation of Vedānta Deśika's commentary**
+
+The Vaiśeṣikas and others assert that, for selves other than the Lord, knowledge is **only produced through the senses** and does not naturally belong to the self. The author rejects this with the expression “Of the knower.” For scripture says:
+
+> विज्ञातुर्विज्ञातेर्विपरिलोपो [न] विद्यते ।
+>
+> “There is no cessation of the knowing belonging to the knower.”
+
+> [Textual note: the source's citation reads *viparilopo vidyate*, without the negative required by its argument and by the well-known Upaniṣadic sentence; **न** has accordingly been restored and marked.]
+
+The passage cannot concern the Lord's cognition, because that would contradict its surrounding context. Nor does it merely assert that an uninterrupted **series of distinct cognitions** continues, because the opponent himself admits interruptions in such a series during deep sleep and related states. Nor is its subject merely the perpetuity of a **capacity** to know: where the primary meaning is tenable, a figurative interpretation is unjustified. Nor does it simply teach the eternity of the self, since scripture grammatically distinguishes the knower from the knowing described. There is no identity expressed by coordinate predication here: to establish the self's eternity alone would not require this distinct qualification.
+
+That the author's interpretation is reinforced by remembered tradition is indicated by “and it is remembered thus.” “Thus” means as possessing knowledge free from destruction. The venerable Śaunaka says:
+
+> यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः ।  
+> दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥
+>
+> “Just as washing away the dirt on a jewel does not create its radiance, so removing the defects of the self does not create its knowledge.”
+
+> यथोदपानकरणात् क्रियते न जलाम्बरम् ।  
+> सदेव नीयते व्यक्तिमसतः संभवः कुतः ॥
+>
+> “Just as digging a well does not manufacture the water or the surrounding space, but only reveals what already exists—how could a nonentity come into being?”
+
+> तथा हेयगुणध्वंसादवबोधादयो गुणाः ।  
+> प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते ॥
+>
+> “Likewise, when removable defects are destroyed, attributes such as awareness become manifest; they are not newly generated, for they are eternal attributes of the self.”
+
+An objection arises: how, then, are the distinctions universally recognized among cognitions—memory and immediate experience, direct and indirect awareness, seeing and hearing, earlier and later cognitions—to be explained? The author answers “consequently by the differences in its expansion.” Thus such scriptural statements as
+
+> प्रज्ञा च तस्मात् प्रसृता पुराणी ।
+>
+> “And primordial intelligence extended forth from him,”
+
+> तेनास्य क्षरति प्रज्ञा ।
+>
+> “Through that his knowledge flows away,”
+
+and
+
+> आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा ।
+>
+> “The knowledge of the knower is veiled by this, his perpetual enemy,”
+
+retain their natural meaning without violation. The qualification “in one person” is used because the diversity of cognition belonging to **different persons** cannot be explained simply as varying degrees of extension of an identical cognition shared by those persons.
+
+One may object that during deep sleep and similar states cognition cannot be apprehended either by itself or by anything else, and therefore the text asserting its permanence must be strained from its straightforward sense, just like the symbolic statement “the post is the sun.” The verse answers “because there is no competent nonperception.” A mere absence of observation is no refutation unless the object was under circumstances in which it should have been observed. In the case of the sacrificial post, identification with the sun is set aside by cognitions establishing their very different properties in these two distinct objects. Such a defeating cognition is not available in deep sleep.
+
+Why is a nonperception that could establish absence unavailable here? The author adds the final line. Nonperception is evidential where a thing does not appear **despite conditions fitted for its manifestation**. Cognition does not intrinsically reveal itself as an independently luminous object in every state irrespective of conditions: when it is not illuminating a particular object, those conditions may be absent. In deep sleep, therefore, the absence of conscious apprehension is not the sort of competent nonperception that could disprove cognition's continuing existence. Thus ends the establishment that the cognition belonging to an individual self is eternal in its essential nature (verse 4).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 4 — The eternity and changing expansion of consciousness**
+
+**Sanskrit mūlam (parallel Devanāgarī witness; original source and electronic editions may differ):**
+
+> ज्ञातुर्ज्ञप्तेरलोपं कथयति निगमः स्मर्यते चैवमेषा तस्मादेकत्वसिद्धौ प्रसरणभिदया तद्भिदैकत्र पुंसि ।  
+> योग्यादृष्टेरभावान्न च भवति सुषुप्त्याद्यवस्थासु बाधस्तत्तद्वस्तुप्रकाशक्षणविरहवती न प्रकाशेत बुद्धिः ॥ ४ ॥
+
+
+
+The commentator establishes the permanence of the conscious attribute of the self by scriptural testimony:
+
+> **न हि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते।**
+>
+> There is no destruction of the knower's knowing.
+
+Remembered tradition also describes knowledge as eternal. Because the consciousness belonging to one individual self is fundamentally continuous, there is not a new substance of cognition created and destroyed with every act of understanding. What appear as different occurrences of knowledge are variations in the **extension or manifestation** of the same enduring conscious attribute. These are described as expansion and contraction (*vikāsa* and *saṅkoca*).
+
+The Vaiśeṣika holds that cognition has origination and destruction, and so accepts many momentary or short-lived cognitions in each person. It appeals to the familiar experience that we know one thing now, cease knowing it, and know another later. But once scripture establishes the eternity of cognition, these observed variations can be understood as distinct conditions or modes of a persisting consciousness, not as the utter nonexistence and recreation of the conscious substance. The changing conditions account for the multiplicity of its operations.
+
+**Objection:** During deep sleep there is no manifest awareness of objects. Does this not establish the destruction of knowledge? **Reply:** Absence cannot be inferred from nonperception unless the necessary conditions for perceiving the object are present. The condition known as *yogyānupalabdhi*, suitable nonapprehension, is absent in deep sleep. Many real objects are not seen when it is dark or other circumstances prevent apprehension. So too the fact that consciousness is not manifest in the ordinary manner during sleep does not prove that it has ceased to exist.
+
+Rather, consciousness continues in a very subtle or contracted condition. It becomes manifest together with the disclosure of its object; when objects are not presented, the knowledge itself, although continuing, need not be noticed in ordinary awareness. Thus the alternation between knowing and not knowing particular things can be explained without denying the eternity of the conscious attribute.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.4 — Dharmabhūta-jñāna is eternal**
+
+**Sanskrit mūla**
+
+> ज्ञातुर्ज्ञप्तेरलोपं कथयति निगमः स्मर्यते चैवमेषा  
+> तस्मादेकत्वसिद्धौ प्रसरणभिदया तद्भिदैकत्र पुंसि ।  
+> योग्यादृष्टेरभावात् न च भवति सुषुप्त्याद्यवस्थासु बाधः  
+> तत्तद्वस्तुप्रकाशक्षणविरहवती न प्रकाशेत बुद्धिः ॥ ४ ॥
+
+**English translation of the verse**
+
+Scripture declares that the knower's cognition is never destroyed, and tradition likewise remembers it in this way. Hence, once its unity in a single self is established, differences of cognition are due to differences in its contraction and expansion. Deep sleep and similar states do not refute this, because there is no qualified non-perception there. Cognition does not manifest when it is separated from the moments in which the relevant objects are manifested.
+
+**English translation of the commentary**
+
+The preceding verse rejected the Mīmāṃsaka view that cognition must be inferred from a property called *jñātatā*. In this verse Svāmi establishes the eternality of cognition.
+
+**Syntactical explanation.** **निगमः**, the Veda, **कथयति**, declares **ज्ञातुः ज्ञप्तेः अलोपम्**, the non-destruction of the knower's cognition. **एषा एवम् स्मर्यते च**, this cognition is also described in Smṛti as eternal. **तस्मात्**, therefore, since **एकत्वसिद्धौ**, the unity of cognition in a single self is established, **एकत्र पुंसि**, in one and the same self, **प्रसरणभिदया तद्भिदा**, differences in cognition are accounted for by differences in expansion and contraction. In **सुषुप्त्याद्यवस्थासु**, deep sleep and similar states, there is no contradiction, because **योग्यादृष्टेरभावात्**, the qualified non-perception required to establish absence is itself absent. A cognition that is **तत्तद्वस्तुप्रकाशक्षणविरहवती**, disconnected from the moment in which the relevant object is manifested, **न प्रकाशेत**, does not itself appear in the ordinary object-directed manner.
+
+Just as the self is eternally existent according to scripture, so the cognition that is its attribute is also established by scripture as eternal. The eternality of the self is also supported by inference. The eternality of *dharmabhūta-jñāna* is taught by scriptural statements such as:
+
+> अनुच्छित्तिधर्मा
+
+“Of an indestructible nature,”
+
+and
+
+> न हि विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते
+
+“For there is no destruction of the cognition of the knower.”
+
+Smṛti likewise says:
+
+> तथा हेयगुणध्वंसादवबोधादयोगुणाः ।  
+> प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते ॥
+
+“Likewise, when the qualities that are to be abandoned are destroyed, the auspicious qualities beginning with knowledge are manifested, not newly produced; for they are eternally the self's own.”
+
+For each individual self there is only one *dharmabhūta-jñāna*. We speak of a plurality of cognitions because of its contractions and expansions. Differences such as perception, inference, and memory, and differences such as “cognition of a pot” and “cognition of a cloth,” arise through varying states of contraction and expansion and through relation to different objects. Likewise, what are conventionally called the production and destruction of cognition are merely changing states of the one eternal cognition. Cognition itself is not destroyed.
+
+An objection is raised from deep sleep. In deep sleep there is no cognition. On waking, a person thinks, **न किञ्चिदवेदिषम्**, “I knew nothing.” Therefore cognition must have been absent in sleep and so cannot be eternal.
+
+The reply turns on the means by which an absence is known. The absence of cognition (*jñānābhāva*) would have to be established by non-apprehension (*anupalabdhi*), that is, by the absence of a perception that ought to have occurred. The absence of a pot may be cognized from the non-occurrence of a perception of the pot, but only when the pot is the sort of object that would have been perceptible under the conditions present. In darkness one cannot establish the absence of a pot merely because one does not see it, because even an existing pot would not then be visible.
+
+An entity is “qualified for perception” (*yogya*) when one can reasonably say, “if it were present, it would be perceived.” Its absence can be inferred from the non-occurrence of such an expected perception; this is called *yogyānupalabdhi*, qualified non-perception.
+
+During sleep one cannot establish that cognition is absent, because the conditions necessary for cognizing cognition are themselves absent. Just as in darkness one cannot argue, “if a pot were here, it would surely be seen,” so in sleep one cannot argue, “if cognition existed, it would surely be apprehended.” The activities of the senses needed for the ordinary apprehension of cognition are absent in deep sleep. Hence there is no *yogyānupalabdhi* capable of establishing the non-existence of cognition during sleep.
+</details>

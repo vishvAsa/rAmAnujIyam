@@ -4092,3 +4092,104 @@ title = "030 ध्यानाद्युक्त्या ध्रुवा
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.100. Meditation as continuous, vivid loving recollection (verse 30)**
+
+**Mūla — Devanāgarī**
+
+> ध्यानाद्युक्त्या ध्रुवानुस्मृतिरिह विहिता ग्रन्थिमोक्षाय सैव  
+> स्पष्टा दृष्टिस्तथैव श्रुतफलविषया सेवनत्वादुपास्तिः ।  
+> क्वाऽप्यैक्यं विद्युपास्त्योर्व्यतिकरितगिरा भक्तिमेवाह गीता  
+> सर्वं तद्वित्तिमात्रे फलवति विफलं तेन सैवं विशिष्टा ॥ ३० ॥
+
+**Translation of the mūla**
+
+The term “meditation” prescribes continuous recollection for the severing of the heart's knot. In its vivid form that recollection is “seeing,” and it is “worship” because it serves the one whose attainment scripture promises. Sometimes knowledge and worship are expressly interchanged in one context; the Gītā calls precisely this devotion. Mere momentary comprehension cannot accomplish everything ascribed to it; accordingly the relevant cognition must possess all these qualifications.
+
+**Translation of the author's commentary**
+
+Some contend that passages such as “knowing him thus” and “the knower of Brahman reaches the highest” should be interpreted literally as prescribing mere knowledge, acquired at one occasion, as sufficient for liberation. They reject specification of a sustained meditative form. The author develops the implication of the requirement for effective knowledge: “meditation and so forth.” The word “meditation” itself conveys recurring mental activity, eliminating the interpretation that a single cognition suffices. Philosophical argument may assist interpretation but may not override explicit wording. “And so forth” covers expressions for knowing and understanding. “Constant recollection” makes clear that the required thought is uninterrupted remembered attention. “To sever the knot” identifies the promised result and therefore the unity of the intended means.
+
+Where a result-bearing passage speaks of “sight,” it specifies that this same recollection should be vivid. Why not regard the word as ocular perception or direct knowledge as such? “In that way” ties the term to vivid, continuous recollection established by the context. “Because of serving” explains the name *upāsanā*: it is worship in the sense of sustained service to the Lord. Moreover certain texts open by talking of “knowing” and conclude by talking of “worshiping” the very same object, or reverse those terms; this shows that the general knowing is specified as worship. If those passages do not themselves name devotion explicitly, the Gītā expresses the meaning intended by the scriptural saying “He is attained by the one whom he chooses.” The unwanted consequence for the opponent's reading is that mere knowledge is insufficient to perform all these specified functions. “Thus” concludes that liberation-bringing knowledge must be qualified by being loving, unbroken, vivid meditation: devotion. [End of verse 30: Nature of liberating devotion.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 30 — Knowledge, continuous recollection, meditation, seeing, and worship are one spiritual practice (scans 128–129)**
+
+The reconciliation is developed in greater detail. Scriptural expressions employing “meditate” and similar verbs enjoin a stable stream of remembrance of Brahman. A cited teaching connects perfected remembrance with the loosening of all knots:
+
+> स्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षः ।
+
+**Translation:** On the attainment of [perfect] remembrance, all the knots are released.
+
+When such recollection becomes exceptionally clear, it has the immediacy of seeing. Thus a command to “see” Brahman does not oblige us to invent an entirely different salvific discipline: it directs us toward the vividness of the same sustained contemplation. The act is also *upāsanā*, since it amounts to continuous attendance upon, or service of, the object deeply loved. Knowledge becomes loving worship rather than remaining a passing intellectual apprehension.
+
+The interchange of terms within single Upaniṣadic contexts further confirms their unity. The text draws attention to the *Saṃvarga-vidyā* of the Chāndogya Upaniṣad, where verbs for knowing occur in proximity to a command to worship a deity. The commentary paraphrases the expressions “who knows this” and “the deity whom you worship,” treating this interchange as evidence that the salvific knowing and contemplating are not mutually unrelated operations.
+
+The *Bhagavad Gītā* too explicitly commends devotion as the means to the supreme goal. If a bare, noncontinuous piece of intellectual knowledge were alone sufficient, the many scriptural instructions about constant contemplation and loving devotion would lose their purpose. The more appropriate account is that the knowledge appointed as the instrument of release is **a special form of uninterrupted, love-filled recollection**, which can grow as clear as direct vision and is offered in worshipful service.
+
+The text compares the continuity of this remembrance with an unbroken stream of oil. As a mind dwells upon something exceedingly dear, memory acquires a vivid, almost perceptual character. Expressions such as “one is released through seeing,” “through knowing,” “through remembrance,” “through meditation,” and “through worship” can thus speak of the same discipline in its different aspects. Their results are not independent heavens of unequal value. The one means is devotional knowledge, and its fruit is liberation. This ends verse 30.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.30 — Knowledge, meditation, vision, remembrance, and upāsanā converge in bhakti**
+
+**Sanskrit mūla**
+
+> ध्यानाद्युक्तया ध्रुवानुस्मृतिरिह विहिता ग्रन्थिमोक्षाय, सैव  
+> स्पष्टा दृष्टिः तथैव श्रुतफलविषया, सेवनत्वादुपास्तिः।  
+> क्वाप्यैक्यं विद्युपास्योः व्यतिकरितगिरा, भक्तिमेवाऽह गीता  
+> सर्वं तत् वित्तिमात्रे फलवति विफलम्, तेन सैवं विशिष्टा ॥ ३० ॥
+
+**English translation of the verse**
+
+“Through expressions such as ‘meditation’ the śāstra here enjoins firm, continuous remembrance for the loosening of the knot of bondage. That very remembrance, when exceedingly clear, is called ‘vision’; because it has the scripturally stated fruit and takes the form of devoted service, it is called upāsanā. In some texts the words for knowing and worshipping are interchanged, showing their unity, and the Gītā explicitly calls the same thing bhakti. If bare cognition alone produced the fruit, all these other statements would be purposeless. Therefore the liberating cognition is distinguished by all these characteristics.”
+
+**English translation of the commentary**
+
+This verse rejects the claim that statements such as **तमेवं विद्वान् अमृत इह भवति**, “Knowing Him thus, one becomes immortal here,” prove that a single occurrence of intellectual knowledge of Brahman is sufficient for mokṣa. Svāmi establishes instead that bhakti is the means, and that the many scriptural terms used for the liberating cognition all point to that same sustained, loving contemplation.
+
+Scripture variously says:
+
+> तस्याभिध्यानात्
+
+“Through meditation upon Him,”
+
+> ज्ञात्वा देवं
+
+“Having known the Lord,”
+
+> स्मृतिलम्भे सर्वग्रन्थीनाम्
+
+“When remembrance is attained, all the knots [are loosened],”
+
+and speaks of:
+
+> ध्रुवा स्मृतिः
+
+“firm, constant remembrance.”
+
+These passages show that words such as knowledge, meditation, remembrance, and the like, when used in the mokṣa context, designate *dhruvānusmṛti*, an unwavering and continuous form of meditation, as the actual means.
+
+When that continuous meditation becomes exceptionally clear or vivid, it is called **दृष्टि**, “vision,” because it resembles direct perception in clarity. When it assumes the form of loving service or devoted attendance, it is called **उपासना**, upāsanā. *Sevā*, service, here conveys devotion; in that sense upāsanā and bhakti are the same mature spiritual cognition.
+
+In some Upaniṣadic passages words derived from “to know” and words for “to worship/meditate upon” are used interchangeably at the beginning and end of the same teaching. This mutual interchange shows that the two are not independent means but different designations of the same sustained cognition.
+
+If one objects that the word *bhakti* itself is not prominent in the Upaniṣadic formulations, the Bhagavad-gītā explicitly uses it for the very means taught there, for example in:
+
+> भक्त्या त्वनन्यया लभ्यः
+
+“He is attainable through undivided bhakti.”
+
+The bhakti spoken of in the Gītā is thus the same spiritual reality taught in the Upaniṣads under the terms knowledge, meditation, continuous remembrance, vision, and upāsanā.
+
+If mere one-time cognition were sufficient for the fruit, all the scriptural statements enjoining meditation, remembrance, vision, and bhakti would become pointless. Nor is it reasonable for scripture to prescribe, for one and the same result, a much more difficult means alongside an easier one if the easier bare cognition were already independently sufficient. Therefore all these passages converge on one cognition endowed with continuity, clarity, loving devotion, and meditative character: bhakti.
+</details>

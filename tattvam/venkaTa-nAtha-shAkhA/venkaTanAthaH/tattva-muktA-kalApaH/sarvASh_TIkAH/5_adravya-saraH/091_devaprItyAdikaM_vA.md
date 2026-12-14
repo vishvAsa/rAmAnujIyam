@@ -120,3 +120,68 @@ title = "091 देवप्रीत्यादिकं वा"
 अथापि [[लिड्वाच्यत्वे|लिङ्-वाच्यत्वे]] [[गौरवमयाद्|गौरव-भयाद्]] इष्टस्य [[कृत्य्-अधीनात्म-लाभवातिरेकेणार्थान्तरे|कृत्य्-अधीनात्म-लाभत्वातिरेकेणार्थान्तरे]] [[शब्द-शक्तिनेय्यत|शब्द-शक्तिर् नेष्यत]] इति निगमयति [[रत्थम्|इत्थम्]] इति ॥  
 इति अपूर्वस्य वाच्यत्वे ऽपि देवता-प्रीत्याद्य्-अनतिरेकः ॥ ९१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.451. Guṇa-sara, verse 91**
+
+**Mūla — Devanāgarī**
+
+> देवप्रीत्यादिकं वा विदितमिह विधिप्रत्ययस्यास्तु वाच्यं  
+> नात्रान्योन्याश्रयो न श्रुतपरिहरणं नापि कॢप्तिर्गरिष्ठा ।  
+> प्राधान्यं स्याच्च किञ्चिन्नृपभजननयात् सिद्धमेतच्च शास्त्रेरित्थं त्वर्थाविरोधेऽप्यतिगरिमभयान्नेष्यते शब्दशक्तिः ॥ ९१ ॥
+
+**Translation of the verse**
+Alternatively, even if an additional meaning for the optative were conceded, let it be the favor and related determinations of the deity, already established. This produces no mutual dependence, no abandonment of scripture, and no burdensome invention. Such divine satisfaction could even be viewed as principal, as a king's satisfaction is in loyal service. Nevertheless, although this interpretation is coherent, no additional verbal denotation is posited, to avoid needless complexity.
+
+**Translation of Vedānta Deśika's commentary**
+He clarifies the preferred meaning of injunction and, by concession, offers a better candidate than *apūrva* for any additional significance. The optative and similar forms directly express the character of an act such as sacrifice as something to be accomplished through the agent's effort in relation to a desired result. That construction has been more fully explained in the *Vedārtha-saṅgraha* and related works. But suppose, for argument, that one insists on another specific entity as the optative's denotation. It should not be an unauthoritative imagined *apūrva*; the pleasure, approval, or will of the deity already taught by scripture would be a far more reasonable referent. There would be no mutual dependence in learning its meaning, no rejection of authoritative texts, and no new unfounded metaphysical postulate. The pleasure of the Lord might even be called the principal aim by analogy with service to a king, where the king's satisfaction is the immediate point of service. Such an interpretation also has direct scriptural support. Hence if one describes an injunction as a command of a beneficent authoritative person and takes divine command to be signified by the optative, nothing essential in the author's doctrine is injured. Nevertheless, out of caution against multiplying word-meanings unnecessarily, he does not actually posit the additional denotative power. The grammatical form can be adequately understood as expressing the act's dependence upon the agent's effort, without making a separate divine mental state part of its direct linguistic meaning.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 91 — Divine favor need not be the literal meaning of *liṅ***
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> देवप्रीत्यादिकं वा विदितमिह विधिप्रत्ययस्यास्तु वाच्यं नात्रान्योन्याश्रयो न श्रुतपरिहरणं नापि कॢप्तिर्गरिष्ठा । प्राधान्यं स्याच्च किञ्चिन्नृपभजननयात् सिद्धमेतच्च शास्त्रैरित्थं त्वर्थाविरोधेऽप्यतिगरिमभयान्नेष्यते शब्दशक्तिः ॥ ९१ ॥
+
+**English translation of the root verse:** The sense of an injunctive suffix might be understood as the securing of divine pleasure and similar results. This involves neither circular dependence nor abandonment of Scripture nor an especially burdensome hypothesis. The role of worship resembles attendance upon a king, and Scripture confirms it. Yet some decline to assign that semantic force directly to the suffix, out of concern for unnecessary complexity, even though the proposed sense is not contradictory.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+One might now suggest that divine favor, already taught by other scriptural passages, is the meaning of the injunctional suffix. That would avoid circularity, since the proposed referent is known independently. It would also respect scriptural accounts of worship, and an analogy with service to a king would give divine satisfaction practical prominence. Why not, then, equate the imperative suffix with divine pleasure?
+
+The commentator allows that the suggestion avoids some objections to the previously imagined *apūrva*, but rejects it as an unnecessarily complicated theory of language. In ordinary commands—“Come,” “Go,” “Give,” “Take”—the meanings vary with their actions, and there is no reason to assert that all such suffixes directly denote pleasure or satisfaction. The more economical account assigns them the sense of an act's being performable through the agent's effort (*kṛti-sādhyatva*). The further relation of the commanded act to its desired reward and to divine favor is determined by context and scripture, not encoded as the literal meaning of the suffix.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.91 — Divine favor may mediate the injunction without being its lexical meaning**
+
+**Sanskrit mūla**
+
+> देवप्रीत्यादिकं वा विदितमिह विधिप्रत्ययस्यास्तु वाच्यं  
+> नात्राऽन्योन्याश्रयो न श्रुतपरिहरणं नापि क्लृप्तिर्गरिष्ठा ।  
+> प्राधान्यं स्याच्च किञ्चिन्नृपभजनननयात् सिद्धमेतच्च शास्त्रै-  
+> रित्थं त्वर्थाविरोधेऽप्यतिगरिमभयान्नेष्यते शब्दशक्तिः ॥ ९१ ॥
+
+**English translation of the verse**
+
+One might even take the deity's favor or displeasure—already known from scripture—as what is expressed through the injunctive ending. On such a view there would be no mutual dependence, no abandonment of scriptural teaching, and no burdensome new postulate; divine favor could even possess a certain primacy, as in service to a king, and it is itself established by śāstra. Yet although this interpretation is not semantically impossible, it is not adopted as the lexical power of the suffix because it makes linguistic explanation unnecessarily heavy.
+
+**English translation of the commentary**
+
+Having rejected apūrva as the meaning of *liṅ* and related endings, Svāmi considers a more theologically acceptable proposal. Since scripture independently teaches that sacrifice pleases the deity and prohibition-breaking occasions divine displeasure, perhaps “divine favor” in injunctions and “divine displeasure” in prohibitions could themselves be the meanings of the injunctive forms.
+
+This proposal avoids the Prābhākara circularity. Divine favor is not first learned only from the same optative suffix whose meaning is under investigation; it is taught by other Vedic, smṛti, and itihāsa-purāṇa passages. Therefore no mutual dependence arises.
+
+It also preserves rather than discards what scripture directly says and avoids an independently invented apūrva. Divine favor can possess practical priority in the same way that pleasing a king is a significant objective for one engaged in royal service: reward is obtained through the ruler's pleased disposition.
+
+Nevertheless, the siddhānta does not make deity-favor or deity-anger the direct lexical meaning of the optative. In a prohibition such as **न कलञ्जं भक्षयेत्**, one could theoretically connect the injunctive form with divine displeasure, and in **यजेत**, with divine satisfaction. But requiring ordinary hearers to derive such a rich theological content directly from the suffix would burden the semantics. The next verses therefore determine a simpler grammatical meaning while retaining divine favor as the causal link to the remote fruit.
+</details>

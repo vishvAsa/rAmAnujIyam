@@ -759,3 +759,151 @@ title = "015 तत्त्वेष्वाथर्वणेऽष्टौ 
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.15. The eight causes and sixteen modifications in the scriptural enumeration**
+
+**Mūla — Devanāgarī**
+
+> तत्त्वेष्वाथर्वणेऽष्टौ प्रकृतय उदिताः षोडशान्ये विकारा निष्कर्षेदंपरेऽस्मिन् वचसि तदितरत्सर्वमावर्जनीयम् ।  
+> दृष्ट्वा सांख्यं पुराणादिकमपि बहुधा निर्वहन्त्येतदेके चिन्तासाफल्यमान्द्याच्छ्रमबहुलतयाऽप्यत्र तज्ज्ञैरुदासि ॥ १५ ॥
+
+**Translation of the verse**
+
+In an Atharvanic statement concerning the principles, eight are described as causes and the remaining sixteen as modifications. In determining the sense of this statement, all the other relevant passages must be brought to bear. Some interpret this in many ways, consulting the Sāṅkhya texts, Purāṇas, and other authorities. Those knowledgeable in the tradition have refrained from elaborate investigation here because its practical fruit is slight and the labour involved is considerable.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+**Objection:** A fixed order in the creation of the principles is impossible, for the Subāla Upaniṣad says:
+
+> आकाशमिन्द्रियेष्विन्द्रियाणि तन्मात्रेषु ।
+
+“Space [is dissolved] into the senses, and the senses into the subtle elements.”
+
+There are also irregular statements about production involving earth and the other elements. Consequently, according to the passages as heard, creation must differ from one cosmic period to another. To answer this, the author begins with **“तत्त्वेषु”** (“among the principles”). Some followers of the Atharva Veda recite:
+
+> अष्टौ प्रकृतयः षोडश विकाराः ।
+
+“There are eight causal natures and sixteen modifications.”
+
+It is not disputed that the unmanifest, *mahat*, *ahaṃkāra*, and the subtle elements count among the causal natures. Nowhere in other Upaniṣads or in the Purāṇas do we find another principle produced **from the senses**. In the Subāla passage concerning the sequence of dissolution, the expression **“न लीयते”** (“is not dissolved”) is not repeated in the sentences about senses and subtle elements as it is in the preceding and following sentences. Given this difference in the form of the sentences, it is preferable to understand their case-endings as expressing mere connection, by supplying what the context requires. The text then agrees with the other discussions, and it is appropriate to classify the senses as modifications only.
+
+Moreover, if the four elements beginning with space became material causes of further categories, directly or by way of the subtle elements, there would be twelve separate entities classified as both causes and modifications. **Objection:** Following some particular explanatory tradition, why not take the senses together with qualities such as sound as the sixteen modifications and count eight causes without maintaining the distinction between gross elements and subtle elements? **Reply:** No. In an enumeration of the principles that are substances, it is inappropriate to count qualities as such. Furthermore, in some contexts a word normally naming a quality is intended to designate its substratum; even where that explanation is unavailable, there is good reason here to interpret the passage as speaking of substances rather than qualities. Expressions such as
+
+> आकाशाद्वायुः ।
+
+“From space comes air,”
+
+are also explained as not explicitly emphasizing the distinction between gross and subtle states.
+
+On this understanding, the Sāṅkhyas say that each gross element is produced from one, two, three, four, or five subtle elements of the fivefold group produced by tamasic *ahaṃkāra*. The expositors of the Purāṇas maintain that preceding subtle elements successively generate subsequent subtle elements and each gross element in turn. Within that latter explanation, opinions differ as to whether the earlier **subtle elements** or the earlier **gross elements** assist in the production of later gross elements. Others offer additional interpretations according to their understanding. The author indicates all this with **“दृष्ट्वा”** (“having considered”). Here **“एतत्”** refers to the whole collection of other statements requiring consideration.
+
+Why did earlier teachers leave the issue unsettled? That is answered with **“चिन्ता”** (“investigation”).
+
+> न प्रधानविरोधः स्यादीदृशानवधारणे । इति शिक्षयितुं शिष्यान्प्राचां क्वचिदनिश्चयः ॥
+
+“There would be no contradiction concerning the principal doctrine if a matter of this kind were left undetermined. In order to teach their disciples this, earlier masters sometimes refrained from settling a question.”
+
+Thus ends section fifteen: the examination of the division between causes and modifications.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 15 — Prakṛti and Vikṛti**
+
+**Sanskrit mūlam**
+
+> तत्तेष्वष्टौ प्रकृतय उदिताः षोडशान्ये विकाराः  
+> आथर्वणेऽस्मिन् वचसि तदितरत्सर्वमावर्जनीयम् ।  
+> दृष्ट्वा सांख्यं पुराणादिकमपि बहुधा निर्वहन्त्येतदेके  
+> चिन्तासाफल्यमान्द्याच्छ्रमबहुलतया तत्र तज्ज्ञैरुदासि ॥१५॥
+
+*[The verse as printed in the Kannada book has several doubtful letters, most notably in the second quarter; the English follows its explicit Kannada exposition.]*
+
+**Translation of the verse**
+
+An Atharvaṇic statement says that eight among these principles are causes or fundamental natures and sixteen others are modifications. Because that statement is expressed as a precise enumeration, other wording must be interpreted consistently with it. Some scholars reconcile it in several ways through study of Sāṅkhya texts, the Purāṇas, and similar authorities. Those versed in the subject have sometimes refrained from prolonged discussion, because the gain from it is small and the labor considerable.
+
+**Translation of the Subodhinī**
+
+An objection is now raised from a passage admitted to belong to the highest authority, the Veda itself. Among the twenty-four principles, the Atharvaṇic text speaks of **eight prakṛtis** and **sixteen vikāras**. When a statement has been made for the purpose of specifying an exact number, the objector says, this should govern the interpretation of other statements; other descriptions ought not be taken literally where they conflict with it.
+
+A principle serving as the cause of a further principle is called **prakṛti**. A principle that does not give rise to a further principle is, in this enumeration, a **vikṛti**, a derivative or modification. By the account of creation being maintained here, *prakṛti*, *mahat*, *ahaṅkāra*, the five subtle elements, and the four gross elements preceding earth are causes of further principles: **twelve** are thus causal. The eleven faculties and earth are not causes of a further element in that sequence: **twelve** are derivative. The teaching therefore gives twelve *prakṛtis* and twelve *vikṛtis* under this criterion.
+
+The other statement, with eight causes and sixteen modifications, fits the classification commonly given in **Sāṅkhya**, where the eleven faculties and the five gross elements are reckoned as the sixteen modifications and the remaining eight as the causes. The objection asks how the difference is to be reconciled.
+
+The answer is that learned teachers have considered the Sāṅkhya works, Purāṇas, and other authoritative materials and have proposed more than one accommodation. [The printed commentary introduces one such accommodation in a sentence extending into the next topic; the exact counting terminology is indistinct in the scan.] According to that account, the particular enumeration of sixteen changes concerns another mode of grouping the elements and faculties, rather than negating the scriptural teaching about how the principles arise.
+
+The earlier authorities were not unaware of the question. Nevertheless, the advantage obtained by pursuing all the competing detailed numerical arrangements is slight, while the labor is considerable. They have therefore sometimes refrained from a prolix argument, as a lesson against unnecessarily exhausting one's understanding over a subsidiary classification. That is the purport of the verse.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.15 — Eight causes and sixteen effects**
+
+**Sanskrit mūla**
+
+> तत्त्वेष्वाथर्वणेऽष्टौ प्रकृतय उदिताः षोडशान्ये विकाराः  
+> निष्कर्षेदंपरेऽस्मिन् वचसि तदितरत् सर्वमावर्जनीयम् ।  
+> दृष्ट्वा सांख्यं पुराणादिकमपि बहुधा निर्वहन्त्येतदेके  
+> चिन्तासाफल्यमान्द्यात् श्रमबहुलतयाप्यत्र तज्ज्ञैरुदासि ॥१५॥
+
+**English translation of the verse**
+
+Among the principles, the Atharvan revelation declares eight to be causes (*prakṛtis*) and the other sixteen to be transformations (*vikāras*). Because this statement is intended to distinguish the two, all other passages should be interpreted in accordance with it. Having examined Sāṃkhya, the Purāṇas and other texts, some reconcile the passages in various ways. But because the benefit of prolonged analysis here is slight and the labour considerable, even those who understand the question have not pursued it at length.
+
+**English translation of the commentary**
+
+This verse resolves confusion about which principles are original causes and which are transformations. Our doctrine teaches the sequence of creation from original *prakṛti* through *mahat*, *ahaṃkāra*, and so on. The opponent maintains that this fixed sequence is incorrect.
+
+The *Subālopaniṣad* says:
+
+> आकाशमिन्द्रियेषु, इन्द्रियाणि तन्मात्रेषु ।
+
+“Ether in the senses; the senses in the subtle elements.”
+
+Taken as dissolution into material causes, this would mean that ether originates from the senses and that the senses originate from the *tanmātras*. But another source states:
+
+> तैजसानीन्द्रियाण्याहुः देवा वैकारिका दश ।
+
+“The senses are said to be products of the luminous [sāttvika *ahaṃkāra*], and the ten deities are associated with the transformed [*ahaṃkāra*].”
+
+That text points to the production of the senses from *ahaṃkāra*. Therefore, argues the opponent, there is no fixed sequence of creation.
+
+Moreover, the Atharvan revelation declares:
+
+> अष्टौ प्रकृतयः षोडश विकाराः ।
+
+“There are eight causes and sixteen transformations.”
+
+This seems to contradict the preceding *Subālopaniṣad* passage. The eight causes here are ordinarily understood as unmanifest original *prakṛti*, *mahat*, *ahaṃkāra*, and the five subtle elements. If, however, ether comes from the senses as the *Subāla* wording appears to say, how can that be reconciled? The senses do not produce any new principle; no other Vedic or Purāṇic passage teaches that they do.
+
+**Answer.** The *Subāla* words should be interpreted as follows. Before and after **आकाश इन्द्रियेषु, इन्द्रियाणि तन्मात्रेषु**, the dissolution of earth and other things into their causes is explicitly expressed with verbs such as **लीयते** and **लीयन्ते**, “dissolves.” In the two clauses concerning ether and the senses, these verbs are omitted. There is therefore no necessity to carry a preceding verb of dissolution into those clauses by syntactic supplementation (*anuṣaṅga*).
+
+If such supplementation were intended throughout the passage, a single occurrence of **लीयते** at the beginning would have sufficed. Since revelation instead repeats the verb in other places but omits it specifically in these two, one understands that actual dissolution is not intended there and the verb should not be supplied. The words consequently teach an association of ether with the senses and of the senses with the subtle elements, not a material cause–effect relation. This interpretation avoids contradicting the other statements that the senses are effects alone, not original causal principles.
+
+Even after the clause **आकाश इन्द्रियेषु** has been interpreted this way, another doubt remains. The *Subālopaniṣad* begins **पृथिव्यप्सु लीयते**, saying that earth and other elements dissolve into water and their successive causes. If each named stage in that sequence were counted as a cause, one would arrive at twelve causes and twelve effects rather than the Atharvan eight and sixteen: the eight consisting of original *prakṛti*, *mahat*, *ahaṃkāra*, and five subtle elements, plus ether, air, fire, and water, making twelve. How does that agree with the Atharvan text?
+
+One answer is that the words **अप्सु तेजसि**, “in waters, in fire,” and similar expressions in the *Subāla* passage refer to the corresponding subtle elements. Thus **पृथिव्यप्सु प्रलीयते** means that earth dissolves into the smell-*tanmātra*, and **आपः तेजसि लीयन्ते** means that water dissolves into the taste-*tanmātra*, and so on. On this understanding there is no contradiction, because the subtle and gross elements are not counted as independent causal categories in that expression. The Atharvan enumeration of eight causes remains correct. The sixteen effects can then be understood as the five qualities of the elements and the eleven sense faculties. Svāmi presents this as one interpretation of our elders.
+
+He next discusses the Sāṃkhya position. The Sāṃkhyas say that the *tanmātras* arise from tāmasa *ahaṃkāra*; ether comes from the sound-*tanmātra*; air arises from the touch-*tanmātra* with the help of the sound-*tanmātra*, and so forth. Some Purāṇic interpreters say instead that the sound-*tanmātra* generates the touch-*tanmātra* and, assisting it, produces air. Some say both subtle elements together are the material cause of air; others say sound is only an auxiliary cause while touch alone is the material cause.
+
+Having studied these positions, Śrī Sudarśana Bhaṭṭar explains that the proper order is ether producing the touch-*tanmātra*, that *tanmātra* producing air, air producing the form-*tanmātra*, and that producing fire. The Atharvan passage, he explains, does not intend a distinction between subtle and gross elements when counting the causes. Thus, although ether, air, fire, and water function as causes of what follows them, and one could count twelve in an unrestricted reckoning, it is not inconsistent for the revealed passage to speak of eight principal causes. Its sixteen transformations are taken as the five qualities of the elements together with the eleven senses. The verse's word **एके**, “some,” indicates this understanding of Śrī Sudarśana Bhaṭṭar.
+
+Svāmi Deśika himself intends a different precise enumeration: the sixteen effects are the five gross elements and the eleven senses. There is no need to force **अप्**, “water,” in **पृथिव्यप्सु प्रलीयते** to mean the smell-*tanmātra*. Rather, the statement means that earth dissolves into water by passing through the smell-*tanmātra*. If the numeral sixteen instead counted five qualities of the elements, that would clash with an account concerned with the creation of substances.
+
+**Question.** How, then, does the Atharvan revelation give only eight causes, when the *Subālopaniṣad* appears to yield twelve?
+
+**Answer.** Ether and the other gross elements are known through their modifications into subsequent physical products. In the Atharvan enumeration their status as causes is not intended; only their status as transformations is counted. Accordingly the four gross elements beginning with ether are included among the sixteen effects.
+
+Svāmi says in the *Sarvārthasiddhi* that slight differences of interpretation among earlier authorities remain because the principal doctrinal conclusion is unaffected if such subtle distinctions are not fully resolved. We now examine the purport of the verse.
+
+**तत्त्वेष्वाथर्वणेऽष्टौ प्रकृतय उदिताः षोडशान्ये विकाराः**: the Atharvan revelation states that, among the twenty-four material principles, eight are causes and sixteen are transformations. The eight are original *prakṛti*, *mahat*, *ahaṃkāra*, and five *tanmātras*; the sixteen are five gross elements and eleven senses. Taken without reconciliation, this may appear to conflict with the sequence previously explained from the *Viṣṇupurāṇa* and the other sources; Svāmi removes the apparent conflict.
+
+**निष्कर्षेदंपरेऽस्मिन् वचसि**: the Atharvan statement is particularly intended to determine which principles are counted as causes and which as effects, so the other passages must be explained compatibly with that determination. **सांख्यं पुराणादिकमपि दृष्ट्वा**, “on examining Sāṃkhya, the Purāṇas, and the other works,” **एके बहुधा निर्वहन्ति**, “some teachers reconcile the revealed and remembered texts in several ways.”
+
+**चिन्तासाफल्यमान्द्यात्**, because the fruit of this extended inquiry is small, and **श्रमबहुलतया**, because the labour involved is substantial, **अत्र तज्ज्ञैरपि उदासि**, “we have refrained from pursuing it here even though the answer is known to the learned.”
+</details>

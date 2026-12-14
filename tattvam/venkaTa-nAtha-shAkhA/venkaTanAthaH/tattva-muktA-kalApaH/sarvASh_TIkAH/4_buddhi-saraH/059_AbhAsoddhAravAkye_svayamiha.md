@@ -103,3 +103,71 @@ title = "059 आभासोद्धारवाक्ये स्वयमि
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.284. Buddhi-sara, verse 59**
+
+**Mūla — Devanāgarī**
+
+> आभासोद्धारवाक्ये स्वयमिह पठितेऽप्यक्षतान्यस्य शङ्का  
+> स्याच्चेद्वयर्थोपनीतिर्निगमनमपि ते तत्तदर्थे यदात्थ ।  
+> तस्मादुद्घाटितानां परिहृतिरुचिता जेतुमिच्छोर्विशेषादुक्ते माने विमर्शो यदि भवति परं तत्र तर्कोऽपि वाच्यः ॥ ५९ ॥
+
+**Translation of the verse**
+Even if a statement declaring the absence of fallacies is itself recited, the opponent's suspicion may persist. If mere recitation removed it, your application and conclusion, said to perform particular functions, would be pointless. Therefore one seeking victory should address objections actually raised; if a particular doubt arises about the reason already stated, the reasoning needed to answer it must also be supplied.
+
+**Translation of Vedānta Deśika's commentary**
+**Textual notice:** The supplied transcript contains, at this point, a note attributed to *Nṛsiṃharājīya*: after the discussion of inferential members a verse dealing with the removal of objections appears in the mūla, but its commentary is not found in the *Sarvārtha-siddhi*. The note says the commentary may have fallen out, or the verse may be an interpolation; it does not decide which. **The following translation is of that supplied editor's explanation, not of a securely transmitted passage of Deśika's auto-commentary.**
+
+After the five-member argument “The mountain possesses fire, because it possesses smoke; whatever possesses smoke possesses fire, as a kitchen does; this is of that character; therefore it is of that character,” Akṣapāda's followers sometimes add a sentence removing alleged faults: “This is not a fallacious reason, since it does not possess the defining marks of a fallacy.” Is such a supplementary declaration devoid of purpose, or does it have a purpose? The first is inappropriate, since pointless statements should not be uttered in the argument. If it has a purpose, is that purpose to remove a suspicion of a fallacy, or something else? No distinct purpose of the second sort is seen. The first is rejected by the words “Even when the declaration of removal has been spoken.” Repeating it a hundred times would not by itself render the speaker's inference able to remove the suspicion.
+
+If mere words sufficed to eliminate doubt, then even the thesis and the other three members would already accomplish everything desired. The application and conclusion, which the proponents say separately dispel non-establishment and defeating evidence, would become superfluous. The word “even” also suggests that if the thesis alone could prove what it states, the reason and subsequent members would be unnecessary. Besides, should the supplementary sentence be spoken before the opponent expresses suspicion, or afterwards? The first option is rejected by “Therefore”: an objection actually disclosed should be answered, but one not yet disclosed need not be answered, since no such response has been requested. Otherwise the recognized conversational fault of stating what has not been sought would never arise in contentious debate.
+
+On the second option, the phrase “In particular” applies. If the opponent raises a specific suspicion concerning the alleged reason, it cannot be removed without suitable hypothetical reasoning (*tarka*). That reasoning must therefore be stated. Since it is this indispensable reasoning which removes the doubt, the additional formula “there is no fallacy here” is redundant. Alternatively, “in particular” can be joined to “it is appropriate to answer”; it then means that the reply becomes specifically appropriate once the objection has been raised, the ablative expressing an omitted verbal construction. This suits the need for one seeking victory to avoid the fault of irrelevant speech. Thus ends the editor's account of the lack of an independent purpose for formulaic declarations that a reason is non-fallacious (59).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 59 — On unnecessary defenses and replies to actual objections**
+
+**Objection:** “After stating the reason and other argumentative members, a speaker should automatically add sentences declaring that the reason is not fallacious, that no irregularity is present, and so forth.”
+
+**Reply:** A speaker's own assertion that his argument has no defect need not inspire confidence in an opponent. If it is trusted without examination, the exercise is superfluous; if it is not trusted, it does not remove the doubt. The standard parts already communicate the relevant connection and its application. Adding a preemptive recital against every imagined fallacy can needlessly prolong the argument.
+
+The appropriate course is to answer a genuine objection when the opponent raises it. A person seeking victory may have to remove a fallacy alleged against his proof; he need not invent all possible objections and refute them in advance. The role of an appropriate defensive sentence is conditioned by the listener's doubt and the actual state of the discussion. There is no fixed necessity that each such sentence form an additional independent member of every inference.
+
+The commentator thus separates the constituents essential to producing another person's inference from the contingent work of debate management. The logical force resides in the known sign and its pervasion, not in ceremonial multiplication of formulas. This leads to the examination of reasoning used to reject a proposed counterexample.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.59 — General denial of fallacies is no substitute for answering specific objections**
+
+**Sanskrit mūla**
+
+> आभासोद्धारवाक्ये स्वयमिह पठितेऽप्यक्षतान्यस्य शङ्का  
+> स्याच्चेत्, व्यर्थोपनीतिः निगमनमपि ते तत्तदर्थे यदात्थ ।  
+> तस्मादुद्घाटितानां परिहृतिरुचिता जेतुमिच्छोः विशेषात्  
+> उक्ते माने विमर्शो यदि भवति, परं तत्र तर्कोऽपि वाच्यः ॥ ५९ ॥
+
+**English translation of the verse**
+
+Even if one oneself adds a statement removing fallacies—“my reason has no defect”—the opponent's suspicion may remain intact. If merely uttering such a statement were enough, your application and conclusion, which you say serve to remove the relevant doubts, would become pointless. Therefore one who wishes to prevail should answer specifically the defects actually raised. If doubt remains even after the relevant pramāṇa has been stated, reasoning (*tarka*) should then be supplied on that particular point.
+
+**English translation of the commentary**
+
+Some logicians say that after presenting the usual inferential members one should add a sentence declaring that the stated reason is free from defects such as sublation and deviation. This is called an *ābhāsoddhāra-vākya*, a statement “removing the appearance of fallacy.” Svāmi asks whether such a sentence is really needed and explains the proper role of objection and reply.
+
+If the proponent merely announces, “My reason has no fallacy,” why should the opponent accept that assertion? The opponent may still suspect or identify a defect. A bare self-certification does not remove doubt.
+
+If, on the other hand, the mere utterance of the *ābhāsoddhāra* statement were sufficient to dispel every suspicion, then the inferential members *upanaya* and *nigamana* would become redundant. The conclusion helps remove doubt concerning absence of the probandum in the subject or the presence of a counterbalancing reason; the application helps establish the reason's occurrence in the subject and thereby addresses defects such as non-establishment, deviation, and opposition. The relevant properties of the reason are already displayed through the inferential procedure.
+
+Traditional logicians speak of five requirements of a good reason: presence in the subject (*pakṣasattva*), presence in positive instances (*sapakṣasattva*), absence from negative instances (*vipakṣāsattva*), absence of sublation (*abādhitatva*), and absence of an equally strong counter-reason (*asatpratipakṣitatva*). These are made intelligible through the members of the inference; a separate generic sentence saying “none of these defects is present” adds little.
+
+Therefore the proponent need not gratuitously utter an *ābhāsoddhāra-vākya*. If the opponent actually raises a specific defect, the proponent who wishes to win should answer that specific objection. After evidence has been presented, if a residual doubt still remains, reasoning (*tarka*) should be used to remove that precise doubt.
+
+If, however, the procedural agreement (*samaya-bandha*) made before debate expressly requires an *ābhāsoddhāra* statement, it should of course be supplied. The issue concerns logical necessity, not compliance with an agreed debate convention.
+</details>

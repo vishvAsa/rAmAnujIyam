@@ -326,3 +326,121 @@ title = "012 अन्यस्मिन्नन्यबुद्धिर्�
 
 इति [[धीप्रवृत्योः|धी-प्रवृत्त्योः]] [[समान-विषयकत्वम् अङ्गः|समान-विषयकत्व-भङ्गः]] ॥ १२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.237. Buddhi-sara, verse 12**
+
+**Mūla — Devanāgarī**
+
+> अन्यस्मिन्नन्यबुद्धिर्न यदि न घटते तत्प्रवृत्तिस्तदिच्छोरिष्टं तत्साधनं वा यदभिमसमतोऽन्यत्र सा नेति चेन्न ।  
+> रतांशौ रत्नबुद्ध्या विदुरनवगते रत्न एव प्रवृत्तिं  
+> ज्ञातस्वेष्टानुषङ्गादविदितमपि खल्वाददीतात्र चैवम् ॥ १२ ॥
+
+**Translation of the verse**
+
+If one denies that a cognition of one thing as another occurs, how could a person who desires that other thing act toward what has not appeared as it? Such action is directed toward the desired object or its means, not toward something else—so the opponent argues. Not so. When someone reaches for a jewel under the impression produced by its rays, those who know the facts acknowledge that he may take up the jewel itself, though he had not apprehended it. A person also takes what was not known because it accompanies something desired that was known. So it is in the present case.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author restates the inferential argument for *anyathākhyāti*, the appearance of something as other than it is, by way of a consequence: “A cognition of another thing.” The intended inference runs: “The piece of nacre in dispute is an object of the cognition of silver, because, although other than silver and its means, it is an object toward which one seeking silver acts, just as genuine silver is.” If the present object were not the object of the silver cognition, why would the man act upon it? A person desires what has entered his cognition as pleasure, removal of pain, or a means of those two. He proceeds to obtain what he desires. Thus, without the cognition of silver capable of prompting the wish to pick it up, no activity towards nacre should take place. “Action does not occur elsewhere” means that action is not observed towards something other than what has been apprehended as happiness, the removal of suffering, or a means thereto.
+
+The reply “Not so” denies any invariant rule that a thing must first be a particular object of cognition in order to be affected by action. The author gives a counterexample in “toward the rays of a jewel.” In the opponent's account, someone who stretches his hand toward the brilliance of a gem because he mistakes the rays for the gem may actually pick up a jewel there which he had not apprehended. The jewel toward which his action as a gem-seeker extends was not the object of the mistaken cognition which caused the action: on that theory it was the brilliance alone that appeared to his awareness.
+
+Likewise, in our view the person acts through recollection of a jewel **as belonging to a general kind**, not through recollection of the very individual jewel currently grasped, which he has never previously experienced. An objection says that he nevertheless knows the individual inasmuch as it belongs to a recognized kind. But if that minimal general awareness alone suffices to make everything an object of the relevant cognition and desire, the claim extends much too far.
+
+The author adds another case: “because of its association with something known and desired.” A man may take up milk or some other desirable material and with it take up water, grass, or another incidental component not known to him even in a general way. An objection asserts that such unknown matter is not the object of his action. That is false, for both what is known and what is unknown alike undergo the effects produced by his act of taking. Thus, if even the entirely unrecognized thing can be subject to an action, it is still more readily possible for the nacre immediately before the person, known as “this” but not known *as silver*, to become its object. That is what “so here also” declares.
+
+The particle “also” includes additional defects in the rival inference. We have already shown that the appearance of silver cannot straightforwardly be called the appearance of nacre. But if “object of silver cognition” is understood in a possible and undisputed sense, the inference establishes only what is already conceded: everyone accepts that a single cognition can be concerned with both nacre and silver in the relevant circumstances. Adding “as qualified by silverhood” does not alter this result.
+
+Suppose the conclusion means “an object of a cognition which grasps its own object as a possessor of silverhood.” Nacre may still be one of the objects of a cognition that apprehends an actual piece of silver as possessing silverhood, so the desired conclusion is not secured. If it means “an object of cognition that apprehends silverhood as residing in this very object,” the example fails and the proposed property is impossible, since there is no silverhood residing here. If it is changed to “an object of cognition that knows its own object to be silver,” the cognition of real silver as silver can again be an object of the intended reference, and the objection remains.
+
+Perhaps it means “an object of the silver cognition which directly causes my wish to pick up this thing.” But memory of silver, generated by impressions from an earlier encounter whether near or remote, can, with suitable assisting conditions, itself cause the act. The conclusion therefore again proves something other than the intended erroneous presentation. Even if the opponent further specifies “an object of an immediate perception of silver,” the reason is inconclusive in the case of actions prompted by memory, whose object remains real silver. Thus the attempted inference does not establish perception of nacre *as silver* (verse 12).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 12: The objection based on action toward what is desired**
+
+> **अन्यस्मिन्नन्यबुद्धिर्न यदि न घटते तत्प्रवृत्तिस्तदिच्छो-**  
+> **रिष्टं तत्साधनं वा यदभिमतमतोऽन्यत्र सा नेति चेन्न ।**  
+> **रत्नांशौ रत्नबुद्ध्या विदुरनवगते रत्न एव प्रवृत्तिं**  
+> **ज्ञातस्वेष्टानुषङ्गादविदितमपि खल्वाददीतात्र चैवम् ॥ १२ ॥**
+>
+> **Translation.** If there were no awareness of one thing as another, a person wishing for the latter could not move toward it: action proceeds toward what is thought desirable in itself or a means to what is desirable, not toward anything else. Not so. A person may mistake the radiance of a gem for a gem and proceed toward a gem that was not itself apprehended; one who knows that something desired accompanies another thing may take that other thing, though not independently known. The present case is similar.
+
+**Objection.** If every cognition is true, then even the cognition of silver arising on the sight of a shell ought to secure actual silver. The verse raises and rejects this suggestion. Unless one thing is actually apprehended as another, a person seeking the latter would not undertake action toward the former. Action arises when something is known either to be intrinsically desired or to be a means of obtaining what is desired. Where this knowledge is absent, action cannot occur. Thus a cognition of silver must occur with regard to the shell.
+
+People act to obtain food because food itself is wanted; they seek rice because it is a means of producing the food they want. If a person looking at a shell did not cognize it as silver, how could action toward it arise without cognition either of the desired object or of an instrument for obtaining it? Mere failure to recognize that the shell is a shell is not enough, the opponent contends. There must also be apprehension of silverhood; that is, beyond a lack of awareness of difference from silver, an apprehension of non-difference from silver is necessary. This is the position known as *anyathā-khyāti*.
+
+Where there is real silver, the cognition, the action based upon it, and the attainment of the object all concern one and the same thing. Therefore, it is urged, a person seeking silver must be experiencing silver in the very cognition that prompts the action. The inference proposed is: “The shell is an object of a cognition qualified by silverhood, because a person seeking silver undertakes action toward it, just as in the case of real silver.”
+
+**Reply.** This conclusion does not follow. A person seeing the rays of a gem may mistakenly think that the rays themselves are a gem and move toward them, thereby approaching the actual gem of which he was previously unaware. That someone can act with regard to an unknown gem through an erroneous apprehension of its rays is a familiar experience. The person may even obtain the gem. Yet from the success of the action it does not follow that the cognition which initiated it was veridical. Just as a false cognition may sometimes end in the attainment of a real object, a genuine cognition may fail to attain its object. Therefore cognition, activity and attainment need not have an identical object in the manner demanded by the inference. That inference does not establish the need for *anyathā-khyāti*.
+
+**Verse 12, concluding explanation, and Verse 13: Further inferences against *anyathā-khyāti***
+
+A further example makes the flaw in the inference clear. A man drinking milk which he wants also drinks the water mixed with it, although he does not know the water separately. In this instance, something not specifically apprehended is taken because of its association with what is known to be desired. Similarly, the cognition which prompts an action performed for silver need not have silver as its own direct object. Success does not invariably follow true cognition, nor does a successful result establish that the antecedent apprehension was true. *Anyathā-khyāti* is therefore unnecessary.
+
+> **शुक्तित्वारूप्यतादेर्न तु रजततया भाति शुक्तिर्विगीता**  
+> **यद्वा धीत्वाद्यथार्था विमतमतिरतो बुद्धिबाधोक्त्ययोगः ।**  
+> **वैशिष्ट्यासिद्धिमात्रप्रथनमिह परं बाधकस्यापि कृत्यं**  
+> **किंचासत्ख्यातिरंशे प्रसजति भवतामन्यथाख्यातिवेद्ये ॥ १३ ॥**
+>
+> **Translation.** The disputed shell cannot appear as silver, since it is a shell and not silver. Alternatively, the cognition under dispute is veridical on account of being a cognition. There can consequently be no proper claim that cognition itself is sublated. The subsequent corrective cognition merely discloses the non-establishment of the alleged qualification; moreover, the part of the object posited by your *anyathā-khyāti* would entail *asat-khyāti*, the apprehension of what does not exist.
+
+The author also rejects *anyathā-khyāti* by inference. The shell visible before the observer does not become the object of a cognition as silver, precisely because it has the nature of a shell or because it differs from silver. Two formulations are intended: “The shell is not the object of knowledge qualified by silverhood, because it is a shell,” and “because it differs from silver.” A shell that is known correctly provides the illustrative instance. Just as a real shell, properly apprehended as such, cannot appear as silver, so the shell in an erroneous episode cannot become the object of a single knowledge qualified by silverhood.
+
+The statement “This is silver” contains, on this account, two cognitions. “This” is a perceptual cognition of the shell; “silver” is a separate remembrance. They are not one cognition.
+
+An alternative inference is also available: “The disputed cognition of shell-silver is veridical, because it is cognition, like the cognition of real silver.” This establishes that it should be treated as knowledge and not as an intrinsically false cognition of another thing. Accordingly there is no question of sublating the cognition itself. Even those who defend *anyathā-khyāti* do not claim that no mental occurrence took place: they regard the content as erroneous, while conceding the actual occurrence of knowledge. Thus the occurrence of cognition is not what the subsequent correction destroys.
+
+**Objection.** If every cognition is true, how can a subsequent sublating cognition ever occur?
+
+**Reply.** Its function is only to disclose that the alleged qualification or particular conjunction was not established. That is, it reveals that the silverhood which had been entertained is not found in the shell. It does not deny that the shell was perceived or that silver was remembered.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.12 — Action need not be directed only toward what was previously cognized as the desired object**
+
+**Sanskrit mūla**
+
+> अन्यस्मिन् अन्यबुद्धिर्न यदि घटते तत्प्रवृत्तिस्तदिच्छोः  
+> इष्टं तत्साधनं वा यदभिमतमतोन्यत्र सा नेति चेन्न ।  
+> रत्नांशौ रत्नबुद्ध्या विदुरनवगते रत्न एव प्रवृत्तिं  
+> ज्ञातस्वेष्टानुषङ्गात् अविदितमपि खल्वाददीतात्र चैवम् ॥ १२ ॥
+
+**English translation of the verse**
+
+If it is argued that unless one thing is cognized as another, a person desiring that other thing could not act toward the first—because action occurs only toward what is cognized as desired or as a means to what is desired—the rule is false. A person who mistakes a jewel-ray for the jewel reaches toward the jewel itself, though that jewel was not separately apprehended. And through connection with a desired thing already known, one may in fact take up even something not itself known; the present case is likewise.
+
+**English translation of the commentary**
+
+The logicians argue that if an action is erroneous, the cognition causing it must likewise be erroneous. Therefore, to explain the silver-seeker's movement toward a shell, one must admit an erroneous cognition **इदं रजतम्**, “this is silver.” Svāmi rejects their position in this verse.
+
+**Syntactical explanation.** The objector says: if **अन्यस्मिन् अन्यबुद्धिः न**, there is no cognition of one thing as another—for example, no cognition of shell as silver—then **तदिच्छोः तत्प्रवृत्तिः न घटते**, the person who desires silver could not act toward the shell. Human action is directed toward what is cognized as **इष्टम्**, desired, or as **तत्साधनम्**, a means to what is desired; therefore action cannot be directed elsewhere. Svāmi answers **न**, this rule is false. In the case of a jewel-ray, someone who has the cognition “jewel” with regard to the ray may in fact move toward and obtain the jewel itself, although the jewel as such had not been separately apprehended. Likewise, by connection with a desired object already known, a person may take up even something not independently cognized. The shell-case can be explained in the same way.
+
+The *anyathākhyāti* theorist says: in the cognition **इदं रजतम्**, “this is silver,” the presented shell must be the object. Why? Because the subsequent action is directed toward the shell. Silver itself cannot be the direct cause of that action, since the shell is not the cause of silver. One cannot compare this with a pot-seeker acting toward clay, since clay really is the material cause of a pot, whereas shell is not the cause of silver. Nor is the shell itself what the silver-seeker desires. Therefore, the shell must appear in the cognition under the form of silver, and the cognition must be false.
+
+Further, if the presented shell were not the object of the cognition “this is silver,” why would the person move specifically toward the shell after that cognition? Human action occurs toward pleasure, the removal of pain, or the means to these. The shell is none of these for the silver-seeker. Thus, says the opponent, the cognition causing the action must apprehend the shell as silver.
+
+Svāmi answers by challenging the supposed universal rule that whatever is the object of action must previously have been cognized in exactly the relevant desired form.
+
+Consider jewel-rays. A person may see the ray and take it to indicate or be the jewel, extend his hand, and actually grasp the jewel itself. The immediate cognition concerned the ray, yet the action reaches the jewel. Hence there is no universal rule that the object toward which the action finally terminates must itself have been the exact object of the preceding cognition.
+
+The opponent says that this case too involves *anyathākhyāti*: the jewel-ray is mistakenly cognized as the jewel.
+
+Even if that is granted for argument's sake, the proposed universal rule has still been broken. Moreover, consider a person drinking milk who along with it swallows a small piece of straw or grass. The milk is desired and known; the grass, though not independently known, becomes included in the action because of its connection with the desired milk. Thus an object can become the terminus of action even without being independently cognized.
+
+Accordingly, just as an unperceived piece of grass may become the object of the swallowing action, the shell need not have been cognized as silver in order to become the object of the reaching action. Its practical inclusion can be explained by its relation to what is desired and by non-apprehension of the relevant difference.
+
+The objector asks: why not simply say that the cognition of the shell itself causes the silver-seeker's action toward the shell?
+
+The reply is that the point is not to deny cognition of the presented object, but to deny the necessity of a false cognition that qualifies it as silver. The shell can become the object of action without being cognized under an unreal silverhood, just as the jewel or the unnoticed grass can become the terminus of action through connection with what has been apprehended.
+
+The commentator further notes that if the mere word **रजतम्**, “silver,” in a cognition were sufficient to make the shell its object, one might equally ask why a cognition “pot” could not take cloth as its object. More detailed discussion may be found in works such as the *Tattvacintāmaṇi* and *Prakaraṇapañcikā*.
+
+In our own account, action toward the jewel follows because the difference between the jewel and its ray is not apprehended. One may ask why, if only the ray is cognized, action reaches the jewel itself. The answer is that the ray and jewel are connected and occur together. Thus the rule “whatever is acted upon must have been independently cognized” is not valid.
+</details>

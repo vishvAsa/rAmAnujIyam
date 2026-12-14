@@ -394,3 +394,110 @@ title = "050 तत्तद्धीव्यक्तिभेदात्प�
 
 इति [[चादीन्द्रनिरासेन|वादीन्द्र-निरासेन]] केवलान्वयि-विशेष-निरूपणम् ॥ ५० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.275. Buddhi-sara, verse 50**
+
+**Mūla — Devanāgarī**
+
+> तत्तद्धीव्यक्तिभेदात्प्रमितिविषयता मानसिद्धा घटादौ  
+> प्रत्यक्षत्वं च तद्वत्तदिदमुभयमध्यक्षसिद्धं तथैव ।  
+> इत्थं तद्वृत्त्यवृत्तिव्यतिकरकलहैः केवलान्वय्यपोहे  
+> दुर्वारः शून्यवादो न तमभिमनुषे स्थापयन् किञ्चिदिष्टम् ॥ ५० ॥
+
+**Translation of the verse**
+Because individual acts of cognition are distinct, a pot's being an object of knowledge is established by the means of knowledge; its perceptibility too is established in like fashion. Both these properties are themselves known by perception in the appropriate way. If purely positive inference is rejected through disputes over whether these properties occur in themselves, an irresistible doctrine of universal emptiness follows. Yet you do not accept emptiness, since you are engaged in establishing certain things of your own.
+
+**Translation of Vedānta Deśika's commentary**
+He supplies an instance of a genuine purely positive inference and demonstrates that the preceding objections do not apply. Nyāya thinkers put forward an inference: “Dharma and similar things are perceptible to someone because they are knowable.” This is purely positive. An objection might be made by asking whether knowability belongs to itself, and whether perceptibility belongs to itself; these alternatives concern both the reason and the probandum. If they do belong to themselves, there is nevertheless no defect, since admitting that something can account for itself and for something else, in the appropriate respects, is common to all schools. Competent thinkers recognize that conditioned properties occur for as long as the condition obtains.
+
+A thing is established by a means of knowledge and so is knowable; that means of knowledge is itself apprehended through another cognition, and that through another. Thus knowability is a property common to all such instances. The same reasoning applies to expressibility. Because the scope of relational properties such as knowability and expressibility extends as far as their conditioning circumstances, and because the particular cognitive occurrences are distinct, self-dependence does not ensue. Nor does mutual dependence result from the fact that knowability is expressible and expressibility knowable. Nothing seen as established is properly rejected merely on account of abstract impossibility: it is knowability that is spoken of, and expressibility that is known. The supposed conflict is dissolved by the distinction of cognitive occurrences.
+
+It has already been said that the extension of conditioned properties lasts as long as their conditioning relations. To refuse this would entail the doctrine that absolutely everything is empty, which the opponent does not maintain, since he is concerned only to ridicule purely positive inferences while himself trying to establish particular theses. The verse therefore says, “Because the particular cognitions differ.” That knowability itself is knowable does not cause a defect, for the cognitions involved differ. Perceptibility is itself perceptible through another perception, so both knowability and perceptibility are objects of another perception.
+
+To censure conditioned properties by the dilemma of their occurrence or nonoccurrence in themselves is the futile rejoinder called *nityasamā*. To censure properties of a subject's awareness by the dilemma whether they themselves become objects is the rejoinder called *anupalabdhisamā*. If mere alternative objections of this sort, which belong to the class of *jātis*, are admitted as refutations, emptiness becomes unavoidable. Yet the opponent is not an advocate of emptiness: he attacks the *mahāvidyā* alone and continues to affirm theses of his own. This is conveyed by “You do not accept it.” The author adds three verses:
+
+> नात्माश्रयप्रसक्तिर्वा नान्योन्याश्रयसंस्थितिः । प्रमेयत्वाभिधेयत्वप्रसङ्गे सर्ववादिनाम् ॥
+
+“When knowability and expressibility are under discussion, none of the disputants is committed to self-dependence or mutual dependence.”
+
+> औपाधिकानां धर्माणां वृत्तिर्यावदुपाधि चेत् । प्रमेयत्वादिकं सुस्थमन्यथा व्याहतिस्तव ॥
+
+“If relationally conditioned properties exist so long as their conditions obtain, knowability and the rest are firmly established; otherwise your own position is contradicted.”
+
+> व्याघातो यदि दोषो न को वा दोष इतीर्यताम् । दोषादोषविभागश्चेन्न स्यात्त्वं दूषकः कथम् ॥
+
+“If contradiction is not a fault, say what can be a fault. If there is no division between faults and what is faultless, how can you be a critic?”
+
+Thus concludes the special account of purely positive inference (50).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 50 — The reality of universally present characteristics and the danger of nihilism**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> तत्तद्धीव्यक्तिभेदात्प्रमितिविषयता मानसिद्धा घटादौ प्रत्यक्षत्वं च तद्वत्तदिदमुभयमध्यक्षसिद्धं तथैव । इत्थं तद्वृत्त्यवृत्तिव्यतिकरकलहैः केवलान्वय्यपोहे दुर्वारः शून्यवादो न तमभिमनुषे स्थापयन् किञ्चिदिष्टम् ॥ ५० ॥
+
+**English translation of the root verse:** The fact that things such as pots can be objects of true cognition is ascertained through actual cognitions, as is their perceptibility where the appropriate conditions obtain. If all such determinations are discarded by speculative puzzles about whether a universal reason is present or absent in a counterinstance, one arrives at an unavoidable nihilism. Anyone who establishes even a single desired truth has already refused that consequence.
+
+
+
+Knowability is not to be conceived as one indivisible mysterious item simply resting inside everything. It means being an object of valid cognition. Different persons have distinct cognitive episodes, and a pot or other object becomes the object of particular cognitions. The relevant relations of being known are therefore understood with reference to the distinct cognitions involved. Similarly, nameability concerns the distinct verbal acts and recognized relations through which an object is named. To acknowledge these differences does not abolish the valid universal principle that what is knowable is capable of designation under the relevant conditions.
+
+Hence one may form the inference “This is nameable because it is knowable, like a pot.” Its intended relation is not destroyed by asking whether an abstract property can be said to reside inside itself. The cognition by which one recognizes a pot includes the particular pot as known, and also makes it possible to apprehend that the pot is known. The relevant qualifications are not rendered inaccessible by an infinite succession of reflective cognitions. Perceptibility, considered as being an object of perception, is treated similarly as arising in relation to particular perceptions and objects. Such analyses explain why a universally affirmative reason is not automatically fallacious.
+
+If one abolishes knowability altogether through artificial dilemmas about its inherence, nothing can be the established object of knowledge. A radical denial of knowability leads toward the thesis that there is nothing knowable at all, the universal emptiness already criticized. Yet the opponent wishes to establish his own conclusions, and cannot consistently deny the conditions under which any conclusion is known. Even a critic of exclusively affirmative inference who is not himself a nihilist must allow the kind of knowability needed for his argument. Accordingly the truth of pervasion, and with it the possibility of sound exclusively affirmative inferences, must not be rejected through disputes that merely change the wording of the relation. This is the point at which the present continuous translation pauses.
+
+---
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.50 — Properties such as knowability can apply without self-dependence**
+
+**Sanskrit mūla**
+
+> तत्तद्धीव्यक्तिभेदात् प्रमितिविषयता मानसिद्धा घटादौ  
+> प्रत्यक्षत्वं च तद्वत्, तदिदमुभयं मध्यक्षसिद्धं तथैव ।  
+> इत्थं तद्वृत्त्यवृत्तिव्यतिकरकलहै: केवलान्वय्यपोहे  
+> दुर्वारः शून्यवादः न तमभिमनुषे स्थापयन् किञ्चिदिष्टम् ॥ ५० ॥
+
+**English translation of the verse**
+
+Knowability in a pot and other things is established as numerically diverse according to the distinct cognitions that apprehend them; perceptibility is likewise diverse. These very properties are themselves established through cognition and perception in the same way. If *kevalānvayin* is rejected through quarrels over whether such a property occurs or does not occur in itself or in another property, nihilism becomes difficult to avoid. Yet while establishing your desired rejection you do not intend to embrace that nihilism.
+
+**English translation of the commentary**
+
+The preceding verse raised dilemmas about whether properties such as denotability and knowability occur in themselves. Svāmi now answers them.
+
+It is not problematic to say that knowability applies to what is itself knowable. The Nyāya inference often discussed is:
+
+> धर्मादयः कस्यचित् प्रत्यक्षाः प्रमेयत्वात्
+
+“Dharma and the like are directly perceived by someone because they are knowable.”
+
+The logicians use this to establish an extraordinary perceiver and ultimately Īśvara. Here perceptibility is the probandum and knowability the reason. If one asks whether perceptibility itself is perceptible, or whether knowability itself is knowable, one may answer affirmatively without incurring the crude self-dependence imagined by the opponent.
+
+The reason is the principle of **स्वपरनिर्वाहकत्वम्**, the capacity of certain features to account for themselves and for others without requiring an endless further qualifier. A pot is apprehended through its form, but its form need not be apprehended only through yet another form ad infinitum. Similarly, knowability characterizes all knowable things and can itself be an object of knowledge.
+
+The commentator reports another explanation emphasized by Svāmi. Knowability and perceptibility are *aupādhika* or relationally conditioned properties, numerically differentiated according to the distinct cognitions that ground them. A pot is the object of one valid cognition; that cognition itself can become the object of another cognition and is therefore knowable too. The latter cognition is again knowable through another, and so on. Thus “knowability” is not one numerically identical entity literally inhering in itself in a way that produces self-dependence. Distinct instances arise through distinct cognitions.
+
+The same applies to denotability and perceptibility. Since the relevant instances are numerically distinct, admitting one such property with respect to another need not produce mutual dependence.
+
+If there are many distinct knowabilities, how can one still speak of knowability as universally affirmative? Although the individual instances differ, the uniform cognition “knowable” occurs throughout, and the different instances are apprehended as similar under a recurring character. Just as distinct individual smokes, unified under smokehood, can function in inference concerning fire, distinct instances of knowability may be treated under their common form for inferential purposes.
+
+Where such properties are directly established in experience, mere verbal dilemmas do not overturn them. The maxim applies:
+
+> न हि दृष्टेऽनुपपन्नं नाम
+
+“With respect to what is actually experienced, there is no such thing as its being impossible merely because of an alleged theoretical difficulty.”
+
+If one insists that because a property cannot coherently be said either to occur in itself or not occur in itself it must be denied altogether, the same destructive style of reasoning can be extended until all objects of cognition disappear, ending in Śūnyavāda. But those who reject *kevalānvayin* in this way—such as Vādīndra and others—do not themselves wish to become nihilists.
+
+The source compares these dilemmas to certain *jāti* counterarguments in Nyāya debate. To object that if non-eternality is itself non-eternal the original thing becomes eternal, but if non-eternality is eternal its substrate must also be eternal, is the fallacy called *nityasamā*. Likewise, endless dilemmas over whether cognition cognizes itself resemble *anupalabdhisamā*. Such merely formal alternatives do not overturn facts established by valid cognition. The technical details are to be learned from Nyāya works.
+</details>

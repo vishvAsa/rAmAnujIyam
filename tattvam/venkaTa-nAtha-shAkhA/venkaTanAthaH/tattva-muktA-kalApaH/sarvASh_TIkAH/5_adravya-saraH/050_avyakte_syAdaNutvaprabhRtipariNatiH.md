@@ -171,3 +171,66 @@ title = "050 अव्यक्ते स्यादणुत्वप्रभ
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.410. Guṇa-sara, verse 50**
+
+**Mūla — Devanāgarī**
+
+> अव्यक्ते स्यादणुत्वप्रभृतिपरिणतिः स्तम्भकुम्भादिनीत्या  
+> नाणुत्वं पूर्वसिद्धं नरमृगरचनाद्यप्यवस्थाक्रमेण ।  
+> इत्युक्तं सांख्यशैवप्रभृतिसमयिभिस्तत्तथैवास्तु मा वा  
+> नित्याणौ जीवतत्त्वे न कथमपि भवेदण्वस्थाप्रसूतिः ॥ ५० ॥
+
+**Translation of the verse**
+Sāṅkhyas, Śaivas, and others say that primordial matter develops smallness and related conditions through transformations, as a pillar and a pot arise as different forms; no initial and permanent smallness need be assumed. They also account for changing formations such as human and animal shapes through successive states. That may be granted or not as far as material nature is concerned; but the intrinsically atomic individual self can in no way first acquire its atomic condition.
+
+**Translation of Vedānta Deśika's commentary**
+Having established magnitude in general, he examines atomic magnitude specifically, in order to defend the self's naturally atomic extent. One rival theory holds that smallness, greatness, and other sizes occur in primordial matter only through changes of its states, as columnhood and pothood arise from particular configurations. Thus no beginninglessly established atomic size exists as an independent property of a piece of matter. Just as a single material may assume human or animal configurations in different spatial arrangements, or may take on one form at an earlier time and another later, a thing which is great at one stage can be minute at another and conversely. Such accounts are found among Sāṅkhyas, Śaivas, and others. Whether this account of matter is finally acceptable or not does not affect the central point at issue. It is conceivable that primordial matter is extensive in a causal state and becomes minute in a later product through transformation. It is likewise conceivable that a causal configuration of subtle particles later manifests distinguishable portions through successive transformations. As long as the doctrine of the Lord as cause and the principal established truths are preserved, the author need not enter a dispute here about a version of material transformation that presents no special objection beyond those already addressed. The essential distinction is this: whatever one says about material atoms, the individual living self does not newly assume atomic existence. Its atomic nature is established as beginningless and endless by the appropriate sources of knowledge. Consequently there can be no origination of its atomic state through a material transformation.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 50 — The atom and permanence of the self's atomic nature**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> अव्यक्ते स्यादणुत्वप्रभृतिपरिणतिः स्तम्भकुम्भादिनीत्या नाणुत्वं पूर्वसिद्धं नरमृगरचनाद्यप्यवस्थाक्रमेण । इत्युक्तं सांख्यशैवप्रभृतिसमयिभिस्तत्तथैवास्तु मा वा नित्याणौ जीवतत्त्वे न कथमपि भवेदण्ववस्थाप्रसूतिः ॥ ५० ॥
+
+**English translation of the root verse:** Sāṃkhyas, Śaivas, and others propose that primordial matter assumes minute and other dimensions through successive configurations, like pillars and pots, or the changing forms of human and animal bodies. Whether that account of material transformation is accepted or not, the individual self is eternally minute; its minuteness is not a freshly produced condition.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+After discussing greatness, the text turns to minuteness. Sāṃkhya, Śaiva, and related thinkers are represented as saying that one primordial substance takes on the states called atomic and large, just as it takes on the different shapes of a pillar and a pot. The conclusion they favor is that being minute is not necessarily a fixed characteristic of material substance; minuteness and magnitude are names for states which arise in a continuing material foundation.
+
+The analogy is extended to embodiment. The same individual can be associated with the bodily form of an animal in one birth and that of a human in another. Being 'a human' or 'an animal', understood as particular bodily configurations, does not constitute the immutable essential nature of the self. The opponent therefore argues that what is called minuteness in the case of things may also be a conditioned state.
+
+The commentator allows that, for the present question, it makes little difference whether this rival description of changing material configurations is accepted in precisely that form. **The individual self is a different case.** The living self has an eternally minute nature; its atomic magnitude does not come into existence as a newly produced state of embodiment and vanish with the body. Equally, the Lord's greatness or pervasiveness belongs naturally to the Supreme and is not a temporary expansion imposed by physical circumstances. The practical flexibility granted in describing changing material forms cannot overturn the scripturally established measures of self and Lord.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.50 — Atomicity in prakṛti-products and in the eternal jīva**
+
+**Sanskrit mūla**
+
+> अव्यक्ते स्यादणुत्वप्रभृतिपरिणतिः स्तम्भकुम्भादिनीत्या  
+> नाणुत्वं पूर्वसिद्धं नरमृगरचनाद्यव्यवस्थाक्रमेण ।  
+> इत्युक्तं सांख्यशैवप्रभृतिसमयिभिस्तत्तथैवास्तु मा वा  
+> नित्याणौ जीवतत्त्वे न कथमपि भवेदण्ववस्थाप्रसूतिः ॥ ५० ॥
+
+**English translation of the verse**
+
+In primordial prakṛti, atomicity and other measures may arise as transformations, just as pillar-ness and pot-ness arise; atomicity need not therefore be beginninglessly present in every material product. Sāṃkhyas, Śaivas, and others may explain the ordered appearance of human, animal, and similar forms in such ways; let their account stand or not. But in the jīva, which is eternally atomic, the atomic state cannot in any way be a newly produced condition.
+
+**English translation of the commentary**
+
+Among products of prakṛti, one may admit atomicity and largeness as states arising through transformation. Clay becomes a pot; similarly a material entity may acquire a very small or very large measure through the appropriate transformation. There is therefore no need to say that every material atom has existed from beginningless time exactly in the form postulated by atomist systems.
+
+Sāṃkhya and certain Śaiva systems explain changing bodily forms in this way: the same underlying material principle manifests human, animal, and other structures in different places or times. On one body different forms may even occur in different parts, as in composite forms; or a single individual may successively have a human and then an animal body. Svāmi says the exact merits of these rival material explanations are not the present concern.
+
+The crucial point is the jīva. Scripture teaches both that the jīva is eternal and that its atomicity belongs to its nature. Therefore the jīva's atomic measure cannot be a later produced state analogous to a material transformation. The self is beginninglessly and essentially atomic.
+</details>

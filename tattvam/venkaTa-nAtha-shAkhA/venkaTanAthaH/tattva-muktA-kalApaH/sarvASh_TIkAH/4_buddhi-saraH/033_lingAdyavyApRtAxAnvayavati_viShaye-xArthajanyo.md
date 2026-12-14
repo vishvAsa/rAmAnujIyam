@@ -550,3 +550,135 @@ title = "033 लिङ्गाद्यव्यापृताक्षान�
 न वा द्वयोर् अपीति निपुणम् अवसीयताम् इति ॥  
 इति [[सविकल्पकाध|सविकल्पक-बाध]]-परिहारः ॥ ३३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.258. Buddhi-sara, verse 33**
+
+**Mūla — Devanāgarī**
+
+> लिङ्गाद्यव्यापृताक्षान्वयवति विषयेऽक्षार्थजन्यो विकल्प-  
+> स्संस्कारस्त्विन्द्रियाणामिह सहकुरुतां तावता न स्मृतित्वम् ।  
+> न स्यात्तस्यान्यथात्वं वहुविहतिहतैः कल्पनात्वादिलिङ्गैः  
+> स्याद्वाऽनैकान्त्यमेषामनियतिमविसंवादिबाधश्च सूते ॥ ३३ ॥
+
+**Translation of the verse**
+
+A determinate cognition is caused by contact of sense organ and object where the senses remain engaged with the object and where inferential signs and other such factors do not intervene. Retained impressions can cooperate with the senses here without making that cognition memory. Its character as valid cognition is not overturned by arguments based on conceptual construction and the like, since those arguments are defeated by many contradictions; alternatively, their reasons are inconclusive. Nor can an indeterminate standard of non-deception be used to defeat it.
+
+**Translation of Vedānta Deśika's commentary**
+
+Buddhists regard only indeterminate perception as perception because it arises from an object and is concerned with an object. Determinate cognition, they say, has neither property and therefore is not perception. The author replies: “Without signs and the like.” His meaning is as follows. When a cognition of a qualified thing arises immediately after sensory contact which has not ceased, and no inference from a sign or cognition arising from words intervenes, that cognition is produced by the conjunction of sense organ and object. It follows that conjunction in its positive and negative concomitance, just as in the case of indeterminate perception. The opponent himself determines causality through perception and non-apprehension; otherwise causal relations would be extended without restriction. Moreover, among the four causal conditions accepted by the opponent, the predominating condition and the object-condition cannot be dispensed with. Thus a determinate perception, no less than an indeterminate one, arises from an object and concerns an object.
+
+The opponent asks whether indeterminate cognition produces determinate cognition immediately or through a retained impression. Not immediately, he says: the first conjunction of the eye, in the rapid succession of the visual process, disappears too quickly to be present in the instant directly before determinate cognition; by the time another conjunction occurs, the supposed momentary indeterminate cognition has ceased. If determinate cognition were produced by indeterminate cognition without continued sensory contact, it would not be sensory cognition at all; consequently its object-produced character would also be lost, since the opponent does not admit sense organs to act upon unconnected objects. Nor can production occur through an impression, because if determinate cognition arises from an impression it should be memory.
+
+The author answers with “The impression, however.” We do not agree that cognition itself is momentary, as the opponent supposes. There is thus no requirement that an indeterminate cognition cannot remain when another contact occurs. But even granting momentariness for the sake of argument, merely being produced with the aid of an impression does not turn a cognition into memory. As in recognition, the impression serves only as a cooperating condition. Otherwise recognition itself would be nothing but memory.
+
+If the opponent accepts that consequence, he overlooks the apprehension in recognition of a qualified object not previously known in that precise form. Moreover the new sensory contact would then become causally unnecessary. Perhaps he says that here the sense-contact, rather than the impression, is the mere auxiliary and not the principal cause. But on what basis can that reversal be decided? If the answer is the order of emphasis in the expression “This is that,” the reverse recognition “That is this” defeats that ground. The opponent asks how *our* account differentiates principal and auxiliary conditions. Let the distinction be made by an appropriate consideration, or let it not be made for present purposes. In either case, because recognition and determinate cognition are not produced by an impression alone, it is extremely difficult to classify either as mere memory.
+
+Another objection invokes the Buddhist criterion that a means of knowledge is a non-deceptive cognition. To be non-deceptive is to be free from correction, and determinate constructions are subject to correction. Even without an ordinary, immediately observed correction they are allegedly defeated by reasoning, just as the apparent darkness or contamination of the sky may be. The proposed inference is “Whatever is conceptually constructed is erroneous, like the cognition under dispute; cognition of universals and the like is conceptually constructed.” One cannot respond that inference is weaker than perception and therefore cannot defeat it, says the opponent, since that response would also apply to arguments against the apparent unity of successive flames.
+
+The author refutes this with “It would not be otherwise.” “Conceptually constructed” means apprehending something as qualified. “And the like” includes not being indeterminate perception and being produced with the aid of latent impressions. These putative inferential marks are “defeated by numerous contradictions.” Consider the reason “because it is conceptual.” Does the argument include in its own subject the conceptual distinction of subject, example, reason and conclusion required to formulate it? If yes, it destroys the establishment of its own subject and the other elements of its inference. If not, the excluded conceptual acts have nowhere to stand as a positive counterexample and remain among the negative cases, making the supposed reason inconclusive. This is indicated by “Or there would be inconclusiveness.” The same dilemmas of inclusion and exclusion apply to the conceptual operations that form the Buddhist's own proofs of momentariness and other cherished doctrines.
+
+Buddhists also say:
+
+> विकल्पोऽवस्तुनिर्भासादसंवादादुपप्लवः ।
+
+“Conceptual cognition is delusive because it presents what is not a real thing and fails to agree with reality.” They add:
+
+> तस्यां यद्रूपमाभाति बाह्यमेकमिवान्यतः ।  
+> व्यावृत्तमिव निस्तत्त्वं परीक्षानङ्गभावतः ॥
+
+“What appears therein as one external entity seemingly excluded from others has no reality, since it does not withstand examination.” This is no more than an alluring claim resting upon an unproved reason. There is no sound reasoning to show that the objects of determinate cognition are unreal. If dubious arguments are used to discredit them, Yogācāra and Mādhyamika reasoning will equally discredit the individual blue and other objects allegedly apprehended in indeterminate perception itself. The author indicates this with “Unregulated.”
+
+An opponent says that by non-deception he means the establishment of successful practical effect. Universals and other objects of conceptual cognition do not themselves accomplish anything; if their causal role depends on their particular bearers, those bearers alone may be the causes; if independent of the bearers, a universal should sometimes produce an effect all by itself. Thus the reasons beginning with conceptuality show that determinate cognition fails to be non-deceptive.
+
+Not so. Universals and related determinations, whose characters are recognized through perception and non-apprehension as invariably antecedent to appropriate effects, cannot be denied a causal role in those effects. Consequently, even if non-deception is defined as being a ground of effective activity, the validity of determinate cognition remains unaffected. The opponent himself holds that indeterminate perception becomes a cause of practical activity only through determinate cognition; thus the practical success he attributes to indeterminate cognition is connected with, and cannot simply exclude, determinate cognition.
+
+The opponent may attempt another explanation: just as one mistakes a gem's light for the gem, conceptual cognition is indirectly connected with the object of indeterminate perception. Its non-deceptiveness is merely imputed because that difference is not perceived; it is not ultimately valid. But this conclusion would apply to inference too. If the opponent replies that inference too is ultimately invalid, as indeed Buddhist theory secretly suggests, all the inferential arguments just used have collapsed. If inference deserves separate acceptance because of a special practical use, determinate cognition deserves acceptance still more because of its many uses. Or neither should be accepted. That consequence must be considered carefully. Thus ends the response to arguments attempting to defeat determinate cognition (verse 33).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 33: Determinate perception remains a valid means of knowledge**
+
+> **लिङ्गाद्यव्यापृताक्षान्वयवति विषयेऽक्षार्थजन्यो विकल्पः**  
+> **संस्कारस्त्विन्द्रियाणामिह सहकुरुतां तावता न स्मृतित्वम् ।**  
+> **न स्यात्तस्यान्यथात्वं बहुविहतिहतैः कल्पनात्वादिलिङ्गैः**  
+> **स्याद्वानैकान्त्यमेषामनियतिमविसंवादिबाधश्च सूते ॥ ३३ ॥**
+>
+> **Translation.** Determinate cognition arising from the contact of sense and object, in matters where inferential signs and the like are not operative, is still perception. Retained impressions merely assist the sense organs here; this does not turn the cognition into memory. Its falsity cannot be established through the defective reasons drawn from its being conceptual or otherwise, and those reasons are inconclusive. To reject even an uncontradicted cognition in this way would produce disorder.
+
+**Objection.** If *nirvikalpaka* perception is generated by the senses alone whereas *savikalpaka* perception requires the help of impressions, the latter must be invalid on the Buddhist assumption that cognition involving conceptual construction is invalid. Only indeterminate perception would then remain a genuine means of knowledge.
+
+**Reply.** A determinate awareness concerning an object of direct sense-contact, when it is not produced through inferential signs, spoken words or other such media, is still generated through the relation between the senses and the object. Therefore it is as genuinely perceptual as indeterminate knowledge. The retained impressions are merely auxiliaries to the sense organs, not replacements for them. The mere assistance of memory-impressions does not turn the cognition into a remembrance. Even in recognition—“That very thing is this”—the element “that” involves recollection, yet recognition is commonly admitted to be perceptual. The same reasoning applies to determinate perception of a present object. Only cognition arising *solely* from an impression is memory.
+
+It cannot be shown that determinate perception is invalid through proposed reasons such as “because it is conceptual” (*vikalpatva*), since these arguments have many defects. The suggested inference is: “Every conceptual cognition is invalid, because it is conceptual, just like the judgment mistaking a shell for silver.” But this inference itself has the form of conceptual cognition. If all such cognitions are invalid, the inference is invalid and cannot establish its conclusion. If the inference is conceded to be valid, it is a counterexample to the universal thesis that all conceptual cognitions are invalid.
+
+In the second case the defect of inconclusiveness (*anaikāntikatva*) also arises, because being conceptual is found in the proponent's allegedly valid inference without the proposed property of invalidity. Declaring a cognition invalid even when it has not been contradicted produces pervasive uncertainty.
+
+**Verse 33, concluding discussion, and Verse 34: Words and their meanings are not identical**
+
+When it is uncertain whether a cognition is valid or mistaken, practical confirmation can resolve the issue. If one acts upon the cognition and obtains what was anticipated, the cognition is confirmed; if the thing is not found as expected, it is treated as erroneous. For example, one sees water and approaches, finding water: the cognition is confirmed. Another sees a mirage, takes it for water, approaches, and finds no water: that cognition is erroneous. The first case is called *saṃvāda*, successful correspondence, and the second *visaṃvāda*, failure to correspond. If one insists that even uncontradicted cognition is invalid, there is no answer when someone demands that indeterminate perception also be branded invalid. Since experience establishes genuine determinate perceptions, not all conceptual cognition is an illusion.
+
+> **शब्दात्प्रागर्थसिद्धेः परमपि च तयोरक्षभेदादिबोधात्**  
+> **शब्दैक्ये वाच्यभेदादपि बहुषु पदेष्वेकवाच्यप्रसिद्धेः ।**  
+> **साम्यासत्त्याद्ययोगाद्युगपदवगतेर्व्यक्तिजात्यादिशब्दैः**  
+> **शब्दाध्यासो न युक्तः प्रथयति विषयं किंतु संज्ञा तटस्था ॥ ३४ ॥**
+>
+> **Translation.** The object is established before a word is uttered and after it ceases; furthermore words and their objects are apprehended through different senses. One word can denote several meanings, and several words can denote one meaning. Words and things have no relevant identity by resemblance or proximity, and words signifying individuals, classes, and qualities may convey their objects together. Thus the superimposition of word upon object is untenable; rather, a distinct name conveys its referent.
+
+Three versions of the theory that one thing appears as another (*vivarta-vāda*, also called *adhyāsa-vāda*) are distinguished: the appearance of things through consciousness, through Brahman, and through words. The first is associated with the Yogācāra Buddhists, the second with the followers of Śaṅkara, and the third with Bhartṛhari. The first two have already been criticized in different ways. The author now refutes the third, which says that words themselves appear in the forms of things in conceptual apprehension, with no separate realities corresponding to those words. This doctrine is called *śabdādhyāsa*, the superimposition of words.
+
+The thesis is that *śabdādhyāsa* is unreasonable. First, an object is known before the word designating it is spoken and continues to be experienced after the sound has died away. This establishes that word and object are not one. Sometimes we look at a thing without recalling its name and wonder what it is called; at other times we hear a word and, not understanding its meaning, wonder what object it denotes. These familiar cases manifest the distinction between word and meaning, refuting the proposition that the word itself appears as its object.
+
+Furthermore the word and what it signifies are grasped through different senses. They need not be manifest at one time; thus there is no identity of the two based upon their apprehension.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.33 — Savikalpaka perception is genuinely perceptual**
+
+**Sanskrit mūla**
+
+> लिङ्गाद्यव्यापृताक्षान्वयवति विषयेऽक्षार्थजन्यो विकल्पः  
+> संस्कारस्त्विन्द्रियाणामिह सहकुरुताम्, तावता न स्मृतित्वम् ।  
+> न स्यात् तस्यान्यथात्वं बहुविहतिहतैः कल्पनात्वादिलिङ्गैः  
+> स्याद्वानैकान्त्यमेषामनियति मविसंवादिबाधश्च सूते ॥ ३३ ॥
+
+**English translation of the verse**
+
+Savikalpaka cognition concerning an object still connected with sense-organs that are not engaged merely in supplying an inferential sign or the like is generated by the sense and its object. A latent impression may assist the senses here, but that alone does not make the cognition a memory. Nor is this cognition erroneous on the strength of reasons such as its being a conceptual construction, for those reasons are defeated by many counter-considerations or are inconclusive. To sublate a cognition that has not itself proved discordant would destroy the very distinction between valid and invalid cognition.
+
+**English translation of the commentary**
+
+Svāmi here rejects the Buddhist contention that there is no genuine savikalpaka perception. Buddhists of this kind regard only nirvikalpaka apprehension of a bare particular as ultimately veridical; savikalpaka cognition, involving conceptual qualification, is denied perceptual validity.
+
+Like nirvikalpaka cognition, savikalpaka cognition arises from the relation (*sannikarṣa*) of the sense-organs with the object.
+
+The Buddhist objects that sense-organs complete their function in producing the nirvikalpaka stage and then cease to operate. The later savikalpaka cognition is therefore not generated by the senses. In inference, for example, the senses may disclose the reason in the subject and may previously have contributed to knowledge of pervasion, but cognition of the probandum is not itself the direct work of the senses. In the same way, it is argued, the senses cause only nirvikalpaka cognition; savikalpaka cognition is not perceptual.
+
+Svāmi replies that inference and verbal cognition arise after the relevant direct sensory operation has ceased, and therefore they are not perception. But when savikalpaka perception arises, the sensory relation with the object continues. It should therefore itself be regarded as perceptual.
+
+The opponent says that nirvikalpaka cognition is produced by the object and has the object as its content, whereas savikalpaka cognition does not arise in that manner.
+
+The answer is that savikalpaka cognition too is produced through sense and object and has that object as its content. Hence both nirvikalpaka and savikalpaka possess perceptuality.
+
+The opponent presses the causal sequence. The first sense-object conjunction that generated nirvikalpaka cognition has already ceased by the moment savikalpaka cognition arises. If nirvikalpaka cognition by itself produces savikalpaka cognition without continuing sense-contact, then savikalpaka cognition is not sense-produced and fails the definition of perception as object-generated cognition. If, alternatively, a latent impression causes it, it would seem to be memory rather than perception.
+
+The reply is that even though the first particular contact has ceased, a renewed or continuing relation of the sense-organ with the object produces the savikalpaka cognition. Nirvikalpaka cognition need not be momentary. Even granting momentariness for argument's sake, the sense-organ, assisted by the latent impression produced by prior cognition, can generate savikalpaka perception. The latent impression is required specifically for the recognition of recurrence—such as apprehending that the same cowhood occurs here too. Its assistance does not transform the cognition into memory. Recognition (*pratyabhijñā*) likewise depends upon both a latent impression and present sensory operation, yet it is perceptual. Savikalpaka cognition may therefore be perceptual in the same way.
+
+The Buddhist next says that some cognitions are not defeated by another perception but are defeated by reasoning. For example, the cognition “there is impurity in the sky” may not be directly corrected by another perception, yet reasoning establishes its falsity. Similarly, savikalpaka cognition can be defeated by inference. It is said to be invalid because it is *kalpanā*, conceptual construction—a cognition imposing some qualifier upon what is in itself merely a bare particular (*svalakṣaṇa*).
+
+Svāmi replies that an inference opposed to an established perception is not valid merely because it is formulated as an inference. The Buddhist compares the matter to the seemingly continuous cognition “one lamp,” which is said to be defeated by reasoning based on the succession of distinct causal conditions such as oil and wick. But the proposed inference against savikalpaka perception suffers from numerous defects.
+
+Your very subject of inference, your example, and the propositions used in the inference are themselves savikalpaka cognitions. If every savikalpaka cognition is false, then the cognition establishing the subject is false and the subject itself is not established; defects such as *āśrayāsiddhi* and *dṛṣṭāntāsiddhi* follow. If those particular savikalpaka cognitions are exempted and treated as valid, then the alleged reason “being conceptual construction” is present where the proposed probandum “being erroneous” is absent; the reason is therefore deviant (*vyabhicāra*). Nor can they simply be used as positive examples, because their alleged erroneousness has not yet been established.
+
+The Buddhist argues that only the bare particular (*svalakṣaṇa*) has causal efficacy (*arthakriyākāritva*). Universals such as cowhood do not perform causal functions and are therefore not real entities. Savikalpaka cognition, which apprehends such features, is consequently false.
+
+Svāmi answers that causal efficacy is established for properties and qualified characters as well through ordinary patterns of presence and absence. They cannot simply be dismissed as nonentities. If one may declare them nonexistent without proving their nonexistence, the very same arbitrary procedure could be used against the bare particular itself. If the Buddhist replies that nonexistence of the bare particular is not established, the same reply applies to universals such as class-character. The detailed controversy is treated under the discussions of universals (*ākṛti-vāda*) and Buddhist exclusion (*apoha-vāda*) in the Ślokavārttika and related works.
+
+Thus a cognition that has not been shown to conflict with experience cannot be arbitrarily “sublated” by a defective inference. Otherwise no stable rule would remain for distinguishing veridical from non-veridical cognition.
+</details>

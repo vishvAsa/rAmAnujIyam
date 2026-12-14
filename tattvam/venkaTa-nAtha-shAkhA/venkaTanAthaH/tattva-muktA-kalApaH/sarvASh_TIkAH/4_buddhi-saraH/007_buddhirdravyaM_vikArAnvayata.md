@@ -381,3 +381,109 @@ title = "007 बुद्धिर्द्रव्यं विकारान
 हेतोः [[साध्य-समध्याप्तत्वमप्यस्तीति|साध्य-सम-व्याप्तत्वम् अप्य् अस्तीति]]  
 ज्ञापनाय "यान्य् अन्यानीत्यादि" ॥ ७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.232. Buddhi-sara, verse 7**
+
+**Mūla — Devanāgarī**
+
+> बुद्धिर्द्रव्यं विकारान्वयत इतरवद्बोद्धृवच्चाजडत्वात्  
+> संकोचादिप्रयोगा बहव इह तथा न ह्यमुख्या भवेयुः ।  
+> एवं नास्या गुणत्वं गलति न खलु तत्तन्त्रसङ्केतसिद्धं  
+> लोके धर्मस्वभावो गुण इति विदितं साऽपि सिद्धा प्रभावत् ॥ ७ ॥
+
+**Translation of the verse**
+
+Knowledge is a substance because it undergoes modification, like other substances; and because it is non-insentient, like the knower. Moreover, the many expressions concerning its contraction and the like would not be figurative. Its being a quality is not lost thereby; such being-a-quality is not established solely through the conventions of another school. In ordinary speech a quality is known as a dependent attribute; knowledge too is established as such, like radiance.
+
+**Translation of Vedānta Deśika's commentary**
+
+At the appropriate point the author confirms what was stated earlier concerning the substantiality of knowledge: “Knowledge is a substance.” Even those opponents who define a substance as an inherent cause accept that what serves as a substrate of modifications is a substance. Thus “because it undergoes modification” affirms that knowledge possesses the distinguishing mark of substance. “Like another” means like a substance whose status is already agreed upon. Every other substance has some modification or other; hence the mark pervading substances is also present here, and substantiality is reasonably predicated of knowledge. This is not an inference with a conclusion indistinguishable from its reason: it establishes the applicability of the expression “substance”; the use of defining characteristics to regulate linguistic practice is acknowledged even by opponents.
+
+He offers another inference with “like the knower.” Scripture has already shown that the self is self-luminous, and the opening of this *sara* has established the same of knowledge. The inference is accordingly: “Knowledge is a substance because it is self-luminous, like the self.”
+
+To resolve any objection that the first reason is unestablished, while reinforcing the second inference, the author adds “the expressions concerning contraction and the like.” Contraction is expressed, for example, in:
+
+> आवृतं ज्ञानम् ।
+>
+> “Knowledge is veiled.”
+
+“Such expressions” also includes expansion and diminution, passages for which have already been presented. If cognition is a substance, these usages may carry their primary meaning without being contradicted by the nature of their subject. Otherwise one would be compelled to reject the direct meaning of the many expressions attested by scripture and remembered tradition.
+
+The opponent objects: “The attribution of knowledge as a **quality** of the self is famous in all scriptural texts affirming a knower, and such qualities as colour are non-substances. Your inference is therefore contradicted by the evidence that establishes its very subject.” To answer, the author says, “Thus its quality-character is not lost.” In other words, it remains a quality **even when accepted as a substance**.
+
+Why, then, did Kaṇāda and other teachers reserve the designation of quality for non-substances? “It is not established merely by that system's convention.” Political or statecraft treatises, for example, speak of such policies as peace and hostility as *guṇas*. Their terminology is not a compulsory universal restriction. We do not employ here the other schools' stipulation confining every quality to the class of non-substances.
+
+On what basis, then, do we call knowledge a *guṇa*? The answer is “in ordinary usage.” Servants and similar beings are described as subordinate or accessory (*guṇabhūta*), and the prescription of a substance such as curds may be described as the prescription of an accessory item. The term thus indicates dependence or qualification, not necessarily non-substantiality.
+
+A further opponent claims that knowledge is not truly a property of the knower: the knower is merely the place where it becomes manifest, and its being described as an attribute is an imputation based on its manifestation there. In reality, the opponent says, knowledge is neither substance nor quality. The reply “it too is established, like radiance” dismisses this. Just as radiance is known as an attribute of its luminous possessor, knowledge is established through perception and the other means as an attribute of its knower. There is no defeating consideration here comparable to that involved in an image reflected in a mirror. Thus ends the establishment of knowledge as a substance (verse 7).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 7 — Consciousness is a substance and also an attribute**
+
+**Sanskrit mūlam (parallel Devanāgarī witness; original source and electronic editions may differ):**
+
+> बुद्धिर्द्रव्यं विकारान्वयत इतरवद्बोद्धृवच्चाजडत्वात् संकोचादिप्रयोगा बहव इह तथा न ह्यमुख्या भवेयुः ।  
+> एवं नास्या गुणत्वं गलति न खलु तत्तन्त्रसङ्केतसिद्धं लोके धर्मस्वभावो गुण इति विदितं साऽपि सिद्धा प्रभावत् ॥ ७ ॥
+
+
+
+The commentator now opposes the Nyāya-Vaiśeṣika classification of cognition as a mere quality and establishes its status as a **substance (*dravya*)**. A substance can undergo alteration of condition, and cognition plainly undergoes variation in its contraction and expansion. Cognition is also distinct from insentient matter. Accordingly two forms of inference may be given: “Consciousness is a substance, because it is subject to modification, like clay”; and “Consciousness is a substance, because it is not insentient, like the self.” The basic characteristic of a substance as that which is capable of change of condition was introduced at the beginning of the treatise.
+
+If cognition were not a substance capable of such modifications, descriptions of the contraction and expansion of consciousness would have to be dismissed as merely figurative, contrary to the account established above. The changes in the capacity of cognition to extend to objects are genuine differentiations, even while the knowing attribute is continuous.
+
+**Objection:** How can cognition be a substance when we experience it as a quality of the self, saying “I know”? **Reply:** Substancehood does not exclude being the dependent attribute of another substance. The ordinary meaning of “quality” does not depend upon a particular philosophical convention asserting that no quality can itself be a substance. A quality is something that belongs to or qualifies another and is apprehended as dependent on that other. Light belongs to a lamp and manifests it; yet light can itself have extension and alteration. Similarly, cognition is a substance with its own characteristics and is at the same time the **attribute of the self**, through which the self knows.
+
+The experience “I know” clearly places cognition in that dependent relation to the individual self. One need not deny either fact: it is a real substance, and it functions as the self's real attribute. This distinctive combination is an important part of the doctrine of *dharma-bhūta-jñāna*.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.7 — Cognition is both a substance and a quality**
+
+**Sanskrit mūla**
+
+> बुद्धिर्द्रव्यं विकारान्वयत इतरवत्, बोद्धृवच्चाजडत्वात्  
+> संकोचादिप्रयोगा बहव इह तथा न ह्यमुख्या भवेयुः ।  
+> एवं नास्या गुणत्वं गलति, न खलु तत् तन्त्रसंकेतसिद्धम्  
+> लोके धर्मस्वभावो गुण इति विदितं, सापि सिद्धा प्रभावत् ॥ ७ ॥
+
+**English translation of the verse**
+
+Cognition is a substance because it is connected with transformations, like other substances; and because it is non-insentient, it is a substance like the knower. Indeed, the many usages here—“cognition contracts,” “cognition expands,” and the like—cannot all be merely figurative. Yet its being a substance does not abolish its being a quality, for “quality” is not established only by the technical convention of a single philosophical system. In ordinary usage, that which has the nature of an attribute is known as a quality; cognition too is established as such, like the radiance of a lamp.
+
+**English translation of the commentary**
+
+This verse establishes that cognition is a substance. The Vaiśeṣikas call cognition a quality and deny that it is a substance. Svāmi refutes that position.
+
+**Syntactical explanation.** Because cognition is **विकारान्वयतः**, connected with transformations such as contraction and expansion, **बुद्धिः द्रव्यम्**, cognition is a substance, **इतरवत्**, just like other substances. Further, because it is **अजडत्वात्**, non-insentient, it is a substance **बोद्धृवत्**, like the knowing self. There are, in the case of cognition, many ordinary expressions such as “cognition has contracted” and “cognition has expanded”; these cannot all be dismissed as secondary or metaphorical usages. Even so, **अस्याः गुणत्वं न गलति**, cognition does not thereby cease to be a quality. The meaning of “quality” is not fixed exclusively by a Vaiśeṣika technical convention. In ordinary life, whatever exists as a property of something is called a quality. Cognition is established as an attribute of the self just as radiance is established as an attribute of a lamp.
+
+In our doctrine, cognition is eternal and possesses states such as contraction and expansion. Because it is the locus of states, it is a substance. The definition is:
+
+> अवस्थाश्रयः द्रव्यम्
+
+“A substance is that which is the substratum of states.”
+
+And a state is defined as:
+
+> आगन्तुकापृथक्सिद्धधर्मोऽवस्था
+
+“A state is an adventitious property that cannot exist separately from its substratum.”
+
+Cognition possesses such states and is therefore a substance. In well-known substances we use expressions such as “this is contracted” and “this is expanded.” The same usages occur with cognition. These are not merely figurative expressions, so ordinary usage itself establishes that cognition undergoes states.
+
+Even though cognition is a substance, it may also be called a quality. It is wrong to insist, as the Vaiśeṣikas do, that a substance cannot also be a quality. In the Mīmāṃsā interpretation of the injunction
+
+> दध्ना जुहोति
+
+“He should offer with curd,”
+
+curd is called a “quality” or subordinate attribute of the rite, even though curd is itself a substance. Thus even other schools use “quality” in a functional sense broader than the Vaiśeṣika category.
+
+In ordinary language, whatever exists as the property of another is a quality. Cognition, like the light of a lamp, is always subordinate to and apprehended as resting upon the self; therefore it is a quality of the self. At the same time, because it undergoes modifications such as contraction and expansion, it is also a substance. The fact that light is an attribute of the lamp was established earlier in Jaḍa-dravya-sāra 56 by the statement **धर्मो भाति प्रभैका**. Thus cognition is both a substance and a quality.
+</details>

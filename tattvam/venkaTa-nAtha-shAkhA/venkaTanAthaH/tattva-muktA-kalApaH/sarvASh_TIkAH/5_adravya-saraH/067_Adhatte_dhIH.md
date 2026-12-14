@@ -241,3 +241,68 @@ title = "067 आधत्ते धीः"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.427. Guṇa-sara, verse 67**
+
+**Mūla — Devanāgarī**
+
+> आधत्ते धीः क्रियात्वात् किमपि गमनवत् कर्मणीत्यप्य[सारं]युक्तं  
+> दत्तानेकोत्तरत्वान्न च फलमधिकं भाति हानादिमात्रात् ।  
+> हेतुर्धात्वर्थता चेदतिचरणमथ स्पन्दता स्यादसिद्धिर्धीस्वारस्यानृशंस्यादनुमतमधिकं कैश्चिदस्मत्सयूथ्यैः ॥ ६७ ॥
+
+**Translation of the verse**
+It is likewise unsound to infer that cognition, because it is an action like going, must produce something in its object: many replies have already defeated the inference, and no further effect is observed beyond the knowledge which guides avoidance and acquisition. If “action” means what a verb expresses, the reason is inconclusive; if it means bodily movement, it is absent in cognition. Some thinkers of our own tradition nevertheless accept an additional manifestation out of regard for the natural force of cognitive experience.
+
+**Translation of Vedānta Deśika's commentary**
+An opponent proposes an inference: **“Cognition produces some effect in its object, because cognition is an action, like the action of going.”** The supposed effect would be the new quality of being revealed. Deśika answers that the reason has already been undermined by various counterexamples concerning desire, aversion, and other experiences. More directly, we observe no new effect residing in the known object distinct from the cognition by which one decides to avoid it, acquire it, or otherwise act in relation to it. Moreover, the middle term “being an action” is ambiguous. If it means simply “being expressed by a verbal root,” the inference overextends, because not all things expressed by verbs generate further products in their grammatical objects; otherwise every such produced state would itself require another produced state, without end. If it means “consisting in physical movement,” the predicate does not apply to cognition, so the proposed reason is unestablished. Having thus rejected extra manifestness on his preferred explanation, the author also records that certain thinkers within his own larger school accept it because they give particular weight to the intuitive force or natural presentation of cognitive experience. The word “some” identifies this as a distinct opinion, not one he has silently adopted as his own. Thus an additional quality called manifestness is shown to be unnecessary.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 67 — The inference for manifestness fails**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> आधत्ते धीः क्रियात्वात् किमपि गमनवत् कर्मणीत्यप्य(सारं)युक्तं दत्तानेकोत्तरत्वान्न च फलमधिकं भाति हानादिमात्रात् । हेतुर्धात्वर्थता चेदतिचरणमथ स्पन्दता स्यादसिद्धिर्धीस्वारस्यानृशंस्यादनुमतमधिकं कैश्चिदस्मत्सयूथ्यैः ॥ ६७ ॥
+
+**English translation of the root verse:** The assertion that cognition, being an action, produces some additional effect in its object as motion does is not established. Several replies have already disposed of it, and nothing beyond the known consequences of cognizing and acting is observed. If being denoted by a verbal root is offered as a reason, it proves too much; if physical movement is meant, the reason is unestablished. Some adherents of our school allow a further distinction for the sake of preserving ordinary usage.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The Bhāṭṭa argument may be restated as an inference: “Knowledge produces some new feature in its object because knowledge is an action, like locomotion.” The commentator objects that the alleged similarity is insufficient. Where movement is involved, a novel conjunction may be experienced, but the knowing of a pot reveals no further result in the pot beyond its becoming an object of apprehension and hence being available for acceptance, avoidance, or other practical response.
+
+If “action” merely means anything signified by a verbal root, the proposed reason reaches too far, for verbal roots express many things that do not generate a distinct alteration in an external object. If action is restricted to an actual movement or comparable physical operation, cognition does not possess the property required by the inference. Thus either the logical reason is over-inclusive or it is absent in the subject under discussion.
+
+The commentator acknowledges that certain scholars otherwise close to his own tradition have inclined to recognize some additional knownness because of the expression “the pot is known.” But this concession is not regarded as the position intended by the principal teacher. The previously established account of object-related cognition suffices.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.67 — Inference does not establish jñātatā**
+
+**Sanskrit mūla**
+
+> आधत्तेधी: क्रियात्वात् किमपि गमनवत् कर्मणीत्यप्ययुक्तम्  
+> हतानेकोत्तरत्वात्, न च फलमधिकं भाति हानादिमातात् ।  
+> हेतु र्धात्वर्थता चेत्, अतिचरणम् अथ स्पन्दता स्यादसिद्धिः  
+> धीस्वारस्यानृशंस्यादनुमतमधिकं कैश्चिदस्मत्सयूथ्यैः ॥ ६७ ॥
+
+**English translation of the verse**
+
+The inference “cognition, being an action, produces something in its object just as motion does” is unsound, for it has already received several answers, and no result over and above acceptance, rejection, or indifference is perceived. If “being the meaning of a verbal root” is the reason, it is over-wide; if bodily motion is the reason, it is unestablished in cognition. Some of our own school have spoken as though an additional knownness were admitted only out of charitable concern for preserving the natural force of expressions about the known; it is not required by the siddhānta.
+
+**English translation of the commentary**
+
+An inference is proposed: “Cognition produces a new property in its object because cognition is an action, like going.” The intended conclusion is the Bhāṭṭa's *jñātatā*. Svāmi rejects the inference.
+
+The preceding discussion has already shown that actions need not produce a new property in their grammatical objects. What follows cognition in practice is normally one of three responses in the knowing subject: taking or approaching the thing, rejecting or avoiding it, or remaining indifferent. No additional effect located in the object itself is perceived.
+
+If the reason is simply “being expressed by a verbal root,” the inference overextends to verbal-root meanings that do not produce such an effect in their objects. If the intended reason is physical movement or vibration (*spanda*), cognition does not possess that feature, so the reason is unestablished.
+
+The commentator acknowledges that some writers of the same tradition have, in particular inferential discussions, used language that seems to admit *jñātatā*. This was done to preserve the intuitive force of expressions like “the known pot,” not because the ontology requires a distinct property produced in the object. The fuller siddhānta does not admit such a separate entity. More elaborate debates are said to be available in works such as the *Nyāyakusumāñjali* and its discussions.
+</details>

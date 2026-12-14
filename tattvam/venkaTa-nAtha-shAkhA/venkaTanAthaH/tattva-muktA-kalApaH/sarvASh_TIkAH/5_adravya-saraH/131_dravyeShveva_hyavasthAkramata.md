@@ -142,3 +142,70 @@ title = "131 द्रव्येष्वेव ह्यवस्थाक्
 यथार्हम् इति - यथोचितं कल्प्यम् इत्य् अर्थः ॥  
 इति अद्रव्य-गताभाव-स्वरूप-विमर्शः ॥ १३१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.491. Guṇa-sara, verse 131**
+
+**Mūla — Devanāgarī**
+
+> द्रव्येष्वेव ह्यवस्थाक्रमत उपनता जन्मभङ्गादिरूपा  
+> नावस्थानामवस्थान्वय इति न भवेत् कार्यतादीति चेन्न ।  
+> ता एवान्योन्यवैरव्यतिभिदुरतयाऽन्योन्यनाशादिरूपाश्चिन्त्यो जन्मादिषट्कव्यवहृतिविषयस्तत्तदर्थे यथार्हम् ॥ १३१ ॥
+
+**Translation of the verse**
+Birth, destruction, and related conditions are understood through successive states of substances. It is objected that states themselves have no further succession of states and therefore cannot be produced or destroyed. But the very states, by excluding and opposing one another, constitute the cessation and appearance of one another. Accordingly the six transformations beginning with birth should be understood in each relevant case.
+
+**Translation of Vedānta Deśika's commentary**
+An objector asks how Deśika's doctrine of successive conditions can account for production and destruction of those very conditions. A substance is said to be born, to change, or to perish through the occurrence of a new state. But a state cannot in turn acquire another state in the same manner, lest one imagine an endless hierarchy of states of states. Would this not make it improper to say that a state arises or ceases? Deśika replies that successive states are themselves mutually opposed: the later state has a nature incompatible with the preceding state, and so, in the proper context, the presence of the later amounts to the preceding state's cessation. When a substance reaches another state, the older condition is no longer there; the new, opposed condition itself is what gives sense to the word “destruction” with reference to the former one. Likewise arising and the other traditionally enumerated transformations may be understood by examining the relations and mutual exclusions of the particular states concerned. One should interpret the standard six transformations—including birth and destruction—as appropriate to each subject, not insist that each condition must become the bearer of an additional independently existing condition in order to admit such usage. This resolves the objection without separately positing absences.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 131 — The six transformations and successive states**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> द्रव्येष्वेव ह्यवस्थाक्रमत उपनता जन्मभङ्गादिरूपा नावस्थानामवस्थान्वय इति न भवेत् कार्यतादीति चेन्न । ता एवान्योन्यवैरव्यतिभिदुरतयाऽन्योन्यनाशादिरूपाश्चिन्त्यो जन्मादिषट्कव्यवहृतिविषयस्तत्तदर्थे यथार्हम् ॥ १३१ ॥
+
+**English translation of the root verse:** Birth, destruction, and related transformations arise as successive conditions of substances. One might object that states themselves cannot possess other states and therefore cannot properly be produced or cease. But mutually incompatible determinate conditions themselves supply the basis for speaking of one another's arising or destruction. The six customary transformations should be explained by examining their respective subjects and circumstances.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+**Objection:** The states of an existing substance occur in an ordered series: a new form comes into existence, develops, changes, declines, and disappears. If these states themselves were further said to be born and destroyed in the same way as the substance, would each state not require another state of its own, leading to regress? A separate category of absence seems necessary to terminate the analysis.
+
+**Reply:** The individual conditions are mutually incompatible in the relevant respects. Their very succession explains the ordinary language of arising and passing away: when one state appears in place of another, the earlier state ceases to obtain. This distinction does not require a special second-order property inhering in each state and then a third-order property explaining that property's disappearance. The characteristic differences and ordered realization of the states suffice.
+
+The traditional six transformations—existence, birth, growth, alteration, decline, and destruction—are appropriately predicated in their respective contexts of the material continuant and its changing conditions. Their predication does not require hypostatizing an independently existent absence. The explanation in terms of real states and their differences consistently handles the language of origin and destruction.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.131 — The six modifications belong to substances, not to states as further states**
+
+**Sanskrit mūla**
+
+> द्रव्येष्वेव ह्यवस्था क्रमत उपनता जन्मभङ्गादिरूपा  
+> नाऽवस्थानामवस्थान्वय इति न भवेत् कार्यतादीति चेन्न ।  
+> ता एवाऽन्योन्यवैरव्यतिभिदुरतयाऽन्योन्यनाशादिरूपा-  
+> श्चिन्त्यो जन्मादिषट्‌कव्यवहृतिविषयस्तत्तदर्थे यथाऽर्हम् ॥ १३१ ॥
+
+**English translation of the verse**
+
+States such as production and destruction arise successively only in substances. If it is objected that states themselves do not possess further states and therefore cannot be produced or destroyed, that does not follow. Those very mutually opposed states, by excluding and replacing one another, themselves constitute the relevant production, destruction, and so on. Thus the sixfold usage beginning with birth is to be understood appropriately in the respective substantive locus.
+
+**English translation of the commentary**
+
+The opponent raises a difficulty against the doctrine that so-called absences are positive states. In a substance there are said to be six well-known modifications: birth or production, continued existence, growth, transformation, decline, and destruction. If these are themselves merely states of the substance, are the states eternal or non-eternal?
+
+They cannot be eternal, because they arise and disappear. But if they are non-eternal, one seems compelled to ascribe production and destruction to the states themselves. Then the production of a state would require a further state of production, which would in turn require another, and so on without end. If one refuses to ascribe production and destruction to the states, the states would appear to become eternal.
+
+Svāmi answers that the six modifications are states of the underlying substance and do not require a second layer of states inhering in them. The states are mutually opposed and succeed one another. The arising of one is precisely the ending of the other in the relevant respect.
+
+For example, the destruction of the state “lump of clay” is the arising of the state “pot.” There is no separate entity called the destruction of the lump over and above the new state that replaces it. Likewise, the production of potness and the destruction of lumpness are one transition viewed with reference to different terms. One may call it destruction in relation to the earlier state and production in relation to the later state.
+
+The six modifications are therefore to be understood carefully according to the substance and the sequence of its actual states. States do not need further states in order to arise and cease, so no infinite regress follows. The commentator notes that Śrī Bhāṣyakāra explains this principle in the discussion of the *Ārambhaṇādhikaraṇa*.
+</details>

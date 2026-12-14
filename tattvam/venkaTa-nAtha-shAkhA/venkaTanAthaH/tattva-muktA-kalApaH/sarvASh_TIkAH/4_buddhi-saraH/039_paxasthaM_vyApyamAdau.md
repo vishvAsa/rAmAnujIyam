@@ -224,3 +224,84 @@
 साध्यस्यापि [[पक्ष-धर्मत्व|पक्ष-धर्मत्वं]] प्रसाध(ख्याप)यतीति सुस्थिरम् अनुमानम् ॥  
 इति अनुमानस्य प्रत्यक्षादि-[[वहिर्-भावः|बहिर्-भावः]] ॥ ३९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.264. Buddhi-sara, verse 39**
+
+**Mūla — Devanāgarī**
+
+> पक्षस्थं व्याप्यमादौ विदितमिह तु न व्यापकस्य प्रसक्ति-  
+> व्याप्तिस्तेन स्मृता स्यान्न च तत उभयोर्निश्चयः पक्षयोगे ।  
+> तादृग्व्याप्यान्वितोऽसाविति मतिरपि न व्यापकं तत्र यच्छेत्  
+> तस्मात्तद्वयापिपक्षान्वयनियतमतिर्नाक्षतस्संस्कृतेर्वा ॥ ३९ ॥
+
+**Translation of the verse**
+
+At first the pervaded sign is known as occurring in the subject, but the pervader is not thereby known as occurring there. Next the relation of pervasion is recollected, but that does not establish both sign and pervader in the subject. Even the judgment that this subject possesses such a pervaded sign does not yet present the pervader in the subject. Hence the cognition determining that the pervader belongs to the subject cannot arise merely from perception or a retained impression.
+
+**Translation of Vedānta Deśika's commentary**
+
+To reinforce what has been established, the author again considers and dismisses the proposed alternatives: “The pervaded property in the subject.” Is fire itself perceived at the moment smoke is seen? At that time smoke and its visible characteristics are apprehended, but the fire to be inferred is not. This is conveyed by “Here there is no occurrence of the pervader.”
+
+When the pervasion is subsequently remembered, fire has already been established in the illustration, such as the kitchen, where the relation was previously observed. Yet fire is not thereby established in the subject now being examined. Hence the verse says “Nor from that.”
+
+The opponent next suggests that when the minor premise is applied to the subject, the probandum may already be established, making inference superfluous. To reject this, the verse says “Possessing such a pervaded sign.” Cognition arising from the application apprehends that the inferential mark whose pervasion has been learned is a property of the subject; it does not yet apprehend that the conclusion itself belongs to the subject. Thus apprehension of the conclusion as present in the subject is not produced by sensory perception; nor is it produced by an impression left by the earlier apprehension of pervasion; nor by the two taken together. But the cognition that the *pervaded reason* occurs in this particular subject produces apprehension that the pervader or probandum occurs there too. Inference is thereby securely established as a distinct source of knowledge (verse 39).
+
+Thus ends the establishment that inference is not subsumed under perception or the other preceding means.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 39 — How the knowledge of fire in a mountain arises**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> पक्षस्थं व्याप्यमादौ विदितमिह तु न व्यापकस्य प्रसक्तिर्व्याप्तिस्तेन स्मृता स्यान्न च तत उभयोर्निश्चयः पक्षयोगे । तादृग्व्याप्यान्वितोऽसाविति मतिरपि न व्यापकं तत्र यच्छेत् तस्मात्तद्व्यापिपक्षान्वयनियतमतिर्नाक्षतस्संस्कृतेर्वा ॥ ३९ ॥
+
+**English translation of the root verse:** First one perceives the sign in the subject of inference, without thereby seeing what pervades that sign. Then the pervasion is recalled, but this recollection does not itself establish both things together in the subject. Even the thought that the subject possesses a sign pervaded by the probandum is not an external sense perception of the probandum. The ensuing definite cognition that the subject possesses what pervades the sign belongs neither to bare sensation nor to memory.
+
+
+
+The difference can be set out in stages. First, smoke is seen in the subject under consideration, the mountain. At that stage only smoke is directly before the eye; the fire, which is to be inferred, has not yet been disclosed. Second, the recognized connection between smoke and fire is remembered, just as an elephant may call its keeper to mind. But memory of their general relation is still not the immediate awareness that *this particular mountain* possesses fire.
+
+Third, one brings together the present possession of the inferential sign by the subject and the remembered pervasion: “This mountain has smoke, and that smoke is pervaded by fire.” This is the reflective apprehension commonly called *parāmarśa*. Yet the determination “The mountain has fire” is not simply the earlier perception of smoke, nor the bare memory of a smoke-fire relationship, nor a separate perception of fire. It is the cognition resulting from those cooperating conditions. The qualifying character of a previously known connection does not appear in the subject exactly as the directly seen smoke appears.
+
+The cognition of fire in the mountain is therefore new and determinative. It is not brought about by present sense-contact with the fire, and it is not an impression-produced recollection of fire already seen in that mountain. This special resulting cognition is *anumiti*, inference. The ordered sequence explains why inference is distinct from perception and memory.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.39 — The cognition produced by inference is neither perception nor memory**
+
+**Sanskrit mūla**
+
+> पक्षस्थं व्याप्यमादौ विदितमिह तु न व्यापकस्य प्रसक्तिः  
+> व्याप्तिः तेन स्मृता स्यात् न च तत उभयोर्निश्चयः पक्षयोगे ।  
+> तादृग्व्याप्यान्वितोऽसाविति मतिरपि न व्यापकं तत्र यच्छेत्  
+> तस्मात् तद्व्यापिपक्षान्वयनियतमतिर्नाक्षतः संस्कृतेर्वा ॥ ३९ ॥
+
+**English translation of the verse**
+
+At first the pervaded sign present in the subject is known, but the pervader is not thereby yet presented there. From that sign the previously known pervasion may be remembered, yet this still does not establish that both sign and probandum are connected with the subject. Even the cognition “this subject possesses such a pervaded sign” does not by itself present the pervader in that subject. Therefore the determinate cognition connecting the subject with what pervades the sign does not arise from sense-perception or from a latent impression alone.
+
+**English translation of the commentary**
+
+The preceding verse showed that inferential cognition differs from perception. This verse further establishes that conclusion and also excludes reduction of inference to memory.
+
+The opponent argues: when smoke is presently perceived, cognition of fire may simply be perceptual; when smoke is known without current sense-contact—for example through words—the cognition of fire may arise from the latent impression of the previously learned pervasion and thus be memory. In either case, no independent inferential cognition need be admitted.
+
+Svāmi analyzes the actual sequence. The form of the final inference is **पर्वतो वह्निमान्**, “the mountain has fire.” This cognition is not identical with any of the preceding stages.
+
+First, smoke located on the mountain is perceived. At this stage fire is not yet an object of the cognition.
+
+Next, because smoke has been apprehended, the previously learned pervasion is remembered: **धूमो वह्निव्याप्यः**, “smoke is pervaded by fire,” or “wherever there is smoke, there is fire.” In this remembrance, smoke and fire are indeed both cognized, but they are not yet cognized as jointly related to this particular mountain.
+
+Then arises the cognition traditionally called *parāmarśa*: **वह्निव्याप्यधूमवान् पर्वतः**, “the mountain possesses smoke that is pervaded by fire.” Yet even this is not simply identical with the concluding cognition **पर्वतो वह्निमान्**, “the mountain has fire.” The final determinate attribution of fire to the mountain is the inferential cognition proper.
+
+This final cognition therefore does not arise directly from the external sense-organ. Nor can it be mere memory generated by a latent impression. If **पर्वतो वह्निमान्** were a memory, the prior experience generating the relevant latent impression would itself have had to possess the same form, “the mountain has fire.” But none of the preceding cognitions has precisely that content. Thus the final inferential cognition does not arise simply by revival of a previous experience through *saṃskāra*.
+
+Inference is therefore a distinct mode of cognition.
+</details>

@@ -179,3 +179,100 @@ title = "026 नेष्टः स्वान्यग्रहश्चेत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.251. Buddhi-sara, verse 26**
+
+**Mūla — Devanāgarī**
+
+> नेष्टः स्वान्यग्रहश्चेत् क्वचिदपि न हि धीर्धर्मिणी वः कृतान्ते  
+> बुद्ध्यात्मा वा स नातो न च किमपि तयाऽपेक्षणीयं बहिष्ठम् ।  
+> धीसन्ताने त्वनादौ भवति च निखिला वासनैकः क्षणस्त-  
+> न्निश्शेषध्वंसिनी सा युगपदखिलमप्युद्वमेत् कल्पनौघम् ॥ २६ ॥
+
+**Translation of the verse**
+
+If cognition is never admitted to apprehend anything other than itself, no cognition in your doctrine possesses qualifying properties. A latent impression, then, is simply cognition itself; it cannot depend upon anything external. In the beginningless stream of cognitions, all latent impressions would have to be present as a single moment. The destruction of that moment without any remainder would give rise at once to the entire multitude of imagined appearances.
+
+**Translation of Vedānta Deśika's commentary**
+
+Wishing to expose another fault in the denial that cognition takes something other than itself as its object, the author first restates the thesis being criticized: “If apprehension of what is other than itself is not accepted.” The meaning is that in cognitions such as “I see this,” the opponent does not admit apprehension of an object, its support, or its particular properties as distinct from the cognition's own nature.
+
+The author first sets out a premise useful for the intended consequence, namely the absence of any distinction between a latent impression (*vāsanā*) and the intrinsic nature of cognition: “For no cognition.” On the opponent's own doctrine cognition is itself of the nature of particularity; it is not a bearer of particularizing properties. It therefore cannot become a property-bearer by possessing latent impressions either.
+
+He states the result with “Its very nature as cognition”: the latent impression must be identical with the nature of the cognition itself.
+
+Then he considers the possibility of an auxiliary cause contributing to the impression's effect: “Nor anything external.” No external thing is required, because on this theory there is no external thing. Although another cognition exists, it too is not admitted to cooperate as a simultaneous auxiliary cause of another cognition. Moreover, if that cooperation were accepted, all cognitions occurring at the same time would contribute to every subsequent cognition, and the distinction among streams of cognition would collapse.
+
+With “In the beginningless stream of cognitions,” the verse treats the infinitely varied latent impressions of blue, yellow and the like, proceeding from beginningless conventional existence, as each consisting of a single moment. The author then states the unacceptable consequence of the preceding claims with “That”: the moment is “destroyed without remainder,” meaning that it perishes without any persisting material continuity. Thus, at the destruction of a cognition-moment supposedly bearing the conditions for every future imaginative construction, there could be no rule determining why only one particular representation should arise instead of all the others. “The whole” means all the representations that would arise throughout the worldly course of that stream.
+
+Further, since the same reasoning applies to earlier moments as well as to the immediately following one, simultaneous arising of all imagined contents would eliminate the succession of moments. There could consequently be no beginningless flow of worldly experience. The resulting position would be an unintended approach to the Mādhyamika account in which the continuous stream is undone. This ends the refutation of the Yogācāra doctrine of latent impressions (verse 26).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 26, conclusion: Momentary impressions cannot account for ordered experience**
+
+**Sanskrit root verse (independent Rāmānujīyam Devanāgarī recension; readings require collation with the Kannada print):**
+
+> नेष्टः स्वान्यग्रहश्चेत् क्वचिदपि न हि धीर्धर्मिणी वः कृतान्ते बुद्ध्यात्मा वासनाऽतो न च किमपि तयाऽपेक्षणीयं बहिष्ठम् । धीसन्ताने त्वनादौ भवति च निखिला वासनैकः क्षणस्तन्निश्शेषध्वंसिनी सा युगपदखिलमप्युद्वमेत् कल्पनौघम् ॥ २६ ॥
+
+**English translation of the root verse:** If cognition can never apprehend anything other than itself, the Buddhist system has no adequate bearer for dispositions: impressions would be cognition itself, without need of external objects. Yet in a beginningless series of momentary cognitions, the totality of dispositions would have to be contained in a single moment, which could then produce all conceivable images at once. The view fails to explain their actual order.
+
+
+
+Since the Buddhist doctrine requires the series of cognitions to be ultimately one and admits no reality distinct from cognition in the case of impressions, the disappearance of the cognition—on the momentarist understanding, a destruction without a persisting substrate—would require the entire range of effects supposedly produced by its latent impressions to arise together in a single moment. Otherwise later memories and other cognitions would have no occasion to arise at all. It is only by acknowledging real external things that the diversity of causes and conditions (*sāmagrī-bheda*) and the regulated succession of their effects can be accounted for. Thus the reality of things external to cognition must be admitted.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.26 — The Yogācāra appeal to latent impressions (*vāsanā*) cannot explain the diversity of cognition**
+
+**Sanskrit mūla**
+
+> नेष्टः स्वान्यग्रहश्चेत्, क्वचिदपि न हि धी धर्मिणी वः कृतान्ते  
+> बुद्ध्यात्मा वासनाsतो न च किमपि तयाऽपेक्षणीयं बहिष्ठम् ।  
+> धीसन्ताने त्वनादौ भवति च निखिला वासनैकः क्षणः तत्  
+> निश्शेषध्वंसिनी सा युगपदखिलमप्युद्वमेत् कल्पनौघम् ॥ २६ ॥
+
+**English translation of the verse**
+
+If you do not admit that cognition ever apprehends anything other than itself, then in your doctrine cognition cannot possess such distinct factors as an object and the like. Consequently, a latent impression (*vāsanā*) too must be nothing other than cognition itself, and there is nothing external upon which it can depend. Further, in a beginningless stream of cognitions, all latent impressions would have to be present in a single moment. Since that moment perishes completely, it should then disgorge, all at once, the entire mass of future constructions.
+
+**English translation of the commentary**
+
+In the preceding verse it was shown that cognition of something absolutely unreal cannot arise, because none of the empirically established causes of cognition can operate with respect to such an object. In this verse Svāmi attacks the Yogācāra Buddhist doctrine of *vāsanā*, latent impressions.
+
+**Syntactical explanation.** If, in no cognition whatsoever, you admit an apprehension of anything other than that cognition itself, then according to your system cognition cannot be qualified by distinct entities such as an object, an agent, and so forth. Since nothing distinct from cognition is admitted, a *vāsanā* likewise cannot be something different from cognition. Consequently there can be nothing external on which it depends. In a beginningless stream of cognitions, all latent impressions would then have to be reducible to the character of a single moment. Since that moment is wholly destroyed, it ought, at that very instant, to produce simultaneously the entire mass of imagined future effects.
+
+The Yogācāras say that cognition does not apprehend an object distinct from itself. One may ask: we experience qualities such as red, white, and the like as belonging to things outside us; must one not therefore admit external things serving as their substrates? The Yogācāra replies that these are merely forms or modes (*ākāras*) of cognition itself. There are no external objects, and the appearing qualities are not forms belonging to independently existing external objects.
+
+Yet the Yogācāra system admits what is called a *vāsanā*. The Śrībhāṣya characterizes it as:
+
+> वासना — विलक्षणप्रत्ययप्रवाहः
+
+“A latent impression is a stream of cognitions of a distinctive kind.”
+
+It is thus a particular succession of cognitions. It is not a quality inhering in a stream while being something different from the stream; nor is it something other than cognition. Each distinctive series of cognitions is regarded as a *vāsanā*. On account of such impressions, cognitions are said to differ from one another as “red,” “yellow,” “white,” and so forth. A sequence of red-cognitions is one latent impression, and a sequence of yellow-cognitions another. Hence, on their account, latent impressions are many rather than one.
+
+But according to your own doctrine nothing apart from the nature of cognition is admitted. An object, a self that is the agent of cognition, and qualities of cognition such as self-manifestation are not accepted as independent realities distinct from cognition. Yet the experience **इदं अहं पश्यामि**, “I see this,” is itself evidence that an object, a subject, and related factors are presented in cognition. If cognition is stripped of object and the other such factors, what proof remains for the existence of those factors at all? And if such factors are absent, how is the mutual difference between a red-cognition and a yellow-cognition to be explained?
+
+The Yogācāra answers that *vāsanā* supplies the explanation. Depending on the distinctive latent impression present in preceding cognitions, succeeding cognitions arise with the forms of red, yellow, and so on.
+
+The reply is that, in your own system, a latent impression is not different from cognition. You hold that there is nothing apart from cognition. How, then, can a *vāsanā* that is not different from the cognitions themselves explain a difference among those cognitions?
+
+The opponent proposes that latent impressions may be assisted by external objects and thereby produce diverse cognitions.
+
+That answer abandons Yogācāra itself. In a doctrine that denies external objects, how can external things assist latent impressions? Thus *vāsanā* cannot explain the distinction between cognitions such as “red” and “yellow.”
+
+The opponent then says: “We do not regard the latent impression as different from cognition, nor do we admit external objects. Nevertheless one cognition can assist another cognition. In that way a latent impression—or cognition itself—produces distinct cognitions such as red and yellow. Our system can therefore preserve the distinction between ‘this is a red-cognition’ and ‘this is a yellow-cognition.’”
+
+Svāmi replies that one cognition cannot simply function as the assisting cause of any other heterogeneous cognition, nor is this actually accepted by the Yogācāra. If it were, every cognition existing in one moment could become the latent causal condition of every cognition arising in the next moment. The distinctness of separate streams would then collapse. A cognition belonging to one particular series is supposed to cause the next cognition in that same series. If a cognition in another contemporaneous series may equally cause the next cognition in this series, no basis remains for distinguishing one stream from another.
+
+Hence your doctrine cannot explain why red-cognitions and yellow-cognitions differ. You maintain that, throughout beginningless time, an earlier cognition in a series produces or transmits a latent impression into the succeeding cognition. But you possess no proof that all such latent impressions were not already present earlier. The consequence is that all latent impressions would have to be present together in one moment.
+
+According to Yogācāra, it is precisely through such latent impressions that the world of diversified cognition is projected. All effects are, in this system, constructions or imaginations (*kalpanā*). If a previous moment's latent impression produces an effect now, one can ask why that very latent impression was not already present in an earlier moment. The Yogācāra has no satisfactory answer. If all latent impressions are therefore admitted as co-present in a single moment, then because that entire moment is completely destroyed in the next instant, all the effects that are otherwise supposed to arise only in the future should be produced at once. A beginningless succession of saṃsāra would no longer be intelligible. The Yogācāra position would thus tend toward the Madhyamaka position that it wished to avoid.
+</details>

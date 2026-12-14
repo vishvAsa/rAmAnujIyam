@@ -74,3 +74,67 @@ title = "074 भेदस्त्रेधा मतीनाम्"
 अक्षरार्थः [[वयम्|स्वयम्]] एव भाव्यः ॥  
 इति निरुपाधिकानन्द-रूप-[[बुद्धयवस्था|बुद्ध्य्-अवस्था]]-विशेषः ॥ ७४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.434. Guṇa-sara, verse 74**
+
+**Mūla — Devanāgarī**
+
+> भेदस्त्रेधा मतीनां ह्युपधिनियमितैरानुकूल्यादिधर्मैस्तस्यैवात्यन्तहानेर्निरुपधिकसुखस्तादृशो धीविकासः ।  
+> निस्सीमब्रह्मतत्त्वानुभवभवमहाह्लाददुग्धार्णवेऽस्मिन्  
+> निश्शेषैश्वर्यजीवानुभवरसभरो बिन्दुभावोपलभ्यः ॥ ७४ ॥
+
+**Translation of the verse**
+Cognitions take three forms through the limiting conditions that make them agreeable, disagreeable, or neutral. When such conditioned states are completely removed, knowledge expands in a form that is unconditioned bliss. In the milk-ocean of immense delight born from experiencing boundless Brahman, the entire enjoyment of worldly sovereignty and even the individual self's independent experience amounts to a mere drop.
+
+**Translation of Vedānta Deśika's commentary**
+He now describes a special form of knowledge in liberation, free from the limitations found in embodied experience. Ordinary cognitions become agreeable, painful, or neutral under differing circumstances, and even their agreeable forms are associated with limiting conditions and possible suffering. In the liberated state all such compromised or mixed cognitive conditions are wholly removed. The resulting expansion of *dharmabhūta-jñāna* is itself an exceptionally blissful and unconditioned state. Relative to the limitless delight produced by direct experience of the unlimited reality that is Brahman, all kinds of worldly or cosmic dominion—including the sovereignty of the four-faced Brahmā—and the satisfaction of experiencing the individual self alone are insignificant. The image of a vast ocean of milk and a single drop expresses their disparity. The individual words of the verse, says the author, should be contemplated directly in their evident sense. Thus knowledge's distinctive state of unconditioned bliss in liberation is explained.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 74 — The unrestricted happiness of liberation**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> भेदस्त्रेधा मतीनां ह्युपधिनियमितैरानुकूल्यादिधर्मैस्तस्यैवात्यन्तहानेर्निरुपधिकसुखस्तादृशो धीविकासः । निस्सीमब्रह्मतत्त्वानुभवभवमहाह्लाददुग्धार्णवेऽस्मिन् निश्शेषैश्वर्यजीवानुभवरसभरो बिन्दुभावोपलभ्यः ॥ ७४ ॥
+
+**English translation of the root verse:** Cognition assumes three distinguishable experiential forms according to favorable and unfavorable limiting circumstances. When those restrictions are entirely removed, its expansion consists in unconditioned happiness. The full enjoyments of worldly lordship and individual experience are but a drop compared with the ocean of bliss born of unbounded experience of Brahman.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Cognition in embodied life takes three broad forms because of adjunct conditions and their interaction with particular objects: favorable experience, adverse experience, and neutral experience. When those karmic adjuncts are finally removed, attributive consciousness manifests without its former limitations. Such unlimited expansion is identified with unconditioned happiness, the happiness of liberation.
+
+The joy springing from direct realization of boundless Brahman is likened to an ocean of bliss. Compared with it, the enjoyment found in the realization of the individual self's own powers and lordship—the experience associated with *kaivalya*, isolated self-enjoyment—is as a little drop in the ocean. Powers such as minuteness and other extraordinary capacities may be understood as aspects of the self's inherent excellence, but they do not equal the fullness of delight in the Supreme.
+
+Things in the world do not produce identical pleasure or pain for every person simply by their own unchanged nature. A single object may be sought by one person and shunned by another because of the diversity of karmically conditioned dispositions. Once that obstruction is gone, the cognizing self manifests its natural capacity without those adverse limitations, and enjoyment of Brahman is no longer subject to alternating favor and disfavor.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.74 — Pleasure, pain and indifference; the immeasurable bliss of liberation**
+
+**Sanskrit mūla**
+
+> भेदस्त्रेधा मतीनां ह्युपधिनियमितैः आनुकूल्यादि धर्मैः  
+> न स्यैवात्यन्तहानेः निरुपधिकसुख-स्तादृशो धीविकासः ।  
+> निःसीमब्रह्मतत्त्वानुभवभवमहा-ह्लाददुग्धार्णत्वेऽस्मिन्निःशेषैश्वर्यजीवानुभवरसभरो बिन्दुभोवोपलभ्यः ॥ ७४ ॥
+
+**English translation of the verse**
+
+According to conditions fixed by karmic adjuncts, cognitions become threefold through the forms of agreeableness, disagreeableness, and neutrality. When those adjuncts are utterly destroyed, there occurs the extraordinary expansion of cognition that is unconditioned bliss. In that ocean of milk consisting of the vast delight born from experience of the limitless Brahman, the enjoyment of all worldly lordship and even the isolated self-experience of kaivalya is like a mere drop.
+
+**English translation of the commentary**
+
+Pleasure, pain, and indifferent experience arise according to the relation of an object to the embodied self under the conditioning force of karma. The same object can be agreeable, disagreeable, or neutral for different persons or at different times because the relevant karmic and bodily conditions differ.
+
+When the accumulated and presently operative merits and demerits are entirely removed, cognition is no longer contracted by such adjuncts. Its natural expansion appears, and with it an unbounded bliss that is not dependent on ordinary agreeable objects.
+
+The bliss of liberation consists above all in direct experience of the limitless Brahman. The commentator describes it as a milk-ocean of immense delight. Compared with it, even the greatest enjoyments of cosmic rulers such as Brahmā are a drop. Even *kaivalya*, the experience of the pure self in isolation, is only a drop beside the bliss of Bhagavad-anubhava and the liberated condition taught by this tradition.
+
+Thus the verse both completes the discussion of pleasure and points again to the distinctive Viśiṣṭādvaita understanding of mokṣa.
+</details>

@@ -269,3 +269,90 @@ title = "062 ध्वान्तं तेजश्च"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.62. Scriptural evidence distinguishing darkness from nonexistence**
+
+**Mūla — Devanāgarī**
+
+> ध्वान्तं तेजश्च नासीदिति मुनिभिरुपाख्यायि संवर्तवार्ता भावाभावौ निषेद्धुं तदुभयविधिवद्व्याहतत्वादशक्यम् ।
+> अन्तर्यन्तुश्च तेजस्सहपठिततमो देह इत्यामनन्ति स्याच्चाभावोऽपि भावान्तरमतिमथने वक्ष्यमाणक्रमेण ॥ ६२ ॥
+
+**Translation of the mūla**
+
+Sages speak of cosmic dissolution as a state in which neither darkness nor light existed. To deny existence and nonexistence together is contradictory, just as affirming both of one thing at once would be. Moreover, scripture enumerates darkness alongside fire as a body of the inner ruler. Even absence itself will, under close examination, prove to be a reality distinct from positive existence, in the manner to be explained later.
+
+**Translation of the author's commentary**
+
+The author now identifies the conflict between the theory that darkness is merely absence of light and scripture. With “neither darkness nor light” he gives the meaning of a passage whose wording is:
+
+> नासीत्तमो ज्योतिरभून्न चान्यत् ।
+
+“There was no darkness; nor was there light or anything else.”
+
+Why does this contradict the theory at issue? Because affirming both the presence and the absence of the same thing, at the same place and time, is impossible, and negating both its presence and its absence is likewise impossible. Ultimately such a joint negation collapses into affirming both, which is contradictory. If darkness were nothing but the absence of light, scripture could not coherently deny light and darkness together. Here ends the refutation of the identification of darkness with mere absence of light. The verse additionally invokes the scriptural classification of darkness, together with fire, as a body of the inner controller and anticipates the later analysis of absence as a distinct mode of reality.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 62 — Scriptural evidence distinguishing darkness from the absence of light (scan 87)**
+
+The author further adduces scripture to show that darkness and light are not merely the two sides of one absence.
+
+**Cited passages, as recoverable from the commentary:**
+
+> नासीत् तमो न ज्योतिरभूत् ।
+
+**Translation:** “There was no darkness, nor was there light.”
+
+> यस्य तेजः शरीरं यस्य तमः शरीरम् ।
+
+**Translation:** “For whom light is the body, and for whom darkness is the body.”
+
+**Translation of the Subodhinī.** In accounts of cosmic dissolution, the sages speak of a state in which there was neither darkness nor light. If darkness were **nothing more than the absence of light**, the denial of light would by definition affirm darkness, so that the simultaneous denial of both would be contradictory. A positive thing and the absence of that same positive thing cannot both be absent in the same respect. Thus the scriptural language is intelligible only if the darkness in question is not simply the negation of light.
+
+Another scriptural statement describes light and darkness separately as forming the body of the indwelling Nārāyaṇa. This too differentiates them as realities that may stand in a relation to the Supreme Self. The author then acknowledges a deeper philosophical point to be examined later, at the close of the discussion of non-substances: a negation itself may be analyzed in terms of the presence of some other positive determination. Merely declaring “not this” does not exhaust the account of reality. When a particular thing is excluded, one must still identify what is present in that situation. Thus, on this explanation, the absence of light calls for the determination of another positive condition, namely darkness. Darkness is not simply identical with the bare absence of light. This concludes verse 62.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.62 — Scriptural Evidence That Darkness Is Not Mere Nonexistence**
+
+**Mūla**
+
+> ध्वान्तं तेजश्च नासीदिति मुनिभिरुपाख्यायि संवर्तवार्ता  
+> भावाभावौ निषेद्धुं तदुभयविधिवत् व्याहतत्वादशक्यम् ।  
+> अन्तर्यन्तुश्च तेजः सहपठिततमो देह इत्यामनन्ति  
+> स्याच्चाभावोऽपि भावान्तरमतिमथने वक्ष्यमाणक्रमेण ॥
+
+**Translation of the verse**
+
+The sages describe the dissolution of the universe by saying that neither darkness nor light existed. But a positive entity and its very negation cannot both be denied, just as they cannot both be affirmed, because of contradiction. Moreover, the Vedas teach that darkness, mentioned alongside fire, is a body of the inner ruler. And even an absence, on close examination in the manner to be explained later, proves to be another kind of positive entity.
+
+**Translation of the commentary**
+
+In the preceding verse Svāmi established that taking darkness to be the absence of light contradicts perception. Here he points out its contradiction with scripture. In the Purāṇa the sages say:
+
+> नासीत्तमो ज्योतिरभूत् न चान्यत् ।
+
+“There was no darkness; neither was there light nor anything else.” [Editorial note: the source gives this quotation in the stated form; the Tamil expositor understands it as a joint denial of darkness and light during dissolution.] From that Purāṇic statement one learns that, at the time of dissolution, neither darkness nor fire or light existed. But if darkness were nothing other than the absence of light, it would necessarily have existed at that time when light did not exist. Darkness must therefore be distinct from the mere absence of light.
+
+Our Svāmi points to the principle:
+
+> प्रतियोगि-तदभावोभयनिषेधस्य तदुभयविरुद्धविधौ पर्यवसानात् ।
+
+“Denying both a positive counterpart and its absence results in affirming something opposed to both.” [Editorial: the original transcript's interword division has been regularized for clarity.] If darkness were the absence of fire or light, then denying the existence of both during dissolution would require positing yet another reality distinct from and opposed to both. Since such a third reality is not established, the assertion cannot be maintained. Udayanācārya expresses the principle:
+
+> परस्परविरोधे हि न प्रकारान्तरस्थितिः ।
+
+“For mutually contradictory alternatives, there is no third possibility.”
+
+Furthermore, in the *Antaryāmi-brāhmaṇa* darkness is mentioned together with fire as the body of Bhagavān. If darkness were merely an absence, how could it be Bhagavān's body? Only a substance can properly be a body of the Supreme Self. Moreover, according to our doctrine, even an *abhāva*, when duly examined, is a kind of positive reality (*bhāva*). The absence constituted by the destruction of a pot is called its potsherds (*kapāla*). Consequently, even if one described darkness as an absence, that so-called absence would fall within positive entities. This matter is discussed toward the end of the *Adravya-sāra* in the verse beginning **सोऽभावो यः**. The present verse thus shows that revelation, including the Purāṇas, supplies authority for the conclusion that darkness is not merely the negation of light.
+
+**Syntactical explanation.** **मुनिभिः**, by the sages, **संवर्तवार्ता उपाख्यायि**, the events of dissolution are narrated through the words **ध्वान्तं तेजश्च नासीत्**, neither darkness nor fire/light existed (the cited reading is **नासीत्तमो ज्योतिरभूत्**). **भावाभावौ**, a positive reality and its absence, assuming the theory that darkness is the absence of light, **व्याहतत्वात्**, because they contradict each other, **तदुभयविधिवत् निषेद्धुम् अशक्यम्**, cannot both be denied simultaneously any more than they can both be affirmed. **तेजःसहपरिपठिततमः**, darkness mentioned along with light; **अन्तर्यन्तुः देहः**, is the body of the Supreme Self as inner ruler; **इति आमनन्ति**, thus the Vedas teach. **अभावोऽपि**, even if darkness is regarded as an absence, **अतिमथने**, upon careful scrutiny, **वक्ष्यमाणक्रमेण**, by the method to be given later, **भावान्तरं स्यात्**, it amounts to another species of positive reality.
+
+With this verse Svāmi concludes his investigation of darkness.
+</details>

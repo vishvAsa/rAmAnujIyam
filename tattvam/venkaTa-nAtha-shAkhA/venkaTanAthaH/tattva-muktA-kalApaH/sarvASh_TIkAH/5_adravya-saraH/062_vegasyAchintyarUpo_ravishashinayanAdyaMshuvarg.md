@@ -131,3 +131,66 @@ title = "062 वेगस्याचिन्त्यरूपो रविश
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.422. Guṇa-sara, verse 62**
+
+**Mūla — Devanāgarī**
+
+> वेगस्याचिन्त्यरूपो रविशशिनयनाद्यंशुवर्गेषु भूमा  
+> भागानन्त्येऽप्यणूनामतिपतनमतो ह्याहुरन्योन्यमेके ।  
+> इत्थं सर्वैरबाध्यां गतिमनुवदतां मुक्तबुद्धेर्विकासे  
+> युज्यन्ते यौगपद्यप्रभृतय इति तु श्रद्दधीध्वं श्रुतार्थाः ॥ ६२ ॥
+
+**Translation of the verse**
+You yourselves admit the astonishing abundance of speed in the rays of the sun, moon, eyes, and the like; some also say that atoms pass beyond one another despite the endlessness of their constituent parts. Since you accept movements that cannot be defeated by such objections, you should acknowledge simultaneous expansion and other extraordinary modes in liberated knowledge. Reflect upon what scripture teaches.
+
+**Translation of Vedānta Deśika's commentary**
+He further defends the capacity of liberated cognition by examples allowed by the opponent. The opponent already admits extraordinarily swift movement among rays of sunlight, moonlight, sight, and similar phenomena. A bird or an arrow reaches a distant place through an observable succession, whereas a sunbeam appears to reach it immediately; such a phenomenon cannot, on the opponent's own framing, be handled without admitting an extraordinary manner or scale of traversing intervening regions. Some Jains, too, admit that atoms possess innumerable constituent portions and nevertheless pass by or beyond one another; their own explanation requires that indefinitely many such portions be traversed or related in a way not captured by the simplistic impossibility argument. Thus the extraordinary movements or relations posited in acknowledged examples cannot be dismissed simply by repeating that infinitely many intermediate units would have to be crossed. When, accordingly, we accept the revealed teaching that the cognition of liberated souls expands to embrace the universe, there is no obstacle to its possessing simultaneous scope and allied extraordinary capabilities. The wise who examine the meaning of scripture should recognize the force of the comparison.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 62 — Exceptional forms of extension**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> वेगस्याचिन्त्यरूपो रविशशिनयनाद्यंशुवर्गेषु भूमा भागानन्त्येऽप्यणूनामतिपतनमतो ह्याहुरन्योन्यमेके । इत्थं सर्वैरबाध्यां गतिमनुवदतां मुक्तबुद्धेर्विकासे युज्यन्ते यौगपद्यप्रभृतय इति तु श्रद्दधीध्वं श्रुतार्थाः ॥ ६२ ॥
+
+**English translation of the root verse:** The speed of rays from the sun, moon, and eyes is astonishing; some also propose the exceedingly rapid transit of innumerable minute particles. If philosophers accept such motions without contradiction, those who understand the teaching of Scripture should not dismiss simultaneity and similar features in the expansion of a liberated self's cognition.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The author supports this response by pointing out that rival schools also concede extraordinary modes of motion or activity where their theories demand them. Some describe the rays of the sun, moon, and eye as traveling with a rapidity so immense that ordinary calculation hardly captures it. The purpose is not to reproduce a modern physical theory of optics but to expose an opponent's willingness to accept processes far outside everyday speeds.
+
+Another example is attributed to certain Jain interpreters: even though atoms are admitted to have parts on their conception, they are imagined as passing through or beyond one another at astonishing velocity. The author challenges the consistency of rejecting the power of a liberated self's cognition while admitting extraordinary processes on other grounds.
+
+The inference is modest but significant. A particular mode of expansion is not disproved solely because a material analogy makes it seem surprising. On the scriptural account, cognition freed from obstruction may possess simultaneous awareness, rather than passing laboriously from object to object. Its apprehension of all knowables, including objects referred to as past and future, follows from its stipulated exceptional nature. Those who acknowledge the testimony of Scripture about this liberated knowledge should not discard it in order to impose a narrower rule deduced from ordinary locomotion. Such is the import of the appeal to extraordinary movement in verse 62.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.62 — The extraordinary reach of liberated cognition**
+
+**Sanskrit mūla**
+
+> वेगस्याचिन्त्यरूपो रविशशि नयनाद्यंशुवर्गेषु भूमा  
+> भागानन्त्येऽपि अणूनामतिपतनमतो ह्याहु रन्योन्यमेके ।  
+> इत्थं सर्वैरबाध्या गतिमनुवदतां मुक्तबुद्धेर्विकासे  
+> युज्यन्ते यौगपद्यप्रभृतय इति तु श्रद्दधीध्वं श्रुतार्थाः ॥ ६२ ॥
+
+**English translation of the verse**
+
+The extraordinary speed of the rays of the sun, moon, eye, and the like is itself difficult to conceive. Some even admit that atoms whose parts are innumerable can nevertheless enter into mutual contact. In the same way, when we follow scripture in teaching the unobstructed extension of liberated cognition, simultaneous apprehension and similar features are fully intelligible. Those learned in śruti should accept what śruti establishes.
+
+**English translation of the commentary**
+
+The previous objections arise because one tries to imagine the range of liberated cognition through familiar physical limitations. Yet even within the physical world there are phenomena whose speed and mode of operation are difficult to reduce to ordinary intuition. The rays of the sun and moon, and the operation associated with visual apprehension, are cited as examples of astonishing swiftness.
+
+The commentator also notes that Jains admit parts even in what other systems call atoms, and yet maintain that such entities can enter into the relations needed for composite formation despite the indefinitely many parts they posit. If rival systems allow extraordinary modes of relation when their doctrine requires them, there is still less ground to reject what scripture directly teaches concerning liberated cognition.
+
+The essential point is not that material rays furnish a strict model for knowledge. They merely show that limited imagination cannot establish impossibility. Śruti teaches the unrestricted expansion of liberated dharmabhūta-jñāna. On that authority, simultaneous manifestation of near and distant, many and diverse, objects is to be accepted.
+</details>

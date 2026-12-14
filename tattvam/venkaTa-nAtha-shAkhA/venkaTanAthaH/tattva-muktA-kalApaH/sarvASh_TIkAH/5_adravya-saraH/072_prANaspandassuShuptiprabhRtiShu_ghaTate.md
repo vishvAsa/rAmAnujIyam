@@ -176,3 +176,69 @@ title = "072 प्राणस्पन्दस्सुषुप्तिप�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.432. Guṇa-sara, verse 72**
+
+**Mūla — Devanāgarī**
+
+> प्राणस्पन्दस्सुषुप्तिप्रभृतिषु घटते तादृशादृष्टमात्रात्  
+> यत्त्वं यत्ने निदानं वदसि भव[तु]ति तल्लाघवात् प्राणवृत्तौ ।  
+> धीवृत्तिश्चैव यत्नः स्थित इति स कथं काष्ठकल्पे सुषुप्ते  
+> नो चेद् बाह्यानलादेर्ज्वलनमपि ततः कल्प्यतां न त्वदृष्टात् ॥ ७२ ॥
+
+**Translation of the verse**
+The movement of breath during deep sleep and similar states can be explained by unseen causes. If the unseen cause you posit as producing effort is already admitted, let it produce respiration directly, for that is simpler. Effort is a mode of cognition; how can such a mode occur in one sleeping like a log? Otherwise even the rising flame of an external fire would have to be explained by effort rather than unseen causality.
+
+**Translation of Vedānta Deśika's commentary**
+Some philosophers add to consciously initiated effort another kind of effort supposed to be preceded merely by life, in order to account for respiration during deep sleep. Deśika denies the need. The movement of breath in sleep can arise through *adṛṣṭa*, an unseen causal factor. The opponent already admits just such a factor as the producer of the alleged special effort; by explanatory economy that very cause should account directly for respiration without an intervening cognitive act. Furthermore effort, as already determined, is a kind of mental or cognitive operation. It is incoherent to attribute such an operation to a person in dreamless sleep who lies unconscious like a block of wood. If one refuses this principle, the opponent might as well posit effort to explain fire's upward blazing and other motions ordinarily explained through unseen causal conditions, rather than by anyone's deliberate striving. A separate, unconscious “life-maintaining effort” therefore lacks warrant. Respiration in deep sleep does not establish an additional mental state.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 72 — The imagined effort that sustains life during deep sleep**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> प्राणस्पन्दस्सुषुप्तिप्रभृतिषु घटते तादृशादृष्टमात्रात् यत्त्वं यत्ने निदानं वदसि भव(तु)ति तल्लाघवात् प्राणवृत्तौ । धीवृत्तिश्चैव यत्नः स्थित इति स कथं काष्ठकल्पे सुषुप्ते नो चेद् बाह्यानलादेर्ज्वलनमपि ततः कल्प्यतां न त्वदृष्टात् ॥ ७२ ॥
+
+**English translation of the root verse:** Breathing continues during deep sleep and similar states under appropriate unseen causal conditions. If effort is posited as the cause, economy favors explaining the vital function through those conditions instead. If effort is a mode of cognition, how can it operate in one who lies inert like wood in deep sleep? Otherwise the burning of an external fire too would absurdly have to be assigned to an effort rather than its proper causes.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The Vaiśeṣikas divide effort into striving to undertake something, striving to desist from it, and a so-called *jīvanayoni-prayatna*, life-sustaining effort. They posit the last in order to explain breathing during sleep, when no conscious wish to breathe is being experienced.
+
+The commentator questions this extra faculty. The unseen karmic conditions (*adṛṣṭa*) admitted as the cause of involuntary respiration may produce the bodily process directly. Why must they first produce an unconscious effort which then produces breathing? The proposed extra link does not increase understanding. In dreamless deep sleep, the individual's cognition is contracted to an extraordinary degree and ordinary experienced effort is absent. The attempt to imagine a special effort in this state must be justified rather than assumed.
+
+If this life-sustaining activity is attributed directly to *adṛṣṭa*, there is no more mystery than in physical processes—such as a flame's rising—whose occurrence is admitted without assigning them a conscious effort. The opponent does not need to attribute volition to fire. He likewise need not postulate a special hidden volition between unseen conditions and breathing. Thus *jīvanayoni-prayatna* adds nothing required.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.72 — No special “life-originating effort” in sleep**
+
+**Sanskrit mūla**
+
+> प्राणस्पन्दः सुषुप्तिप्रभृतिषु घटते तादृशा दृषटमात्रात्  
+> यत् त्वं यत्ने निदानं वदासि, भवतु तल्लाघवात् प्राणवृत्तौ ।  
+> धीवृत्तिश्चैव यत्नः स्थित इति स कथं काष्ठकल्पे सुषुप्ते  
+> नो चेत्, बाह्यानलादेः ज्वलनमपि ततः कल्प्यतां न त्वदृष्टात् ॥ ७२ ॥
+
+**English translation of the verse**
+
+The movement of the vital breath during deep sleep and similar states can be produced directly by the relevant unseen karmic cause. Whatever unseen cause you posit as the cause of a special effort may, by economy, be taken as the cause of respiration itself. Effort has been established as a mode of cognition; how could such an effort occur in one who in deep sleep is like a log? Otherwise one might equally invent effort to explain the blazing of external fire instead of accepting its unseen causal conditions.
+
+**English translation of the commentary**
+
+Vaiśeṣikas posit a special *jīvana-yoni-prayatna*, a life-sustaining effort, to explain breathing during deep sleep, fainting, and similar conditions. Svāmi rejects this extra postulate.
+
+Even on their own account this special effort would require an unseen karmic factor (*adṛṣṭa*) to produce it. If that unseen factor is already admitted, it can directly explain the continued movement of the vital breath. Inserting an unobserved effort between the unseen cause and respiration adds nothing.
+
+More importantly, this siddhānta has identified effort as a particular modification of dharmabhūta-jñāna. In deep sleep the person has no manifest effort of that kind and is compared to a piece of wood. It is therefore artificial to introduce a cognitive effort solely to preserve respiration.
+
+The opponent himself allows *adṛṣṭa* to explain many natural processes. If an unseen effort must always be inserted wherever a process occurs without conscious willing, one might as well posit a special effort inside fire to explain its flames. Since no one does this, respiration in sleep should likewise be explained directly through the relevant unseen causal arrangement.
+</details>

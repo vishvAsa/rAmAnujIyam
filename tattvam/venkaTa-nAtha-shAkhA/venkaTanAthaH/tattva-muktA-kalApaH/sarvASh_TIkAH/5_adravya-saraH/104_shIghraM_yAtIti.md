@@ -225,3 +225,69 @@ title = "104 शीघ्रं यातीति"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.464. Guṇa-sara, verse 104**
+
+**Mūla — Devanāgarī**
+
+> शीघ्रं यातीति कर्मातिशयसमधिको दृश्यते कुत्र वेग-.  
+> स्तद्भेदैर्वेगभेदं कथयसि च समस्तीव्रमन्दक्रमादिः ।  
+> तत्कर्मत्वाद्विगीते प्रथमवदुचिता तद्गुणोत्पन्नता चेत्  
+> बाधो नास्मिन्विपक्षे गुणपरिषदि वा कर्म सत्तत्त्वतः स्यात् ॥ १०४ ॥
+
+**Translation of the verse**
+Where is a velocity distinct from the greater rapidity of motion ever observed? You explain degrees of velocity through distinctions of motion itself; gradations such as swift and slow are common to both. If an additional quality is inferred because later movement, like the first movement, must arise from a quality, the inference lacks a defeating condition only by begging the disputed point; motion itself can belong among the properties.
+
+**Translation of Vedānta Deśika's commentary**
+Deśika rejects a velocity (*vega*) invented as a quality different from motion. Saying “it moves swiftly” simply describes a distinctive intensity or rapidity of motion; nowhere is a separate entity called velocity observed apart from this motion. The opponent likewise marks off velocities in accordance with differences between motions. Since rapid and slow gradations are already features of motion, the distinct motion itself can bear the name *vega*. The opposing inference is: the second and subsequent movements of an arrow are caused by a quality inhering in the arrow, because they are movements, just as its initial movement is caused by a quality or conjunction. Such a quality would then supposedly be velocity. But all that must be acknowledged is that an effect requires an appropriate cause; there is no established universal rule that the cause of a movement must itself be a distinct quality residing in the moving thing. A previous movement may occasion a succeeding movement, just as one sound may occasion another; this is not contradictory, and it reduces unnecessary postulates. Alternatively, if the opponent insists upon a general category of properties in contrast to substances, motion itself may be included within the broad collection of qualities. The inference that motion arises from a quality would then prove only what has already been admitted and could not establish velocity as something over and above motion.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 104 — Speed (*vega*) is not an independent quality**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> शीघ्रं यातीति कर्मातिशयसमधिको दृश्यते कुत्र वेगस्तद्भेदैर्वेगभेदं कथयसि च समस्तीव्रमन्दक्रमादिः । तत्कर्मत्वाद्विगीते प्रथमवदुचिता तद्गुणोत्पन्नता चेत् बाधो नास्मिन्विपक्षे गुणपरिषदि वा कर्म सत्तत्त्वतः स्यात् ॥ १०४ ॥
+
+**English translation of the root verse:** When someone says, 'It moves swiftly,' what additional velocity over and above a distinctive motion is perceived? Degrees of swiftness and slowness can be described through differences in the motion itself. If velocity is made a quality arising in action, the proposed reason is inconclusive; it also threatens the opponent's own distinction between substance, quality, and motion.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The discussion turns to the alleged impression called speed or momentum. “He moves swiftly” ordinarily describes a notable intensity of the motion itself. Where, the commentator asks, is another property called *vega* perceived apart from that motion? Greater and lesser speed follow variations in movement, and the distinction between intense and gentle motion can be made without a further inhering entity.
+
+**Objection:** An arrow receives its initial movement from the bow and its associated contact, but once released it continues to move. Later motions require a cause, and the original contact has ceased. A persisting quality of speed produced in the arrow by the first movement is needed to cause the later ones. **Reply:** The inference does not compel that intermediate quality; a previous motion can be causally connected to a later motion, just as other successive phenomena are connected. To insist that a quality rather than motion must cause the next motion is an additional doctrinal requirement not established by experience. If the word *quality* is broad enough to include every condition relevant to a later operation, the distinction on which the objection depends may be revised. The distinct independent *vega* need not be postulated.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.104 — Speed is not a separate quality over and above motion**
+
+**Sanskrit mūla**
+
+> शीघ्रं यातीति कर्मातिशयसमधिको दृश्यते कुत्र वेगस्  
+> तद्भेदैर्वेगभेदं कथयसि च समस्तीव्रमन्दक्रमादिः ।  
+> तत्कर्मत्वाद्विगीते प्रथमवदुचिता तद्गुणोत्पन्नता चेद्  
+> बोधो नास्मिन् विपक्षे गुणपरिषदि वा कर्मसत्तत्त्वतः स्यात् ॥ १०४ ॥
+
+**English translation of the verse**
+
+When we say “it moves quickly,” where is a speed perceived in addition to the intensified motion itself? Even those who posit speed explain degrees of speed through differences in motion; the same applies to fast, slow, and related determinations. If it is inferred that a later motion must arise from some quality of the moving object just as the first does, the inference lacks necessity and is open to counter-cases. What is called speed is therefore best treated as a mode of motion, though because it resides in a substance it may loosely be spoken of among qualities.
+
+**English translation of the commentary**
+
+Naiyāyikas introduce *vega*, velocity or momentum, as a saṃskāra-quality. A falling fruit, for example, begins to move because of heaviness; its subsequent motions are explained by velocity generated by the first motion.
+
+Svāmi argues that experience presents only motion with differing intensity. “It moves” and “it moves quickly” differ by the character of the motion itself. No second object called velocity is independently perceived in addition to the faster motion.
+
+Even theorists who posit velocity identify its variations through variations in the observed motion—faster, slower, more intense, less intense. This suggests that the supposed distinct quality is doing no explanatory work.
+
+The Naiyāyika inference says that a later motion of the same object should, like the first, arise from a quality residing in that object; the relevant quality is velocity. But there is no universal necessity that every later motion be generated by such an internal quality. A person's effort can generate motion; wind, collision, or another external condition can generate a subsequent motion without a separate velocity-quality.
+
+Therefore *vega* is not an additional quality. It is a particular form or intensity of action (*karma*). Since that action occurs in a substance, ordinary classificatory language may call it a quality in a loose sense, just as dharmabhūta-jñāna may be called the self's quality while technically being a substance.
+</details>

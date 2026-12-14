@@ -514,3 +514,83 @@ title = "058 भेदः प्रत्यक्षसिद्धो"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.203. Nāyaka-sara, verse 58**
+
+**Mūla — Devanāgarī**
+
+> भेदः प्रत्यक्षसिद्धो न निगमविषयः स्यादिति त्वर्भकोक्तिः  
+> प्रख्यातादन्यमेनं प्रथयति यदसौ त्वन्मताद्वैतवन्नः ।  
+> सन्मात्रग्राहि चाक्षं नियमयसि ततो ब्रह्म दृश्यं मृषा स्यात्  
+> किं ते श्रुत्या तदानीं फलमपि लभतां क्वापशूद्राधिकारः ॥ ५८ ॥
+
+**Translation of the verse**
+
+“To say that difference, being established by perception, cannot be the subject of the Veda” is childish speech. Scripture makes known differences beyond familiar ones, just as, according to your doctrine, it reveals a nonduality not already familiar. Moreover, you restrict perception to apprehension of bare existence; then Brahman too, being perceptible, would have to be unreal. What purpose would scripture serve you in that case? People outside the traditional qualifications for Vedic study could equally claim access to its promised result.
+
+**Translation of Vedānta Deśika's commentary**
+
+Some ill-informed people instruct the equally uninformed as follows. Differences among elements, their products, and other common things are universally known through perception. Even distinctions involving suprasensible entities are, they say, perceived in a general way; otherwise we could not establish a universal relation for the use of terms denoting difference or for inferences based upon difference. Perceptual knowledge of a concomitance is understood to extend to unobserved individual cases, as in inferences from smoke. The same interpreters appeal to general apprehension of the rule connecting composite structure and impermanence even when they wish to infer composition in something beyond direct observation. Hence, because difference in general is perceptible, it cannot be revealed by scripture, whose distinctive function is to establish what was not previously known.
+
+The author recounts and rejects this with “difference ... is established by perception.” The connective particle indicates that the objection threatens to deprive scripture of **every** subject matter. The opponent's scriptures too deal almost everywhere with distinct things, for whatever scripture teaches must be differentiated from what is already known. If generic perception of one form of difference made all unfamiliar forms ineligible for scriptural revelation, the subject of every worldly and Vedic discipline would disappear. Even the study of grammar needed to understand scriptural language would cease, and a scripture professing nonduality could never begin. Thus someone who denies that difference can be revealed by scripture would equally deny that the very nonduality he hopes to prove can be scripturally conveyed.
+
+If, however, the opponent accepts that a discipline can teach a particular distinction not already familiar to its students, he must concede that our scripture can reveal the difference between the higher and the lower, and other suprasensible distinctions, in addition to familiar differences between elephants and horses, blue and yellow, and the like. That is the point of “beyond what is familiar.” “It,” in the verse, refers appropriately to scripture, and “like your nonduality” makes the reciprocal comparison explicit. If all special differences are excluded because difference in general is known, the same exclusion applies to the opponent's nonduality, since some nondifference or identity between things is familiar to all in everyday experience. If scripture may teach an **unfamiliar kind** of nondifference, it may equally teach an unfamiliar kind of difference.
+
+The verse then shows that the objection contradicts the opponent's own thesis about perception. He holds that perception presents bare existence and that differences are products of error. On that account even bare existence becomes ineligible to be taught by scripture, since it is already perceived. Perhaps, then, scripture only **negates** distinctions, while existence itself is known through perception. But anything established through perception and falling under the opponent's universal category of “what is seen” would be liable to his own inference of unreality; even Brahman could not escape.
+
+Finally, if Brahman itself is given by perception, while its attributes and manifestations are unreal and unworthy of instruction, and if the negation of distinctions is already established through the same kinds of reasoning employed by Mādhyamikas, the seeker who investigates the *Brahma-sūtras* would have **nothing** to learn from scripture. Nor could the opponent coherently maintain the Vedic rule restricting eligibility for Vedic knowledge to those entitled to Vedic study. Such a restriction makes sense when Brahman is known **through the end of the Veda**, which persons lacking Vedic initiation have not studied. If it is directly perceived without that study, those traditionally denied that particular qualification would possess no less right to the alleged result than the three initiated classes. This is the author's argument in the historical terms of the cited tradition. Thus ends the demonstration that suprasensible difference may legitimately be scripturally taught (verse 58).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 58 — Difference can be an intended subject of scriptural instruction**
+
+The opponent now says: “Difference is already established by perception. Since the purpose of scripture is to teach what is otherwise unknown, there can be no scriptural purport in what perception has already established.”
+
+The reply calls this an immature objection. Scripture teaches not merely the kind of difference commonly noticed but also a difference of a kind that cannot be adequately apprehended by ordinary worldly means. The opponent himself seeks to establish by scripture a non-difference unlike what ordinary experience is supposed to disclose. Why should the same possibility be refused when the scriptural topic is difference?
+
+Consider the judgment “a blue pot.” Ordinary experience takes the pot qualified by blueness as one qualified entity; in that respect a kind of unity is familiar too. If scripture could never teach something already given in experience, it could not teach unity either. Nor does the matter change if the opponent says that perception apprehends existence or non-difference alone. On that account non-difference would be already perceived and likewise ineligible as scripture's special subject. If, instead, scripture is held to teach a unity that goes beyond the apparent unity of experience, one must allow scripture to teach a difference that goes beyond the differences ordinarily perceived.
+
+In particular, the difference between the Supreme Lord and a self subject to the bondage of action is recognized within worldly life. Scripture establishes the Lord's distinction **even from a self released from the bondage of action**. That is not simply the everyday perception of two embodied individuals. Therefore difference is quite capable of being a matter taught by scripture.
+
+There is an additional inconsistency. The nondualist may insist that the senses apprehend nothing beyond sheer existence (*sanmātra*), which he identifies with Brahman. If so, Brahman has been made an object of cognition. But the nondualist's own inference has declared that whatever is an object of cognition is unreal. Brahman would then be falsely cognized and, by the proposed inference, unreal. That is precisely the consequence the opponent wishes to avoid.
+
+Further, if the knowledge of Brahman is already gained through sense-perception, what purpose remains for the Upaniṣads to serve? The Vedic determination of qualifications for its study would also become inexplicable. The scriptural discussion excluding those without the prescribed eligibility from Vedic study, and the undertaking of study for the sake of gaining Brahman-knowledge, would lose their role if the requisite knowledge had already been gained by everyone through the senses. The passage thus turns the opponent's assertion about the scope of perception against his account of scripture.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.58 — Scripture can reveal distinctions not available to ordinary perception**
+
+**Sanskrit mūla**
+
+> भेदः प्रत्यक्षसिद्धो न निगमविषयः स्यादिति त्वर्भकोक्तिः  
+> प्रख्यातादन्यमेनं प्रथयति यदसौ त्वन्मताद्वैतवन्नः ।  
+> सन्मात्रग्राहि चाक्षं नियमयसि ततो ब्रह्म दृश्यं मृषा स्यात्  
+> किं ते श्रुत्या तदानीं फलमपि लभतां कापशूद्राधिकारः ॥ ५८ ॥
+
+**English translation of the verse**
+
+To say that difference, being already established by perception, cannot be a subject of revelation is childish. Scripture reveals for us distinctions other than those ordinarily known, just as on your theory it reveals a non-duality other than what is ordinarily manifest. Moreover, you yourself declare the senses to apprehend bare existence alone; then Brahman too becomes perceptible, and by your own inference would be false. What need would you then have for scripture, and what purpose would the *Apaśūdrādhikaraṇa* serve?
+
+**English translation of the commentary**
+
+The preceding, missing verse is said in the source to have explained that the *apaccheda-nyāya* cannot be used to make perceived difference unreal. This verse addresses a new objection: difference is already known by perception, so how can scripture—which should reveal what is otherwise unknown—teach difference?
+
+The objection runs as follows. Everyone already perceives mutual difference among worldly objects. Even regarding objects beyond direct perception, the general concept of difference is already known. If difference had not first been known in ordinary experience, one could not even think about difference elsewhere. Therefore scripture, whose function is to reveal what is not otherwise known, should not have difference as its subject.
+
+Svāmi calls this childish. Scripture need not merely repeat the particular differences already available to perception. It reveals differences inaccessible to ordinary senses, such as the distinction between the individual self and Īśvara, or between Īśvara and insentient matter. These are new, scripturally revealed distinctions.
+
+Indeed, the same reasoning applies to the Advaitin's own account. Advaitins claim that scripture reveals an identity or non-duality between Brahman and the jīva that is different from the ordinary relations known in worldly experience. If scripture can reveal a previously unknown kind of non-duality, why can it not reveal previously unknown distinctions?
+
+A further contradiction arises from another Advaita doctrine. The Advaitin says that perception really grasps only bare existence (*sanmātra*), while difference is superimposed. But if the senses directly apprehend bare existence and that bare existence is Brahman, then Brahman is an object of perception. On the Advaitin's own earlier inference—“whatever is an object of cognition is false”—Brahman too would become false.
+
+And if Brahman is already established by perception, what need remains for the Upaniṣads to reveal Brahman? The study of scripture would become purposeless.
+
+The difficulty is especially evident in the *Apaśūdrādhikaraṇa*, which teaches that those without the prescribed Vedic eligibility do not possess authority for Brahmavidyā through Vedic study. If Brahman can be known simply by ordinary perception, then even those lacking Vedic eligibility could know Brahman without scripture, and the entire adhikaraṇa would lose its purpose. Thus some distinctions—including jīva-Īśvara difference—are indeed known only through scripture.
+</details>

@@ -538,3 +538,133 @@ title = "043 मिथ्याभूतस्य सत्यम्"
 
 इत्य् [[अविद्या कल्पक कार्य मिथ्याखानुपपत्तिम् अङ्गः|अविद्या-कल्पित-कार्य-मिथ्यात्वानुपपत्ति-भङ्गः]] ॥ ४३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.188. Nāyaka-sara, verse 43**
+
+**Mūla — Devanāgarī**
+
+> मिथ्याभूतस्य सत्यं निरुपधि भजते न ह्युपादानभावं  
+> तस्योपाधिश्च मिथ्यात्मक इति निरधिष्ठानता नास्य युक्ता ।  
+> तस्मात्सत्यानृते द्वे भिथुनमिति न सद्विश्वसत्ता ह्यबाध्या  
+> सद्विद्यायां च कार्यं ननु कथमसतस्सद्भवेदित्युपात्तम् ॥ ४३ ॥
+
+**Translation of the verse**
+
+An unconditioned reality cannot itself be the material cause of what is unreal, and its alleged conditioning factor is likewise said to be unreal; yet that factor cannot coherently exist without a substrate. Therefore the proposed pairing of truth and untruth fails. The world's existence is not invalidated; and in the teaching of Being the production of a real effect from sheer nonbeing is explicitly rejected: “How could being arise from nonbeing?”
+
+**Translation of Vedānta Deśika's commentary**
+
+The author repeats the opponent's assertion that an unreal world can only have an equally unreal material cause. The proposed argument runs thus: all effects have indeed been declared to arise materially from Brahman, yet Brahman, considered in its own nature, cannot be the material cause, for it is immutable and unlike the effects. If therefore some conditioning factor (*upādhi*) is required to make its material causality possible, that factor too must be unreal, like the effects that result. But, being unreal in its own nature, it cannot stand without a substratum. Accordingly, creation is explained by accepting a coupled mixture of reality and unreality (*satya-anṛta-mithuna*): their mutual interpenetration is thought both to allow Brahman's material causality and to establish the conditioning factor.
+
+The author answers “this is not valid,” with ordinary experience of material causes and their transformations in view. The relation between material source and changed product is observed between real things. A thing imagined as silver does not gain the practical efficacy of actual silver because a real substrate is imagined under that description. Hence adding something unreal as a condition cannot explain how Brahman acquires the status of material cause.
+
+He next rejects the assumption that the world's material source must be unreal: “The existence of the universe ...” Even the opponent admits the reality of the world under the designation “empirical”; the alleged later contradiction or cancellation of its reality will be refuted. Further, scriptural testimony is opposed to the assertion that effects are unreal. In the teaching of Being (*Sat-vidyā*), the view of others is first recalled:
+
+> तद्धैक आहुरसदेवेदमग्र आसीत् ।
+>
+> “Some say: In the beginning this was only nonbeing.”
+
+Then the true teaching rejects it:
+
+> कुतस्तु खलु सोम्यैवं स्यात्कथमसतः सज्जायेत ।
+>
+> “But how, dear one, could it be so? How could being arise from nonbeing?”
+
+This invokes the reality of the effect as an agreed truth. Hence statements like
+
+> वाचारम्भणं विकारो नामधेयम् ।
+>
+> “A modification is a designation originating in speech,”
+>
+> अपागादग्नेरग्नित्वम् ।
+>
+> “Fire's particular identity as fire has passed away [when the underlying forms are distinguished],”
+
+must be interpreted consistently with the primary declaration, as repudiations of the view that an effect comes from sheer nonbeing, not as proofs of the world's unreality. Likewise
+
+> मृत्तिकेत्येव सत्यम् । — “Clay alone is real,”
+>
+> त्रीणि रूपाणि ... सत्यम् । — “The three forms ... are real,”
+
+are most properly understood, in view of the reality of clay and other materials expressly declared in scripture, as affirming the substantial identity of the material source and what is produced from it.
+
+A further example is:
+
+> अथ नामधेयं सत्यस्य सत्यं प्राणा वै सत्यं तेषामेष सत्यम् ।
+>
+> “Now there is the designation ‘truth of truth’: the vital powers indeed are true; He is their truth.”
+
+The reality of the vital powers has already been established in the context. Given their reality, the genitive construction permits a natural meaning expressing an appropriate relation; it would be wrong to force an intention contrary to that meaning. If their being “true” were merely empirical and thus ultimately false, saying that Brahman is the “truth of” those false powers would establish no desired result for the opponent. Rather, through the force of the parallel wording, Brahman's truth as well would be designated in the same merely empirical sense. And if the opponent interprets the expression as bestowing on Brahman a higher degree of truth, then, because intrinsic truth cannot be more or less true in the manner of colors and similar relative properties, the genitive construction would remain unexplained. Hence the meaning of the passage is that given in the traditional commentary (*bhāṣya*). Thus ends the criticism of using the alleged unreality of effects to posit an unreal ignorance (verse 43).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 43 — True Brahman, false world, and the supposed indispensable false material cause (scans 230–231)**
+
+The nondualist says that **real and changeless Brahman cannot by itself be the material cause of an unreal world**. To explain the appearance of a false effect, there must be another factor, **avidyā**, which is itself false and becomes the immediate material ground of the projected cosmos. Brahman supplies the real substratum, ignorance the changing or productive appearance. The opponent therefore takes **truth and falsehood together** as indispensable to the explanation of the manifest world.
+
+The commentator objects that the supposed unreal material cause cannot simply be left without a substratum of its own. If it is an illusion, it requires its own explanatory basis according to the same principles the opponent invokes for the world. A false adjunct cannot automatically serve as the ultimate productive cause without reintroducing the questions of its existence and dependence. More decisively, the premise that the **world is entirely false** has not been established. If the world is real, no false entity need be postulated solely because Brahman is asserted as material cause.
+
+The **Chāndogya's teaching on Being** argues that a real effect cannot arise from absolute nonbeing. The point of the discussion is that the world has a real ground and is not an utterly unreal projection:
+
+> **कथमसतः सज्जायेत।**
+>
+> “How could what exists arise from what does not exist?”
+
+The text speaks of the origination of real products and denies that **absolute nonbeing** is their source. If both the products and their causal ground have been affirmed as real, the special postulate of a false material ignorance introduced to mediate between a true Brahman and an unreal world lacks warrant. A theory should not first assume the world's unreality and then treat the invented need for its false cause as proof of avidyā. This concludes verse 43.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.43 — A false world does not require a false avidyā joined to real Brahman as its material cause**
+
+**Sanskrit mūla**
+
+> मिथ्याभूतस्य सत्यं निरुपधि भजते न ह्युपादानभावम्  
+> तस्योपाधिश्च मिथ्यात्मक इति निरधिष्ठानता नास्य युक्ता ।  
+> तस्मात् सत्यानृते द्वे मिथुनमिति न सत् विश्वसत्ता ह्यबाध्या  
+> सद्विद्यायां च कार्यं ननु कथमसतः सद्भवेत् इत्युपात्तम् ॥ ४३ ॥
+
+**English translation of the verse**
+
+It is said that an absolutely real Brahman, without an adjunct, cannot be the material cause of something false, while the adjunct itself must be false; yet such a false adjunct cannot reasonably be without a substratum. Hence the proposal that reality and unreality—real Brahman and unreal avidyā—combine as a causal pair is unsound. The reality of the universe is not sublated; and in the *Sadvidyā* itself scripture asks, “How indeed could an existent effect arise from the non-existent?”
+
+**English translation of the commentary**
+
+In verse 40 Svāmi rejected the Advaitin's appeal to *śrutārthāpatti*: because scripture teaches an identity between Brahman and the jīva, avidyā must supposedly be postulated to account for Brahman's appearing as a jīva. The present verse rejects a further appeal to *dṛṣṭārthāpatti*, an implication drawn from observed facts: since the world is false, its causal material must likewise be false.
+
+The Advaitin's reasoning is as follows. The world is unreal. Therefore its causal material must also be unreal. Scripture says that all things arise from Brahman, but Brahman's own nature cannot literally transform, for Brahman is changeless. Moreover, Brahman cannot directly become the material cause of a world whose character is completely dissimilar from Brahman. Hence Brahman must be taken together with some adjunct. That adjunct is avidyā, and avidyā itself is false. Since a false or imagined thing requires a real substratum upon which it is imagined, the cause of the false world is real Brahman qualified by the false adjunct avidyā.
+
+Svāmi rejects this construction. In ordinary experience, real substances function as material causes and real effects arise from them. Imagined silver, for example, cannot actually become an ornament. Thus merely attaching a false avidyā to Brahman does not explain genuine material causality.
+
+More fundamentally, the world is not false. Its existence cannot be sublated. Therefore there is no need to invent a false avidyā through *arthāpatti* as the material cause of an allegedly false universe.
+
+The *Sadvidyā* section of the Chāndogya Upaniṣad first reports another view:
+
+> तद्धैक आहुरसदेवेदमग्र आसीत् ।
+
+“Some say that in the beginning this was non-existent.”
+
+It then replies:
+
+> कुतस्तु खलु सोम्य एवं स्यात् कथमसतः सज्जायेत ।
+
+“But, dear one, how could it be so? How could the existent arise from the non-existent?”
+
+This passage affirms the reality of the world. One may understand the latter sentence either as “How could a real effect arise from a non-existent cause?” or as “How could reality arise for something that is non-existent?” The latter reading also refutes *asatkāryavāda*. On either interpretation, the scripture's intention that the effect is real is unmistakable.
+
+Another Upaniṣadic statement says:
+
+> सत्यस्य सत्यं प्राणा वै सत्यं तेषामेष सत्यम् ।
+
+“He is the Reality of the real; the vital beings are real, and He is their Reality.”
+
+This does not mean that the world's reality is merely a lower, pragmatic “reality” and not genuine reality. The expression “Reality of the real” must preserve the first use of “real,” not cancel it. If the jīvas and vital beings are real, Brahman is “more real” in the sense of possessing unsurpassed and changeless reality. If the first members were actually unreal, the wording that connects Brahman with them as “the Reality of the real” would itself become incoherent.
+
+Accordingly, following the *Śrībhāṣya*, the genitive in “Reality of the real” is understood comparatively: Brahman is superior to the real jīvas in the perfection and changelessness of His reality. The term *prāṇa* here is explained as referring to the individual selves.
+</details>

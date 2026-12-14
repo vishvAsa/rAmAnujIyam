@@ -212,3 +212,69 @@ title = "120 सादृश्यं शक्तिसङ्ख्याप्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.480. Guṇa-sara, verse 120**
+
+**Mūla — Devanāgarī**
+
+> सादृश्यं शक्तिसंख्याप्रभृति च कतिचिद्भिन्नमूचुर्गुणादेः  
+> स्यादत्रातिप्रसक्तिः प्रतिगुणमगुणीकारलिङ्गोपलब्धेः ।  
+> साधर्म्यात् संग्रहश्चेत् समभिदमुभयोर्येनकेनापि यद्वा  
+> किं दन्तादन्ति कृत्वा फलमिह बलिभुग्दन्तचिन्तान्तरेऽस्मिन् ॥ १२० ॥
+
+**Translation of the verse**
+Some declare resemblance, power, number, and the like separate from the established classes of qualities. But that would entail unlimited proliferation, since a distinct form is perceived in every quality. If similarity permits their common classification as qualities, the same applies to the disputed cases. Or what is gained from this inquiry—like investigating a crow's teeth—when the principal aim is to understand the self and Supreme?
+
+**Translation of Vedānta Deśika's commentary**
+He reports and challenges the view that resemblance, causal power, number, and related notions must be placed in categories separate from quality and the accepted distinctions. If the slightest difference of character is sufficient to place resemblance outside the category of quality, the same rule would force every particular quality to be separated into another ultimate category, since each kind has distinctive features. Such a multiplication is excessive. The opponent may say that the many familiar qualities are gathered under qualityhood because they share a common character. Deśika responds that, by the very same principle, one should be able to bring the proposed exceptional items within an already acknowledged category, through whatever common characteristic is truly relevant. There is no warrant for insisting that one set can be grouped by likeness but another cannot. Finally, he offers a more pragmatic alternative: for a Vedāntic inquiry chiefly concerned with a correct knowledge of the individual self and the Supreme Self, the minute question whether resemblance and similar notions are ultimately separate from or included in the category of qualities may be as pointless as inspecting the teeth of a crow. It should not be allowed to obscure the substantive investigation.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 120 — Is resemblance a new category beyond qualities?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> सादृश्यं शक्तिसंख्याप्रभृति च कतिचिद्भिन्नमूचुर्गुणादेः स्यादत्रातिप्रसक्तिः प्रतिगुणमगुणीकारलिङ्गोपलब्धेः । साधर्म्यात् संग्रहश्चेत् सममिदमुभयोर्येनकेनापि यद्वा किं दन्तादन्ति कृत्वा फलमिह बलिभुग्दन्तचिन्तान्तरेऽस्मिन् ॥ १२० ॥
+
+**English translation of the root verse:** Some classify resemblance, power, number, and similar items as categories apart from qualities. This threatens an excessive proliferation of categories whenever qualities are counted or compared. If commonality of function permits grouping them together, the same economy is open to both positions. No useful result is gained by changing names while retaining the very facts in dispute.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Some authors separate resemblance, power, number, and related determinations from qualities, because a quality can apparently possess them. If a quality bears a further quality, they argue, the usual definition of quality is violated. The commentator responds that the criterion, if pressed without qualification, would undermine numerous accepted properties. It is no solution to insist that every object with a recognizable further aspect must cease to belong to its former category.
+
+The required similarity can often be explained through an appropriate common feature or relation, just as ordinary qualities are recognized under general descriptions. The specific conceptual classification is less important than avoiding an unexplained multiplication of entities. The commentator ends with a proverbial comparison to disputing about the teeth of a crow: one should not lose the substantive philosophical issue by fighting over a distinction that yields no explanatory benefit.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.120 — Resemblance, power, and number need not be separate ontological categories**
+
+**Sanskrit mūla**
+
+> सादृश्यं शक्तिसंख्याप्रभृति च कतिचिद्भिन्नमूचुर्गुणादेः  
+> स्यादत्रातिप्रसक्तिः प्रतिगुणमगुणीकारलिङ्गोपलब्धेः ।  
+> साधर्म्यात् सङ्ग्रहश्चेत् सममिदमुभयोर्येन केनाऽपि यद्वा  
+> किं दन्तादन्ति कृत्वा फलमिह बलिभुग्दन्तचिन्तान्तरेऽस्मिन् ॥ १२० ॥
+
+**English translation of the verse**
+
+Some declare resemblance, power, number, and the like to be categories distinct from qualities and the rest. This generates overextension, for by the same method one could find in every quality some mark for declaring it “not a quality.” If things are gathered into one category on account of some commonality, the same is equally possible for both sides. Or else, what profit is there in fighting tooth and nail over this inquiry, like investigating the teeth of a crow?
+
+**English translation of the commentary**
+
+Some schools, especially certain Prābhākaras, treat resemblance, power, number, and similar factors as independent ontological categories distinct from qualities (*guṇa*) and the other standard categories. Svāmi regards this multiplication as unnecessary.
+
+If mere difference from an already accepted quality is enough to prove that something is not a quality at all, the procedure can be repeated endlessly. Taste differs from color; by the same reasoning one could say that taste is therefore “not a quality.” In that case the category of quality itself would fragment without limit.
+
+The opponent may respond that color and taste are nevertheless grouped together as qualities because they share some relevant common feature. But the same reply is available for resemblance, power, number, and the rest: they too can be classified according to whatever experienced similarity or functional relation justifies grouping them. Their distinctive features do not force the creation of entirely new categories.
+
+It is also no objection that resemblance can occur in qualities as well as elsewhere. Instead of reifying one single entity called resemblance, one may distinguish the resemblance that occurs between qualities from resemblance found between actions or other items, in accordance with the concrete loci and their relations.
+
+Accordingly, the commentator treats the dispute over whether such items must be counted as independent categories as largely dispensable from the Vedāntin's standpoint. Svāmi's closing image is deliberately dismissive: to quarrel fiercely over it is like seriously investigating how many teeth a crow has. The ontological multiplication yields no useful result.
+</details>

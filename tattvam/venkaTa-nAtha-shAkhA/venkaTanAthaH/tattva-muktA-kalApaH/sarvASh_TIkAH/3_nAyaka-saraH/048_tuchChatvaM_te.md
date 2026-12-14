@@ -708,3 +708,117 @@ title = "048 तुच्छत्वं ते"
 [[धुवं|ध्रुवं]] निश्चितम् प्रसञ्जकानाम् अङ्गपश् च कसम्पतेर्[[??]] इति भावः ।  
 इति मिथ्यात्वान्तर-[[भङ्ग|भङ्गः]] ॥ ४८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.193. Nāyaka-sara, verse 48**
+
+**Mūla — Devanāgarī**
+
+> तुच्छत्वं ते न हीष्टं सदसदितरता व्याहतत्वादिदुःस्था  
+> ऽसिद्धा चासौ परेषां भवदनभिमतोऽनात्मना वेद्यतादिः ।  
+> विश्वं हीदं मृषा नस्तदितरवपुषा त्वन्मतारोपितैश्च  
+> स्यादेवं दूरतस्ते ध्रुवमपसरतोऽप्युक्तदोषानुषङ्गः ॥ ४८ ॥
+
+**Translation of the verse**
+
+You do not wish to establish the sheer nullity of the world; being neither real nor unreal is afflicted with contradiction and other faults, and is unestablished for your opponents. The opponent's alternative account of being cognized or otherwise described is not one you accept. We too say that the world is false when it is taken under a nature other than its own, or under properties imagined by your doctrine. Therefore the objections already stated necessarily pursue you, however far you retreat.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author restates and rejects other conceivable meanings of the conclusion, though they are really impossible, because different disputants have nevertheless imagined them possible. The word “nullity” (*tucchatva*) means nonexistence like that of a flower in the sky. “You do not desire” implies that proving this would make the opponent contradict his own position, since he does not want to bear the designation Madhyamika.
+
+Suppose, then, that *mithyātva* means being outside both the real and the unreal. The verse answers “being other than existence and nonexistence”; “and so forth” includes alleged difference from other kinds of entity. What, exactly, can it mean to be distinct from both real and unreal? Does it mean (1) jointly possessing the absolute absence of reality and of unreality; (2) being distinguished from some real and some unreal things; (3) being other than everything denoted by the words “existent” and “nonexistent”; (4) being distinct from Brahman and what is wholly null; (5) lacking the combination of Brahmanhood and sheer nullity; (6) jointly possessing the absolute absence of both; or (7) something else?
+
+The first is contradictory, because opposed alternatives do not leave a third possibility. The principle is expressed as:
+
+> परस्परविरोधे हि न प्रकारान्तरस्थितिः ।
+>
+> “Where two alternatives contradict one another, no third mode remains.”
+
+This is not analogous to something being neither hot nor cold, for no additional alternative has been observed between being and not being. Even the hot/not-hot division does not contain a third possibility.
+
+The second merely proves what is already granted: real things differ both from other real things and from nonexistent ones. The third has the same defect, since any particular real entity is other than other entities and there is no single entity that is every real and nonexistent object at once. For the same reason the fourth cannot establish the desired conclusion: we do not say that the world is identical either with Brahman's own nature or with sheer unconditioned nonbeing. This also involves an alternative contrary to what was desired, since a hare's horn, being distinct from a sky-flower, could satisfy a comparable description. The fifth likewise applies to a hare's horn and to Brahman, since Brahmanhood and nullity do not occur **together** in either. The sixth again establishes only what we concede: a disputed world-thing is neither Brahman's own substance nor absolute nonbeing.
+
+As for the seventh, can its intended meaning be presented by some distinctive expression or not? If it can, we can examine and refute that particular meaning. If not, the conclusion is merely that the subject possesses some unspecified, indescribable property. Who could disagree with so indefinite a proposition? These alternative definitions accomplish nothing.
+
+There is a further problem about establishing the conclusion. In normal inferential arguments some previously established characteristic of the subject is what is to be proved in a contested case. Here the disputed characteristic is not observed either in Brahman or in sheer nothingness, since both are recognized as negative instances of the conclusion. It is not already known in the disputed subject, where the conclusion is itself in question. Nor, as shown earlier, can the term “silver in a shell” adequately establish a positive example. A hypothetical example whose qualification is not recognized by the opponent cannot serve; attempts to prove that qualification will also be refuted. Thus, as the verse states, the proposed “difference from real and unreal” is nowhere independently established for the opponent and cannot be demonstrated in the subject.
+
+One objection claims that a pot's difference from **nonexistence** is agreed, while its difference from what is real is established through its difference from cloth or from Brahman. The inferential reason could then be established entirely in the subject, in the manner of an exclusively negative inference used to distinguish one class from another. The reply is obtained simply by removing the negative particle from “unestablished”: according to those descriptions the conclusion is established **everywhere** in the subject, and therefore nothing remains to prove. But, the opponent says, he still accepts some definite attribute denoted by “unreal”; might not that attribute be the conclusion? The answer is “not accepted by you.” Other philosophers explain the term by such features as silver being apprehended as shell, silver unconnected with the shell appearing as though connected with it, or an object of the cognition that occasions a subsequently cancelled transaction. The Advaitin does not want those accounts, because they would entail accepting *anyathā-khyāti* (apprehension otherwise than it is) or *akhyāti* (failure of discrimination), contrary to his own position. Also, the world would then remain real at its own place and time, establishing the opposite of what he wants.
+
+“We too hold the world to be false,” the author continues, but only **when it is presented under something other than its own nature**. We neither experience nor hear of a thing possessing mutual nonexistence with itself, or of its absolute identity with a wholly different thing. Moreover, the world is indeed false when construed as possessing forms merely projected by the opponent's doctrine—such as being an illusory transformation of Brahman's ignorance, being indescribable as real or unreal, or being ultimately sublated. The particle “and” adds being taken as connected with what it is not actually connected with.
+
+By recalling the charge that the doctrine is covert Buddhism, the author instructs his students that whatever further alternatives are devised to explain indefinability and unreality, the recurring objections—contradiction, opposition to the author's own doctrine, and merely proving an accepted result—cannot be escaped. The word “certainly” indicates that the corresponding reductio arguments satisfy their full conditions. Thus ends the examination of these further senses of unreality (verse 48).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 48 — Other meanings of mithyātva do not establish the world as unreal (scans 235–236)**
+
+The expression **“unreal”** may be intended as utter nonexistence (*tucchatva*), but that is the radical position associated with certain Buddhist formulations and is not the nondualist's own intended thesis. It cannot therefore be supplied as a mutually accepted definition of *mithyātva*. Alternatively the opponent may define the unreal as **neither existent nor nonexistent (*sad-asad-vilakṣaṇa*)**. The commentator maintains that this formulation is contradictory or at least has not been shown to describe a coherent object accepted by both sides. Without an established meaning of the probandum, no valid invariable connection can be displayed.
+
+Another definition would say that an object is unreal **when it is apprehended as something other than its own proper nature**. That phenomenon is already acknowledged in specific errors by the accepted doctrine. A pot may be incorrectly taken for a cloth, or something else may be falsely attributed to it, yet the **pot's own real identity** is not thereby destroyed. In that qualified sense the commentator willingly accepts that things can be 'false' **under an erroneous description**, but not that they are unreal in their own nature.
+
+The same point is pressed further. One may say that each object is not another object: a pot is not a cloth, and the Supreme is not a pot. If every such negation counted as the relevant universal unreality, then even Brahman would be 'unreal' under the form of whatever he is not. This would not establish the opponent's desired conclusion. Conversely, if the argument aims only to prove that certain falsely ascribed natures do not belong to their subjects, it proves precisely what everyone already recognizes. In neither case does the reason *dṛśyatva* establish that the perceived world as such lacks real being. Verse 48 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.48 — Other proposed definitions of mithyātva fare no better**
+
+**Sanskrit mūla**
+
+> तुच्छत्वं ते न हीष्टं सदसदितरता व्याहतत्वादिदुःस्था–  
+> सिद्धा चासौ परेषां भवदनभिमतोऽनात्मना वेद्यतादिः ।  
+> विश्वं हीदं मृषा नस्तदितरवपुषा त्वन्मतारोपितैश्च  
+> स्यादेवं दूरतस्ते ध्रुवमपसरतोऽप्युक्तदोषानुषङ्गः ॥ ४८ ॥
+
+**English translation of the verse**
+
+Absolute non-existence is not what you mean by the world's falsity. Nor can “being other than both existence and non-existence” stand, because it is beset by contradiction and is not independently established for others. Definitions such as being cognized as something other than one's own nature belong to rival theories and are unacceptable to you. We too can call the world “false” with respect to properties it does not possess, including properties your own theory superimposes upon it. Thus however far you retreat through new definitions, the previously stated defects inevitably follow you.
+
+**English translation of the commentary**
+
+The previous verse rejected the definition of falsity as being cognized in the locus of one's own absolute absence. This verse shows that alternative refinements of the *sādhya* do not succeed either.
+
+The Madhyamika Buddhists are taken to describe the world as *asat* or empty. The Advaitin, however, does not wish to identify the world's falsity with sheer non-existence (*tucchatva*). Svāmi's intention is that the Madhyamika's *śūnyatva* amounts, for the present argument, to this kind of non-existence, and Advaita explicitly seeks a different status.
+
+The Advaitin may therefore define falsity as *sad-asad-vilakṣaṇatva*—being different from both the existent and the non-existent. But Svāmi says this cannot be coherently explained.
+
+One proposal is that *sad-asad-vilakṣaṇatva* is simply the conjunction of the absence of existence and the absence of non-existence. Yet there is a general principle:
+
+> परस्परविरोधे हि न प्रकारान्तरस्थितिः ।
+
+“When two alternatives are mutually contradictory, there is no third mode outside them.”
+
+If existence is absent, non-existence obtains; if non-existence is absent, existence obtains. There is no third ontological status in which both are absent.
+
+One might point to an object that is neither hot nor cold, such as a piece of wood, and argue that mutually opposed properties can both be absent. But that example does not establish a third ontological category. As explained in the *Adravya-sāra*, “neither hot nor cold touch” (*anuṣṇāśīta-sparśa*) is an intermediate degree or condition of touch; it is not a mysterious third status beyond being and non-being. More importantly, no entity that is neither existent nor non-existent is ever independently presented in experience.
+
+The phrase *vyāhatatvādi-duḥsthā* in the verse therefore includes several problems: mutual contradiction; the rule that mutually contradictory exhaustive alternatives leave no third possibility; and, if one weakens the definition to “different from some existent and some non-existent,” the defect of *siddhasādhana*, because ordinary entities are already known to differ from many other things.
+
+An inferential probandum must also be intelligible and sufficiently established for both disputants. The Advaitin's special *sad-asad-vilakṣaṇatva* is not recognized by the opponent and is not independently established in common experience. An entity that is neither existent nor non-existent is not known at all. The commentary notes that a variant reading, *siddhā cāsau*, is also acceptable to Svāmi in the relevant interpretive setting, but the main point remains that the special category cannot do the work required.
+
+Another possible definition of illusion is being cognized as something other than one's own nature. Thus silver is false because it is cognized in the form of another thing, the shell. This approaches the Nyāya theory of *anyathākhyāti*. Or one may say that falsity consists in failure to apprehend the difference between silver and the shell, approaching the Mīmāṃsā theory of *akhyāti*.
+
+Svāmi replies that defining falsity in either of these ways simply concedes a rival theory of error that Advaita itself does not accept. The commentary explains the phrase *anātmanā vedyatādi* by the gloss:
+
+> रजतादेः शुक्त्याद्यात्मना ।
+
+—“Silver and the like being cognized in the form of the shell and the like.”
+
+An Advaita formulation is also cited:
+
+> शुक्तितादात्म्यापन्नं रजतं भाति ।
+
+—“The silver appears as having attained identity with the shell.”
+
+But if the silver is simply cognized as the shell, the theory tends toward the Nyāya *anyathākhyāti* account; if its difference from the shell is merely unapprehended, it tends toward the Mīmāṃsā account. Neither supplies the distinctively Advaitic *mithyātva* being sought.
+
+Furthermore, in a loose relational sense we too may say that a pot is “unreal” with respect to a property not found in it. Even Brahman is “non-existent” with respect to insentience, since insentience does not belong to Brahman. Similarly, with respect to qualities that the Advaitin himself falsely superimposes on the world—such as a special “indescribable” ontological status or universal sublatability—we may deny those qualities of the world.
+
+Thus no matter how far the Advaitin retreats by repeatedly reformulating *mithyātva*, the earlier faults—contradiction, departure from the accepted thesis, *siddhasādhana*, and related defects—continue to follow. The commentary summarizes Svāmi's point with the expression that the faults of *bādha*, *apasiddhānta*, *siddhasādhana*, and others cannot be escaped.
+</details>

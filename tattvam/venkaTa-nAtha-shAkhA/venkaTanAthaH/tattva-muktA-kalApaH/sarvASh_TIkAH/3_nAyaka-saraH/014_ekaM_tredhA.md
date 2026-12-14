@@ -637,3 +637,129 @@ title = "014 एकं त्रेधा"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.159. Nāyaka-sara, verse 14**
+
+**Mūla — Devanāgarī**
+
+> एकं त्रेधा विभक्तं त्रितयसमधिकं तत्त्वमीशास्त्रयस्ते  
+> विष्ण्वन्या मूर्तिरीष्टे प्रभवननियमः कल्पभेदात्त्रयाणाम् ।  
+> इन्द्रादीनामिव स्यान्निजसुकृतवशादीश्वराणां प्रवाहः  
+> स्यादेकस्येश्वरत्वं प्रतिफलवदिस्यादि चैवं पसस्तम् ॥ १४ ॥
+
+**Translation of the verse**
+
+Some propose one reality divided into three; others, a supreme reality beyond the triad; others, three Lords, or some deity besides Viṣṇu governing the universe. Some give the three successive supremacy in different cosmic periods; some suppose a series of Lords, as with Indra and other posts, attained through accumulated merit; still others make the lordship of a single entity like a reflection. All such accounts have been refuted by the foregoing reasoning.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author recalls alternative opinions arising from semblances of reasoning, showing that the answers already given apply to them. The view of a threefold division of one being by literal descents, like Rāma and Kṛṣṇa, finds support in statements beginning “One form was divided into three.” But expressions originally teaching:
+
+> विष्णुरेव परं ब्रह्म त्रिभेदमिह पठ्यते ।
+
+‘Viṣṇu alone is Supreme Brahman and here is described as threefold,’
+
+and those beginning “engaging in creation, maintenance, and dissolution,” and declarations such as “Your inner self and mine,” support a different understanding: there may be the functioning of the two through intervening individual selves, while the one Supreme acts directly and without that intervening relation.
+
+The view that some other conscious person or pure consciousness lies beyond the three forms is also contradicted by such sayings as:
+
+> स संज्ञां याति भगवानेक एव जनार्दनः ।
+
+‘That one Bhagavān Janārdana alone receives [the distinct] names.’ The view that three mutually distinct gods are all Supreme Lords is defeated by the declarations that only one governs everything. The doctrine that Brahmā, Rudra, Āditya, or some other being distinct from Viṣṇu is Lord has already been eliminated by establishing Viṣṇu's universal sovereignty.
+
+The hypothesis that the three enjoy alternating degrees of supremacy in successive *kalpas*, corresponding to successive predominance of sattva and other qualities, is likewise untenable. So is the proposal that there is a succession of Lords each enjoying the office through personal merit, as Indra and other officeholders do; it is contradicted by revelation:
+
+> न कर्मणा वर्धते नो कनीयान् ।
+
+‘He grows neither greater nor lesser through action’;
+
+> स न साधुना कर्मणा भूयान्नो एवासाधुना कनीयान् ।
+
+‘He is not made greater by good action nor less by bad action.’
+
+One Yogic doctrine grants that there is only one Lord but holds that His lordship depends upon the presence of an especially pure form of sattva, as the appearance of an object depends on a reflection. This is refuted by:
+
+> पराऽस्य शक्तिर्विविधैव श्रूयते स्वाभाविकी ज्ञानबलक्रिया च ।
+
+‘His supreme power is heard to be manifold, and His knowing, strength, and action are intrinsic.’ The expression “and so forth” includes opinions that He has an eternal desire to act, eternal exertion, knowledge and exertion alone without desire to act, and other variants. Thus “in this way” refers to the method previously used for determining the superior strength of explicit revelation, identifying marks, and related evidence (verse 14). Here ends the refutation of theories concerning an equality or division of the three forms.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 14 — Other hypotheses concerning the supreme deity (scan 195)**
+
+Several rival proposals are brought together and rejected according to the preceding principles. One holds that the **single Brahman is divided into three**, becoming Brahmā, Viṣṇu, and Maheśvara. Another posits a principle **above all three**. A third asserts that the three are equally and independently supreme. A fourth identifies one of the three other than Viṣṇu as the supreme. A fifth teaches **rotating supremacy in different kalpas**, with each of the three holding supreme office in turn.
+
+Another hypothesis compares the status of supreme Lord to the positions occupied successively by various **Indras or Brahmās**: just as one qualified individual after another attains a cosmic office through particular meritorious acts, perhaps the status called Īśvara is an office and has been occupied by innumerable individuals over beginningless time. A further proposal holds that an originally qualityless, undifferentiated consciousness acquires the appearance of lordship through reflection in *sattva*, so that no one is intrinsically Lord.
+
+The commentator argues that these variations all fail to account adequately for the Vedic testimony which, in his interpretation, **directly and uniquely establishes Nārāyaṇa as the eternal Supreme**. If ultimate lordship rotated with karma it would not be the status of the unsurpassed cause, for karma itself requires a governing cosmic order. If a higher being than the triad were introduced, it would have to be identified by reliable scriptural marks rather than conjecture. If one consciousness were only accidentally reflected as Lord, the causal sovereignty affirmed in revelation would lose its absolute character. By recalling the clear statements and interpretive rules already discussed, the author dismisses these alternatives. This completes verse 14.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.14 — Seven alternative theories of divine supremacy rejected**
+
+**Sanskrit mūla**
+
+> एकं त्रेधा विभक्तं, त्रितयसमधिकं तत्त्वम्, ईशास्त्रयस्ते  
+> वेष्ण्वन्या मूर्तिरीष्टे, प्रभवननियमः कल्पभेदात् त्रयाणाम् ।  
+> इन्द्रादीनामिव स्यान्निजसुकृतवशादीश्वराणां प्रवाहः  
+> यादेकस्येश्वरत्वं प्रतिफलनवदित्यादि चैवं परास्तम् ॥ १४ ॥
+
+**English translation of the verse**
+
+The doctrines that one deity is divided threefold; that there is a reality superior to the three; that all three are Lords; that some form other than Viṣṇu rules; that the supremacy of the three varies from kalpa to kalpa; that there is a succession of Lords produced by personal merit as in the case of Indra and the other offices; or that the lordship of one appears merely as a reflection - all such positions are refuted by the arguments already given.
+
+**English translation of the commentary**
+
+In this verse Svāmi briefly mentions several doctrines that do not accept Viṣṇu's supremacy and says that they have already been refuted by the preceding arguments. In Svāmi's view, these positions arise from faulty reasoning. The purpose of the verse is not to establish Viṣṇu's supremacy afresh, since the preceding verses have already shown that all authoritative sources converge upon Him; rather, it records a set of rival theories and indicates their rejection.
+
+Seven positions can be distinguished.
+
+**1. One Brahman takes three forms as Brahmā, Viṣṇu, and Śiva.** According to this theory, just as Bhagavān assumes incarnations such as Rāma and Kṛṣṇa, one undifferentiated Brahman takes the forms of the three deities. A statement such as
+
+> विष्णुरेव परं ब्रह्म त्रिभेदमिह पठ्यते
+
+“Viṣṇu Himself is the Supreme Brahman, spoken of here in a threefold division,”
+
+may be used in support of such a view.
+
+But the statement of Brahmā,
+
+> तवान्तरात्मा मम च
+
+“He is your inner Self and mine,”
+
+establishes Viṣṇu as the indwelling ruler of both Brahmā and Rudra. The individual selves associated with the forms of Brahmā and Rudra therefore have Brahman as their indwelling Self, whereas in the divine body of Viṣṇu Brahman is directly present as the Supreme Lord. Hence the three forms are not simply three equivalent incarnations of one undifferentiated entity. The first theory is incorrect.
+
+**2. There is an attributeless consciousness-principle higher than Brahmā, Viṣṇu, and Śiva.** This is identified as the position of Yādavaprakāśa. But the statement
+
+> स संज्ञां याति भगवान् एक एव जनार्दनः
+
+“The one Bhagavān Janārdana alone assumes those designations,”
+
+and many similar passages specifically establish Viṣṇu as the Supreme Reality. When such texts determine His supremacy, there is no warrant for positing some different entity beyond Him as the true Supreme.
+
+**3. Brahmā, Viṣṇu, and Śiva are all equally Lords.** This too is wrong, because it conflicts with the many scriptural passages teaching that there is one sovereign Lord over all.
+
+**4. Some deity other than Viṣṇu - the Sun, Indra, Rudra, or another - is the true Lord, while Viṣṇu is not.** This is contrary to scripture because the Nārāyaṇa Anuvāka and many other passages explicitly identify Nārāyaṇa as Parabrahman.
+
+**5. Brahmā, Viṣṇu, and Śiva are all Lords, but their supremacy varies from kalpa to kalpa according to the predominance of sattva and the other guṇas.** On this view, whichever among the three possesses the highest degree of sattva in a particular cosmic cycle is the Lord of that cycle. This is also untenable, because the Vedas, Smṛtis, and other authoritative sources teach one Lord of the entire universe, not a rotating office of absolute lordship among three deities.
+
+**6. A finite self becomes Īśvara in each kalpa through the merit of his own good karma, just as a qualified individual may attain the office of Indra.** Scripture says of Brahman:
+
+> न कर्मणा वर्धते नो कनीयान्
+
+“He neither increases nor diminishes through karma.”
+
+This denies any dependence of Brahman's status upon karmic acquisition. If lordship were merely the fruit of accumulated merit, there would be no principled reason why the one who is Īśvara in one kalpa should cease to be Īśvara in the next, nor could absolute sovereignty be distinguished from offices such as Indrahood that are karmically attained. Therefore the theory that jīvas become Īśvara through merit, just as they may become Indra, is false.
+
+**7. There is only one Īśvara, but He is intrinsically changeless and possesses no real attributes; lordship, causality, and similar properties are merely projected upon Him from insentient adjuncts such as ahaṅkāra, like a face reflected in a mirror.** This theory too is incorrect. It resembles the Sāṃkhya claim that the conscious self has no real properties and that qualities belong only to insentient principles. That general doctrine was already refuted in the Jīva-sāra, especially in verses 70–72. Once the underlying Sāṃkhya-style premise has been rejected, this reflection-theory of Īśvara's lordship falls with it.
+
+Thus Svāmi lists these several rival doctrines and indicates that their refutation has already been accomplished by the preceding arguments and by earlier sections of the work.
+</details>

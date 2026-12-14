@@ -312,3 +312,82 @@ title = "078 निस्सङ्कोचान्निषेधात् क
 अग्नीषोमीये तु [[हिसैव|हिंसैव]] साक्षाद् विधीयते  
 इति न तस्या निषेध-विषयत्वम् इत्य् अर्थः ॥ ७८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.438. Guṇa-sara, verse 78**
+
+**Mūla — Devanāgarī**
+
+> निस्संकोचान्निषेधात् क्वचन फलतयाऽनूदितांहस्तु हिंसा  
+> रून्धे सामान्यमङ्गे विधिरनुमितिरप्यत्र बाधादिदुःस्था ।  
+> स्वल्पो दोषो विमृष्टे सुपरिहर इह क्रत्वनुग्राहके स्यादित्युक्तं सांख्यसक्तैः पशुहितवचनान्नेति शारीरकोक्तम् ॥ ७८ ॥
+
+**Translation of the verse**
+An unrestricted prohibition bars the injurious act mentioned as the intended result in the Śyena rite, whereas the special injunction overrides the general rule in the case of the animal offering. An inference calling that offering sinful is defeated or qualified. Followers of Sāṅkhya say that even the offering entails a slight fault, easily outweighed by the rite's benefit; but the *Śārīraka* teaching rejects this by the scriptural declaration of benefit to the animal itself.
+
+**Translation of Vedānta Deśika's commentary**
+Having established the role of scripture in determining unseen results, he examines the difference between the *Śyena* rite, performed with an injurious intention, and the offering of an animal in the Agnīṣomīya sacrifice. Both seem externally to involve an act resulting in the separation of life from a body, and that act may broadly be designated by the word “injury.” Nevertheless their scriptural statuses differ. In the case of the *Śyena*, injury is not commanded as a universal duty; it is brought into the ritual by the already existing desire of a person who wishes to harm another. The relevant prescription has the conditional force “if one wishes to cause injury, one may employ the Śyena,” not “one must injure.” Therefore the prohibition **“न हिंस्यात्”**—“One must not injure”—remains unrestricted in that case. The wrongful, independently desired harm is prohibited. The author also notes the special status of the Śyena as a separately designated rite, rather than identifying the prescription of the rite with a command to harbor malicious intention.
+
+In the Agnīṣomīya offering, however, a specific prescription, **“आलभेत”**—“One should take [the sacrificial animal for offering]”—concerns a practice incorporated into a Vedic sacrifice. On one explanation, even granting a broad application of the word “injury,” this specific injunction restricts the general prohibition to cases of harmful conduct not expressly enjoined. An inference, “the Agnīṣomīya offering is sinful because it is an injury, like the killing of a Brahmin,” cannot override the special scriptural statement; it is defeated by authority or requires an unexpressed qualification. Some Sāṅkhya-influenced interpreters instead take the general prohibition as still encompassing the physical act and concede a slight fault, while maintaining that this is outweighed by the sacrifice's benefit. The *Śārīraka* teaching provides a different answer, refusing to regard the commanded offering as *hiṃsā* in the prohibited sense. A surgeon's cauterizing or cutting to cure a wound does not make the physician an injurer in the culpable sense; similarly a parent who disciplines a child for the child's welfare does not thereby commit malicious harm. An act undertaken as an authoritative means to the being's ultimate good should not simply be equated with prohibited injury.
+
+The passage cites ritual statements about the animal's welfare: **“न वा उ वे तन्म्रियसे नरिष्यसि”**—“You do not truly die here; you will not perish”—and **“देवाँ इदेषि पथिभिः सुगेभिः”**—“You go to the gods by auspicious paths.” These are taken to indicate the animal's attainment of a better condition, after release from a body associated with painful karmic results. Thus two interpretive approaches are distinguished: some allow the broad verbal classification as injury but restrict the general prohibition in light of a particular Vedic injunction; others, appealing to Vedic and remembered authority, deny that the commanded act possesses the prohibited character of injury at all because it serves the animal's benefit. **Translation note:** this faithfully reports Deśika's historical scriptural and ritual argument; it is not an independent contemporary ethical endorsement of harming animals.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 78 — Prohibition of injury and its sacrificial qualification**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> निस्संकोचान्निषेधात् क्वचन फलतयाऽनूदितांहस्तु हिंसा रुन्धे सामान्यभङ्गे विधिरनुमितिरप्यत्र बाधादिदुःस्था । स्वल्पो दोषो विमृष्टे सुपरिहर इह क्रत्वनुग्राहके स्यादित्युक्तं सांख्यसक्तैः पशुहितवचनान्नेति शारीरकोक्तम् ॥ ७८ ॥
+
+**English translation of the root verse:** The general prohibition of violence is unambiguous. In a context where a specific ritual is enjoined and an animal's injury is mentioned in relation to its result, the injunction and prohibition require careful interpretation, not a facile inference abolishing one. Sāṃkhya-leaning critics argue that a small fault may be tolerated as an accessory to a greater ritual benefit; the Vedāntic response invokes scriptural statements concerning the animal's good, rather than granting that ritual duty is inherently sinful.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The commentator raises a difficulty concerning acts involving the taking of life. There is a general prohibition against injury, conventionally expressed as:
+
+> न हिंस्यात् सर्वा भूतानि।
+
+“One should not injure living beings.”
+
+Yet sacrificial passages enjoin the use of an animal in a specified rite, for example:
+
+> अग्नीषोमीयं पशुमालभेत।
+
+“One should take the animal for the Agnīṣomīya rite.”
+
+A further passage associated with the *Śyena* rite is construed as addressing one who desires the death of an enemy. If that rite is prescribed, does it follow that the desired injury is not blameworthy? The distinction first presented is that an injunction prescribes the ritual means in relation to a pre-existing desire; it does not, merely by prescribing a means, turn the enemy's killing into a commanded moral end. Injury resulting as the desired fruit of such an undertaking accordingly falls under the prohibition. By contrast, the specified animal act in a rite is presented as a constituent ritual component, rather than as the independent result for which the rite is undertaken.
+
+One school attempts to reconcile the texts by claiming that the fault attached to an animal rite is small and can be expiated, while the promised good result is greater. The commentator then states the preferred Vedāntic explanation by reference to the Brahma-sūtra's treatment of alleged impurity in sacrifice. The animal's ritual destiny is declared beneficial by scripture, comparable in the traditional argument to a painful medical incision that serves the patient's ultimate good. On that account, the scripturally defined rite is not treated as culpable injury in the sense of the general prohibition. This is a report of the text's hermeneutical argument concerning ancient sacrifice, not an independent ethical judgment about harming animals.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.78 — Prohibition, sacrificial injury, and ritual differentiation**
+
+**Sanskrit mūla**
+
+> निः संकोचात् निषेधात् क्वचन फलतयाऽनूदितांहस्तु हिंसा  
+> रुन्धे सामान्यमङ्गे विधिः अनुमितिरप्यत्र बाधादि दुःस्था ।  
+> स्वल्पो दोषो विमृष्टे सुपरिहर इह ऋत्वनुग्राहके स्यात्  
+> इत्युक्तं सांख्यसक्तैः पशुहितवचनान्नेति शारीरकोक्तम् ॥ ७८ ॥
+
+**English translation of the verse**
+
+A general prohibition against injury applies without restriction where injury is merely presupposed as a desired result, as in hostile rites. But where a specific Vedic injunction prescribes an act as an auxiliary of sacrifice, that injunction restricts the general prohibition. An inference that sacrificial killing must therefore be sinful is defective through sublation and limiting conditions. Nor is the Sāṃkhya-inclined compromise—that there is a small, removable fault outweighed by the sacrifice—acceptable, for the Brahmasūtra rejects impurity here on the strength of scriptural statements concerning the good of the sacrificial animal.
+
+**English translation of the commentary**
+
+The general rule **न हिंस्यात् सर्वभूतानि**, “one should not injure any being,” prohibits injury. In the Śyena rite, however, the enemy's destruction is not itself commanded as a righteous act; it is mentioned as the result desired by the performer. Thus the harmful result remains within the scope of the general prohibition, and responsible teachers do not undertake the rite merely because a Vedic passage describes its procedure.
+
+The case of the Agnīṣomīya animal offering is different. A specific Vedic injunction, **अग्नीषोमीयं पशुम् आलभेत**, prescribes the relevant act as an integral auxiliary of the Soma sacrifice. Because the act is specifically enjoined, it is not simply an instance falling under the unrestricted general prohibition.
+
+An inference that “this is injury, therefore it must generate sin” is blocked by stronger śāstric authority and contains an *upādhi*: prohibitedness, not the bare physical appearance of injury, is what would make an act sinful in this context. The commentary cites the Gītā's assurance **न हि कल्याणकृत् कश्चित् ...**, that one who performs what is good does not come to ruin, and the Brahmasūtra principle **अशुद्धमिति चेत् न शब्दात्**, “if it be objected that there is impurity, no, because of scripture.”
+
+Some Sāṃkhya-oriented interpreters say that the sacrificial act does involve a slight sin but that the fault is small and can be removed by expiation while the rite as a whole must still be performed. The commentary rejects this compromise as inconsistent with the śāstric account, citing also the traditional maxim **तस्मात् यज्ञे वधोऽवधः**, “therefore the killing in sacrifice is not [ordinary prohibited] killing.” Detailed discussion is referred to the Śrībhāṣya and its commentaries.
+</details>

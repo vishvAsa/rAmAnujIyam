@@ -3524,3 +3524,146 @@ title = "003 बाह्याक्षेभ्योऽन्य आत्म
 
 इत्य् आत्मन इन्द्रियाद्य्-अतिरेकः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.73. The self is distinct from senses, mind, life-breath, and knowledge (verse 3)**
+
+**Mūla — Devanāgarī**
+
+> बाह्याक्षेभ्योऽन्य आत्मा तदखिलविषयप्रत्यभिज्ञातुरैक्यात्  
+> कर्तुः स्मृत्यादिकार्ये करणमिति मनो मानसिद्धं ततोऽन्यत् ।  
+> प्राणास्तङ्घातरूपा वपुरुदितनयान्न ध्रुवं चेतयन्ते  
+> ज्ञानं च ज्ञातृधर्मः क्षणिकमपि च वस्तेन नास्यात्मभावः ॥ ३ ॥
+
+**Translation of the mūla**
+
+The self differs from the outer senses because the one who recognizes the objects of all those senses is one. The mind is established by inference as an instrument employed by an agent for remembering and related operations; therefore that agent differs from it. The vital breaths, being composite, are certainly not conscious, for the reasons already given against the body. Knowledge too is an attribute of a knower and, besides, is momentary; therefore it is not itself the self.
+
+**Translation of the author's commentary**
+
+Some say: cognition of colors, for instance, accompanies the presence of the eye and disappears with its absence; consequently cognition belongs to the eye itself. Common expressions likewise say “the eye sees,” and we speak of wind as agreeable to touch or a sound as disagreeable to hearing. When senses are impaired, one thinks “I am impaired,” and one thinks otherwise when they are sound. Recognition of something experienced by several senses can arise from diverse stored impressions, conditioned by their shared participation in one body. This would explain the recognition of causes and other relationships. “I see,” “I hear,” and similar statements would follow because all the senses are instances of the subject “I”; they share one mouth through which their activity is expressed and one body through which they act. Ordinary people therefore speak as though there were a single experiencer. One could even infer, “The eye is the seat of apprehension of color, because it is an eye; what is not such a seat is not an eye, as in other cases,” with equivalent inferences for the ears and so on.
+
+The reply begins, “Different from the outer senses.” The difficulty of explaining recognition between parts, already presented for bodily parts, applies with equal force to the senses. The eye and the other senses have restricted objects—colors, sounds, and so forth—yet one subject recollects them together: “I who saw am also the one who hears.” If one alleges that “that person” and “this person” misleadingly identify two subjects, there would have to be some other, deluded subject, not merely the alleged two, for neither distinct subject could misconstrue its own identity in the required way. The cognition also positively distinguishes: “I, one, know by means of several senses.” Nobody normally thinks “I am an eye.” Since the theorist who makes the senses selves still has to explain the body-self cognition “I am stout,” it would be simpler on that basis to take the body as the self. Sensory dependence of experience is fully explained by the senses being instruments. Hence the more accurate judgment: “I see by the eye; I hear by the ear.” “The eye sees” is secondary usage. So too “I am impaired” means “I am impaired through my eye,” not the impossible “I, the eye, do not exist.” A destroyed sense cannot apprehend its destruction because it no longer exists; an undestroyed sense cannot apprehend the destruction as its own. At best, one sense might apprehend the absence of another, but that does not establish the lost sense as the “I.” Otherwise the expression “I am deprived of a hand” would make hands selves. Indeed no one sense can know the presence or absence of another in this way, since such a thing is not a direct object of it. Nor does inference help: what can be inferred by the absence of color-cognition is the lack of the instrument that gives such cognition. Hence one knowing “I” is established as apprehending the several objects through distinct instruments.
+
+The proposed diversity of impressions also requires explanation. If one self can store a memory-inducing potency in another self, all selves ought to remember one another's experience. If the reply limits this to subjects within the same body, intestinal worms would remember their host's experiences. If those worms are said to occupy another body, it remains unexplained why separate organs sharing one body should recognize each other's experience, and simple nearness would be the same in the relevant cases. Suppose a common repository of impressions within the heart and the unity of the body make the difference. There is no evidence for the imagined repository, and several truly distinct “I”-subjects do not become one because they occupy one organism. It is preferable, following direct experience, to accept one “I” as the substratum of impressions derived through all the senses. Nor is there evidence that teaching, movement, or some sort of mutual instruction transfers impressions between the senses. The alleged exchanges between five sensory selves are attractive only before critical examination.
+
+A supposed judgment of identity from sharing a body might belong either to the senses occupying it or to other observers. It cannot belong to the senses themselves, which on this theory lack knowledge of one another; inference would reveal their distinction, and nobody experiences the identity judgment “I am both the eye and the ear.” Nor can the outsider make such a judgment, since analogy with the alleged plurality within his own body would lead him to infer plurality in the other's body. Purely negative inferences assigning awareness to senses are vitiated by overextension and other defects. If one and the same subject could be the seat of all forms of apprehension, what objection remains to our doctrine? The very distinctions of blindness and deafness would otherwise become incoherent. The eye and other senses are established, by the means of knowing their nature, as instruments of knowledge; contrary inferences conflict with the very evidence establishing their subject.
+
+A second objector concedes a self distinct from body and external senses, but identifies it with the mind. The mind is distinct from the physical body, and its unity accounts for recognition; since it is not itself an aggregate, the earlier alternatives about consciousness in individual members do not apply. To postulate yet another self would be gratuitous, and the phrase “my mind” must be explained away. The answer begins, “an instrument of the agent.” Is the identity of mind with remembering agent to be established, or that of agent with mind? Not the former: mind is established as distinct and instrumental either through inference or through scripture, which would itself defeat the proposed identity. Nor the latter, for no means of knowledge demonstrates that a person uses himself as his own instrument in the act of remembering. If someone accepts an instrument but denies the agent, the mind cannot thereby become the knower once knowing agency as such is denied. If only a knower distinct from mind is denied, something merely postulated cannot displace the independently established knower. If one accepts the agent but eliminates the instrument, one proves not that mind is self but that mind is nonexistent; that conclusion too is impossible where evidence for mind exists.
+
+Another opponent says that bodily, sensory, and mental activity depend on the vital breath. The word “self” is sometimes used of breath, and “breath” sometimes of self. The continuance and departure of breath mark life and death. In deep sleep, breathing continues although knowledge is absent because the necessary conditions for knowledge are missing. Therefore the possessive phrase “my breaths” can be explained away. Against this view, “the vital breaths” applies the arguments previously given against identifying the body with the self. A stronger apparent objection rests on the scriptural declaration:
+
+> प्राणोऽस्मि प्रज्ञात्मा ।
+
+“I am the vital breath, the conscious self.” The mūla says “certainly” to emphasize the firmness of its rejection. Causing the activity of body and senses is not a unique indicator of selfhood. The interchangeable use of “self” and “breath” reflects words with different applications; speaking of life and death in relation to breathing makes sense even when the person differs from breathing. “I am the vital breath” indicates the self qualified by breath. Other texts apparently identifying self with air should likewise be interpreted in context. The Sāṅkhya–Yoga position here is also rejected.
+
+Yet another view says that body, senses, and so forth are not the enjoyer, but neither is there an additional eternal entity. During deep sleep, none of them is observed enjoying. If enjoyment occurs only where there is cognition, let cognition itself be enjoyer. Its enjoyment consists simply in awareness of agreeable and disagreeable objects, whose diversity may be accidental; therefore unseen karmic causes need not be admitted. Nor is there proof of a stream of objectless cognition in deep sleep; waking may arise from diverse conditions, or by chance. Buddhists similarly identify the self with the beginningless stream of consciousness appearing in the form of a subject, explaining “I know” through foundational consciousness (*ālaya-vijñāna*) or by positing a fictitious support, while rejecting an additional self as contradicted. The mūla answers both views together with “knowledge.” Everything's establishment depends on awareness, and awareness itself is apprehended as the quality of a knower. Knowledge does not itself enjoy anything: even knowing agreeable or disagreeable objects does not make cognition the enjoyer. The one who judges “my enjoyment” is the knower, and agreeableness and disagreeableness are determined relative to that subject. One cannot contradict experience with an unobserved hypothesis. The foundational consciousness is unproved. By what evidence could the experienced knower be negated? The objection that attribute and substrate cannot coexist has already been answered at the beginning of the treatise. Nor does supposed impossibility of one enduring recognizer undermine the self, because the momentariness of everything has already been refuted, and the assertion that all except knowledge is unreal will be refuted later. Nonperception cannot contradict an immediately recognized self without satisfying the conditions for valid negative cognition. And since knowledge itself is momentary whereas the self recognizes experiences across times, knowledge is not the self. [End of verse 3: The distinction of the self from sense, mind, breath, and cognition.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 3 — The self is distinct from the senses, mind, vital breath, and cognition (scans 98–99)**
+
+Having shown the distinction from the body, the author turns to the senses. These are commonly distinguished as external and internal faculties. The individual self is not simply any one of the external sense organs. Someone sees an object through the eye and later feels it through touch, and can then recognize: “I am now touching the very thing I saw.” The recognizer is one agent connecting the two experiences. If the eye and the skin, considered separately, were themselves the perceiving selves, there would be no single subject to perform that cross-sensory recognition. The unity of recognition establishes a subject distinct from the external senses.
+
+The mind (*manas*) is not the self either. The mind functions as an instrument in acts such as recollection. Memory is an act accomplished by an agent through an appropriate instrument; the existence of a cognitive instrument should not lead us to identify the instrument with the one who employs it. The commentator next considers vital breath (*prāṇa*). Breath operates as a bodily function that maintains the organism, and it may be referred to collectively even though several physiological operations are recognized. It is not proved conscious merely by its importance or by its regular activity. The movements of breath are not themselves sufficient to account for the subject who knows and judges those movements.
+
+The final and subtler candidate is *jñāna* (knowledge or cognition). Why not equate the self with knowledge itself? The answer is that, in the present doctrine, knowledge is a *dharma* or attribute, not an independent self possessing that attribute. Even when the words “self” and “knowledge” stand in a very close relation, one must distinguish the conscious subject from its character as a knower. Knowledge itself is not proved to be the substantive agent by the fact that it reveals an object; the self, by virtue of possessing knowledge, apprehends the object. Statements that appear to equate consciousness and self have to be interpreted with this distinction in view.
+
+The source's concluding analogy says that just as there is no useful reason to posit fire apart from all fiery manifestation when the subject under discussion is merely the hot iron, the question in the present case must be formulated carefully: one cannot discard the self simply by redescribing an attribute as its subject. The connected discussion continues in the following verse. **The Sanskrit mūlam of verse 3 has not been included in full because the scan's line breaks and letter forms do not yet support a reliable independent transcription.**
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.3 — The self is distinct from the external senses, mind, vital breaths, and cognition**
+
+**Sanskrit mūla**
+
+> बाह्याक्षेभ्योऽन्य आत्मा तदखिलविषयप्रत्यभिज्ञातुरैक्यात्  
+> कर्तुः स्मृत्यादिकार्ये करणमिति मनो मानसिद्धं ततोऽन्यत् ।  
+> प्राणाः सङ्घातरूपा वपुरुदितनयान्न ध्रुवं चेतयन्ते  
+> ज्ञानं च ज्ञातृधर्मः क्षणिकमपि च वस्तेन नास्यात्मभावः ॥ ३ ॥
+
+**English translation of the verse**
+
+The self is other than the external senses, because the recognizer of the objects of all those senses is one. The mind, being an instrument for such effects as memory belonging to an agent, is established by valid cognition as other than that agent. The vital breaths, being aggregates, certainly cannot be conscious, by the same reasoning already stated regarding the body. Cognition is a property of the knower; moreover, according to you it is momentary. Therefore cognition cannot itself be the self.
+
+**English translation of the commentary**
+
+This verse says that the self is distinct from the senses, the mind, and the vital breath. It also begins the explanation, continued in the next verse, that the self is distinct from cognition.
+
+**Syntactical explanation.** The self is **बाह्याक्षेभ्योऽन्यः**, distinct from the external senses, because **तदखिलविषयप्रत्यभिज्ञातुरैक्यात्**, the person who recognizes the objects belonging to all those senses is one. The self is the agent. The mind is **स्मृत्यादिकार्ये करणम्**, an instrument in the production of memory and similar cognitions, and therefore **कर्तुः अन्यत्**, distinct from the agent; this is established by valid means of knowledge. A single thing cannot be both the instrumental cause and the agent in one and the same act in the relevant sense. The **प्राणाः**, vital airs, are aggregates and, by the reasoning stated concerning the body, cannot be conscious subjects. And cognition is **ज्ञातृधर्मः**, a property of the knower; in the Buddhist opponent's doctrine it is also momentary. Therefore it cannot itself be the self.
+
+The purport is that the senses, mind, vital breath, and cognition do not possess selfhood. We shall examine the matter in objection-and-reply form.
+
+**Refutation of the view that the senses are the self**
+
+**Objection.** The senses themselves are the self. When the senses function, cognition arises; when they do not function, cognition does not arise. Hence cognition must reside in the senses. Ordinary usage also supports this: **चक्षुः पश्यति**, “the eye sees,” and similar expressions. When a sense is defective, I am defective; when the senses are complete, I am complete. Such experience proves that the senses are the self.
+
+One may object that if the senses are many, how can one sense remember an object experienced by another? The reply is that, because these senses belong to one body, an impression (*saṃskāra*) produced by the experience of one sense can cause memory in another. Nor need one ask how the single word **अहम्**, “I,” can denote eye, ear, and all the other senses; it may denote the collection of all of them. Though the senses are many, the body and face are one, so the world treats the speaker and actor as one person. Inference too is said to support the view. Thus, the opponent reasons that the eye is the locus of apprehension of colour because it is an eye, and so forth. Hence the senses are the self.
+
+**Reply.** This doctrine is untenable. The same difficulty already raised against making each bodily limb a self applies here. If the senses were separate selves, how could one remember through one sense what had been experienced through another? Each sense has its determinate object - colour for the eye, sound for the ear, and so forth - but the one who remembers and connects these experiences is the same. We experience: “I who saw the colour am the very one who now hears the sound” - **योऽहं द्रष्टा स एव शृणोमि**. The seer and hearer are thus one, although eye and ear are distinct instruments. This establishes a self other than them. No one experiences “I am the eye” - **अहं चक्षुः**.
+
+**Objection.** The anvaya and vyatireka are clear: when the senses operate, cognition occurs, and when they fail to operate, cognition does not. Hence a sense is the self.
+
+**Reply.** That concomitance proves only that the senses are required for certain cognitions. Why should it prove that they are the substrate or knower? It is enough to regard them as instruments of cognition. Our actual experience is **चक्षुषा पश्यामि**, “I see by means of the eye.” The expression **चक्षुः पश्यति**, “the eye sees,” which treats the eye itself as the knower, is non-primary.
+
+**Objection.** Because of defect or completeness in the senses we experience **अहं विकलः**, “I am deficient,” or **अहं सकलः**, “I am complete.” Therefore the senses are the self.
+
+**Reply.** What is truly cognized is “I am deficient with respect to the eye” - **चक्षुषा विकलोऽहम्** - not “the deficient eye is I.” Moreover, a deficiency may amount to destruction of a sense. How could the destroyed sense itself remember its former deficiency? Thus the senses are not the self.
+
+**Objection.** Although there are many senses in one body, the body's unity causes the cognition “I, one person, see and hear.” Hence the experience **एकोऽहं बहुभिरिन्द्रियैरनुभवामि**, “I, one, experience through many senses,” is compatible with identifying the self with the senses taken together.
+
+**Reply.** The cognition “I am one” cannot belong to the senses themselves. How could one sense cognize as belonging to itself the cognition occurring in another? Nor does anyone suffer the illusion “I am the eye.”
+
+**Refutation of the view that the mind is the self**
+
+**Objection.** The self is certainly distinct from the gross body and external senses, but it is simply the mind. The mind is one, so the experience of oneself as one presents no difficulty. Nor is mind a mere aggregate of bodily parts, so the earlier alternatives - whether each part or the collection is the self - do not apply. Positing yet another self beyond the mind would be an unnecessary complication. Nor may one object from the expression **मम मनः**, “my mind,” because there the difference is between the mind qualified by body and senses and the pure mind itself. Therefore mind is the self.
+
+**Reply.** Is your claim that the mind, which is the instrument of memory, is not different from the agent of memory? Or that the agent of memory is not different from the mind? Neither alternative can be established. On the first alternative there is the defect called **धर्मिग्राहकबाध**, contradiction by the very means that establishes the subject: whatever scripture or inference establishes the mind establishes it precisely as something distinct from the knower. Thus one cannot deny its difference from the agent of memory. The second alternative is also impossible. If the remembering subject were the mind itself, the same entity would be both agent and instrument in producing its own memory. The agent is that which directs the causal factors; the instrument is the factor especially operative in producing the effect. In the same operation one cannot be both agent and instrument in that fashion. Hence mind is not the knowing agent. Vedāntins establish the mind through scripture; logicians commonly infer it.
+
+**Refutation of the view that the vital breath is the self**
+
+**Objection.** Are not the activities of body, senses, and mind produced by the vital breath? Scripture uses the word *prāṇa* for the self and even applies the word *ātman* to prāṇa. In the *Bhūmavidyā*, the word *prāṇa* is used with reference to the jīva. In ordinary life, too, a person is said to be alive when breath is present and dead when it is absent. Hence vital breath is the self.
+
+If one asks why cognition is absent during sleep though prāṇa remains present, the answer is that other causal conditions required for cognition are then absent. Further, the Upaniṣadic expression **प्राणोऽस्मि प्रज्ञात्मा** seems to identify prāṇa with the conscious self. If the objection is raised that expressions such as **मम प्राणाः**, “my vital breaths,” distinguish prāṇa from the self, such possessive usage can be treated as non-primary. Thus, the opponent claims, the prāṇa-self doctrine is unobjectionable.
+
+**Reply.** The vital air cannot be the self. The defects already stated against the doctrine that the body is the substrate of cognition can be applied here as well; the details were given under the first verse.
+
+**Objection.** The functions of body, senses, and mind arise because of prāṇa; when prāṇa is absent, they cease. Therefore prāṇa is the self.
+
+**Reply.** Just as prāṇa is a condition for bodily activity, time, Īśvara, and other factors are also conditions. From this fact alone one cannot identify prāṇa with the self.
+
+**Objection.** Scripture itself uses the word *ātman* for prāṇa. The *Kauṣītakī Upaniṣad* says:
+
+> प्राण एव प्रज्ञात्मा इदं शरीरं परिगृह्योत्थापयति
+
+“Prāṇa, the conscious self, takes hold of this body and raises it.”
+
+And the *Chāndogya* says:
+
+> प्राणो ह पिता
+
+“Prāṇa indeed is the father.”
+
+In such passages *prāṇa* refers to the jīva. Thus *prāṇa* and *ātman* have the same referent.
+
+**Reply.** In **प्रज्ञात्मा**, the word *ātman* is used for the prāṇa associated with, and dependent upon, a consciousness other than itself. In **प्राणो ह पिता**, the word *prāṇa* refers to the jīva who possesses prāṇa. These words have multiple contextual uses; such passages do not establish that the physical vital air is itself the self.
+
+**Objection.** We say that a person lives when prāṇa is present. Therefore prāṇa is the self.
+
+**Reply.** The self is not the only causal condition of biological life, and prāṇa likewise is only a condition. Merely being necessary for life does not make prāṇa the self.
+
+**Refutation of the view that cognition itself is the self**
+
+Some maintain that cognition itself is the self. During sleep, they argue, the body, senses, and other organs do not function. If those were themselves the experiencer, they could continue to experience even in sleep. If the reply is that they do not experience because cognition is absent, then cognition itself should be called the self. Cognition reveals agreeable and disagreeable objects; therefore it is the enjoyer, the experiencer. Even during sleep, according to this view, a series of cognitions continues without external objects. Hence cognition is the self. This is a Buddhist position; Buddhists identify the self with a stream or succession of cognitions.
+
+**Reply.** This cognition-self doctrine is also wrong. It is by cognition that objects are discriminated, but such cognition is experienced as a property belonging to one who knows. Cognition is the property of the knower denoted by “I”; cognition itself is not the enjoyer. Though cognition presents objects, enjoyment does not belong to cognition as such. The experienced state and the one who possesses that experience are distinct.
+
+Buddhists deny the relation of property and substrate and claim that there is no self distinct from cognition serving as its bearer. But *Jaḍa-dravya-sāra* verses 8-10 already established that a distinction between property and substrate must be admitted. The Buddhist thesis that all things are momentary was also refuted there. Therefore the claim that cognition itself is the self is untenable. A momentary cognition cannot be the enduring self, for then recognition such as “I who previously knew the pot am now seeing the cloth” would be impossible. Thus Svāmi establishes that the self is distinct from the senses, the mind, the vital breath, and cognition.
+</details>

@@ -706,3 +706,102 @@ title = "019 अव्यापित्वेऽपि पुंसोऽभि
 
 अतो न दोषः ॥ १९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.89. Simultaneous control of many bodies (verse 19)**
+
+**Mūla — Devanāgarī**
+
+> अव्यापित्वेऽपि पुंसोऽभिमतबहुवपुःप्रेरणे यौगपद्यं  
+> ज्ञानव्याप्त्योपपन्नं बहुषु च वपुषोंऽशेषु निर्वाह एषः ।  
+> यच्चादृष्टं क्रियां स्वाश्रययुजि तनुतेऽन्यत्र तत्कृद्गुणत्वादित्येतत्सिद्धसाध्यं विभुन इह हि तद्ब्रह्मणः प्रीतिकोपौ ॥ १९ ॥
+
+**Translation of the mūla**
+
+Even without omnipresence a person with extraordinary power can control many bodies simultaneously, through the extension of his knowledge; this also explains operation in many parts of a single body. The inference that unseen merit must produce activity only in something joined to its own substratum is no real objection. The relevant merit and demerit are the omnipresent Lord's pleasure and displeasure; the conclusion therefore proves only what we accept.
+
+**Translation of the author's commentary**
+
+An opponent argues that an accomplished yogin could not direct several bodies simultaneously if he were not omnipresent. “Even without omnipresence” replies. Does direction proceed through a second substance or through karma? In the first case there is no reason that a yogin cannot direct different bodies as an ordinary person uses his hands and feet simultaneously to wield a sword and move sandals. In the second case, how could karma assigned to the subject govern a distant body without proximity? Because knowledge extends, consciousness can operate in modes appropriate to several bodies at once even when its essential subject does not occupy all their locations. Making the essence pervade space serves no purpose beyond the governance already secured by extending knowledge.
+
+Would the same extension allow control of walls and every other object? Not without the extraordinary karma appropriate to directing them. A person who had the requisite power could direct a wall as well, just as some are said to enter another's body. Exactly this explanation applies when a soul located in one small region of its body directs many bodily parts at once. The rival inference holds that merit and demerit produce effects in objects joined to their own substratum, as heaviness operates in its own locus. But “that proves what is already established” because, in our account, merit and demerit refer to the pleasure and displeasure of the Lord, who is everywhere. Scripture says:
+
+> शुभे त्वसौ तुष्यति दुष्कृते तु न तुष्यतेऽसौ परमश्शरीरी ।
+
+“He, the supreme indwelling person, is pleased by good action and not pleased by wrong action.”
+
+> न च प्रीतेरपूर्णत्वं न च कोपात्सदुःखता । फलप्रदित्सारूपत्वादुभयोरपि कर्मणोः ॥
+
+“His pleasure does not imply incompleteness nor his displeasure suffering, because each consists in the intention to grant the relevant fruit of action.” Hence no objection remains. [End of verse 19.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 19 — Arguments for the all-pervasiveness of the jīva fail (scans 116–117)**
+
+Magnitude may be classified as infinite or pervasive, atomic, and intermediate. If the self were of intermediate magnitude, the opponent says, it should perish, since things of such measurable magnitude undergo production and destruction. If it is atomic, it must be located in a minute part of the body, and sensations of pleasure and pain should not arise simultaneously throughout the organism. Further, sages such as Saubhari are said to have assumed many bodies at once through yogic power and enjoyed experiences through them. Such things, it is claimed, would be impossible for an atomic self but easy for an all-pervading self.
+
+The answer distinguishes the self's spatial size from the reach of its attributive consciousness. A self need not fill every part of its body in order to direct the several members at once. Its *dharma-bhūta-jñāna* can expand and reach the many bodily parts. The same expansive operation of consciousness makes intelligible the simultaneous direction of several bodies by a yogic self. To explain these effects, it is not necessary to ascribe omnipresence to the self itself.
+
+A second argument invokes *adṛṣṭa*, the unseen potency of merit and demerit. The logician proposes the inference that *adṛṣṭa*, as a quality capable of producing an action, must act on what stands in contact with its substrate, just as heaviness moves an object in relation to the heavy thing. Activities favorable or unfavorable to a particular person may occur far away, even in foreign lands; those activities are connected causally with that person's merit and demerit. If the self, which possesses these qualities, is confined to a small bodily region, how can the causal potency reach distant things? A cause and its effect, it is said, must have some relevant connection. On the logician's view, making the self omnipresent secures that connection.
+
+The reply accepts the need for an intelligible causal relation but denies that it requires an omnipresent *individual* self. The Supreme Lord, who is present everywhere, is the presiding regulator of karma. He connects the merit and demerit belonging to the finite self with the circumstances in which their consequences are to appear. In the ultimate administration of karma, what is experienced as reward or punishment is the Lord's gracious or disciplinary determination in accordance with the actual deeds of the agent. In this manner, the individual may remain atomic and its deeds may remain its own, while their consequences occur in distant places. The premise of the opponent's inference has thus been accommodated without its proposed conclusion. The inference is afflicted by the defect of proving what is already allowed (*siddha-sādhana*), and there is no need to make individual selves omnipresent. This concludes verse 19.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.19 — An atomic jīva can govern many bodies through the expansion of cognition**
+
+**Sanskrit mūla**
+
+> अव्यापित्वेऽपि पुंसोऽभिमतबहुवपुः प्रेरणे यौगपद्यं  
+> ज्ञानव्याप्त्योपपन्नं बहुषु च वपुषोंऽशेषु निर्वाह एषः ।  
+> यच्चादृष्टं क्रियायां स्वाश्रययुजि तनुतेऽन्यत्र तत्कृद्गुणत्वात्  
+> इत्येतत् सिद्धसाध्यं, विभुन इह हि तत् ब्रह्मणः प्रीतिकोपौ ॥ १९ ॥
+
+**English translation of the verse**
+
+“Even though the self is not all-pervasive, its simultaneous directing of many desired bodies is intelligible through the pervasion of its cognition; the same explanation applies to the many parts of a single body. And the argument, ‘An unseen potency, because it is a quality producing action elsewhere, produces that action only in something connected with its own substrate,’ merely proves what is already admitted. For in our system that unseen potency is the favor or displeasure of the all-pervasive Brahman.”
+
+**English translation of the commentary**
+
+An objection is raised: if the jīva is not all-pervasive, how could sages such as Saubhari, by yogic power, simultaneously control many bodies? How can a minute self be related to many bodies at once? This seems to require that the self be all-pervasive.
+
+The answer is that the self is indeed atomic, as scripture establishes. Nevertheless Saubhari and others can simultaneously direct many bodies through the expansion of *dharmabhūta-jñāna*, the self's attributive cognition. Just as one person can at the same time use his hands and feet to hold or manipulate several objects such as a knife and sandals, so an atomic self need not have direct substantial conjunction with every body in order to relate to them; its cognition, which is itself a substance according to this system, can extend to them.
+
+Even on the theory of an all-pervasive self, mere spatial presence of the self would not explain control. If mere contact of an all-pervasive self were enough, the self would equally have to sustain and govern walls and every other object with which it is spatially connected. Thus even the all-pervasive-self theory must appeal to cognition to explain the special relation of ownership and control.
+
+**Objection.** If cognition is enough for control, then by extending its cognition a jīva should also be able to govern walls, pots, and other external things.
+
+**Reply.** Wherever a jīva possesses the relevant karmic conditions for governing even a wall, pot, or other object, such governance is indeed possible. Phenomena such as *parakāya-praveśa*, entry into another body, illustrate this principle.
+
+**Objection.** Is there a more ordinary example of this mode of explanation?
+
+**Reply.** Yes. Even when a jīva is accepted as atomic and located in one region of the body, Vedāntins explain its simultaneous direction of the body's many parts through cognition. Cognition spreads to the various limbs and establishes the relevant relation with them, enabling the self to sustain and direct them. The explanation for many bodies is of the same kind.
+
+The Naiyāyika then argues from *adṛṣṭa*, unseen merit and demerit. A quality such as heaviness produces action in something connected with its own substrate: the heaviness inhering in a stone can make cotton attached to that stone fall. In the same way, merit and demerit, being qualities of the self that cause effects outside their immediate substrate, should produce those effects only in things connected with the self. If the self is atomic, many distant events produced by its merit or demerit would occur in things with which the self has no conjunction. Therefore, the Naiyāyika concludes, the self must be all-pervasive.
+
+Svāmi answers that the proposed rule is acceptable to the Siddhāntin, so the inference is *siddha-sādhana* - it establishes what is already admitted. In this system, *adṛṣṭa*, merit and demerit considered as causal moral potency, is ultimately the Lord's favor or displeasure in relation to the jīva's acts. Its substrate is Bhagavān, who is all-pervasive. There is no place unconnected with Him. Hence the principle that an unseen causal factor acts only where there is connection with its substrate causes no difficulty.
+
+As authority, the commentary cites the ancient statement quoted in the *Sarvārthasiddhi*:
+
+> शुभे त्वसौ तुष्यति दुष्कृते तु न तुष्यतेऽसौ परमः शरीरी
+
+“At a good act that Supreme indwelling Lord is pleased; at an evil act He is not pleased.”
+
+**Objection.** If pleasure is admitted in Bhagavān, He would not be complete, because ordinary pleasure arises when an unfulfilled desire is satisfied. If anger or displeasure is admitted in Him, sorrow would also have to be admitted, since anger in worldly beings arises from pain. His possession of all desired things would therefore be compromised, and He would become subject to sorrow.
+
+**Reply.** Svāmi gives the following verse:
+
+> न च प्रीतेरपूर्णत्वं न च कोपात् सदुःखता ।  
+> फलप्रदे सरूपत्वात् उभयोरपि कर्मणोः ॥
+
+“Pleasure does not imply incompleteness, nor does displeasure imply sorrow, because both are forms of willingness to grant the fruits of the two kinds of action.”
+
+Here “pleasure” means the Lord's will to grant the fruit of merit, and “displeasure” means His will to grant the fruit appropriate to demerit. They do not arise from any need of His own. Therefore His completeness is untouched, and His “anger” does not imply suffering. These divine volitions arise with reference to the jīva's karma and introduce no defect into Bhagavān.
+</details>

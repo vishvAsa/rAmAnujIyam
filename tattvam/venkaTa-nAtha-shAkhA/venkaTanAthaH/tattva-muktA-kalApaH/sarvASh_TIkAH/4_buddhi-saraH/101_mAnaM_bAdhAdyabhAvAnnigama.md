@@ -210,3 +210,82 @@ title = "101 मानं बाधाद्यभावान्निगम"
 अप्रामाण्य-[[शङ्कानिर करण|शङ्का-निराकरणं]] मीमांसा [[सिभ्यती (द्धम्|सिध्यति (सिद्धम्)]] इत्याह मति-कलुषेति ॥  
 इति वेद-प्रामाण्यम् ॥ १०१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.326. Buddhi-sara, verse 101**
+
+**Mūla — Devanāgarī**
+
+> मानं बाधाद्यभावान्निगम इतरवद्वक्तृदोषस्तु नास्मिन्  
+> बाधोऽप्यस्यानुमाद्यैरपि न हि सुवचस्तद्बलेनैव बाध्यैः ।  
+> संदिग्धा नात्र बुद्धिर्न च न समुदिता तेन विज्ञानसिद्धावुत्सर्गाम्नानमेतन्मतिकलुषजयः स्याच्च मीमांसयैव ॥ १०१ ॥
+
+**Translation of the verse**
+The Veda is a means of knowledge like other trustworthy utterances, for no defect in its production or subsequent refutation is present. It has no fault belonging to an author. Nor can inference and similar means validly overturn it, since their own claims are subject to its authority. The cognition it yields is neither intrinsically doubtful nor nonexistent. Consequently its validity follows the general rule; the removal of intellectual impurities that obstruct it is the work of Mīmāṃsā.
+
+**Translation of Vedānta Deśika's commentary**
+An opponent, unable to maintain that scriptural statements signify the entirely featureless Brahman, now says that the Veda is not an authoritative means of knowledge at all. The verse rejects this with “A means of knowledge.” The proof is: “The Veda is a means of knowledge, because it is a sentence free from defects in its causes and from defeating cognitions, like an acknowledged valid utterance.” The reason is not unestablished through an alleged absence of its restricting qualification. In the case of the Veda there is no defect of an author precisely because it has no author.
+
+Nor can inference supply a defeating cognition, for when inference conflicts with authoritative scripture in matters within the latter's sphere, it is the inference that is discredited. This is “Its defeat cannot be well asserted through inference.” If the opponent claims that one revealed text defeats another, he has already conceded the authority of revealed language by relying upon it. If instead the proposed defeater is a text of remembered tradition (*smṛti*), its authority is derivative from the Veda and cannot override its Vedic ground. The *Śārīraka* discussion of conflicting smṛtis establishes that a smṛti which actually conflicts with the Veda lacks authority, particularly when there are smṛtis harmonious with the Veda. A statement of ordinary human origin, in turn, does not establish matters beyond the ordinary domain and cannot overturn the Veda's extraordinary subject matter.
+
+Perhaps the opponent concedes that the Vedic cognition is not contradicted, but calls it doubtful and therefore invalid. That too is rejected, since its cognition does not intrinsically take the form of doubt; this is “Not doubtful.” Nor can the opponent claim the Veda causes no cognition at all and thereby fails because of nonproduction: it does produce understanding, as “Nor is it unarisen” indicates.
+
+Once a cognition exists, its intrinsic prima facie validity follows the general principle of the natural validity of knowledge. Consequently the Vedic sentence is authoritative by the general rule. The precise examination of its wording and the removal of misconceptions about its validity are accomplished through Mīmāṃsā. Thus concludes the defense of the authority of the Veda (101).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 101 — Knowledge conveyed by the Veda is normally valid**
+
+**Sanskrit mūlam (independent Devanāgarī witness):**
+
+> मानं बाधाद्यभावान्निगम इतरवद्वक्तृदोषस्तु नास्मिन्  
+> बाधोऽप्यस्यानुमाद्यैरपि न हि सुवचस्तद्बलेनैव बाध्यैः ।  
+> संदिग्धा नात्र बुद्धिर्न च न समुदिता तेन विज्ञानसिद्धा-  
+> वुत्सर्गाम्नानमेतन्मतिकलुषजयः स्याच्च मीमांसयैव ॥ १०१ ॥
+
+**English translation of the verse:** The Veda, like other valid sources of knowledge, is authoritative in the absence of defeating conditions and the like, and it does not suffer from defects in an individual speaker. Its refutation by inference or similar means cannot readily be asserted, since those very means may be defeated by its force. The cognition arising here is neither intrinsically doubtful nor altogether absent. When understanding has occurred, the ordinary principle concerning cognition's validity applies; *Mīmāṃsā* serves to overcome impediments and confusions of interpretation.
+
+**Kannada Subodhinī exposition (existing English working rendering; full source collation still required):**
+
+The next inquiry concerns scriptural validity. The passage argues that the Veda cannot be displaced simply by an inference brought against it, for the inferred conclusion is itself open to defeat when opposed by a stronger scriptural cognition in its proper domain. The hearer's cognition on understanding a Vedic passage is not inherently a mere doubt, nor is it true that no cognition arises at all. Once cognition has arisen, its validity is initially accepted under the general rule governing knowledge.
+
+What, then, is the use of *Mīmāṃsā*, the investigation of scriptural meaning? Its task is to remove uncertainties and obstacles that arise in the mind, not to manufacture validity that scripture intrinsically lacks. A doubt removed by inquiry need not show that the original source was by nature incapable of informing us.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.101 — The Veda is valid because no defeater or causal defect applies**
+
+**Sanskrit mūla**
+
+> मानं बाधाद्यभावात् निगम इतरवत्, वक्तृदोषास्तु नास्मिन्  
+> बाधोऽप्यस्यानुमाद्यैरपि न हि सुवचः तद्वलेनैव बाध्यैः ।  
+> सन्दिग्धा बालबुद्धिर्न च न समुदिता, तेन विज्ञानसिद्धौ  
+> उत्सर्गान्मानमेतत् मतिकलुषजयः स्याच्च मीमांसयैव ॥ १०१ ॥
+
+**English translation of the verse**
+
+The Veda is a pramāṇa, like other accepted testimony, because no sublating cognition or comparable defect is present; nor is there in it a speaker’s defect. It cannot properly be said to be sublated by inference or the like, for those very means are themselves liable to sublation by its authority. The cognition arising from it is not merely doubtful, nor does it fail to arise. Therefore, since knowledge is in fact produced, the Veda is by default valid; and impurities of understanding are overcome through Mīmāṃsā itself.
+
+**English translation of the commentary**
+
+Svāmi now establishes the authority of the Veda. The Veda is a valid means of knowledge because neither a defect in its cause nor a subsequent defeating cognition is available. In this respect it is like the trustworthy testimony of an acknowledged reliable speaker.
+
+The suggested inference is: “The Veda is a pramāṇa, because, being a sentence, it is free from causal defect and from a sublating cognition.” The opponent asks why causal defect should be absent. The reply given in the commentary is that the first promulgator of the Veda is Bhagavān, who is free from error, inattention, laziness, deception, and the other defects that can make speech untrustworthy. Hence no defect belonging to a speaker can be invoked against the Veda.
+
+Could an inference sublate a Vedic statement? No. An inference contrary to the Veda is itself overruled by the Veda and therefore cannot serve as its defeater. Similarly, a smṛti opposed to śruti is rejected because the smṛti itself is dependent upon Vedic authority. A defective dependent source cannot overturn its own foundation.
+
+Could one Vedic sentence sublate another? If that were granted, the opponent would already have accepted Vedic authority, and the discussion would then be about reconciliation within the Veda rather than about whether the Veda is a pramāṇa at all.
+
+Nor can an ordinary human statement defeat the Veda concerning matters that lie outside the proper scope of ordinary human testimony. Such speech simply does not range over the same supersensible subject matter.
+
+Another objection says that Vedic cognition is merely doubtful and hence not valid. The reply is that Vedic cognition is in fact determinate, not merely a state of doubt. Still another says that no cognition is generated by the Veda at all. That is contradicted by direct experience: hearers do in fact acquire determinate cognition from Vedic sentences.
+
+Since cognition ordinarily presents itself as valid unless a specific defect is established, Vedic cognition likewise enjoys that default validity. Where a particular doubt arises concerning construction, context, apparent conflict, or intended meaning, Mīmāṃsā reasoning removes the doubt. Thus Mīmāṃsā does not create Vedic validity; it removes obstacles to the proper ascertainment of a validity that is already present.
+
+The commentary notes that *pramāṇa* may denote both a true cognition and the instrument that produces it. In the verse, the phrase concerning the production of knowledge is to be connected with both aspects: because the Veda produces knowledge, and because there is no established defect or defeater, it is to be accepted as a pramāṇa.
+</details>

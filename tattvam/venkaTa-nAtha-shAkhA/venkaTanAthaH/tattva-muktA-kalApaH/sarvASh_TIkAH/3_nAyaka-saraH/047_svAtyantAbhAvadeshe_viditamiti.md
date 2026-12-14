@@ -876,3 +876,159 @@ title = "047 स्वात्यन्ताभावदेशे विदि
 न तद् बाधकम् इत्य् अर्थः ॥  
 इति स्वात्यन्ताभाव-सामानाधिकरण्य-रूप-साध्य-भङ्गः ॥ ४७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.192. Nāyaka-sara, verse 47**
+
+**Mūla — Devanāgarī**
+
+> स्वात्यन्ताभावदेशे विदितमिति यदि स्थाप्यमिष्टं क्वचित्तत्तत्रैवेति त्वशक्यं क्वचिदपि न तथा ह्यस्ति सिद्धान्तसिद्धिः ।  
+> बाधश्चास्मिन्नुपाधिस्समधिगतदशादेशकालाद्युपाधौ  
+> नासौ साध्योऽत्र मानं निखिलमपि यतस्तद्विधानैकतानम् ॥ ४७ ॥
+
+**Translation of the verse**
+
+Suppose the conclusion is that a thing is apprehended where its own absolute absence obtains. Where this is meant merely of some appropriate place, it is already accepted. If it is meant that the thing is apprehended **only there**, it is impossible: no such thesis is ever established. Further, the fact of being contradicted, under conditions of ascertainment such as place, time, and circumstance, would itself be the limiting condition of the reason. Nor can contradiction itself be the conclusion here, because every means of knowledge is directed to establishing the contrary, namely the world's existence.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author next considers another possible meaning of the proposed conclusion: “It is apprehended in the locus of its own absolute nonexistence.” If “in some place” is the meaning, it only proves what is already admitted. All things, through special conjunctions of circumstances, can be superimposed in locations where they are actually absent; this very possibility allows a provisional opposing thesis to arise in any subject. Hypothetical cognition born of an assumed mark may universally evoke something undesirable where no evil actually exists. Precisely because of that dislocation it ends in mistaken apprehension. The point of the verse's “in some place” is therefore that the conclusion is already granted.
+
+The opponent replies that he wishes to establish apprehension **only** in the place of a thing's absolute absence, rather than merely at some time or place. This is answered by “only there.” The exclusive particle excludes the thing's own proper locus; but that exclusion is impossible whether the thing exists in its own locus or does not exist there. The thesis amounts to declaring that its own proper place must be a place of its absolute absence. Nor is a universal concomitance supporting this exclusion found “anywhere,” as the verse continues. This holds whether one chooses some place or time, waking or dreaming, an empirically real or an apparently real condition. The example of silver seen in a shell has already been shown defective. The parallel attempt to establish that a thing “resides in the region of its own absolute absence” fails for the same reasons: removing the charge of merely proving an admitted point does nothing to remove contradiction and other objections.
+
+The author also expresses the matter in a verse:
+
+> न हि वस्तु विकल्प्येत न विरुद्धसमुच्चयः । न चोभयपरित्यागो विहतिं जहतः क्वचित् ॥
+>
+> “An existent thing cannot be reduced to an unrestricted either-or; incompatible opposites cannot be conjoined, nor can both be discarded while contradiction is still denied.”
+
+One and the same thing cannot both exist and not exist at precisely the same place and time. An unrestricted variation of that kind is not even accepted by the Jains. Nor is the combined assertion of the contradictories which they accept of any help: if one combined one's own thesis and the opponent's contradictory thesis, every debate would end. Nor may both alternatives be discarded as unreal: asserting or denying either member of a contradictory pair necessarily entails denying or affirming the other, and thus leaves no possibility of establishing identity of location with a thing's own absolute nonexistence.
+
+Allow, nonetheless, that some meaning for “unreal” has been formulated. The author then shows that the reason “because it is perceived” is inconclusive, by saying “and contradiction [is the] condition.” For being rightly called unreal, the determining mark is being **invalidated** in circumstances where a relevant qualification or condition is ascertained. That is why one cannot treat the same thing, without qualification, as identical with itself and as an unconditioned fiction. The objection is that such contradiction or sublation might itself become the conclusion, leaving no extra condition to apply. The author answers “that is not the conclusion.” Is it enough merely that **some person**, somewhere and at some time, has a cognition sublating the thing? Or does the person claim that **this very valid means of knowledge** establishes its sublation?
+
+The first is unacceptable: a daring theorist could equally conclude that Brahman is unreal simply on the ground that Brahman is represented in some fashion. If the entire world apart from Brahman forms the subject of the inference, there would be no person, place, or time **outside** that subject in which the universal contradictory cognition could arise, so those qualifications have no referent. If one intends persons, places, and times within the supposed world, the conclusion is again already accepted: a mistaken person may at some time, in some place, conceive something actually existent as absent, and so possess a cognition of the form “that is not there.” We also know that Mādhyamikas maintain universal unreality on the basis of conventional means of knowledge and regard their cognition as cancelling the universe. If the opponent says that their cancellation is not absolute because founded upon invalid cognition, our reply to the Advaitin's cancellation is identical. If he says his own theory is based on empirically valid means, the Madhyamika can make an exactly parallel appeal. Merely naming the standards “conventional” or “empirical” does not establish the desired distinction.
+
+The second possibility likewise fails. Perception always discloses the universe under the form “it exists.” When someone instead apprehends that a thing is absent at some particular place, we observe the truth of that **particular absence there** and, at the same time, the truth of the thing's existence elsewhere. The author of the *Nyāya-bhāṣya* accordingly says:
+
+> सत्सदिति गृह्यमाणं तथाभूतमविपरीतं च तत्त्वम् ।
+>
+> “A real thing, grasped as real, is truly so and is unmisapprehended reality.”
+>
+> असच्चासदिति गृह्यमाणं तथाभूतं विपरीतं च तत्त्वम् ।
+>
+> “A nonexistent thing, grasped as nonexistent, is similarly just so; what is contrary to such an apprehension is an error.”
+
+The proposed inference still has not been established. A scriptural negative statement, for its part, must be interpreted in accordance with scriptural affirmative declarations, or else unrestricted conclusions would ensue. Expressions about modifications being founded on names and speech have already been explained as rejecting the assertion that a product is wholly other than its material source.
+
+The opponent objects that the designation of Brahman as “infinite” necessarily entails absence of **limitation by other entities**; if any other entity existed, that absence of limitation would be impossible. This too is denied. The existence of place and time does not by itself place every thing under spatial or temporal limitation: such limitation is existence within a *restricted* place or time. Likewise the existence of something else does not make a thing limited with respect to objects; limitation in this sense consists in one's being characterized by only **restricted other objects**, as in “a cow is white and walking.” But Brahman is not so restricted. Scripture declares:
+
+> सर्वं खल्विदं ब्रह्म । — “All this is indeed Brahman.”
+>
+> पुरुष एवेदं सर्वम् । — “The Person alone is all this.”
+
+These teach that the universe is His body or form, so the account of infinitude is compatible with all the foregoing evidence. The author summarizes it in further verses:
+
+> अविधेयमनाधेयमशेषमधिकं समम् । नेति वस्तुपरिच्छेदाभावः स्याद्विश्वदेहिनः ॥
+>
+> “The absence of limitation by things in the One whose body is the universe consists in being neither a subordinate component nor something imposed, being without remainder, greater than all and equally related to all.”
+>
+> यस्तु वस्त्वन्तराभावमपरिच्छित्तिमिच्छति । कथितोऽसौ कथाऽनर्हः क्षीबोन्मत्तैडमूकवत् ॥
+>
+> “But one who understands absence of limitation as the sheer nonexistence of any other entity is unfit for reasoned debate, like one intoxicated, mad, foolish, or unable to speak.”
+>
+> किंच संख्यापरिच्छेदराहित्यं किं न दृश्यते । मानबाधाद्यदि समं निर्बाधेऽर्थे स्थितिः स्थिता ॥
+>
+> “Moreover, is not the absence of numerical restriction itself observed? If the same objection is raised from evidence and contradiction, the sound conclusion nevertheless rests on what no valid evidence contradicts.”
+
+Nor is the world cancelled through analogy, postulation, or other proposed means of knowledge: whether these are classified within or outside the recognized means, their capacities do not extend beyond what has already been examined. All this is intended by “every means of knowledge.” Every means accepted by ourselves and by the opponent is regularly directed toward establishing that Brahman's manifested universe, just like Brahman itself, **exists**. None establishes the world's cancellation. Thus ends the analysis of the alleged conclusion and its failure of proof (verse 47).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 47 — 'Appearing where one is absent' and the limiting condition of cancellation (scans 234–235)**
+
+The opponent gives a more specific definition of the unreal: **that which appears in a locus where it does not exist**. A silver appearance in mother-of-pearl seems to fit. But the commentator distinguishes the many ways in which an object may be presented in a location or in an act of cognition. If the definition is loose enough to cover something's appearing in a place where it is not presently situated, it can produce accepted local cases and does not prove that **all** experienced objects are unreal. If the definition instead requires that the object **appears only in a place where it is absent**, the proponent has not furnished an agreed example satisfying this restriction. Real silver appears as real silver when observed where it is present, and the local silver illusion is an error involving a distinct substratum; the mere terms of the definition cannot collapse these cases into a general metaphysical conclusion.
+
+The commentator also introduces the **limiting condition (*upādhi*)** of **being subsequently canceled in the very locus, time, and circumstances in which the apparent object was originally known**. Cases universally recognized as illusion, such as silver falsely ascribed to a shell, are corrected by an appropriate cognition. Ordinary pots and cloths, although perceived, are not universally canceled as unreal merely on account of being perceived. Therefore the characteristic of **being canceled as an error** accompanies the legitimate examples of unreality but not the entire range of visible objects. It obstructs the attempted inference from visibility alone.
+
+If the proponent substitutes **'being canceled'** itself for the intended conclusion, the proposed inference faces the ordinary means of knowledge which continue to affirm the reality of the worldly objects under discussion. The property to be established cannot simply be projected on the whole world by invoking the particular correction of a particular perceptual error. Verse 47 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.47 — “Appearing where one is absent” does not define the world's falsity**
+
+**Sanskrit mūla**
+
+> स्वात्यन्ताभावदेशे विदितमिति यदि स्थाप्यमिष्टं क्वचित् तत्  
+> तत्रैवेति त्वशक्यं क्वचिदपि न तथा ह्यस्ति सिद्धान्तसिद्धिः ।  
+> बाधश्चास्मिन्नुपाधिः समधिगतदशादेशकालाद्युपाधौ  
+> नासौ साध्योऽत्र मानं निखिलमपि यतस्तद्विधानैकतानम् ॥ ४७ ॥
+
+**English translation of the verse**
+
+If falsity is defined as being cognized in a locus where the thing is absolutely absent, we admit that such cognition occurs in some cases, such as illusory silver. But the stronger claim that the thing is cognized only where it is absent cannot be established, for no case is independently known to have that character. In the inference concerning the world, moreover, sublation in the very state, place, and time in which the object is apprehended functions as an upādhi. Nor can that sublation itself simply be made the probandum, for every valid means of knowledge concerning the world is directed toward establishing its presence, not its absence.
+
+**English translation of the commentary**
+
+The previous verse rejected definitions of *mithyātva* as difference from reality or absence of reality. This verse considers another definition proposed by Advaitins: an unreal thing is something “cognized in the locus of its own absolute absence” (*svātyantābhāvādhikaraṇe pratīyamānatva*).
+
+If this merely means that something may sometimes be cognized in a place where it is absent, there is no dispute. Illusory silver is cognized in a shell where real silver is absent. But this is not distinctive of the Advaitin's special falsity. Since erroneous cognition can present an object outside its proper locus, proving this much would simply establish what is already admitted and incur *siddhasādhana*.
+
+The Advaitin therefore strengthens the definition: the unreal thing is cognized only in a locus where it does not exist; it has no real locus of its own at all. This, they say, avoids the charge of proving something already known.
+
+Svāmi answers that no independently established example of such a thing is available. The proposed characterization has never first been established elsewhere and then observed in the example. It is merely being built into the definition of falsity.
+
+A further inferential problem is an *upādhi*. In the inference “the world is false because it is cognized,” the real mark that accompanies paradigmatic illusion is not mere cognizability but sublation in the very conditions under which the thing appeared—*pratipannopādhau bādha*, being subsequently known as absent in the state, place, time, and circumstances in which it had been apprehended. Illusory silver has this feature: it is seen in the shell and then denied there. But the world, although cognized, is not sublated in this way by any valid means of knowledge. Thus the proposed reason *dṛśyatva* is over-extended; the sublation-condition functions as an *upādhi* that blocks the alleged pervasion.
+
+The verse expresses this as *samadhigata-daśā-deśa-kālādy-upādhau bādha*: denial in the very state, place, time, and related conditions already apprehended as the object's locus.
+
+The Advaitin may reply that this alleged *upādhi* is actually the very falsity he means to establish: *pratipannopādhau bādhitatva*, being sublated in the apprehended locus, is itself the *sādhya*. Therefore it cannot simultaneously be charged as an *upādhi*. Some logicians, the commentary notes, say that the very probandum is not to be treated as an upādhi.
+
+But the problem remains. What exactly does “being sublated” mean? Is it merely becoming the object of someone's cognition “this is absent” at some place or time, irrespective of whether that cognition is valid? If so, Brahman too may be denied by someone and would become false by the same standard. Or does it mean being established as absent by a valid means of knowledge? In that case, the world is not sublated. Perception and the other means of knowledge establish the world's existence rather than its non-existence.
+
+Nor can the Advaitin use the very disputed inference to prove that valid cognition sublates the world, because whether that inference successfully establishes falsity is precisely what is under examination.
+
+The Upaniṣadic statement:
+
+> वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम् ।
+
+—“A modification is only a name arising from speech; clay alone is real,”
+
+does not teach that everything except Brahman is false. As explained in the *Śrībhāṣya*, it teaches that the effect is not independent of its material cause; it does not annihilate the reality of the effect.
+
+Likewise the scriptural description of Brahman as:
+
+> अनन्तम् ।
+
+—“Infinite,”
+
+does not mean that no second real entity exists. Freedom from limitation by objects (*vastu-pariccheda*) means that Brahman is not confined to relation with only one object. Just as freedom from temporal limitation means not being confined to one time, freedom from object-limitation means not being confined to one object. Since the Supreme Self has all entities as His body, He is related to every entity. That is His freedom from object-limitation. This is also what is taught in:
+
+> पुरुष एवेदं सर्वम् ।
+
+—“The Person alone is all this.”
+
+The commentary gives three verses clarifying this point:
+
+> अविधेयम् अनाधेयम् अशेषम् अधिकं समम् ।  
+> नेतिवस्तुपरिच्छेदाभावः स्यात् विश्वदेहिनः ॥
+
+“For Him whose body is the universe, freedom from limitation by objects means that there is nothing which is not subject to Him, nothing in which He is dependent, nothing that is not His subordinate remainder or possession, nothing higher than Him, and nothing equal to Him.”
+
+> यस्तु वस्त्वन्तराभावमपरिच्छित्तिमिच्छति ।  
+> कथितोऽसौ कथानर्हः क्षीबोन्मत्तैडमूकतम् ॥
+
+“He who takes freedom from limitation to mean the complete non-existence of every other entity is declared unfit for rational debate, like one intoxicated, mad, or incapable of intelligible speech.”
+
+> किं च संख्यापरिच्छेदराहित्यं किं न दृश्यते ।  
+> मानबाधाद् यदि समं निर्बाधेऽर्थे स्थितिः स्थिता ॥
+
+“And why not interpret infinitude as freedom from numerical limitation? If you say that such an interpretation is blocked by the means of knowledge, because scripture calls Brahman ‘one,’ then the same rule applies: where valid cognition establishes other real entities, one must not interpret infinitude as their non-existence.”
+
+Thus even the Advaitin's preferred means of knowledge such as comparison and postulation do not establish the non-existence of the world. All valid means of knowledge present the world, like Brahman, as existent. Since the proposed sublation of the world is not established by any valid means of knowledge, it cannot serve as the *sādhya* in the inference.
+</details>

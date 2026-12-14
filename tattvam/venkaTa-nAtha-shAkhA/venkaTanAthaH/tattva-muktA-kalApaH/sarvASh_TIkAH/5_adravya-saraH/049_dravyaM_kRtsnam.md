@@ -210,3 +210,69 @@ title = "049 द्रव्यं कृत्स्नम्"
 [[तत्-सापेक्षत्ये|तत्-सापेक्षत्वे]] पुनः अवधेर् अपि निरपेक्ष-परिमाण-[[शालित्वमका मेनापि|शालित्वम् अकामेनापि]] स्वीकर्तव्यम् इति [[भाव|भावः]] ॥  
 इति अवस्था-गत-परिमाण-वाद-भङ्गः ॥ ४९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.409. Guṇa-sara, verse 49**
+
+**Mūla — Devanāgarī**
+
+> द्रव्यं कृत्स्नं स्वभावात् परिमितिरहितं व्यापकैकत्वयुक्तेरौपाधिक्यंशकॢप्तिर्घटगगननयात्स्यादवस्था ह्युपाधिः ।  
+> स्वाभावैर्वेष्टितत्वं घटत इह घटाद्याकृतौ द्रव्यधर्मे  
+> पार्श्वोक्तिस्तावता स्यादिति न सदवधेरन्यथाऽप्यत्र सिद्धेः ॥ ४९ ॥
+
+**Translation of the verse**
+A theorist may claim that all matter, being fundamentally one and all-pervasive, has by nature no bounded magnitude. The conception of parts is due to limiting conditions, as portions of space are distinguished by pots; here the conditions are states of matter itself. The boundedness of a pot's shape, and the language of its sides, would then attach to those states, not to separate substances. Not so, because limited things are established as such independently of the proposed external boundary.
+
+**Translation of Vedānta Deśika's commentary**
+He reports a theory that matter does not genuinely differ in magnitude as atomic, great, and so forth; all distinctions are merely differences of state. Its proponents hold that primordial matter is one all-pervasive substance, citing descriptions of primordial matter as unconscious and existing for another's sake. Since a single underlying substance can assume numerous states, they regard this account as simpler than a plurality of distinct bounded substances. Asked how one can then divide it into parts, they answer: parts are attributed through limiting conditions, just as the spaces inside different pots are conceived as portions of one space. In the case of matter, the condition is the particular state which matter assumes. These different states ground the language of plurality. Nor, they continue, need we admit separately bounded objects to explain a pot's bounded shape. What appears enclosed is the shape or configuration which primordial matter has assumed, and it is to this shape that people ascribe sides and surrounding edges. There is no need, on the proposal, for independently fixed magnitudes in matter itself.
+
+Deśika rejects the universal conclusion at **“Not so.”** The evidence of actual experience is decisive: pots, cloths, and other familiar things are perceived as having determinate spatial extents. The perceived boundedness is not established solely through reference to an independently apprehended limit or surrounding condition, as though the object first had no size of its own. If the proposed surrounding boundary were required to possess a determinate extent, that boundary in turn would need an extent that is not merely borrowed from another; thus somewhere intrinsic magnitude has to be accepted. One cannot explain away every magnitude as purely adjunct-dependent while still using bounded adjuncts in the explanation.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 49 — The false claim that no substance has intrinsic spatial limits**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> द्रव्यं कृत्स्नं स्वभावात् परिमितिरहितं व्यापकैकत्वयुक्तेरौपाधिक्यंशकॢप्तिर्घटगगननयात्स्यादवस्था ह्युपाधिः । स्वाभावैर्वेष्टितत्वं घटत इह घटाद्याकृतौ द्रव्यधर्मे पार्श्वोक्तिस्तावता स्यादिति न सदवधेरन्यथाऽप्यत्र सिद्धेः ॥ ४९ ॥
+
+**English translation of the root verse:** An opponent claims that substance as a whole is intrinsically without spatial limit, being one and pervasive, while limited portions are posited through adjuncts, like space in a pot; an object's form is merely such an adjunct. It is not so: the definite boundary of a pot and such things is otherwise established, so merely invoking adjuncts does not abolish their genuine delimitation.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+Another account of magnitude is described before being rejected. Its proponent reasons that the fundamental material substance, prakṛti, is a single all-pervasive entity. Because of this pervasive unity, it has no intrinsic bounds; all smaller objects are said to receive their limitations merely through conditions added to it. The model is 'the space in a pot': space itself remains all-pervasive, although ordinary speech speaks of a portion of space as belonging to a pot. In the same way, the single pervasive material substrate is said to assume a small condition only through an adjunct (*upādhi*).
+
+What is that adjunct? The object's particular state, such as pot-form (*ghaṭatvāvasthā*), is called the adjunct. A pot's form does not extend indefinitely: at its sides the pot-form is absent. That surrounding nonpresence explains, on this account, why the pot is said to have one side and another, or why a spatial boundary can be named. Accordingly the opponent claims that 'small pot' means only 'a delimited condition of otherwise unlimited matter', and no self-subsistent magnitude belongs to the material substance itself.
+
+The author replies that the conclusion is not justified. Even when pot-form is considered as a condition or characteristic of a material substrate, the thing actually encountered presents an ascertainable extent; the existence of limits around the form does not make magnitude wholly unreal or merely imposed by convention. The limiting adjunct is not a device for denying every real measurable condition of its support. Objects in their determinate forms display proper magnitudes; one must accept what perception discloses rather than insist that nothing ever has magnitude in its own nature.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.49 — Dimension is natural, not merely imposed by limiting adjuncts**
+
+**Sanskrit mūla**
+
+> द्रव्यं कृत्स्नं स्वभावात् परिमितिरहितं व्यापकैकत्वयुक्तेः  
+> औपाधिक्यंशकॢप्तिर्घटगगननयात् स्यादवस्था ह्युपाधिः ।  
+> स्वाभावैर्वेष्टितत्वं घटत इह घटाद्याकृतौ द्रव्यधर्मे  
+> पार्श्वोक्तिस्तावता स्यादिति न सदवधेरन्यथाप्यत्र सिद्धेः ॥ ४९ ॥
+
+**English translation of the verse**
+
+One might claim that substance as such is naturally measureless because primordial matter is one and all-pervading, and that finite portions are only imposed through limiting states, like “pot-space”; the particular state would serve as the limiting adjunct. A form such as pot-ness, being a property of substance, is bounded by its own absence, and this could account for talk of sides and limits. This is not adequate, because the limiting state itself must be established in some determinate way; finite measure is directly known and cannot be reduced indefinitely to another limiter.
+
+**English translation of the commentary**
+
+The pūrvapakṣin proposes that substances have no intrinsic atomicity or magnitude. Primordial prakṛti is one and all-pervading, while finite measures belong only to its changing states. Just as the one space is called “pot-space” when delimited by a pot, all finite dimension might be treated as imposed by a state or limiting adjunct (*upādhi*).
+
+On this view, pot-ness and other forms, not the underlying substance, are bounded. A pot-form is surrounded by regions where that form is absent, and this explains why one speaks of its sides, boundaries, and finite extent. The underlying prakṛti itself remains all-pervading and unmeasured.
+
+Svāmi replies that ordinary experience directly presents pots and other objects as measured. If their measure is said to depend on a limiting state, that limiting state must itself have some determinate range. One cannot explain every finite measure solely by appeal to another finite limiter without eventually admitting intrinsic delimitation somewhere.
+
+Thus atomicity and magnitude are not merely extrinsic products of an arbitrary *upādhi*. Real substances can have real measures in accordance with their natures and states. The commentator notes two possible syntactic divisions in the fourth quarter of the verse; the explanation follows the *Sarvārthasiddhi*.
+</details>

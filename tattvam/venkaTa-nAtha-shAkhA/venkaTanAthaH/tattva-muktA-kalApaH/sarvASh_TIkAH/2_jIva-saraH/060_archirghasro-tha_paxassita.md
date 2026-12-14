@@ -448,3 +448,107 @@ title = "060 अर्चिर्घस्रोऽथ पक्षस्सि
 
 इत्य् आतिवाहिक-क्रम-कॢप्तिः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.130. The divinely guided route of the gods (verse 60)**
+
+**Mūla — Devanāgarī**
+
+> अर्चिर्घस्रोऽथ पक्षस्सित उदगयनं वत्सरो मातरिश्वा  
+> मार्तण्डस्तारकेशस्तडिदपि वरुणामर्त्यनाथप्रजेशैः ।  
+> आदिष्टो विश्वनेत्रा स्वयमतिवहने देवयानाध्वगानां  
+> यः प्रोक्तोऽमानवाख्यस्स तटिदधिपतिर्विश्रुतो मानसोऽपि ॥ ६० ॥
+
+**Translation of the mūla**
+
+Flame, day, the bright fortnight, the northern solstice, the year, wind, sun, moon, lightning, and the deities Varuṇa, Indra, and Prajāpati serve as stages on the path of the gods. The one appointed by the world's ruler to carry travelers onward, called “nonhuman,” is the well-known lord of lightning, also described as mind-born.
+
+**Translation of the author's commentary**
+
+The knower who has shaken off good and bad deeds departs the gross body through the channel in the head. The author now gives the sequence of the supernatural guides (*ātivāhikas*) taught in the Vedānta section on the path beginning with light. “With Varuṇa and the others” gives those deities instrumental grammatical forms to indicate that the nonhuman person who actually conveys the soul to Brahman has priority. Scripture says:
+
+> तत्पुरुषोऽमानवः, स एनान्ब्रह्म गमयति ।
+
+“That person is nonhuman; he leads these persons to Brahman.” Why is “nonhuman” not given separately in the root verse? Because the “person of lightning” is already indicated through the word lightning, since that being presides over lightning. But another statement speaks of a mind-born person arriving from lightning and guiding the travelers to Brahman's worlds:
+
+> वैद्युतात्पुरुषो मानस एत्य ब्रह्मलोकान्गमयति ।
+
+“From lightning a mind-born person comes and leads them to the worlds of Brahman.” “Also known as mind-born” connects that description to the same guide. Further details are treated in the longer commentary tradition.
+
+The *Tattva-sāra* summarizes the guiding stations:
+
+> अर्चिरहस्सितपक्षानुदगयनाब्दमरुदर्केन्दून् । अपि वैद्युतवरुणेन्द्रप्रजापतीनातिवाहिकानाहुः ॥
+
+“They describe flame, day, the bright fortnight, the northern course, the year, wind, sun, moon, lightning, Varuṇa, Indra, and Prajāpati as supernatural conveyers.”
+
+Another account says:
+
+> अर्चिर्वासरशुक्लपक्षषडुदङ्मासांश्च संवत्सरं वायुं भास्करचन्द्रविद्युदुदपान् सेन्द्रं प्रजानां पतिम् । गत्वाऽथो विरजां विमुच्य च तनुं सूक्ष्मां ततोऽमानवस्पर्शात्क्षालितवासनास्सुकृतिनो गच्छन्ति विष्णोः पदम् ॥
+
+“Passing through flame, day, the bright fortnight, the six months of the northern course, year, wind, sun, moon, lightning, the lord of waters, Indra, and Prajāpati, and afterward the Virajā, the blessed abandon their subtle body; their latent traces washed away by contact with the nonhuman guide, they go to Viṣṇu's abode.” “Latent traces” here refers either to the remaining power constricting knowledge carried by the subtle portion of matter associated with karmas already destroyed or prevented from attaching, or to that specific subtle material itself, which has no remaining power to give fruit.
+
+A third enumeration is:
+
+> भूलोकेशाग्नयोऽष्टौ प्रथममहरतः पूर्वपक्षस्सितात्मा मासाष्षड्वत्सरोऽथो दशतनुपवनस्सैक आदित्यवर्गः । चन्द्रो विद्युज्जलेशस्समरुदधिपतिस्सप्रजानामधीशस्ते मार्गस्यार्चिरादेरतिवहनविधौ विश्वनेत्रा नियुक्ताः ॥
+
+“The eight earthly ruling fires, day, the bright half of the month, six months, the year, wind with eleven forms, the solar group, moon, lightning, the lord of waters, Indra, and Prajāpati are appointed by the world's ruler to convey travelers on the path beginning with flame.” Here “with one more” qualifies wind, because of the scriptural expression “then to the eleventh person of the wind” and similar declarations. [End of verse 60: Arrangement of the supernatural guides.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 60 — The way of light, the divine guides, and nonreturn (scan 164)**
+
+The author describes the departure of a knower who has completed the required contemplative discipline. The successive stations of the **path of the gods** (*devayāna*, also called *arcirādi-mārga*) are given as light or flame (*arcis*), day (*ahas*), the bright fortnight (*śukla-pakṣa*), the northern course of the sun (*uttarāyaṇa*), the year (*saṃvatsara*), wind (*vāyu*), the sun (*āditya*), the moon (*candra*), and lightning (*vidyut*). Varuṇa, Indra, and Prajāpati are also mentioned in the passage. The commentator explains that these names designate divinely appointed conscious guiding powers, not merely insentient masses of fire, air, or celestial matter. The Lord himself has appointed them to assist those traveling toward him.
+
+The guiding being associated with lightning is known as the **nonhuman guide** (*amānava*) and is also called *mānasa* in the tradition discussed here. The sequence enumerates the stations and their presiding beings in describing how the released aspirant is escorted into the presence of the Supreme Lord.
+
+Scripture recognizes three broad courses after death: a course leading to meritorious worlds such as heaven, commonly termed *pitṛyāna*; a course to worlds of punishment, referred to here as the third path; and the path by which one attains final release, the *devayāna* or way beginning with light. Those who attain heavenly or other transient realms return to embodied life when the appropriate consequences have been exhausted. **Those who reach the Supreme by the way of light do not return.** The guiding stations should thus be understood in connection with their function of escorting the released self, rather than as independent ultimate destinations. This completes verse 60.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.60 — The deities who conduct the liberated aspirant on the path of the gods**
+
+**Sanskrit mūla**
+
+> अर्चिर्घस्रोऽथ पक्षः सित उदगयनं वत्सरो मातरिश्वा  
+> मार्तण्डस्तारकेशस्तटिदपि वरुणामर्त्यनाथप्रजेशैः ।  
+> आदिष्टो विश्वनेत्रा स्वयमतिवहने देवयानाध्वगानाम्  
+> यः प्रोक्तोऽमानवाख्यः स तटिदधिपतिर्विश्रुतो मानसोपि ॥ ६० ॥
+
+**English translation of the verse**
+
+“Flame, day, the bright fortnight, the northern course of the sun, the year, Wind, the Sun, the Lord of the stars [the Moon], and Lightning—together with Varuṇa, the Lord of the immortals [Indra], and Prajāpati—are appointed by the Lord of the universe to conduct those who travel the path of the gods. He who is spoken of as the ‘non-human person’ is that presiding person of Lightning, also known as Mānasa.”
+
+**English translation of the commentary**
+
+This verse lists in order the *ātivāhikas*, the deities who guide the upāsaka after he has left merit and demerit behind, departed from the body through the cranial nāḍī, and set out toward the supreme abode by the *devayāna*, the path of the gods.
+
+The sequence is: Flame (*arcis*), Day, the bright fortnight, Uttarāyaṇa, the Year, Wind, the Sun, the Moon, the deity of Lightning, Varuṇa, Indra, and Prajāpati.
+
+The commentator recalls a summary verse from the *Tattvasāra*:
+
+> अर्चिरहः सितपक्षानुदगयनादमरुदर्केन्दून् ।  
+> अपि वैद्युतवरुणेन्द्रप्रजापतीनातिवाहिकानाहुः ॥
+
+“They call Flame, Day, the bright fortnight, the northern course, the Year, Wind, the Sun, the Moon, and also the deities of Lightning, Varuṇa, Indra, and Prajāpati the conductors on the path.”
+
+Svāmi intends three points here.
+
+First, he identifies who the ātivāhika deities are.
+
+Second, in the expression involving Varuṇa, Indra, and Prajāpati he uses the instrumental case in light of the śruti:
+
+> तत्पुरुषोऽमानवः स एनान् ब्रह्म गमयति ।
+
+“That non-human person leads them to Brahman.”
+
+This indicates that the person associated with Lightning continues as conductor together with Varuṇa, Indra, and Prajāpati until the aspirant is brought to the Supreme. The earlier deities beginning with Flame are appointed by the Lord to conduct the traveler only from their own station to the next station. The Lightning-person differs in that his guiding function continues through the later stages.
+
+Third, the terms *amānava*, the person of Lightning, and *Mānasa-puruṣa* refer to the same conductor. The verse therefore identifies these various scriptural designations as referring to one and the same divinely appointed guide on the devayāna path.
+</details>

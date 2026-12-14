@@ -2168,3 +2168,331 @@ title = "001 व्याप्त्याद्यव्याकुलाभ�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.146. Nāyaka-sara, verse 1**
+
+**Mūla — Devanāgarī**
+
+> व्याप्त्याद्यव्याकुलाभिः श्रुतिभिरधिगतो विश्वनेता स विश्वं  
+> क्रीडाकारुण्यतन्त्रः सृजति समतया जीवकर्मानुरूपम् ।  
+> रोषोऽपि प्रीतये स्यात्सुनिरसविषयस्तस्य निस्सीमशक्तेः  
+> स्वेच्छा[यां]तस्सर्वसिद्धिं वदति भगवतोऽवाप्तकामत्ववादः ॥ १ ॥
+
+**Translation of the verse**
+
+He who governs the universe is known from Vedic revelations untroubled by defects such as uncertainty about invariable concomitance. Governing His action by play and compassion, He creates the world equitably, in accordance with the actions of individual selves. Even His anger, directed at objects perfectly within His power to chastise, can serve His enjoyment rather than His suffering. The declaration that the Lord has all His desires fulfilled means that whatever He freely wills is accomplished.
+
+**Translation of Vedānta Deśika's commentary**
+
+Thus, of the two inward or conscious realities under discussion, the individual self, mentioned first, has been examined. The Lord is now to be examined. To begin with, the author proposes that He is established through a distinctive means of knowledge, in the words “through the revelations untroubled by invariable concomitance and the like.” This means that those revelations, being operative in all places and times in connection with the undertaking of duties, are not open to the suspicion of being otherwise. Alternatively, it means that, unlike inference, they are free from possible deviations and similar difficulties that arise when trying to establish invariable concomitance and the presence of the inferential mark in a subject. The word “revelations” makes known that these do not originate in illusion or the like. It will be proved that words can be conventionally understood in respect of an already existing object and that they can intend such an object. “Governor of the universe” means one who assigns everything its functions as He wishes.
+
+One may object: “How is He known through revelation? In the sentences teaching the universal cause, expressions such as ‘Being’ denote the primordial matter (*pradhāna*), otherwise called the unmanifest, which is pointed out in such statements as:
+
+> तद्धेदं तर्ह्यव्याकृतमासीत् ।
+
+‘At that time this indeed was undifferentiated.’” This is untenable, for the unmanifest cannot engage in creation and the like preceded by its own determination, as indicated by:
+
+> तदैक्षत । सोऽकामयत ।
+
+‘It considered’; ‘It desired.’ The words referring to considering and similar acts are not figurative: the *Śārīraka* has established both the absence of grounds for rejecting their primary sense and the abundance of evidence supporting that sense.
+
+Another objection runs: “The causal reality must be unconscious, because of its co-reference with what is unconscious in passages such as:
+
+> सदेव सोम्येदमग्र आसीत् ।
+
+‘Dear one, in the beginning this was Being alone.’” No: co-reference also makes sense when the intention is one whole qualified by both sentient and nonsentient realities in their gross and subtle conditions. The entire universe, moreover, is revealed to be the body of its Maker:
+
+> अस्मान्मायी सृजते विश्वमेतत् ।
+
+‘From this the wielder of māyā creates this entire universe.’ Such creation is amplified by the text:
+
+> सोऽभिध्याय शरीरात्स्वात् ।
+
+‘Having contemplated, [He brings it forth] from His own body.’ The followers of the Atharvaveda also recite:
+
+> विकारजननीमज्ञामष्टरूपामजां ध्रुवाम् । ध्यायतेऽध्यासिता तेन तन्यते प्रेर्यते पुनः ॥
+> सूयते पुरुषार्थं च तेनैवाधिष्ठिता जगत् । गौरनाद्यन्तवती सा जनित्री भूतभावनी ॥
+
+‘The unborn, enduring, insentient [nature], mother of modifications, taking eight forms, is contemplated by Him and, governed by Him, is extended and impelled again. Directed by that very One, she brings forth the world for the purposes of the person. That beginningless and endless productive Cow is the mother that develops beings.’ So too the *Gītā* declares:
+
+> मयाध्यक्षेण प्रकृतिः सूयते सचराचरम् ।
+
+‘Under My supervision, nature gives birth to the moving and unmoving.’ Therefore He is directly the locus of the creative resolve and, through an intervening medium, the substrate in which modifications occur. The passages are completely consistent.
+
+An objector appeals to the examples in the instruction concerning Being—the lump of clay, the ingot of metal, and the nail-paring implement—and the Atharvan statement:
+
+> यथा पृथिव्यामोषधयः संभवन्ति ।
+
+‘Just as plants arise from the earth,’
+
+claiming that these indicate that the world has only insentient material constituents. This does not follow. The clay and related examples answer the difficulty concerning how everything can be known by knowing one thing; the earth-and-plants example establishes the possibility of an unlimited variety of products issuing from a single source. Neither says that no conscious agency is needed. Otherwise, the additional example:
+
+> यथा सतः पुरुषात्केशलोमानि ।
+
+‘As hairs grow from a living person,’
+
+which illustrates production in the presence of a sentient being, would be inexplicable.
+
+It might then be proposed that nature operates in the proximity of an inactive person, as iron moves near a magnet; that the actions of individual selves account for all produced things; and that freedom from evil, omniscience, and the other divine attributes belong to such a person in certain states. This too fails. It does not fit the example first given:
+
+> यथोर्णनाभिः सृजते गृह्णते च ।
+
+‘As a spider sends forth and draws back [its web].’ Furthermore, scripture teaches that the person, too, is employed in cosmic creation through subordination to another governor:
+
+> प्रकृतिं पुरुषं चैव प्रविश्यात्मेच्छया हरिः । क्षोभयामास संप्राप्ते सर्गकाले व्ययाव्ययौ ॥
+
+‘When the time of creation arrived, Hari entered matter and the person through His own will and stirred the perishable and the imperishable.’ The individual self, whose bodily and instrumental apparatus has been withdrawn at cosmic dissolution, is incapable of acts such as contemplating in their literal sense.
+
+“Then let a liberated self govern matter and persons,” someone might say, “since scripture teaches that the desires of liberated selves are effective, their ability to create a variety of things, such as an ancestral world, at will, and therefore an actual capacity for deliberation. Statements distinguishing the Lord from individual selves refer only to selves still bound; the *Gītā* says:
+
+> ममैवांशो जीवलोके जीवभूतः सनातनः ।
+
+‘An eternal portion of Mine becomes the individual self in the world of living beings,’
+
+indicating that being a *jīva* is a condition. The accounts of creation and maintenance found throughout the *Purāṇas* can then be reconciled by making a liberated self the ruler of bodies such as that of Hiraṇyagarbha.” This reasoning is feeble. Scripture teaches a single, beginningless and endless Being whom all the liberated approach; the proposal also conflicts with such supplementary passages as:
+
+> मम साधर्म्यमागताः ।
+
+‘They have attained a likeness to Me,’
+
+and
+
+> स्वातन्त्र्यमतुलं प्राप्य तेनैव सह मोदते ।
+
+‘Having attained incomparable freedom, he rejoices together with Him.’ The Lord further says:
+
+> सायुज्यं प्रतिपन्ना ये तीव्रभक्तास्तपस्विनः । किङ्करा मम ते नित्यं भवन्ति निरुपद्रवाः ॥
+
+‘Those ascetics who, through intense devotion, attain union remain eternally My attendants, free from distress.’ In the *Mokṣadharma* one seeking release declares the intention:
+
+> अनेन साम्यं यास्यामि ।
+
+‘I shall attain similarity with Him.’ This is elaborated in other passages beginning “On encountering the Supreme, this one is endowed with supreme qualities.” Hundreds of Vedic and traditional declarations establish that one Being alone governs all and possesses unlimited power.
+
+Moreover, do all liberated beings create the universe jointly, or is a distinct task assigned to each? Not jointly, since texts beginning:
+
+> स यदि पितृलोककामः ।
+
+‘If he desires the world of the fathers,’
+
+show the independent and varying character of their wishes. To imagine an identical will for them all is needlessly complicated and has no scriptural basis. Nor do they produce distinct assigned parts: statements such as:
+
+> इदं सर्वमसृजत् ।
+
+‘He created all this,’
+
+attribute the making of everything to one. Construing such singular statements as referring to a collective is forced and without foundation, since neither revelation nor reasonable inference establishes it. Therefore there is one Lord, Maker of all, known in the revelation:
+
+> पतिं विश्वस्यात्मेश्वरम् ।
+
+‘The lord of the universe, the sovereign of selves.’
+
+The author's supplementary verse says:
+
+> प्रयोजनादिविरहान्न कर्तेश इति ब्रुवन् । तस्य सिद्धावसिद्धौ च व्याघातादिपराहतः ॥
+
+‘One who says that the Lord cannot be a maker for lack of a purpose and similar conditions is defeated by contradictions and other faults whether His existence is accepted or denied.’
+
+If it is replied, “Let inference fail, but a reductio argument is still possible,” no: “Lacking a purpose, He could not be an agent; yet He is an agent, so He has a purpose” merely reverses the opponent's reasoning. It does not refute God, because that purpose may be assistance to those who are to benefit from His action. Or perhaps the critic argues that having a purpose makes one subject to karma, and, since God is not subject to karma, He has no purpose. But that consequence is precisely accepted by those who affirm creation by a Maker who is not compelled by an unfulfilled need. If one insists that “not even a fool acts without intending some purpose,” then, given that activity is taught, one must allow some purpose. Actions can be performed for oneself or for another; here the author says “He” to indicate both.
+
+Because an unequal creation might seem to contradict impartiality and the production of suffering might seem to contradict compassion, the author says “equitably.” Scripture requires us to accept not merely God's impartiality and compassion but also His granting results according to karma. Other qualities must therefore be understood without contradicting that distribution. Compassion is shown in the removal of suffering. The opponent responds: “Rather than gain the credit of compassion by removing suffering that He Himself produces, He should not create suffering at all. If He creates out of mercy, He ought to produce a world of unmixed pleasure.” Is that supposed to be advice addressed to the Lord, or to someone else? Not the first, since the Lord's action is not determined by another's instructions; not the second, because a nature established by the appropriate instruments of knowledge cannot be challenged merely by asking why it was not arranged differently. Tradition states:
+
+> शक्तयः सर्वभावानामचिन्त्यज्ञानगोचराः । यतोऽतो ब्रह्मणस्तास्तु सर्गाद्या भावशक्तयः ॥
+> भवन्ति तपतां श्रेष्ठ पावकस्य यथोष्णता ॥
+
+‘The powers of things are inconceivable and known [through appropriate knowledge]. Therefore the capacities for creation and the like belong to Brahman, foremost of ascetics, just as heat belongs to fire.’
+
+One could try to safeguard compassion by admitting the Lord's agency only in acts of grace. That would be tenable if we were assigning realities according to personal preference; we are not—we follow what valid knowledge discloses. Accordingly His unrestrained agency must be allowed in punishment as well. An objection arises: anger produces punishment, and anger invariably involves suffering in the angry individual; how can the Lord, of whom it is said:
+
+> अरोषणो ह्यसौ देवः ।
+
+‘That God is without anger,’
+
+nevertheless be angry? Scripture explicitly speaks of divine anger in statements beginning “Those two, O best of the gods.” If “anger” is considered figurative there, “favour” must equally be reduced to a figure. Accepting this would permit an ever-expanding rejection of scriptural attributes, like the story of the mendicant who gradually extended his feet, ultimately leading to denial of God. The author therefore says “even His anger ... [may be for] enjoyment.” Words such as *krodha* and *roṣa* fundamentally denote the intention to cause suffering to another, and that intention is not intrinsically painful. It gives pain to its possessor only where its object is beyond his power, as ordinary experience shows. The traditional verse declares:
+
+> द्वाविमौ कण्टकौ तीक्ष्णौ शरीरपरिशोषणौ । यश्चाधनः कामयते यश्च कुप्यत्यनीश्वरः ॥
+
+‘There are two sharp thorns that waste the body: the poor person who covets and the powerless person who grows angry.’ Nothing that the omnipotent Lord wishes to do lies beyond His capacity. Therefore anger does not distress Him; rather, the exercise of punitive authority can occasion His delight.
+
+Another critic says: “Here *vihāra* means play, and in ordinary life play is undertaken to escape boredom. Yet scripture says of the Creator:
+
+> स एकाकी न रमेत ।
+
+‘Being alone, He did not delight.’ Hence, if He plays, He must be bored; if not bored, He cannot play.” No. Play is an action agreeable in itself and arising from a particular kind of delight; otherwise its definition would be too narrow. There is thus no inference to dissatisfaction. The scripture about being alone means that He did not regard that solitary condition as one to be retained and therefore undertook the production of Brahmā and other beings. It does not mean that He acted, like other persons, from dread of distress produced by inactivity; since He is not ruled by injunctions, He is not liable to such distress.
+
+Lastly someone says that making the world for sport would compromise the divine state of having all ends attained. The words “whatever He wills” answer this. To say that all His desires are fulfilled does not mean that every desirable object has been abolished—this would be meaningless and contradict the texts declaring His desires true. Nor does it deny desire as such, since the declarations “He desired” and “He whose resolve is true” oppose that reading. It means that all things are accomplished in accordance with His desire.
+
+The commentary closes with further verses:
+
+> सहकारिभिरारम्भे न स्वातन्त्र्यं विहन्यते । तत्सद्भावप्रवृत्त्योश्च स्वाधीनत्वव्यवस्थितेः ॥
+
+‘The involvement of auxiliaries at the beginning does not negate His independence, since their existence and operation are themselves under His control.’
+
+> कारकान्तरवैधुर्ये किमपेक्ष्य स्वतन्त्रता । शरीरमप्यधिष्ठेयं सहकार्येव कुर्वतः ॥
+
+‘If all other instruments of action were absent, with respect to what would independence be exercised? Even the body that the doer directs serves as an auxiliary.’
+
+> निरपेक्षस्वतन्त्रस्य सहकारिमस्सदा । अप्रवृत्तिः प्रवृत्तिर्वा नित्यं स्यादिति चेन्न तत् ॥
+> तत्तदिच्छाविशेषेण तत्क्रमस्योपपत्तितः । इच्छासन्तत्यनादित्वान्न च मूलक्षयः क्वचित् ॥
+
+‘If one objects that a completely independent being, not dependent on auxiliaries, must either act or not act eternally, that is not so: the succession of His acts accords with His varying free decisions, and the beginningless continuity of volition nowhere runs out of its foundation.’
+
+> गुणेतरविपर्यासमन्योन्यसहकारिताम् । विवक्षातः क्वचित् प्राहुः निस्समत्वान्निमित्तताम् ॥
+
+‘According to their intention, some passages interchange principal and subsidiary factors or describe them as mutually auxiliary; some describe Him as the efficient cause because He has no equal.’
+
+> प्राप्यः परमभोग्यत्वान्निषेव्यः स्वामिभावतः । शक्तिकारुण्यभूम्ना च शरण्यस्सीदतां प्रभुः ॥
+
+‘He is the goal because He is supremely enjoyable; He is to be served because He is the Master; and He is the refuge for the distressed through the abundance of His power and mercy.’
+
+> बहिरन्तश्च तद्व्याप्तिस्तत्र यत्रोभयं भवेत् । विभोरणोश्च न बहिर्नान्तस्तस्मान्न सा तयोः ॥
+
+‘Being inside and outside describes pervasion only where both inside and outside exist. Neither holds literally for an all-pervading entity or an atom, and that mode of pervasion therefore does not apply to them.’
+
+> विभोर्नच्छिद्रमणुना नाणूनां विभुना च तत् । यथाप्रमाणं संबन्धमात्रमेव तयोर्भवेत् ॥
+
+‘An atom cannot perforate an all-pervading entity, nor can the latter perforate atoms. Their relationship is simply whatever is established by valid knowledge.’
+
+> आकाशव्यतिभेदादेरसंभाव्यस्य चोदना । आकाशादिकमिच्छद्भिरनिच्छद्भिश्च दुर्वचा ॥
+
+‘It is hard either for those who admit space and similar things or for those who reject them to advance objections based on an impossible interpenetration of space.’
+
+> न विभज्येत गच्छद्भिर्न विहन्ति गतिं च यत् । अस्पर्शत्वात्तथाभूतं विभु वाऽविभु वाऽस्ति नः ॥
+
+‘We admit something that is not split by moving bodies and does not obstruct their movement, since it lacks touch, whether it is pervasive or not.’
+
+> विभ्वणुप्रतिषेधेन मध्यमं च निषेधता । सर्वासत्त्वं च दुस्साधं सदसत्त्वविकल्पतः ॥
+
+‘Those who reject both pervasion and atomic size and deny intermediate size too cannot establish universal nonexistence, for it is subject to the dilemma of existence and nonexistence.’
+
+> समस्तमूर्तसंयोगस्संभवेद्यस्य तद्विभु । तत्संभवोज्झितं द्रव्यं महत्त्वाणुत्वचित्रितम् ॥
+
+‘That which can be in conjunction with every embodied thing is pervasive; a substance lacking that possibility is distinguished by such magnitudes as largeness and atomic size.’
+
+The revealed statement is:
+
+> अणोरणीयान्महतो महीयान् ।
+
+‘Smaller than the smallest and greater than the greatest.’ Its intention is to communicate pervasion of the whole world, so it causes no conflict between mutually opposed magnitudes.
+
+> यदल्पपरिमाणेन पृथुनां ग्रसनं श्रुतम् । अचिन्त्यमिदमित्येके चिन्तनश्रमभीरवः ॥
+
+‘Some, fearing the labour of reflection, call inconceivable the scriptural account of large things being encompassed by what has small dimensions.’ Thus ends the establishment of the Lord through revelation (verse 1 of the third *sara*).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 1 — The Lord is established by scripture and creates without partiality (scan 181)**
+
+The next division of the work is called the **Nāyaka-sara**, the section concerning the supreme leading reality. The commentator explains the name through the analogy of the principal jewel in a string of gems. It is suitable not only because this section takes the Supreme Lord as its subject, but also because of its place in the philosophical arrangement of the work. It could equally have been called an investigation of Īśvara.
+
+The Supreme Lord, creator of the universe, is known chiefly and decisively through **revelation**. Ordinary inferences are not independent sufficient grounds in this matter, for attempts to extend empirical relations to the origin of the entire cosmos invite difficulties about *vyāpti*, the universal invariable relation needed for inference. The Veda supplies knowledge of this reality without such uncertainty.
+
+The Lord manifests the universe through **play (*krīḍā*) and compassion (*kāruṇya*)**, while fitting its conditions to the previous deeds of individual souls. There is no injustice or arbitrary partiality in the difference of conditions received by living beings: the differences correspond to differences of karmic desert. In compassionate government the Lord may show favor to the worthy and impose restraining consequences on evildoers, without thereby becoming personally hateful or capricious. Divine creation serves both the fulfillment of the Lord's unrestricted activity and the possibility of appropriate ends for souls.
+
+The opponent asks if the Lord's corrective displeasure at wrongdoers implies distress. The answer distinguishes the anger of a helpless being, who cannot remove the object of frustration, from the purposeful corrective resolve of a being whose power is unlimited. For the Lord the result of his purposeful willing is unobstructed, and displeasure is not imposed upon him as a painful incapacity. A further objection concerns divine desire. Scripture describes him as **one for whom all desires are already accomplished** (*avāpta-samasta-kāma*). This means that every appropriate divine resolve can be effected and nothing is lacking to him, not that he is inert or incapable of willing. Play and beneficent activity are signs of fullness rather than of deficiency. A distressed being may be unable to play or help others; an entirely fulfilled Lord is not subject to that restriction. This completes the opening account of the divine creator.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.1 — The Lord is known from revelation; creation is His play and compassion**
+
+**Sanskrit mūla**
+
+> व्याप्त्याद्यव्याकुलाभिः श्रुतिभिराधिगतो विश्वनेता स विश्वम्  
+> क्रीडाकारुण्यतन्त्रः सृजति समतया जीवकर्मानुरूपम् ।  
+> रोषोऽपि प्रीतये स्यात् सुनिरसविषयस्तस्य निःसीमशक्तेः  
+> स्वेच्छातः सर्वसिद्धिं वदति भगवतोऽवाप्तकामत्ववादः ॥ १ ॥
+
+**English translation of the verse**
+
+That ruler of the universe is ascertained through the Upaniṣadic revelations, which are not disturbed by uncertainties about pervasion and the like. Governed by the purposes of divine play and compassion, He creates the universe impartially, in accordance with the karmas of the individual selves. Even His wrath serves delight, for in the case of Him whose power is limitless its object can easily be removed. The teaching that Bhagavān has all His desires fulfilled means that, by His mere will, everything He intends is accomplished.
+
+**English translation of the commentary**
+
+This verse states that Bhagavān is known through the Vedas, that He creates the universe as divine play, and that there is no contradiction in saying at the same time that He is one whose every desirable end is already attained.
+
+**Syntactical explanation.** **विश्वनेता**, Īśvara, the ruler who directs the universe according to His will, is **अधिगतः**, properly known, **व्याप्त्याद्यव्याकुलाभिः श्रुतिभिः**, through the Vedic revelations, which, unlike inference and similar means of knowledge, are not unsettled by rival claims concerning pervasion and the like. **सः**, He, being **क्रीडाकारुण्यतन्त्रः**, directed by the purposes of play and compassion, **समतया**, without partiality, **जीवकर्मानुरूपम्**, in conformity with the merit and demerit of the individual selves, **विश्वं सृजति**, creates the universe. In the case of **तस्य निःसीमशक्तेः**, that Bhagavān whose power is boundless, **रोषोऽपि**, even wrath, has an object that is **सुनिरसविषयः**, easily removable, and **प्रीतये स्यात्**, becomes a cause of delight. The scriptural teaching that **भगवान् अवाप्तसमस्तकामः**, Bhagavān has all His desires fulfilled, says that **स्वेच्छातः सर्वसिद्धिः**, by His own will alone every intended object is accomplished.
+
+The verse may be regarded as a concise statement of our doctrine concerning Īśvara. We shall explain it in the form of questions and answers.
+
+**Question.** Why must Īśvara be known specifically from the Veda? Could He not also be known through inference and the other means of knowledge?
+
+**Answer.** In order to know something by inference, one must know an invariable concomitance (*vyāpti*) between the reason (*hetu*) and that which is to be proved (*sādhya*). But, in the case of an inference intended to establish Īśvara, if one also considers rival accounts of pervasion and other conditions that might be employed to establish His non-existence, doubt arises as to whether the supposed pervasion supporting the inference for Īśvara is sound. Knowledge of pervasion afflicted by such uncertainty cannot establish Īśvara. Thus it is difficult to establish Īśvara by inference. It is straightforward to know Him through the Veda. Doubts concerning the Īśvara thus revealed are themselves removed by the Vedic passages that teach Him.
+
+We must therefore accept Īśvara precisely as the Veda presents Him. Inferences and the like that contradict that revelation are not valid means of knowledge in that matter.
+
+**Question.** The expression **विश्वनेता** says that Īśvara employs and directs the universe according to His own will. How is this possible for Him?
+
+**Answer.** He creates the universe. Precisely because He is its creator, He is able to employ and direct it in accordance with His will.
+
+**Question.** In the Chāndogya and Muṇḍaka Upaniṣads, scripture establishes a single entity as the cause of the world by giving various examples. But examples such as a lump of clay and metal are insentient things. If *sat*, Being, is said to be the world's cause in a manner comparable to such examples, does that not fail to establish that a conscious being is the cause?
+
+**Answer.** The three examples given in the Chāndogya are intended to establish that many things can arise from a single thing. They are not given to settle the separate question whether the causal entity is conscious or insentient. The Muṇḍaka statement
+
+> यथा पृथिव्यामोषधयः संभवन्ति
+
+“Just as plants arise from the earth,”
+
+likewise gives an example to show that many mutually dissimilar things may arise from a single source. It is not intended to say that an insentient thing produces effects without dependence upon a conscious being. In that very context there is also the statement
+
+> यथा सतः पुरुषात् केशलोमानि
+
+“Just as hair and body-hair arise from a living person.”
+
+This explicitly brings a conscious being into the illustration of origination. There is therefore no obstacle to maintaining that a conscious Lord is the cause of the universe.
+
+**Question.** Īśvara cannot be the cause. What benefit could He gain by creating? He has already attained every end, so creation yields Him no benefit. Nor can one say that He creates for the sake of others, for then why should He create a world containing suffering?
+
+**Answer.** The following verse is cited:
+
+> प्रयोजनादिविरहात् न कर्तेश इति ब्रुवन् ।  
+> तस्य सिद्धावसिद्धौ च व्याघातादिपराहतः ॥
+
+“One who says, ‘The Lord is not the creator because He lacks a purpose and the like,’ is defeated by contradiction and related defects whether he admits the Lord's existence or does not admit it.”
+
+If the objector admits that Īśvara exists, then the very means of knowledge by which His existence is admitted also establishes His causal status; one cannot then say that He is not the cause. Moreover, there is a purpose. Īśvara creates both for Himself and for others. For Himself, the purpose is divine play (*līlā*); for others, creation provides benefit.
+
+The straightforward meaning of **क्रीडाकारुण्यतन्त्रः** is “impelled by play and compassion.” Yet play is an end, whereas compassion is a cause; the two do not stand as causes of one act in exactly the same way. The intended sense is therefore that He is “governed” or “impelled” by the ends consisting of His own play and the good of others that flows from compassion.
+
+**Question.** If Bhagavān creates impartially and compassionately, why is there inequality of pleasure and pain in the world? Why are saṃsāric beings subject to suffering?
+
+**Answer.** Bhagavān indeed creates without partiality and through compassion. But the Veda teaches that He creates in accordance with the individual selves' previously accumulated karmas. Therefore there is no contradiction in saying, as scripture does, that Īśvara brings about creation in conformity with their merit and demerit.
+
+**Question.** Bhagavān removes the sufferings of creatures created by Him. If He removes their suffering out of compassion, would it not have been better for Him to create them without suffering in the first place, rather than first giving a saṃsāra full of suffering and then removing it?
+
+**Answer.** If this is meant as an instruction directed to Īśvara, it is improper: Īśvara is not subject to our instruction. If it is addressed to someone else, it is equally beside the point. Īśvara must be accepted as He is known through the Veda, which is the relevant means of knowledge. There is no place here for requiring reality to conform to questions framed merely according to our preference.
+
+The *Śrī Viṣṇupurāṇa* says:
+
+> शक्तयः सर्वभावानामचिन्त्यज्ञानगोचराः ।  
+> यतोऽतो ब्रह्मणस्तास्तु सर्गाद्या भावशक्तयः ॥
+
+“The powers of all entities are inconceivable and not objects of ordinary thought; how much more, therefore, are the powers of Brahman connected with creation and the rest beyond such comprehension.”
+
+Thus whatever kind of causal power scripture teaches in Brahman must be accepted in precisely that form.
+
+**Question.** We cannot accept entities simply according to our own wishes; we must accept them in accordance with valid means of knowledge such as scripture. If Īśvara creates a world involving suffering, then He must also exercise *nigraha*, punitive restraint. *Nigraha* is a will to inflict suffering on another, and such a will seems to arise from anger. If anger is admitted in Īśvara, must not suffering in Him also be admitted?
+
+**Answer.** Anger is the desire that suffering befall another. *Nigraha* is the operative intention to carry that out. Thus there is a distinction between anger, the wish “let suffering arise,” and *nigraha*, the volition that effects it. There is no rule that whoever has anger must therefore have suffering. Anger itself is not suffering. Anger becomes a cause of suffering when it concerns something that one is unable to accomplish. Bhagavān, being omnipotent, has nothing that He is unable to accomplish. A smṛti says:
+
+> द्वाविमौ कण्टकौ तीक्ष्णौ शरीरपरिशोषणौ ।  
+> यश्चाधनः कामयते यश्च कुप्यत्यनीश्वरः ॥
+
+“There are two sharp thorns that dry up the body: the poor man who longs for what he cannot obtain, and the powerless man who grows angry.”
+
+There is nothing Bhagavān wishes to do but cannot do. His anger therefore does not produce suffering in Him. Through the play of *nigraha*, His wrath itself becomes a cause of delight. Just as not every desire is a cause of suffering, neither is every anger a cause of suffering. Bhagavān's punitive volition is itself part of His divine play.
+
+**Question.** Why should Bhagavān create at all? Has He not already attained everything that could be desired?
+
+**Answer.** The expression **अवाप्तसमस्तकामः**, “one whose every desire is fulfilled,” means that, whenever the Lord whose will is true desires something, the object of that desire is accomplished. For an ordinary person, if a desired result is to be achieved, all necessary instruments must first be assembled; if even one is lacking, the result is not accomplished. If Īśvara intends a result, however, all the requisites necessary for that result stand ready in the very instant in which He wills it. Thus the intended result is accomplished as soon as He wills it. Svāmi expresses the same point here in the words **स्वेच्छातः सर्वसिद्धिं वदति भगवतोऽवाप्तकामत्ववादः**, and in the *Adhikaraṇasārāvali* as:
+
+> अभिमतसमये सिद्धितस्त्वाप्तकामः
+
+“He is ‘one whose desires are attained’ because the desired object is accomplished at the very time He intends it.”
+</details>

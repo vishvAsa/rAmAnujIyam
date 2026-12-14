@@ -500,3 +500,80 @@ title = "027 साविद्यं केऽपि"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.172. Nāyaka-sara, verse 27**
+
+**Mūla — Devanāgarī**
+
+> साविद्यं केऽपि सोपाधिकमथ कतिचिच्छक्तिभिर्जुष्टमन्ये  
+> स्वीकृत्यैकाद्वितीयश्रुतिमपि जगदुस्तद्विशिष्टैक्यनिष्ठाम् ।  
+> नित्यत्वं विग्रहत्वं प्रकृतिपुरुषयोर्हेतुतां विश्वकर्तुस्तद्वैशिष्ट्यं च शास्त्रप्रथितमजहतां कोऽपराधोऽतिरिक्तः ॥ २७ ॥
+
+**Translation of the verse**
+
+Some accept Brahman accompanied by ignorance, others with limiting adjuncts, and still others with powers, and thereby interpret “one without a second” as referring to an unity that includes distinguishing qualifications. What additional fault could there be in admitting, as scripture expressly establishes, the eternality and concrete existence of matter and selves, the causal status of the Maker, and His being qualified by them?
+
+**Translation of Vedānta Deśika's commentary**
+
+Thus it is because the Maker is qualified by other realities that He can also be their material cause. The author shows that other interpreters of Vedānta too accept some qualification with “accompanied by ignorance.” Non-dualist interpreters say, in a verse beginning:
+
+> अनिर्वाच्याऽविद्या द्वितयसचिवस्य प्रभवतः ...
+
+‘The indescribable ignorance, accompanying the Lord as a second [factor], whose transformations ...’,
+
+and account for space, the luminous elements, earth, and other things as apparent transformations. Followers of Bhāskara hold that the single Brahman-substance is divided into sentient and insentient portions, transforms through the insentient part, and experiences transmigration through the sentient part limited by those transformations. Followers of Yādavaprakāśa hold that Brahman, the comprehensive reality of Being, is endowed with a threefold power constituted by sentient reality, insentient reality, and the Lord; like the sea becoming foam, bubbles, and waves, it develops into three individualized aspects with subsidiary differences.
+
+If such qualifying factors as ignorance, adjuncts, and powers can be accepted to make sense of the production of diverse sentient and insentient things without violating the text on nonduality, why should one reject qualifications of the divine nature established by hundreds of Vedic and traditional passages? The verse proceeds to expound the special appropriateness of our own doctrine by citing their eternality and embodiment, the Lord's causal nature, and His qualified character, all supported by valid knowledge and without contradiction. “What additional fault?” means: if merely admitting a qualified reality is a fault, it affects all these interpreters equally; the others, moreover, carry additional faults not present in our interpretation (verse 27). Thus the necessity of recognizing qualifications in the universal cause is established.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 27 — Comparison with Brahman qualified by ignorance or powers (scans 212–213)**
+
+Other Vedāntic doctrines, the commentator observes, likewise find it necessary to specify some condition or adjunct in explaining how the unchanging Brahman can be spoken of as the **material cause** of a varied world. One school treats Brahman as associated with **ignorance (*avidyā*)**. Another, associated here with **Bhāskara**, posits a real adjunct or limiting condition connected with Brahman. A third, represented by **Yādavaprakāśa**, recognizes Brahman as qualified by **three powers**—a power corresponding to consciousness, a power corresponding to insentient matter, and a power corresponding to the divine ruler. Their transformations account, in different ways, for the differentiated world.
+
+These theories share a concern: wholly unqualified, absolutely immutable Brahman seems unable, **considered alone**, to become the diverse world. They therefore admit something further—imaginary, real, or a complex of powers—while interpreting the Upaniṣadic proclamation of one without a second as applying to Brahman **qualified in an appropriate way** rather than to an entity wholly unrelated to every attribute. Given this broadly shared explanatory demand, the commentator asks why his own doctrine should be singled out for criticism.
+
+The Viśiṣṭādvaita account does not invent an entirely new unreal ignorance or external independent adjunct. It retains **what scripture establishes**: the eternal reality of conscious selves and nonconscious matter, their status as the Supreme's body, and the Lord as the unchanging controller who brings about their distinct modifications. What, the commentator asks, is the offense in retaining this complete teaching? One should prefer an account that includes all of the relevant revealed distinctions while explaining the scriptural assertion of unity through the inseparable dependence of the qualified realities on Brahman. Verse 27 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.27 — Qualified unity, not an invented avidyā or upādhi, explains non-duality**
+
+**Sanskrit mūla**
+
+> साविद्यं केऽपि सोपाधिकमथ कतिचित् शक्तिभिर्जुष्टमन्ये  
+> स्वीकृत्यैकाद्वितीयश्रुतिमपि जगुस्तद्विशिष्टैक्यनिष्ठाम् ।  
+> नित्यत्वं विग्रहत्वं प्रकृतिपुरुषयोर्हेतुतां विश्वकर्तुः  
+> तद्वैशिष्ट्यं च शास्त्रप्रथितमजहतां कोऽपराधोऽतिरिक्तः ॥ २७ ॥
+
+**English translation of the verse**
+
+Some accept Brahman together with avidyā; others, Brahman with an upādhi; yet others, Brahman endowed with powers, and they interpret even the scriptural declaration “one, without a second” as teaching the unity of Brahman qualified by these. What further fault, then, can be charged against those who retain what scripture itself proclaims—the eternality and bodyhood of prakṛti and the individual selves, the causality of the Maker of the universe, and His being qualified by them?
+
+**English translation of the commentary**
+
+The preceding verses taught that Bhagavān is the material cause of all effects through *prakṛti*, which is His body. An objection is then raised: would this not contradict the text
+
+> एकम् एव अद्वितीयम् ।
+
+—“One alone, without a second,”
+
+which is taken to describe causal Brahman as one and without distinctions? Svāmi answers that our doctrine involves no scriptural contradiction. Brahman's material causality and unity can be taught in the direct, primary sense without conflict among the scriptural passages.
+
+Some Advaitins of Śaṅkara's school maintain that Brahman associated with *avidyā* is the material cause of the world; pure Brahman by itself is not the cause. Causality belongs only to Brahman conjoined with *avidyā*. This is their doctrine of *vivarta*. Accordingly, when scripture speaks of the cause as “one, without a second,” they take the words to denote Brahman together with *avidyā*.
+
+Followers of the Advaitin Bhāskara posit a real insentient *upādhi* distinct from Brahman. Brahman associated with that *upādhi* becomes the material cause of the world. They therefore explain “one, without a second” as referring to the unity of Brahman qualified by the upādhi.
+
+Followers of Yādavaprakāśa maintain that Brahman possesses three powers: the power of consciousness, the power of the insentient, and the power of lordship. Brahman, through these three powers, undergoes manifold transformation, just as an ocean appears as foam, bubbles, and waves. They too explain “one, without a second” as teaching the unity of Brahman qualified by those powers.
+
+In our doctrine, the unity taught by “one” and “without a second” is the unity of Brahman qualified by *prakṛti* and the individual selves. The eternality of *prakṛti* and the jīvas, as well as their status as the body of the Supreme Self, are established by scripture. It is likewise scripturally established that the Supreme Self is both the material and efficient cause of the world. The unity of Brahman is therefore the unity of Brahman qualified by subtle sentient and insentient entities as taught in scripture itself.
+
+What additional fault, then, belongs to us merely because we explain material causality and unity in accordance with what scripture already teaches? The real fault, Svāmi intends, lies in inventing such entities as *avidyā*, an *upādhi*, or special powers in ways contrary to scripture and reason. If qualification must in any case be admitted in order to explain the scriptural declaration of unity, it should be explained by entities established in scripture, not by *avidyā* and the like, which conflict with scripture and reasoning.
+</details>

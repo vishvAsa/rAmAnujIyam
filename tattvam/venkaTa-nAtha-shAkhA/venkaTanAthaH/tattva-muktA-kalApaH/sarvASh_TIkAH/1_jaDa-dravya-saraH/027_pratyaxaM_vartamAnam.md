@@ -817,3 +817,87 @@ Te
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.27. What perception of the present actually excludes**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्षं वर्तमानं प्रथयति यदिहावर्तमानाद्विभक्तं
+> तस्मात्तेनैव सिद्धं क्षणिकमिति न सत्तावदित्यप्रतीतेः ।
+> तत्कालासत्त्वमेव ह्यपनयति सतो वर्तमानत्वबोधः
+> कालेऽन्यत्रापि सत्त्वं प्रमितमिति कथं तद्विरोधप्रसङ्गः ॥ २७ ॥
+
+**Translation of the mūla**
+
+The claim is made: “Perception presents what is present as distinct from what is not present; therefore its own evidence establishes momentariness.” Not so. It does not establish that existence elsewhere in time is excluded. Cognition that an existing thing is present removes only its nonexistence *at that particular time*. Since existence at another time is also established by valid knowledge, how could there be a contradiction?
+
+**Translation of the author's commentary**
+
+The opponent now suggests that perception itself contradicts the perceptual character of recognition and proves the momentariness of things. This is introduced with “perception.” Everyone admits, he says, that the perception of ordinary persons is concerned only with what is present. Otherwise, when we perceive a thing we should also perceive its earlier and later conditions in relation to that very moment. Thus perception, although not apprehending the earlier and later conditions, grasps its present object as excluded from what is not present. And the very definition of a thing's momentariness is that it is neither earlier nor later.
+
+On this account recognition is overridden by perception independent of memory-traces. It is like a cognition of silver in mother-of-pearl, corrected when one examines the object from another location. Recognition supposedly constructs an object of imaginary identity by identifying the thing introduced from a different time by a memory-trace and ascribing presentness to that past thing, or pastness to this present thing.
+
+The author replies, “Not so”: this argument, he implies, is made by someone ignorant of the actual functioning of perception. “Indeed” establishes that perception does not deny the object's connection with a different time. Suppose the opponent says that affirming presentness itself means denying nonpresentness and therefore restricts existence to this time alone. The author responds with “nonexistence at that time.” An affirmation that a thing exists now excludes its nonexistence *now*; it does not exclude its existence at another time.
+
+If it is objected that perception characterized by the awareness “this” does not apprehend existence at another time and therefore implicitly rejects it, the author answers “also at another time.” The intention is that just as perception apprehends existence at the present moment in “this,” so perception itself also apprehends existence at two times in “that is this very thing.” The two perceptions therefore differ in having narrower and wider objects, not in presenting mutually incompatible objects. If mere difference of extension counted as contradiction, absurd consequences would follow everywhere.
+
+One might say that, in determining an object, the perception with the narrower content has been shown to be stronger. No: only where there is an actual contradiction is there occasion to weigh the comparative strength of means of knowledge. In the present case no contradiction exists.
+
+Moreover, when the opponent calls perception a cognition of something present, does it grasp its object *as being present*, or does it apprehend what happens actually to be present without cognizing presentness as a qualification? Not the first. In the opponent's system the nonconceptual cognition regarded as perception cannot apprehend an object under such a conceptual specification; the conceptual cognition which could do so is not admitted as perception. Not the second either. On the momentarist account, the moment conjoined with the sense organ is already past by the time the cognition generated through it arises. The next moment cannot be the object of that cognition, because it was not conjoined with the sense organ at the previous moment. Nor is a sense-contact existing at the same time as cognition independently established as a cause of that cognition. How, then, on his own theory can perception be said to apprehend the present?
+
+In our account, by contrast, sense-contact persists, as do the qualified object of contact and the portion of time delimited by it. Accordingly, when the cognitive moment arises, these still-existing factors can be its objects. Cognition is brought about in the moment following contact. Perception is consequently neither of something unconnected with the sense organ, nor of something unstable, nor of something no longer present.
+
+> पूर्वापरबहुव्यक्तिव्याप्तिग्रहणसम्भवा । न काचिदपि युक्तिः स्यात्सर्वक्षणिकवादिनः ॥
+
+“Anyone who teaches that everything is momentary could have no valid inference at all, since no apprehension of a pervasion extending over many individual instances at earlier and later times would be possible.” Thus ends section 27.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 27 — Perception of a thing in the present does not prove it nonexistent in the past and future (scans 46–47)**
+
+The opponent now attempts to establish momentariness directly through perception. A present perception, he argues, presents the object as existing **now**, distinguished from what is not present. When one sees a cow, the cognition of this cow excludes other animals; when the eye apprehends blue, it excludes red and other colors. In the same way, apprehending the present existence of an object must, it is argued, exclude its existence in the past and in the future. If perception shows the object to exist only at the present moment, momentariness follows.
+
+**Recoverable Sanskrit text from the verse:**
+
+> प्रत्यक्षं वर्तमानं प्रथयति ... अवर्तमानाद्विभक्तम् ।  
+> ... न सत् तावदित्यप्रतीतेः ।  
+> तत्कालासत्त्वमेव ह्यपनयति सतो वर्तमानत्वबोधः ।  
+> कालेऽन्यत्रापि सत्त्वं प्रमितमिति कथं तद्विरोधप्रसङ्गः ॥२७॥
+
+**Translation of the Subodhinī.** The inference is unwarranted. Although, when an object is seen, its present existence is apprehended, the perception does not include the further judgment, “It exists at this moment only.” The awareness of existence at the present time excludes **nonexistence at that same time**. It does not exclude the object's existence at every other time. Indeed, other valid means of knowledge may establish that it existed formerly and continues later. How can such independently established existence be declared incompatible with the present perception?
+
+The analogy with color is incomplete as the opponent uses it. The word “blue” excludes incompatible color determinations such as red; it does not exclude a determination of size, number, or similar qualities. A particular qualification cancels only a qualification **contrary to it**, not every qualification distinct from it. Similarly, the contrary of “present existence” is “absence at the present time”; “existence at an earlier time” is not thereby excluded. Past and future are not themselves contradictions of present existence in the fashion required by the argument. Accordingly, perception cannot by itself establish that everything exists for only a single moment. This concludes verse 27.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.27 — Present perception does not prove momentariness**
+
+**Mūla**
+
+> प्रत्यक्षं वर्तमानं प्रथयति यदिहावर्तमानाद्विभक्तम् तस्मात् तेनैव सिद्धं क्षणिकमिति न सत् तावदित्यप्रतीतेः ।  
+> तत्कालासत्त्वमेव ह्यपनयति सतो वर्तमानत्वबोधः कालेऽन्यत्रापि सत्त्वं प्रमितमिति कथं तद्विरोधप्रसङ्गः ॥ २७ ॥
+
+**Translation of the verse**
+
+The claim that perception makes a thing known as present, distinct from what is not present, and thereby itself proves that it is momentary is unsound: perception does not present it as existent *only* for that instant. Awareness of the present existence of something removes merely its nonexistence at that time. Its existence at another time has also been established by valid cognition. How, then, can a contradiction arise?
+
+**Translation of the commentary**
+
+The preceding verse maintained that nothing prevents recognition from apprehending one thing as associated with two times. The present opponent claims that direct perception itself contradicts such recognition. Earlier the opponent tried to establish momentariness through inference and we established stability through recognition, a kind of direct perception. Now the Buddhist argues that ordinary direct perception itself establishes momentariness and thus defeats recognition.
+
+The argument is as follows. An ordinary perceptual cognition takes the form **अयं घटः**, “This is a pot,” and presents the pot as existing *now*. Being present, they claim, entails being absent at other times. Vedāntins themselves agree that in perceiving an object its time is also perceived. The opponent adds that the cognition simultaneously excludes the thing's existence at any different time, from which its momentariness supposedly follows. Hence, they say, it is wrong to employ recognition to establish the thing's persistence.
+
+**The settled answer:** although present time is apprehended, it is not perceived that the pot is absent from every other time. Awareness “The pot now exists” excludes the proposition “The pot does not now exist.” It does not exclude its existence earlier or later. How could a cognition of present existence contradict the same pot's existence at another time? **Question.** But while seeing it as **अयम्**, “this,” we do not apprehend it as present in another time; does that not prove its existence only now? **Answer.** Recognition **सोऽयम्**, “That very thing is this,” apprehends it as having existed earlier also, by means of the **सः** component. Thus the pot's continuance is established. The two perceptual cognitions **अयं घटः** (“This is a pot”) and **सोऽयं घटः** (“This is the same pot”) do not conflict. Perception therefore does not disprove persistence.
+
+To elaborate: the objector accepts that present time is part of the content of **अयं घटः** because time itself can be perceived. But he misinterprets the presentation of the present time as excluding all others. He thereby tries to undermine the previous verse's response that an object's earlier and later times can both be its times of existence. In reply we insist that apprehending the existence of a pot at the present time excludes only its present nonexistence. There is no warrant for excluding its existence at different times.
+
+The construction of the verse is as follows. **प्रत्यक्षम्** is direct perception; **यत् इह वर्तमानम् अवर्तमानात् विभक्तं प्रथयति** means “inasmuch as it discloses the presently existent thing as distinct from what is not presently existent.” The inference **तस्मात् तेनैव क्षणिकं सिद्धम्**, “therefore its momentariness is established by that very perception,” is **न सत्**, unsound, because of **तावदित्यप्रतीतेः**, the absence of any apprehension of the restricting qualification “only so long.” Although **अयं घटः** presents the pot as present, it does not say that the pot exists *only* during that present moment. **सतः वर्तमानत्वबोधः तत्कालासत्त्वमेव अपनयति**: awareness of the present condition of an existing thing removes only the supposition that the thing is absent at that time. **अन्यत्रापि काले सत्त्वं प्रमितम्**: its existence at another time is established through recognition. Therefore **तद्विरोधप्रसङ्गः कथम्**, “how could the allegation of contradiction hold?”
+
+There is no contradiction between present and past existence. Recognition has already been established in the preceding verse as a true cognition. Its recognition of an object's earlier presence is compatible with current perception. Existence at future times may be known by inference and other means of knowledge. Therefore perception by itself does not prove momentariness. In short, the objection alleges conflict between the direct perception **अयं घटः**, “This is a pot,” and recognition **सोऽयं घटः**, “This is the same pot”; the answer denies the conflict, and with it the claim that ordinary perception establishes momentariness.
+</details>

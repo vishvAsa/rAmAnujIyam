@@ -307,3 +307,76 @@ title = "031 ब्रह्मैवोपाधिभिन्नं भजत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.176. Nāyaka-sara, verse 31**
+
+**Mūla — Devanāgarī**
+
+> ब्रह्मैवोपाधिभिन्नं भजति बहुविधां संसृतिं सोऽप्यनादिस्तस्मान्नात्यन्तभिन्नो जड इति तु मते दुःखमद्वारकं स्यात् ।  
+> सौभर्यादौ व्यवस्था न कथमुपधिभिः स्वावतारेषु चैषा  
+> सर्वज्ञः स्वैक्यवेदी कथमनवधिभिर्जीवदुःखैर्न दुःख्येत् ॥ ३१ ॥
+
+**Translation of the verse**
+
+If Brahman itself, differentiated only by limiting adjuncts, experiences all the forms of transmigration, and those adjuncts are beginningless and not utterly distinct from Brahman, inertness does not prevent suffering from belonging to Brahman directly rather than through another entity. Why do such adjuncts not produce the desired distinctions in Saubhari and similar cases and in His own incarnations? And how, being omniscient and aware of His identity with the selves, can He avoid suffering through their limitless distress?
+
+**Translation of Vedānta Deśika's commentary**
+
+The author next censures Bhāskara's position, which resembles the preceding one. “Brahman itself” brings out the contradiction. To avoid mixing merits, faults, and experiences of different selves, including the Lord, this theory asserts that selves differ through limiting adjuncts, as pot-space differs from great space. But if all the adjuncts disappear at cosmic dissolution, the distinctions disappear and all become liberated. This would again yield the arrival of undeserved experiences, the destruction of already earned results, and the other difficulties previously stated. The words “they too are beginningless” represent the opponent's reply: even at dissolution, the adjuncts persist in a subtle state for each individual self, so the distinction between the limited selves is maintained.
+
+But accepting eternally distinct adjuncts seems to admit a reality other than Brahman. The verse responds, on the opponent's behalf, “not utterly different”: although the adjuncts have many distinctions, they are claimed to be in some respect identical with Brahman, so no separate non-Brahman reality need be conceded. The opponent's word “inert” marks a further distinction between the adjunct and its possessor despite their purported sameness in nature. The words “on this view” distinguish it from those previously refuted. The author's objection is that suffering would be attached to Brahman without mediation, not as in our doctrine where qualities of a body or other subordinate qualifier do not become qualities of the embodied Lord, nor can the opponent locate the suffering in some genuinely distinct transforming part.
+
+The author tests the explanation by adjuncts against counterexamples in “Saubhari and the rest.” Yogins such as Saubhari are said to possess many bodies simultaneously and to recollect experiences undergone through them. Tradition says:
+
+> आत्मनो वै शरीराणि बहूनि मनुजेश्वर । प्राप्य योगबलं कुर्यात् ...
+
+‘O king of men, having obtained yogic power, one can create many bodies for oneself ...’. In the Lord's different incarnations, one likewise finds accounts showing knowledge and continuity of deeds across other incarnations belonging to earlier or later periods. Why do bodily adjuncts not prevent that recognition? If the opponent replies that karmic obstructions prevent the Lord from recollecting the sufferings of individual selves, the phrase “the omniscient One” answers: a portion of God admitted to be eternally omniscient cannot fail to know both its own qualifying adjunct and another supposedly limited portion that is identical with itself. How then could that divine consciousness avoid the recognition, “I myself experience limitless suffering under the control of these adjuncts,” and consequently fail to suffer? Thus ends verse 31.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 31 — Why a real limiting adjunct cannot distribute suffering away from Brahman (scans 216–217)**
+
+The Bhāskara position considered here assumes an **anādi**, beginninglessly present, real limiting adjunct (*upādhi*) associated with Brahman. The adjunct is insentient and is treated as neither completely different from Brahman nor simply identical with it. It gives rise to the appearance or experience of many individual selves and their diverse bodily conditions. On this view Brahman itself does not change in essence; the adjunct accounts for the differentiated experience of the individuals.
+
+The commentator asks whether this method can prevent **suffering from belonging to Brahman**. If, as the doctrine maintains, the individual self is ultimately Brahman with an adjunct, then the experience of the many individuals must finally be traced to the one common subject. The adjuncts are multiple, but that alone does not guarantee distinct experiencers when the subject is one. The commentator offers the case of the sage **Saubhari**, who assumed multiple bodies. Experiences occurring through several bodies nevertheless belonged to the one conscious individual who possessed them. Likewise in divine incarnations different bodily forms do not multiply the ultimate divine subject. Why, then, would many adjuncts prevent the experiences of all finite selves from touching the one Brahman?
+
+Indeed, if the supposed Brahman is omniscient and recognizes that there is no self different from itself, it must be aware of **all individual suffering as its own** under the claimed identity. The attempt to leave the pure Brahman unaffected by declaring its limiting conditions to be multiple thus fails. If all the diversity is imposed on a single essential subject, the suffering cannot be rendered wholly alien to that subject simply by assigning it to modes of the adjunct. This concludes verse 31.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.31 — Bhāskara's upādhi theory makes Brahman directly subject to suffering**
+
+**Sanskrit mūla**
+
+> ब्रह्मैवोपाधिभिन्नं भजति बहुविधां संसृतिं, सोऽप्यनादिः  
+> तस्मान्नात्यन्तभिन्नो जड इति तु मते दुःखमद्वारकं स्यात् ।  
+> सौभर्यादौ व्यवस्था न कथमुपधिभिः स्वावतारेषु चैषा  
+> सर्वज्ञः स्वैक्यवेदी कथमनवधिभिः जीवदुःखैर्न दुःख्येत् ॥ ३१ ॥
+
+**English translation of the verse**
+
+On the theory that Brahman itself, differentiated by upādhis, undergoes manifold saṃsāra, while that insentient upādhi too is beginningless and therefore not absolutely separate from Brahman, suffering would attach to Brahman directly, without mediation. And why should there be any restriction of experience through the several upādhis, as in the case of Saubhari with many bodies, or in the Lord's own incarnations? If the omniscient Lord knows His own unity with all jīvas, why would He not suffer through the limitless sufferings of those jīvas?
+
+**English translation of the commentary**
+
+This verse and the next refute Bhāskara's position. According to Bhāskara, Brahman is endowed with real auspicious qualities. Besides Brahman, an insentient *upādhi* is accepted, and there are many such upādhis. Through connection with them Brahman attains the state of the individual self. Svāmi rejects that doctrine here.
+
+In Bhāskara's account, the jīva is Brahman separated or delimited by an *upādhi*, just as the space enclosed in a pot is called “pot-space” (*ghaṭākāśa*). If so, suffering would belong immediately to Brahman itself. There would be no genuine intermediary that keeps the suffering away from Brahman's own nature.
+
+Consider Saubhari. When that sage assumed many bodies and enjoyed through them, he experienced the enjoyments of all those bodies. In the same way, if the Self is really one Brahman and only the upādhis differ, each jīva ought to experience the pleasures and pains associated with all the upādhis. Although the limiting adjuncts are different, the Self is one, is it not? Just as Saubhari, while enjoying through one body, also enjoyed the experiences arising through his other bodies, so too there should be no fixed restriction here by which one jīva experiences only one upādhi's results.
+
+The same difficulty appears in the Lord's incarnations. Bhagavān does not know only the pleasures and pains associated with one particular incarnate body. In the Gītā He says:
+
+> वेदाहं समतीतानि ।
+
+—“I know the things that have passed.”
+
+If Bhagavān is omniscient and knows the asserted identity of all selves with Himself, why would He not be pained by the immeasurable sufferings of all jīvas? Thus the Bhāskara position is untenable.
+</details>

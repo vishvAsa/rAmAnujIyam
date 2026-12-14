@@ -831,3 +831,163 @@ title = "012 तत्राहङ्कारजन्यं भजति"
 तत्र हि निवृत्त-भूयिष्ठ-माधुर्यम् [[ईषदम्लत्वपलभ्यते|ईषद्-अम्लत्वम् उपलभ्यते]] तथा स्यात् ॥ १२ ॥  
 इति तन्मात्र-भूत-सृष्टि-प्रकारः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.12. The production of the subtle elements and the gross elements**
+
+**Mūla — Devanāgarī**
+
+> तत्राहङ्कारजन्यं भजति परिणतैः शब्दमात्रं नभस्त्वं तद्वत्तन्मात्रपूर्वास्तदुपरि मरुदग्न्यम्बुभूम्यः क्रमात्स्युः ।  
+> सूक्ष्मस्थूलस्वभावस्वगुणसमुदयप्रक्रियातारतम्यात् तन्मात्राभूतभेदः कललदधिनयात् कल्पितस्तत्त्वविद्भिः ॥ १२ ॥
+
+**Translation of the verse**
+
+There the subtle element of sound, born of *ahaṃkāra*, assumes the state of space through its transformations. Likewise, afterwards, air, fire, water, and earth arise successively, each preceded by its respective subtle element. Those who know reality recognize the distinction between a subtle element and a gross element according to differences in the processes by which their own qualities arise, as subtle or gross, by the analogy of milk in a transitional state and curds.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+In this way, the author has brought together both the scriptural basis of primordial matter and the other categories and the manner of their creation. He now begins with **“तत्र”** (“there”) to remove doubt or erroneous understanding arising from an apparent disagreement between śruti and smṛti about the production of the subtle elements.
+
+There is the scriptural statement:
+
+> तन्मात्राणि भूतादौ लीयन्ते ।
+
+“The subtle elements are dissolved into *bhūtādi* [the tamasic form of egoity].”
+
+And a smṛti may not contradict śruti. Consequently, someone maintains that **all five subtle elements** arise from tamasic *ahaṃkāra*. The plural signifies plurality, and there is a recognized rule that a plural expression must denote a plurality. In turn, the gross elements are produced from their corresponding subtle elements in succession, each from its own.
+
+To this person we reply: a Vedic statement is not fully authoritative in its interpretation when deprived of the supporting explanations necessary for understanding it. If numerous mutually connected explanatory texts conflict, the original passage must be understood in harmony with them. Thus the plural here need not be pressed literally, just as in expressions concerning cattle and the like; alternatively it may indicate abundance of constituent parts. Consequently, only **one**, the subtle element of sound, arises immediately from *ahaṃkāra*. Through a particular transformation this assumes the state of space. This also indicates that substance persists through every step in the process of creation.
+
+**“तद्वत्”** means “as with space.” The elements beginning with air arise preceded by their respective subtle states. **Objection:** If the several elements are such because they are substrata of sound and the succeeding qualities, why do you posit two sets of five? To answer, the author says **“सूक्ष्म”** (“subtle”). Here “their own qualities” means sound and the other sensible properties; their appearance is their production. The differences in the process of that production consist precisely in their being subtle or gross, and these differences are known through scripture. The term **“कलल”**, in this instance, signifies an intermediate stage between milk and curds: much of the sweetness has disappeared, yet only a slight sourness is perceptible. So too should the difference [between subtle and gross states] be understood. Thus ends section twelve: the manner of production of subtle and gross elements.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 12 — From the Subtle Elements to the Gross Elements**
+
+**Sanskrit mūlam**
+
+> तत्राहङ्कारजन्यं भजति परिणतेः शब्दमात्रं नभस्त्वं  
+> तद्वत्तन्मात्रपूर्वास्तदुपरि मरुदग्न्यम्बुभूम्यः क्रमात्स्युः ।  
+> सूक्ष्मस्थूलस्वभावस्वगुणसमुदयप्रक्रियातारतम्यात्  
+> तन्मात्राभूतभेदः कललदधिनयात् [अन्तिमपद अस्पष्टम्] ॥१२॥
+
+*[The final part of this verse needs further collation against a sharper witness; the surviving scan is insufficient for a secure continuous reading.]*
+
+**Translation of the verse**
+
+From *ahaṅkāra*, the subtle principle of sound undergoes transformation into the condition called ether. In like manner, through transformations involving the corresponding subtle principles, air, fire, water, and earth appear successively. The distinction between subtle elements and gross elements is understood through differences of subtlety and grossness, in the modes by which their properties become manifest, as illustrated through the stages leading from milk to curds.
+
+**Translation of the Subodhinī**
+
+Now the remaining kinds of created principles are explained. **Tatra ahaṅkāra-janyaṃ śabda-mātraṃ pariṇateḥ nabhastvaṃ bhajati**: the subtle sound principle originating from *ahaṅkāra* undergoes a particular modification and assumes the condition of *ākāśa*, ether. In this manner the subtle elements become connected with the successive manifestation of **air, fire, water, and earth**.
+
+There is a question about the exact succession intended. In the accepted account here, the subtle sound-principle becomes ether; the next subtle principle and the corresponding transformation yield air; then the subtle principle of form and its manifestation yield fire, the principle of taste yields water, and that of smell yields earth. This order is not to be treated as an arbitrary rearrangement of scriptural teaching. The sequence is expressed in the well-known Vedic statement:
+
+> आकाशाद्वायुः । वायोरग्निः । अग्नेरापः । अद्भ्यः पृथिवी ।
+>
+> From ether comes air; from air, fire; from fire, water; and from water, earth.
+
+The scriptural statement gives the sequence of the gross elements, but does not separately narrate at every point the subtle stages called *tanmātras*. Their inclusion does not amount to denying the scriptural order. The intermediate subtle conditions are being supplied to account for the transformations described.
+
+What, then, is the distinction between a subtle element and the gross element arising from it? The two are not two disconnected substances. The distinction is explained through the **degree of subtlety or grossness** in their condition and through the different manner in which sound and the other characteristic qualities are manifested. An illustration is the progression from milk toward curds: an intermediate state may be distinguished from both the initial milk and the completed curds, without treating each condition as a wholly unrelated substance. In the same way, some teachers describe the subtle and gross stages of the elements.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.12 — Subtle elements and gross elements**
+
+**Sanskrit mūla**
+
+> तत्राहङ्कारजन्यं भजति परिणतेः शब्दमात्रं नभस्त्वम्  
+> तद्वत् तन्मात्रपूर्वाः तदुपरि मरुदग्न्यम्बुभूम्यः क्रमात् स्युः ।  
+> सूक्ष्मस्थूलस्वभावस्वगुणसमुदयप्रक्रियातारतम्यात्  
+> तन्मात्राभूतभेदः कललदधिनयात् कल्पितस्तत्त्वविद्भिः ॥१२॥
+
+**English translation of the verse**
+
+The subtle element of sound, arising from *ahaṃkāra*, assumes the condition of ether through transformation. Similarly, after it, air, fire, water, and earth arise in sequence, each preceded by its subtle element. Those versed in the realities establish the difference between subtle elements and gross elements from the graded process through which their own qualities arise in subtle and gross forms, as in the distinction between the incipient and fully developed condition of curds.
+
+**English translation of the commentary**
+
+The preceding verse explained that entities such as *prakṛti* are known from scripture alone, and how the remaining principles are created from *prakṛti*. The present verse removes confusion regarding the origin of the subtle elements (*tanmātras*).
+
+The *Subāla Śruti* declares:
+
+> तन्मात्राणि भूतादौ लीयन्ते ।
+
+“The subtle elements dissolve into *bhūtādi*.”
+
+On this basis it is established that the subtle elements come from the *ahaṃkāra* called *bhūtādi*, which is tāmasa *ahaṃkāra*. Although this passage directly states their dissolution (*laya*) into tāmasa *ahaṃkāra*, the teachers accept that the dissolution of an entity takes place in its material cause. Therefore some conclude from this revelation that tāmasa *ahaṃkāra* is the immediate cause of all the subtle elements.
+
+The Vedāntins understand the matter differently. It is improper to interpret revelation without the aid of the explanatory Smṛtis and other sources known as *upabṛṃhaṇas*. Many such texts, beginning with the *Viṣṇupurāṇa*, declare the creation in this order: the subtle element of sound, ether, the subtle element of touch, air, the subtle element of form, fire, the subtle element of taste, water, the subtle element of smell, and earth.
+
+If the matter is determined through these sources, it follows that the position according to which all subtle elements arise directly from tāmasa *ahaṃkāra* is wrong.
+
+**Question.** The revelation **तन्मात्राणि भूतादौ** employs the plural **तन्मात्राणि**. If only the sound-*tanmātra* arises immediately from tāmasa *ahaṃkāra*, how can the plural be appropriate?
+
+**Answer.** The plurality usually signified by the plural is not the intended point in that passage. The preceding sentences, such as:
+
+> पृथिव्यप्सु प्रलीयते ।
+
+“Earth dissolves into water,”
+
+already describe dissolution as proceeding in sequence. Thus **तन्मात्राणि भूतादौ** does not assert that all the subtle elements simultaneously dissolve into tāmasa *ahaṃkāra*. If that were intended, the text ought to have separately stated the dissolution of each gross element into its corresponding subtle element, as in:
+
+> पृथिवी गन्धतन्मात्रे लीयते ।
+
+“Earth dissolves into the subtle element of smell,”
+
+> आपो रसतन्मात्रे लीयन्ते ।
+
+“Waters dissolve into the subtle element of taste,”
+
+and then concluded **तन्मात्राणि भूतादौ**.
+
+Hence we must not interpret that revealed statement in contradiction of the many explanatory Smṛti passages. *Upabṛṃhaṇa* denotes a Smṛti or related text explaining the meaning of the Veda. Here the relevant sources include the *Viṣṇupurāṇa* and Śrī Pāñcarātra.
+
+The *Viṣṇupurāṇa* says:
+
+> भूतादिस्तु विकुर्वाणः शब्दतन्मात्रकं ततः ।  
+> ससर्ज शब्दतन्मात्रं आकाशं शब्दलक्षणम् ॥
+
+“*Bhūtādi*, undergoing modification, produced the subtle element of sound; from the subtle element of sound came ether, characterized by sound.”
+
+> आकाशश्च विकुर्वाणः स्पर्शमात्रं ससर्ज ह ।  
+> बलवानभवद्वायुः तस्य स्पर्शो गुणो मतः ॥
+
+“Ether, undergoing modification, generated the subtle element of touch; air arose endowed with strength, and touch is held to be its quality.”
+
+> ततो वायुः विकुर्वाणः रूपमात्रं ससर्ज ह ।
+
+“Then air, undergoing modification, generated the subtle element of form.”
+
+The Śrī Pāñcarātra also states:
+
+> शब्दतन्मात्रमभवत् तच्चाकाशमजीजनत् ।  
+> स्पर्शमात्रं तथाकाशात् तस्माद्वायुरजायत ।
+
+“The subtle element of sound came into existence and brought forth ether. Similarly the subtle element of touch came from ether, and from that air arose.”
+
+> रूपमात्रमभूद्वायोः तस्मादग्निरजायत ।  
+> रसमात्रं तु जज्ञेऽग्नेः तस्मादापः प्रजज्ञिरे ॥
+
+“The subtle element of form arose from air, and from it fire arose. The subtle element of taste was born of fire, and from that waters arose.”
+
+> गन्धतन्मात्रमद्भ्योऽपि गन्धमात्रात् तथा मही ।
+
+“The subtle element of smell came from the waters, and from the subtle element of smell, earth.”
+
+[Editorial note: In the supplied text the words **बायोः** and some other forms show transcription irregularities; **वायोः** has been adopted here as the grammatical reading.] When explanatory sources thus provide a different and definite order of creation, it is improper to say, contrary to them, that every *tanmātra* arises immediately from tāmasa *ahaṃkāra*.
+
+**The verse's meaning.** **तत्र अहंकारजन्यं शब्दमात्रं परिणतेः नभस्त्वं भजति**: the subtle element of sound, produced from tāmasa *ahaṃkāra*, assumes etherhood through a particular transformation. **तद्वत् तन्मात्रपूर्वाः तदुपरि मरुदग्न्यम्बुभूम्यः क्रमात् स्युः**: in just this way the gross elements beginning with air arise successively, each preceded by the relevant subtle element. Air arises from the subtle element of touch, and fire from that of form; the sequence proceeds accordingly.
+
+**Question.** Why classify these realities into five subtle elements and five gross elements? Why is the distinction needed?
+
+**Answer.** The verse says **सूक्ष्मस्थूलस्वभावस्वगुणसमुदयप्रक्रियातारतम्यात् तन्मात्राभूतभेदः तत्त्वविद्भिः कल्पितः**. When the qualities such as sound are present in their subtle condition, the entities supporting them are called *tanmātras*. When they are supported with qualities in a gross condition, the entities are included among the gross elements beginning with ether. In other words, scripture teaches the production (*samudaya*) of the qualities beginning with sound in subtle and gross forms. The difference in the processes by which subtle and gross qualities arise yields a gradation among the entities that bear them. On that basis we distinguish the subtler substrata from the gross elements. These distinctions and the features grounding them are learned from scripture.
+
+Svāmi uses **कललदधिनयात्**, the analogy of the incipient state and curds. Before milk fully turns into curds, it passes through an intermediate state called *kalala*, neither simply milk as before nor fully developed curds. The flavour of curds is only slightly manifest there. The subtle element is comparable to that state. The words **तत्त्वविद्भिः कल्पितः**, “conceived by knowers of the realities,” mean that such teachers as Parāśara have discerned the distinction through examination of revelation; they do not mean an arbitrary speculation.
+</details>

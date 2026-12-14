@@ -177,3 +177,70 @@ title = "094 धात्वर्थस्यैव रूपम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.454. Guṇa-sara, verse 94**
+
+**Mūla — Devanāgarī**
+
+> धात्वर्थस्यैव रूपं किमपि हि कथयन्त्यत्र सर्वे लकाराः  
+> कर्तृव्यापारसाध्यं त्वभिदधति विधिप्रत्ययास्तल्लिङाद्याः ।  
+> वैघट्यं द्वारसिद्धिः प्रशमयति तथा सन्ति लोकोक्तिभेदास्सिद्धं शब्दानुशिष्ट्या त्विदमुचितमिति स्थापितं भाष्यकारैः ॥ ९४ ॥
+
+**Translation of the verse**
+All tense and mood endings describe some condition of the action expressed by the verbal root; the optative and similar injunctive endings specify that the action is to be accomplished through the agent's effort. The seeming difficulty concerning later results is resolved through the established intermediary, and ordinary usages support the analysis. Grammarians and commentators have established this as the fitting interpretation.
+
+**Translation of Vedānta Deśika's commentary**
+He formulates his own account of the optative's meaning. The intended meaning of a word is determined through two sources: the patterns of accepted usage and the rules of grammar. Both, he says, support this view. The ordinary tense and mood endings, including past and present forms, qualify the action denoted by the verbal root by such conditions as pastness or presentness. The optative and allied injunctive forms likewise qualify the root-meaning, but specifically as an action to be brought about by the agent's practical activity. In a prescription to sacrifice, what is immediately commanded is that sacrifice be accomplished through effort. A question remains: how could a short-lived sacrifice be a means to heaven achieved later? This is answered by the previously established intermediary of divine favor, displeasure, or determination. With that connection understood, the grammatical analysis encounters no contradiction. Ordinary language about serving a king and obtaining a reward provides parallel examples of how a present act is connected with a later benefit mediated by someone's response. The position rests not merely on selected parallels from colloquial speech but also on consistent grammar and the understanding accepted by the traditional commentators. Thus the appropriate signification of the injunctive ending is established.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 94 — The account adopted by the commentator**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> धात्वर्थस्यैव रूपं किमपि हि कथयन्त्यत्र सर्वे लकाराः कर्तृव्यापारसाध्यं त्वभिदधति विधिप्रत्ययास्तल्लिङाद्याः । वैघट्यं द्वारसिद्धिः प्रशमयति तथा सन्ति लोकोक्तिभेदास्सिद्धं शब्दानुशिष्ट्या त्विदमुचितमिति स्थापितं भाष्यकारैः ॥ ९४ ॥
+
+**English translation of the root verse:** The different verbal endings express determinate forms of the action signified by the verbal root; injunctive endings such as *liṅ* express its being something to be accomplished by an agent. Apparent conflicts are resolved through the appropriate intermediary connection and through variations in ordinary speech. The commentators establish this account as consistent with grammatical instruction.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The grammatical verbal forms (*lakāras*) ordinarily contribute a particular determination to the action expressed by the root, for example its temporal or modal presentation. On that same principle, injunctional forms are understood as presenting the root-action under the condition of being achievable by the agent's effort. They do not principally name a separate result, a unique intermediary object, the speaker's own verbal activity, or the Lord's pleasure.
+
+**Objection:** Without direct expression of desirability or result-producing power, how can the Vedic action be connected with the promised heaven? **Reply:** The relation of the commanded rite to the expressly mentioned goal is understood from the whole sentence. The specific connection between a fleeting rite and a distant fruit is further secured by the divinely mediated process already established. Ordinary speech offers a parallel: when one says, “Whoever seeks wealth should serve the king,” one understands that service is to be undertaken, that wealth is intended, and that the king's favor mediates success—without treating all three as separate meanings of the imperative ending. The author appeals to grammar and to the *Śrībhāṣya* in support of this restrained interpretation.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.94 — The siddhānta: injunctive endings express effort-accomplishability**
+
+**Sanskrit mūla**
+
+> धात्वर्थस्यैव रूपं किमपि हि कथयन्त्यत्र सर्वे लकाराः  
+> कर्त्तृव्यापारसाध्यं त्वमिदधति विधिप्रत्ययाः तल्लिङाद्याः ।  
+> वैघट्यं द्वारसिद्धिः प्रशमयति तथा सन्ति लोकोक्तिभेदाः  
+> सिद्धं शब्दानुशिष्ट्या त्विदमुचितमिति स्थापितं भाष्यकारैः ॥ ९४ ॥
+
+**English translation of the verse**
+
+All finite-tense and mood endings express some qualification of the verbal-root meaning itself. Accordingly, the injunctive endings such as *liṅ* express that the root-action is to be accomplished through the activity of the agent. Apparent difficulty concerning a remote result is resolved by recognizing an appropriate mediating route, and ordinary language supplies parallel cases. This interpretation is established by grammatical instruction and was affirmed as appropriate by the Bhāṣyakāra.
+
+**English translation of the commentary**
+
+The siddhānta now states the direct semantic value of the injunctive endings. Other *lakāras* modify the root-action by locating it in time or otherwise qualifying it. The present tense marks presentness; past forms mark pastness. In the same way, the injunctive form should express a feature of the action denoted by the root rather than some independent occult entity.
+
+That feature is **कर्तृव्यापारसाध्यत्व**, being accomplishable through the activity or effort of the agent, more briefly *kṛtisādhyatva*. Thus **यजेत** tells the relevant person that sacrificing is an action to be undertaken and accomplished by him.
+
+The fact that the desired result, heaven, is remote does not force apūrva into the suffix. Ordinary life shows actions that produce results through intermediaries. Serving a king does not itself constitute the reward, but it produces the king's favor through which reward comes. Medicine may be taken now while health improves later. A causal “doorway” or mediator is therefore perfectly intelligible.
+
+Grammar too supports the view. Pāṇini's rule **विधिनिमन्त्रणामन्त्रणाधीष्टसंप्रश्नप्रार्थनेषु लिङ्** assigns *liṅ* to a range of uses. What can run through them is not one specific occult entity but a modal qualification involving the contemplated action and the agent's undertaking of it.
+
+The commentary cites the Śrībhāṣya's position in substance as **कर्तृव्यापारसाध्यत्वमात्रम् अनुशासनसिद्धम्**, that grammar establishes precisely this effort-accomplishability. Svāmi is also said to elaborate the position in the *Seśvaramīmāṃsā* and *Nyāyapariśuddhi*.
+</details>

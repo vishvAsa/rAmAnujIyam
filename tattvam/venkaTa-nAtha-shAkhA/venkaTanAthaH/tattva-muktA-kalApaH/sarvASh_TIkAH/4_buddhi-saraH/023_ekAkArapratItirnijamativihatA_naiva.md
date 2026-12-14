@@ -567,3 +567,150 @@ title = "023 एकाकारप्रतीतिर्निजमतिव�
 
 योगाचार-कृत-दूषण-निरासः ॥ २३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.248. Buddhi-sara, verse 23**
+
+**Mūla — Devanāgarī**
+
+> एकाकारप्रतीतिर्निजमतिविहता नैव दृष्टे गुरुत्वं  
+> व्यर्थाऽस्मिन् संमतिस्ते बहिरपि नियतं वक्ष्यते ग्राह्यलक्ष्म ।  
+> व्याघातो लिङ्गसंख्यापरिमितिवचसां नास्त्युपाधिप्रभेदा-  
+> देकं नानाकृति स्यान्निजगुणभिदया बाधिते धीः स्वहेतोः ॥ २३ ॥
+
+**Translation of the verse**
+
+The claim that a single form alone is perceived is contradicted by one's own cognition. There is no unnecessary multiplication of entities in accepting what is actually seen. Your agreement is irrelevant here. Even in the case of external things, the defining character of what is cognized will be established by the relevant determination. Differences in expressions of gender, number and size do not yield a contradiction, because they depend on limiting conditions. One thing can possess diverse forms through differences among its own properties; and where an appearance has been subsequently corrected, that cognition arose from its own causes.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author also refutes other arguments employed by Buddhists to deny external things, beginning with “A single form.” They argue: In a cognition such as “this is blue,” just one form, blueness and the like, is apprehended. If this form belongs to the external object, cognition, being formless, would not itself appear. If cognition does not appear, how could its object appear? Accordingly the one form that appears must belong to cognition, which appears, rather than to an external object.
+
+We reply that the assertion that only one form appears is contradicted by the very cognition of the person who asserts it. Everyone apprehends cognition and its object as bearing distinct characters. The object has the character of blue and the like, whereas cognition has the character of making that blue object manifest. Nor is it an absolute rule that cognitions are differentiated only by their objects because they lack form. Cognition is described in that way only insofar as another differentiating factor is not being considered. Cognition can be differentiated as substrate and what resides in a substrate, as cause and as effect. Consequently the object and the cognition are apprehended as having different characters.
+
+The opponent may persist: All ordinary dealings can be explained simply by supposing that blue and other forms belong to cognition. Introducing an external object would therefore be an unnecessary multiplication. The answer is “There is none.” If, like the Sautrāntika, we inferred the properties of external objects from the various appearances of cognition, this criticism would apply. But we admit external objects precisely because they are observed.
+
+Another objection is that the external object is disputed, whereas cognition is accepted on both sides. The blue form that appears should therefore be assigned to the admitted entity, cognition: where an established and an unestablished thing compete, one must rely on what is established. The reply is “Your agreement is useless.” If disagreement among disputants could override reality, finding consensus would matter. It cannot do so. Otherwise, merely because every disputant rejects an opponent's doctrine, its refutation would require no effort and all applications of proofs and objections would be pointless. Equally, you cannot regard all of your own position as unestablished just because I do not consent to it.
+
+The opponent next asks whether the manifestation of external blue is dependent on a condition or independent of all conditions. Not the former, he says, since even a thousand conditions cannot turn what is intrinsically incapable of manifestation into something manifest. Not the latter, since what manifests without any condition must be self-luminous and of the nature of cognition. Hence there is no distinction between knowledge and what it knows: identity itself must define an object of cognition. The answer is indicated by “Even in the external.”
+
+The reasoning is this: Manifestation dependent on conditions is not impossible, because the opponent himself admits relations of cause and effect. Otherwise, when the Mādhyamika asks how a thousand causes could confer existence upon what is intrinsically nonexistent, what response could the opponent give? The manifestation of blue and the like, even though external, therefore cannot be denied when it depends upon particular causal conditions determined by their positive and negative concomitance. Once this is established, what need is there to seek a further defining condition that makes something an object of cognition? If such a further condition were demanded, the demand could always be repeated and an infinite regress would follow.
+
+We do not, like the Vaibhāṣika and Sautrāntika, lay down an indeterminate definition of a cognized object such as arising from the same assemblage of conditions or causing the delivery of its own form to cognition at a particular instant; such definitions invite overextension. Rather, through the determinate organization of causal conditions, a particular cognition takes a particular thing as its object, whether that thing exists or does not exist in the manner apprehended. If you refuse such particularity, how can you say that one thing, rather than every other thing, is the effect of a given cause? And how will you prevent the consequence that something unrelated to a cause could equally be its effect? Your argument thus appears to abandon the Buddhist doctrine of universal perishability and seek refuge in a doctrine that effects already exist in their causes.
+
+A verse expresses the resulting objection to the opponent:
+
+> एवं च दूष्यवाच्यादेस्तादात्म्यं दूषणादिभिः ।  
+> कल्पनीयं त्वयेति स्यात् स्वव्याघातादिरक्षतः ॥
+
+“And in that case you would have to postulate identity between what is refuted or denoted and the objection or expression that refutes or denotes it, simply to save yourself from self-contradiction and similar faults.”
+
+The opponent goes on: Nothing without a determinate nature can count as a real entity, for otherwise anything would follow from anything. But no external object has a determinate nature. One and the same thing is spoken of with different grammatical genders, as in *nakṣatram*, *tārakā*, and *tiṣya*. The plural *dārāḥ* refers to one wife. A single magnitude is described as minute or great, long or short. There are many similar cases. Therefore reality has no settled character anywhere among external things.
+
+The reply is “There is no contradiction.” In the cited cases, diversity of grammatical gender and number does not alter the nature of the thing, because the different expressions depend upon the established characteristics of the individual words. Someone does not infer that a star has the neuter gender perceived in a man merely because *nakṣatra* is neuter, nor does someone imagine many women on hearing the plural *dārāḥ* referring to one woman. Differences in descriptions of magnitude depend on the compared term or limiting condition. Its corresponding magnitude relative to this or that standard is itself real. Other examples must be understood similarly.
+
+If you deny such determination, your own position also loses its foundation. Cognition is not cognition *of everything* for everyone, since that would make everyone omniscient without effort. It is not the cause or effect of everything, since that is neither admitted nor possible. It does not exist at all times and places, since that would make it eternal and all-pervading. It is not agreeable or disagreeable to all alike, since that would make pleasure and pain common to everyone and prevent the emergence of attachment and aversion. Nor does a cognition having the form of blue simultaneously bear all the forms of yellow and the rest, since that would collapse everything into undifferentiated nonduality.
+
+A further objection says that the advocates of external objects admit one thing with many natures, as in “a blue lotus” or “a long cloth.” This is unreasonable: just as many entities such as blue and yellow cannot be one nature, one entity cannot have many natures. All external things must therefore be devoid of an intrinsic nature. The answer is “One thing may have many forms.” We neither perceive nor assert that something is itself literally many things. We assert that one thing stands in several relations. There is not even the appearance of a contradiction here. Otherwise the opponent's one cognition, regarded as a single particular entity, would also contradict itself by standing in relations with itself and with everything else. In a cognition of a blue lotus, apprehending both a universal and a quality, a distinction among the characters apprehended cannot be avoided; much less can it be avoided in cognitions of blue and yellow.
+
+Another verse presses the point:
+
+> किंच सर्वज्ञसंवित्तौ सर्वाकारानुबन्धतः ।  
+> सर्वस्वभावता वा स्यान्निःस्वभावत्वमेव वा ॥
+
+“Furthermore, since the cognition of an omniscient being is connected with every form, either it would possess every nature or it would lack any nature whatever.”
+
+Finally the opponent observes that an appearance such as a second moon may persist even after being corrected. Since no external substratum or cause for that apparent second moon is perceived, it seems reasonable to suppose that cognition itself is the substratum, while the immediately preceding cognition causes the appearance. The author answers by “In what has been corrected.” The substratum of the first error, established through the presence and absence of the relevant conditions, remains the substratum of the persistent error even after correction, and its cause likewise continues to operate. Thus, because an external substratum and external causal conditions remain possible, there is no warrant for imagining that these must be purely internal. This ends the refutation of the doctrine that cognition displays only its own form (verse 23).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 23: The alleged identity of forms in knowledge and its objects**
+
+> **एकाकारप्रतीतिर्निजमतिविहता नैव दृष्टे गुरुत्वं**  
+> **व्यर्थास्मिन्संमतिस्ते बहिरपि नियतं वक्ष्यते ग्राह्यलक्ष्म ।**  
+> **व्याघातो लिङ्गसंख्यापरिमितिवचसां नास्त्युपाधिप्रभेदात्**  
+> **एकं नानाकृति स्यान्निजगुणभिदया बाधिते धीः स्वहेतोः ॥ २३ ॥**
+>
+> **Translation.** The assertion that one and the same form is perceived is refuted by your own experience. Accepting what is observed entails no objection from explanatory excess. Your assent is not needed here; the distinguishing characteristic of an external object will be stated. Diversity of grammatical gender, number, and relative magnitude causes no contradiction, since the relevant conditions differ. A single thing may have many forms because of its different qualities; even when corrected, a cognition can continue through its own causes.
+
+The Buddhists advance another argument against external objects: the object and the cognition appear with one and the same form. But this directly contradicts experience.
+
+It is true that cognition does not arise without an object; an object must be given for a cognition to reveal anything. Equally, an object's existence is not manifest to us without cognition. Only when both are involved does the experience “This is a pot” arise. The opponent reasons that since cognition and object are inseparable in such experience, one might ask whether the form disclosed belongs to the pot or only to knowledge. When the eyes are closed or the external object is absent, a pot-form can still arise in the mind. Since a thing is never manifested without cognition, the opponent concludes that the form must belong to cognition, and an additional external pot is unnecessary. All ordinary transactions can, on this theory, be explained through forms of cognition alone. This is the purpose of *ātma-khyāti*.
+
+**Reply.** Pots and the like manifest themselves as external, whereas cognition manifests itself as internal. The shapes and colors of things—blue, yellow and so forth—are not intrinsically contained in cognition independently of its relation to objects. It is a matter of experience that the corresponding forms arise in cognition only after the external object has been encountered. Knowledge illuminates or discloses; the object is what is illuminated or disclosed. These and other differences between them are plainly established. In the judgment “This is a pot,” therefore, the characteristics of both the cognition and the object are involved, not merely the inner form of cognition.
+
+**Objection.** Since one entity, cognition, suffices to explain ordinary transactions, does not accepting another, the object, introduce the defect of *gaurava*, needless explanatory heaviness?
+
+**Reply.** Nothing established in experience can be rejected on the ground that acknowledging it increases the number of realities admitted. Were that method acceptable, even cognition could be denied along with external things, as certain advocates of emptiness attempt to do.
+
+**Verse 23, continuation: Naming, relative magnitude, and different qualities**
+
+**Objection.** We accept cognition, and it is common ground between us; external objects are not acknowledged by us. Why are they needed if cognitions themselves suffice for practice?
+
+**Reply.** Your acceptance or refusal cannot determine what is real. The truth about a thing does not depend on the consent of either party. Cognition is known by the characteristic of manifestation or illumination; what is external has the definite characteristic of being revealed. We shall explain its mark. The revealer and the revealed are not identical merely because one is known by means of the other.
+
+**Another objection.** If external entities have definite natures, how can one object be designated by terms of different gender, number and relative size? For a wife one may use *patnī* (feminine singular), *dārāḥ* (masculine plural), and *kalatram* (neuter singular). Similarly something formerly called small may be called large when compared with a still smaller object. If the entity had a definite nature, how could these differences be reconciled? Do they not show that objects have no fixed reality?
+
+**Reply.** Words conveying gender, number, and magnitude vary because the conditions (*upādhi*) governing their usage differ. In *kalatram* and *dārāḥ*, grammatical gender and number belong to the words, not as such to the person described. Since a word is different from its meaning, the neuter gender of *kalatram* does not make the woman neuter. Expressions of smallness and greatness are likewise relative to different points of comparison. Changing the standard of comparison does not change the thing's nature.
+
+A single thing may be called “blue” at one time, “one” at another, “small” in another context, and “large” in yet another. A young woman is regarded by a sensual man as an object of enjoyment, by a detached man as a corpse, and by a dog as food. These differences in practical characterization do not make the underlying thing unreal. One substance possesses distinct qualities such as form and taste, and language selects different features according to a person's purpose and circumstance. The qualities are distinct from the qualified substance but may coexist in it; the distinction between substance and quality was explained earlier. The object itself need not alter because different observers select different aspects of it.
+
+**Further objection.** Everyone knows that there is only one moon, yet when a finger presses the eye one sees two moons. Since an erroneous visual experience can persist despite the established judgment that there is only one, what secure order governs erroneous cognitions? Why should all worldly transactions not be similar illusions?
+
+**Reply.** The false perception continues while the special causes responsible for it, such as pressure by the finger, remain operative. Its persistence does not remove the distinction between error and valid experience or show a complete lack of causal order. Thus the reality of external objects cannot be denied through these arguments.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.23 — The diversity and determinacy of external things cannot be reduced to one cognition**
+
+**Sanskrit mūla**
+
+> एकाकारप्रतीतिर्निजमतिविहता, नैव दृष्टे गुरुत्वम्  
+> व्यर्थास्मिन् सम्मतिस्ते, बहिरपि नियतं वक्ष्यते ग्राह्यलक्ष्म ।  
+> व्याघातो लिङ्गसंख्यापरिमितिवचसां नास्त्युपाधिप्रभेदात्  
+> एकं नानाकृति स्यात्, निजगुणभिदया बाधिते धीः स्वहेतोः ॥ २३ ॥
+
+**English translation of the verse**
+
+The claim that only one form is ever experienced is contradicted by one's own cognition. Nor is there any objection of theoretical heaviness in accepting what is directly perceived; your assent is not needed for an external object already established. A determinate definition of the cognizable external object will also be stated. There is no contradiction in words expressing gender, number, or measure, because their conditioning factors differ. One thing may possess many forms through distinct qualities. And even after a mistaken appearance is sublated, a similar cognition may recur through its own persisting cause.
+
+**English translation of the commentary**
+
+Svāmi continues to establish a real difference between cognition and its object.
+
+The Yogācāra says that what is experienced as form is simply the form of cognition; no external object is needed.
+
+Svāmi replies that cognitions are experienced as concerning distinct objects. If external objects are denied and cognition is identical with its object, it becomes difficult even to explain the experienced diversity of cognitions. The Yogācāra may say that one form alone is given and that this form belongs to cognition because an external object would need the cognition in order to become manifest. But this does not show that cognition is the substratum of the form rather than an external object.
+
+The realist principle is **न हि दृष्टे अनुपपन्नं नाम**: “when something is directly experienced, there is no room to reject it merely as theoretically inconvenient.” Once external things are established by perception, it is irrelevant to invoke *lāghava* and *gaurava*, economy and theoretical heaviness, against them. By the same misuse of economy one could ask why we should admit innumerable pots and instead postulate a single pot. Perceptually established multiplicity is not to be eliminated by an abstract preference for fewer entities.
+
+What definition of an external object applies to it but not to cognition? One such definition is **ज्ञानभिन्नत्वम्**, being different from cognition. Other definitions may also be stated. Thus an external object is not indefinable merely because the Yogācāra denies it.
+
+The Yogācāra raises linguistic examples. The same star may be designated by words of differing grammatical gender, such as **नक्षत्रम्**, **तारका**, **तिष्यः**. A single woman may be referred to by the plural **दाराः**. One thing may be described as long in one comparison and short in another. If gender, number, and measure are not absolutely fixed in the object, how can external things be said to have determinate natures?
+
+The answer is that grammatical gender may vary according to the particular word used; this does not show that the nature of the object itself is indeterminate. Likewise, the plural **दाराः** is determined by conventional usage of that word, not by a numerical plurality in the woman denoted. Length and shortness are relational predicates, dependent upon the comparison-object. Thus the relevant *upādhis*—conditioning factors—differ, and there is no contradiction.
+
+In the verse, **उपाधिप्रभेदात्** therefore refers, in the cases of gender and number, to the linguistic expression itself, and in the case of measure to the object relative to which something is called long or short. The natures of external things remain orderly.
+
+The Yogācāra next asks: how can one thing possess many forms? In a cognition **नीलम् उत्पलम्**, “the lotus is blue,” the same thing appears both as blue and as lotus. A single thing cannot have many natures; hence only cognition with varying internal forms should be admitted.
+
+The answer is that we do not cognize “one thing is many things.” We cognize one thing as possessing many properties. In **नीलम् उत्पलम्**, blueness and lotus-nature are distinct attributes of one object. There is no impossibility in one entity possessing several forms or qualities.
+
+Svāmi cites the following challenge to the Yogācāra:
+
+> किञ्च सर्वज्ञसंवित्तौ सर्वाकारानुबन्धतः ।  
+> सर्वस्वभावता वा स्यात् निःस्वभावत्वमेव वा ॥
+
+“Moreover, if the omniscient Buddha's cognition is connected with all forms, it must either possess every mutually distinct nature or else possess no determinate nature at all.”
+
+If all object-forms are internal to an omniscient cognition, that cognition would have to bear every mutually differing form. If those forms are mutually incompatible, cognition would be left with no coherent nature.
+
+A final objection is drawn from double-moon illusion. Even after one knows that there are not two moons, a defect of vision may again make two moons appear. Here, says the Yogācāra, the external object cannot be the cause or substratum of the renewed illusion, because the object has already been correctly cognized. Therefore cognition itself must be the substratum, and earlier cognitions must produce later cognitions.
+
+The reply is that the very locus first experienced as the substratum remains the substratum when the illusion recurs. The persistence of the same defect that caused the first illusion is enough to produce another similar illusion. Correct knowledge does not destroy the external locus. Hence an object distinct from cognition can remain both substratum and relevant condition of the recurring appearance. There is no need to turn cognition itself into the substratum of the second moon.
+</details>

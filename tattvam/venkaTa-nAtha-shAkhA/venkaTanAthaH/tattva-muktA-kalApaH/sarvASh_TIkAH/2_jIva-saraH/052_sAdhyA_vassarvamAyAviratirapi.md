@@ -248,3 +248,74 @@ title = "052 साध्या वस्सर्वमायाविरति
 सत्याभाव-साहित्यम् अदोष इत्य् एतच् च दूषितम् एव ॥ ५२ ॥  
 इति प्रपञ्च-निवृत्त्य्-अनुपपत्तिः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.122. Whether complete cessation of māyā is Brahman or something else (verse 52)**
+
+**Mūla — Devanāgarī**
+
+> साध्या वस्सर्वमायाविरतिरपि परं ब्रह्म तस्मात्परा वा  
+> पूर्वत्र प्रागपि स्यात्परमपि न भवेदुत्तरत्राभ्युपेते ।  
+> साऽपि स्याच्चेन्निवर्त्या पुनरपि विलगेत्पूर्व एव प्रपञ्चो  
+> नो चेत्सत्यैव सा स्यात्प्रसजति च ततो ब्रह्म तत्सद्वितीयम् ॥ ५२ ॥
+
+**Translation of the mūla**
+
+Is the complete cessation of illusion that you seek identical with supreme Brahman, or different from it? If identical, it would already exist before and could not be produced. If different, an additional reality would remain after liberation. If the cessation itself is then destroyed, the earlier appearance could recur; if not destroyed, it is real and Brahman is no longer without a second.
+
+**Translation of the author's commentary**
+
+The author tests what is actually brought about by the proposed cancelling cognition. If the cessation of all māyā is the nature of Brahman, it is beginningless and cannot newly be accomplished. If it differs from Brahman, the projected world has not disappeared into complete nonduality. The opponent may accept difference temporarily and say that cessation itself will subsequently be cancelled. “If that too is destroyed” replies that if an established thing is no longer destroyed, it continues in its former nature; but destroying its destruction restores the positive thing it negated. When a prior absence ceases, a positive presence appears, and when the subsequent destruction of a thing ceases, that thing likewise reappears, since the two have analogous relations to their temporal limits. The converse relations of presence and prior absence cause the same problem.
+
+If the opponent posits a destruction of that destruction, yet another destruction must be posited in turn, along with cognitions producing them, and the series has no endpoint. In our doctrine successive states of actually existing things are accepted only where they have evidential support; no contradiction arises. If the cessation remains uncancelled, however, its reality is conceded, making it an enduring second beside Brahman. The suggestion that a real absence alongside Brahman does not violate nonduality has already been refuted. [End of verse 52: Impossibility of the proposed cessation of the world.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 52 — Is liberation identical with Brahman or an additional accomplished state? (scan 155; continues)**
+
+In the account under criticism, liberation is defined as the complete cessation of every appearance produced by *māyā*. The author asks whether that cessation is Brahman itself or something distinct from Brahman. If it is Brahman itself, Brahman has always existed and is not produced by spiritual effort. In what sense, then, is the supposed cessation something yet to be achieved? If the state of liberation simply equals the eternally accomplished Brahman, liberation would already be fully present before instruction, meditation, or the removal of ignorance.
+
+If, alternatively, the cessation of appearance is a state distinct from Brahman, the opponent's own rule that everything other than Brahman is false makes this cessation false too. An entirely false cessation cannot serve as an eternally accomplished release. If that distinct cessation must itself be removed to complete the elimination of difference, the original appearance of the world is no longer demonstrably abolished by a permanently present final condition. The continuing discussion spells out this consequence on the next page.
+
+**Verse 52 — Conclusion: the supposed cessation of illusion (scan 156)**
+
+The passage left incomplete on the preceding page is brought to its conclusion. If the cessation of the entire illusion were itself subsequently to cease, the initial delusion concerning the world would become possible once again, just as before. But if that cessation does not cease, it must be admitted as something real. Brahman then has another real entity beside it, and the proposed absolute nonduality fails. Thus the doctrine which maintains that Brahman alone is true cannot consistently specify its own conception of liberation as the promised result. This concludes verse 52.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.52 — What is the result produced by final knowledge?**
+
+**Sanskrit mūla**
+
+> साध्या वः सर्वमायाविरतिरपि परं ब्रह्म, तस्मात् परा वा  
+> पूर्वत्र प्रागपि स्यात्, परमपि न भवेत् उत्तरत्राभ्युपेते ।  
+> सापि स्याच्चेत् निवर्त्या पुनरपि विलगेत् पूर्व एव प्रपञ्चः  
+> नो चेत्, सत्यैव सा स्यात्, प्रसजति च ततो ब्रह्म तत् सद्वितीयम् ॥ ५२ ॥
+
+**English translation of the verse**
+
+“Is the complete cessation of māyā, which you hold to be attained, itself the supreme Brahman, or something distinct from Brahman? In the former case it would already have existed before the knowledge arose. If the latter is admitted, even after the knowledge the supreme state would not be attained. If that cessation too is something to be removed, the former world would arise again; if it is not removable, it is real, and Brahman would consequently be accompanied by a second reality.”
+
+**English translation of the commentary**
+
+The preceding verse asked what the final knowledge knows. This verse asks what that knowledge accomplishes.
+
+The Advaitin answers that its result is the complete removal of avidyā. Svāmi asks whether this *avidyā-nivṛtti*, the cessation of ignorance, is identical with Brahman or distinct from Brahman.
+
+If it is identical with Brahman, then it is beginningless, because Brahman is beginningless. The alleged state of liberation would therefore already exist before the liberating knowledge arose. There would be no intelligible transition from bondage to liberation.
+
+If the cessation of avidyā is something different from Brahman, then after Brahma-jñāna there remains a second thing besides Brahman. One cannot then say that all duality has ceased.
+
+Suppose the Advaitin says that this separately posited cessation of ignorance is itself merely imagined and will also disappear. If the cessation of ignorance disappears, ignorance itself and the world that is its transformation can arise again. The very bondage that was supposedly removed would return.
+
+If, on the contrary, this cessation of avidyā does not disappear, then it must remain as something not sublated by knowledge. In the opponent's framework, what is not sublated must be accepted as real. Brahman would then stand together with a second real entity, namely the enduring cessation of avidyā, contradicting non-duality.
+
+Thus the claim that final knowledge produces *avidyā-nivṛtti* does not, in Svāmi's analysis, yield a coherent account of liberation.
+</details>

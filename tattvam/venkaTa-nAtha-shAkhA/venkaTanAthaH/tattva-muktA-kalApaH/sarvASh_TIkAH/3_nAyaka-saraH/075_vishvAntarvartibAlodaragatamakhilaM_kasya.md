@@ -275,3 +275,95 @@ NA
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.220. Nāyaka-sara, verse 75**
+
+**Mūla — Devanāgarī**
+
+> विश्वान्तर्वर्तिबालोदरगतमखिलं कस्य विश्वासभूमिस्तस्मादौपेन्द्रमीदृग् भवतु रसवशादिन्द्रजालं प्रवृत्तम् ।  
+> मा भूदाश्चर्यशक्तेरवितथमिदभित्येव सर्वाप्तसिद्धेर्व्याघातस्योपशान्तिस्तदनुगुणदशाभेदयोगादिभिः स्यात् ॥ ७५ ॥
+
+**Translation of the verse**
+
+“Who could believe that the entire world lies within the belly of a child who himself lives inside the world? Let such a display by Viṣṇu's child form be magical illusion, performed for pleasure.” Not so: the all-powerful Lord can accomplish this truly, as established by trustworthy testimony. Apparent contradictions are removed by distinguishing the appropriate states and by His powers to adapt their conditions.
+
+**Translation of Vedānta Deśika's commentary**
+
+Here a follower of the doctrine of *māyā* objects that the whole world, including the three cosmic regions, cannot literally reside inside the belly of a child who is himself within that world. If one thing is located inside another, how can the containing thing at that very time be outside the contained thing and itself reside within it? Who could believe such a description? Wishing to deny the reality of the episode, the opponent proposes that Viṣṇu, in the form of a divine child, produced a magical conjuring display through His wish or for the enjoyment of playful wonder.
+
+The author answers “let it not be so.” The passage is expressly intended to display the Lord's astonishing powers. Since the narration is established through testimony of persons who are trustworthy in every relevant respect, it should be accepted as **true** unless contradiction is unavoidable. By considering its context and purpose, the charge of unreality can be removed. What initially seems contradictory can then be explained through appropriate differences of states, capacities, and relations.
+
+Among the relevant powers are the capacity of the divine form and its manifestations to **contract** and **expand**, the ability to produce an object resembling another object presented in a particular identification, and distinctions of subtle and gross conditions. The unlimited nature of the Lord may be manifested through a divine body of limited apparent extent. Which specific distinction is relevant should be judged from the narrative.
+
+In the same manner the descriptions of Brahman as
+
+> अणोरणीयान् महतो महीयान् ।
+>
+> “Smaller than the small and greater than the great,”
+
+must be interpreted according to consistent, appropriate senses rather than rejected as impossible. Mere unfamiliarity with the powers of another kind of reality does not constitute a contradiction. If novelty alone produced contradiction, excessive consequences would follow throughout all accounts of the world. Thus ends the defense of the truth of apparently astonishing divine episodes (verse 75).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 75 — The Lord's extraordinary acts are not mere conjuring**
+
+An objection is raised against accounts of the Lord's wonders. How could the entire universe possibly have been seen within the belly of a little child, Kṛṣṇa? The whole cosmic sphere is enormous in relation to an ordinary child's body. The opponent proposes that accounts of this kind concern only a sort of magical display, a conjuring trick learned through a special accomplishment, by which nonexistent objects can appear as though present. The tradition speaks of Upendra as associated with the origin of magical arts; therefore, the opponent suggests, the wonders performed in the Kṛṣṇa incarnation might be appearances rather than actual events.
+
+The reply appeals to the exceptional power of the Lord and to the testimony of trusted seers such as Śuka. These reliable teachers describe the events as true, and not merely illusory appearances. The mere fact that they exceed the ordinary range of human expectation cannot outweigh the authority of the accounts or establish impossibility in the case of a being of limitless power.
+
+Nor does the size of the universe compared with the child's stomach demonstrate contradiction. A vast tree is present in a small banyan seed in a different state of manifestation. Correspondingly, things can be present under an extraordinarily subtle or divinely determined condition different from the spatial relations familiar to us. A mode of existence or manifestation appropriate to the Lord's extraordinary powers removes the apparent impossibility. The claim is not that an ordinary material child's stomach, operating under ordinary constraints, could contain the world by mechanical packing. It is that the Lord's extraordinary power and the suitable condition of manifestation are beyond the scope of such an argument.
+
+The conclusion is that both the Supreme and the wonder of his powers exceed the limited understanding of common reasoners. One should not deform the received teachings by deciding that whatever ordinary argument cannot easily picture must be a trick. The passage invokes the Upaniṣadic warning:
+
+> **नैषा तर्केण मतिरापनेया।**
+>
+> This understanding is not attained merely by reasoning.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.75 — The Lord's wondrous acts do not make the world illusory**
+
+**Sanskrit mūla**
+
+> विश्वान्तर्वर्तिबालोदरगतमखिलं कस्य विश्वासभूमिः?  
+> तस्मात् औपेन्द्रमीदृक् भवतु रसवशादिन्द्रजाल प्रवृत्तम् ।  
+> मा भूत् आश्चर्यशक्तेरवितथमिदमित्येव सर्वाप्तसिद्धेः  
+> व्याघातस्योपशान्तिः तदनुगुणदशा भेदयोगादिभिः स्यात् ॥ ७५ ॥
+
+**English translation of the verse**
+
+Who could readily believe that the whole universe, within which a child Himself stands, is contained within that child's belly? One might therefore say that such events connected with Upendra are magical displays produced for the enjoyment of play. Not so. All trustworthy sages are certain that these acts of the Lord of wondrous power are real. Any apparent contradiction can be removed by recognizing suitable differences of condition and by other appropriate explanations.
+
+**English translation of the commentary**
+
+In this verse Svāmi teaches that there is no conflict with the means of knowledge in accepting Bhagavān's wondrous acts.
+
+An objection is raised. How can one and the same thing be both within the universe and outside it? Bhagavān, appearing as Kṛṣṇa within this world, showed that very world within His own belly. How can this be possible? One might therefore conclude that the universe is like a magician's display and hence unreal. On this interpretation Bhagavān, appearing as Upendra, would be producing an *indrajāla*, a magical spectacle, for the enjoyment of His divine play.
+
+The reply is that, when the relevant contexts are properly examined, these acts are not shown to be unreal. Where an apparent contradiction arises, it may be resolved by distinguishing different states or conditions and, where appropriate, by other explanations.
+
+For example, a child can in different respects be said to be inside and outside its mother. More generally, something may have one part inside a house and another part outside it, like a long piece of timber extending through an entrance. Such cases show that expressions involving “inside” and “outside” need not automatically be contradictory.
+
+The objector then presses the point: how can one whole object, not merely different parts of it, be both wholly inside and wholly outside at the same time? Kṛṣṇa's wondrous event seems to be precisely of that kind.
+
+One reply is that Bhagavān Himself is within while, through His extraordinary power, He produces outside another form identical with Himself. There is then no contradiction. In an ordinary magical illusion the apparent object itself may be false. Here, however, the form outside is real. What may be mistakenly apprehended is only a particular relation—for example, taking what is outside as though it were the very same spatially related form as the one inside. The substantive is real and the relevant property is real; only an incorrectly apprehended relation between them would be false.
+
+The commentarial tradition gives several ways of resolving such episodes, and the expositor states that these different modes of explanation are intended in Svāmi Deśika's teachings.
+
+The same approach applies to the scriptural statement:
+
+> अणोरणीयान् महतो महीयान् ।
+
+“Smaller than the small, greater than the great.”
+
+According to the context, minuteness may be stated because the Lord is meditated upon as dwelling within the heart, while greatness expresses another true mode of His presence. Such descriptions therefore do not establish that the universe is false.
+
+**Editorial note:** The supplied transcript repeats verse 3.75 and its entire commentary verbatim under the same source marker 3.220. The duplicate has been omitted.
+</details>

@@ -648,3 +648,109 @@ title = "065 सूर्यावृत्त्याद्युपाधि�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.65. Time as an independent principle established by scripture**
+
+**Mūla — Devanāgarī**
+
+> सूर्यावृत्त्याद्युपाधिव्यतिकरवशतः कालताऽस्त्वम्बरादेरन्यस्मिन्नन्यधर्मोपनयननियमः प्राग्वदत्रेति चेन्न ।
+> कल्पान्तेऽप्येककालः प्रकृतिपुरुषवद्ब्रह्मणो रूपमन्यन्निर्दिष्टोऽनाद्यनन्तो मुनिभिरिति ततः कार्यता चास्य भग्ना ॥ ६५ ॥
+
+**Translation of the mūla**
+
+If someone says that ether or another established substance can account for temporal relations through limiting conditions such as the sun's revolution, since we earlier allowed one thing to mediate properties in another, the answer is no. Scripture teaches a single time even at the end of a cosmic cycle, beginningless and endless, as another form of Brahman's manifestation distinct as primordial matter and the individual self are. This also refutes its being a product.
+
+**Translation of the author's commentary**
+
+After naming and defining the triple-guṇa substance, the text proceeds to examine time. An opponent, misled by Sāṅkhya, Buddhist, or materialist doctrines, denies its independent existence. The opposing tradition speaks of signs of time such as priority, posteriority, simultaneity, non-simultaneity, long duration, and quickness. But why, the objector asks, postulate time separately? Ether or some other all-pervading substance, qualified by the sun's revolutions and other conditions, may explain these distinctions. The term “and so forth” includes another pervasive substance or a particular cognition qualified by such conditions.
+
+For comparisons of older and younger people, for instance, time is introduced to connect differing numbers of solar movements with the relevant cognitions. But those very movements, their relations to an already admitted ether, or the special cognitions arising from them, could seemingly perform the task. If time is posited apart from cognitions because otherwise everything would become indiscriminately prior or posterior, the same unrestricted consequence faces the postulation of time and must still be settled by observed restrictions. Here “timehood” means the capacity to account for relations such as before and after. The author recalls the earlier reply concerning direction: a capacity postulated in one established entity may mediate the arising of a particular relation in another, without overextension.
+
+Nevertheless the proposed elimination of time is rejected with “no,” because scripture cannot be overruled by an argument for lighter hypotheses. The verse asks how scripture teaches time and answers “even at the end of a cycle.” The *Viṣṇu Purāṇa* begins a passage:
+
+> विष्णोः स्वरूपात्परतोदिते द्वे ।
+
+“Two forms are declared beyond the essential form of Viṣṇu,”
+
+and speaks of:
+
+> रूपान्तरं तद्द्विज कालसंज्ञम् ।
+
+“Another form, O twice-born, called time.”
+
+This establishes time's difference from other categories and prevents its absorption into produced ether. Likewise theories of a threefold primordial matter consisting of time, supreme ether, and the unmanifest are rejected by its proper classification.
+
+One may object that the commentary on the aphorisms, in rejecting Jaina doctrines through arguments beginning “as regards time,” seems itself to reject time. Not so. The point there is that time is experienced in all ordinary cognitions as qualifying particular objects, so neither Buddhists nor others can plausibly deny its existence. The objector should not be required to establish it as an entirely separate, unsupported thing. Expressions such as “time exists” explicitly single out something otherwise present as an inseparable qualifier, just as words isolate other dependent attributes for separate discussion. If the passage were interpreted as rejecting time itself, it would conflict with scripture, with other writings of the same tradition, and with established transmission. Here ends the proof of time distinct from ether and the other entities.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 65 — Time cannot simply be identified with changing ether or other objects (scans 89–90)**
+
+At the outset of the discussion of time, an opponent proposes that no distinct substance called time need be admitted. Movements of the sun and other events already provide the conditioning bases for speaking of days, months, and years. Could the relevant enduring things themselves be assigned the name *kāla*, just as ether was used to explain direction and distance?
+
+**Translation of the Subodhinī.** The analogy is incomplete. Time is spoken of by authoritative sages as without beginning and without end, and as present even in a cosmic dissolution when ether and other produced entities cease to appear. This makes it improper to identify time simply with the changing configurations of such produced entities. The commentary cites the traditional formulation:
+
+> रूपान्तरं तत् द्विज कालसंज्ञम् ।
+
+**Translation:** “That is another form, O twice-born one, bearing the designation time.”
+
+Time is described as a mode belonging to the body of the Supreme Self, distinct from *prakṛti* (insentient primordial nature) and *puruṣa* (the conscious individual self). It remains through cosmic dissolution and therefore is not subject to production and destruction in the way the relevant forms of ether are. The claim that time is an adventitious effect of the sun's motions, or merely a name for the mutable elements, is consequently rejected. This concludes verse 65.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.65 — Time Is an Independent, Eternal Insentient Reality**
+
+**Mūla**
+
+> सूर्यो वृत्त्याद्युपाधिव्यतिकरवशतः कालतास्त्वम्बरादेः  
+> अन्यस्मिन्नन्यधर्मोपनयननियमः प्राग्वदत्रेति चेन्न ।  
+> कल्पान्तेऽप्येककालः प्रकृतिपुरुषवत् ब्रह्मणो रूपमन्यत्  
+> निर्दिष्टोऽनाद्यनन्तः मुनिभिरिति, ततः कार्यता चास्य भग्ना ॥ ६५ ॥
+
+**Translation of the verse**
+
+If it is argued that ether and the like may have the character of time through their association with delimiting conditions such as the sun's movements, and that the rule for attributing one thing's property to another can be employed here as before, the answer is no. For the sages have taught that even at the end of a cosmic cycle there exists one beginningless and endless time, as there exist *prakṛti* and *puruṣa*, a further form of Brahman. Consequently the claim that time is produced is refuted.
+
+**Translation of the commentary**
+
+So far, among insentient entities, *prakṛti* and its transformations beginning with the *mahat* principle have been explained. Another insentient reality, time (*kāla*), is now examined. Previously, in verse 49, Svāmi established that direction (*dik*) does not require recognition as a separate principle. Here he answers the corresponding argument that time likewise need not be accepted as an independent entity.
+
+The logicians say that time is inferred from expressions such as “this is greater,” “this is smaller,” “at the same time,” “at different times” and “immediately.” Some accordingly hold that time is known only through inference. When one discovers defects in that inference, one may naturally wonder whether time itself exists: if an entity is established solely by an inference, its establishment collapses if that inference fails. Svāmi therefore first sets out in detail the reasoning used against accepting time independently, and thereafter establishes its existence through the force of scripture.
+
+**Opposing view.** Objects possess such characteristics as priority or greater age (*paratva*) and posteriority or lesser age (*aparatva*). We call someone older **परः** and someone younger **अपरः**. Time is alleged to account for these usages. The logicians offer the inference:
+
+> परत्वादिकं सासमवायिकारणकम् भावकार्यत्वात् ।
+
+“Priority and similar properties have a non-inherent cause, because they are produced positive effects.” They hold that since such properties are effects (*bhāvakārya*), they arise from a non-inherent cause (*asamavāyikāraṇa*), namely a conjunction (*saṃyoga*). Conjunction must join the thing with some other thing, which, they say, is time. Hence age and related properties are inferred to have time as their cause.
+
+This is not convincing. Movements of the sun provide limiting adjuncts of time (*kālopādhi*). An *upādhi* was explained earlier: to identify the locus of a particular thing within something spatially extensive, a smaller associated object serves as the delimiter. For example, sound is produced in that region of extensive space delimited by a lute or some other musical instrument. That instrument is an *upādhi*: we may say in English that the sound is produced “in the space delimited by musical instruments.” In the same way, why not take ether associated with delimiting conditions such as the sun's motion—or those conditions themselves, or our cognitions of them—as accounting for priority and posteriority? Why establish yet another independent time by inference?
+
+**Question.** The logicians posit a chain of relations (*paramparāsambandha*) connecting the sun's movement and the bearer of priority or posteriority. It is the relation **स्वाश्रयकालसंयोगः**: time conjoined with the sun, which supports the movement, is in turn conjoined with the relevant object. If space (*gagana*) is substituted for time, the same relational pattern could connect every object to all sorts of other properties. One would then have to admit that every thing is related to every property. Therefore an independent time must be recognized.
+
+**Reply.** Even if one posits time independently, time itself relates every thing to the properties of other things. On that reasoning, it would become unobjectionable to say that the river Gaṅgā is in Tamil Nadu! Because time was invented as a connection specifically between solar movement and the concerned objects, the logician must add the restriction that time does not connect every object with every other property. But someone taking space rather than time as the intermediary can impose the same restriction. Thus the inference does not establish the need for an independent time.
+
+This subject is discussed in the *Śrī Nyāyasiddhāñjana* in verses beginning:
+
+> मिथः करम्बितैरेव मूर्तैर्वा विश्ववर्तिभिः ।  
+> तद्युक्तैः गगनाद्यैर्वा पक्षद्वितयसंमतैः ॥
+
+“[The relevant relations may be explained] by embodied or spatially located things mutually interconnected throughout the world, or by space and similar things associated with them and accepted by both positions.” The same matter was discussed here in verse 49 when determining whether direction is a separate entity. Consequently the *opponent's* conclusion is that time, like direction, need not be accepted independently.
+
+**Established conclusion.** Direction is not an independent entity, but time is. The *Viṣṇupurāṇa* teaches that, even during the great dissolution, time exists alongside *prakṛti*, the individual self and Brahman. It says:
+
+> रूपान्तरं तद् द्विज! कालसंज्ञम् ।
+
+“O twice-born one, that is another form, named time.” Its meaning is that time is a form distinct from the forms called *prakṛti* and *puruṣa*. Time is thus not a produced or effected entity. Direction is not separately mentioned in this fashion and therefore is not accepted as a distinct principle.
+
+Some classify *prakṛti* into three kinds—time, the unmanifest (*avyakta*) and supreme ether (*paramākāśa*). That is wrong: the venerable Purāṇa itself distinguishes time from *prakṛti*. Time is not, therefore, merely a variety of *prakṛti*. Scripture requires us to acknowledge time as an independent entity.
+
+**Syntactical explanation.** **सूर्यावृत्त्याद्युपाधिव्यतिकरवशतः**, through connection with limiting conditions such as the sun's motion (*parispanda*) and that of the stars; **अम्बरादेः**, of ether and such things as the Supreme Self; **कालता अस्तु**, let them themselves have the status of time without another separate thing called time. **अन्यस्मिन्**, in some other thing such as an older person; **अन्यधर्मोपनयननियमः**, the rule whereby certain properties connected with the sun's movement are attributed to the person, but unrelated properties are not; **अत्र प्राग्वत् इति चेत्**, could be adopted here, as in the previous discussion of direction. This is the opponent's view. **न**, it is denied, because **कल्पान्तेऽपि**, even in cosmic dissolution when produced things no longer remain, **प्रकृतिपुरुषवत्**, like *prakṛti* and *puruṣa*, **अनाद्यनन्तः एककालः**, a distinct eternal time without beginning or end, **ब्रह्मणः अन्यत् रूपम्**, a further form of Brahman, **मुनिभिः निर्दिष्टः**, has been declared by the sages. **ततः अस्य कार्यता भग्ना**, thus the assertion that time is produced, like direction, is disproved.
+
+The opponent in this verse is not the logician himself [whose independent-time theory was used in the preliminary argument]. The meaning of **अन्यधर्मोपनयननियमः** given here follows the interpretation explained by Śrī U. Ve. Tiruppuṭkuḻi Svāmi.
+</details>

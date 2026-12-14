@@ -499,3 +499,113 @@ title = "068 देहादिर्देवतानां हविरनु
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.213. Nāyaka-sara, verse 68**
+
+**Mūla — Devanāgarī**
+
+> देहादिर्देवतानां हविरनुभवनं सन्निधेर्यौगपद्यं  
+> प्रीतिदानं फलस्याप्यसदिति कथयन्त्यर्धलोकायतस्थाः ।  
+> तत्राध्यक्षादिदूरस्वमहिमसदृशाशेषवैशिष्ट्यमासां  
+> तत्तद्विध्यर्थवादप्रभृतिभिरविदुस्तत्परैरेव शिष्टाः ॥ ६८ ॥
+
+**Translation of the verse**
+
+Those who stand halfway toward materialism declare unreal the gods' bodies and other attributes, their experience of offerings, their simultaneous presence, their satisfaction, and their bestowal of results. But the learned teachers understood all these particular features, suited to divine greatness and beyond ordinary perception, from the respective injunctions, explanatory declarations, and other texts concerned with them.
+
+**Translation of Vedānta Deśika's commentary**
+
+In this connection the author considers and rejects the denial of five features of deities. The series “body and so forth” includes sense organs, objects enjoyed, and implements of enjoyment; the other features named concern experiencing ritual offerings, being present for simultaneous offerings, satisfaction, and giving results. The position denying these things is called “half-materialism” because it denies the reality of the divine persons who are the objects of ritual worship, even while accepting other elements of ritual performance.
+
+“Beyond perception and the like” is important: unlike a figurative statement that the sacrificial post is the sun, these divine attributes do not conflict with independent perception or inference; they concern suprasensible things. “Appropriate to their greatness” points to their ability to obtain means and effects useful both to themselves and to worshippers. “All their particular attributes” embraces the distinctive form and the connected divine weapons or ornaments associated with each deity.
+
+“Explanatory statements and the like” includes the mantras, remembered teachings, epics, and Purāṇas, as well as the ritual injunctions and their explanations. A statement may genuinely intend to convey an ancillary but useful fact, even when the principal object of the broader passage is something else. The section of the *Brahma-sūtras* concerning deities does not deny their bodies and other properties; it concerns which factors count as decisive in particular ritual questions, a determination independent of their bodily existence. In a general choice between offering and deity, an offering may have priority because of differences in the conditions warranting the two; special and alternative names of deities serve to distinguish the intended recipients of offerings. The detailed discussion belongs elsewhere. By “the learned” the author means authorities such as Bodhāyana, Ṭaṅka, and Dramiḍa. Thus ends the answer to those who reject the five divine attributes (verse 68).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 68 — The forms and powers of the deities**
+
+A further objection relies on the view associated with certain Pūrva-Mīmāṃsakas that deities have no real bodies. If the gods addressed by sacrificial formulas possess no actual form, the opponent asks, how can any special form be predicated of the Supreme?
+
+The relevant view denies that Indra and the other deities possess bodies or sense-faculties, actually consume sacrificial oblations, become present simultaneously at several sacrifices, experience pleasure because of worship, or personally allot the fruits of ritual actions. Such features, it is said, should not be attributed to them.
+
+The reply states that the exceptional existence and powers of the gods cannot be apprehended by ordinary sense perception. Their distinctive capacities are made known in passages of scripture, including prescriptions and their explanatory praise (*arthavāda*). Learned interpreters accept the gods' forms and capacities upon the testimony of those passages which specifically teach them. The nonappearance of these powers to ordinary eyes is not a reason for rejecting them.
+
+The opposing account is then set out more extensively. Sacrificial acts are transient. Since a sacrifice has come to an end long before its reward, such as heaven, is enjoyed, the ritual itself cannot, according to these Mīmāṃsakas, be the immediate cause of a later fruit. They postulate the unseen potency called *apūrva* produced by the act, which later bears the appropriate result. They prefer this to the theory that Indra and other deities respond by favor and grant the fruit. Were rewards dependent upon a deity's favor, a subsequent offence might reverse that favor, introducing uncertainty about whether the prescribed rite would succeed. Such uncertainty would undermine confidence in Vedic performance.
+
+They further argue that gods do not literally come to the fire to consume offerings. Consumption, pleasure and action would require bodily organs. A deity with a body, they suppose, must eventually perish. After its destruction no offerings could be accepted, and sacrifices performed then would lose their efficacy. Furthermore, many people may offer at the same time to one deity in different places; a single finite body cannot be present in all those places simultaneously. Therefore a bodily deity could not receive every offering. The opposing conclusion is that none of the supposed bodily reception, pleasure, grace or personal grant of reward should be admitted.
+
+The commentary records the well-known metrical formulation associated with Kumārila:
+
+> **विग्रहो हविरादानं युगपत्कर्मसन्निधिः ।
+> प्रीतिः फलप्रदानं च देवतानां न विद्यते ॥** [The transmitted wording should be collated against Kumārila's text.]
+>
+> Form, the taking of an oblation, simultaneous presence at rites, pleasure, and granting of results do not belong to the deities.
+
+The opponent may go further. If the god Indra is nothing apart from the Vedic word “Indra,” then the eternality and omnipresence of the Vedic words suffice for the use of sacrificial mantras everywhere. There is no need to posit an individual divine being with a body. The relevant word itself is the deity named in the rite.
+
+The commentator replies that this makes meaningless the Veda's detailed descriptions of realities beyond ordinary perception, such as Indra the wielder of the thunderbolt:
+
+> **वज्रहस्तः पुरन्दरः।**
+>
+> Purandara, who holds the thunderbolt in his hand.
+
+It is profoundly mistaken to determine the limits of superhuman divine powers by simply generalizing from our experience of human bodies. The gods have bodies and capacities different from ours. Their pleasure and displeasure are not the unregulated and fickle emotions of ordinary persons. Their capacities to receive offerings and act in many situations need not be confined to the operations of a human body. Accordingly the listed objections do not disprove the existence of distinctive bodies, powers and orderly favor or displeasure among the deities. Still less is there any ground for denying the Supreme Lord his appropriate divine and auspicious body and powers. The discussion of the deities is thus brought to a close.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.68 — The bodies and powers of the deities are established by scripture**
+
+**Sanskrit mūla**
+
+> देहादि र्देवतानां हविरनुभवनं सन्निधे र्योगपद्यं  
+> प्रीति र्दानं फलस्याप्यसदिति कथयन्त्यर्धलोकायतस्तथाः ।  
+> तत्राध्यक्षादिदूरस्वमहिमसदृशाशेष वैशिष्ट्यमासां  
+> तत्तद्विध्यर्थवादप्रभृतिभिरविदुः तत्परैरेव शिष्टाः ॥ ६८ ॥
+
+**English translation of the verse**
+
+Certain “half-Lokāyatas” maintain that the deities have no bodies and the like, do not partake of the oblation, cannot be simultaneously present at rites performed in different places, do not experience satisfaction, and do not bestow fruits. But the disciplined knowers of the Veda know, from the relevant injunctions, explanatory passages, and the like, all those extraordinary features of the deities which, like their own exalted powers, lie beyond perception and the other ordinary means of knowledge.
+
+**English translation of the commentary**
+
+In this verse Svāmi refutes the opinion of certain commentators on Pūrva-Mīmāṃsā who say that the deities have no bodies and the like.
+
+The Pūrva-Mīmāṃsakas have given the following verse:
+
+> विग्रहो हविरादानं युगपत् कर्मसन्निधिः ।  
+> प्रीतिः फलप्रदानं च देवतानां न विद्यते ॥
+
+“The deities possess no bodily form, do not receive the oblation, are not simultaneously present at rites, do not experience satisfaction, and do not bestow fruits.”
+
+The first half of the present verse alludes to this view. *Sannidheḥ yaugapadyam* means simultaneity of presence: the ability to be present at the same time at ritual acts performed in different places. The word *prabhṛti* in *tattad-vidhy-arthavāda-prabhṛtibhiḥ* includes mantras as well.
+
+Svāmi calls these Mīmāṃsakas “half-Lokāyatas.” They are not complete materialists, because they accept things taught by the Veda such as heaven. Yet because they do not accept the Lord and deny the relevant realities concerning the deities, they resemble the Lokāyatas in part.
+
+The deities and their exalted powers are not accessible to perception, inference, and similar ordinary means of knowledge. In such matters scripture is the means of knowledge. The other extraordinary characteristics ascribed to the deities—such as bodies, senses, and the capacity to receive offerings—must therefore also be admitted because the Veda teaches them.
+
+For example, the injunction:
+
+> वायव्यं श्वेतमालभेत ।
+
+teaches that a white goat is to be offered for the deity Vāyu. From such an injunction it follows that the deity receives the oblation. Similarly, passages such as:
+
+> वज्रहस्तः पुरन्दरः ।
+
+“Purandara holds the thunderbolt in his hand,”
+
+and
+
+> अग्नये निर्वपामि ।
+
+“I offer to Agni,”
+
+which occur as explanatory or mantra passages, serve as authoritative evidence concerning such matters.
+</details>

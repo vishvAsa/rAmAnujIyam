@@ -1174,3 +1174,115 @@ iii) जीवऩ् सूक्ष्ममाय्, ऎल्ला वस�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.167. Nāyaka-sara, verse 22**
+
+**Mūla — Devanāgarī**
+
+> धर्मो यावत्सपक्षानुगत उपधिरित्यभ्युपेतस्त्वयाऽपि  
+> त्यागे तस्यात्र तद्वच्छिथिलितनियमाः क्वापि नोपाधयः स्युः ।  
+> तादृग्धर्मात्ययाच्च प्रकरणसमता स्यान्न चातिप्रसङ्गः  
+> पक्षादिस्थित्यबाधान्निरुपधिकतया स्यात्परात्मानुमा तु ॥ २२ ॥
+
+**Translation of the verse**
+
+Even you recognize as a limiting adjunct a property found throughout the positive examples but not established in the counterexamples or disputed subject. If that qualification is abandoned here, no such restrictions would apply to other inferences either. In the absence of such a property the two opposing inferences would have equal strength. No unlimited application follows from our analysis, however, since the proper relation between the subject and the relevant examples is preserved. The inference of another individual self, by contrast, can be made without the contested adjunct.
+
+**Translation of Vedānta Deśika's commentary**
+
+To show that the inference is also dependent on an unacknowledged condition, the author says “a property ...”. “Found throughout the positive examples” means a property present throughout the accepted positive instances but not occurring in the subject or the negative instances. Here there is such a condition: *having been produced through a body*. Although that condition may be present among a class of bodily qualities and other things that the opponent places in the subject of inference, it can still be a limiting adjunct, because it need not pervade the proposed reason, while its absence can prevent the conclusion. The verse warns that rejecting such a condition here would lead to excessive conclusions. There is no principled difference between it and recognized adjuncts such as “being prohibited,” so that one could affirm the adjunct status of the latter in suitable arguments while arbitrarily refusing it in this case. Once such an adjunct is present, the disputed reason loses the required invariant relation, or else the disappearance of the wider condition requires the disappearance of the supposed pervaded condition, according to the accepted analysis.
+
+If an opponent alleges that the countervailing property “not produced through a body” has equal force, the verse says “the two sides would be equal.” A further objection runs: “In proposing either an adjunct or a counter-inference, the mention of a body is useless. When one notes that selves and similar eternal realities are not produced, their absence of an agent is already understood; why introduce the special negative condition?” That is incorrect. When one infers “earth and similar things have a maker,” a mere relation to a maker cannot be what is to be proved; that is already conceded. The opponent admits conscious potters and others who make pots and, by their all-pervading selves, are in some manner related to earth and other things. We also admit sentient beings throughout insentient objects, as indicated by the traditional declarations:
+
+> अङ्गुलस्याष्टभागोऽपि न सोऽस्ति द्विजसत्तम । न सन्ति प्राणिनो यत्र कर्मबन्धनिबन्धनाः ॥
+
+‘O best of the twice-born, there is not even an eighth part of a finger's breadth where no living beings bound by karma exist,’
+
+and:
+
+> दारुण्यग्निर्यथा तैलं तिले तद्वत्पुमानपि ।
+
+‘Just as fire is in wood and oil in sesame, so the person [pervades embodied reality].’
+
+Therefore the intended proposition is that earth and other things are preceded by a *conscious activity* of an agent. But if simply denying such previous activity sufficed to deny the occasional character of an effect, then the specification of that activity would be unnecessary. If the opponent says the specification is used not to establish concomitance but to avoid proving what everyone already accepts, then the same answer can justify the condition concerning bodily production that we propose to avoid failure of the reason in the disputed subject. It would then be false to say that, in removing one alleged failure of the argument, we necessarily introduce a second one.
+
+The same objection arises if the agent is specified as having knowledge, desire, and effort. If the absence of any one of the three would suffice to prevent the relevant product, naming the whole triad seems superfluous. But proving only one member of the triad would not establish what the theist wants. He cannot simply reply that scripture proves the remainder, since, if cessation of the effect is explained directly by absence of the relevant productive conditions, the particular absence of effort, knowledge, or desire ceases to have the logical force intended for it. If the opponent insists upon putting each specific condition into the concomitance, there is equally no basis for declaring the special condition *being caused by a body* irrelevant.
+
+The author then forestalls the weaker objection that the same reasoning would defeat an ordinary inference made on seeing an unfamiliar mansion. From its parts and its produced character we infer an agent of construction, even if no potter or other familiar artisan built it; would the absence of such an artisan thereby refute the inference? No, for the established concomitance and the absence of the proposed special defect differ in these cases. If the mere absence of a property that did not pervade the conclusion were accepted as decisive against any inference, every inference would become vulnerable and there would be no legitimate disputed subject. A subject is defined as something whose possession of the proposed predicate is in question; if that relation cannot be framed, neither positive nor negative instances can be designated in relation to it. In that event inference itself would disappear. No such universal consequence follows here, since our specific limiting condition is supported by the previously stated relation. That is expressed by “the subject and the rest remain intact.”
+
+Alternatively, the same words answer the claim that, once bodily origination is admitted as an adjunct, *being other than the subject* must also count as an adjunct, because it is absent from the subject. There is no comparable unrestricted result from “being other than the subject.” Under the view that an adjunct must be coextensive with the conclusion, such a qualification extends beyond the conclusion in an inference based on both agreement and difference. In a purely affirmative inference, even if the qualification is coextensive, its role as adjunct must be constrained through its difference from the complement of the subject; otherwise all inference is destroyed. Those who require merely that an adjunct pervade the conclusion must make the same allowance. The condition “produced through a body” satisfies the relevant test here. Making “different from the subject” an adjunct, however, would destroy the proper arrangement of subject and examples; using bodily origin as the adjunct does not.
+
+Someone might contend that if these arguments disprove an inference to God, they would equally disprove the inference from another person's bodily behaviour to the existence of that person's self, because all concomitance would be limited to the observer's own self. The words “the inference of another self, however” answer this. If the connection between bodily signs and an agent or enjoyer were restricted to signs in one's own body or to one's own agency, it would contradict the manifest differences of persons and lead to absurd consequences. Without an inference to another conscious person, learning words themselves would be impossible: one could not understand teachers, pupils, debaters, opponents, enemies, or friends as intentional communicators. The supplementary verse states:
+
+> न च स्वेनान्यदेहादेरधिष्ठानादिसंभवः । सौभरिन्यायतस्तत्तत्प्रतिसन्धिप्रसङ्गतः ॥
+
+‘Nor can the other person's body and activities be governed by oneself, for on the analogy of Saubhari this would entail the same person's recollection of each of those experiences.’
+
+> न च स्वान्यानुमानेऽपि विजातीयत्वकल्पना । निरुपाधिस्तत्र भवेदनुमितेस्ततः ॥
+
+‘No inference to another self requires inventing a self of a wholly different kind. That inference is therefore free from the proposed adjunct.’
+
+“However” distinguishes this inference from the unnecessarily complex inference to a novel Supreme Lord, or recalls the reductio already stated. The final verses add:
+
+> परदेहस्थलिङ्गानामन्यथासिद्धिकल्पने । स्वदेहेऽपि तथैवेति नैरात्म्यमवशिष्यते ॥
+
+‘If one arbitrarily explains away the signs present in another body, the same could be done in one's own body, and nothing would remain of the proof of selves.’
+
+> आगमादात्मनां सिद्धावीश्वरस्य तु किं पुनः । परात्मनिश्चयाभावे त्वागमोऽपि न सेत्स्यति ॥
+
+‘If other selves are established by revelation, all the more readily can God be established that way. But without determining another person to exist, scripture itself could never be established as a communicative source.’ Thus concludes verse 22.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 22 — The limiting condition (*upādhi*) in an inference to a world-maker (scans 206–207)**
+
+The inference to a universal maker is challenged by the **limiting condition** of *śarīra-janyatva*, being produced through an embodied agent. The Naiyāyikas define an *upādhi* as something which pervades the intended probandum but does not pervade the proffered reason: **sādhya-vyāpaka and sādhana-avyāpaka**. In a familiar example, the claim that heated iron produces smoke because it is hot fails: wet combustible fuel may accompany smoky fire in the observed examples, yet it is absent from the red-hot iron. The additional condition cannot be ignored merely because the reason 'fire' or 'heat' has been noticed.
+
+Likewise in the ordinary examples of products created by conscious agents, such as pots, there is **an embodied producer**. The total earth and other cosmological subjects of the inference have not been shown to be products of such embodied agency. Thus the sought universal relation between being an effect and having an agent is subject to an unacknowledged limiting condition. If a proponent removes the limiting condition merely because the desired world-maker lacks a body, he risks making the criteria of valid limiting conditions arbitrary.
+
+An additional counterinference can be framed: earth and the like are **not produced by a potter-like embodied maker**, since they lack the characteristic condition of such works. The resulting opposing inferences yield a conflict in the desired proof, rather than the clear conclusion the Naiyāyika claims. The commentator also addresses the excessive extension of the criticism: if being 'other than the subject' always qualified as an upādhi, every inference would be blocked. Traditional definitions include restrictions excluding that trivial status, and the ordinary distinction of example and subject prevents the absurdity.
+
+Finally, this does not bar inference to the existence of **another individual soul** from the observed operations of its body. One already knows directly that one's own embodied activity accompanies one's own conscious agency, and the corresponding signs may occur in another body. That inference has an appropriate positive example and need not suffer the special problem of proving an utterly unprecedented disembodied universal maker. Verse 22 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.22 — The inference from effecthood to a maker is afflicted by an upādhi**
+
+**Sanskrit mūla**
+
+> धर्मो यावत्सपक्षानुगत उपधिरित्यभ्युपेतस्त्वयाऽपि  
+> त्यागे तस्यात्र तद्वत् शिथिलितनियमाः क्वापि नोपाधयः स्युः ।  
+> तादृग्धर्मात्ययाच्च प्रकरणसमता स्यात्, न चातिप्रसङ्गः  
+> पक्षादिस्थित्यबाधान्निरुपाधिकतया स्यात् परात्मानुमा तु ॥ २२ ॥
+
+**English translation of the verse**
+
+You too admit as an *upādhi* a property that accompanies all the relevant positive instances while failing to pervade the inferential reason. If such a condition is discarded here merely because it does not satisfy an unnecessarily tightened rule, then on the same principle there would scarcely be any *upādhi* anywhere. Moreover, the absence of just such a property yields an equally strong counter-inference, producing the defect of a counterbalanced reason. Nor does the definition overextend to “being other than the subject,” because the established roles of subject and example prevent that abuse. By contrast, inference to another individual self may proceed without such an *upādhi*.
+
+**English translation of the commentary**
+
+The previous verse rejected the supporting reasoning by which the logicians tried to defend their inference to Īśvara. This verse argues that the inference itself suffers from the defect of an *upādhi*, a condition that reveals that the alleged pervasion between reason and probandum is too broad.
+
+The commentator warns that the full purport of the verse cannot be understood without familiarity with Nyāya. It is best learned directly from teachers versed in logic. A simplified explanation is nevertheless provided.
+
+An *upādhi* is a property that shows why the alleged inferential relation between *hetu* and *sādhya* is not unconditional. In the inference “whatever is an effect has a maker,” **शरीरजन्यत्व**, being produced through an embodied agent, functions as such a condition. Wherever we actually observe a maker in the familiar examples, we observe production through a body. Thus bodily production pervades the observed *sādhya*, “having a maker.” But the inferential reason, effecthood, occurs in the disputed subject - earth, mountains, and the like - where bodily production has not been established. Hence the classic *upādhi* characterization **साध्यव्यापकत्वे सति साधनाव्यापकत्वम्** is present: the conditioning property pervades the probandum but does not pervade the reason.
+
+Some logicians add that an *upādhi* must also be pervaded by the probandum in a further technical sense. Svāmi rejects making that extra requirement decisive here. If one insists on such an over-tightened definition and therefore refuses to call bodily production an *upādhi*, then familiar acknowledged cases of *upādhi* would also cease to qualify.
+
+The standard example concerns an inference from fire to smoke. Contact with wet fuel, **आर्द्रेन्धनसंयोगः**, is an *upādhi* because smoke arises with fire only under an additional condition of the relevant sort; not every fire produces smoke. Wet-fuel-contact may pervade the smoky cases without itself being reciprocally pervaded by smoke. Therefore “being pervaded by the probandum” cannot be added in a way that excludes such accepted examples. The same reasoning allows **शरीरजन्यत्व** to function as an *upādhi* against the inference from effecthood to a maker.
+
+The verse also invokes **प्रकरणसमता**, the defect more commonly called **सत्प्रतिपक्ष**, an equally strong counter-reason. If one tries to prove a maker from effecthood, the absence of bodily production in the disputed cosmic objects can be used to formulate a counter-inference toward the absence of the relevant kind of maker. Thus the original reason is not unopposed.
+
+A technical objection arises if the definition of *upādhi* is made too broad. In the inference **पर्वतो वह्निमान् धूमात्**, “the mountain has fire because it has smoke,” the property **पक्षेतरत्वम्**, “being other than the inferential subject,” is found in positive examples such as the kitchen and is absent in the mountain. Would this not satisfy the same broad definition and become an *upādhi*, thereby destroying all inference?
+
+The answer is that “being other than the subject” is not admitted as an *upādhi*. If it were, every inference could be trivially defeated. The conventional and logical roles of *pakṣa*, *sapakṣa*, and related categories prevent such a merely formal property from serving as an authentic conditioning factor. Accordingly, the definition is applied to real qualifying properties relevant to the causal or inferential relation, not to a contrived property such as “not being this subject.”
+
+Finally, one might ask: if the inference to Īśvara is rejected as conditioned by an *upādhi*, how can we infer the existence of another person's self from bodily activity, initiation and cessation of action, and similar signs? The answer is that the inference to another jīva is not afflicted by the same *upādhi*. Hence that ordinary inference can remain valid even though the attempted inference to the bodiless, omniscient Īśvara fails.
+</details>

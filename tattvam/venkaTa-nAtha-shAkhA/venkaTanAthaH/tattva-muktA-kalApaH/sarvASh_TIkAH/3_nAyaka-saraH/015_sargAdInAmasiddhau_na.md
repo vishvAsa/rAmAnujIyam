@@ -843,3 +843,98 @@ title = "015 सर्गादीनामसिद्धौ न"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.160. Nāyaka-sara, verse 15**
+
+**Mūla — Devanāgarī**
+
+> सर्गादीनामसिद्धौ न हि निगमगिरां भज्यते संप्रदायस्तत्सिद्धौ नानुमानं प्रभवति यदिदं बाधशून्यं विपक्षे ।  
+> शास्त्रेभ्यस्तत्प्रसिद्धौ सहपरिपठनाद्विश्वकर्ताऽपि सिध्येद्धर्मानुष्ठापनार्थं तदनुमितिरतो नैव शक्या कदाचित् ॥ १५ ॥
+
+**Translation of the verse**
+
+If creation and similar beginnings are not established, there is no break in the succession by which Vedic teaching is transmitted. If they are established, inference cannot prove them, since no contradiction excludes the alternative. If they are learned from scripture, the Maker of the world is learned from the same scripture. Consequently one can never establish Him by inference from the need for someone to transmit dharma.
+
+**Translation of Vedānta Deśika's commentary**
+
+It has been said that the Lord is established by revelation. Those who claim He can also be proved by inference must now be answered. The alleged inferential mark of teaching is first examined with “if creation and the rest are not established.” Is God postulated to teach dharma to people such as ourselves, or to specially qualified persons believed to have existed at the beginning of a cosmic cycle? Not the first, since the tradition reaches us through the succession of parents, teachers, and others without requiring direct instruction by God. If one requires Him to prompt the earlier teachers, the inference is no longer based on instruction as such but has become the different inference based on causation.
+
+Not the second either. Without proof of successive cosmic beginnings and dissolutions, there is no reason why the uninterrupted, beginningless succession of instruction could not exist, as it does for us now. Creation might be established through inference or through scripture. The author first addresses the inferential alternative with “if those are established.” For example, the inference “the continuity of the world is ultimately interrupted because it is a succession, like the succession of lamp flames” could be fulfilled, on the doctrine of universal liberation, by the eventual cessation of all products at the release of the last being. Similarly, the inference “the atoms belonging to the present cosmic egg formerly produced another succession of things of the same type, because they are eternal and serve as its constituents, like atoms producing pots” proves no specific grand beginning: the very same atoms could already have formed other successions of cosmic eggs with their growth and diminution. The alleged conclusion would thus prove a different thing from the intended one.
+
+The verse points to the common fault by “no contradiction in the opposite case.” There is no impossibility in the absence of an absolute cosmic commencement. Although generated things are observed to perish, this does not conflict with their causal successions continuing without interruption. Another writer argues:
+
+> प्रमायाः परतन्त्रत्वात् सर्गप्रलयसंभवात् । तदन्यस्मिन्ननाश्वासान्न विधातुरसंभवः ॥
+
+‘Because valid cognition depends on something else, because creation and dissolution occur, and because no other source inspires confidence, a first ordainer cannot be ruled out.’ The first argument will be refuted in the *Buddhi-sara*; the second has just been answered. The third is also disputed. At the beginning of a new creation, it is possible for gods and great seers—whose knowledge of the Vedic corpus has awakened through the ripening of different accumulated merits—to be present. Indeed the opponent too admits such beings in order to establish the trustworthiness of Vedic transmitters and account for their receiving and teaching revelation. A seer's seership itself can be understood, like waking from sleep, as the recovery, through accumulated merit, of a Vedic passage formerly learned and later forgotten. Scripture declares:
+
+> अजान् ह वै पृश्नींस्तपस्यमानान् ब्रह्म स्वयंभ्वभ्यानर्षत् । त ऋषयोऽभवँस्तदृषीणामृषित्वम् ।
+
+‘The unborn ones performing austerities were entered by the self-existent Brahman; they became seers, and that is the seership of seers.’ If this suffices to account for renewed transmission after a cosmic beginning, why introduce another agent for the purpose? Nor is it a decisive objection that many instructors would have to be accepted, because needless complexity arises from inventing a new kind of entity, not from accepting multiple members of a known kind. There is no more reason to distrust a plurality of transmitters than one transmitter; the relevant conditions for trustworthiness apply equally to each.
+
+If the occurrence of creation and dissolution is established instead by scripture, the author answers “from scripture.” Such accounts of creation already introduce the Maker of everything. Nothing therefore remains for an inference to prove. Even if one can frame an inference to convince a dissenter, the proposed inference does not have autonomous demonstrative force. Nor can one base the cosmological premise on Sāṅkhya scriptures, since they are defeated when they contradict revelation; and if one follows the theistic Sāṅkhya, the existence of a cosmic ordainer is already admitted and no additional inference is required. Recognizing likewise that alternative inferences cannot establish creation and the beginning of teaching, the author concludes “for the sake of establishing dharma.” Thus ends the refutation of an inference to God from the need for a first teacher (verse 15).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 15 — The beginning of Vedic instruction does not independently prove a God through inference (scans 196–197)**
+
+The commentator now examines the Naiyāyika attempts to **establish Īśvara by inference**, beginning with an argument from the transmission of the Veda. The proposed inference is: the Vedic teaching which began at the beginning of the world must have been initiated by a being with knowledge of it, because it is a teaching transmitted in a teacher–student lineage, like the teaching now passed from teacher to pupil. Since a merely human teacher could not independently know the whole Veda at the beginning of creation, the Naiyāyika infers an omniscient first instructor, God.
+
+The objection challenges the supposed **first beginning** of the transmission. Mīmāṃsaka opponents deny that there ever was a universal dissolution interrupting the Vedic lineage; on their view the world and the line of teachers continue without beginning. If that hypothesis has not first been refuted, the inference has not established an initial moment at which a first instructor is needed. An attempted inference for cosmic dissolution—that a succession must someday terminate because it is a succession, like a line of lamps—does not furnish a secure invariable connection. Not every series has been shown to be subject to total interruption. Similar overbroad inference could even be turned against the eternity of the self by arguing that it must perish because it is an existent entity like a pot.
+
+If, instead, the occurrence of dissolution is known from the **Veda**, the same revelation also teaches the Supreme Lord. The inferential effort to establish him as the first Vedic teacher then adds no independent proof; scripture has already done the essential work. Thus the argument from the necessity of a promulgator of Vedic dharma does not independently establish Īśvara through inference.
+
+The commentator clarifies that this is a discussion of an opponent's use of inference, not an endorsement of the Mīmāṃsaka denial of creation and dissolution. The accepted doctrine acknowledges cosmic creation and dissolution on the authority of revelation while declining to rest the demonstration of the supreme creator on the proposed fallible inference. Verse 15 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.15 — The inference from creation, dissolution, and an original teacher does not establish Īśvara**
+
+**Sanskrit mūla**
+
+> सर्गादीनामसिद्धौ न हि निगमगिरां भज्यते संप्रदायः  
+> तत्सिद्धौ नानुमानं प्रभवति, यदिदं बाधशून्यं विपक्षे ।  
+> शास्त्रेभ्यस्तत्प्रसिद्धौ सहपरिपठनात् विश्वकर्ताऽपि सिद्ध्येत्  
+> धर्मानुष्ठापनार्थं तदनुमतिरतो नैव शक्या कदाचित् ॥ १५ ॥
+
+**English translation of the verse**
+
+If creation and dissolution have not first been established, the uninterrupted transmission of Vedic teaching need not be broken at all. And inference cannot establish those cosmic events, since the proposed inference lacks a supporting argument capable of excluding the counter-possibility. If creation and dissolution are established from scripture, then the creator of the universe is established from the same scripture because He is taught together with them. Therefore an inference to a divine teacher required to institute dharma at the beginning of creation is never necessary or possible on that basis.
+
+**English translation of the commentary**
+
+With this verse Svāmi begins the refutation of the logicians' position. Verses 15–24 criticize the theory that Īśvara is established by inference. Udayanācārya, in the *Nyāyakusumāñjali*, undertook an extensive inferential proof of the Lord of all. The present verse first rejects an inference that seeks to establish Bhagavān as the original teacher of dharma; later verses expose further difficulties in the inferential proof of Īśvara.
+
+**Syntactical explanation.** If **सर्गादीनाम् असिद्धौ**, creation and dissolution have not been independently established, then **निगमगिरां संप्रदायः**, the continuous transmission of the Vedic words, **न हि भज्यते**, need not ever have been interrupted. If one attempts **तत्सिद्धौ**, to establish creation and dissolution, **अनुमानम् न प्रभवति**, inference is not competent to do so, because **इदं विपक्षे बाधशून्यम्**, that inference lacks an auxiliary reasoning (*anukūla-tarka*) capable of removing the doubt that the inferential reason may occur where the probandum is absent. If, on the other hand, **शास्त्रेभ्यः तत्प्रसिद्धौ**, creation and dissolution are known from scripture, then **सहपरिपठनात् विश्वकर्तापि सिद्ध्येत्**, the creator of the universe is also established from scripture because He is taught together with those events. **अतः**, therefore, an inference to the Lord as an original instructor **धर्मानुष्ठापनार्थम्**, for the purpose of causing the first beings to practice dharma, **नैव शक्या**, is not needed and cannot serve as an independent proof.
+
+The commentary notes that from this verse onward the logicians' doctrine is stated and criticized. The arguments in the *Sarvārthasiddhi* are highly technical, and a full Tamil simplification would be difficult without substantial training in logic. The commentator therefore gives only the essential meaning of this portion.
+
+In the second *stabaka* of the *Nyāyakusumāñjali*, Udayanācārya establishes Īśvara with the verse:
+
+> प्रमायाः परतन्त्रत्वात् सर्गप्रलयसंभवात् ।  
+> तदन्यस्मिन्ननाश्वासान्न विधान्तरसंभवः ॥
+
+“Because valid cognition is dependent [upon an external ground], because creation and dissolution occur, and because no trust is possible in anything other than Him, no alternative account is possible.”
+
+The present verse specifically criticizes the portion **सर्गप्रलयसंभवात्**, “because creation and dissolution occur.” Udayana's idea is that creation and dissolution are independently established and that, at the beginning of a new creation, the first embodied beings must somehow receive the knowledge needed to perform dharma. Since no ordinary human teachers would yet exist, an original divine instructor has to be inferred. At the present time our teachers instruct us; but who instructed the very first teachers after creation? The proposed answer is Īśvara. The earlier phrase **प्रमायाः परतन्त्रत्वात्** is said to be refuted later, at the end of the Buddhi-sāra.
+
+Svāmi's reply begins by challenging the independent establishment of a cosmic break. If creation and dissolution have not been proved, then according to the principle **न कदाचिदनीदृशं जगत्**, “the world need never have been other than it is,” one may maintain an uninterrupted succession of Vedic teachers and pupils. If the world has always continued in a condition relevantly like the present one, there is no point at which the Vedic tradition must have been broken and then restarted by a unique divine teacher. The inference to an original revealer therefore lacks its premise.
+
+According to the Nyāya-Vaiśeṣika account, at a certain time all ordinary worldly activities and composite effects cease; this condition is called dissolution. Their system regards atoms as remaining when impermanent composite entities are destroyed. All non-eternal substances arise again from those atoms. When the impermanent composites are destroyed, one may speak of an intermediate dissolution (*avāntara-pralaya*); later Bhagavān, by His volition, again produces composite objects from the atoms, constituting an intermediate creation (*avāntara-sṛṣṭi*). The total disappearance of all non-eternal substances and their non-eternal qualities is called the great dissolution (*mahāpralaya*).
+
+Udayanācārya wishes to establish such creations and dissolutions by inference. Svāmi says that the proposed inferences suffer from the defect called **अर्थान्तरम्**, proving something other than what was intended. *Arthāntara* is the defect in which an inference set up to establish one thesis ends up establishing some different or unwanted matter instead. The details of these inferential forms and their defects are treated at length in the *Sarvārthasiddhi*.
+
+Svāmi also describes the inference as **विपक्षे बाधशून्यम्**. In every inference, the *hetu*, inferential reason, and the *sādhya*, the property to be proved, are central. In the familiar inference of fire on a mountain from smoke, fire is the *sādhya* and smoke is the *hetu*. If a doubt arises - “perhaps there can be smoke on the mountain even without fire” - one needs a supporting reasoning such as “smoke cannot arise without fire” to remove that counter-possibility. Such supporting reasoning is called *anukūla-tarka*. Svāmi says that the proposed inferences for great dissolution, intermediate dissolution, and subsequent creation possess no adequate *anukūla-tarka* that excludes the possibility of the reason occurring without the probandum. The nature of *tarka* will be discussed later in the Buddhi-sāra.
+
+If, instead, creation and dissolution are admitted because scripture teaches them, then the same scripture also teaches Bhagavān as the author of creation, dissolution, and the rest. In that case Bhagavān is already established by scripture itself, and there is no purpose in trying to prove Him separately by inference.
+
+Thus we do not need to infer Īśvara as the teacher of dharma. In the ordinary course, one's father, teacher, and earlier members of the tradition transmit dharma. Nor does it help to say: “At the beginning of creation the first human beings had no prior human teacher, so a divine teacher must be inferred.” Unless a beginning of this kind has first been established, no unique “first instruction” has been established either.
+
+The commentator adds that the creation primarily under discussion here is an *avāntara-sṛṣṭi*, an intermediate recreation. The logicians speak of a *mahāpralaya*, a great dissolution, but do not correspondingly posit a wholly unprecedented “great creation” in a way that would make the world absolutely first begin, for that would undermine the beginninglessness of the cosmic process.
+</details>

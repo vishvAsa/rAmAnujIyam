@@ -198,3 +198,63 @@ title = "071 इच्छातः कार्यसिद्धौ"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.431. Guṇa-sara, verse 71**
+
+**Mūla — Devanāgarī**
+
+> इच्छातः कार्यसिद्धौ किमिह यतनमित्यन्तरा कल्प्यतेऽन्यत्तन्मोघत्वोपलब्धेरिति यदि यतने कल्पितेऽप्येतदेवम् ।  
+> मैवं व्यावर्तमानादनुगतमधिकं वर्ण्यते मानविद्भिर्वाञ्छन्तोऽपि ह्ययत्ना वयमिह पवनस्पन्दनेन्दूदयादौ ॥ ७१ ॥
+
+**Translation of the verse**
+If one can accomplish things through desire, why posit a further state of effort between desire and accomplishment? Because desire is sometimes frustrated, one may answer—but effort too can be frustrated. The distinction must instead be drawn from what varies and what persists: we may wish for the wind to move or the moon to rise, yet make no effort to bring either about.
+
+**Translation of Vedānta Deśika's commentary**
+Someone presses the author's preference for eliminating unnecessary categories. If aversion can be understood as a specific desire, why not similarly identify effort (*prayatna*) with desire? What function would a separate state of effort serve? The opponent may answer that desire sometimes remains ineffective, requiring effort as an additional causal condition. But efforts themselves are sometimes unsuccessful, so the mere fact of failure cannot, without further discrimination, prove the separate nature of effort. Deśika nevertheless rejects the total identification. The sound procedure is to distinguish what is constant from what occurs only on particular occasions. We may sincerely desire the rising of the moon or the movement of the wind while undertaking no action to produce either. Thus desire occurs in cases where effort is absent. Effort must therefore be recognized as a distinct state from the willing that is sometimes present without it, even if both belong to the wider domain of cognitive states. The distinct state of striving is established through this observed non-coincidence, rather than through an indiscriminate addition of a new class of non-cognitive qualities.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 71 — Is effort (*prayatna*) separable from desire?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> इच्छातः कार्यसिद्धौ किमिह यतनमित्यन्तरा कल्प्यतेऽन्यत्तन्मोघत्वोपलब्धेरिति यदि यतने कल्पितेऽप्येतदेवम् । मैवं व्यावर्तमानादनुगतमधिकं वर्ण्यते मानविद्भिर्वाञ्छन्तोऽपि ह्ययत्ना वयमिह पवनस्पन्दनेन्दूदयादौ ॥ ७१ ॥
+
+**English translation of the root verse:** Why posit effort as something additional to desire if desire can bring about an act? Because desires sometimes fail, one may answer; yet this can also be said of efforts. The two must be distinguished through their different observed functions: we may wish for the wind to blow or the moon to rise without exerting any effort to produce those events.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The next inquiry distinguishes willingness and the actual exertion associated with accomplishing something. If an intended action is already explained through desire and its appropriate causal conditions, why introduce an entirely new intervening quality called effort? The opponent replies that wishes are frequently frustrated, so mere wishing cannot guarantee action or success and an additional effort must be posited.
+
+But effort itself can also fail: people say, “He strove, yet did not succeed.” If failure after desire proves an added faculty, why would failure after effort not prove still another added faculty? Such multiplication does not explain success. Nevertheless the author does not erase the meaningful distinction between wishing and trying. A desire that a breeze should blow or that the moon should rise is not an effort that makes the breeze blow or the moon rise. There is a general state of desire and a specific mode of activity that can be called effort. The conclusion concerns how these are classified: effort is a determinate conative condition of attributive consciousness, not a wholly disconnected metaphysical category.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.71 — Effort is distinct from mere desire**
+
+**Sanskrit mūla**
+
+> इच्छातः कार्यसिद्धौ किमिह यतनमित्यन्तरा कल्प्यतेऽन्यत्  
+> तन्मोखत्वोपलब्धेरिति यदि, यतने कल्पितेऽप्येतदेवम् ।  
+> मैवम् व्यावर्तमानादनुगतमधिकं वर्ण्यते मानविद्भिः  
+> वाञ्छन्तोपि ह्ययत्ना वयमिह पवन स्पन्दनेन्दूदयादौ ॥ ७१ ॥
+
+**English translation of the verse**
+
+If desire itself accounts for action, why posit effort as something distinct between desire and attainment? If the answer is that desire is sometimes fruitless without effort, effort too may fail to secure the desired result. This objection is not sound: those who reason from evidence distinguish what occurs more widely from what occurs only in a restricted range. We may desire the movement of the wind or the rising of the moon while making no effort toward them. Thus desire and effort are not identical.
+
+**English translation of the commentary**
+
+An opponent asks why effort (*prayatna*) should be admitted as a state different from desire. If desire ultimately leads to action, perhaps the intermediate category is unnecessary. The reply “because desire can exist without producing its object unless effort intervenes” seems insufficient, since effort itself sometimes fails to produce the result.
+
+Svāmi therefore uses a different criterion. Desire is found in cases in which effort is absent. One may want the moon to rise, the wind to blow, rain to fall, or some other event outside one's control to occur, yet one does not perform bodily or volitional effort to produce it. Thus desire is the more widely distributed state, while effort occurs only where the subject regards action as possible and undertakes it.
+
+Because one state continues in contexts from which the other withdraws, the two cannot be numerically identical. Hence effort is a distinct mode of cognition even though it is not a separate substance or an unrelated quality.
+</details>

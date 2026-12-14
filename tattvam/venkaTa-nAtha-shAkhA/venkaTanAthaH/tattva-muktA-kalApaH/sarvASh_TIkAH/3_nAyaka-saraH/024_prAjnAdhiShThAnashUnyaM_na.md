@@ -487,3 +487,69 @@ title = "024 प्राज्ञाधिष्ठानशून्यं न
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.169. Nāyaka-sara, verse 24**
+
+**Mūla — Devanāgarī**
+
+> प्राज्ञाधिष्ठानशून्यं न तु परिणमितुं शक्तमव्यक्ततत्त्वं  
+> वास्यादौ व्याप्तिसिद्धेरिति यदभिहितं सांख्यसिद्धान्तभङ्गे ।  
+> सोऽपि प्राज्ञव्युदासेऽप्यनुमितिशरणान् प्रत्युपात्तः प्रसङ्गो  
+> नेष्टे तत्सिद्ध्यसिद्धयोरनुमितिरिति खल्वाशयस्सूत्रकर्तुः ॥ २४ ॥
+
+**Translation of the verse**
+
+In refuting the Sāṅkhya system it was said that unmanifest matter cannot transform, as materials such as bamboo cannot, without being governed by intelligence; the concomitance is established by familiar examples. But that argument was a consequence directed at those who seek refuge in inference even when denying an intelligent governor. It was not meant to accept inference as proof, whether that governor is already established or not. Such is the intention of the author of the aphorisms.
+
+**Translation of Vedānta Deśika's commentary**
+
+A further objection claims inconsistency with the *Sāṅkhya-adhikaraṇa*: there the aphorisms and their commentary appear to prove that the insentient subjects and examples advanced by opponents have intelligent supervisors, like admitted cases. Therefore the aphorism declaring scripture the source of knowledge of Brahman should be interpreted with a different intention. The present verse first repeats the words creating the apparent conflict, “without intelligent direction,” then reconciles them by distinguishing the relevant intent with “that too,” and spells it out with “not intended.” The point of the *Sāṅkhya-adhikaraṇa* is that insentient matter cannot be inferred to operate independently of intelligent direction, because such an inference is not established. The point of the *Śāstra-yoni-adhikaraṇa* is that the presence of that directing intelligence cannot itself be established independently by inference. Thus, since there is neither a decisive independent proof nor a decisive refutation, scripture may teach the matter without restriction; this intention of the aphorism's author is what the commentary brings out. Thus the supposed contradiction between the two discussions is resolved (verse 24).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 24 — The scriptural source of knowledge of the Supreme (scans 208–209)**
+
+The Supreme has attributes and causal powers beyond the comparison class furnished by ordinary makers. An inference whose force rests upon observation of worldly objects cannot establish, without already invoking scripture, a maker of **unbounded and utterly extraordinary nature**. Consequently the Brahma-sūtra's teaching that Brahman is known by scripture (*śāstra-yonitva*) is not made superfluous by a secure independent Naiyāyika inference. There are two dangers in trying to make inference autonomous here. First, the inferred being may not be demonstrably **different from the individual soul**. Second, if the entire assurance of the Supreme were founded on controversial reasoning, a more adroit disputant's counterarguments might be allowed to unsettle religious certainty. Revelation, in this account, supplies the authority proper to the question.
+
+An objection cites the Brahma-sūtras' refutation of the Sāṃkhya doctrine that insentient, unmanifest prakṛti independently produces the universe. The sūtra argument says that an insentient principle cannot, without conscious direction, accomplish the orderly transformation needed to generate complex beings; ordinary instruments such as an axe are seen to operate within directed activity. Does this not **prove the Lord by inference**?
+
+The commentator distinguishes the logical use of an opponent's assumptions in a refutation from the positive establishment of the Supreme by an independent inferential *pramāṇa*. The sūtra is **replying to those who make inference their refuge**, showing the insufficiency of a proposed self-transforming insentient world-cause on the opponent's terms. It is not thereby stating that the Supreme with his distinctive characteristics is demonstrable through inference alone. One may argue against an allegedly autonomous prakṛti without converting that argument into a complete inferential theology.
+
+According to the commentator, the intended conclusion of the sūtra-author is that **neither proof nor disproof of the Supreme is available from autonomous reasoning alone**. The determination of the ultimate world-cause belongs to scripture; reasoning serves to clarify and defend that teaching and to expose inconsistencies in rival positions. The later appeal to the insufficiency of unestablished reasoning (*tarka-apratiṣṭhāna*) reinforces this point. Thus the preceding criticism of the Naiyāyika proof does not conflict with the Brahma-sūtra passages which contest the Sāṃkhya account of causation. Verse 24 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.24 — The Brahmasūtra’s critique of Sāṃkhya does not endorse an independent inference to Īśvara**
+
+**Sanskrit mūla**
+
+> प्राज्ञाधिष्ठानशून्यं न तु परिणमितुं शक्तमव्यक्ततत्त्वम्  
+> वास्यादौ व्याप्तिसिद्धेरिति यदभिहितं सांख्यसिद्धान्तभङ्गे ।  
+> सोऽपि प्राज्ञव्युदासेऽप्यनुमितिशरणान् प्रत्युपात्तः प्रसङ्गः  
+> नेष्टे तत्सिद्ध्यसिद्धयोरनुमितिरिति खल्वाशयः सूत्रकर्तुः ॥ २४ ॥
+
+**English translation of the verse**
+
+In refuting Sāṃkhya it was said that the unmanifest principle cannot transform without the superintendence of an intelligent being, because in cases such as tools the relevant dependence is observed. But that statement is a counter-argument directed against those who rely on inference to exclude an intelligent superintendent; it is not an independent inferential proof of an omniscient Lord. The intention of the sūtrakāra is precisely that inference is not the means either for establishing or for denying Him.
+
+**English translation of the commentary**
+
+The previous verse explained the purpose of the Brahmasūtra **शास्त्रयोनित्वात्**: Īśvara is not independently established by inference. The present verse answers a possible objection from another Brahmasūtra, **रचनानुपपत्तेश्च नानुमानं प्रवृत्तेश्च**, used in the refutation of Sāṃkhya. Does that sūtra not itself employ inference to establish a conscious superintendent of prakṛti, thereby contradicting the present rejection of inferential theology?
+
+**Syntactical explanation.** In the refutation of Sāṃkhya it is said that **अव्यक्ततत्त्वम्**, the unmanifest principle, **प्राज्ञाधिष्ठानशून्यं**, if devoid of the superintendence of an intelligent being, is **न परिणमितुं शक्तम्**, incapable of organized transformation, because in tools and comparable cases **व्याप्तिसिद्धिः** is observed between ordered operation and intelligent superintendence. Yet this statement is **प्राज्ञव्युदासेऽपि अनुमितिशरणान् प्रति उपात्तः प्रसङ्गः**, a counter-consideration employed against Sāṃkhyas who themselves rely on inference to exclude such an intelligent superintendent. It is not intended to make inference an autonomous means of proving the Lord.
+
+The **आशयः**, intention, of the sūtrakāra Bādarāyaṇa is that in regard to the Lord whom scripture intends, **तत्सिद्ध्यसिद्धयोः न अनुमितिः**: inference is not the decisive means either for establishing Him or for establishing His non-existence.
+
+In the Śāstrayonitvādhikaraṇa, Bādarāyaṇa teaches that Īśvara cannot be established independently by inference; scripture is the distinctive source of knowledge of Brahman. In the Sāṃkhya refutation, however, he answers the Sāṃkhya claim that prakṛti can produce the cosmos without an intelligent ruler. There the point is dialectical: even on inferential grounds, the Sāṃkhya cannot successfully establish the absence of a conscious superintendent. The ordered transformation of an insentient principle invites a counter-reasoning from familiar cases of tools and instruments whose directed activity is associated with intelligence.
+
+Thus the Sāṃkhya passage is not an autonomous positive proof of the omniscient Īśvara. It is a *pratitarka*, a counter-argument against an opponent who himself takes inference as his refuge. The Vedāntic position remains consistent: inference by itself cannot establish Īśvara in His true nature, and inference likewise cannot disprove Him. The Lord is known through scripture.
+
+This is what Svāmi expresses by **तत्सिद्ध्यसिद्धयोः न अनुमितिः** - neither the proof nor the disproof of the Lord rests on inference. Consequently there is no contradiction between the Sāṃkhya-refuting adhikaraṇa and the Śāstrayonitva teaching that Brahman is scripturally known.
+</details>

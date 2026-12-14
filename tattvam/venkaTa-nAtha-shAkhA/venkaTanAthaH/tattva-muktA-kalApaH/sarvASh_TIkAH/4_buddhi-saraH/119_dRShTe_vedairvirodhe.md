@@ -223,3 +223,76 @@ title = "119 दृष्टे वेदैर्विरोधे"
 न सात्त्विक-[[परिमाद्यत्वम्|परिग्राह्यत्वम्]] इति भावः ॥  
 इति पुराणादि-[[वलावल|बलाबल]]-[[विभागा|विभागः]] ॥ ११९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.344. Buddhi-sara, verse 119**
+
+**Mūla — Devanāgarī**
+
+> दृष्टे वेदैर्विरोधे स्मृतिपरिहरणं सूत्रभाष्यादिसिद्धं  
+> तद्वन्नीतिः पुराणप्रभृतिषु भविनां संभवाद्विभ्रमादेः ।  
+> स्यादन्योन्यं विरोधे त्विह बलनियतिस्सात्त्विकत्वादिभेदान्मात्स्यादौ दर्शितं तच्छ्रुतिहतिरहितैस्तत्परैरेव वाक्यैः ॥ ११९ ॥
+
+**Translation of the verse**
+When remembered tradition is seen to contradict the Veda, it must be set aside; this is established in aphorisms, commentaries and related authorities. The same rule applies to Purāṇas and similar works, since human transmitters can err. Where Purāṇas conflict with one another, their relative authority is determined through differences such as predominantly *sāttvika* character. That criterion is taught in works such as the Matsya Purāṇa in passages that have a definite purport and do not conflict with revelation.
+
+**Translation of Vedānta Deśika's commentary**
+Because *smṛti* takes its authority from scripture, it has already been shown that a remembered text opposed to scripture lacks authority. The same must hold for Purāṇas and related works, as “When contradiction is seen” explains. The reason for giving *smṛti* less force than the Veda is that human agents may be subject to error, deception and other defects. The possibility of such defects also pertains to the human transmission or composition of Purāṇic material.
+
+The opponent asks: even if an account contrary to the Veda is weaker, how should conflicting Purāṇic passages be ranked **against one another**? The reply appeals to a distinction based on whether the underlying account is predominantly characterized by *sattva*, *rajas* or *tamas*. Deśika cites the following verses as reported from the Matsya Purāṇa:
+
+> अग्नेश्शिवस्य माहात्म्यं तामसेषु प्रकीर्त्यते । राजसेषु च माहात्म्यमधिकं ब्रह्मणो विदुः ॥ संकीर्णेषु सरस्वत्याः पितृणां च निगद्यते । सात्त्विकेष्वथ कल्पेषु माहात्म्यमधिकं हरेः ॥ तेष्वेव योगसंसिद्धा गमिष्यन्ति परां गतिम् ॥
+>
+> “In accounts connected with *tamas*, the greatness of Agni and Śiva is celebrated; in those connected with *rajas*, the superior greatness of Brahmā is proclaimed. In mixed accounts the greatness of Sarasvatī and the ancestors is spoken of; in *sāttvika* cosmic periods, however, the supreme greatness of Hari is proclaimed. Those who attain perfection in yoga in these attain the highest goal.”
+
+He holds that the criterion thus expressed is supported by passages with a definite purport that do not contradict the Veda, so disputants ought not simply ignore it. Accordingly *sāttvika* Purāṇas that accord with revelation are to be accepted; accounts he classes as *rājasa* or *tāmasa* insofar as they contradict the Veda do not acquire the same standing. He adds his traditional explanation that certain teachings connected with Brahmā and other deities were promulgated, under the Lord's dispensation, for the continuation of worldly bondage, and hence are not the proper authorities for one seeking *sattva*. This is **Deśika's theological classification and argument**, not an independent claim made here about the worth of other communities. Thus concludes the distinction among the relative authorities of Purāṇas and similar writings (119).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 119 — What to do when Smṛti or Purāṇa conflicts with Śruti**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> दृष्टे वेदैर्विरोधे स्मृतिपरिहरणं सूत्रभाष्यादिसिद्धं तद्वन्नीतिः पुराणप्रभृतिषु भविनां संभवाद्विभ्रमादेः ।  
+> स्यादन्योन्यं विरोधे त्विह बलनियतिस्सात्त्विकत्वादिभेदान्मात्स्यादौ दर्शितं तच्छ्रुतिहतिरहितैस्तत्परैरेव वाक्यैः ॥ ११९ ॥
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent transcription):**
+
+The issue now considered is what should be done if an injunction or doctrine stated in a *Smṛti* conflicts with a Vedic passage. The commentator says that when a genuine contradiction to Śruti has been established, the Smṛti's claim must be set aside. This is not merely his private preference: he appeals to the Mīmāṃsā rule associated with **विरोधे त्वनपेक्षं स्यात्** (“where there is contradiction, [the Smṛti] is not to be relied upon”) and to the exposition of the relevant sūtras by earlier teachers. Thus whatever authority Smṛti possesses as recollection of Vedic instruction does not allow it to override the instruction on which it rests.
+
+The same principle applies to Purāṇic accounts. Their human transmitters or expositors are subject to the possibility of mistakes, confusion, or error; one cannot insist that a Purāṇic statement is correct simply because it appears in a revered text when decisive revelation states otherwise. But what of contradictions among the Purāṇas themselves? The commentator invokes the traditional distinction between *sāttvika*, *rājasa*, and *tāmasa* Purāṇas, treating differences of their intended audience and doctrinal purpose as relevant to the weight to be accorded them. A passage cited as from the *Matsya Purāṇa* describes the *tāmasa* group as chiefly praising Agni and Śiva, the *rājasa* as chiefly praising Brahmā, and the *sāttvika* as chiefly praising Hari. **[The exact Sanskrit wording of this subsidiary quotation requires collation: the available Kannada transcription is damaged. Its sense, rather than an invented Devanagari text, is given here.]**
+
+The commentator therefore judges Purāṇic authority by consistency with Śruti and by the stated *sāttvika* classification, according precedence to works such as the *Viṣṇu Purāṇa*. His conclusion is specifically that the passages in the Purāṇas which do not oppose Śruti, and which reflect their appropriate declared purpose, are to be received. The threefold characterization is being reported here as the author's method of scriptural interpretation, not asserted as an independent historical evaluation of the Purāṇas.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.119 — When Purāṇas conflict, Vedic conformity and sāttvika status determine authority**
+
+**Sanskrit mūla**
+
+> दृष्टे वेदैर्विरोधे स्मृतिपरिहरणं सूत्रभाष्यादिसिद्धम्  
+> तद्वन्नीतिः पुराणप्रभृतिषु भविनां संभवाद्विभ्रमादेः ।  
+> स्यादन्योन्यं विरोधे इह बलनियतिः सात्विकत्वादिभेदात्  
+> मात्स्यादौ दर्शितं तत् श्रुतिहतिरहितैः तत्परैरेव वाक्यैः ॥ ११९ ॥
+
+**English translation of the verse**
+
+When a smṛti is seen to conflict with the Veda, its rejection is established by the sūtras, bhāṣyas, and related authorities. The same principle applies to Purāṇas and similar works, since their human transmitters can be subject to error and other defects. Where Purāṇic passages conflict mutually, relative strength is determined by their classification as sāttvika and so forth. This is itself taught in the Matsya and other Purāṇas through passages free from conflict with śruti and specifically intended to settle that matter.
+
+**English translation of the commentary**
+
+Jaimini’s rule **विरोधे त्वनपेक्षं स्यात् असति ह्यनुमानम्** and its explanations in bhāṣya and vārttika establish that a smṛti opposed to śruti must be set aside. Svāmi extends the same principle to Purāṇic literature.
+
+Purāṇas are transmitted through persons belonging to saṃsāra, and the possibility of error cannot be excluded merely because a passage occurs in a Purāṇa. Hence a Purāṇic statement opposed to the Veda cannot override śruti.
+
+A further question arises because Purāṇas sometimes conflict with one another. The traditional answer is to distinguish sāttvika, rājasa, and tāmasa Purāṇas. The Matsya and Padma Purāṇas themselves contain classifications assigning greater authority to the sāttvika Purāṇas, especially in matters concerning the supremacy of Hari.
+
+The commentary cites verses to the effect that Śiva’s greatness is especially celebrated in tāmasa Purāṇas, Brahmā’s in rājasa ones, mixed deities in mixed texts, and Hari’s greatness in sāttvika Purāṇas, whose followers attain the supreme goal.
+
+These classificatory passages are not contrary to śruti and are specifically directed to the question of relative authority among Purāṇas. Therefore they may legitimately be used to interpret apparent conflicts. The conclusion is that Purāṇic passages consistent with śruti, especially in the sāttvika corpus, are authoritative, whereas teachings contrary to śruti must be rejected.
+</details>

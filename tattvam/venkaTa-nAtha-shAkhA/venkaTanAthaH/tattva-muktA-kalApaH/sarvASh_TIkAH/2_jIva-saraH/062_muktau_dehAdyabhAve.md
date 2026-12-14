@@ -289,3 +289,93 @@ title = "062 मुक्तौ देहाद्यभावे"
 एतेन पर-विषय-शरीर-विधि-निषेध-श्रुत्योर् इवात्रापि व्यवस्थोपपत्तिर् व्यज्यते ॥ ६२ ॥  
 इति मुक्तस्यैच्छिक-शरीर-योगानियमः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.132. The liberated person's choice to possess a body (verse 62)**
+
+**Mūla — Devanāgarī**
+
+> मुक्तौ देहाद्यभावे मुकुलितविषयो जक्षदादिप्रवादस्तत्सत्त्वे चाशरीरश्रुतिविहतिरतः का चिकित्सेति चेन्न ।  
+> इच्छातस्स्यादवस्थाद्वयमुभयविधश्रुत्यबाधाद्विमुक्तौ  
+> कर्मायत्तैर्वियोगः परमिह कथितस्तस्य देवोपमस्य ॥ ६२ ॥
+
+**Translation of the mūla**
+
+“If no body remains in liberation, statements that the liberated laugh, play, and enjoy are meaningless. If a body remains, passages declaring the liberated bodiless are contradicted.” Not so. Both states are possible according to the liberated person's desire, harmonizing both classes of text. Scripture denies only bondage to bodies dependent on karma in the case of one now like God.
+
+**Translation of the author's commentary**
+
+Having examined the knowledge of the liberated person, the author turns to the capacity for intention, endeavor, and willing action. Is the liberated self free of body, breath, and their activities, or not? “In liberation” raises the objection under each alternative. If no embodied activity can occur, scriptural descriptions of the freed person “laughing and playing” and engaging in enjoyment would have no subject. If a body persists, statements about casting off the body and existing bodiless would be contradicted.
+
+The answer follows the Vedānta aphorism teaching both alternatives, as in the analogy of a twelve-day rite. The liberated person may assume or not assume a body as wished; these are states created by choice rather than compulsory karmic consequence. “According to desire” responds to the first objection. “Free of what depends on karma” responds to the second: the texts denying embodiment negate karma-conditioned bodies, not every body a freed person may voluntarily manifest. Where textual statements admit differentiation of their subjects, forcing one set to cancel the other would lead to unwarranted consequences. “Like God” means that the person has obtained likeness to the Lord, explaining how similar descriptions of divine embodiment and divine bodilessness are reconciled. [End of verse 62: Optional embodiment of the liberated self.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 62 — Does a liberated soul possess a body? (scans 166–167)**
+
+The scripture portrays the liberated person as eating, playing, and delighting. These descriptions appear meaningless if the released being possesses neither body nor organs through which such activities can take place:
+
+> **जक्षन् क्रीडन् रममाणः।**
+>
+> “Eating, playing, and delighting.” [The source quotes these words from a longer Upaniṣadic passage.]
+
+But a different Upaniṣadic text says that embodiment entails susceptibility to what is pleasant and unpleasant and that a disembodied being is untouched by them:
+
+> **न ह वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्ति। अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः।**
+>
+> “For one who is embodied there is no escape from pleasant and unpleasant experiences; when one is disembodied, the pleasant and unpleasant do not touch him.”
+
+How are the two accounts to be reconciled? The answer distinguishes a **body produced in dependence on karma**, such as the one possessed in bondage, from a body manifested by the released self's will and suitable to blissful experience. In liberation there can be either a bodied or bodiless mode according to the released person's own volition. In neither case is there the burden of the karmically constrained body responsible for involuntary pleasure and pain. The scripture denying embodiment rules out bondage to a body that is the occasion of suffering; the scripture describing enjoyment refers to forms produced by free resolve, not forms imposed by past deeds.
+
+The released soul, like the Supreme Lord in this limited respect, is not under the dominion of karma. If he chooses a form for delight, that form serves only the manifestation of extraordinary bliss. No contradiction therefore exists between the two revealed descriptions. This closes verse 62.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.62 — The liberated self may assume or not assume a body according to its will**
+
+**Sanskrit mūla**
+
+> मुक्तौ देहाद्यभावे मुकुलितविषयो जक्षदादिप्रवादः  
+> तत्सत्त्वे चाशरीरश्रुतिविहतिरतः का चिकित्सेति चेन्न ।  
+> इच्छातः स्यादवस्थाद्वयमुभयविधश्रुत्यबाधाद्विमुक्तौ  
+> कर्मायत्तैर्वियोगः परमिह कथितस्तस्य देवोपमस्य ॥ ६२ ॥
+
+**English translation of the verse**
+
+“If in liberation there are no body and the like, the scriptural statements that the liberated one eats, plays, and so forth would lose their scope; but if body and the like exist, the scriptures declaring him bodiless would be contradicted. What, then, is the solution? Not so. In liberation both states may occur according to his will, so that neither class of scripture is contradicted. What is taught is only the severance of that godlike liberated self from bodies and the like that depend upon karma.”
+
+**English translation of the commentary**
+
+The previous verse established that the liberated self's knowledge extends to all objects and remains permanently expanded. This verse explains that, although the mukta has abandoned the material body, he may, through his own will, possess a body or remain without one.
+
+The objection arises from two groups of scriptural statements. On the one hand, śruti speaks of the liberated one as eating, sporting, and enjoying with others, as in the expression:
+
+> जक्षत् क्रीडन् रममाणः ...
+
+“He eats, sports, and delights ...”
+
+Such activities appear to require a body and capacities for action. If liberation meant the absolute absence of all body and agency, these passages would have no meaningful object.
+
+On the other hand, scripture says:
+
+> अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः ।
+
+“When he is bodiless, the pleasant and the unpleasant do not touch him.”
+
+If a body is admitted in liberation, does this not contradict the declaration that the liberated self is bodiless?
+
+Bādarāyaṇa resolves the matter in the Brahma-sūtras by teaching that both modes are possible. The transcript quotes the sūtra in a corrupt form; the intended reading is **द्वादशाहवदुभयविधं बादरायणोऽतः**—“Therefore Bādarāyaṇa holds that it is of both kinds, as in the case of the twelve-day rite.” **[Textual normalization: the supplied transcript reads “शदशाहवत् ...”.]**
+
+The meaning is that the mukta no longer possesses a *prākṛta*, karma-produced body. The scriptural declarations of bodilessness refer to separation from precisely such bodies, which are generated and governed by merit and demerit.
+
+The passages describing eating, play, and enjoyment refer to activities performed through an *aprākṛta* body voluntarily assumed in liberation. Just as the same twelve-day sacrifice may, under different determinations, be performed as a *satra* or as an *ahīna*, the liberated self may, through differences in his own resolve, remain embodied or bodiless.
+
+Accordingly, mokṣa does not impose a fixed bodily condition. What ceases absolutely is dependence on a body, effort, and other conditions produced by karma. The liberated self, who has become godlike through freedom from karmic bondage, may assume a suitable non-material embodiment in accordance with his will.
+</details>

@@ -303,3 +303,56 @@ NA
 इत्य् अभिप्रायेणाह - अमति-कृतम् इति ॥ ५७ ॥  
 इति पुण्याश्लेषः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.127. The nonattachment of merit (verse 57)**
+
+**Mūla — Devanāgarī**
+
+> श्लिष्टं विद्याङ्गपुण्यं स्वफलवितरणान्नेतराथं विरागे  
+> रागादारभ्यमाणं फलवदमतिकं संभवेन्नैव पुण्यम् ।  
+> पुष्पाश्लेषस्ततोऽस्मिन्न घटत इति चेन्नोपयुक्तातिरिक्तैर्विद्याङ्गैस्तस्य योगादमतिकृतमपि ह्यामनन्त्येव पुण्यम् ॥ ५७ ॥
+
+**Translation of the mūla**
+
+“Merit assisting spiritual knowledge is bound because it provides its own fruit; meritorious action outside that purpose would not arise from one free from desire, while deliberate action with desire would certainly bear its fruit. No meritorious deed performed without intention is possible. Therefore nonattachment of merit cannot occur.” No: some good acts exceed those needed as auxiliaries, and scripture recognizes meritorious conduct without deliberate intention as well.
+
+**Translation of the author's commentary**
+
+Even conceding nonattachment of sin, how can the aphorism say that merit too does not cling to the knower? The opponent enumerates the possibilities. Is the merit deliberately undertaken or not? If deliberate, is it an auxiliary of liberating knowledge or not? If not an auxiliary, is it undertaken by someone detached or attached to ordinary goals? Merit that is a necessary auxiliary must already bear its fruit by producing knowledge and thus cannot remain unattached. A detached person would not intentionally pursue another fruit, so no additional merit arises from such action. A person still attached who deliberately undertakes a good act must receive its stated result, leaving no room for nonattachment. Unintentionally committed *merit*, unlike unintended offenses, is allegedly impossible because meritorious rites are constituted by fulfilling prescribed injunctions, which need intentional compliance; wrong acts may be committed without attending to a prohibition. Thus the whole doctrine of merit's nonattachment seems empty.
+
+“No” qualifies one of these divisions. “Beyond what is useful” points to beneficial rites that go beyond what is actually required to remove impediments to knowledge, since knowledge may already be established through other acts. These additional merits would ordinarily be expected to produce their respective fruits, not to go entirely fruitless; accordingly the aphorism teaches that such fruit does not cling to a person who performs them without separate desire. The denial of unintentional desired-fruit merit is also incorrect: narratives concerning lamps placed before Viṣṇu's temple and similar events attest meritorious effects of unintended conduct. Even a knower may, through latent impressions, apparently perform a forbidden or desired act in a dream. Parents and others may perform beneficial but optional acts from affectionate concern for a person who himself has no desire for their fruits. Such accidental or quasi-accidental merit is not attached to the enlightened person. This is the point of “without intention.” [End of verse 57: Nonattachment of merit.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 57 — How unintended meritorious acts can also fail to attach (scans 160–161)**
+
+A related Brahma-sūtra extends nonattachment to merit as well as demerit, and an opponent objects that the preceding explanation cannot be carried over. One may commit wrong unintentionally, but how can a person perform a good deed unintentionally? Required actions aiding Brahma-vidyā surely belong to the seeker's discipline, and actions voluntarily undertaken for some benefit ought to bear their proper consequences. Thus it seems impossible for the promised nonattachment of *puṇya* to hold.
+
+The commentator separates three cases. First, the duties performed specifically as **aids to the origination and sustaining of Brahma-vidyā** have the fruition of the vidyā as their intended result; their function is not to create some independent reward that binds the aspirant. Second, a person firmly established in detachment does not undertake other actions for pleasure or heavenly reward. A still imperfect aspirant who acts from desire must, by contrast, recognize the consequence of those desire-motivated acts. Third, there are indeed **unintentional meritorious occurrences** as well as unintentional offenses. The commentator mentions an accidental circumambulation of a temple as an illustration.
+
+Moreover, actions of benevolence undertaken spontaneously through the compassionate disposition of one established in knowledge, such as helping others and the establishment of temples or sacred groves, are not necessarily acts of craving performed to amass merit and obtain a separate reward. In this respect they may fall within the category here described as not attaching to the knower. Therefore the scriptural statement about the nonattachment of merit has a meaningful application without denying either the duties that contribute to knowledge or the force of intentional action motivated by desire. This closes verse 57.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.57 — [Text absent in the supplied transcript]**
+
+**Sanskrit mūla**
+
+**[Source omission.]** The supplied transcript contains the section marker **2.127** followed only by **“NA”**. No Sanskrit mūla for verse 57 and no Tamil commentary are present at this point in the source.
+
+**English translation of the verse**
+
+**[Not supplied in the source; no reconstruction has been silently inserted.]**
+
+**English translation of the commentary**
+
+**[Not supplied in the source.]** The opening of the commentary on verse 58 states that the preceding verse taught that, just as with sin, the merit of an upāsaka also becomes non-attached through the greatness of Brahma-vidyā. This contextual statement is retained here only to identify the subject of the missing passage; it is not presented as a reconstruction of verse 57.
+</details>

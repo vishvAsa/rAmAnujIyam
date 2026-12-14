@@ -235,3 +235,72 @@ title = "076 धर्मोऽधर्मश्च तत्तत्फलक
 
 इति [[धर्माधर्म-लक्षण|धर्माधर्म-लक्षणं]] [[तत्-साम्यादृष्ट-स्वरूपम्|तत्-साध्यादृष्ट-स्वरूपम्]] [[अत|??]] [[मेदा|भेदाः]] ॥ ७६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.436. Guṇa-sara, verse 76**
+
+**Mūla — Devanāgarī**
+
+> धर्मोऽधर्मश्च तत्तत्फलकरणतया शास्त्रसिद्धं क्रियादिद्वारं त्वेतस्य कालान्तरनियतफले स्यादिहादृष्टमन्यत् ।  
+> आहुस्तत् केचिदन्तःकरणपरिणतिं वासनां चेतसोऽन्ये  
+> पुंधर्मं केचिदेके विभु किमपि परे पुद्गलांस्तत्सयूथ्याः ॥ ७६ ॥
+
+**Translation of the verse**
+Dharma and adharma are actions and the like established by scripture as producing their respective results. For an effect occurring long after the action, however, some unseen intermediary is posited. Some make it a transformation of the inner instrument; others a latent impression in the mind; others a property of the self; yet others an all-pervasive principle or certain particles of matter.
+
+**Translation of Vedānta Deśika's commentary**
+He now defines dharma and adharma and surveys competing explanations of the unseen intermediary (*adṛṣṭa*) through which their effects are produced. Dharma is the means to well-being ascertainable by scripture alone, as expressed in the Mīmāṃsā maxim **“चोदनालक्षणोऽर्थो धर्मः”**—“Dharma is that purpose or reality characterized by Vedic injunction.” It is action and similar practices; that substances, acts, and qualities may bear the description “dharma” is also stated in the relevant teaching. Since a ritual action may long since have ceased when its fruit arises, an additional means connecting the action with its later, appropriately determined result seems necessary. The Sāṅkhyas describe that intermediary as a transformation of the inner organ (*antaḥkaraṇa*). Buddhist theorists describe it as an impression (*vāsanā*) in the mental continuum. Nyāya thinkers take it to be a quality of the self. Certain Jains posit an all-pervading principle; others in the same circle explain it in terms of material particles (*pudgala*). But all these detailed rival identifications rest on theoretical constructions rather than an independently decisive proof. The tradition of those who know the truth understands the unseen factor, instead, as the specific determination of the Lord's intelligence, consequent upon the performance of the respective action. This, he indicates, is the intended conclusion of the survey. Thus the differing definitions and accounts of dharma, adharma, and their ensuing unseen efficacy are presented.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 76 — Dharma, adharma, and unseen consequences: beginning**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> धर्मोऽधर्मश्च तत्तत्फलकरणतया शास्त्रसिद्धं क्रियादिद्वारं त्वेतस्य कालान्तरनियतफले स्यादिहादृष्टमन्यत् । आहुस्तत् केचिदन्तःकरणपरिणतिं वासनां चेतसोऽन्ये पुंधर्मं केचिदेके विभु किमपि परे पुद्गलांस्तत्सयूथ्याः ॥ ७६ ॥
+
+**English translation of the root verse:** Dharma and adharma are known through Scripture as causes of their corresponding results. For fruits arriving after an interval, some posit a distinct unseen intermediary, differently identified as a modification of the inner organ, a mental impression, an attribute of the self, a pervasive entity, or even material aggregates by certain schools.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The exposition next considers *dharma* and *adharma*. Practices and actions authorized or prohibited by scripture are designated righteous and unrighteous according to their normative character and their relation to specific fruits. Those outward actions, however, may have ceased long before their promised rewards or punishments are experienced. A sacrificial act is transient, whereas the reward assigned to it may follow after a considerable interval.
+
+It is therefore necessary to distinguish the performance itself from the unseen causal link (*adṛṣṭa*) through which its eventual result is obtained. The passage compares this with the role of an intermediate causal instrument: an initial act imparts a motion or condition through which a later product comes about, rather than remaining physically present throughout every stage. The succeeding portion continues the exact classification of the unseen potency and its relation to the doer.
+
+---
+
+**Adravya-sara — unseen causality, Vedic injunction, and divine attributes (source scans 496–515)**
+
+**Verse 76 (continued) — Rival accounts of the unseen intermediate cause**
+
+The earlier passage distinguished a performed rite from the intermediate condition that connects it with a distant result. The schools disagree about the nature of this *adṛṣṭa*. Sāṃkhyas say that it is a distinctive transformation of the internal faculty (*antaḥkaraṇa*). Buddhist thinkers speak of a latent impression (*vāsanā*) in the stream of mind. Naiyāyikas treat it as a quality of the individual self. Some Jain authorities postulate an all-pervasive substance, while others describe the karmic mediator in terms of material particles, *pudgala*. These theories were discussed earlier. Their disagreement shows why the nature of the intermediate condition cannot simply be assumed from the fact that rites are followed by results.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.76 — Dharma, adharma and the unseen causal link**
+
+**Sanskrit mūla**
+
+> धर्मोऽधर्मश्च तत्तत्फलकरणतया शास्त्रसिद्धं क्रियादि  
+> द्वारं त्वेतस्य कालान्तरनियतफले स्यादिहादृष्टमन्यत् ।  
+> आहुस्तत् केचचिदन्तः करणपरिणतिं, वासनां चेतसोऽन्ये  
+> पुं धर्मं केचिदूचुः, विभुकिमपिपरे पुद्गलास्तत्सयूथ्याः ॥ ७६ ॥
+
+**English translation of the verse**
+
+Dharma and adharma are established by scripture through actions and other factors as causes of their respective results. When the result is fixed to arise only later, an unseen mediating factor is admitted. Different schools describe this in different ways: some as a modification of the internal organ, others as a latent impression of consciousness, some as a property of the self, still others as an all-pervading entity, while Jains describe related causal deposits in terms of subtle matter.
+
+**English translation of the commentary**
+
+The reality of moral causation is known primarily through śāstra. Prescribed actions, prohibited actions, gifts, austerities, and other conduct are taught as causes of specific desirable or undesirable results. Yet the ritual or action itself is often momentary while its fruit, such as heaven or suffering, arises much later. Hence philosophers seek an intermediate causal continuity commonly called *adṛṣṭa*, the unseen.
+
+The schools disagree sharply about its nature. Some identify it with a modification of the inner organ. Others treat it as a latent impression or disposition (*vāsanā*) in the stream of cognition. Naiyāyika-type systems speak of merit and demerit as qualities of the self. Other theorists describe a pervasive or otherwise independently existing principle, while Jains explain karmic bondage through subtle material accretions associated with the soul.
+
+Svāmi records these alternatives in order to distinguish the siddhānta's account. The central point for the moment is that the detailed nature of dharma, adharma, and their connection to remote results cannot be fixed by speculative inference alone. Their proper account must follow scripture.
+</details>

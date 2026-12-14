@@ -1096,3 +1096,107 @@ iv) जडम् अजडम् अपि - जडमाऩ पॊरुळु�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.77. The meaning of inwardness and outwardness (verse 7)**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्त्वं पुंसि केचित् स्वविषयधिषणाधारतामात्रमाहुः  
+> स्वस्मै स्वेनैव भानं तदिति समुचितं तत्स्वतस्सिद्धिसिद्धेः ।  
+> प्रत्यङ् स्वापेक्षयाऽसौ त्वमयभिति मितः स्वेतरैः स्वस्य बुद्ध्या  
+> भातं नित्यं परस्मै जडमजडमपि स्यात्परागर्थ एव ॥ ७ ॥
+
+**Translation of the mūla**
+
+Some define the self's inwardness merely as its being the substratum of awareness directed toward itself. It is more fitting to understand inwardness as its shining to itself through itself, since its self-manifestation is established. In relation to himself he is inward; to others he is apprehended as “you” or “this.” Whatever always shines only to another is outward, whether it be insentient or even conscious.
+
+**Translation of the author's commentary**
+
+The statement “Some wise person beheld the inward self” teaches the self's inward nature. When its meaning is examined, certain scholars say it consists simply in the knower's not differing from the object known. “Shining to itself,” however, distinguishes two senses of inwardness on the basis of self-manifestation. If inwardness is intrinsic to the self, why is another observer's cognition not also expressed as “I”? “Inward” gives the reply: being known by someone else's thought is not appearing to oneself. To the other's awareness, the self facing that person is indicated as “you” or, elsewhere, “this.” In relation to its own awareness, or its own nature, it shines as the subjective “I.” Thus, considered under the aspect that makes it an “I,” every self is inward, even though to another it is “you.” To what, then, does “outward” properly apply? “What appears” answers: whether insentient or sentient, anything whose manifestation is consistently to another subject is an outward object under that relation; it is not thereby manifested to itself. This accounts for the corresponding rule of linguistic designation. [End of verse 7: The meanings of inward and outward.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 7 — The inwardly directed self (*pratyak*) and what is directed toward another (*parāk*) (scans 103–104)**
+
+The distinction between the inward (*pratyak*) and outward (*parāk*) is now explained. Some logicians define inwardness merely as being the substrate of a cognition of oneself. But since the self's self-luminosity has already been established, it is more correct to understand the inward character as the self's manifestation by itself *for itself*. This definition marks not just how a thing is illuminated but to whom its revelation belongs.
+
+To itself the self appears as “I”; it does not present itself in the same manner as “I” to other selves. Another person refers to that very self as “you” or “this person.” It is the same existing self, but its manifestation as the first-person subject belongs to the self alone. An object that appears only for another has outwardness; the inward subject is not exhausted by the way it appears to external observers. Although one's self may be designated “this person” when considered by another, it remains directly manifest as “I” to itself.
+
+The commentary carefully separates two questions which are sometimes conflated: **by what means** does a thing become manifest, and **for whom** is it manifest? Self-luminosity (*svayam-prakāśatva*) concerns the first: the thing manifests itself, without requiring another light of cognition. Inwardness (*pratyaktva*) concerns the second: the manifestation is for the thing itself. Their opposites are being revealed by something else and appearing for another respectively.
+
+Some disputants reject self-revealing entities altogether. Certain Advaitins, on the other hand, take self-revealing, non-insentient, and inward to be simply coextensive attributes of the self, treating inertness and outwardness as equivalent opposites. In the Viśiṣṭādvaita account this equivalence does not hold. Both *dharma-bhūta-jñāna* (attributive knowledge) and *nitya-vibhūti* (the eternal realm) are described as self-revealing and non-insentient, yet neither is an inward subject in the same sense as the individual self. Self-luminosity is therefore not a mere synonym of inwardness, nor is being outward a synonym of being inert.
+
+The result is a fourfold precision in language. What manifests **of itself and to itself** is inward. What manifests **of itself but for another** is outward while still self-revealing. What appears **through another's illumination and for another** is inert. What manifests **of itself** is non-insentient, even when it is not an inward subject. The earlier division of non-insentient realities into inward and outward must be understood in this exact sense. Here verse 7 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.7 — The meanings of *pratyak* and *parāk***
+
+**Sanskrit mūla**
+
+> प्रत्यक्त्वं पुंसि केचित् स्वविषयधिषणाधारतामात्रमाहुः  
+> स्वस्मै स्वेनैव भानं तदिति समुचितं तत्स्वतःसिद्धिसिद्धेः ।  
+> प्रत्यङ्स्वापेक्षयासौ त्वमयमिति मितः स्वेतरैः स्वस्वबुद्ध्या  
+> भातं नित्यं परस्मै जडमजडमपि स्यात् परागर्थ एव ॥ ७ ॥
+
+**English translation of the verse**
+
+Some say that inwardness (*pratyaktva*) in the person consists merely in being the substrate of a cognition whose object is oneself. More appropriately, because the self is already established as self-manifest, inwardness is its shining to itself through itself. It is inward with reference to itself, though others know it through their own cognitions as “you” or “this person.” Whatever, whether inert or non-inert, always shines only for another is precisely an outward (*parāk*) object.
+
+**English translation of the commentary**
+
+It was stated above that the self appears to itself as “I,” through itself, and that no other cognition is required for its manifestation. This verse now clarifies what **प्रत्यक्त्व**, inwardness or first-personhood, means; what its definition is; and what is meant by a **पराक्** object, something presented as “this” or “that.”
+
+Some logicians, who do not accept the self as essentially consciousness but only as a substrate of cognition, say that *pratyaktva* is merely **स्वविषयधिषणाधारतामात्रम्**, being the substrate of a cognition that has oneself as its object. Svāmi rejects that as incomplete. Since the self's self-luminosity has already been established, the more appropriate definition is **स्वस्मै स्वेनैव भानम्**, shining to oneself through oneself.
+
+Attributive cognition is also self-manifest, so if we wish to distinguish the self's *pratyaktva* from the self-luminosity of cognition, the qualification “for oneself” must be included. Attributive cognition does not shine *for itself* in the same first-personal manner. Thus self-luminosity alone is not *pratyaktva*; self-manifestation for oneself is.
+
+One may ask: if the self is intrinsically *pratyak*, “I”-presenting, should it not appear as “I” even to another person? Yet another person calls it “you” or “this person.” The third quarter of the verse answers. **असौ स्वापेक्षया प्रत्यङ्**: the self is inward with reference to itself. **स्वेतरैः स्वस्वबुद्ध्या त्वमयमिति मितः**: others, by their own cognitions, apprehend that same self as “you” or “this one.”
+
+An inert or even a non-inert entity that always shines only for another - **नित्यं परस्मै भातम्** - is a **परागर्थ**, an outward object.
+
+**Further explanation.** The Upaniṣad says:
+
+> कश्चिद्धीरः प्रत्यगात्मानमैक्षत्
+
+“Some wise person beheld the inward self.”
+
+What is the *pratyaktva* spoken of there? One useful formulation is **इदन्त्वप्रत्यनीकत्वम्**: it is the opposite of *idantva*, “this-ness.” Pots and similar objects are apprehended as “this”; the self's *aham*-character, “I”-ness, is contrary to that mode.
+
+The logician Udayanācārya, in the *Ātmatattvaviveka*, is cited as defining it along the lines of:
+
+> प्रत्येतुः प्रत्येतव्यात् अनतिरेकः
+
+“The cognizer is not separated from what is cognized [when the self cognizes itself].”
+
+That amounts to defining the self as qualified by cognition through the two relations of being the object and being the substrate of that cognition. But this presupposes that the self is not itself consciousness in essence. Since scripture has already established that the self is consciousness and self-luminous, its inwardness must be explained without contradicting Vedānta.
+
+On the doctrine of the self as self-luminous, *pratyaktva* can be explained in two closely related ways:
+
+1. **स्वस्मै भासमानत्वम्** - appearing for oneself. Appearing by oneself is self-luminosity; adding “for oneself” yields the distinctive inwardness of the self. Attributive cognition is self-luminous but does not appear for itself in this first-personal sense, and so it is not *pratyak*.
+2. **स्वतः परतो वा स्वस्मै भासमानत्वम्** - appearing for oneself either through oneself or through another cognition, namely one's own attributive cognition. This is consistent with the *Sarvārthasiddhi* statement that the self is manifested through its own property as well.
+
+Elders also explain *pratyaktva* as the self becoming the object of cognition for the sake of its own practical awareness and activity. Advaitins give a different account, identifying inwardness with pervasiveness; the larger controversy is treated in siddhānta works.
+
+**Objection.** If *pratyaktva* is the intrinsic nature of every self, why should another person not cognize this self as “I”?
+
+**Reply.** *Pratyaktva* is not defined as appearing in another person's cognition. Appearing through another person's cognition is not “appearing for oneself.” Therefore, when another person cognizes this self face-to-face, it appears as **त्वम्**, “you,” and at another time as **अयम्**, “this person.” Svāmi states the point explicitly:
+
+> स्वापेक्षया तु स्वबुद्ध्या स्वरूपेण वा भासमानतया प्रत्यङ् इत्युच्यते ।
+
+“A self is called *pratyak* because, with reference to itself, it shines for itself either through its own cognition or through its own nature.”
+
+Selfhood (*ātmatva*) is a common characteristic present in all selves. *Pratyaktva*, however, is the individual first-person character belonging to each particular self. The “I”-ness of one self is not the “I”-ness of another; hence other persons do not know or refer to this self as “I.”
+
+**Objection.** Yet others refer to this self as “you” or “this person.” Does that not give the self *idantva*, objecthood, and therefore make it a *parāk* entity?
+
+**Reply.** No. A *parāk* entity is one that, whether inert or non-inert, appears always and only for another. The self may sometimes appear as an object for another, but it primarily and continually appears for itself. Hence it remains a *pratyak* entity. The traditional usage of *pratyak* and *parāk* is discussed more fully in works such as the *Nyāyasiddhāñjana*.
+</details>

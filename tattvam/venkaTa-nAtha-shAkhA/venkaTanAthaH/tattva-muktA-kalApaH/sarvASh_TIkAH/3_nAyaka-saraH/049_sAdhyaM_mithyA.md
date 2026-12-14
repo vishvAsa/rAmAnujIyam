@@ -467,3 +467,89 @@ title = "049 साध्यं मिथ्या"
 
 इति [[मिथ्यात्व मिथ्यात्वादि-भङ्गः|मिथ्यात्व-मिथ्यात्वादि-भङ्गः]] ॥ ४९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.194. Nāyaka-sara, verse 49**
+
+**Mūla — Devanāgarī**
+
+> साध्यं मिथ्या न वा ते द्वितयमनुचितं निष्कलत्वादिदोषादाद्यं हीष्टं ममापि प्रसजति भवतस्सत्यभेदः परस्मिन् ।  
+> पक्षीकारेऽस्य बाधादिकमतिचरणं तद्बहिष्कारपक्षे  
+> तच्चेद् ब्रह्मस्वरूपं भुवनमभिहितं हन्त सब्रह्मकं स्यात् ॥ ४९ ॥
+
+**Translation of the verse**
+
+Is the unreality which you wish to prove itself unreal or not? Neither alternative is appropriate: one is useless, and the other is encumbered by the defects of positing an indivisible reality and the like. The first is accepted by me too, while the other gives Brahman a real second. If the supposed unreality is included in the subject, contradiction and similar objections follow; if excluded, the inferential reason overextends to it. Should that unreality itself be Brahman's nature, the universe described as unreal would be accompanied by Brahman, which is exactly what we accept.
+
+**Translation of Vedānta Deśika's commentary**
+
+Having shown that “unreality” cannot be maintained as a self-consistent type of entity, the author now shows that it is equally impossible to maintain it as a **property**. Does the property of unreality itself possess unreality or reality? This is the dilemma expressed by “is the conclusion unreal, or not?” It is addressed to the person who claims that the world apart from Brahman is unreal.
+
+The two alternatives are respectively inadmissible because the first is useless and the second produces the other defects described. “And the like” includes opposition to the claimant's own system. The futility of the first is explained by “I too accept the first”: admitting that the world's alleged unreality is itself unreal produces only a result already conceded or void of its intended effect. The contradiction with the opponent's doctrine is expressed by “a real difference would arise in the Supreme,” since a really existent property of unreality would constitute an additional real thing alongside Brahman.
+
+The author also asks whether this property of unreality is itself included in the subject of the proof. If it is included, and its reality is established by valid knowledge, proving its unreality contradicts that knowledge. If it is not independently established, the inference merely proves an admitted point; and negating the very property being predicated also makes the statement self-contradictory. The purported way out—that a concept may establish itself while negating its own reality—does not work here. As a further verse puts it:
+
+> मिथ्यात्वस्य हि मिथ्यात्वे मिथ्यात्वं बाधितं भवेत् । सत्यत्वस्य तु सत्यत्वे सत्यत्वं स्थापितं भवेत् ॥
+>
+> “If unreality itself were unreal, the claim of unreality would be cancelled; whereas if reality itself were real, reality would only be confirmed.”
+
+If the alleged unreality is instead **excluded** from the disputed world which forms the subject, it must lie either among the positive examples or among the negative instances. In the first case, when the unreality of the world's unreality is agreed, how could the contradictory conclusion about the world be inferred? In the second, its accepted reality makes it a counterinstance in which the reason “being perceptible” nevertheless occurs; the reason therefore overextends. If it were not apprehensible, it could not be the subject of the reasoning which seeks to prove anything about it. Further, because the unreal world's supposed unreality is then an independently real negative instance like Brahman, Brahman would cease to be one without a second. Some proponents may say that this property is a mere absence, and thus unreal, but the defect of the inferential reason appearing in the negative case would remain.
+
+The opponent might finally maintain that the world's unreality is real but is **identical with Brahman's own nature**. The words “if that is Brahman's nature” repeat this suggestion. It simply establishes what we admit: if something possessing the property of unreality is called unreal and that property is Brahman itself, the proposed conclusion amounts to saying that the disputed world is accompanied by Brahman, as Brahman itself is. We have no objection to that. Thus the analysis of unreality considered as a property is completed (verse 49).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 49 — Is the alleged unreality itself real or unreal? (scans 236–237)**
+
+The author turns the opponent's claim upon its own key predicate. Is the **unreality (*mithyātva*)** allegedly belonging to the world itself **real** or **unreal**? If it is **unreal**, its existence as a definite property of the world has been surrendered. The claim that the world is unreal would itself fail to establish a real truth concerning the world, and the critic's affirmation of the world's reality remains untouched. Moreover, this is an outcome the commentator accepts: **the alleged universal falsehood of the real world is false**. The proponent has merely confirmed that his intended predicate is not established.
+
+If, on the contrary, the world's unreality is **real**, one more real fact has been admitted **apart from the alleged bare Brahman**. This violates the absolute claim that everything other than Brahman is unreal. The opponent might say that the predicate of unreality is not distinct from Brahman, but instead belongs to Brahman's nature. Then if that supposedly divine unreality is asserted throughout the world, the world is being declared **qualified by the nature of Brahman**. Such a declaration fails to establish the world as exclusively separate and false; it moves toward an account of the world's dependence on Brahman instead.
+
+The formal argument also suffers whichever choice is made concerning the **subject of the inference**. If the disputed domain includes local illusions already recognized as false, those cases supply no proof of **universal** falsehood, and the formulation threatens to collide with the established distinctions between error and correct knowledge. If the domain excludes such illusions, the reason **'being cognized'** still occurs in those known errors, while the newly delimited conclusion no longer applies in the intended way. Problems of deviation and of specifying the exact subject cannot be removed merely by shifting the set of examples.
+
+Thus the attempted universal inference cannot establish a meaningful, consistently real attribute called unreality without contradicting its own premise. The negative argument against the real world remains unsuccessful. Verse 49 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.49 — Is the very falsity being proved itself real or false?**
+
+**Sanskrit mūla**
+
+> साध्यं मिथ्या न वा ते द्वितयमनुचितं निष्फलत्वादिदोषात्  
+> आद्यं हीष्टं ममापि प्रसजति भवतः सत्यभेदः परस्मिन् ।  
+> पक्षीकारेऽस्य बाधादिकम् अतिचरणं तद्बहिष्कारपक्षे  
+> तच्चेत् ब्रह्मस्वरूपं भुवनमभिहितं हन्त सब्रह्मकं स्यात् ॥ ४९ ॥
+
+**English translation of the verse**
+
+Is the falsity that you seek to prove itself false or not? Neither alternative is suitable, owing to futility and other defects. If it is false, that is acceptable to me as well; if it is real, you admit a reality distinct from Brahman. If this falsity itself is included in the inferential subject, defects such as contradiction arise; if it is excluded, over-extension follows. And if you say that this falsity is Brahman's own nature, then to call the world “possessed of falsity” would amount to saying that the world is possessed of Brahman—exactly what we accept.
+
+**English translation of the commentary**
+
+In verses 46–48 Svāmi considered several definitions of the falsity (*mithyātva*) that Advaita seeks to establish and showed that none can be made coherent. This verse asks a further question: is the very *mithyātva* functioning as the probandum real, or is it itself false?
+
+Advaitins say that everything other than Brahman is false. The world's falsity, therefore, cannot escape the same question. If the falsity itself is false, that is welcome to the Vedāntin: the statement “the world's falsity is false” removes the world's falsity and leaves the world real. Attempting to prove this false falsity merely incurs *siddhasādhana*, since its falsity is precisely what the Siddhāntin accepts.
+
+If, on the other hand, the world's falsity is real, then there is a second reality distinct from Brahman—the real property of falsity belonging to the world. This contradicts the Advaitin's doctrine that Brahman alone is real and therefore incurs *apasiddhānta*, contradiction of one's own established doctrine.
+
+The commentary formulates the point in a verse:
+
+> मिथ्यात्वस्य हि मिथ्यात्वे मिथ्यात्वं बाधितं भवेत् ।  
+> सत्यत्वस्य तु सत्यत्वे सत्यत्वं स्थापितं भवेत् ॥
+
+“If falsity itself is false, falsity is sublated; but if reality itself is real, reality is established.”
+
+The Advaitin may try to include the very falsity being proved within the subject of the universal inference. Then falsity must also be established as false of itself. If that falsity is taken as real, the subject lacks the proposed probandum and the inference suffers *bādha*. If falsity is taken as false, then its falsity is already admitted and the attempt to prove it incurs *siddhasādhana*. Moreover, in trying to prove that *mithyātva* itself is *mithyā*, the Advaitin effectively admits that the very property he relies upon as the probandum does not stand.
+
+It does not help to say that when the inference proves the falsity of the world, the falsity of *mithyātva* is automatically included and requires no second inference. If the probandum—falsity—is itself false, then what the inference sought to establish is negated; the reality of the world follows rather than its unreality.
+
+Suppose instead that the Advaitin excludes *mithyātva* itself from the inferential subject. Then one must ask whether the falsity of that excluded *mithyātva* has already been determined or whether its non-falsity has been determined. If its falsity is already settled, the proposed falsity of the world conflicts with the settled falsity of the very property attributed to it. If *mithyātva* is settled as real, then the reason *dṛśyatva* is present in an entity where the newly proposed falsity is absent, generating *vyabhicāra* or over-extension.
+
+Finally the Advaitin might say: the world's falsity is real, but it is not a reality separate from Brahman, because *mithyātva* itself is Brahman's nature. Then the statement “the world possesses falsity” becomes “the world possesses Brahman.” That is entirely acceptable to us, for Viśiṣṭādvaita teaches that Brahman pervades the world and is its indwelling Self. Thus this move does not establish the world's unreality.
+</details>

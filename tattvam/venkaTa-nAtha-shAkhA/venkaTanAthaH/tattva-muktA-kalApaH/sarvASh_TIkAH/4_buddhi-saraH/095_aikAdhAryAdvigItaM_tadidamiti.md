@@ -314,3 +314,80 @@ title = "095 ऐकाधार्याद्विगीतं तदिदम
 स्थिर-वादानङ्गीकारेण क्षण-भङ्ग-प्रसङ्गाद् इति ॥  
 इति निर्विशेषोपलक्षण-सामानाधिकरण्यम् [[अङ्गः|भङ्गः]] ॥ ९५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.320. Buddhi-sara, verse 95**
+
+**Mūla — Devanāgarī**
+
+> ऐकाधार्याद्विगीतं तदिदमिति नयाल्लक्षयेन्निर्विशेषं  
+> मैवं बाधातिचारस्ववचनहतिभिः स्वोक्तदृष्टान्तदौस्थ्यात् ।  
+> तत्तेदन्ताविरोधो वचसि न हि भवेत्तादृशाध्यक्षनीत्या  
+> नो चेत् स्याद्वस्समस्तं क्षणिकमिह पुनर्देशभेदः क्रमात् स्यात् ॥ ९५ ॥
+
+**Translation of the verse**
+One might infer that statements like “That is this,” because they bring terms into a common reference, indicate something without qualification. Not so: they are defeated by contrary cognition, deviation, contradiction of the speaker's own language, and the unsoundness of the example advanced. “That” and “this” do not conflict when predicated of one persisting thing, just as recognition demonstrates; otherwise everything would become momentary. Difference of place is accounted for by difference of time.
+
+**Translation of Vedānta Deśika's commentary**
+Even if common reference does not establish difference-in-nondifference, the opponent may say it establishes a reality devoid of particularity. He advances an inference: “The common-reference expression ‘That thou art’ indicates an undifferentiated object, because it is a common-reference expression, just as ‘This is that Devadatta’ does.” The phrase “Because of one locus” rehearses this proposal.
+
+The reply is “Not so.” If the words “that” and “thou,” both heard as conveying distinct qualifications, were held to communicate a wholly unqualified entity, the interpretation would directly contradict the experienced semantic content of the words. There is also deviation, since constructions such as “The lotus is blue” and “He has a staff and bracelet” clearly communicate qualified entities. The proposed interpretation contradicts the speaker's own language, for expressions such as “that,” “this,” and “common reference” are themselves used to distinguish determinate relations. The chosen example is also defective. “This is that Devadatta” refers not to a propertyless identity but to an individual qualified by having existed there and then and by being encountered here and now.
+
+An opponent might say that being characterized as “that” and “this” is contradictory for one subject. Not so, for they refer to its different temporal and spatial situations and are not opposed to its persistence. If “That Devadatta is here today” were impossible, it would contradict ordinary recognition itself. This is expressed by “There is no opposition between that-ness and this-ness.”
+
+If the opponent insists that anything associated with different times must be a different object, he is committed to universal momentariness. One enduring thing may belong to two different times; we admit that it persists. The times of its own previous nonexistence and of its subsequent destruction would, of course, be incompatible with its own existence, but successive **parts of the time of its existence** are not incompatible with it. At the earlier time it has the qualification of existing then; at the later time it has the qualification of existing now. Time, being capable of determining its own aspects without an additional time that determines it, gives no infinite regress or dependence on itself.
+
+The difference of place is likewise resolved because the two spatial qualifications occur at different times: one and the same enduring individual was in the first place then and is in the other place now. There is no need to turn recognition into apprehension of a qualificationless something. To refuse persistence would lead instead to the rejected theory of momentary entities. Thus concludes the refutation of common reference as an indicator of an undifferentiated object (95).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 95 — Qualified unity is not proof of identity and difference in one respect**
+
+The author then considers what is inferred from *sāmānādhikaraṇya*, the use of two expressions in the same case and with a common referent. Some Jain arguments take such constructions as supporting the proposition that the referent is simultaneously identical and different in a manner that exceeds the accepted account of qualification.
+
+The commentator replies that coreference is an expression of one qualified object under differing descriptive features. In “blue pot,” the terms communicate color and the pot characterized by it; the fact that both concern one object does not erase the real distinction between the quality and the substance. Nor does it prove that the substance is simply identical with the color in every respect.
+
+If coreference were made to establish undifferentiated identity, the qualifying features would lose the function they visibly perform. If it were made to establish sheer separation, the grammatical construction's single referent would not be explained. The relation is properly understood through a unified thing genuinely qualified by distinct characters. That is the point of the construction and the ground of its intelligibility.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.95 — Co-reference does not eliminate all qualifications**
+
+**Sanskrit mūla**
+
+> ऐकाधार्यात् विगीतं तदिदमिति नयात् लक्षयेत् निर्विशेषम्  
+> मैवम्, बाधातिचारस्ववचनहतिभिः स्वोक्तदृष्टान्तदौस्थ्यात् ।  
+> तत्तेदन्ताविरोधो वचसि न हि भवेत् तादृशाध्यक्षनीत्या  
+> नो चेत्, स्याद्वः समस्तं क्षणिकमिह पुनर्देशभेदः क्रमात् स्यात् ॥ ९५ ॥
+
+**English translation of the verse**
+
+The Advaitin may say that because co-referential words rest on one substratum, the disputed expression, like “that is this,” abandons its qualifications by implication and reveals only an unqualified reality. Let this not be said. It is defeated by experience, over-extension, contradiction in one's own statement, and the failure of one's chosen example. In “that is this,” the predicates of “that-ness” and “this-ness” are not mutually impossible, as recognition itself shows. Otherwise everything would become momentary for you; one and the same enduring thing can be related successively to different places and times.
+
+**English translation of the commentary**
+
+The preceding verse rejected the claim that co-reference establishes bhedābheda. Svāmi now rejects the Advaita interpretation according to which co-referential sentences ultimately discard all qualifications and reveal a bare, distinctionless substratum.
+
+The Advaitin compares **नीलम् उत्पलम्**, “the blue lotus,” with **सोऽयं देवदत्तः**, “that is this Devadatta.” He argues that the apparently different qualifying contents are mutually incompatible and therefore must be abandoned through *lakṣaṇā*, leaving only a pure underlying identity. Likewise, co-referential Upaniṣadic expressions are said finally to reveal a qualificationless reality.
+
+Svāmi identifies several defects.
+
+First is **bādha**, contradiction by experience. The cognition generated by “blue lotus” presents one object possessing two determinations, blueness and lotus-nature. Experience does not present a featureless object from which both have vanished.
+
+Second is **aticāra**, over-extension. If mere co-reference required abandonment of all qualifications, an ordinary expression such as **दण्डी पुरुषः**, “the staff-bearing man,” would also have to lose its qualifying content. But there the man's possession of the staff is plainly part of what is understood.
+
+Third is **svavacana-hati**, self-contradiction. The Advaitin himself speaks of the words **nīla** and **utpala** as co-referential. Co-reference is already a relation involving their distinct semantic grounds and their convergence upon one object. How can the resulting object then be described as utterly devoid of all determinations?
+
+Fourth, the example **सोऽयं देवदत्तः** does not support the thesis. That recognition does not disclose a qualificationless Devadatta. It presents one enduring individual under the determinations “that one then/there” and “this one now/here.”
+
+The objection that “that-ness” and “this-ness” are incompatible in one thing fails. Recognition itself is a valid perception that apprehends the same enduring object across different times and places. If such recognition were denied, one would lose the chief means used by realist schools to refute Buddhist momentariness; everything would threaten to become momentary.
+
+There is no contradiction in one enduring entity having relation to one place and time and later relation to another. The spatial and temporal relations occur successively. Thus *tattā* and *idantā* can both qualify one continuing object without forcing their elimination.
+
+Therefore co-referential constructions do not require abandoning their qualifications to reveal a featureless substratum. They reveal one qualified entity through distinct but compatible modes of presentation.
+</details>

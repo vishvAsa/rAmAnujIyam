@@ -110,3 +110,75 @@ title = "055 संयोगाद्विश्वसृष्टिः प्
 
 अतः संयोग-विशेषाः सर्वत्रोपलभ्यन्ते [[इति इति|इति]] संयोग-वैचित्र्य-प्रदर्शनम् ॥ ५५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.415. Guṇa-sara, verse 55**
+
+**Mūla — Devanāgarī**
+
+> संयोगाद्विश्वसृष्टिः प्रकृतिपुरुषयोस्तादृशैस्तद्विशेषैः  
+> ब्रह्मादिस्तम्बनिष्ठा जगति विषमता यन्त्रभेदादयश्च ।  
+> अक्षाणामर्थयोगाद्विविधमतिरबाद्यन्वयादङ्कुरादिः  
+> शुद्धाशुद्धादियोगान्नियतमपि फलं न्यायतत्त्वेऽन्यघोषः ॥ ५५ ॥
+
+**Translation of the verse**
+Through conjunction of primordial matter and spirit comes cosmic manifestation; different configurations of such relations explain the diversity of the world, from Brahmā down to a blade of grass. Differences among machines and instruments likewise depend on conjunction. Cognition arises through the connection of senses and objects, sprouts through seeds associated with water and other conditions, and prescribed effects through contact with pure or impure things. Thus conjunction receives extensive acknowledgment in the account of reality.
+
+**Translation of Vedānta Deśika's commentary**
+He establishes that conjunction is universally indispensable to philosophical explanation, and therefore cannot be denied wholesale. The creation or manifestation of the world is understood through the association of primordial matter with the conscious subject. Different particular conjunctions and arrangements explain the world’s diversity, reaching from Brahmā down to the humblest stationary life. The familiar constructions and operations of posts, machines, instruments, and the like are clearly forms of conjunction or depend upon them. Various cognitions arise from the relevant relations between sense organs and their objects. Seeds germinate through association with water and other requisite conditions. Likewise the customary effects prescribed for contact with things regarded as pure and impure—for example, the differing consequences of contact with Kapila and with human bones—are taught and recognized in religious and practical injunctions. These differences in consequence rely on specific kinds of contact, not on a general denial that substances can be conjoined. Such diverse examples show why the *Nyāya-tattva* gives conjunction a recognized place in the account of reality. The conjunctions are varied, and that variation is practically and theoretically significant.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 55 — Why conjunction is indispensable**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> संयोगाद्विश्वसृष्टिः प्रकृतिपुरुषयोस्तादृशैस्तद्विशेषैः ब्रह्मादिस्तम्बनिष्ठा जगति विषमता यन्त्रभेदादयश्च । अक्षाणामर्थयोगाद्विविधमतिरबाद्यन्वयादङ्कुरादिः शुद्धाशुद्धादियोगान्नियतमपि फलं न्यायतत्त्वेऽन्यघोषः ॥ ५५ ॥
+
+**English translation of the root verse:** Contact between matter and individual selves underlies worldly creation; differentiated contacts account for varieties ranging from Brahmā to a blade of grass and for the workings of instruments. Sense-object contact explains diverse perceptions; contact involving water and other conditions explains sprouts; appropriate contacts with pure or impure factors also affect their respective results. This is how the teaching on the categories accounts for conjunction, notwithstanding competing accounts.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The author enumerates the necessity of conjunction in explaining the experienced world. The conjunction of primordial matter (*prakṛti*) with individual selves (*puruṣa* or *kṣetrajña*) is involved in the production of the world. The Bhagavad Gītā is quoted in support:
+
+> यावत्सञ्जायते किञ्चित्सत्त्वं स्थावरजङ्गमम् ।  
+> क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ ॥
+>
+> Whatever moving or unmoving being comes into existence, know it to arise through the conjunction of field and knower of the field, O foremost Bharata.
+
+From differing configurations of such conjunction the distinct embodied conditions of living beings arise, from the four-faced Brahmā down to the smallest plant. The commentary also mentions instrumental formations—such as a structure for securing an elephant—to illustrate how the joining of material members constitutes human constructions. Thus both divinely ordered embodiment and human mechanical production show the importance of conjunction.
+
+The senses' conjunction with their respective objects accounts for the diversity of perceptual experiences; even inferential knowledge ultimately depends on some prior acquisition through the senses. A seed's contact with water and earth is crucial in the emergence of sprouts. Other regulated results are likewise connected with the association of objects characterized as pure or impure, yielding purity or impurity in particular contexts.
+
+The commentator says that these various functions of conjunction are proclaimed clearly in Nāthamuni's *Nyāya-tattva*. Accordingly conjunction must be recognized as a real non-substantial determinant; it cannot be dismissed simply because some rival schools attempt to reduce every relation to another category.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.55 — The pervasive role of conjunction**
+
+**Sanskrit mūla**
+
+> सम्योगात् विश्वसृष्टिः प्रकृतिपुरुषयोः तादृशैः तद्विशेषैः  
+> ब्रह्मादि स्तम्बनिष्ठा जयति विषमता, यन्त्रभेदादयश्च ।  
+> शिक्षाणागर्भयोगात् विविधतरत्वादान्वयात् अङ्कुरादिः  
+> शुद्धा शुद्धयादियोगान्नियतमपि फ्फलैः न्यायत्त्वेऽस्यघोषः ॥ ५५ ॥
+
+**English translation of the verse**
+
+Through conjunction arise the processes connected with the manifestation of the world; through corresponding varieties of relation arise the inequalities extending from Brahmā down to a blade of grass, as well as the distinct structures of machines and other composites. Through the senses' conjunction with their objects arise diverse cognitions; through the conjunction of seed with water and the other conditions arise sprouts; and from conjunction with pure or impure things determinate effects arise. The *Nyāyatattva* too proclaims this role of conjunction.
+
+**English translation of the commentary**
+
+The verse illustrates how indispensable conjunction is in explaining experience. Sāṃkhya speaks of the association of prakṛti and puruṣa in connection with worldly manifestation. In the Viśiṣṭādvaita account, embodied existence and creation are likewise inseparable from the conjunction of the self with karma and the material conditions appropriate to that karma.
+
+The hierarchy of embodied beings—from the four-faced Brahmā down to grass—is linked with differing karmic and material associations. Mechanical structures, wheels, and other constructed things arise through particular conjunctions of their constituent parts. The senses produce their varied cognitions through appropriate conjunction or relation with their objects.
+
+Seeds sprout only when joined with water, earth, sunlight, and the other required conditions. Similarly, conjunction with a pure object may yield purity or merit, while conjunction with an impure object may yield the opposite result; the commentator gives sacred waters and human bone as examples of objects whose contact is treated differently by śāstra.
+
+Thus conjunction is not an idle theoretical invention. Its differentiated effects are evident throughout causal and ritual life. The commentator adds that Śrī Nāthamuni's *Nyāyatattva* also treated this category.
+</details>

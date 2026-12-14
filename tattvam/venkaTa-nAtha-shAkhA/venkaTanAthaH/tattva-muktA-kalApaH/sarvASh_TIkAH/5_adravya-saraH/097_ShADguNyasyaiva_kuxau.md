@@ -102,3 +102,67 @@ title = "097 षाड्गुण्यस्यैव कुक्षौ"
 इति विभागो [[ऽसीत्याह|ऽस्तीत्य् आह]] निस्सीमेति ॥  
 इति [[पाड्गुण्य|षाड्गुण्य]]-निरूपणम् ॥ ९७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.457. Guṇa-sara, verse 97**
+
+**Mūla — Devanāgarī**
+
+> षाड्गुण्यस्यैव कुक्षौ गुणगण इतरः श्रीसखस्येव विश्वं  
+> षट्स्वन्ये ज्ञानशक्त्योर्विततय इति च व्यक्तमुक्तं हि तज्ज्ञैः ।  
+> निस्सीमानन्दभावस्थिरचरचिदचिच्छासनप्रेरणाद्या  
+> ऐशानज्ञानधर्माः कतिचन नियताः केचिदागन्तवश्च ॥ ९७ ॥
+
+**Translation of the verse**
+Just as the entire universe is contained in the Lord, the consort of Śrī, all the other excellences are included within his six primary attributes. Authorities have expressly explained that certain other excellences are extensions of knowledge and power within those six. Boundless bliss, governing and directing mobile and immobile beings, conscious and unconscious, and the other properties belonging to the Lord's knowledge include some that are constant and others that occur in particular circumstances.
+
+**Translation of Vedānta Deśika's commentary**
+Having finished the discussion of injunction, he turns to the excellences of the ruler of the universe. A traditional declaration states: **“तवानन्तगुणस्यापि षडेव प्रथमे गुणाः । यैस्त्वयैव जगत्कुक्षावन्येऽप्यन्तर्निवेशिताः”**—“Although your excellences are infinite, six alone are primary; through them the others too are contained within you, as the universe is within your womb.” Following this teaching, all the Lord's innumerable attributes are understood as subdivisions or particular manifestations of the six primary attributes (*ṣāḍguṇya*). A further distinction must be made within the attributes of the Lord. Certain excellences, such as limitless bliss and the abiding characteristics of his knowledge, are eternally established and inseparable from him. Others, such as specific acts of resolve arising in connection with particular occasions, are adventitious in the sense that they arise in those circumstances. Thus attributes are classed as always established and as appearing on particular occasions; the latter designation does not imply that the Lord lacks his eternally perfect nature.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 97 — The Lord's six principal attributes**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> षाड्गुण्यस्यैव कुक्षौ गुणगण इतरः श्रीसखस्येव विश्वं षट्स्वन्ये ज्ञानशक्त्योर्विततय इति च व्यक्तमुक्तं हि तज्ज्ञैः । निस्सीमानन्दभावस्थिरचरचिदचिच्छासनप्रेरणाद्या ऐशानज्ञानधर्माः कतिचन नियताः केचिदागन्तवश्च ॥ ९७ ॥
+
+**English translation of the root verse:** The Lord's other excellences are contained within his six primary auspicious qualities, as the universe is contained within the consort of Śrī; authorities say that the other qualities are extensions of knowledge and power within those six. Boundless bliss, existence, the governance and direction of all sentient and insentient things, and similar characteristics of sovereign knowledge are in some respects permanent and in others manifested in accordance with particular situations.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The text moves from conduct and divine direction to the Lord's attributes. The traditional six are **ज्ञान (jñāna), शक्ति (śakti), बल (bala), ऐश्वर्य (aiśvarya), वीर्य (vīrya), and तेजस् (tejas)**: knowledge, power, strength, sovereignty, unimpeded potency, and splendor. They are called principal not because the Lord has only six excellences, but because innumerable divine qualities are intelligible through their grouping. The image is that the universe is contained in the Lord's body while its diverse forms remain real; likewise numerous excellences belong within broader recognized classes.
+
+A further interpretation treats the remaining four as unfoldings of the first two, knowledge and power. The Lord's boundless joy, His command over animate and inanimate beings, and His direction of their affairs are described under conditions and modes of divine knowledge. Some modes are eternal, while others express particular manifestations in play and governance; this distinction does not imply that the Lord ever lacks His essential excellences.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.97 — The six divine qualities and the multitude contained within them**
+
+**Sanskrit mūla**
+
+> षाड्गुण्यस्यैव कुक्षौ गुणगण इतरः श्रीसखस्येव विश्वं  
+> षट्स्वन्ये ज्ञानशक्त्योर्विततय इति च व्यक्तमुक्तं हि तज्ज्ञैः ।  
+> निस्सीमानन्दभावस्थिरचरचिदचिच्छासनप्रेरणाद्या  
+> ऐशानज्ञानधर्माः कतिचन नियताः केचिदागन्तवश्च ॥ ९७ ॥
+
+**English translation of the verse**
+
+Just as the universe is contained within the Lord who is the consort of Śrī, the multitude of His other qualities is contained within the celebrated sixfold group. Within those six, the remaining four are expansions or determinations of knowledge and power, as those who know the doctrine have clearly taught. Limitless bliss, governance and direction of all moving and unmoving conscious and non-conscious beings, and similar excellences are modes of the Lord's cognition; some are eternally fixed, while others appear as particular occurrent states.
+
+**English translation of the commentary**
+
+The discussion now turns from dharma, adharma, and injunction to *śakti*, power, and therefore introduces Bhagavān's famous six qualities: jñāna, śakti, bala, aiśvarya, vīrya, and tejas. The first two—knowledge and power—are treated as especially fundamental, with the other four understood through their differentiated expansion.
+
+A traditional verse is cited: **तवाऽनन्तगुणस्याऽपि षडेव प्रथमे गुणाः । यैस्त्वयैव जगत्कुक्षावन्येऽप्यन्तर्निवेशिताः ॥**—although Your qualities are infinite, six stand foremost, and the others are contained within them as the world is contained in You.
+
+Bhagavān's cognition has countless determinations. Some, such as His limitless blissful perfection, are eternal and never absent. Others are occurrent volitional states—particular divine intentions connected with creation, governance, grace, restraint, and other acts.
+
+Thus speaking of changing determinations in divine cognition does not mean that the divine nature itself is defective or unstable. It means that an eternally perfect omniscient consciousness can have particular intentional states directed toward particular cosmic acts.
+</details>

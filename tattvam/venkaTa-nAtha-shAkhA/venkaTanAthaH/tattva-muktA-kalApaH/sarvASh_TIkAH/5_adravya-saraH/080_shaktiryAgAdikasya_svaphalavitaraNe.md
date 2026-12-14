@@ -87,3 +87,66 @@ title = "080 शक्तिर्यागादिकस्य स्वफल
 तद् इदम् आह परम् इति ॥  
 इति क्रियादि-[[शक्तिम् आल रूपाद|??]]-[[क्लप्ति|कॢप्ति]]-निरासः ॥ ८० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.440. Guṇa-sara, verse 80**
+
+**Mūla — Devanāgarī**
+
+> शक्तिर्यागादिकस्य स्वफलवितरणे संभवे वा फलस्य  
+> स्थाप्या मध्ये तयोरित्यबहुमतिपदं सत्सु तौतातिती वाक् ।  
+> शक्ताभावे हि शक्तिर्न भवति शमितो धर्मधर्म्यैक्यजल्पस्तद्द्वारे शक्तिशब्दो यदि भवतु परं कॢप्तिमस्य क्षिपामः ॥ ८० ॥
+
+**Translation of the verse**
+The suggestion of Kumārila's followers that an unseen power resides either in a sacrifice and distributes its future fruit, or in the fruit and brings it into existence, is not acceptable. A power cannot subsist when the thing empowered no longer exists; the alleged identity of quality and bearer has already been refuted. If “power” merely designates an instrumental means, let that figurative expression stand, but the independently imagined entity is rejected.
+
+**Translation of Vedānta Deśika's commentary**
+Having surveyed the competing theories of an unseen cause, he now addresses the Kumārila school. They identify *adṛṣṭa* with a power (*śakti*): either a potency left by the sacrifice for producing its fruit or a power of the future fruit whereby it will appear. Deśika points out the contradiction in both constructions. If the ritual has already ceased, it cannot remain as the present bearer of its power; and if the fruit is not yet in existence, it cannot now possess a power as one of its attributes. An objector might say that power is identical with its bearer, so that recognizing power preserves the reality of the empowered object. That explanation has already been excluded in the discussions rejecting confused accounts of both difference and nondifference between property and substrate. But if the expression “power” is used merely in a secondary sense for some causal medium or means, there is no objection to the word itself. What is rejected is the Bhāṭṭa construction of *adṛṣṭa* as the intrinsic power of a vanished action or a nonexistent fruit, together with the alternative Mīmāṃsā interpretations that imagine an unwarranted distinct referent. One may use a convenient figurative word without accepting the associated unnecessary entity.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 80 — Against a detached potency inhering in a vanished rite**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> शक्तिर्यागादिकस्य स्वफलवितरणे संभवे वा फलस्य स्थाप्या मध्ये तयोरित्यबहुमतिपदं सत्सु तौतातिती वाक् । शक्ताभावे हि शक्तिर्न भवति शमितो धर्मधर्म्यैक्यजल्पस्तद्द्वारे शक्तिशब्दो यदि भवतु परं कॢप्तिमस्य क्षिपामः ॥ ८० ॥
+
+**English translation of the root verse:** Some Mīmāṃsakas posit an intervening power by which a sacrifice yields its fruit or produces a future result. This creates needless complexity when the relevant causal factors are already admitted. A power cannot subsist without a powerful bearer; declaring power and bearer identical does not solve the problem. If 'power' is simply a name for the established causal relation, the expression may stand, but the proposed additional entity is rejected.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+A position associated with Kumārila proposes that the sacrificial action must possess a potency (*śakti*) mediating between itself and the later appearance of heaven. The action perishes, but the power connecting it to its result is supposed to persist. The difficulty is that neither the earlier action nor the as-yet-unproduced reward is present during the intervening time. In what does the proposed power exist? A power cannot remain without any substratum.
+
+If it is said that the power is not really separate from its bearer, the earlier objections to confusing a real bearer and an independently posited property apply. If *śakti* is simply a name for whatever genuine intermediate cause the Veda reveals, however, there is no dispute about the word. The objection concerns claiming to establish a distinct self-subsisting potency merely by inference, and doing so in a way that leaves the supposed power without a basis. The tradition's account seeks a positive mediator without multiplying ungrounded entities.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.80 — The “power of the sacrifice” is not an independent unseen entity**
+
+**Sanskrit mūla**
+
+> शक्ति र्यागादिकस्य स्वफलवितरणे संभवे ना फलस्य  
+> स्थाप्या मध्ये तयोवित्यबहुमतिपदं सत्सु तौतातिती वाक् ।  
+> शक्ताभावे हि शक्ति र्नभवति, शमितो धर्मधर्म्यैयस्य जल्पः  
+> तद्द्वारे शक्तिशब्दो यदि, भवतु परं क्लृप्तिमस्य क्षिपामः ॥ ८० ॥
+
+**English translation of the verse**
+
+The Mīmāṃsaka statement that a “power” must be placed between sacrifice and its later fruit—either as the sacrifice's power to distribute its fruit or as a power belonging to the future fruit—is not honored by sound reasoners. A power cannot survive when the possessor of the power has ceased, and the doctrine identifying property and bearer has already been refuted. If the word “power” merely denotes the mediating merit produced through the act, that usage may stand; what is rejected is the construction of an additional independent entity.
+
+**English translation of the commentary**
+
+Bhāṭṭa Mīmāṃsakas say that a sacrifice possesses a power by which it later gives its fruit; some describe a power generated in the object or result. Such a power is placed between the short-lived ritual performance and the remote fruit. Svāmi finds no need for this independent metaphysical construction.
+
+The sacrifice exists only for a limited time. If its “power” is strictly identical with it, the power should perish when the sacrifice does. If it is different, its relation to the act and result must be separately explained. Earlier verses have already rejected theories that solve the problem by claiming identity-cum-difference between a property and its bearer.
+
+If, however, “power” is merely a name for the mediating moral efficacy produced by the act, the terminology itself need not be disputed. In the siddhānta, performance of an enjoined act occasions a determinate divine favor or will connected with the promised result; prohibited action similarly occasions the corresponding divine displeasure. This continuing causal factor can be called the act's “power” in a derivative sense.
+
+What is rejected is a new, independently postulated unseen entity over and above the act, the divine governance of its result, and the śāstrically established causal order. The verse is directed particularly against Bhāṭṭa Mīmāṃsā, though the criticism also bears on Prābhākara constructions of an unseen intermediary.
+</details>

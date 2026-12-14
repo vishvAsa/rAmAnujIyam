@@ -524,3 +524,78 @@ title = "035 ब्रह्मण्यैकान्त्यभाजां 
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.105. Exclusivity toward Brahman is compatible with prescribed worship (verse 35)**
+
+**Mūla — Devanāgarī**
+
+> ब्रह्मण्यैकान्त्यभाजां मुहुरनुकथितो मोक्षधर्मेऽपवर्गस्तस्मान्नानाऽमरेज्या न भवति परभक्त्यङ्गमित्यप्ययुक्तम् ।  
+> ऐन्द्रीप्रातर्दनादिप्रथितनयविदामन्तरात्मैकलक्ष्येष्वग्नीन्द्रादिप्रयोगेष्वखिलमपि विभुः कर्म भुङ्क्ते स एकः ॥ ३५ ॥
+
+**Translation of the mūla**
+
+For those exclusively devoted to Brahman, the *Mokṣa-dharma* repeatedly teaches liberation. “Consequently worship of many gods cannot be an auxiliary to supreme devotion” is not correct. Those who understand the rules exemplified by the Indra-hymn and the teaching to Pratardana know that expressions such as Agni and Indra, when applied to the one indwelling Self, make all rites an offering received by that one all-pervading Lord.
+
+**Translation of the author's commentary**
+
+The objection is that obligatory caste-and-stage rites may contradict the exclusive devotion of which they are supposed to be limbs. The exclusive devotees have no other deity; tradition calls them the foremost of worshipers without other gods and says that one who has awakened to the truth obtains release. The *Mokṣa-dharma* also describes enlightened devotees as not worshiping subordinate divinities as independent objects. Yet sacrifices seem to name many gods—Agni, Indra, and others—and when an auxiliary contradicts its principal, surely the auxiliary should be abandoned.
+
+The proposed contradiction disappears once the language of the rites is properly understood. An Indra-hymn may, by explicit ritual assignment, be used in worship of the household fire, showing that divine names can operate in more than one manner. Likewise, “Worshiping him through one's own duty” and other declarations explain that names such as Agni may, in a given context, refer to Brahman through their component meanings. Elsewhere, under the rule expounded in the instruction to Pratardana, when recognizable marks of sentient and insentient forms remain real, the designation comes to rest on Brahman as the inner self qualified by those forms. Accordingly an enlightened worshiper applies the names Agni, Indra, and others to the indwelling self, and the one Lord receives all sacrifices. Exclusive devotion remains undamaged. If direct worship can be practiced, why use rites that worship indirectly? Because the aspirant's prescribed ritual eligibility must not be set aside without warrant. [End of verse 35.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 35 — Exclusive devotion does not require abandoning Vedic duties (scans 134–135)**
+
+An objection appeals to passages teaching that liberation belongs to those exclusively devoted to Brahman. Prescribed duties of the several social and life stations contain invocations of Agni, Indra, Sūrya, Prajāpati, and other deities. Some texts associate the performance of those duties with specific results such as arrival in the realm of Prajāpati. How could such rites serve as accessories to the exclusive devotion of one who seeks the Supreme alone and no lesser reward?
+
+The answer distinguishes the standpoint of the ordinary performer from that of someone who knows the Supreme as the indwelling Self of all deities. Rules of scriptural interpretation, including those associated with the *Aindrī* and *Pratardana* discussions, establish that names of particular gods can, in the appropriate context, reach the Lord who dwells within and governs each of them. An informed worshiper who hears or utters “Agni” as the object of an offering understands that the Supreme is the inner Self of Agni; the act is ultimately directed to him. Likewise, the other deity-names need not divert the knower toward an independently supreme deity.
+
+For someone lacking this understanding and pursuing the particular reward assigned to a rite, worship of Agni is directed simply to Agni in the relevant ritual sense, and the limited result is obtained. For the person who knows Brahman as the universal indweller, the same externally prescribed act can be offered to the Supreme and becomes an accessory to devotion. The difference of qualified agent and intention explains how an action can have different roles without contradiction.
+
+A *paramaikāntin* is one exclusively established in the Supreme, undertaking worship not for a finite reward and not to honor a rival ultimate object. The fact that the language of a rite contains various divine names does not by itself prove that the one who knows the indwelling Lord has abandoned that exclusivity. The point is examined further in verse 38. Thus the functions of the Vedic duties and exclusive devotion can remain harmonious, and verse 35 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.35 — Worship of other deities in Vedic rites does not violate exclusive devotion**
+
+**Sanskrit mūla**
+
+> ब्रह्मण्यैकान्त्यभाजां मुहुरनुकथितो मोक्षधर्मेऽपवर्गः  
+> तस्मान्नानामरेज्या न भवति परभक्त्यङ्गम् इत्यप्ययुक्तम् ।  
+> ऐन्द्रीप्रातर्दनादि प्रथितनयविदामन्तरात्मैकलक्ष्ये-  
+> ष्वग्नीन्द्रादिप्रयोगेष्वखिलमपि विभुः कर्म भुङ्क्ते स एकः ॥ ३५ ॥
+
+**English translation of the verse**
+
+“Liberation is repeatedly declared in the Mokṣa-dharma for those who are exclusively devoted to Brahman. Yet it is incorrect to conclude from this that rites apparently involving worship of many gods cannot serve as limbs of supreme bhakti. Those who know the well-established principles illustrated by the Aindrī and Pratardana cases understand that in rites employing names such as Agni and Indra, when their ultimate reference is the one Inner Self, the single all-pervasive Lord alone receives the entire worship.”
+
+**English translation of the commentary**
+
+The previous verses established that duties of varṇa and āśrama are auxiliaries to para-vidyā and that Upaniṣadic knowledge is not itself merely a limb of ritual. An objection now arises: many Vedic duties seem to be worship of Agni, Indra, and other deities. But the *Mokṣa-dharma* repeatedly teaches that liberation belongs to the *ekāntins*, those exclusively devoted to Brahman and to no other deity. How then can such rites be limbs of Brahma-vidyā?
+
+The commentary cites the sense of the Mahābhārata statements:
+
+> प्रतिबुद्धस्तु मोक्षभाक् । तेषामेकान्तिनः श्रेष्ठाः ते चैवानन्यदेवताः
+
+“The awakened one attains liberation; among them the single-minded devotees are supreme, and they have no other deity.”
+
+The answer is supplied by established Vedic interpretive principles. In a passage such as:
+
+> ऐन्द्र्या गार्हपत्यमुपतिष्ठते
+
+“One approaches the Gārhapatya fire with a mantra belonging to Indra,”
+
+the term associated with Indra can, by contextual or etymological force, ultimately apply in a manner appropriate to the actual ritual referent. Likewise, in the Pratardana-vidyā and the Indra-Prāṇa discussion, words such as *prāṇa* and the first-person expression by which Indra says “me” are ultimately interpreted, through the relation of indwelling Self, as referring to the Supreme.
+
+In the same way, names such as Agni and Indra can, in suitable contexts, reach the Supreme through their relation to Him as their Inner Self. The finite deities are His bodies; He is their indwelling controller and ultimate recipient. Thus when a *paramaikāntin* performs prescribed rites and employs the names Agni, Indra, and so on, the true object of worship is still the one Supreme Lord who dwells within all of them.
+
+Therefore performance of Vedic duties does not violate exclusive devotion to Bhagavān. In every such ritual the single all-pervasive Lord is ultimately the one who receives the worship.
+</details>

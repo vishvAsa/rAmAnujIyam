@@ -2053,3 +2053,208 @@ F
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.72. The apparent identity of self and body and the evidence of scripture (verse 2)**
+
+**Mūla — Devanāgarī**
+
+> स्याद्वाऽसौ चर्मदृष्टेरयमहमिति धीर्देह एवात्मजुष्टे  
+> निष्टप्ते लोहपिण्डे हुतवहमतिवद्भेदकाख्यातिममूला ।  
+> श्रुत्यर्थापत्तिभिश्च श्रुतिभिरपि च नस्सर्वदोषोज्झिताभिः  
+> देही देहान्तराप्तिक्षम इह विदितस्संविदानन्दरूपः ॥ २ ॥
+
+**Translation of the mūla**
+
+Granted, the thought “This is I” arises toward the body because of superficial sight and rests on failure to discern their difference, just as fire is thought identical with a glowing lump of heated iron. Through implications established from Vedic injunctions and through scriptural statements themselves, all free from defect, we know the embodied self as capable of acquiring another body and as having consciousness and bliss for its essential nature.
+
+**Translation of the author's commentary**
+
+An opponent might argue as follows. Certainly people think “I am stout,” “I know,” and similar things. In such experience it is very difficult to separate the stoutness located in the body from the knowing that belongs to something else. The possessive cognition “mine,” expressing difference, cannot overrule a cognition of identity, since there is no initial reason to favor one. The previous inferences would be like an inference that fire is cold. You might object that the supposed absence of heat is contradicted because heat is known to belong to fire. Exactly so, the opponent replies: consciousness, whose absence you want to establish, is perceived as belonging precisely to the body. One cannot, merely because disputants disagree, set up an inference contrary to what perception establishes; otherwise absurd consequences follow. If you say disagreement generates doubt, and inference can begin on that doubt, it would likewise become permissible to infer coldness of fire whenever someone disputed the heat of visible fire. The same refutes the idea that scriptural statements announcing an additional consciousness give rise to doubt and thereby legitimate the inference. If scriptural reliability has been decided, there is no doubt; if undecided, doubtful scripture cannot override firm perception. Otherwise, hearing someone say “fire is cold” would itself justify an unopposed inference that fire is cold. Nor can a cognition of distinction, as in “fire's flame,” be made to generate doubt concerning fire's heat, enabling a proof that the flame is cold.
+
+The Sāṅkhya inferences and their analogues seem to the opponent to be the strongest. The Sāṅkhya text reads:
+
+> सङ्घातपरार्थत्वात् ।
+
+“Because composite things exist for another's purpose.” But if this proves only that a wife's body serves her husband's body and similar cases, the conclusion is already admitted. The proposed distinct experiencer is not observed even in the illustrative case of a bed. If an incorporeal self is already built into what must be proved, the subject is burdened with an unestablished qualification and the example lacks the property to be demonstrated. Moreover, applying the observed rule that a composite exists for another composite would require the second party also to be a composite. Rather than invent an uncompounded experiencer to avoid an infinite regress, one could say that the body serves no other subject at all. The other arguments from a thing's being directed or enjoyed likewise fail to demonstrate what is intended. Neither divine direction nor enjoyment by the very sort of self proposed has been established. If merely being put to activity is intended, one may act on oneself as well as another. If “enjoyable” means the object of agreeable cognition, it too can refer to oneself, as even advocates of a distinct self allow.
+
+Another proposed proof states: “This living body is not without a self; otherwise it would lack breathing and similar characteristics.” Reformulated as a direct proof, it would say the living body is ensouled because it breathes. Yet the putative self is nowhere independently established, and so this subject contains an unproved qualification. If “self” means just anything whatsoever deserving that name, a natural disposition or volition of the body itself is sufficient and the conclusion is already granted. With reasoning of this sort, an interlocutor could equally force the assertion that the living body is like a sky-flower, because an unestablished predicate has been allowed. Nor does it help to call “sky-flower” some conceivable thing and then identify it with the self: the nonexistent cannot be proved to be the self; proving merely “something” says nothing distinctive. Indeed one could assign selfhood to every object through its unique character and appeal to the absence of its unique character in things opposed to it. Failure of perception and the other counterarguments would apply equally. This line of objection seeks to describe the body as a remarkable machine of transformed elements that moves itself without another controller.
+
+Although that position has already been rejected by the more compelling considerations about bones and members, including the alternatives of consciousness belonging to the individual parts or the assemblage, the author does not merely repeat those arguments for a deeply committed opponent. Instead, he initially grants the immovable conviction of bodily identity and exposes its conflict with another source of knowledge. “Granted” introduces the supposition; “because of superficial sight” describes the superficiality of such judgment and signals that it may be otherwise explained. “Associated with the self” shows that a special proximity causes the mistaken identification. The illustration “heated iron” makes this clearer. The thought of identity that comes from association can be defeated by scripture, because another explanation of the experience is available. Why does such confusion not occur wherever things are associated? “Failure to apprehend a differentiator” answers: a result occurs only where its full conditions obtain.
+
+One might still say that bodily identity is actually perceived, while this alternative explanation remains a conjecture. Hence “through scriptural implication.” This refers to *arthāpatti*, necessary postulation based on what scripture teaches, especially implications of sentences heard from scripture. Vedic injunctions lay down means for attaining heaven, sovereignty, and results to be enjoyed in other bodies, and other statements concern attainment of Yama's hells. Their trustworthiness has been established elsewhere. These instructions therefore require an enjoyer who survives into another body. Even injunctions for visible results such as livestock imply a persistent beneficiary throughout performance and fruition. An unstable collection of components, changing through growth and decay, cannot be this continuous enjoyer. In the recollection “I performed the means and I enjoy the result,” one and the same subject is recognized across differences of nature and time. Instructions for attaining liberation also presuppose a self that remains once every bond has ceased.
+
+“Also through scriptural statements” refers to direct verbal declarations of the distinction between body and self; the additional particle includes equally numerous remembered scriptures (*smṛti*). “Free from all defects” dispels the possibility of contrary evidence once intrinsic scriptural authority is admitted. The term “embodied” calls to mind such declarations as:
+
+> देही नित्यमवध्योऽयम् ।
+
+“This embodied self is eternally indestructible.”
+
+> वासांसि जीर्णानि ।
+
+“Worn-out garments ...” [The source quotes only the opening words of the familiar Bhagavad-gītā verse, comparing discarded garments with discarded bodies.] Calling the self “of the nature of consciousness and bliss” specifies distinguishing characteristics. Here “nature” can mean its very essence or the attributes by which its essence is defined. [End of verse 2: The self is distinct from the body.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 2 — Scriptural and inferential evidence for the self's distinction from the body (scans 97–98)**
+
+Even an ordinary person, through lack of discrimination, may think “this body is I.” Such a judgment is an error arising from failing to distinguish closely associated things. The commentary illustrates it with a piece of iron heated until it glows. Someone may describe the iron ball as “fire,” because the properties of fire are manifest in it and the difference is not being separately attended to. In the same way the body, pervaded by a self and closely associated with it, becomes the immediate object of the unreflective judgment “I,” without thereby becoming identical to the conscious self.
+
+The Vedāntin also has stronger evidence. The texts of scripture describe the continuation of the experiencing self beyond bodily death, its reception of another body, and the moral consequences of action. Such scriptural teachings could not be accounted for if the self were identical with a particular transient organism. To preserve their meaning one must acknowledge a self capable of entering another embodiment. This is a case of *śrutārthāpatti*: a necessary supposition established from what is taught in scripture.
+
+**Cited scriptural sentences:**
+
+> पुण्यः पुण्येन कर्मणा भवति पापः पापेन ।
+
+**Translation:** Through meritorious action a person becomes associated with a meritorious condition; through evil action, with an evil condition.
+
+> नित्यो नित्यानाम् ।
+
+**Translation:** The eternal one among eternal beings.
+
+> न जायते म्रियते वा ।
+
+**Translation:** It is not born, nor does it die.
+
+The doctrine that the self bears knowledge and bliss and may receive a different body while remaining itself is thus supported both by scriptural implication and by explicit statements. This matter is profound, and the fact that the distinction of body and self is not always obvious to untutored experience is no adequate reason to set aside valid scripture. In such a matter scripture provides the necessary means of understanding. If the body were the self, the doctrine of merit and demerit bearing fruit through successive births would become unintelligible. Hence the self must be distinguished from its bodily state. This completes verse 2.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.2 — The embodied knower is distinct from the body**
+
+**Sanskrit mūla**
+
+> स्याद्वासौ चर्मदृष्टेरयमहमिति धीर्देह एवात्मजुष्टे  
+> निष्टप्ते लोहपिण्डे हुतवहमतिवत् भेदकाख्यातिमूला ।  
+> श्रुत्यर्थापत्तिभिश्च श्रुतिभिरपि च नः सर्वदोषोज्झिताभिः  
+> देही देहान्तराप्तिक्षम इह विदितः संविदानन्दरूपः ॥ २ ॥
+
+**English translation of the verse**
+
+For one whose sight reaches only the skin, the cognition “this is I” may indeed arise with regard to the body associated with the self; it is rooted in failure to apprehend what distinguishes the two, just as one mistakes a heated iron ball for fire. Yet through presumption based on revealed teaching, and also through faultless scriptural declarations themselves, the embodied self is known here as that which is capable of obtaining another body and whose nature is consciousness and bliss.
+
+**English translation of the commentary**
+
+The preceding verse refuted the doctrine that the body itself is the self. This verse continues the same subject. We shall first see its syntactical order and then give the detailed explanation.
+
+For **चर्मदृष्टेः**, one who looks only at the skin - one who lacks the capacity to discern the entity within - the cognition **अयमहमिति धीः**, “this is I,” or “I, who am stout, know,” may occur **आत्मजुष्टे देह एव**, with regard to the body precisely because it is intimately connected with the self. Such cognition is **भेदकाख्यातिमूला**, rooted in non-apprehension of the differentiating feature, and resembles the cognition of fire in a heated iron ball. Stoutness and similar properties do not belong to the self; therefore the cognition **स्थूलोऽहम्**, “I am stout,” presents the body. Yet even there the word “I” presents the body as associated with the self, not the bare body independently. Consequently the cognition “I am stout” cannot establish that the body itself is the self.
+
+Further, **श्रुत्यर्थापत्तिभिः** means that scripture speaks of the jīva's going to another world, repeated births, and so forth. Such statements cannot be made coherent if the perishing body is itself the self; they become coherent only when an enduring self is admitted. This is the form of the means of knowledge called *arthāpatti*, presumption. Moreover, faultless revelations themselves declare the eternity of the jīva, for example:
+
+> न जायते म्रियते वा विपश्चित्
+
+“The knowing self is neither born nor does it die.”
+
+Thus both scripturally grounded presumption and direct scriptural testimony establish **देहान्तराप्तिक्षमः देही**, an embodied self capable of leaving one body and attaining another, and **संविदानन्दरूपः**, whose essential nature is consciousness and bliss.
+
+We now explain in detail the reasonings contained in these first two verses.
+
+The cognitions “my body” and “my hand” - **मम वर्ष्म**, **मम हस्तः** - reveal the difference of the body and limbs from the self denoted by “I.” In such expressions the genitive, “my,” indicates difference between possessor and possessed.
+
+**Objection.** Perhaps one limb cognizes the other limbs as “mine.” Then “I” need not denote anything distinct from the body's limbs.
+
+**Reply.** We do not experience the limbs themselves as knowers. Nor is there any special reason for selecting one limb as the knower and the remaining limbs as objects known by it. All the limbs are cognized as “mine.” Therefore something distinct from all of them must be the knower.
+
+**Objection.** The body is a whole (*avayavin*) distinct from its parts. That whole cognizes the hands and other limbs as its own. A self distinct from the body is therefore unnecessary.
+
+**Reply.** There is no separate whole over and above the parts in the manner assumed. Svāmi has already treated this in the *Jaḍa-dravya-sāra*. Hence this objection does not stand.
+
+**Objection.** The body is an aggregate of limbs. That aggregate itself is the knower called “I,” and the aggregate cognizes the hands, feet, and other constituents included within it as “its own.” No separate self is required.
+
+**Reply.** An aggregate (*saṅghāta*) is the conjunction of several things. Conjunction or relation is a property; a property cannot itself possess another property such as cognition. Such properties belong to a substance. If the individual limbs contained in the aggregate are the knowers, one cannot say which particular limb is denoted by “I.” Therefore, besides the hands and other limbs and besides their aggregate, a distinct self must be accepted. This is established by experience. The *Viṣṇupurāṇa* likewise distinguishes the body from the person:
+
+> पिण्डः पृथक् यतः पुंसः शिरःपाण्यादिलक्षणः
+
+“The bodily mass, characterized by head, hands, and the like, is distinct from the person.”
+
+Moreover, if the limbs or their aggregate, the body, were the self, then because the limbs grow, diminish, and perish, recognition across time - **स एवाहम्**, “I am that very same one” - would become impossible: the former self would have disappeared. Yet at different times there arises the recognition presenting one and the same entity, “I am that very same one.” Therefore the perishing limbs and their aggregate cannot be the self or knower. Again, if the hand were itself the self, after the hand were lost how could another limb remember something previously experienced through that hand? One person does not remember what was experienced by another. A knower distinct from such insentient parts must therefore be admitted.
+
+The view that each limb separately is a self is likewise untenable. Besides the objections just mentioned, Svāmi raises another. We observe that even persons who gather to accomplish one task are liable to mutual jealousy and other conflicts. If each bodily limb were a distinct knower, lack of complete mutual agreement would prevent coordinated action. Why should the limbs necessarily assist one another? One cannot simply say that, just as villagers cooperate with each other, all the limb-selves cooperate. Our actual cognition is rather: “I, who am one, regulate all these limbs in their respective functions and through them benefit myself.” Hence the view that many selves inhabit one body is wrong.
+
+**Objection.** Let the hands and other limbs be selves that, free from selfishness, assist the other limbs and are devoid of jealousy and similar defects. The cognition just mentioned may be taken figuratively. The cognition “I alone, employing the limbs appropriately, benefit myself” need not establish a self distinct from those limbs. In ordinary life, when many persons perform one task together, does not one of them sometimes say, “I am doing it”?
+
+**Reply.** No living being is born without desire. An infant immediately desires milk. Birth among living beings is accompanied by desire; one wholly devoid of desire is not born. Therefore the hypothesis that the limb-selves are altogether without jealousy and other competing impulses and hence unfailingly assist one another is not viable.
+
+**Objection.** Then accept a single whole, the *avayavin*, distinct from the limbs. Since it is one, the cognition “I am one” is unobjectionable, and it can cognize its own limbs as “mine.” The cognition “my body” need not present real difference, just as one may speak of “the body of a statue” though the statue and that body are not two independent objects. Hence no separate eternal self is needed.
+
+**Reply.** A whole distinct from the parts in this sense has already been rejected in the discussion of *Jaḍa-dravya-sāra* verse 20. Even granting such a whole for argument's sake, how could cognition, which is absent from the constituent parts, arise in the whole produced from them? According to this opponent, the parts are causes of the whole, while the qualities of an effect arise from corresponding qualities in its causes. How then could the quality of cognition appear in the whole when it is absent from the causal parts?
+
+**Objection.** Cognition is not wholly absent from the parts. Because the parts are subtle, their cognition cannot generate our ordinary verbal and practical activity, whereas the gross whole, being perceptible, possesses cognition effective for such activity. Thus cognition in the effect need not be absent from its causes.
+
+**Reply.** Even extremely minute living creatures engage in activity. If cognition residing in a subtle entity could not occasion activity, the activities of such minute creatures would be inexplicable.
+
+**Objection of the Cārvāka.** The elements are earth, water, fire, and air; consciousness arises from them just as an intoxicating potency arises from fermenting substances:
+
+> पृथिव्यापस्तेजो वायुरिति तत्त्वानि, तेभ्यश्चैतन्यं किण्वादिभ्यो मदशक्तिवत्
+
+“The principles are earth, water, fire, and air; from them consciousness arises, just as intoxicating power arises from fermenting ingredients.”
+
+Even if cognition is absent from the causal elements separately, it may arise in the body that results from their conjunction.
+
+**Reply.** The conjunction of earth and the other causes does not itself possess cognition. Conjunction is only a property, and a property cannot itself bear the additional property of cognition. The separate causes lack cognition, and a whole over and above the parts cannot be admitted in the proposed manner. This answer has already been given. The example offered by the opponent is also defective: a potency completely absent from the causes does not arise in the effect. As the poet says:
+
+> कार्यं निदानाद्धि गुणानधीते
+
+“An effect receives its qualities from its cause.”
+
+**Objection.** Cognition is not an independent property at all. Whatever causal factors you say produce cognition are themselves the causes of speech and action. There is no distinct entity or property called cognition. Thus even without cognition the body may be denoted by “I.”
+
+**Reply.** Cognition is itself experienced. Among the causal factors, some are perceptible and others are not. If cognition were merely the collection of those causes, cognition itself would fail to be directly experienced because some constituents of that collection are imperceptible. Hence cognition must be accepted as a distinct property.
+
+Cognition cannot belong to the insentient body. Just as consciousness does not belong to a pot - an aggregate of parts, an object of the external senses, visible, possessed of colour, and constituted by elements - so too it cannot belong to the body. Svāmi expresses this as an inference:
+
+> विमतम् अचेतनम् सङ्घातत्वात् घटवत् । बाह्येन्द्रियग्राह्यत्वात्, चाक्षुषत्वात्, रूपवत्त्वात्, भूतत्वाच्च ।
+
+“The disputed entity [the body] is insentient, because it is an aggregate, like a pot; also because it is grasped by the external senses, because it is visible, because it possesses colour, and because it is elemental.”
+
+**Objection.** If cognitions such as “my body” prove that the self is distinct from the body and limbs, then the cognition **मम आत्मा**, “my self,” must likewise prove a self distinct from that self. If difference is not intended in the latter expression, why may we not similarly deny that difference is intended in “my body”?
+
+**Reply.** In “my self,” *mama* presents the self as qualified by body and other adjuncts, while *ātman* presents the pure essential self. For want of another explanation, the cognition is taken as relating the qualified self and the pure self. Because identifying the body with the self entails many defects, and because expressions such as “my body” are numerous and naturally understood in their primary sense, those expressions are primary, whereas “my self” is non-primary. It resembles the expression **वनस्य आम्रवृक्षः**, “the mango tree of the grove,” where the grove includes that mango tree along with other trees. Some commentaries explain the expression as primary by relying upon the distinction between the qualified and the pure entity; nevertheless it appears that Svāmi's own intention is that the usage is not primary.
+
+We now return specifically to the second verse.
+
+**Objection.** We have the cognition **स्थूलोऽहं जानामि**, “I, who am stout, know.” This cognition presents stoutness and cognition as existing in one locus. Stoutness is a property of the body. Therefore the body is the self. One should not appeal to the differentiating cognition “my body,” because it is unnecessary to say that real difference is the object of that cognition. Nor can inference sublate the body's consciousness; such an inference would be like inferring that fire is not hot. A universally accepted maxim says:
+
+> न हि दृष्टेऽनुपपन्नं नाम
+
+“What is directly experienced cannot be declared impossible.”
+
+If perception thus establishes the body as the self, how can a self distinct from the body be established?
+
+**Reply.** The self's difference from the body is established through reasoning and scripture; the opponent's claim that such reasoning is invalid is mistaken. The cognitions “I am stout” and “I am thin” do not establish literal identity of body and self. They are erroneous superimpositions. The body possesses outwardly perceptible properties and is inseparably connected with the self; because of this intimate relation it is referred to by the word **अहम्**, “I.” The verse's expression **अयमहमिति धीः** means the cognition “I am this body, the object possessing such externally perceptible properties as stoutness.”
+
+One might say instead that the cognition of difference between body and self is erroneous. But Svāmi has already enumerated the defects that result from identifying the body with the self. Hence it is the cognition identifying body and self that is erroneous; the cognition of their difference is correct.
+
+**Objection.** What kind of relation exists between body and self? If relation between two entities can produce such an error, what is the example?
+
+**Reply.** The relation between self and body is called **अपृथक्सिद्धि**, inseparable dependence - not existing or being intelligible wholly apart. The body does not exist independently of the self in the relevant embodied state. An example of such confusion is the cognition of fire in a mass of iron that is intimately associated with fire and glowing hot.
+
+**Objection.** If mere association of two things produces such error, why does it not do so everywhere?
+
+**Reply.** Associated things have their own distinguishing characteristics. If those special characteristics are apprehended, confusion does not arise. If only shared characteristics are apprehended while the differentiating features are not, error can arise. Thus when one sees a shell that shares certain appearances with silver and fails to apprehend the shell's distinguishing nature, one mistakes the shell for silver.
+
+**Objection.** Even granting that the cognition “the body is the self” is erroneous, how is a self distinct from the body positively established?
+
+**Reply.** It is established by the means of knowledge called **श्रुतार्थापत्ति**, scripturally grounded presumption. *Śrutārthāpatti* means that something is necessarily established from matters stated in an authoritative source such as the Veda. Scripture teaches fruits such as heaven to be experienced after leaving this body and fruits such as hell to be experienced in another birth. Those teachings become coherent only if a self distinct from the body is accepted. If the body itself were the self, the body would perish here and could not obtain the later results of heaven, hell, and so forth. Therefore an enduring self that persists through this body and subsequent bodies must be admitted. The nature of *arthāpatti* is discussed more extensively in the śāstras.
+
+**Objection.** Presumption may permit one to postulate a self distinct from the body, but it does not directly reveal such a self.
+
+**Reply.** It is revealed directly as well. Scripture itself expressly teaches a self distinct from the body:
+
+> एषोऽणुरात्मा
+
+“This self is atomic [minute].”
+
+> नित्यो नित्यानाम्
+
+“The eternal one among the eternal ones.”
+
+Such texts establish the eternal, atomic jīva. Many passages of the *Bhagavadgītā* likewise explicitly teach an eternal self distinct from the body. Therefore a self distinct from the body must be accepted.
+</details>

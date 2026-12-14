@@ -317,3 +317,113 @@ title = "062 ज्ञानत्वं चेद्रहस्यागमव
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.207. Nāyaka-sara, verse 62**
+
+**Mūla — Devanāgarī**
+
+> ज्ञानत्वं चेद्रहस्यागमविदितमिति स्वीकृतं नित्यभूतेः  
+> षाड्गुण्यात्मत्वमेवं प्रसजति सह तत्पाठतोऽतो जडा सा ।  
+> तत्संबन्धात् कुतश्चित्तदुषचरणमित्याहुरेके परे तु  
+> ज्ञानत्वाजाड्यकण्ठोक्त्यनुगुणमवदन्मुख्यतामात्मनीव ॥ ६२ ॥
+
+**Translation of the verse**
+
+If pure eternal manifestation is accepted as knowledge because a particular esoteric scripture describes it so, the same source also calls it constituted by six divine qualities; therefore, to avoid making it an independent conscious being, one interpretation declares it inert and understands “knowledge” figuratively through association. Others, however, on the strength of explicit testimony that it is knowledge and not inert, explain that designation in its proper sense, as in the case of the self.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author sets out the first alternative in the question whether the eternal manifestation is inert or non-inert. Established scriptures do not ordinarily tell us that pure *sattva* is conscious. If a special statement in an esoteric *āgama* is invoked to establish that it is knowledge, the same passage also describes it as consisting of **six divine qualities**; by the same reasoning that description must also be accepted. If this is welcomed, it would lead to the manifestation itself becoming a conscious entity. It will not do simply to accept that too, because the ensuing entity cannot be classified coherently as either an individual self or the supreme Lord. If the language of possessing six qualities is said to be figurative, there is no relevant difference preventing “being knowledge” from being equally figurative.
+
+Consequently, on this first view, the eternal manifestation is still inert as is the manifestation constituted by the three material qualities, because its manifestation or establishment depends on something other than itself. Why, then, is it called knowledge? Some answer “because of association with knowledge”: it is completely free from ignorance, is the place in which attributive knowledge unfolds without restriction, or has some other appropriate connection with knowledge. Thus it is figuratively designated “knowledge,” just as clarified butter is called “life” because of its supporting relationship to life, though neither is literally identical with the other.
+
+The verse introduces another view through “others.” In response to the question “Of what nature is this manifestation of the Lord?” revelation answers “Of the same nature as the Lord.” When further asked what the Lord's nature is, it speaks of knowledge. This need not conflict with descriptions of His power, because a thing may be understood through one of its distinctive features without literal identity with every expression applied to it. The supplementary teaching says:
+
+> स्वसत्ताभासकं सत्त्वं गुणसत्त्वाद्विलक्षणम् ।
+>
+> “The *sattva* which manifests its own existence is distinct from the *sattva* that is one of the [material] qualities.”
+
+This wording favors the proper rather than figurative interpretation. The substance manifests **itself**, independently of delimitation as an object possessed by some knower and independently of a separate act of cognition directed to it. In virtue of that feature, the designation “knowledge” is proper, just as self-luminosity is properly predicated of the self. Thus concludes the presentation of the inert and non-inert theories of the eternal manifestation (verse 62).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 62 — Is the eternal realm insentient?**
+
+The commentator next examines the claim that *nitya-vibhūti* is itself of the nature of knowledge and is not insentient. Someone might argue from statements in the secret Āgamas that this substance is knowledge in its essence. Another responds: if, simply because such an expression is used, one assigns to the eternal realm the status of a conscious substance, then other scriptural expressions describing it in conjunction with the supreme divine powers might force one to ascribe to it the Lord's complete set of six glorious qualities, including supreme knowledge and power. That conclusion cannot automatically follow; consequently, such interpreters maintain that the realm must be insentient.
+
+How, then, is the designation “knowledge” explained? Some interpreters say that the eternal realm is the place in which knowledge attains its complete expansion. It receives the term *knowledge* figuratively because of this intimate association; on their view the statement should not be taken in its primary sense.
+
+Others take the language in its primary sense. They maintain that *nitya-vibhūti*, like the Lord himself in its appropriate respect, is of the nature of knowledge and is not an insentient substance. Their reason is the explicit question-and-answer account of the Lord's divine form in the Āgama:
+
+> **किमात्मिकैवैषा भगवतो व्यक्तिः?** [Provisional normalization of the cited question.]
+>
+> Of what nature is this manifestation or form of the Lord?
+
+> **यदात्मको भगवान्।**
+>
+> Of the nature of which the Lord himself is.
+
+A further question asks of what nature the Lord himself is, and the answer is:
+
+> **ज्ञानात्मकः।**
+>
+> His nature is knowledge.
+
+Because such a series of express questions and answers is given, this interpretation affirms that the eternal realm, which constitutes the ground of the Lord's divine body and manifestations, is a noninsentient substance. The Lord, whose nature is knowledge and bliss, cannot have a divine and auspicious body which is insentient in precisely the way that an ordinary material body is insentient.
+
+Although knowledge is its nature, this substance can still be an **object** known by another cognition, just as attribute-consciousness (*dharma-bhūta-jñāna*) can become an object of awareness. Because it has that characteristic of being knowable, some readers have mistakenly treated it as comparable to an insentient pot. Others, emphasizing its essential nature as knowledge, have thought that it must possess all the remaining qualities of a self. Neither assumption is required. Its distinctive nature must be understood without automatically transferring the complete set of properties of another substance. When the matter is examined without partiality, both its knowability and its freedom from insentience can be recognized.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.62 — Is nityavibhūti insentient or of the nature of luminosity?**
+
+**Sanskrit mūla**
+
+> ज्ञानत्वं चेत् रहस्यागमविदितमिति स्वीकृतं नित्यभूतेः  
+> षाड्गुण्यात्मत्वमेवं प्रसजति सह तत्पाठतोऽतो जडा सा ।  
+> तत्सम्बन्धात् कुतश्चित् तदुपचरणमित्याहुरेके परे तु  
+> ज्ञानत्वाजाड्यकण्ठोक्त्यनुगुणमवदन् मुख्यतामात्मनीव ॥ ६२ ॥
+
+**English translation of the verse**
+
+If, because a secret Āgamic revelation calls nityavibhūti “knowledge,” one accepts it to be of the nature of consciousness or self-luminosity, then—since the six divine qualities are mentioned there in the same way—one would seemingly have to attribute those six qualities to it as well; hence some declare it insentient and take its being called “knowledge” figuratively, because of some relation to knowledge. Others, however, following explicit declarations that it is knowledge and not insentient, hold the expression to be primary, as in the case of the self.
+
+**English translation of the commentary**
+
+The previous verse established the existence of the non-material eternal realm. This verse considers whether nityavibhūti is insentient (*jaḍa*) or is itself of the nature of knowledge or self-luminosity.
+
+The accepted doctrine is that nityavibhūti is self-luminous. The Ekāyana or Rahasyāmnāya tradition describes pure sattva, the substance of nityavibhūti, in terms of *jñānatva*. If that wording is taken literally to mean that nityavibhūti is of the nature of knowledge, however, an objection arises. In the same revelation, the six qualities—knowledge, power, strength, sovereignty, vigor, and splendor (*jñāna, śakti, bala, aiśvarya, vīrya, tejas*)—are spoken of in connection with the realm. If all such predicates are taken literally as constituting nityavibhūti's own nature, nityavibhūti would itself become a conscious personal subject endowed with the Lord's six qualities.
+
+If the sixfold qualities are therefore taken non-literally, why should *jñānatva* alone be taken literally?
+
+One group answers that nityavibhūti is actually insentient. Passages calling it “knowledge” or “self-luminous” are figurative, just as a riverbank in contact with the Ganges may itself be called “the Ganges.” Nityavibhūti has an intimate relation to knowledge: it is the abode of liberated and eternal selves whose knowledge is fully expanded, and it is the place in which a bound self's knowledge attains full expansion after liberation. Because of this relation, the realm is figuratively called knowledge.
+
+Others give a different explanation, and this is presented as the view favored by Svāmi. In the relevant revelation the question is:
+
+> किमात्मकः भगवान्?
+
+“What is Bhagavān's nature?”
+
+and the answer is:
+
+> ज्ञानात्मकः ।
+
+“He is of the nature of knowledge.”
+
+But the preceding question concerns Bhagavān's divine body—*kimātmikaiva eṣā bhagavato vyaktiḥ?*, “Of what nature is this manifestation or form of Bhagavān?” Therefore *jñānātmakatva* in that context can mean that His divine form itself is of the nature of luminous consciousness. If Bhagavān's divine body is composed of such pure luminous substance, then nityavibhūti, the material principle from which such non-material forms are constituted, is likewise luminous in nature.
+
+Other texts say:
+
+> ज्ञानानन्दमया लोकाः ।
+
+“The worlds there are composed of knowledge and bliss.”
+
+Such passages explicitly describe the supreme realm itself as luminous rather than inert. Accordingly, the second view takes the predication of *jñāna* in the primary sense: nityavibhūti is self-luminous, much as the self is self-luminous, though it is not thereby an individual conscious agent possessing the Lord's six attributes in the same manner.
+</details>

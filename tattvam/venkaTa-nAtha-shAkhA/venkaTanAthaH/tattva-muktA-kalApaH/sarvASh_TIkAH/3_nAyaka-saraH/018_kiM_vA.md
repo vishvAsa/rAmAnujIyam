@@ -677,3 +677,116 @@ title = "018 किं वा"
 सामानाधिकरण्य-मात्रात् तन्-नियमे  
 जीवेश्वर-गुणान्तराणाम् अपि सविषयत्व-प्रसङ्ग इति भावः ॥ १८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.163. Nāyaka-sara, verse 18**
+
+**Mūla — Devanāgarī**
+
+> किं वा धीच्छे गृहीते विषयनियतये ते हि यत्नोऽत्र नेच्छेन्निर्हेतुस्तत्प्रमेष्टा भवतु विषयवानेष तद्वत्स्वतस्ते ।  
+> प्रोक्ते यत्ने स्वभावाद्विषयवति सधीः स्यादितीदं क्व दृष्टं  
+> यद्वा धीस्तं हि नित्यं न तु जनयति ते सा कथं तन्नियन्त्री ॥ १८ ॥
+
+**Translation of the verse**
+
+Even if cognition and desire are admitted, why must effort depend on them to determine its object? Let effort itself be directed to objects independently, just as your opponent's causeless divine cognition is said to be. Where has it ever been seen that effort, possessing an object by its own nature, depends on cognition for being so directed? Moreover your divine cognition, being eternal, does not produce effort: how then can it regulate what effort is about?
+
+**Translation of Vedānta Deśika's commentary**
+
+The critic says, “Anyone who admits causeless conjunction cannot reject causeless cognition, and doing so would sacrifice his position.” The answer begins “why ...”. Even if an agent is to be inferred, let him be inferred merely as the bearer of effort; one may suggest that cognition and desire must follow because they invariably accompany effort. No: for a party whose familiar examples concern efforts preceded by life-functions and bodily conditions, that alleged invariability fails when extended to an eternal, ungenerated effort. Thus the verse declares the independence of effort from knowledge and volition for its being directed to objects. Effort concerning all possible works does not require the fixation of an individual object; hence there is no necessity for desire and the rest to select its object.
+
+The author develops the counter-example with “without a cause.” Opponents who insist that every cognition observed elsewhere arises from causes and that its truth depends on qualities of those causes nevertheless imagine divine knowledge and divine cognitive validity to be causeless, contrary to what is observed. Instead of adding two further substrates or states called cognition and desire, it is more reasonable, on their own hypothesis, to admit that effort alone, independently of anything else, can be directed at objects.
+
+The supplementary verses read:
+
+> नित्या चेश्वरबुद्धिस्ते नानुभूतिर्न च स्मृतिः । न प्रमा न भ्रमश्च स्यात्तत्तत्कारणवर्जनात् ॥
+
+‘Your proposed eternal divine cognition would be neither an immediate experience nor a memory, neither valid cognition nor illusion, since the causes proper to each are absent.’
+
+> अनुभूत्यादिहेतूनामभावेऽपि तथा यदि । स्मृतिहेतोरभावेऽपि स्मृतिरेषा न किं भवेत् ॥
+
+‘If it can belong to those types without the causes of experience and the rest, why should it not likewise be a memory despite having no cause of recollection?’
+
+Even if one arbitrarily attributes validity or other features to causeless divine knowledge, by the same reasoning nothing prevents effort itself from independently possessing directedness toward its objects.
+
+The next part, “where is this observed?”, replies to a consequence alleged by the opponent: where has cognition ever been seen to be directed to objects purely in virtue of itself? In every observed case cognition has an object fixed by its relevant causal conditions. Similarly an eternal exertion on the Lord's part, in the absence of auxiliaries appropriate to particular products, cannot be specifically directed toward one result rather than another. Nor does being directed to an object distinguish cognition alone: capacities and other properties of objects may also refer to an object, and would on that definition absurdly count as cognitions.
+
+Some opponent, omitting desire, attributes to God knowledge and effort. This is a quick-witted reply but no solution, because the proposed eternal effort alone has already been shown capable, on these assumptions, of accounting for all effects. One might object that an agent who acts without preceding knowledge could not be “independent” according to the definition of agenthood, and could still less be a Lord. But the very same difficulty arises for an alleged agent acting without antecedent desire. The objection that agency consists in setting other causal factors to work while not being set to work by another does not establish the need for cognition, because a being endowed with effort can employ the other instruments; on the supposition of eternal effort, he is not himself set to work by another.
+
+If it is argued that consciousness is the distinguishing characteristic of a self and without knowledge God would not be a self, the reply is that effort itself may, on the opponent's premises, distinguish such a being; otherwise a self without desire would also fail to be a self. The aphorism of the followers of Akṣapāda lists desire, aversion, effort, pleasure, suffering, and knowledge as signs of a self:
+
+> इच्छाद्वेषप्रयत्नसुखदुःखज्ञानान्यात्मलिङ्गम् ।
+
+It must be interpreted as a list of signs, much as the Vaiśeṣika formula:
+
+> क्रियावद्गुणवत्समवायिकारणम् ।
+
+‘A substance is that which possesses motion and qualities and is a material cause,’
+
+must be interpreted suitably. A self is a special kind of substance different from inert substances and not utterly devoid of such attributes as knowledge.
+
+If the opponent finally accepts a God possessing only effort and claims the inference has survived, the reply is that this view contradicts hundreds of revealed statements, including:
+
+> यः सर्वज्ञः सर्ववित् । तदैक्षत बहु स्यां प्रजायेय । सोऽकामयत बहु स्यां प्रजायेय ।
+
+‘He who knows all’; ‘It considered: May I become many, may I be born’; ‘He desired: May I become many, may I be born.’
+
+Another defect is announced by “moreover ...”. Knowledge could determine the object of a wish if it produced that wish; a wish could determine the object of effort if it produced the effort. But on the opponent's theory neither eternal state produces the other. Merely sharing the same substratum cannot account for specification of an object, for then all other qualities of individual selves or the Lord that belong to the same substratum would also be object-directed. Thus ends verse 18.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 18 — Knowledge and will cannot be smuggled into the inference through purposive effort (scans 200–201)**
+
+Perhaps, says the opponent, the world's production immediately establishes **effort** (*yatna*), and because effort must be directed toward a specific object, it entails a preceding cognition of that object. Effort also requires desire; mere cognition of something toward which one is indifferent need not lead to action. Thus the argument for a maker indirectly establishes knowledge and will, even though they are not directly observed in that maker.
+
+The commentator replies that if the proposed divine cognition itself is **eternal, unproduced, and naturally directed toward all things**, there is no principled reason why divine effort might not likewise be eternal and naturally directed toward its objects without dependence on a distinct preceding act of knowledge. The opponent has already departed from the ordinary causal sequence in making divine cognition uncaused. He cannot now cite the ordinary sequence as an inviolable necessity solely in order to add the desired divine faculties to an inference that at most gave him a producer.
+
+One might object that effort possessing an object inherently becomes cognition. But the commentator asks where this rule is established. Naiyāyikas themselves recognize forms of **life-sustaining effort**, such as those implicated in breathing, which do not require a consciously entertained object. They therefore cannot assert that directed activity always demands the usual conscious preparation without explaining those admitted cases.
+
+Most pointedly, if the divine cognition is eternal, it does not arise from an occasion of effort and is never separately produced. How then has the proponent established that it **determines which object an eternal divine effort is to achieve**? The supposed link has been assumed, not proved. Inference from an effect may at most point to some agency or effort without demonstrating all of the specialized mental attributes of the eternal creator. This completes verse 18.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.18 — If divine effort is eternal, cognition and desire do not explain its object**
+
+**Sanskrit mūla**
+
+> किं वा धीच्छे गृहीते? विषय नियतये ते हि यत्नोऽत्र नेच्छेत्  
+> निर्हेतुः तत्प्रमेष्टा भवतु विषयवान् एष तद्वत् स्वतस्ते ।  
+> प्रोक्ते यत्ने स्वभावाद्विषयवति स धीः स्यादितीदं क्व दृष्टम्  
+> यद्वा धीस्तं हि नित्यं न तु जनयति ते, सा कथं तनियन्त्री ॥ १८ ॥
+
+**English translation of the verse**
+
+Why, then, should cognition and desire be admitted at all? If they are introduced merely to determine the object of effort, effort need not depend on them. Just as you posit the Lord's cognition as veridical and object-directed without an external cause, let His effort likewise have its object by itself. If you say that an effort naturally directed to an object would thereby itself be cognition, where has such a rule ever been observed? Or again, since on your view cognition does not produce that eternal effort, how can cognition determine what that effort is directed toward?
+
+**English translation of the commentary**
+
+The preceding verse raised further difficulties about the body and senses that would have to accompany the inferred Īśvara. The present verse attacks another stage of the inferential construction. The logician says that an effect requires cognition, desire, and effort, and that Īśvara is established as their substrate. Svāmi asks whether cognition and desire can actually be justified in the way required. Perhaps effort alone would suffice; why posit the other two?
+
+**Syntactical explanation.** Have **धीः** and **इच्छा**, cognition and desire, really been established in the Lord? If **यत्नः**, effort, needs cognition and desire merely **विषयनियतये**, in order to determine which object it concerns, then why should effort itself not be directly object-related without them? The Lord's cognition, according to the logician, is accepted as **निर्हेतुः**, causeless, and nevertheless as a true cognition possessing an object. Let **एषः**, effort too, be **तद्वत् स्वतः विषयवान्**, object-directed by itself in the same manner, without requiring cognition and desire.
+
+If the opponent says, “When effort is naturally related to an object it would thereby count as cognition,” Svāmi asks: **इदं क्व दृष्टम्?** Where has such a principle ever been observed? Alternatively, if the Lord's effort is eternal, then cognition does not produce it. How, in that case, can cognition serve as the regulator that determines the object of an effort it does not bring about?
+
+The logicians hold that an effect requires effort; effort presupposes desire; and desire presupposes cognition. The sequence is expressed as:
+
+> जानाति, इच्छति, यतते
+
+“One knows, then desires, then exerts effort.”
+
+According to their account, the being who is the substrate of the effort required for the cosmic effect is Īśvara. Cognition apprehends an object; desire then arises for that object, and effort is directed toward the same object. This is supposed to explain the determination of the effort's object.
+
+Svāmi presses the internal logic of this construction. If the Lord's cognition itself is eternal, true, and object-directed without needing a causal condition, why not say the same about effort? Let effort, without depending on cognition or desire, be directly related to its object. In that case the separate postulation of eternal cognition and eternal desire ceases to be needed for explaining cosmic agency.
+
+One might reply that an entity naturally and immediately related to an object would itself be cognition rather than effort. But there is no observed universal rule supporting that assertion. Mere object-directedness does not convert every mental factor into cognition.
+
+A second difficulty follows from the eternality attributed to divine effort. If effort is eternal, cognition does not generate it. In ordinary finite action, we explain the identity of the object of effort through the causal sequence: cognition of a thing produces desire for it, and desire produces effort toward it. But if the divine effort is beginningless and unproduced by cognition, cognition cannot explain why that already-eternal effort is directed to this object rather than another. The supposed regulating role of cognition disappears.
+
+The same problem can be stated more broadly. Why not say that Īśvara creates the universe directly through cognition alone? Why posit desire and effort as separate eternal entities? The sequence “knows - desires - strives” is observed in the case of non-eternal, causally produced cognitions and volitions. If all three factors are eternal in Īśvara, the ordinary causal sequence from which the logician borrowed them no longer applies. Thus attempting to infer Īśvara generates further unsupported postulates rather than yielding the Lord in the form desired by the logician.
+</details>

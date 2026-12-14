@@ -1406,3 +1406,178 @@ iii) जीवऩ् सूक्ष्ममाय्, ऎल्ला वस�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.92. Scriptural and experiential proofs that the self is minute (verse 22)**
+
+**Mūla — Devanāgarī**
+
+> देहान्तर्मात्रदृष्टेः पृथगिह विषयिप्राणजीवोत्क्रमोक्तेर्भूयोवाक्यानुसारादणुरिति वचने तादृशोपाध्युपनुक्तेः ।  
+> ईशादाराग्रमात्रो ह्यवर इति भिदावर्णनात्स्पन्दवाक्याद्वयाप्त्युक्तिर्जातिधर्मप्रतिहतिविनिवृत्त्यादिमात्रेण जीवे ॥ २२ ॥
+
+**Translation of the mūla**
+
+Because experience reveals the self only within its body, because scripture distinguishes the departures of sense powers, breath, and living self, because numerous statements agree, because minuteness is stated without a figurative adjunct, because the lower self is differentiated from the Lord as being no greater than a needle-point, and because texts describe its movement, the self is minute. Statements of its pervasion refer to its kind, an attribute, unhindered passage, or similar circumstances.
+
+**Translation of the author's commentary**
+
+What is the positive evidence for minuteness? If the self were both ubiquitous and self-manifest, why would it not always appear everywhere? To say that a universal “I” is indeed experienced everywhere would require cognitions like “I am here in every body” as readily as “I am in this body.” There is no evidence for a dim form of universal self-apprehension. The suggestion that one appears only where another manifestation-aiding condition is present conflicts with self-luminosity. If self-perception is assigned instead to the mind, why would a pervading self still be perceived only locally? The place where cognitive conditions arise does not necessarily limit the object of awareness, as one sees from knowledge of unseen merit. A supposed illusion of location due to body-identification does not explain the fact that even correct introspection and concentrated awareness apprehend one's own self as restricted. Scripture likewise says that the self is situated within the heart.
+
+Another reason is “separate departures.” Since scripture specifies departure of the self independently of the departures of senses and breaths, one cannot explain every reference to its movement as only the movement of its vital apparatus. “Numerous statements” gives the abundance of positive scriptural declarations precedence over statements seemingly suggesting pervasion. Examples include:
+
+> एषोऽणुरात्मा चेतसा वेदितव्यः ।
+
+“This minute self is to be understood by the mind.”
+
+> वालाग्रशतभागस्य शतधा कल्पितस्य च । भागो जीवस्स विज्ञेयः ।
+
+“The living self is to be known as one hundredth of a hundredth part of a hair-tip.”
+
+God is sometimes described as minute too, but in texts such as “the inward self smaller than a grain of rice,” that describes a particular mode of divine presence conditioned by a place. In scriptural statements defining the soul's own minuteness, no comparable condition is supplied. They explicitly compare the very self with an extremely small fraction of the hair-tip. If such smallness belonged equally to God and to the individual only through their locations, it could not serve as a differentiating mark in:
+
+> आराग्रमात्रो ह्यवरोऽपि दृष्टः ।
+
+“The lower self is seen as being of the measure of a needle-point.”
+
+Movement itself is taught of the embodied soul in passages on sleep and dream, such as:
+
+> आसु तदा नाडीषु सृप्तो भवति ।
+
+“Then he has entered these channels.”
+
+> ताभिः प्रत्यपसृप्य पुरीतति शेते ।
+
+“Having withdrawn along those, he rests in the enclosing membrane.”
+
+In view of these stronger statements, assertions of pervasion must have another sense. Some describe the presence of the *kind* of self in all bodies; others its attribute of consciousness, which expands, as the illustration and aphorism about a lamp teach:
+
+> प्रदीपवदादेशस्तथा हि दर्शयति ।
+
+“The teaching is as with a lamp, for scripture shows precisely this.”
+
+“Everywhere” can also mean entering various insentient objects successively, or being subtle enough to pass through even stone and the like without obstruction. An explanatory passage says that its extreme subtlety makes it capable of entering every insentient body. An objection from the alleged invisibility of atoms fails: if smallness necessarily prevented awareness, by the same sort of argument omnipresence would prevent it, since omnipresent things can also be imperceptible. Our own account does not impose a universal rule against direct perception of material atoms. Objections that a minute self could not be perceived mentally are similarly overruled by scripture and the other evidence. [End of verse 22: Minuteness of the living self.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 22 — Positive evidence for the atomic magnitude of the self (scans 120–121)**
+
+Having rejected the assertion that the individual self is all-pervading, the commentary adduces grounds for its minuteness. Everyone directly experiences oneself as present within one's own body, not as an equally experienced subject extending into every other body. Scripture describes the self's separate departure from the body at death, distinguishing the journey of the living subject from other bodily and vital functions. One cited expression is:
+
+> एष आत्मा निष्क्रामति ।
+
+**Translation:** This self departs.
+
+Many other descriptions of the soul's travel and its specific location support the same conclusion. The word *aṇu*, minute or atomic, is applied to the jīva without introducing a special limiting condition which would make the designation merely figurative. The Supreme is sometimes described as minute while simultaneously being described as indwelling the heart and all-pervading; the specific context supplies an explanation of that description. In the case of the individual self, no corresponding condition is taught that could cancel the straightforward significance of the term.
+
+The scriptural comparison with the tip of an awl or a minute point is also used to distinguish the individual's extent from that of the Supreme. Statements locating the sleeper within the *purītat* or in a particular channel of the body are meaningful when the self can occupy and traverse specific bodily regions. Such indications would not carry the same sense if the self were always all-pervading without any relevant change of locus.
+
+What, then, of expressions apparently ascribing universality to the individual self? They are explained in several ways. A statement that the self exists in all bodies can refer to the *class* of selves, just as the remark “human beings are found everywhere” refers to the human kind and not to every person occupying every location. Other passages refer to the all-reaching operation of the self's knowledge, which may expand without rendering its substrate all-pervading. Still others describe the self as so subtle that it can enter places without ordinary material obstruction, not as a thing having infinite spatial size. The expression “eternal and all-going” is handled in the light of such contextual meanings. Taken together, the evidence establishes the individual's atomic magnitude. This concludes verse 22.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.22 — Scriptural and experiential grounds for the atomic nature of the jīva**
+
+**Sanskrit mūla**
+
+> देहान्तमत्रिदृष्टेः पृथगिह विषयिप्राणजीवोत्क्रमोक्तेः  
+> भूयोवाक्यानुसारात् अणुरिति वचने तादृशोपाध्यनुक्तेः ।  
+> ईशादाराग्रमात्रो ह्यवर इति भिदावर्णनात् स्पन्दवाक्यात्  
+> व्याप्त्युक्तिर्जाति-धर्म-प्रतिहति निवृत्त्यादिमात्रेण जीवे ॥ २२ ॥
+
+**English translation of the verse**
+
+“The jīva is atomic because the cognition ‘I’ is experienced only within the body; because scripture separately speaks of the departure of the senses, prāṇa, and the jīva; because this agrees with numerous texts; because passages explicitly calling it atomic do not state any limiting adjunct responsible for that atomicity; because scripture distinguishes the inferior self from Īśvara by describing it as minute like the tip of a hair; and because texts speak of its movement. Passages that speak of the jīva's pervasion are to be understood merely in terms of universality of the class, pervasion by its attribute of cognition, or the absence of obstruction to its subtle passage, and the like.”
+
+**English translation of the commentary**
+
+The Brahma-sūtras and many Upaniṣadic passages explicitly establish the atomic nature of the individual self. Ordinary experience also confines self-awareness to the body: everyone cognizes “I am in this body.” If the self were both all-pervasive and self-luminous, it should manifest itself everywhere and at all times.
+
+**Objection.** The self does manifest everywhere as “I.”
+
+**Reply.** What is actually experienced is “I am in this body,” not “I am present in every object and every region.”
+
+**Objection.** The self is present everywhere, but outside the body there is no suitable *vyañjaka*, no manifesting condition, and therefore it does not appear there.
+
+**Reply.** If the self requires another entity to manifest it, its self-luminous character is surrendered.
+
+**Objection.** We do not accept that the self is self-luminous; it is known through the mind.
+
+**Reply.** That still does not answer why an all-pervasive self should be known only in one region.
+
+**Objection.** Ordinary people think “I am in this body,” but yogins who know the distinction between self and body do not have such a restricted cognition.
+
+**Reply.** Even yogins do not perceive their essential self as all-pervasive. They apprehend the self as minute.
+
+Scripture says:
+
+> तमुत्क्रामन्तं प्राण अनूत्क्रामति
+
+“When he departs, the prāṇa departs after him.”
+
+Here the jīva, prāṇa, and senses are spoken of as departing from the body in distinct ways. Movement must therefore belong to the self itself. Such movement is incompatible with a literally all-pervasive entity.
+
+**Objection.** The text speaks only of movement of the subtle elements associated with the jīva, not of the jīva itself.
+
+**Reply.** Numerous passages explicitly describe the jīva as atomic, for example:
+
+> बालाग्रशतभागस्य एषोऽणुरात्मा
+
+“This atomic self is of the measure of a hundredth part of the hundredth part of the tip of a hair.”
+
+The many texts should therefore be read together in favor of the jīva's atomic nature.
+
+**Objection.** Scripture also calls the Supreme Self minute, for example **अणीयान् व्रीहेः**, “smaller than a grain of rice.”
+
+**Reply.** In statements such as:
+
+> एष आत्माऽन्तर्हृदयेऽणीयान्
+
+“This Self within the heart is minute,”
+
+smallness is predicated of the Supreme because He is contemplated within the limited space of the worshipper's heart. By contrast, the passage **बालाग्रशतभागस्य** predicates minuteness of the individual self without introducing any such limiting adjunct. It describes its own essential size.
+
+If the jīva's minuteness too were only adjunct-based, then the same sort of minuteness would belong equally to jīva and Supreme Self, contradicting a text such as:
+
+> आराग्रमात्रो ह्यवरोऽपि दृष्टः
+
+“The lower self is seen to be of the measure of the tip [of a hair].”
+
+Such a statement expressly distinguishes the finite self from Īśvara. Hence the jīva itself is atomic.
+
+Scripture also describes the jīva's movement, for example in the expression:
+
+> आसु तदा नीडीषु सृप्तो भवति
+
+“At that time he moves through these channels.”
+
+A literally all-pervasive entity cannot travel in this way.
+
+How, then, are passages that seem to ascribe pervasion to the jīva to be understood? They need not contradict atomicity.
+
+A Purāṇic passage such as:
+
+> तस्यात्मपरदेहेषु सतः
+
+may be understood not as saying that one numerically identical self is in every body, but that within the totality of bodies there is, in each, some jīva belonging to the common class of selves.
+
+Similarly, a text such as:
+
+> स चानन्त्याय कल्पते
+
+“He becomes fitted for infinitude,”
+
+can refer to the unlimited expansion of the liberated jīva's *dharmabhūta-jñāna*. Through that all-pervasive cognition the self may be spoken of as pervading, while its essential nature remains atomic. The Brahma-sūtra likewise gives the lamp analogy in **प्रदीपवदावेशः**: as the light of a lamp extends beyond the lamp itself, the self's cognition extends beyond the atomic self.
+
+When the jīva is called **सर्वगतः**, “going everywhere” or “present everywhere,” the intention can be that, owing to its extreme subtlety, it can enter insentient bodies and regions without obstruction; it need not mean spatial all-pervasiveness of its essential substance.
+
+**Objection.** If the jīva is atomic, how can it be directly cognized through the inner organ? Atoms ordinarily cannot be perceived by a sense faculty.
+
+**Reply.** The atomicity of the self is established by scripture, while immediate self-awareness is established by experience. Neither datum may simply be denied. The special perceptibility of the self therefore presents no contradiction to its atomic size.
+</details>

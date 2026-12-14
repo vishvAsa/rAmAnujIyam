@@ -317,3 +317,68 @@ title = "093 संसर्गं वाक्यवेद्यम्"
 प्रधानार्थ-विरोधे हि प्रतिक्षेध्यत्व-निर्बन्धः ॥  
 इति अभिहितान्वय-पक्षः ॥ ९३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.318. Buddhi-sara, verse 93**
+
+**Mūla — Devanāgarī**
+
+> संसर्गं वाक्यवेद्यं स्फुटमभिदधते कानिचिद्भाष्यवाक्यान्याद्यव्युत्पत्तिरुक्ता प्रतिपदमिह च क्कापि नान्यस्य हानिः ।  
+> इत्थं मत्वा सयूथ्याः कतिचिदभिहितान्योन्यसंसर्गमीषुस्तत्तत्स्वारस्यलोकप्रतिपदनुगमात्तच्च नाधिक्षिपामः ॥ ९३ ॥
+
+**Translation of the verse**
+Some passages of the *Bhāṣya* expressly identify a connection as what a sentence makes known; initial learning of individual words is also described, and no essential doctrine is harmed by this. Considering these facts, some teachers of our own tradition accept that separately expressed meanings are then related. In view of the natural sense of certain passages and ordinary procedures of learning word meanings, we do not reject that account.
+
+**Translation of Vedānta Deśika's commentary**
+Having presented the case for direct expression of connected meanings, the author says that adopting *abhihitānvaya* need not damage our own essential position. Certain statements of the *Bhāṣya* directly declare the sentence's object to be the relation among its constituents. Their interpretation also accords with the commentator's description of the original acquisition of separate word meanings by children through the instruction of mothers, fathers, maternal uncles and others. “First acquisition” points to this. Accepting the second account causes no loss of the principal doctrinal truth.
+
+Nor is the suggested defect of three different powers necessary. One may admit that words themselves possess the power of expressing their meanings, but that those meanings have by their very nature the capacity to reveal relations once they are apprehended. People can conceive the relations of things even without present verbal instruction. Otherwise how could poets contemplate entities, form an understanding of their related significance, and only afterwards compose sentences suited to that understanding? Nor is the verbal character of a cognition lost merely because its object is indirectly presented: its arising when words occur and not otherwise is enough to explain why it counts as knowledge through language.
+
+Some teachers therefore accept *abhihitānvaya* on these grounds. “In this way” reports that judgment, and “According to the natural sense of the different expressions” indicates the author's reason for not censuring it. Certain *Bhāṣya* passages more naturally suggest connection among already denoted things, and common experience of children learning separate words before comprehending full sentences also lends itself to that description.
+
+The doctrinal point is this: whether one chooses direct denotation of connected meanings or subsequent connection of separately denoted meanings, no sentence could establish a Brahman utterly devoid of qualifications. On the first account the denoted content is intrinsically relational and differentiated; on the second the relation constituted by the sentence's content itself involves difference. Both positions upheld by Kumārila and Prabhākara can therefore be employed against the assertion that scripture proves an undifferentiated Absolute. Our system has no compelling need to insist upon one of these linguistic accounts where neither conflicts with its essential thesis. Firm rejection is required only when a proposed linguistic theory contradicts the principal philosophical truth. Thus concludes the admissibility of *abhihitānvaya* within those limits (93).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 93 — The connection between words and their meanings in a sentence**
+
+One proposed view holds that words convey their respective meanings already as related to other meanings in the sentence. A second holds that words first reveal their individual meanings and that a subsequent cognitive operation grasps their mutual connection. The author examines whether these alternatives require an endless regress, repeated signification, or a separate unexplained mental act.
+
+When one word brings its object to mind, and another brings its object to mind, those cognitions can cooperate in the final understanding of the sentence. Each word has its own established signification; that does not mean that a second full power is required to signify the entire sentence as an additional individual object. The hearer understands the individual meanings under their grammatically constrained relation. Earlier impressions and the presently heard expressions cooperate to produce the connected result.
+
+Certain commentators within the accepted tradition use language resembling one or the other theory. The present text seeks the common defensible point: sentences convey connected meanings, and their words must be intelligible in the connection. One should not exaggerate a school label into a disagreement that overturns the actual possibility of verbal cognition. The author does not accept a theory that cannot account for how independently meaningful words yield intelligible relationships.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.93 — Yet abhihitānvaya is not rejected as incompatible with the siddhānta**
+
+**Sanskrit mūla**
+
+> संसर्गं वाक्यवेद्यं स्फुटमभिदधते कानिचिद्भाष्यवाक्यानि  
+> आद्यव्युत्पत्तिरुक्ता प्रतिपदम्, इह च क्वापि नान्यस्य हानिः ।  
+> इत्थं मत्वा सयूथ्याः कतिचिदभिहितान्योन्यसंसर्गमीषुः  
+> तत्तत्स्वारस्यलोकप्रतिपदनुगमात् तच्च नाधिक्षिपामः ॥ ९३ ॥
+
+**English translation of the verse**
+
+Some statements of the *Śrībhāṣya* clearly say that the connection among the meanings is what the sentence makes known, while the initial learning is stated separately for each word. No essential doctrine is harmed by accepting this account. Therefore some members of our own tradition accept the view that separately denoted meanings subsequently enter mutual connection. Because this accords with the natural sense of those Bhāṣya passages and with ordinary linguistic experience, we do not condemn it.
+
+**English translation of the commentary**
+
+The preceding verse raised difficulties for *abhihitānvaya*, but Svāmi now makes an important qualification: the theory need not be treated as opposed to the Viśiṣṭādvaita siddhānta.
+
+Several passages of the *Śrībhāṣya* can naturally be read as favoring the view that individual words first communicate their own meanings and that the sentence then communicates the relation among those meanings. The commentary cites passages to the effect that people learn, from the usage of competent elders, “this word has this meaning,” and that after acquiring the meanings of the individual words they understand the special connected meaning of a sentence.
+
+The *Vedārthasaṅgraha* similarly explains that because a stem and suffix have distinct contributions, a word necessarily communicates a qualified meaning, and that a sentence, as a special complex of several words, communicates a special connection among those meanings. Such passages make an *abhihitānvaya*-style reading entirely possible.
+
+The objection of three unnecessarily posited powers can also be answered. One need posit only the word's semantic power to communicate its own meaning. There is no need to invent a separate new “power” in the objects by which they generate sentence-cognition: their capacity to stand in and reveal their natural relation is not a separately manufactured semantic convention but belongs to the situation itself. Accordingly, the feared multiplication of semantic powers does not follow.
+
+Some ācāryas of our own lineage therefore accept *abhihitānvaya*: words first denote their respective meanings, and cognition of their mutual connection follows. Svāmi does not censure this view. It fits the natural sense of several Śrībhāṣya statements and also ordinary experience, in which cognition of the sentence-meaning appears to be preceded by awareness of the meanings of the component words.
+
+Neither *anvitābhidhāna* nor *abhihitānvaya*, when properly formulated, leads to the Advaitin conclusion that Brahman is devoid of distinctions. Hence the essential siddhānta is safe under either model. In the *Nyāyapariśuddhi* Svāmi displays a special preference for *anvitābhidhāna*, but in the present work he allows both accounts as acceptable within the tradition.
+</details>

@@ -99,3 +99,75 @@ title = "131 मानत्रित्वे तु"
 
 इति अधिक-प्रमाण-गणन-[[निर्वाह|निर्वाहः]] । ॥ १३१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.356. Buddhi-sara, verse 131**
+
+**Mūla — Devanāgarī**
+
+> मानत्रित्वे तु मन्वाद्यनुमतिविषये तत्र यत्कैश्चिदाप्तैराधिक्यं क्वाप्यधीतं तदपि सुघटितं गोबलीवर्दनीत्या ।  
+> उक्तार्थोदाहृतिर्वा भवतु बहुमुखी शिष्यमेधामहिम्ने  
+> सर्वे च स्वेष्टतन्त्रेष्वनुकथनशतं निर्वहन्त्येवमूहैः ॥ १३१ ॥
+
+**Translation of the verse**
+When a threefold classification of means of knowledge is accepted in the tradition of Manu and others, additional kinds sometimes mentioned by trustworthy authorities can still be reconciled with it by the principle illustrated by saying “cows and bulls.” Or such enumeration may merely give many-sided illustrations of previously explained items for students' intellectual development. Every school similarly accommodates repeated descriptions in its own texts.
+
+**Translation of Vedānta Deśika's commentary**
+The objector cites a remembered statement: 
+
+> आर्षं धर्मोपदेशं च वेदशास्त्राविरोधिना । यस्तर्केणानुसन्धत्ते स धर्मं वेद नेतरः ॥
+>
+> “He who investigates the teaching of dharma handed down by seers, using reasoning that does not contradict the Veda and the authoritative treatises, understands dharma; another does not.”
+
+This tradition, the opponent argues, is compatible with a threefold classification beginning with perception, yet some reliable authors enumerate additional means. How can the differing enumerations be understood? “That too is well explained” answers that the additional category may be mentioned for some particular purpose even when included generally under one of the three, as in the familiar **cow-and-bull convention**: “cows” may be used in a broad sense while “bulls” are named separately for special emphasis, without implying their exclusion from the broader class.
+
+Alternatively, the extra items may be repeated illustrations of matters already treated, presented from more than one perspective to develop the disciple's intelligence. This type of repetition is encountered and justified in virtually every philosophical school. The same methods used to avoid a charge of needless repetition elsewhere may legitimately resolve differences in the enumeration of knowledge-sources here. Thus concludes the reconciliation of larger enumerations (131).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 131: Why some authorities enumerate more than three**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> मानत्रित्वे तु मन्वाद्यनुमतिविषये तत्र यत्कैश्चिदाप्तैराधिक्यं क्वाप्यधीतं तदपि सुघटितं गोबलीवर्दनीत्या ।  
+> उक्तार्थोदाहृतिर्वा भवतु बहुमुखी शिष्यमेधामहिम्ने सर्वे च स्वेष्टतन्त्रेष्वनुकथनशतं निर्वहन्त्येवमूहैः ॥ १३१ ॥
+
+
+**Objection.** Certain authoritative writings, including a traditional explanation of the Gītā, enumerate knowledge proceeding from sense, inferential mark, verbal authority, and yoga. Does that not disprove the number three?
+
+**Reply.** The threefold classification of perception, inference, and scripture has also been accepted by Manu and other authorities. A larger list sometimes arises because one member already embraced by a broader heading is named separately for a particular purpose. The idiom called *go-balīvarda-nyāya* makes the point: *balīvarda*, “bull,” is already within the extension of *go*, “cattle,” but someone may still say, “Bring cattle, and bring the bull too,” where the separate mention directs attention to a particular animal. In the same way, a form of cognition contained under the three primary means may be singled out in a special enumeration without becoming independent of them.
+
+An author may also use different classifications to assist students' understanding, setting out distinctions from more than one pedagogical standpoint. Learned authors regularly explain their teachings by such explanatory arrangements. Hence a variation of numbers, without a demonstrated difference in underlying epistemic operation, is no contradiction.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.131 — Higher counts of pramāṇas can be reconciled with the basic triad**
+
+**Sanskrit mūla**
+
+> मानत्रित्वे तु मन्वाद्यनुमतिविषये तत्र यत् कैचिदाप्तैः  
+> आधिक्यं क्वाप्यधीतं तदपि सुघटितं गोबलीवर्दनीत्या ।  
+> उक्तार्थोदाहृतिर्वा भवतु बहुमुखी शिष्यमेधामहिम्ने  
+> सर्वे च स्वेष्टतन्त्रेष्वनुकथनशतं निर्वहन्त्येवमूहैः ॥ १३१ ॥
+
+**English translation of the verse**
+
+Although the threefold number of pramāṇas is accepted by Manu and others, the larger numbers taught in some places by certain trustworthy teachers can also be reconciled by the “cow and bull” principle. Or those extra categories may simply be multiple illustrations of meanings already stated, intended to sharpen the student’s intelligence. All schools similarly reconcile numerous restatements within their preferred systems by such interpretive reasoning.
+
+**English translation of the commentary**
+
+Manu explicitly enumerates three principal means of knowledge: perception, inference, and śāstra or verbal testimony. The question therefore arises: how can respected teachers within our own tradition speak of five pramāṇas, as when Meghānādārisūri counts upamāna and arthāpatti separately in addition to the basic three?
+
+Svāmi answers with the **go-balīvarda-nyāya**, the “cow and bull” maxim. The word *go*, “cow/cattle,” can include a bull; yet in an expression such as “bring the cow and the bull,” the bull is mentioned separately for a special purpose. The separate mention does not prove that a bull falls outside the wider class denoted by *go*.
+
+Likewise, upamāna and arthāpatti may be discussed separately for analytical or pedagogical reasons even though they are ultimately reducible to inference, memory, or testimony. Separate enumeration need not imply a distinct independent epistemic category.
+
+One may also understand the expanded lists as giving multiple examples or subdivisions of what has already been stated, in order to exercise and refine the student’s intellect. Just as inference may be divided into anvayin and vyatirekin forms without creating wholly new pramāṇas, so some authors name particular inferential or testimonial patterns separately.
+
+The same sort of interpretive reconciliation is common in other śāstras. Hence the basic siddhānta remains that the independent pramāṇas are three, while larger counts can be accommodated as subdivisions or illustrative restatements.
+</details>

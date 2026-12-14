@@ -201,3 +201,66 @@ title = "123 सर्वे सर्वज्ञबुद्धेर्नन
 [[भयं|अयं]] च [[भ्यायो|न्यायो]] [[वेदवाद्यागमयोर्|वेद-बाह्यागमयोर्]] अपि समान इति ॥  
 इति पर-सिद्धान्त-[[प्रतिपन्दि|प्रतिबन्दि]]-निस्तारः ॥ १२३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.348. Buddhi-sara, verse 123**
+
+**Mūla — Devanāgarī**
+
+> सर्वे सर्वज्ञबुद्धेर्ननु विषयतया नित्यसिद्धाः कृतान्तास्तस्मात्तेन प्रवर्त्ये सति समयगणे कस्यचित्को विशेषः ।  
+> मैवं तत्त्वे विकल्पत्यजि विहतिमतामेकशेषत्वमानात्तन्निष्ठा स्यात् कनिष्ठा नमति न विदुषोऽनामिकादिः परस्मै ॥ १२३ ॥
+
+**Translation of the verse**
+“All systems are eternally present as objects within the cognition of the omniscient Lord. If he is understood to promulgate them all, what special distinction can Pāñcarātra possess?” Not so. Since teachings incompatible concerning reality cannot all be authoritative in the same sense, the superiority of one is established by the grounds that decide between them. The little finger and its neighbors do not bow as equals before the higher one recognized by the discerning.
+
+**Translation of Vedānta Deśika's commentary**
+Here an opponent attempts an argument by parity with other religious systems: every system is perpetually known to the omniscient Lord. Therefore, if all systems are said to be promulgated under his direction, how is Pāñcarātra distinguished from the others? The verse rejects the inference with “Not so.”
+
+When several treatises offer mutually contradictory descriptions of reality, it is not possible to maintain that every contradictory doctrine is authoritative in precisely the same respect. If a judgment must be made, Pāñcarātra has the distinctive grounds already supplied: its promulgation by the Lord, the reception of its teaching by predominantly *sāttvika* and qualified authorities such as Śāṇḍilya, the absence of contradiction with the Veda, and the numerous further differences explained in the preceding discussion.
+
+All religious teachings, including Buddhist scripture and other non-Vedic works, may alike be **objects of God's omniscient awareness**. It does not follow that they are alike in their truth or in God's purpose in permitting their promulgation. The distinction is that God knows the other doctrines **as doctrines that lack authority**, whereas Pāñcarātra is known to him **as authoritative**. This reasoning also distinguishes the Veda from teachings outside it. Thus concludes the rebuttal of the attempted argument by parity (123).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 123 — Why divine omniscience does not make all doctrines equally authoritative**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> सर्वे सर्वज्ञबुद्धेर्ननु विषयतया नित्यसिद्धाः कृतान्तास्तस्मात्तेन प्रवर्त्ये सति समयगणे कस्यचित्को विशेषः ।  
+> मैवं तत्त्वे विकल्पत्यजि विहतिमतामेकशेषत्वमानात्तन्निष्ठा स्यात् कनिष्ठा नमति न विदुषोऽनामिकादिः परस्मै ॥ १२३ ॥
+
+
+**Objection.** All philosophical systems, even mutually opposed ones, have eternally been objects of the omniscient Lord's awareness. Whatever a person later teaches must already be contained within divine omniscience. If this is so, is the Lord not ultimately the source of all the systems? What distinguishes the Pāñcarātra from the others?
+
+**Reply.** Being *known* to God is not the same as being *taught as true* by God. The Lord knows invalid doctrines as invalid; his cognition of them gives them no authority. Among mutually opposed views, not all can be equally authoritative, since the very question under dispute requires a determination of what is true. The commentary uses the illustration of counting on the fingers: one bends the little finger to count the first item, but where no second equally valid item exists, there is no occasion to bend the next finger. So, among the competing doctrinal systems, the Pāñcarātra stands without an equivalent rival on the ground being considered.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.123 — The Lord’s omniscience does not make every rival doctrine equally authoritative**
+
+**Sanskrit mūla**
+
+> सर्वे सर्वज्ञबुद्धेर्ननु विषयतया नित्यसिद्धाः कृतान्ताः  
+> तस्मात् तेन प्रवर्त्त्ये सति समयगणे कस्यचित् को विशेषः ।  
+> मैवं, तत्त्वे विकल्पत्यजि विहतिमतामेकशेषत्वमानात्  
+> तन्निष्ठा स्यात् कनिष्ठा, नमति न विदुषोऽनामिकादिः परस्मै ॥ १२३ ॥
+
+**English translation of the verse**
+
+All doctrines, one might say, are eternally present as objects of the omniscient Lord’s cognition; if the whole collection of systems is in some way set in motion under His knowledge, what special status can belong to one of them? Not so. In matters of truth, where alternative truth-values cannot simply be admitted, mutually contradictory doctrines leave only one standing. Thus commitment to the authoritative system is primary; the knowledgeable person’s remaining fingers do not bend to count rival systems alongside it.
+
+**English translation of the commentary**
+
+The objection begins from divine omniscience. If Bhagavān eternally knows every possible and actual philosophical system, then all systems are equally objects of His cognition. Moreover, if in the broadest sense all historical developments occur within the order governed by Him, why should Pāñcarātra receive special status?
+
+Svāmi replies that divine knowledge of a doctrine does not make that doctrine true. Bhagavān knows false views as false just as He knows true views as true. The question is therefore not whether a system is an object of omniscience but whether its claims are established by pramāṇa.
+
+In practical injunctions there can sometimes be legitimate alternatives. But in matters of truth, where two propositions are genuinely contradictory, one cannot accept both by *vikalpa*. When mutually opposed claims concern the same reality in the same respect, pramāṇa leaves only the true one standing.
+
+The verse uses the image of counting on the fingers. The learned person, when counting authoritative systems concerning the truth in question, bends the first finger for the Pāñcarātra established by Vedic authority; he does not go on bending the other fingers in order to give equal standing to incompatible rival systems. The point is not numerical play but the impossibility of treating contradictory metaphysical doctrines as equally true.
+</details>

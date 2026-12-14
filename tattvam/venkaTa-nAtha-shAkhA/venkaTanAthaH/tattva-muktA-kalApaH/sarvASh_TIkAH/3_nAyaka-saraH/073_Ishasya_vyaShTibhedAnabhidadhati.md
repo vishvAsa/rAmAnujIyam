@@ -361,3 +361,87 @@ title = "073 ईशस्य व्यष्टिभेदानभिदधत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.218. Nāyaka-sara, verse 73**
+
+**Mūla — Devanāgarī**
+
+> ईशस्य व्यष्टिभेदानभिदधति मनोवाङ्मयादीन् यदन्ये  
+> तत्र त्रेधा यदीष्टा विकृतिरविषया निर्विकारागमाः स्युः ।  
+> नित्यत्रित्वे तु नैकेश्वरनियमगतिर्भ्रान्तिसिद्धे विभागे  
+> मायादायादपक्षः श्रुतिरपि नियतैरस्त्वधिष्ठानभेदैः ॥ ७३ ॥
+
+**Translation of the verse**
+
+Others describe differences of whole and individual manifestation within the Lord Himself, naming forms constituted by mind, speech, and the like. If they are transformations into three, scripture describing Him as immutable has no object; if the three exist eternally, His unity is lost. If they are imagined divisions, this becomes an inheritance of the doctrine of *māyā*. Scriptural terminology, where appropriate, can be understood through differences in the particular supports associated with Him.
+
+**Translation of Vedānta Deśika's commentary**
+
+Some speak of a difference between collective and individual forms (*samaṣṭi* and *vyaṣṭi*) within the very being of the Lord, as they do with enjoyer and enjoyed. They describe a triple emanation consisting of mind, life-breath, and speech. The author asks whether these three distinctions result from (1) transformation as with objects enjoyed, (2) inherent and enduring differentiation as with conscious enjoyers, or (3) imaginary appearance as with multiple reflections of the moon.
+
+The first contradicts passages declaring the Lord **immutable**. The triad is meant also to indicate other numerous differentiations. Those who distinguish a collective divine source and individual divine parts attempt to restrict scriptural immutability to the collective aspect; but if the Lord's own nature undergoes transformation in the individual aspects, the declaration is left with no suitable subject and the same difficulty returns.
+
+The second option, an eternal threefold plurality of divine persons, conflicts with texts such as
+
+> एको देवः सर्वभूतेषु गूढः । — “The one Deity hidden in all beings,”
+>
+> एकः शास्ता न द्वितीयोऽस्ति शास्ता । — “There is one ruler; no second ruler exists.”
+
+Under the third option the supposed division is only an illusion, as in the appearance of two moons; this is precisely the kind of doctrine which depends on *māyā*, so the author calls it an inheritance of that position. One might then make the very teaching that there are three divine forms into an error without a real support. The author points out an alternative to someone determined to follow that route: one could first imagine an Īśvara within Brahman qualified by *māyā*, and then imagine his threefold appearance through the fluctuations of that same *māyā*, as with double vision. But this defeats any literal divine plurality.
+
+Alternatively, the words “scripture too” answer a genuine exegetical question: how should revelation speaking of forms constituted by mind and the like be understood? The author replies that such designations may express distinctions among the **supports** which the one Lord pervades and benefits—mind, life, speech, and other instruments—rather than modifications of His own essence. The particle “too” notes that scriptural support for the opponent's supposed triad has not even been firmly established; yet if it is granted, this interpretation remains possible. Thus ends the rejection of collective and individual divisions in the nature of the Lord (verse 73).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 73 — The apparent division into forms connected with mind, life and speech**
+
+Another group of passages describes the Lord in forms called *manomaya*, *prāṇamaya* and *vāṅmaya*—connected, respectively, with mind, vital breath and speech. How are these to be understood? If the opponent argues that the Lord really undergoes three substantial changes into those forms, the Vedic declarations of his changelessness would be left without their proper meaning. If the forms are themselves simply eternal independent divine individuals, one seems to lose the unity of the one Supreme Lord. If the distinctions are said to be nothing but illusory appearances, one has adopted the theory that the manifested world is a false projection and effectively joined the proponents of *māyā*.
+
+The commentator's explanation avoids all three difficulties. The descriptions concern the **different indwelling or presiding relationships** in which the one Lord is contemplated with regard to mind, vital force and speech. Those are distinguishable loci or modes of divine governance, and therefore scriptural expressions may differ correspondingly. The Lord does not thereby undergo an essential transformation; nor do several independent supreme beings arise; nor are the differences of divine relation fictitious. The same Supreme is designated in relation to the respective domains over which he presides.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.73 — The Vyūhas are not transformations of Brahman's essential nature**
+
+**Sanskrit mūla**
+
+> ईशस्य व्यष्टिभेदान् अभिदधति मनोवाक्यादीन् यदन्ये  
+> तत्र त्रेधा यदीष्टा विकृतिरविषया निर्विकारागमाः स्युः ।  
+> नित्यत्रित्वे तु नैकेश्वरनियमगतिः भ्रान्ति सिद्धे विभागे  
+> मायादायादपक्षः श्रुतिरपि नियतैः अस्त्वधिष्ठान भेदैः ॥ ७३ ॥
+
+**English translation of the verse**
+
+Some say that the forms designated as mental, verbal, and so forth are individual transformations of the Lord. If a threefold transformation of Him is intended, the scriptures declaring Him changeless would lose their object. If three eternal Lords are intended, the scriptural rule that there is one Lord would fail. If the division is established only through error, the position becomes heir to the doctrine of māyā. Let the relevant scriptural descriptions instead be understood through real and determinate differences in the loci over which the one Lord presides.
+
+**English translation of the commentary**
+
+In this verse Svāmi refutes the position of Yādavaprakāśa, which accepts transformation in Brahman's essential nature. An objection is also raised that the Pāñcarātra teaching appears to support such a view, and Svāmi answers it.
+
+The source cites a teaching to the effect that Saṅkarṣaṇa is the presiding deity of the jīva and is *prāṇamaya*, Pradyumna is the presiding deity of mind and is *manomaya*, and Aniruddha is the presiding deity of ahaṃkāra and is *vāṅmaya*. From expressions of this kind, some, including Yādavaprakāśa, hold that Īśvara Himself is transformed into forms such as *prāṇamaya*, *manomaya*, and *vāṅmaya*.
+
+This is incorrect. If Brahman Himself undergoes a threefold transformation, the many scriptural passages teaching that Brahman is changeless would become meaningless. If, on the other hand, the three—Prāṇamaya, Manomaya, and the third form—are admitted as three eternally distinct Lords, this contradicts scriptural declarations such as:
+
+> एको देवः ।
+
+“There is one God,”
+
+and
+
+> एकः शास्ता ।
+
+“There is one ruler.”
+
+A third possibility would be to say that there is truly only one Lord and that the distinctions of *prāṇamaya*, *manomaya*, and so forth are merely superimposed upon Him through error. But that would lead into the Śaṅkara doctrine of māyā, a position Svāmi has already refuted at length.
+
+What, then, is the meaning of scriptural statements describing these forms as *manomaya* and so on? There is only one Īśvara. The distinctions arise because His loci of presiding rule are different: jīva, mind, and ahaṃkāra. Because His governance is related in different ways to these distinct substrates, scripture can speak of three forms without positing three distinct supreme selves.
+
+Thus the difference is a difference in the real objects over which He presides, not a transformation of Īśvara's essential nature. Just as the experiencing jīvas are spoken of under many bodily classifications such as god and human, and the objects of experience are differentiated as elements and elemental products, the one Īśvara may be described in a threefold manner according to distinct relations of governance. No transformation of the divine essential nature need be accepted.
+</details>

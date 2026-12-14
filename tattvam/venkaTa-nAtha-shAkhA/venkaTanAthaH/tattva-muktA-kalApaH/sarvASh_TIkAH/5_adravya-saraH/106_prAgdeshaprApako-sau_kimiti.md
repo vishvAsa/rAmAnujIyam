@@ -139,3 +139,66 @@ title = "106 प्राग्देशप्रापकोऽसौ किम
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.466. Guṇa-sara, verse 106**
+
+**Mūla — Devanāgarī**
+
+> प्राग्देशप्रापकोऽसौ किमिति नियमितो मेदिनीमात्रनिष्ठस्तोयाग्न्यादावदृष्टेरिति यदि न पृथिव्येकदेशेऽप्यदृष्टेः ।  
+> भूम्यंशे दृश्यते तत्फलमिति यदि नाबादिभेदेऽपि साम्यात्  
+> भूपष्टम्भादिभेदादिदमिति च विपर्यासकल्पेऽप्यपायात् ॥ १०६ ॥
+
+**Translation of the verse**
+Why should the disposition that restores an object to its previous position be confined to earth alone? If the reason is that it is not seen in water, fire, and other elements, it is not seen in every portion of earth either. If one says that its effect occurs in certain earthy bodies, comparable differences can be found elsewhere. Nor can the diversity of earthy supports decide the question; an opposing account can explain the same variation.
+
+**Translation of Vedānta Deśika's commentary**
+At this point the text records a verse whose explanation is attributed in the transcript to the *Nṛsiṃharājīya*; the introductory notice says that a verse otherwise passed over is here explained. The Vaiśeṣikas maintain that the disposition called *sthitisthāpaka*, which restores a previously displaced body to its former state, exists only in earth. Deśika challenges the absence of a sufficient condition for restricting it to that element. If they appeal to failure to observe its activity in water, fire, and the rest, the reply is that the same absence of observation obtains in certain earth-products, such as stones. A bow or another earthy object may exhibit restoration, but this establishes at most the occurrence of that effect in some earthy objects, not an exclusive and universally valid connection with earth. Differences in the type of support cannot save the restriction, for corresponding differences are available in the alternative explanation. Thus even granting a distinct restoration-disposition for argument's sake, its confinement to earth alone has not been established.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 106 — The restoring condition cannot be confined to earth**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> प्राग्देशप्रापकोऽसौ किमिति नियमितो मेदिनीमात्रनिष्ठस्तोयाग्न्यादावदृष्टेरिति यदि न पृथिव्येकदेशेऽप्यदृष्टेः । भूम्यंशे दृश्यते तत्फलमिति यदि नाबादिभेदेऽपि साम्यात् भूपष्टम्भादिभेदादिदमिति च विपर्यासकल्पेऽप्यपायात् ॥ १०६ ॥
+
+**English translation of the root verse:** Why confine a purported motion-producing disposition to earth rather than water, fire, or other substances? A reply that its effect is observed only on earth fails, since it is not observed equally in every portion of earth. Differences of support and obstruction do not establish the proposed general restriction either; the same explanatory possibilities arise in the other elements.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The Vaiśeṣika sometimes restricts *sthita-sthāpaka* to things made of earth. Yet many earthen objects do not display the relevant elastic return, while certain phenomena involving water and fire can appear to recover a former disposition. If the answer is that these latter cases depend upon earthy constituents, the commentator observes that the same reasoning can be turned around, attributing the return of an earthy object to its relations with other elements or physical conditions.
+
+The experience itself does not establish the categorical restriction. It shows that different material systems respond differently according to their make-up and arrangements. Once again, no independent universal quality confined to one element has been proved. The account through appropriate material configurations is preferable.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.106 — The alleged restoring quality is not confined to earth**
+
+**Sanskrit mūla**
+
+> प्राग्देशप्रापोऽसौ किमिति नियमितो मेदिनीमात्रनिष्ठ-  
+> स्तोयाग्र्यादाबदृष्टेरिति यदि न पृथिव्येकदेशेऽप्यदृष्टेः ।  
+> भूम्यंशे दृश्यते तत्फलमिति यदि नावादिभेदेऽपि साम्याद्-  
+> भूवष्टम्भादिभेदादिदमिति च विपर्यासकल्पेऽप्यपायात् ॥ १०६ ॥
+
+**English translation of the verse**
+
+Why should this alleged tendency to regain a former position be restricted to earthy things alone? If it is because the effect is not seen in water, fire, and the like, it is equally absent in many earthy things such as stone. If the answer is that the relevant effect is seen in some earthy substances, analogous return is seen in varieties of water and other elements as well. To explain those cases by contact with earth is arbitrary, for the same style of explanation could be reversed in the earthy examples.
+
+**English translation of the commentary**
+
+Vaiśeṣikas often localize *sthitasthāpaka* in earthy substances. Svāmi presses the classification. The supposed restoring effect is not universal even within earth: a stone or a pot does not spring back into a former configuration when displaced in the way a bow or mat does.
+
+Conversely, behavior resembling restoration can be observed in water. Water in a flowing stream may be displaced upward after striking a rock and then settle back into its previous course. Other elemental systems exhibit comparable returns to prior states.
+
+If the opponent says that the watery case is caused by contact with earth or by some external support, an exactly parallel explanation can be given for the earthy examples: a branch returns after interaction with the person who bends and releases it; a mat returns according to its structure and external conditions.
+
+Thus the observed effect does not justify a special earth-exclusive quality. The earlier explanation through configuration and ordinary causal conditions is sufficient.
+</details>

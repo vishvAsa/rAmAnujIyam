@@ -257,3 +257,66 @@ title = "079 जातिं व्यक्त्या"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.304. Buddhi-sara, verse 79**
+
+**Mūla — Devanāgarī**
+
+> जातिं व्यक्त्या विहीनां स्पृशति न धिषणा तेन जातौ प्रवृत्ता  
+> शक्तिर्व्यक्तिं स्पृशेच्चेत् स्थित इह वचसां तद्विशिष्टावगाहः ।  
+> जातेर्बोधः स्वहेतोः स्थितिरपि हि भवेत्क्वापि गोत्वोक्तिनीत्या  
+> शब्दात्तत्पारतन्त्र्यं स्फुरति यदि पराबोधने तन्न शक्यम् ॥ ७९ ॥
+
+**Translation of the verse**
+Thought never touches a universal wholly without an individual. Therefore a word's power, even when directed toward a universal, reaches the individual also; this establishes that language encompasses the qualified entity. Apprehension of the universal arises from its own causes, while its existence is invariably in some locus, as the usage of “cowhood” illustrates. If the universal's dependence on its bearer is conveyed by the word, this cannot happen without communicating the bearer.
+
+**Translation of Vedānta Deśika's commentary**
+Kumārila's followers maintain that words directly signify universals and indicate individuals only indirectly, by secondary implication. The author says this is untenable, beginning with “A universal.” Cognition never encounters a universal separated from all individuals. Consequently, if the word's signifying power operates upon the universal, one must recognize that it also reaches the individual; words then already communicate an individual qualified by the universal. This admits directly what the opponent had hoped to avoid by resorting to implication. The words “The cognition of the universal” elaborate the matter.
+
+Cognition of a universal arises from its own appropriate causes, but the universal exists in a particular substratum. “Cowhood” provides an illustration. One cannot understand the derived expression “cowhood”—the state of being a cow—without understanding “cow”; the suffix conveying the abstract state cannot independently produce the intended content without the base word. Likewise the apprehension and existence of cowhood depend upon its bearer, the cow or things of that kind.
+
+But perhaps the dependence of cowhood on the individual is admitted without supposing the word to signify that individual. The verse replies with “From the word.” If speech makes known the dependence of cowhood upon an individual, it cannot communicate that dependence while leaving the individual—the other relatum of the dependence—uncommunicated. The word's denotative reach therefore extends to its bearer, and words such as “cow” express the qualified individual. Thus concludes the impossibility of restricting the primary power of words signifying qualified entities to their qualifying universal alone (79).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 79 — Rejection of a power restricted to the individual alone**
+
+An opponent proposes that the word directly signifies an individual, with the class-character appearing only through subsequent association or implication. But an individual without a class-character would be indistinguishable, for linguistic purposes, from other individuals to which the word does not apply. If “cow” directly meant the individual without any qualifying mark, what prevents the term from applying to every individual whatsoever? The very restriction of the expression depends on the character by which a cow is apprehended as a cow.
+
+There is also no ordinary cognition in which the individual so designated appears as a bare object wholly unqualified by its features. The same object is grasped as possessing its distinctive nature. Conversely, the universal is not ordinarily presented as entirely detached from every bearer. The object of linguistic understanding is therefore the unified, qualified thing, and the account of the word should correspond to that experience.
+
+The author examines distinctions between a quality and what bears it, between an individual and a class, and between the function of an expression and the object it enables one to identify. The word's capacity is not secured by refusing the actual relation between its class-character and its bearer. The particular qualified individual remains what is intelligibly denoted.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.79 — The individual is not obtained merely by secondary signification**
+
+**Sanskrit mūla**
+
+> जातिं व्यक्तया विहीनां स्पृशति न धिषणा, तेन जातौ प्रवृत्ता  
+> शक्तिर्व्यक्तिं स्पृशेच्चेत्, स्थित इह वचसां तद्विशिष्टावगाहः ।  
+> जातेर्बोधः स्वहेतोः, स्थितिरपि हि भवेत् क्वापि गोत्वोक्तिनीत्या  
+> शब्दात् तत्पारतन्त्र्यं स्फुरति यदि, पराबोधने तन्न शक्यम् ॥ ७९ ॥
+
+**English translation of the verse**
+
+Cognition never apprehends a universal wholly apart from an individual. Therefore, if the semantic power directed toward the universal necessarily reaches the individual as well, it is thereby established that words penetrate into the individual qualified by that universal. The cognition of a universal and indeed its very subsistence always depend upon an appropriate individual, as is clear in the case of “cowhood.” If the dependence of the universal upon the individual is manifested through the word, that dependence cannot be conveyed without also making the individual known.
+
+**English translation of the commentary**
+
+Followers of Kumārila such as Maṇḍana Miśra and Khaṇḍadeva hold that class-words primarily denote only the universal and that the individual is reached secondarily through *lakṣaṇā*, implication or secondary signification. Svāmi rejects that account.
+
+A cognition never apprehends a universal such as cowhood without at the same time apprehending some individual in which it resides. Consequently, if the word's semantic power operates upon the universal, it must also bring the individual into cognition. This is enough to establish that the word directly communicates the individual qualified by the universal; there is no need to posit a second, secondary operation of *lakṣaṇā*.
+
+The same point is seen in perception. A universal becomes perceptually manifest only through the contact of a sense-organ with an individual bearing that universal. The causal conditions that make the universal known therefore also make the individual known. Since universal-cognition and individual-cognition arise together from the same relevant basis, the semantic power of the word should likewise be understood as having the qualified individual for its object.
+
+Moreover, the universal cannot even subsist without an individual substratum. Cowhood does not float somewhere independently of cows. The term **गोत्वम्** may abstractly refer to cowhood, but the cognition and existence of cowhood remain dependent upon a cow-individual. Hence a cognition of the universal's dependence upon the individual cannot arise from the word while the individual itself remains wholly uncommunicated.
+
+The point may be stated in terms of cognitive dependence: cognition of the universal is dependent upon cognition of its individual substratum. When a word produces cognition of cowhood, it simultaneously provides the cognition of the cow-individual required for that universal-cognition. In this way one can understand both that cowhood is dependent upon an individual and that the individual is part of the content communicated. Thus the theory that the individual is reached only by secondary signification is unnecessary.
+</details>

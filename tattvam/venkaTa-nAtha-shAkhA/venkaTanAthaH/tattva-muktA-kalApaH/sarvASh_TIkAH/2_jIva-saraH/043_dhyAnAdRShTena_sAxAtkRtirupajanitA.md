@@ -594,3 +594,77 @@ title = "043 ध्यानादृष्टेन साक्षात्क
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.113. Against a meditative perception that alone cancels the world (verse 43)**
+
+**Mūla — Devanāgarī**
+
+> ध्यानादृष्टेन साक्षात्कृतिरुपजनिता बाधते चेत्प्रपञ्चं  
+> तत्तुल्यार्थैव शाब्दी प्रमितिरपि न किं बाधते पूर्वमेव ।  
+> ज्वालैक्यादौ परोक्षादपि हि निजगदुर्बाधमध्यक्षबुद्धेर्नाप्यत्रादृष्टरूपामहितविमथनीं शक्तिमङ्गीकरोषि ॥ ४३ ॥
+
+**Translation of the mūla**
+
+“If direct realization produced through the unseen force of meditation cancels the world, why would knowledge obtained from words and having exactly the same object not cancel it beforehand? Even the perception of the unity of successive flames has been said to be corrected by indirect knowledge. Nor do you here admit an unseen efficacy, like an antidote, that destroys an evil.”
+
+**Translation of the author's commentary**
+
+Certain nondualists hold that instruction such as “you are that” first produces knowledge that the self is Brahman, and meditation on that identity subsequently creates an unseen potency that yields direct realization, which alone cancels the illusion of the world. “Through meditation” restates and refutes this. Is knowledge arising from scripture and the realization produced by an unseen meditative result about precisely the same thing? If so, the earlier verbal knowledge already suffices for liberation, and the second cognition is superfluous. If not, the two cognitions distinguish different aspects in Brahman, contrary to the doctrine of an undifferentiated Brahman. If those differing forms are imaginary, both cognitions would be illusory, conflicting with the claim that true knowledge effects liberation and making Vedānta useless.
+
+Perhaps the original knowledge really cancels the illusion but direct realization is required to stop the continuation of a previously corrected appearance. No: ordinary experience frequently shows that even direct realization of a thing does not stop a previously corrected illusion while its causal defect remains. If the defect is removed, no continuation of the corrected appearance remains to be stopped. Throughout life the person's body and its limiting conditions remain, making that continued appearance difficult to avoid. Upon the body's disappearance, the appearance would cease naturally, like the illusory revolution of a wheel whose motion has stopped; why introduce another cancelling cognition?
+
+An opponent says that indirect cognition cannot overturn a perceptual illusion. “Unity of flames” replies that inference has been held capable of correcting the apparent identity of different flame-stages; bodily self-identification too can be corrected by inference or scripture. If indirect knowledge had no such power, how could one initially trust the intended nondual teaching enough even to undertake the prescribed meditation? Another possibility is that meditation-created realization is causally like thought about Garuḍa, whose efficacy is said to ward off poison. “Nor an unseen power” rejects it: a false impression is corrected by cognition whose content is incompatible with it. In a poison-cure analogy, the poison's removal would be a real causal removal, conceding the reality of the world to be removed rather than its nature as an error. [End of verse 43: Refutation of a meditative injunction that produces a special world-cancelling perception.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 43 — Criticism of the view that a special meditation-generated injunction removes an illusory world (scans 144–145)**
+
+The discussion now turns to differing Advaita explanations of how an alleged illusion of the world is removed. The commentator first takes up a position sometimes called *dhyāna-niyoga-vāda*, the thesis that meditation establishes a special obligatory force whose unseen result is the direct realization responsible for release. The general background is the doctrine that the world and the distinction between the individual and Brahman arise from ignorance, which is removed by true knowledge.
+
+The opponent argues that an ordinary statement such as “you are that” cannot, through merely being heard, bring about the necessary realization. It may generate a form of knowledge, but that knowledge is not the decisive, immediate realization which cancels the world-appearance. Therefore the command to meditate, reflected in the instruction “it must be reflected upon and deeply contemplated,” is said to produce a further potency, a *niyoga*, which gives rise to direct knowledge.
+
+A distinction is drawn between three accounts associated with some Advaitins: an injunction to make the world disappear (*niṣprapañcīkaraṇa-niyoga*), the injunction to meditate (*dhyāna-niyoga*), and the claim that the meaning of the great sentence itself gives immediate realization (*vākyārthāparokṣa-jñāna-vāda*). The text connects these positions respectively with some older nondualists, Maṇḍana Miśra, and Śaṅkara. Their differences matter, since each must explain how hearing and contemplation are related to knowledge and to the disappearance of the world.
+
+The present objection targets the resort to a hidden result of the meditative injunction. In everyday life an injunction or invitation may be understood as someone urging another person to act. But an eternal, impersonal Veda cannot be reduced to the urging of a visible human speaker. Some ritual theorists therefore postulate an objective force of injunction, *niyoga*, or a special effect called *apūrva*, generated by the performance of a prescribed action. That unseen effect is invoked to explain how a transient ritual act can lead to a much later result, such as heaven.
+
+By analogy, proponents of the meditation theory say that contemplative performance gives rise to the special unseen potency which finally produces direct realization of the self. The commentator objects that this changes the supposed remover of illusion from knowledge into an unseen product of a prescribed act. If the world is really nothing more than a false appearance which disappears upon correct knowledge, why should an independent ritual-like potency be needed to destroy it? The theory does not explain how an unseen causal condition, rather than the true cognition itself, is the decisive remover of error. The detailed attack continues with the next verse.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.43 — Refutation of the theory that meditation produces an unseen potency causing liberating realization**
+
+**Sanskrit mūla**
+
+> ध्यानादृष्टेन साक्षात्कृतिरुपजनिता बाधते चेत् प्रपञ्चम्  
+> तत्तुल्यार्थैव शाब्दी प्रमितिरपि न किं बाधते पूर्वमेव ।  
+> ज्वालैक्यादौ परोक्षादपि हि निजगदुर्बाधमध्यक्षबुद्धेः  
+> नाप्यत्रादृष्टरूपामहितविमथनीं शक्तिमङ्गीकरोषि ॥ ४३ ॥
+
+**English translation of the verse**
+
+“If direct realization, produced by an unseen potency generated through meditation, sublates the manifold world, why should the verbal cognition arising from scripture - whose object is exactly the same - not sublate it already beforehand? For even in the case of the supposed identity of successive flame-moments, authorities admit that a perceptual cognition can be sublated by an inferential, non-perceptual cognition. Nor, in this case, do you actually accept an unseen power of the sort that destroys a real harmful entity.”
+
+**English translation of the commentary**
+
+Having established the means to liberation in his own system, Svāmi begins a series of verses refuting various Advaita accounts of liberating knowledge. This verse first attacks the theory called *dhyāna-niyoga* in the sense relevant here.
+
+According to this theory, hearing sentences such as **तत्त्वमसि** produces knowledge of non-duality, and meditation upon that teaching generates an unseen merit or potency (*adṛṣṭa*). That potency later produces direct realization (*sākṣātkāra*) of Brahman. When this realization arises, the ignorance responsible for the appearance of the world is destroyed, and the manifold world is sublated. Thus liberation is said to depend upon the unseen potency generated by meditation.
+
+Svāmi asks: if the later realization and the earlier scriptural cognition have exactly the same object - pure non-dual Brahman - why can the verbal cognition not remove duality immediately? If one says that the verbal cognition has a different object, then a second object besides Brahman has been admitted, contradicting the non-dual thesis. If the object is the same, a distinct later cognition seems unnecessary.
+
+The opponent may answer that duality is established through perception, and a merely verbal cognition cannot override perceptual experience. A later direct realization is therefore required even if its object is the same.
+
+Svāmi replies that, by the opponent's own epistemic standards, a perceptual cognition can be sublated by a non-perceptual cognition. Consider the common impression “this is the same lamp-flame as before.” Reflection and inference establish that the flames at the two moments are distinct because the fuel and causal conditions continuously differ. Thus an inferential cognition can correct an apparent perceptual recognition. The mere fact that the original error is perceptual therefore does not show that only another perception can remove it.
+
+A further analogy is sometimes offered: meditation on Garuḍa is said to generate an unseen potency by which the later vision or power connected with Garuḍa removes poison. Perhaps, similarly, the unseen potency of Brahman-meditation gives rise to a realization that removes the world.
+
+But the analogy fails. Poison is accepted as a real harmful thing, and in such ritual or meditative cases an unseen causal power may be admitted to remove a real harm. The Advaitin, however, does not wish to grant the world this sort of reality. If an unseen causal potency literally destroys the world as Garuḍa-related power destroys poison, the world must be treated as a real entity susceptible to causal destruction. Hence this theory cannot coherently explain liberation.
+</details>

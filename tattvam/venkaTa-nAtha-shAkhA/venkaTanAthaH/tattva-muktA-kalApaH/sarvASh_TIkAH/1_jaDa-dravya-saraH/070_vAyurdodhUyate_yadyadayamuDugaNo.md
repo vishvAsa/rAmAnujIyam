@@ -360,3 +360,121 @@ title = "070 वायुर्दोधूयते यद्यदयमुड
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.70. All material activity depends upon the supreme Brahman**
+
+**Mūla — Devanāgarī**
+
+> वायुर्दोधूयते यद्यदयमुडुगणो बम्भ्रमीति द्रुतं खे तेजो जाज्वल्यते यद्यदपि (जलनिधि)न जलधिर्माधवीं दोधवीति ।
+> भूर्यद्वा बोभवीति स्थिरचरधृतये तच्च तादृक्च सर्वं स्वायत्ताशेषसत्तास्थितियतनपरब्रह्मलीलोर्मिचक्रम् ॥ ७० ॥
+
+**Translation of the mūla**
+
+The wind's powerful blowing, the swift revolution of the host of stars across the sky, the brilliant blazing of fire, the sea's washing of the earth, and the earth's sustaining of moving and unmoving beings—all these and everything of the same kind form a succession of waves in the divine play of supreme Brahman, on whom the existence, persistence, and activity of everything depend.
+
+**Translation of the author's commentary**
+
+The author declares that the discussions of material realities undertaken in this section serve a purpose: they disclose the majesty of supreme Brahman. He therefore begins “the wind.” “Mādhavī” designates the earth. The phrase “these and such things” recalls teachings beginning:
+
+> मेघोदयस्सागरसन्निवृत्तिः ।
+
+“The rising of clouds and the return or withdrawal of the sea ...”
+
+“Activity” (*yatana*) means operation or exertion. The remainder is readily understood. Thus ends the proof that the being, maintenance, and operation of all realities depend upon the will of the Lord.
+
+**Closing of the first *sara***
+
+> इति तत्त्वमुक्ताकलापे जडद्रव्यसरः प्रथमः ॥ १ ॥
+
+“Thus concludes the first *sara*, concerning insentient substances, in the *Tattva-muktā-kalāpa*.”
+
+> इति श्रीसर्वार्थसिद्धिसमेते तत्त्वमुक्ताकलापे जडद्रव्यसरः प्रथमः ॥ १ ॥
+
+“Thus concludes the first *sara* concerning insentient substances in the *Tattva-muktā-kalāpa* accompanied by the *Sarvārtha-siddhi*.”
+
+**Textual note:** The parenthesised `(जलनिधि)` in the verse is an evident transcript variant or intrusion. The translation follows the discernible sense of the sea acting upon the earth, with `माधवीं` understood as “earth,” as Deśika himself explains.
+
+---
+
+---
+
+**Second Sara: Jīva-sara — the individual self**
+
+**The Jīva-sara begins here.** The root verses are in Devanāgarī, followed by their English translation, then the English rendering of Deśika’s *Sarvārtha-siddhi*. The numbering 2.71–2.145 corresponds to verses 1–75 of this sara.
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 70 — The ultimate purpose of examining insentient substances (scans 94–95)**
+
+The author raises a natural question: What does this examination of insentient substances contribute to the highest spiritual aim? Would it not be better to avoid spending time on what should ultimately be renounced?
+
+The verse points instead to the ordered world as the manifestation of the Supreme. The wind continues to move; the groups of stars course swiftly through the heavens; fire shines; the ocean does not ordinarily swallow the earth by exceeding its allotted boundaries; the earth supports the moving and unmoving forms of life. These are the examples presented by the verse, and whatever other wonders there may be in the universe are included. Their existence, continuance, and activity form the ceaseless play of the supreme Brahman, whose control extends to the being and conduct of the whole world.
+
+**Recoverable Sanskrit conclusion of the verse (provisional transcription):**
+
+> भूर्यद्धा बिभर्ति स्थिरचरधृतये तच्च तादृक्सर्वं  
+> स्वायत्ताशेषसत्तास्थितियतनपरब्रह्मलीलोर्मिचक्रम् ॥७०॥
+
+**Translation of the cited portion:** The earth supports the stationary and moving beings, and all such things constitute the surging circle of the divine play of the supreme Brahman, under whose control lie the existence, preservation, and activity of everything.
+
+One should not conclude from the possibility of renunciation that the world is *mithyā* (unreal) or that the world itself must simply be rejected. The world is real, and its existence is purposeful. What must be given up is the attitude that all things exist merely for one's private enjoyment. The supreme aim of the world's creation is that individual selves recover their true station. The self who has turned away from the Supreme is to return to the Supreme; bodily organs, senses, and the other constituents of embodied existence have been provided in relation to that ultimate end.
+
+The source of misery lies in appropriating those very instruments for personal gratification instead of directing them toward their intended goal. For this reason, what is to be rejected is not the world as a real entity but the desire to treat the world as an object of self-centered enjoyment. Seeing the whole world as the Lord's *vibhūti* also narrows the felt separation between an individual and the Supreme. The devotee rejoices in perceiving the Lord's greatness through his manifestations. From this standpoint the investigation of matter is an investigation of the divine manifestation, not an aimless fascination with insentient things.
+
+A notable feature of Śrī Rāmānuja's teaching is that the Lord is master of both manifestations: the eternal realm (*nitya-vibhūti*) and the realm of divine play (*līlā-vibhūti*). The study of the insentient elements therefore has a spiritual purpose. **Here the *Jaḍa-dravya-sara*, the section on insentient substance, ends.**
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.70 — All Insentient Activity Is a Wave of the Supreme Brahman's Play**
+
+**Mūla**
+
+> वायुः दोधूयते यत् यदयमुडुगणो बम्भ्रमीति द्रुतं खे  
+> तेजो जाज्वल्यते यत् यदपि जलनिधिः माधवीं दोधवीति ।  
+> भूर्यद्वा बोभवीति स्थिरचरधृतये तच्च तादृक् च सर्वम्  
+> स्वायत्ताशेषसत्तास्थितियतनपरब्रह्मलीलोर्मिचक्रम् ॥ ७० ॥
+
+**Translation of the verse**
+
+The ceaseless blowing of wind; the swift revolving of this multitude of stars through the sky; the brilliant blazing of fire; the ocean's repeated surging against the earth; the earth's enduring strength to support everything stationary and moving—all these and every activity like them are a succession of waves in the divine play of Supreme Brahman, under whose control lie the existence, continuance and activity of every being.
+
+**Translation of the commentary**
+
+**General purport.** This verse is the last verse of the *Jaḍa-dravya-sāra*. It is Svāmi's practice, as can also be seen from his other sacred works, to conclude each section by recalling the relation to Bhagavān of the objects discussed there, thereby dedicating that section to him. Here he explains how the elements, such as air, act in every respect under Bhagavān's control. By this he makes the greatness of Bhagavān known.
+
+The wind is continually blowing; the stellar sphere moves very swiftly through the sky; fire shines brightly; the ocean continually stirs the earth with its waves; and the earth has the power to sustain all things, immovable and movable. All these operations of the world, and every other operation of the same kind, form a succession of waves in the ocean of the Supreme Self's play. All beings' origination, continuance and activity are within his control.
+
+**Syntactical explanation.** **वायुः दोधूयते इति यत्**, that the wind continually blows; **अयम् उडुगणः**, this assemblage of stars, **खे**, in the sky, **द्रुतम्**, swiftly, **बम्भ्रमीति इति यत्**, revolves; **तेजः जाज्वल्यते इति यत्**, that fire or radiance shines brilliantly; **जलनिधिः**, the ocean, **माधवीं**, the earth—scripture calls Bhūdevī *Mādhavī* in the expression **माधवीं माधवप्रियाम्**, “Mādhavī, dear to Mādhava”—**दोधवीति इति यदपि**, continually touches or stirs her with waves; **भूः**, earth, **स्थिरचरधृतये**, for supporting stationary and moving beings, **बोभवीति इति यत्**, continues to have the requisite existence and strength; **तच्च तादृक् यत्**, those and other activities of that kind; **तत् सर्वम्**, all of them; **स्वायत्त**, held within his own power, **अशेष**, all things, **सत्ता-स्थिति-यतन**, their existence, maintenance and activity; **परब्रह्म**, Supreme Brahman; **लीलोर्मि**, the waves constituted by his sport; **चक्रम्**, a succession or series.
+
+This verse employs intensive verbal forms (*yaṅanta*), such as **दोधूयते** and **बम्भ्रमीति**. Such forms serve to express the magnitude or intensity of the actions.
+
+In this *sāra*, Svāmi has established the three principal realities that our doctrine requires us to know; the relationship between a property and its possessor (*dharma–dharmin-bhāva*); the nature of *prakṛti* and related entities and their activities; the fact that Īśvara is both the instrumental and material cause of the universe; the divisions of *prakṛti*; the relationship of body to indwelling self (*śarīra–śarīri-bhāva*); and time.
+
+**Concluding verse quoted by the commentator**
+
+> निगम मुकुट सूरि स्तोत्र सन्तुष्टचेताः  
+> प्रकृतितनुरसौ स्वं देहमन्यं हि जीवम् ।  
+> प्रकृतिवशगमस्याः रक्षितुं बन्धनादेः  
+> प्रकृतिविषयतत्त्वज्ञानमस्मै विधत्ते ॥
+
+“Pleased in heart by the praises of the teacher who is the crown of the Veda, that Lord, whose body is *prakṛti*, imparts to the individual self—another body of his, subjected to *prakṛti*—the true knowledge concerning *prakṛti*, in order to protect that self from bondage and the other conditions arising from its subjection to her.”
+
+**Here ends the Jaḍa-dravya-sāra.**
+
+
+---
+
+**Second Sāra — Jīva-sāra (The Individual Self)**
+
+**Tamil exposition by Kāṇiyampākkam Śrī U. Ve. Devanāthācārya, Tirupati**
+
+**Translator's note**
+
+This translation follows the supplied Tamil transcript. The Sanskrit mūla of each verse is retained in Devanāgarī, followed by an English translation and then a complete English rendering of the Tamil commentary. Sanskrit quotations occurring in the commentary are likewise retained in Devanāgarī and translated. Obvious transcript noise such as page-number notices is omitted. Where the transcript appears corrupt and a contextual reading has been adopted, this is marked in an editorial note.
+
+**Jīva-sāra**
+</details>

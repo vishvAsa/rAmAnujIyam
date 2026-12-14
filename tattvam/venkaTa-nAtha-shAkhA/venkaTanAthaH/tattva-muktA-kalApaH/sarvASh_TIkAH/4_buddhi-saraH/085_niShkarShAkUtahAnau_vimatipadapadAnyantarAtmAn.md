@@ -324,3 +324,102 @@ title = "085 निष्कर्षाकूतहानौ विमतिप
 विशिष्ट-वाचिनः शब्दस्य विशेषण-मात्रे विभज्य प्रयोग इत्य् [[अर्थ.|अर्थः]] ॥  
 इति जगद्-वाचिनां शब्दानां परमात्म-पर्यन्तत्वम् ॥ ८५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.310. Buddhi-sara, verse 85**
+
+**Mūla — Devanāgarī**
+
+> निष्कर्षाकूतहानौ विमतिपदपदान्यन्तरात्मानमेकं  
+> तन्मूर्तेर्वाचकत्वादभिदधति यथा रामकृष्णादिशब्दाः ।  
+> सर्वेषामाप्तमुख्यैरगणि च वचसां शाश्वतेऽस्मिन् प्रतिष्ठा  
+> पाकैस्तस्याप्रतीतेर्जगति तदितरैः स्याच्च भङ्क्त्वा प्रयोगः ॥ ८५ ॥
+
+**Translation of the verse**
+When no intention to abstract the qualification is present, words ordinarily thought to designate things in the world in fact designate the one indwelling Self, since they designate His body—just as names such as Rāma and Kṛṣṇa do. The highest trustworthy teachers have declared that every word has its eternal resting place in Him. Fools, not recognizing this, use the words for the qualifiers alone; learned speakers too may sometimes divide a word's qualified meaning for a special purpose.
+
+**Translation of Vedānta Deśika's commentary**
+After proving that the world has no independent establishment apart from the Supreme Self, the author explains why words denoting the world ultimately denote that Self whenever no abstraction is intended. The reasoning is: “The disputed expressions for worldly things denote the Supreme Self because, while not abstracting away the bearer, they denote forms which are His body.” A specific instance of the pervasion is this: whatever, while not used abstractly, denotes a form of the Lord also denotes the Lord Himself, as expressions such as “Rāma” and “Kṛṣṇa” do. More generally, any word which non-abstractingly expresses the body of an embodied being denotes that embodied being, like “god” or “human.” Thus inference supports the conclusion.
+
+There is scriptural testimony too, signaled by “Of all.” The highest trustworthy seers have counted the eternal Lord as the ultimate culmination of every word. Thousands of statements such as the following support this:
+
+> वचसां वाच्यमुत्तमम् ।
+
+“The supreme referent of words.”
+
+> नताः स्म सर्ववचसां प्रतिष्ठा यत्र शाश्वती ।
+
+“We bow before Him in whom all words have their eternal foundation.”
+
+The Lord Himself declares:
+
+> वेदैश्च सर्वैरहमेव वेद्यः ।
+
+“By all the Vedas I alone am to be known.”
+
+And the Veda itself provides support, for example:
+
+> सर्वे वेदा यत्रैकं भवन्ति ।
+
+“Where all the Vedas become one.”
+
+One need not rest solely on later sacred tradition, since Vedic testimonies of this character recur in numerous places.
+
+Why, then, do ordinary people not hear each word with conscious apprehension of its culmination in God? The answer is “Because the immature do not comprehend Him.” Lacking apprehension of that ultimate referent, they use the word for the qualification or body alone. Even learned persons sometimes deliberately employ a word for only its qualifying aspect. This is a divisible or abstracting use of a word whose complete, non-abstracted meaning is the qualified whole. Thus concludes that words for the universe ultimately designate the Supreme Self (85).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 85 — Words for the universe and their reference to the inner controller**
+
+The application of this principle is extended to names for different living and nonliving things. Words such as “Rāma” and “Kṛṣṇa,” when used in their proper contexts, refer to the persons designated and are not confined to a mere assemblage of bodily matter. Likewise, scriptural language about the universe can be understood as ultimately referring to the Supreme considered in relation to the universe that constitutes His body.
+
+This does not make ordinary distinctions meaningless. The inner controller is one, while the bodies and states through which He is related to all things remain diverse. A word may identify a particular thing by its special form, class, and function while that thing is, by its deeper dependence, also a mode of the Supreme's body. In this way scriptural and ordinary language are compatible rather than mutually annihilating.
+
+The author uses the relation of body and embodied self to explain the import of significant Vedāntic sentences. Names for sentient and insentient things can reach Brahman in His qualified unity with those things, without eliminating their characteristic differences. This provides a grammatical and ontological basis for the teaching of the qualified Supreme rather than a doctrine of featureless identity.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.85 — Except in abstracting usages, all words extend ultimately to the Supreme Self**
+
+**Sanskrit mūla**
+
+> निष्कर्षाकतहानौ विमतिपदपदानि अन्तरात्मानमेकं  
+> तन्मूर्तेर्वाचकत्वात् अभिदधति, यथा रामकृष्णादिशब्दाः ।  
+> सर्वेषामाप्तमुख्यैरगणि च वचसां शाश्वतेऽस्मिन् प्रतिष्ठा  
+> पाकैस्तस्याप्रतीतेर्जगति तदितरैः स्याच्च भङ्क्तं प्रयोगः ॥ ८५ ॥
+
+**English translation of the verse**
+
+When no abstracting intention cuts off the semantic extension, the disputed words denoting worldly entities ultimately express the one Inner Self, because they denote forms that are his body—just as the words “Rāma,” “Kṛṣṇa,” and the like denote the Lord together with the bodies manifested in those descents. The foremost trustworthy authorities declare that all words find their eternal resting-place in him. The immature fail to apprehend this ultimate reach of words; and even the learned may, by deliberate restriction, sometimes use a word for the qualifying entity alone.
+
+**English translation of the commentary**
+
+Having established the inseparable relation of the world to the Supreme Self, Svāmi now follows the reasoning of Bādarāyaṇa's **चराचरव्यपाश्रयस्तु** sūtra and explains that, except where a word is intentionally used in an abstracting sense, all words ultimately reach the Lord.
+
+A **niṣkarṣaka-śabda** is a word used with the intention of extracting a qualification and speaking of it alone, without intending its underlying substratum. Thus in **यस्य पृथिवी शरीरम्**, “for whom the earth is the body,” the word **शरीरम्**, “body,” cannot itself be allowed automatically to extend to the indwelling self, because the relative construction “for whom” expressly distinguishes the possessor from the body. Here “body” is used abstractively.
+
+Outside such cases, a word that denotes something which is the Lord's body can extend through that body to the Lord himself. The words **Rāma** and **Kṛṣṇa**, for example, denote the Supreme Lord together with the particular divine form manifested in those avatāras. In the same way, ordinary words denoting worldly entities can, by virtue of the body-self relation, ultimately denote the Supreme Self whose body those entities are.
+
+Traditional authorities affirm this principle. The source cites the teaching that all words have their eternal resting-place in him, and the Bhagavad Gītā says:
+
+> वेदैश्च सर्वैरहमेव वेद्यः
+
+“By all the Vedas, I alone am to be known.”
+
+Likewise, the śruti says:
+
+> सर्वे वेदा यत्रैकं भवन्ति
+
+“[That] in whom all the Vedas become one.”
+
+These statements confirm that all words, properly traced through the inseparable body-self relation, culminate in the Lord.
+
+Why then do ordinary people use words such as “pot” as though they referred only to pots? Human speakers are of two broad kinds. Many are incompletely trained in the full metaphysical reach of language. They do not know that words for pots and other entities, through the Lord's body, extend up to the Supreme Self, and therefore use them only with the proximate object in view.
+
+Learned persons know the fuller doctrine, yet even they may sometimes follow ordinary usage and intentionally isolate the qualifying entity—such as the pot—from the fully qualified reality and employ the word only for that proximate object. Such restricted usage does not disprove the word's ultimate capacity. Thus, where no explicit abstracting intention intervenes, all words can ultimately denote the Supreme Inner Self.
+</details>

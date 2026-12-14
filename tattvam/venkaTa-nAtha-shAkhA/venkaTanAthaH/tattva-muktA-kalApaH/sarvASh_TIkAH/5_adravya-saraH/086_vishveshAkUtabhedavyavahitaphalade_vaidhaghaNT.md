@@ -186,3 +186,70 @@ title = "086 विश्वेशाकूतभेदव्यवहितफ�
 प्राक्तन एव पक्षः प्रामाणिक इति भावः ॥  
 इति शास्त्रीय-संस्काराणां देवता-प्रीत्य्-अर्थत्वम् ॥ ८६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.446. Guṇa-sara, verse 86**
+
+**Mūla — Devanāgarī**
+
+> विश्वेशाकूतभेदव्यवहितफलदे वैधघण्टापथेऽस्मिन्  
+> संस्काराणां गतार्था सरणिरपि तथा मन्त्रणप्रोक्षणाद्यैः ।  
+> राजेच्छोपात्तभोग्यप्रभृतिनियमवत्तत्र कार्यान्तरादिस्सत्त्वादीनां गुणानां विपरिणतिभिदां तत्फलं केचिदूचुः ॥ ८६ ॥
+
+**Translation of the verse**
+On the Vedic road, the Lord of the universe grants fruits mediated by the distinct determinations of his intention. This also explains rites of consecration, sprinkling, and the like. Just as objects designated for enjoyment are reserved through a king's will, so here the subsequent uses of ritually prepared things are regulated. Some others explain the result instead through transformations of *sattva* and the other material constituents.
+
+**Translation of Vedānta Deśika's commentary**
+Having shown that divine favor mediates the fruits of principal sacrificial acts, he extends this reasoning to ancillary purificatory or preparatory rites (*saṃskāras*). Bhagavān bestows the fruits of sacrifices through his own determination when pleased by their performance. Likewise he is propitiated through recitation of mantras, sprinkling (*prokṣaṇa*), and similar preparatory procedures; through a particular resolve he renders these acts beneficial by determining the appropriate later uses and results of the things so prepared. An objector asks why the ritual requires using precisely the rice or other material that has been sprinkled. On this account, one might claim, the sprinkled grain does not acquire a separate intrinsic potency distinguishing it from unsprinkled grain, since no special state besides the Lord's understanding is admitted. The author answers by an analogy involving royal will. A king may designate a particular vehicle, weapon, garment, or ornament as reserved for a particular person or function. By virtue of that decision, its subsequent authorized use is restricted accordingly, without needing a new natural quality in the article. Similarly the Lord's will and the full set of causal accessories determine that the particular grain or other item ritually sprinkled is the proper material for the subsequent rite. The effects follow through the appropriate conjunction of supporting conditions. He also records the view of certain teachers in his own wider tradition that the sprinkling causes differentiations or transformations in the material qualities *sattva*, *rajas*, and *tamas* of the grain and similar objects, without an additional independently introduced power. This is reported as an alternative explanation out of inclusiveness; the earlier account grounded in divine determination is the more authoritative one intended here. Thus scripturally prescribed consecrations too are related to the Lord's satisfaction.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 86 — Preparatory ritual actions, sprinkling, and prescribed order**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> विश्वेशाकूतभेदव्यवहितफलदे वैधघण्टापथेऽस्मिन् संस्काराणां गतार्था सरणिरपि तथा मन्त्रणप्रोक्षणाद्यैः । राजेच्छोपात्तभोग्यप्रभृतिनियमवत्तत्र कार्यान्तरादिस्सत्त्वादीनां गुणानां विपरिणतिभिदां तत्फलं केचिदूचुः ॥ ८६ ॥
+
+**English translation of the root verse:** Where prescribed action yields its result through the purpose of the Lord of the world, ritual consecrations, recitations, sprinklings, and other details still have a role, just as a king's intention may specify the conditions of what is bestowed. Others interpret the effects through different transformations of the constituent qualities such as sattva; the verse presents this as an alternative account.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+An objection follows: although the central offering in a sacrifice may please its deity, how can preparatory actions such as sprinkling grains and uttering mantras produce satisfaction? They do not, apparently, present the principal offering themselves.
+
+The answer rests on the ordered character of a scripturally appointed act. When the Lord's command requires a particular object to be prepared through sprinkling and mantras before being used, performance in that manner is pleasing precisely because it follows the appointed rule. A servant entrusted by a king with distributing provisions must follow the king's specified order; disobedience is not excused merely because some provisions were eventually supplied. In a similar way, the preparatory acts belong to the commanded complex, and divine favor attends their correct performance.
+
+Some posit that sprinkling changes the subtle proportions of *sattva*, *rajas*, and other material constituents in the grains. Such a transformation is beyond observation and is not needed as a speculative explanation. The proper account draws upon the ritual order already known from scripture and upon the Lord's governance of that order.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.86 — Ritual consecrations work through divine ordinance, not a newly produced power**
+
+**Sanskrit mūla**
+
+> विश्वेशाकूतभेदव्यवहितफलदे वैधघण्टापथेस्मिन्  
+> संस्काराणां गतार्था सरणिरपि तथा मन्त्रणप्रोक्षणाद्यैः ।  
+> राजेच्छोपात्तभोग्यप्रभृतिनियमवत् तत्र कार्य्यान्तरादिः  
+> सत्त्वादीनां गुणानां विपरिणतिभिदां तत्फलं केचिदूचु: ॥ ८६ ॥
+
+**English translation of the verse**
+
+In the Vedic royal road in which remote fruits are granted through particular determinations of the Lord's will, the efficacy of ritual consecrations produced by mantra-recitation, sprinkling, and the like is explained in the same way. Their fitness for later ritual use is fixed by divine ordinance, like objects assigned for use by a king's will. Some say instead that these acts produce special transformations in sattva and the other guṇas, but such an additional construction is unnecessary.
+
+**English translation of the commentary**
+
+Sacrifices contain many auxiliary acts. Grain is sprinkled; milk or other substances may be addressed with mantras; objects are ritually prepared before they can be used in later stages. Mīmāṃsakas often say that sprinkling or mantra-recitation produces a new *saṃskāra* or deposited power in the object, making it fit for the subsequent rite. This is the *ādheya-śakti* theory.
+
+Svāmi does not admit a newly created occult property in the grain or other material. The Vedic injunction itself, as an expression of the Lord's will, determines that grain which has undergone the prescribed sprinkling is the grain fit for the next ritual operation. Un-sprinkled grain is not to be substituted, not because a mysterious invisible substance has been injected into it, but because the divine ordinance fixes the qualification for the ritual sequence.
+
+The analogy is royal assignment. A king may designate particular houses, vehicles, provisions, or other goods for particular servants. The objects need not acquire a new physical power; the king's authoritative will establishes who may use what. In the same way, the Lord's revealed ordinance establishes ritual eligibility.
+
+Some interpreters try to give the effect a physical or guṇa-theoretical account, saying that sprinkling increases sattva in the grain and thereby makes it suitable. Svāmi regards such a postulate as unnecessary when the revealed divine ordinance already explains the restriction.
+</details>

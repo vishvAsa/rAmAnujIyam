@@ -345,3 +345,73 @@ title = "067 वाक्यार्थो यस्त्वपूर्वो
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.292. Buddhi-sara, verse 67**
+
+**Mūla — Devanāgarī**
+
+> वाक्यार्थो यस्त्वपूर्वो न खलु किमपि तद्व्याप्यमस्मिन् पदादौ  
+> साङ्गत्यं बोधकत्वादधिकमनुमितौ ग्राह्यमत्रैतदेव ।  
+> वक्तृज्ञानानुमानादिकमपि न भवेदन्ततो व्याप्त्यभावात्तत्तल्लिङ्गाप्रतीतावपि मतिजननाद्वक्त्रभावाच्च वेदे ॥ ६७ ॥
+
+**Translation of the verse**
+The unprecedented meaning of a sentence cannot be shown to be pervaded by anything found in its words, nor can the required connection be taken to be more than their power to convey that meaning. What belongs to inference is a further relation. Nor can verbal knowledge finally be reduced to inference of the speaker's cognition: the required concomitance is lacking, sentences produce understanding even without apprehension of the alleged inferential marks, and the Veda has no human speaker.
+
+**Translation of Vedānta Deśika's commentary**
+Having explained the six-turn procedure as a form of activity involving genuine and seeming proofs, the author now begins to establish that inferences proposed to account for knowledge from sentences are merely semblances of inference. He considers theories imagined by various thinkers following Buddhist assumptions, and the inferences to a speaker's cognition proposed by the Prābhākaras and Vaiśeṣikas. The opening expression is “The meaning of a sentence.” Buddhists and Vaiśeṣikas say that all sentence-knowledge is inferential; the Prābhākaras say this only of ordinary, human sentences.
+
+We ask: exactly how is inference supposed to take place? Suppose the inference is stated thus: “The disputed words must be preceded by cognition of a relation among the things they recall, because they are words.” This does not prove any particular relation. If the intended conclusion specifies a certain relation of recalled meanings, or asserts possession of that particular relation, then the relation has not yet been established; how could universal concomitance with it be known? If it is established through the very sentence whose cognitive force is in question, there is mutual dependence. There is also deviation in the case of words learned merely by rote without knowledge of their meanings. Such words are not preceded by an understanding of how recalled objects are related.
+
+Perhaps the reason should be restricted to words whose meaning has been learned. But what is this learning? If it is the grasp of a word's power to denote, the combination of words itself establishes the sentence-meaning. What need remains for the artificial construction of an inference? Ordinary speakers understand the meaning directly from the sentence.
+
+If the opponent says that an inference occurs first and that the later understanding of sentence-meaning is merely a restatement of its result, that is not observed. When a sentence is uttered, people do not undergo two successive understandings of the same content. The answer to the Prābhākara is therefore that in the world, just as in the Veda, sentence-meaning is grasped through the sentence itself. The Vaiśeṣika view likewise contradicts direct experience: everyone engaged in communication observes that meaning arises directly from words. The proposed additional steps are also needlessly complicated. To recognize that a word conveys an object is a simpler account than to imagine an inference to the speaker's cognition and then a further awareness of what that cognition concerns.
+
+The difference in the kind of relation involved also makes these distinct means of knowledge. The relation relevant to a word is its conveying power (*bodhakatva*), while the relation indispensable to an inference is invariable concomitance (*vyāpti*). This is the force of “The connection.” The author then collects and clarifies the arguments with “Inference of the speaker's cognition.” Alternatively, the preceding criticism specifically refuted an inference from a sentence to its meaning, while the present expression rejects an account in which an inference to the speaker's understanding precedes comprehension. On that reading there is no repetition. The earlier explanation used the shared logic of the objections to Buddhists, Prābhākaras, and Vaiśeṣikas, which is legitimate.
+
+The essential reason for the rejection is “Because concomitance is absent.” The author adds “Even without recognition of the several marks,” for sentence-meaning is frequently understood without awareness of any of the inferential signs advanced by these schools. A further objection specifically to the Vaiśeṣika account is “And because the Veda lacks a speaker.” The supposition that a universal creator can be proved by inference has already been rejected. Thus concludes the independence of testimony from inference (67).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 67 — Against the view that language yields no new awareness**
+
+An opponent proposes that only perception is immediate experience and that inference and verbal understanding merely combine impressions of what has already been separately experienced. Two previously formed impressions may become active at once, producing the appearance of a new cognition, though nothing new has actually been learned. In that way, the opponent says, both inference and verbal cognition would be special forms of memory.
+
+**Reply:** An inference discloses a previously unsettled fact about the object under discussion; a sentence can disclose a relation or matter not previously known by the hearer. These are not exhausted by the independent bits of earlier experience that helped make the cognition possible. Their results therefore differ from mere recollection. A person can recollect smoke and fire separately without knowing that fire exists on a particular remote mountain. Similarly, knowing the separate meanings of words does not itself amount to knowing the whole fact communicated by a previously unheard sentence.
+
+The opponent cannot dismiss such new awareness by referring to its dependence on remembered vocabulary, for almost every acquired capacity operates with earlier impressions. The decisive distinction is between bringing back an already known content and newly determining a relation or fact. The commentator directs attention to what actually becomes manifest in inference and verbal cognition rather than to a simplified theory of their contributing causes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.67 — Śabda is an independent pramāṇa**
+
+**Sanskrit mūla**
+
+> वाक्यार्थो यस्त्वपूर्वो न खलु किमपि तद्व्याप्यमस्मिन् पदादौ  
+> साङ्गत्यं बोधकत्वात् अधिकमनुमितौ ग्राह्यमत्रैतदेव ।  
+> वक्तृज्ञानानुमानादिकमपि न भवेत् अन्ततो व्याप्त्यभावात्  
+> तत्तल्लिङ्गाप्रतीतावपि मतिजननात्, वक्त्रभावाच्च वेदे ॥ ६७ ॥
+
+**English translation of the verse**
+
+The sentence-meaning that is newly known is not something for which, in the word or sentence, there exists some inferential mark invariably pervaded by that meaning. In inference a relation in addition to mere capacity to convey—namely pervasion—must be apprehended; here only the word's capacity to convey is required. Nor can one first infer the speaker's cognition and so on, for ultimately the requisite pervasion is absent; moreover verbal cognition arises even without apprehension of such an inferential sign, and in the Veda there is no speaker.
+
+**English translation of the commentary**
+
+Having established inference as a pramāṇa, Svāmi now begins the establishment of verbal testimony, *śabda*, as a pramāṇa. The preceding verse mentioned *ṣaṭpakṣī*, explaining that in regulated controversy even a defective proof may temporarily be tolerated by the moderator. Beginning with this verse and continuing through verse 123, the nature of śabda-pramāṇa is examined. Here Svāmi first establishes that śabda is a means of knowledge distinct from inference.
+
+The Prābhākaras, one school of Mīmāṃsā, attribute independent pramāṇa-status only to the Veda. They do not accept ordinary human sentences as an independent pramāṇa; rather, they hold that from speech one infers the speaker's intended meaning. Among the logicians, the Vaiśeṣikas likewise do not recognize śabda as an independent pramāṇa, and Buddhists too deny it an independent status.
+
+The meaning obtained from a sentence is not obtained beforehand through some other cognition. It is therefore called *apūrva*, something newly known. It is not reached by inference or another pramāṇa. Because verbal testimony discloses such a previously unknown object, śabda must be an independent pramāṇa.
+
+If one says that the sentence-meaning is inferred, there must be a relation of pervasion between some inferential reason and that sentence-meaning. But no such inferential reason is present. Even if one proposes some candidate reason, there is no established *vyāpti* connecting it with the sentence-meaning. Without cognition of pervasion, how could the sentence-meaning be inferred?
+
+Further, for a word to produce cognition it is enough that the word possess its natural power of making its meaning known, *bodhakatva*. In inference, by contrast, the relation of pervasion must be apprehended. Since verbal cognition arises even without apprehending such an inferential relation, the cognition produced by speech is not merely an inferential cognition.
+
+Nor can one, as the Prābhākaras propose, first infer the speaker's cognition or intention from the words and then, through that, arrive at the sentence-meaning. They themselves do not maintain this account for the Veda, because in their doctrine the Veda has no human speaker. They also hold that worldly sentences merely restate what is already otherwise known, but this too is untenable. There is neither an inferential sign for the speaker's cognition nor a known pervasion capable of establishing it. In ordinary experience, when a competent hearer hears a sentence, verbal cognition arises without first cognizing a sign and its pervasion. Therefore the claim that verbal cognition is included within inference is incorrect. Further details are to be learned from works such as the *Nyāyakusumāñjali*.
+</details>

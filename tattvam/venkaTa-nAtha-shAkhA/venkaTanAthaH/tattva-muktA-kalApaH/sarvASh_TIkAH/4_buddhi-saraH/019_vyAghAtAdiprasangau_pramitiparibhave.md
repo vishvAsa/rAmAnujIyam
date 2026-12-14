@@ -605,3 +605,140 @@ title = "019 व्याघातादिप्रसङ्गौ प्रम
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.244. Buddhi-sara, verse 19**
+
+**Mūla — Devanāgarī**
+
+> व्याघातातिप्रसङ्गौ प्रमितिपरिभवे मानतोऽमानतो वा  
+> मानान्मानस्य सिद्धौ स्वतदितरपरित्राणामेकप्रवृत्त्या ।  
+> साधीयानेष पन्थास्समयिभिरखिलैरर्थ्यतां सार्थनीत्या  
+> नो चेदुच्छिन्नलोकव्यवहृतिनियमाः कामचाराः कथास्स्युः ॥ १९ ॥
+
+**Translation of the verse**
+
+If valid cognition is overthrown through a valid means of knowledge, or through something invalid, contradiction and unwelcome consequence respectively arise. When a means of knowledge is established by another means, the single operation of cognition can secure both itself and the other without infinite regress. This superior path should be accepted by all philosophical schools, as travellers in a company accept a common road. Otherwise disputations, with every rule of ordinary communication destroyed, would become arbitrary exercises.
+
+**Translation of Vedānta Deśika's commentary**
+
+An opponent raises the following objection. The establishment of an object of knowledge must depend upon a means of valid knowledge. But a means of knowledge that is not itself established cannot establish anything. Is its validity established by itself or by something else? In the first case, there is self-dependence; in the second, there is infinite regress. Since no valid means of knowledge can consequently be established, there can be no objects to be known, no knowers, and no transactions of knowledge whatsoever. The author responds “Contradiction.”
+
+The answer is as follows. Is the denial of valid cognition supported by a valid means of knowledge or by something invalid? In the former case there is self-contradiction: the argument denies **every** means of knowledge while employing **some** means of knowledge for that denial. An opponent notes that we ourselves sometimes admit that one means of knowledge is corrected by another in such cases as the established rules concerning introductions and subsequent qualifications in Vedic ritual interpretation. True; but these corrections do not abolish **all valid means** of knowledge, which alone would generate the contradiction. They concern some specific apparent evidence that conflicts with a stronger consideration.
+
+“But how can an actually valid means of knowledge be defeated at all?” Its quality of validity is not removed as though the evidence genuinely possessed it throughout. Rather, we demonstrate that, in its apparent determination of a particular matter, it is not valid when it conflicts with stronger evidence. Our present objection is solely to the attempted overthrow of the entire class of means of knowledge.
+
+In the latter alternative—denial based on something invalid—both self-contradiction and uncontrolled consequences follow. If an invalid means could disprove a valid one, the opponent's denial itself could be discredited by any other invalid cognition; each rival could dismiss every thesis, and mistakes concerning snakes and other things could overthrow the true cognition of a rope. Why then does the accurate awareness of a piece of ground or rope remove an earlier apparent snake? Because the later awareness, whose character is opposed to the earlier erroneous apprehension, obstructs its continuation. The reason a snake is here called unreal is not that some merely erroneous cognition has denied it; if that were sufficient, a rope too might be denied by an erroneous apprehension. The correction succeeds because a **valid cognition** of the substrate's actual nature has arisen.
+
+Similarly, merely being contradicted by invalid cognition cannot make a valid cognition itself false. The author's reasoning is also expressed in the following verses:
+
+> अप्रमाणतयाऽभीष्टान्न बाधस्तर्कतः क्वचित् ।  
+> अनुग्राह्यप्रमाणानामभावे परिगृह्यते ॥
+>
+> “No contradiction is established simply by hypothetical reasoning admitted to be invalid; such reasoning is employed only to assist valid means of knowledge when their need arises.”
+
+> प्रसञ्जनीयधर्मस्य मानसिद्धो विपर्ययः ।  
+> प्रमाणं भवति क्वापि प्रसञ्जकविपर्यये ॥
+>
+> “Sometimes a negation established by valid cognition of the property alleged in a reductio becomes evidence against the consequence that was meant to be forced.”
+
+Thus attempts to overthrow valid cognition, whether relying upon something valid or something invalid, encounter contradiction and excessive consequences.
+
+As for the dilemma whether a means of knowledge is established by itself or another, the author answers: **both occur according to observation**. The two defects of self-dependence and infinite regress are avoided because one cognitive operation can establish what concerns itself and what concerns something else. This is the import of “by means of knowledge.” We do not propose that validity arises from something invalid, nor do we insist on its being established by any arbitrary device; it is established through valid cognition.
+
+Where the individual cognitions differ, the validity of one cognition can be known through another—for example, in recognizing “I saw this” or resolving “I shall see this.” But where an awareness apprehends the **general character** of valid cognition as such, or the general character of its instrument, the same act can ascertain the entire class, including itself, without requiring an endless sequence. Just as language can speak of language and a word can be included under the class of words it names, cognition can establish itself along with the other members of its class. There is therefore no regress or illicit dependence.
+
+The opponent objects: if something can establish itself along with other things, should not invalid cognition be permitted to refute itself and other cognitions by the same principle? No, because self-establishment and establishing something else work only where the content is **not self-contradictory**. To illustrate:
+
+> अहं सत्यं वदामीति स्वोक्तिः स्वपररक्षिणी ।  
+> न कदाचिद्वदामीति वादस्तु स्वोक्तबाधितः ॥
+>
+> “The assertion ‘I speak the truth’ is capable of upholding itself and other assertions; the assertion ‘I never speak’ is contradicted by its own utterance.”
+
+> मानस्थापकमानस्य मानसंक्षोभकस्य च ।  
+> गतिरेवमिति प्रेक्ष्य गहनां कुहनां त्यज ॥
+>
+> “Observe that such is the course of the cognition establishing valid knowledge and that of the argument unsettling it; abandon these deeply tangled pretences.”
+
+The author asks every school to acknowledge this unavoidable condition: “This is the better path.” “All schools” includes defenders of valid knowledge as well as those professing to overturn it. Even a merely conventional ordering of means of knowledge must from time to time rely upon this manner of establishing a class including the very cognition by which it is apprehended. Indeed the opponent himself accepts an analogous structure in the arguments intended to establish falsity and similar properties.
+
+“Let it be accepted” means that the position ought to be recognized. “Like a company of travellers” admits several interpretations. As in the sentence “Every word used by a learned speaker is meaningful,” the words *within that very sentence* are also meaningful, so the operation covers itself as well as the rest. Or let the opponent consider whether his entire philosophical undertaking is meaningful or meaningless. If meaningless, why labour to prove his view or refute another? If meaningful, is its meaningfulness an object established by some valid means of knowledge, or not? If not, it remains unestablished. If so, he has conceded a valid means of knowledge.
+
+There is a further image. Travellers proceeding on a pilgrimage, although they have different private aims, share enough of a purpose to go together along a road without obstructing each other. Similarly, scholars holding incompatible doctrines must nevertheless proceed without destroying such common rules of ordinary and disciplined inquiry as “objects are established through means of knowledge.”
+
+If they refuse, “disputations would be arbitrary.” By “disputations” the author means debates, contentious arguments, and mere objections (*vāda, jalpa, vitaṇḍā*). They would no longer be governed by the conventions of life and reasoning, or the distinctions between what ought and ought not to be said or done. They could reach no ascertainment of truth. Alternatively, “disputations” indicates proof and refutation themselves, which would become unrestricted performances, indifferent to whether their propositions were established or unestablished.
+
+“But,” asks the radical sceptic, “what undesirable consequence arises for someone seeking to unsettle everything if debate too is unsettled?” Is there anything that **you** regard as undesirable, or nothing? If nothing, you have no business objecting to rival positions with claims such as “It is neither existent nor nonexistent.” If something, then your very statement has already supplied the unwelcome consequence defeating your theory. Thus ends the refutation of the claim that no valid means of knowledge is possible, and the associated rejection of theories of appearance of the nonexistent without a real substratum or explanatory condition (verse 19).
+
+**Textual note:** The supplied commentary transcript omits the opening mūla of this verse. The mūla is restored from the independently available *Buddhi-sara* root text; the compound व्याघातातिप्रसङ्गौ follows the sense explicated by the commentary.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 19, conclusion: The necessity of admitting valid cognition**
+
+**Sanskrit root verse (independent Rāmānujīyam Devanāgarī recension; readings require collation with the Kannada print):**
+
+> व्याघातादिप्रसङ्गौ प्रमितिपरिभवे मानतोऽमानतो वा मानान्मानस्य सिद्धौ स्वतदितरपरित्राणमेकप्रवृत्त्या । साधीयानेष पन्थास्समयिभिरखिलैरर्थ्यतां सार्थनीत्या नोचेदुच्छिन्नलोकव्यवहृतिनियमाः कामचाराः कथास्स्युः ॥ १९ ॥
+
+**English translation of the root verse:** If valid knowledge is rejected, contradiction follows whether the rejection appeals to a valid means or not. Once an instrument of knowledge is accepted, its capacity to establish both itself and other objects should be understood consistently. This straightforward method is preferable for every philosophical school; otherwise ordinary regulated discourse collapses into arbitrary assertion.
+
+
+
+Whether valid cognition is denied by a valid means or an invalid one, contradiction and over-extension result. Whoever announces the decision that “there is no means of valid knowledge” must have arrived at it through some means of knowledge or through an invalid means. If it was reached by a valid means, its very use establishes the existence of valid means and contradicts the statement that none exist. If the decision was reached through an invalid means, anyone may assert anything whatever, and neither the establishment of one's own doctrine nor the refutation of another's becomes possible. Consequently the difference between valid and invalid means is indispensable.
+
+The author then answers the dilemma posed at the beginning. Since cognitions are intrinsically valid (*svataḥ-prāmāṇya*), the validity of knowledge, including its relation to its object, can be established through its own manifestation. The principle that knowledge reveals itself and its object (*svapara-nirvāhakatva*), explained earlier, avoids the alleged infinite regress. Validity therefore does not depend upon a new and separate certification at each stage.
+
+All the philosophical schools must accept at least this much. The verse bids them follow *sārtha-nīti*, the arrangement observed by travelers in a caravan. Travelers who journey together to another region for commerce and other distinct purposes still have to abide by mutually protective regulations; the difference in their private aims does not eliminate that necessity. In the same manner disputants must preserve the common rules that make discussion possible. If the settled conventions of the world were destroyed, anyone could speak arbitrarily and debate would lose its value altogether. To accept these ordinary rules is already to leave no room for the thesis that everything is void.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.19 — Denying all pramāṇa destroys the very act of denial**
+
+**Sanskrit mūla**
+
+> व्याघातातिप्रसङ्गौ प्रमितिपरिभवे मानतोऽमानतो वा  
+> मानान्मानस्य सिद्धौ स्वतदितरपरित्राणमेकप्रवृत्त्या ।  
+> साधीयानेष पन्थाः समयिभिरखिलैः अर्थ्यतां सार्थनीत्या  
+> नो चेत्, उच्छिन्नलोकव्यवहृतिनियमाः कामचाराः कथाः स्युः ॥ १९ ॥
+
+**English translation of the verse**
+
+If valid cognition is overthrown either by a pramāṇa or by what is not a pramāṇa, contradiction and over-extension follow. If a pramāṇa is established by a pramāṇa, a single operation can secure both itself and another. This is the sounder path and should be accepted by all theorists, on the principle by which a meaningful whole establishes the meaningfulness of its members. Otherwise the rules governing ordinary conduct are cut off and debates become arbitrary exercises of whim.
+
+**English translation of the commentary**
+
+Having rejected the Madhyamika doctrine that sheer emptiness is the truth and that the appearing world is produced by *saṃvṛti*, Svāmi now rejects the more radical denial of any stable distinction between *pramāṇa* and *prameya*, means of knowledge and objects known.
+
+The objector argues that there is no such thing as a pramāṇa. If a pramāṇa establishes itself, the defect of self-dependence (*ātmāśraya*) arises: how can a thing establish itself? If it is established by another pramāṇa, that second pramāṇa requires a third, and so on without end, producing *anavasthā*. Hence there is no pramāṇa; consequently there is no independently established *prameya* either.
+
+Svāmi replies: if you deny pramāṇa by means of a pramāṇa, the denial contradicts itself, because it relies on exactly what it seeks to reject.
+
+The objector says: we deny pramāṇa by means of a cognition that is not a pramāṇa.
+
+Then the denial itself is invalid. A non-pramāṇa cannot establish the non-existence of pramāṇa. The attempted negation collapses and pramāṇa remains unaffected. One cannot reply by saying that in rope-snake illusion an invalid cognition sublates a real rope: the erroneous snake-cognition does not actually destroy the existence of the rope. Similarly, a non-pramāṇa cannot really destroy the validity of pramāṇa.
+
+The objector returns to the original dilemma. If a pramāṇa is established by a pramāṇa, is it established by itself or by another? The first seems self-dependent, the second produces infinite regress.
+
+The answer is that experience supports both self-manifestation and manifestation of another in the appropriate sense. We accept *sva-para-nirvāhakatva*, the capacity of one thing to account for itself and another. A lamp illuminates other objects without requiring another lamp to illuminate it; cognition illuminates its objects and also manifests itself. Likewise there is no rule that a pramāṇa must always require a numerically different pramāṇa to establish its validity. Thus no infinite regress follows.
+
+All systems should accept this path. Otherwise every pramāṇa would require another pramāṇa for its establishment and the series would never terminate.
+
+The phrase **सार्थनीत्या** is explained by a linguistic analogy. When one says:
+
+> विपश्चित् प्रयुक्तः सर्वोऽपि शब्दः सार्थकः
+
+“Every word used by an intelligent speaker is meaningful,”
+
+the very words contained in that universal statement are themselves covered by its content; one does not require a separate statement to establish their meaningfulness. Likewise, a pramāṇa can in one operation establish another and also stand established in the relevant sense.
+
+The phrase also admits another explanation. A *sārtha* is a caravan or group of travelers. People traveling together on pilgrimage may hold differing views in many matters, yet agree on enough common practical principles to proceed without conflict toward their shared destination. Likewise philosophers with mutually opposed doctrines should at least agree that objects are established through means of knowledge and that inquiry must respect the pramāṇa-prameya distinction.
+
+If this structure is abandoned, there is no rule governing what should be accepted, rejected, asserted, or left unsaid. The forms of philosophical discussion—*vāda*, *jalpa*, and *vitaṇḍā*—would become arbitrary. *Vāda* is debate for the sake of knowing truth; *jalpa* is disputation aimed at victory; *vitaṇḍā* is criticism of another's position without establishing one's own. All these forms of inquiry become meaningful only if some regulated distinction between pramāṇa and prameya is accepted.
+
+Thus, with verses 18 and 19, the Madhyamika position is rejected.
+</details>

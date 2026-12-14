@@ -136,3 +136,68 @@ title = "073 स्याद् दुःखाभावमात्रम्"
 न हि [[शब्द-प्रयोगम् आखाद्|शब्द-प्रयोग-मात्राद्]] उपचार-सहाद् अतत्त्वं निश्चाययितुं शक्यत इति [[भाव|भावः]] ॥  
 इति सुख-दुःखोदासीन-रूपावस्था-त्रय-सिद्धिः ॥ ७३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.433. Guṇa-sara, verse 73**
+
+**Mūla — Devanāgarī**
+
+> स्याद् दुःखाभावमात्रं सुखमभिदधतो वैपरीत्यप्रसक्तिः  
+> स्वापादौ दुःखसिद्धिर्न यदि सुखमपि ह्यत्र नैवास्ति तादृक् ।  
+> शीतोष्णातीतनीतेर्द्वितयसमधिकावस्थितिर्दुस्त्यजाऽतस्तत्तच्छब्दप्रयोगेष्वनियतिरुचितैस्संघटेतोपचारैः ॥ ७३ ॥
+
+**Translation of the verse**
+If pleasure were merely the absence of pain, then, conversely, the absence of pleasure would have to be pain. If one says there is no pain in dreamless sleep despite its absence of pleasure, neither is there the relevant pleasure simply because pain is absent there. Just as one recognizes a state neither hot nor cold, there is a state beyond pleasure and pain. Figurative uses of the corresponding words are readily explained.
+
+**Translation of Vedānta Deśika's commentary**
+An objector proposes that, in keeping with the rejection of unnecessary categories, pleasure should be reduced to the mere absence of pain. Deśika meets this with a counterexample: on that logic the absence of pleasure would also constitute pain. Consider dreamless sleep. One cannot infer that the sleeper actually suffers merely because a particular pleasure is not then experienced. Equally, one cannot infer the positive presence of pleasure from the fact that pain is absent. Deep sleep thus provides a third experiential condition, in which the relevant manifestations of both pleasure and pain are absent. This resembles the recognized distinction among hot touch, cold touch, and touch which is neither hot nor cold. The state of sleep free of both positive and negative feelings cannot reasonably be abolished merely to protect an overly simple twofold classification. What, then, of customary expressions that call the removal of a burden “pleasure,” or call the absence of a previously enjoyed pleasure “pain”? Such language may be figurative. There are countless contextually appropriate secondary usages, and the mere existence of a word or colloquial predication never suffices to establish a rigid and exceptionless metaphysical equivalence. Thus pleasure, pain, and neutrality are distinguishable experiential conditions.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 73 — Pleasure is not simply the absence of pain**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> स्याद् दुःखाभावमात्रं सुखमभिदधतो वैपरीत्यप्रसक्तिः स्वापादौ दुःखसिद्धिर्न यदि सुखमपि ह्यत्र नैवास्ति तादृक् । शीतोष्णातीतनीतेर्द्वितयसमधिकावस्थितिर्दुस्त्यजाऽतस्तत्तच्छब्दप्रयोगेष्वनियतिरुचितैस्संघटेतोपचारैः ॥ ७३ ॥
+
+**English translation of the root verse:** If pleasure were nothing but the absence of pain, the converse absurdity would follow. If there is no established pain in sleep, that absence by itself proves no positive pleasure. As there are states beyond the opposition of hot and cold, so too one cannot reject conditions beyond the mere pair of pleasure and pain. Context-dependent usages are sometimes figurative.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Pleasure (*sukha*) is sometimes explained as no more than absence of suffering. Were this sufficient, one might equally assert the converse—that suffering is simply the absence of pleasure. A distinction is demanded by experience. If deep sleep is invoked as the condition in which pleasure is absent without manifest pain, it also shows a condition in which pain is absent without the ordinary manifest experience of pleasure. The same example cannot establish one identification while excluding the parallel one.
+
+Just as touch can be described through warmth, coolness, and a condition that is neither felt as warm nor cool, one must recognize states of pleasure, pain, and indifference or neutrality. A third experiential condition is not reducible to the bare negation of only one of the two others. Therefore pleasure and suffering are differentiated conditions of cognition and cannot be collapsed into each other's absences.
+
+**Objection:** When a person puts down a heavy load he experiences happiness because a pain has ceased. **Reply:** In such cases ordinary speech may apply a term because of an associated condition or a figurative transfer. A miser may call even an enjoyable experience distressing because he resents its expense. These flexible usages do not establish the definition of pleasure. Once the relevant experiential differences are independently understood, unusual expressions can be interpreted in their contexts without making all happiness identical to nothing but an absence of pain.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.73 — Pleasure is not merely absence of pain**
+
+**Sanskrit mūla**
+
+> स्यात् दुःखाभावमात्रं सुखमभिदधतो वैपरीत्यप्रसक्ति:  
+> स्वापादौ दुःखसिद्धिर्न यदि, सुखमपि ह्यत्र नैवास्ति तादृक् ।  
+> शीतोष्णातीतनीतेः द्वितयसमाधिका - वास्थितिर्दुस्त्यजाऽतः  
+> तत्तच्छब्दप्रयोगेष्वनियतिरुचितैः संघटेतोपचारैः ॥ ७३ ॥
+
+**English translation of the verse**
+
+If pleasure were merely absence of pain, the reverse definition—pain as absence of pleasure—would be equally available. If deep sleep is cited as a case in which pain is absent, pleasure of the ordinary sensory kind is absent there as well. Just as a tactile state may be neither hot nor cold, a condition distinct from both pleasure and pain must be admitted. Uses in which the absence of one is called the other can be explained as secondary usage.
+
+**English translation of the commentary**
+
+The pūrvapakṣin suggests that pleasure need not be a positive state: perhaps it is simply absence of pain. Svāmi answers that the proposal is reversible. One could with equal reason say that pain is merely absence of pleasure. Neither definition captures experience.
+
+Deep sleep is invoked because people later report, **सुखम् अहम् अस्वाप्सम्**, “I slept happily.” The commentary explains that ordinary worldly pleasure and pain are not both manifest there in their usual object-directed forms. The self's own natural bliss is a different matter. Thus deep sleep does not prove that ordinary pleasure is nothing but absence of pain.
+
+An analogy is given with touch: there are states that are neither hot nor cold. In the same way, there can be a condition not characterized by the ordinary manifest pleasure or pain of waking experience. This possibility blocks any attempt to define each simply as absence of the other.
+
+When ordinary language calls freedom from pain “happiness,” or the absence of happiness “misery,” such usage can be taken secondarily (*upacāra*). Pleasure and pain themselves remain genuinely distinguishable positive modes.
+</details>

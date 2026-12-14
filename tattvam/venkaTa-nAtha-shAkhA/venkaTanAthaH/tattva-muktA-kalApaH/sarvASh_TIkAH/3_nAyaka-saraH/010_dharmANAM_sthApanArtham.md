@@ -496,3 +496,146 @@ title = "010 धर्माणां स्थापनार्थम्"
 
 इति च स्मर्यते इति ॥ १० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.155. Nāyaka-sara, verse 10**
+
+**Mūla — Devanāgarī**
+
+> धर्माणां स्थापनार्थं स्वयमपि भजते शासिता शासनं स्वं  
+> स्वस्यापि प्रत्यवायानभिनयति नृणां पापभीतिं विधित्सुः ।  
+> शुद्धैस्स्वेच्छावतारैर्भजति सुलभतां तावतोत्पत्त्यनूक्तिः  
+> प्रोक्तो विष्णुश्शिखायामपि हि स पुरुषः प्राप्ततारार्धभात्रः ॥ १० ॥
+
+**Translation of the verse**
+
+To establish righteous conduct, the sovereign Himself follows His own commandments and even represents Himself as susceptible to adverse consequences, so as to teach human beings fear of wrongdoing. Through His pure, freely chosen descents He becomes accessible; references to His birth mean only this. Even the *Atharvaśikhā* designates Viṣṇu as that Person associated with the half-mātrā of the sacred syllable.
+
+**Translation of Vedānta Deśika's commentary**
+
+It is objected that scripture and tradition repeatedly narrate the Lord's observance of scriptural prescriptions and His enjoyment of their results during His incarnations, suggesting that He too must be subject to karma. The reply begins “for the establishment of duties.” This is established by the declarations:
+
+> न मे पार्थास्ति कर्तव्यम् । धर्मसंस्थापनार्थाय ।
+
+‘O Pārtha, there is no duty incumbent upon Me’; ‘for the establishment of dharma.’
+
+The text:
+
+> जनितेन्द्रस्य जनितोत विष्णोः ।
+
+‘Producer of Indra and also of Viṣṇu,’
+
+is intended to praise an article offered in worship. Yet the *Atharvaśikhā* says:
+
+> ब्रह्मविष्णुरुद्रेन्द्रास्ते सर्वे संप्रसूयन्ते ।
+
+‘Brahmā, Viṣṇu, Rudra, and Indra are all born,’
+
+which seems to put Bhagavān among the generated beings and therefore to prescribe contemplation of another cause. The verse responds “through pure ... descents.” These incarnations are not products of karma and do not consist of ordinary material embodiment. The purpose of recalling His appearance for the sake of accessibility is precisely to enjoin contemplation of the very same universal Cause.
+
+The author confirms this meaning from the *Atharvaśikhā*'s explanation of *oṃ*, saying “He is declared.” Having assigned distinct letters and their corresponding deities to the three measures of the praṇava, it teaches that its fourth, half-measure, represents all sounds and has the Supreme Person as its deity. That Person is Janārdana, already named in the statements about creating, preserving, and withdrawing the universe. Revelations describe the appearance of that Person in various colours:
+
+> तस्य हैतस्य पुरुषस्य रूपं यथा माहारजनं वासः । यथा पाण्ड्वाविकम् । यथेन्द्रगोपः ।
+
+‘The form of that Person is like cloth dyed yellow, like white wool, like an indragopa insect.’
+
+This diversity is also manifest in descriptions of the universal form in the *Bhārata* and other works. Tradition says:
+
+> भगवानिति शब्दोऽयं तथा पुरुष इत्यपि । निरुपाधी च वर्तेते वासुदेवे सनातने ॥
+
+‘The designation Bhagavān, and likewise the designation Puruṣa, apply without qualification to the eternal Vāsudeva.’ Thus ends verse 10.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 10 — Divine incarnations are voluntary, not karmically imposed births (scans 191–192)**
+
+The Lord is the giver of dharma and the ruler over all beings. Yet he himself descends among them and follows the disciplines which he has prescribed, in order to make those disciplines effective and intelligible in the world. The Bhagavad Gītā says:
+
+> **धर्मसंस्थापनार्थाय सम्भवामि युगे युगे।**
+>
+> “For the establishment of dharma I manifest myself age after age.”
+
+Some divine incarnations even speak of their own earlier transgressions or outwardly exhibit concern over the possible consequences of conduct. The commentator understands such expressions as **exemplary enactments (*abhinaya*)** intended to awaken moral caution among ordinary human beings. They do not mean that the Supreme is truly controlled by unexpiated actions or that his divine being has been stained by actual bondage.
+
+The Lord assumes a form through **his own free divine resolve**, thereby becoming readily accessible to devotees. This is quite unlike a living being's compulsory embodiment through accumulated karma. Accordingly the passages which speak of the Lord's several appearances or births must be understood along with declarations that, though unborn, he manifests in many forms:
+
+> **अजायमानो बहुधा विजायते।**
+>
+> “Though unborn, he manifests in many ways.”
+
+The Atharvaśikhā is also invoked for its description of the supreme Puruṣa, identified with Viṣṇu, as the divinity of the final half-measure of the sacred syllable. The same tradition does not require the births of divine embodiments to be understood as those of a constrained mortal. Thus divine manifestations preserve their voluntary, pure character. Verse 10 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.10 — The Lord’s incarnations do not imply karmic subjection**
+
+**Sanskrit mūla**
+
+> धर्माणां स्थापनार्थं स्वयमपि भजते शासिता शासनं स्वम्  
+> स्वस्यापि प्रत्यवायान् अभिनयति नृणां पापभीतिं विधित्सुः ।  
+> शुद्धैः स्वेच्छावतारैर्भजति सुलभतां तावतोत्पत्त्यनूक्तिः  
+> प्रोक्तो विष्णुः शिखायामपि हि स पुरुषः प्राप्ततारार्धमात्रः ॥ १० ॥
+
+**English translation of the verse**
+
+Though He Himself is the ruler, for the establishment of dharma He observes His own ordinance. Wishing to produce in human beings fear of sin, He even enacts as though transgression would bring consequences upon Himself. Through pure incarnations assumed solely by His own will He makes Himself easily accessible; scriptural statements of His “birth” merely refer to this. And in the Atharvaśikhā too, Viṣṇu, that very Puruṣa, is taught as the deity of the half-mātrā attained at the culmination of the praṇava.
+
+**English translation of the commentary**
+
+The preceding verse established that Viṣṇu-Nārāyaṇa is the Supreme Reality. This verse raises and removes another doubt concerning His supremacy.
+
+**Syntactical explanation.** Though He is **स्वयं शासिता**, Himself the ruler of all moving and unmoving beings, He **स्वं शासनं भजते**, observes His own command in the form of Śruti, Smṛti, and the like, **धर्माणां स्थापनार्थम्**, for the establishment of dharma. Desiring **नृणां पापभीतिं विधित्सुः**, to produce in human beings fear of sin, He **स्वस्यापि प्रत्यवायान् अभिनयति**, behaves as though even He would incur sinful consequences from transgression. By **शुद्धैः स्वेच्छावतारैः**, pure, non-material incarnations assumed solely by His own will, He **सुलभतां भजति**, becomes easily accessible. Thus scriptural statements of His origination are merely **उत्पत्त्यनूक्तिः**, references to such voluntary manifestation, not to karmically compelled birth. And **शिखायामपि**, in the Nārāyaṇa Atharvaśikhā Upaniṣad, **सः पुरुषः विष्णुः**, that Supreme Puruṣa Viṣṇu, is taught as **प्राप्ततारार्धमात्रः**, the one associated with the final half-mātrā of the praṇava.
+
+Nārāyaṇa, who has been identified as the Supreme Reality, takes incarnations such as Rāma and Kṛṣṇa. As the son of Daśaratha, He performs scripturally enjoined duties. Does this not show that Bhagavān is subject to karma? If so, how can He be the Supreme Person?
+
+The answer is supplied by the Bhagavadgītā itself. Bhagavān says:
+
+> न मे पार्थास्ति कर्तव्यम्
+
+“For Me, O Pārtha, there is nothing that must be done.”
+
+Yet He also says that, for the guidance of the world,
+
+> वर्त एव च कर्मणि
+
+“I nevertheless continue in action,”
+
+and further:
+
+> धर्मसंस्थापनार्थाय संभवामि
+
+“For the establishment of dharma I manifest Myself.”
+
+Therefore Bhagavān's birth is not caused by karma. His observance of scriptural duties in the world is not undertaken for His own purification or benefit. He performs dharma and avoids what is prohibited so that others may learn to practice dharma and refrain from prohibited conduct. He thereby creates in human beings the fear that sin results from transgression. Svāmi establishes this point in many of his works. The expression **स्वस्यापि प्रत्यवायान् अभिनयति** means that Bhagavān behaves as though even He Himself would incur sin if He transgressed a prohibition, so as to teach others by example.
+
+**Question.** The Atharvaśikhā says:
+
+> ब्रह्म विष्णु रुद्रेन्द्रास्ते सर्वे संप्रसूयन्ते
+
+“Brahmā, Viṣṇu, Rudra, Indra - all these are born.”
+
+If even Viṣṇu is spoken of as arising, should not some causal entity other than Him be the true object of meditation?
+
+**Answer.** Bhagavān's “arising” is not the acquisition of a body through karma. It is the voluntary assumption, by His own will, of an *aprākṛta*, non-material divine body. He takes such forms so that He may become easily accessible to His devotees, making meditation upon Him possible and intimate. This is the kind of manifestation intended by the scriptural statement:
+
+> अजायमानो बहुधा विजायते
+
+“Though unborn, He is born in many ways.”
+
+His birth therefore does not compromise His supremacy.
+
+Indeed, the Atharvaśikhā itself reveals Viṣṇu's superiority while explaining the praṇava. The syllable **ॐ** is analyzed as possessing three and one-half *mātrās*. The first three *mātrās* are connected with the three deities commonly spoken of as Brahmā, Viṣṇu, and Rudra, while the remaining half-mātrā is assigned to the Supreme Puruṣa. That Puruṣa is none other than Janārdana, of whom it is said:
+
+> सृष्टिस्थित्यन्तकरणीं ब्रह्मविष्णुशिवात्मिकाम् ।  
+> स संज्ञां याति भगवान् एक एव जनार्दनः ॥
+
+“The one Bhagavān Janārdana alone assumes the designations associated with Brahmā, Viṣṇu, and Śiva in relation to creation, preservation, and dissolution.”
+
+Thus the very revelation that speaks of Viṣṇu's “birth” also, when properly read, establishes the supremacy of Bhagavān Viṣṇu. His manifestations are voluntary divine descents, not karmically produced births.
+</details>

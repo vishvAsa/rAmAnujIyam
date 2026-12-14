@@ -248,3 +248,72 @@ title = "040 तत्र द्वित्वाद्यपेक्षाम
 
 एवञ्च सति [[त तद्|तत्-तद्-]]अपेक्षा-बुद्धि-विषय-तारतम्य-मात्रेण त्रि-चतुर्-आदि-[[व्यवहारो|व्यवहार]] इति परोक्त-द्वित्वादि-निरासः ॥ ४० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.400. Guṇa-sara, verse 40**
+
+**Mūla — Devanāgarī**
+
+> तत्र द्वित्वाद्यपेक्षामतिविषयभिदामात्रमेवास्त्वभीष्टं  
+> द्वित्वाद्युत्पत्तिमूलं यदभिलपसि तद्व्याहृतेरस्तु मूलम् ।  
+> द्वित्वादिप्रागभावैर्ध्रुवमिह हि विना धीविशेषोऽभ्युपेयः  
+> तन्मूलं निर्गुणानां विगणनमपि च स्थापनीयं गुणानाम् ॥ ४० ॥
+
+**Translation of the verse**
+Here, let the difference among the things grasped by the comparative cognition itself account for what is called duality and the rest. What you declare to be the basis for producing duality and so forth can equally be the basis for speaking of them. Apart from alleged prior absences of duality, a distinctive cognition must surely be admitted; and on that basis the enumeration of qualities themselves, though not bearers of further qualities, must also be explained.
+
+**Translation of Vedānta Deśika's commentary**
+Having reported the theory, he rejects separately produced duality and the higher numbers. **“Here”** begins his response. If a cognition of comparison is already directed toward particular distinct things, recognition of the special distinctions in its objects can itself generate the expressions “two,” “three,” and so on. What need is there to imagine further number-qualities produced in the objects? Hence the statement **“What you call the cause of producing duality may be the cause of the verbal usage.”** An attentive cognition cannot be objectless, for it would then cease to be cognition; nor can it concern something irrelevant to the present counting, for then it would not explain the usage being examined. It must therefore have an appropriate particular object, and the distinctions among these objects explain the numerical expressions directly. Someone might claim that the relevant distinguishing factor is the prior nonexistence (*prāgabhāva*) of duality, which supplies a basis for its production. That is unsatisfactory. Since prior nonexistence is beginningless, the suggested procedure risks consequences contrary to the supposed origination of number; and one cannot even specify the prior absence of a duality without intelligibly referring to what that duality is. If the comparative cognition is then redefined as awareness of separate unities in several things, the opponent has himself admitted the distinct objects of awareness needed for the author's explanation. The added numerically qualified entity is still unnecessary.
+
+The author reinforces the case with a counterexample accepted by his opponents: they count qualities, actions, and universals themselves. In Nyāya–Vaiśeṣika, a quality is not in turn the substrate of a further quality, so such things do not possess dualities or triplicities inhering in them in the manner alleged for substances. Nevertheless the opponents routinely speak of **nine substances, twenty-four qualities, five actions, and two universals**. These various numbers cannot all arise through inherence in one common substrate. One may suggest that the expression “twenty-four” applied to qualities borrows the number from a set of substances, or “five” applied to actions borrows it from fingers. But there is no regular connection that would compel only those particular borrowed numbers to be used for those particular groups. A further suggestion is that counting rests on collections of more numerous or fewer distinguishing characteristics. That merely returns us to distinctions presented in the comparative act of cognition; if these were themselves explained by intrinsic numerical qualities, one would simply assume the disputed thesis. Accordingly degrees and varieties of comparison suffice for numerical cognition and usage among substances, just as everyone admits they do among qualities and actions. This concludes the criticism of the opponent's additional qualities of duality, triplicity, and so forth.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 40 — Two-ness requires no independent quality beyond the relevant cognition**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> तत्र द्वित्वाद्यपेक्षामतिविषयभिदामात्रमेवास्त्वभीष्टं द्वित्वाद्युत्पत्तिमूलं यदभिलपसि तद्व्याहृतेरस्तु मूलम् ।  
+> द्वित्वादिप्रागभावैर्ध्रुवमिह हि विना धीविशेषोऽभ्युपेयः तन्मूलं निर्गुणानां विगणनमपि च स्थापनीयं गुणानाम् ॥ ४० ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** In judgments of two or more, it is sufficient to acknowledge the difference of their objects under an act of attentive comparison. What the opponent describes as a separate cause producing duality may instead cause the linguistic and cognitive usage. Even without postulating antecedent absences of twoness and the like, distinct cognitions are required; one should not endlessly multiply qualities to explain their enumeration.
+
+
+If the opponent concedes that the understanding of two distinct items depends upon an *apekṣā-buddhi*, why not take the particular form of this cognition to explain the usage “two”? One first distinguishes “This is one; that is one.” These discrete units are then collected through attention, and one speaks of the pair. If the Vaiśeṣika inserts an additional produced quality of two-ness between the attention and the resulting numerical judgment, the question is what this adds.
+
+The opponent may appeal to the prior absence of two-ness (*prāgabhāva*) as its cause. Yet an absence said to precede production cannot by itself discriminate the particular occasion of production. A determinate cognitive condition must still be supplied. It is simpler, then, to let the accepted act of attending and grouping the objects explain the numerical usage without also postulating a new property that depends entirely on that act.
+
+A further consideration is that people count qualities themselves. They say “There are twenty-four qualities,” and compare one property with several others. But a separate quality *number* cannot literally inhere as another quality inside every quality if the rival ontology denies qualities of qualities. Such acts of enumeration plainly occur through a suitable form of thought. What explains the counting of qualities can also serve, where appropriate, to explain numerical designation of other items. Therefore two-ness and the higher numbers need not be independent added qualities.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.40 — Number is adequately explained through the content of counting cognition**
+
+**Sanskrit mūla**
+
+> तत्र द्वित्वाद्यपेक्षामतिविषयभिदामात्रमेवास्त्वभीष्टम्  
+> द्वित्वाद्युत्पत्तिमूलं यदभिलपसि तद्व्याहृतेरस्तु मूलम् ।  
+> द्वित्वादिप्रागभावैर्ध्रुवमिह हि विना धीविशेषोऽभ्युपेयः  
+> तन्मूलं निर्गुणानां विगणनमपि च स्थापनीयं गुणानाम् ॥ ४० ॥
+
+**English translation of the verse**
+
+Let duality and the other numbers be nothing more than the distinctive content of the coordinating cognition you call *apekṣā-buddhi*. Whatever you claim to be the cause that produces duality may instead be taken directly as the basis of the usage “two,” “three,” and so on. A special cognition of two or three must in any case be admitted without first establishing a real prior nonexistence of those numbers. Moreover, you yourselves must explain the counting of qualities - which on your theory do not possess further qualities - through the same cognition-based account.
+
+**English translation of the commentary**
+
+The Vaiśeṣika says: first there is *apekṣā-buddhi*, “this is one, this is one,” apprehending several objects. That cognition then produces in the objects a new quality called duality, triplicity, and so forth; afterwards the new quality grounds the judgment and verbal usage “two,” “three,” and so on.
+
+Svāmi regards the intermediate produced quality as unnecessary. The distinctive content of the coordinating cognition itself is sufficient. A cognition that apprehends the objects as two is already the basis for the usage “two”; there is no need to posit a second entity called duality produced in the objects between the cognition and the usage.
+
+If one insists that a produced duality is needed because the previous absence (*prāgabhāva*) of duality must be removed, the reply is that the very existence of such a distinct duality-quality has not yet been established. Its alleged prior absence therefore cannot independently prove it.
+
+There is also an internal difficulty for the Vaiśeṣika. They hold that qualities do not themselves possess further qualities. Yet we speak of “one color,” “two qualities,” “three properties,” and so forth. The counting of qualities therefore cannot be explained by a number-quality inhering in them. It must already be explained through the content of cognition and usage. Once that is admitted for qualities, the same economical account should be extended to substances as well.
+
+Thus number need not be treated as a separately produced quality in the elaborate Vaiśeṣika sense.
+</details>

@@ -739,3 +739,202 @@ title = "020 ज्ञानाकाराधिकं हि"
 [[तन्मुजग-निवर्तम्यापि|तज्-ज्ञान-निवर्त्यस्यापि]] [[नित्यानुवृति-प्रसङ्गादिनि|नित्यानुवृत्ति-प्रसङ्गाद् इति]] ॥  
 इति आत्म-ख्याति-[[प्रक्तिम् अङ्गः|प्रति-भङ्गः]] ॥ २० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.245. Buddhi-sara, verse 20**
+
+**Mūla — Devanāgarī**
+
+> ज्ञानाकाराधिकं हि प्रथितमिदमिति श्वेतपीतादि बाह्यं  
+> तादात्म्ये तस्य साध्ये सहमतिनियमाद्यन्यथैवात्र सिद्धम् ।  
+> ग्राह्यात्मत्वान्मृषा स्यान्मतिरपि यदि वा ग्राह्यमप्यस्तु तथ्यं  
+> किंचान्योन्यं विरुद्धैर्युगपदवगतैर्धीरभिन्ना कथं स्यात् ॥ २० ॥
+
+**Translation of the verse**
+
+An external thing—white, yellow, or otherwise—designated by “this” is known as something over and above the form of cognition itself. If identity of object and cognition is to be proved, their regular apprehension together and other reasons are already explained otherwise. If something is unreal because it is the object of cognition, then cognition too may be unreal; alternatively let the object be real. And how could a single cognition be identical with several things possessing mutually opposed qualities and simultaneously apprehended?
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now refutes the theory of *ātmākhyāti*, according to which what appears as the object is nothing but cognition's own nature, advanced by the Yogācāra Buddhists, whose refusal of external entities springs from a deficient treatment of evidence. First, to exhibit the contradiction with perception, he establishes the external object: “Over and above the form of cognition.” In the understanding “this is known” or “I know this,” the activity constituting cognition is distinguished from the object of that activity. White and yellow things, and all the other things indicated by “this,” appear as objects of awareness. Accordingly they must be distinct from the reality of cognition.
+
+Otherwise, if the apparent distinction between successive moments of cognition or between separate streams of consciousness had to be apprehended or not apprehended by another cognition, the opponent's account of those very distinctions would fail, by arguments already given. To deny every kind of difference would amount to accepting the erroneous teaching of the Upaniṣadic nondualists criticized earlier; to deny all differentiated entities would enter the Madhyamaka doctrine. The author also indicates a further argument by mentioning the externality of white and yellow objects. Does the opponent maintain the difference of cognition and its object under distinct properties, or not? If not, the earlier answer returns: even the differentiation of cognitive moments and streams could not be established. If difference is admitted, how could a single awareness of objects possessing several colours be literally identical with mutually incompatible white and yellow characters?
+
+An opponent says that different and opposed colours can be **objects of one cognition** and may similarly be its forms without contradiction. The reply is that what is observed and not observed differs in the two cases. It is indeed observed that white and yellow things can be objects of one act of cognition. But the opponent's claim that they are **forms of cognition** means either identity with cognition or being properties inhering in it. Both are contradicted by the incompatible characters of the distinct objects. Consequently an external object, like cognition itself, is established through an apprehension not overturned by anything. Its total absence cannot legitimately be the conclusion of an inference. The aphorism says:
+
+> नाभाव उपलब्धेः ।
+>
+> “Not nonexistence, because [external things] are apprehended.”
+
+It may be objected that merely apprehending a distinction does not prove a real distinction, as when two moons appear. A correcting cognition, replies one opponent, distinguishes that illusion, but perhaps the supposed correction of external objects is achieved by inference, and inference can sometimes overrule perception—as in treating the apparently continuous flame as a series of changing flames. We respond that the analogy does not establish the proposed inference. An apparently single flame may, on analysis, be explained in another way, just as distinct appearances in a mirror can be explained by reflection. But perception of the object as distinct from awareness itself is not thereby shown to be false. The opponent has to establish his reason and its universal connection, not merely cite other corrigible appearances.
+
+The author's response to a supposed inference of identity is “If its identity is to be proved.” The supposed evidence is the rule of **invariable joint apprehension** (*sahopalambha-niyama*) and similar arguments. Even granting self-luminosity of cognition and the fact that an object is revealed at the time its cognition shines, no identity follows. A distinct object may appear at precisely the same time as the self-manifest cognition which apprehends it. Indeed, for enduring external objects the alleged invariable joint apprehension is false: an object may exist or be perceived at another time or by another person without any particular previous cognition. Hence the familiar thesis
+
+> सहोपलम्भनियमादभेदो नीलतद्धियोः ।
+>
+> “Because they are invariably apprehended together, the blue object and the cognition of it are nondifferent,”
+
+improperly infers a relation that is not established by the reason.
+
+The opponent proposes a negative concomitance: what differs from a thing is not apprehended together with it, as a pot differs from a cloth; therefore the blue thing cannot differ from the cognition in which it is revealed. This is false, because the proposed negative concomitance has counterexamples. In the opponent's own view, prior and subsequent cognitions in one stream, and cognitions belonging to another stream, must somehow be apprehended by a further cognition. Without such an apprehension, how could their nature or existence be determined? If the knowing cognition is identical with all the cognitions known through it, the absurdity of **the complete identity of all consciousness** follows. If they are distinct, the supposed concomitance is violated.
+
+If the opponent replies that each cognition reveals itself only at its own moment and is not invariably apprehended together with a second cognition, then the same applies to blue and yellow things: one particular object may be apprehended at differing times by different cognitions and different people. This is especially clear if the object is admitted to persist. One particular blue object cannot literally be identical with each of several distinct acts of knowing it. The opponent himself does not accept that. If he says the blue itself differs at every cognitive moment, he argues in a circle: the distinction among blues is assumed because objects are identical with their several cognitions, and the identity of object and cognition is supported by assuming the distinction of the blues.
+
+Moreover, the very relation of **being together** presupposes two distinct relata; an absolute identity is not something that can be said to be together with itself in the relevant sense. How then could a rule of simultaneous apprehension demonstrate their identity? What precisely is meant by the alleged joint apprehension of awareness and object? Is there a *single further cognition* whose two objects are the awareness and its object, or is it no distinct apprehension at all, but the self-luminosity of the original awareness? The first is not observed: no additional cognition directed equally to both is found arising at the moment of each awareness. If one seeks a concomitance based on presence and absence, there is no established illustration. The example of two moons does not help: the actually existing moon is not always apprehended together with a second, imagined one.
+
+If the opponent says that the rule of joint apprehension holds only from one side, the result is even worse. How can a theory proposing identity between the two admit that the relation is present from one side and absent from the other? If a purely negative concomitance is intended, there is no genuine example distinct from the proposed conclusion; it is an apparent reason only. In one's own case, cognition's identity with **itself** holds even without a separate accompanying apprehension. To deny this would amount to the Madhyamaka denial even of cognition. If the desired conclusion is specifically identity with its **own act of apprehension**, that characteristic too is already admitted for awareness as self-revealing; there is no useful counterexample. A negative argument that “what is not identical with its own cognition is not invariably jointly apprehended with that cognition” cannot exhibit the required independent instance, since the opponent makes every cognition self-revealing.
+
+The particle “and the like” includes additional proposed reasons such as *being cognized*. If the argument is “Whatever is cognized by something is identical with it,” there is no positive concomitance: cognitions of other cognitions are counterexamples, and rejecting those leads to the objection already stated. The corresponding negative claim, “Whatever differs from something is not known by it,” illustrated by a pot not being known by a cloth or by knowledge merely of a pot not apprehending a cloth, is no better. Once positive concomitance has failed, merely asserting the negative cannot repair it. Nor can that negative be properly proved by the pot-and-cloth example, for the opponent has not established the relevant external entities as separate relata. Even if distinct cognitions are granted in place of them, their being known by other cognitions recreates the counterexample.
+
+For the same reason it cannot be maintained that, since association, inherence, common inherence, causal connection, and the other proposed relations fail to define objecthood without defects of underextension or overextension, identity alone must be accepted as the definition of being known. One cognition is often established through another without being literally identical with its apprehender.
+
+There is also the case of cognitions directed toward **past and future** objects. If awareness were identical with its object, a present cognition apprehending the past would itself have to be past, and one apprehending the future would have to be future. How then could it presently possess that object? If the opponent replies that nothing past or future exists as an object and that only imagined pastness or futurity occurs in present awareness, the same account could be given of cognitions that apprehend other past or future cognitions. Ultimately there would be either no succession of different moments at all or one single permanent cognition—both unwelcome alternatives for the Yogācāra.
+
+Another difficulty is put in verse form:
+
+> ग्राह्यग्रहणतादात्म्यं खरशृङ्गाद्यसद्ग्रहे ।  
+> अस्ति चेद्व्याहतिर्नो चेद्व्यभिचारस्सुदुस्तरः ॥
+>
+> “When something nonexistent, such as a hare's horn, is apprehended, if the object is identical with that apprehension there is contradiction; if not, the counterexample is insurmountable.”
+
+A definition of objecthood by identity with cognition can mean two different things. Considering the extension of what defines the property, it may assert: “Whatever is identical with a given thing is apprehended by that thing.” Or it may mean: “Whatever is apprehended by a given cognition is identical with that cognition.” The first is false: a pot is identical with itself, but it is not thereby a cognition that apprehends itself. If it is said that a pot is apprehended by itself because of identity with the awareness of it, that assumes the very identity not yet established. The second is already refuted by the objections to the reasons based on being known.
+
+Moreover, under the proposed rule, the hare's horn, the silver apparently present in nacre, and similar nonentities would be literally identical with their apprehending cognitions. Such an identity between true and false, real and unreal, is unacceptable; if accepted, it would give victory to a doctrine combining incompatible predicates in the fashion criticized in Jain theory. The author reveals the resulting choice: “If cognition is unreal because it has the nature of its object.” If the supposedly unreal apprehended thing makes the cognition identical with it unreal, the Madhyamaka's desired conclusion—that all cognition is false—follows. If, conversely, cognition's reality is passed on to its allegedly identical object, then the hare's horn, conch-shell silver, and the rest would become real.
+
+The verse's words “white and yellow” anticipate yet another objection common to the opponent's three reasons. We have already established that cognition of a wholly undifferentiated thing does not occur. Thus every actual cognition apprehends **some determinate multiplicity**. Since mutually opposed objects cannot all be identical with one another, their being identical with the same individual cognition cannot possibly accord with experience. If each object is apprehended in sequence by a different cognition, one might avoid this particular simultaneous contradiction; for that reason the author expressly says “at the same time.”
+
+The opponent may suggest that the Buddhist statement about identity of cognizer and cognized is only a figurative way of expressing the **nonexistence** of an external object: since the object has no existence apart from cognition, it is spoken of as nondifferent. In that case the proposed inference must prove the unreality of external objects, but joint apprehension and the other reasons fail to prove it. Simply trusting a Buddhist teacher's declaration has persuasive force only for those who accept him in advance. The author adds:
+
+> स्थूलास्थूलादिकोटीनां बाधकैर्बाह्यनिह्नवः ।  
+> सुन्दोपसुन्दन्यायेन बाधकानां हतेर्हतः ॥
+>
+> “The denial of external objects through alleged objections to grossness, non-grossness, and other alternatives is itself overthrown when its mutually destructive objections undo one another, like Sunda and Upasunda.”
+
+All inferences meant to deny the whole external world also contradict the very **perception** on which inference depends, so they do not arise as valid inferences in the first place. Another verse states:
+
+> बोध्यापह्नवयुक्तीनां निस्तारमनुपश्यता ।  
+> बोद्ध्रपह्नवयुक्तिश्च सुतरां सुतरा भवेत् ॥
+>
+> “For someone seeking a way to save arguments that deny what is known, arguments denying the knower would come along all the more readily.”
+
+The subject signified by “I,” the *knower*, cannot simply be cognition itself, since cognition is apprehended as the **property of the knower**. The aphorism accordingly states:
+
+> व्यतिरेको गन्धवत्तथा च दर्शयति ।
+>
+> “The distinction is like that of fragrance [from what possesses it]; scripture also teaches this.”
+
+Nor may the “I”-character be merely imagined within awareness itself, for then awareness would appear as “I am knowledge,” which is not experienced. Nor can one invent the self as an imagined substrate of cognition while denying genuine substrates altogether. If cognition without a substrate is nevertheless imagined as having a substrate, the opponent has accepted appearance as otherwise; and the assertion would require a valid correction before it could be insisted upon. There is no uncontradicted consideration denying the knower's reality. If sophisms based on its alleged otherness than cognition are to defeat it, Madhyamaka sophisms about cognition's mere appearance can just as easily defeat cognition.
+
+Consequently, if both object and subject are denied, the **act of apprehension** must be denied as well. If cognition is admitted, what it apprehends and who apprehends it cannot be abolished by the asserted inferential reasons. This is the intention of the aphorism:
+
+> न भावोऽनुपलब्धेः ।
+>
+> “Not [the denial of] reality, because of apprehension.”
+
+Likewise the speculation that objects must be unreal because a relation between cognition and cognized cannot be described must be uprooted. Is unreality posited to make some otherwise impossible relation intelligible, or is it merely inferred from a supposed independently established absence of relation? Not the first, for if the object were unreal a genuine relation to it would become still less explicable. Not the second, since the same argument would make cognition itself unreal, just as much as its object. The mere absence of a relation between Mount Meru and Mount Mandara does not make either mountain, or both mountains, unreal.
+
+The opponent says this is different because two unrelated things appear **as related** in a cognition. But then it is precisely the **supposed relation** whose falsity should be asserted, not the intrinsic reality of both relata. If he protests that an unrelated object cannot actually be disclosed, and its being disclosed must therefore be a mere imagining, let him consider how even an **imagined**, supposedly unrelated object becomes the object of that imagining. “Because of the greatness of māyā,” he may reply. But then, as ordinary life shows, real things can be disclosed through the effective operation of causes and the accompanying conditions without resort to that alleged impossibility.
+
+Furthermore, saying that what is unrelated cannot be **really** disclosed presupposes that only things standing in a relation may be so disclosed; how was such a universal rule established without observing the relevant distinctions? If the appearance of an unrelated object were truly impossible, while its appearance is undeniable, the appropriate philosophical response would instead be to acknowledge that **some kind of relation** exists. If none of the previously listed relations accounts for it, one must recognize a further relation, rather than deny the object. If the object does not appear at all, on what basis is its indescribability or other special character being imagined?
+
+Does the opponent deny the very **existence of relation**, or only say that relation exists in some cases but not here between cognition and its object? In the first case the whole collection of self-contradictions arises: there would be no relation between objection and what it objects to, reason and conclusion, thesis and proof. In the second case, just as some relations are accepted directly without being established by a still further relation, the distinctive relation of **cognizing and being cognized** can be admitted as it is observed.
+
+Another proposed concession states that cognition, too, insofar as it is a mental modification with an object, is false; only the witnessing consciousness is retained as real. But if anything becomes unreal by virtue of having something appearing to it, the witness too must be unreal, since things appear to the witness. If the witness is protected because it is beginningless and therefore not imagined, positive ignorance is also called beginningless and should on the same reasoning not be imagined. Being beginningless is in any case no guarantee against being alleged to be an appearance, as this very doctrine admits.
+
+If the witness really is free from all imagination, it would have to be as eternal as Brahman itself. Yet the opponent does not allow this without qualification, since that would make the beginningless ignorance concerning the witness eternal as well, and through it the world's alleged transformation or appearance would continue forever. Thus the proposed reasoning neither abolishes external objects nor consistently preserves cognition and the witnessing self (verse 20).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 20: Refutation of the doctrine that cognition alone appears (*ātma-khyāti*)**
+
+> **ज्ञानाकाराधिकं हि प्रथितमिदमिति श्वेतपीतादि बाह्यं**  
+> **तादात्म्ये तस्य साध्ये सहमतिनियमादन्यथैवात्र सिद्धम् ।**  
+> **ग्राह्यात्मत्वान्मृषा स्यान्मतिरपि यदि वा ग्राह्यमप्यस्तु तथ्यं**  
+> **किंचान्योन्यं विरुद्धैर्युगपदवगतैर्धीरभिन्ना कथं स्यात् ॥ २० ॥**
+>
+> **Translation.** Objects such as the white and the yellow are universally apprehended as external and as having forms distinct from cognition. If identity between object and cognition is sought to be proved through their invariably being cognized together, that circumstance admits another explanation. Because it is identical with a supposedly false object, cognition too would be false; alternatively the object, being identical with true cognition, must be real. And how could one cognition be identical with mutually incompatible things apprehended at the same time?
+
+The author now rejects the *ātma-khyāti* of the Yogācāra Buddhists. White objects, yellow objects, and other external things are commonly experienced as being outside us and having characteristics distinct from the cognition that makes them known. This distinction is not something invented through argument; it belongs to ordinary experience.
+
+Buddhist schools are conventionally grouped into four: Mādhyamika, Yogācāra, Sautrāntika and Vaibhāṣika. The Mādhyamika is here represented as denying reality to everything. Yogācāra denies external objects, while Sautrāntika accepts both internal and external realities but treats external objects as inferable rather than directly perceived. Vaibhāṣika, in contrast, accepts their direct perception. According to the Yogācāra position under discussion, only internal cognition is real; external things are false. This cognition is called *vijñāna*, whence its proponents are described as *Vijñānavādins*. It is momentary. As non-qualified nondualists suppose a world through *avidyā* within Brahman, these Buddhists suppose the world through what is called *saṃvṛti* within cognition. Cognition itself takes the place of the self; there is no self apart from it. That is why the theory of error is called *ātma-khyāti*.
+
+Cognition is inward and is manifested in the form “I”; an external object presents itself as “this,” outside the subject. How could these be identical? Nor is there evidence that cognition intrinsically possesses the forms of all the objects it reveals.
+
+The Yogācāra argues from *sahopalambha-niyama*, the rule of invariably being apprehended together: “There is no difference between blue and the cognition of blue, since they are never experienced apart.” But the supposed reason is explicable otherwise. Wherever smoke is present there is fire under the appropriate conditions, and they are closely connected; nevertheless smoke is not identical with fire. Furthermore, “together” itself implies two distinguishable things whose conjunction is being described. Invariable joint apprehension is thus consistent with difference and cannot prove identity.
+
+If identity is nevertheless conceded, the difficulty becomes unavoidable. Since you regard the external object as false, cognition, being identical to it, must also be false. Or, since you regard cognition as real, the external object identical with it must likewise be real. Neither conclusion agrees with the proposed division. Moreover, when mutually opposed features such as whiteness and blackness are apprehended at one time, how could they all be identical with the same cognition?
+
+**Verse 20, concluding argument, and Verse 21: External things are directly perceptible**
+
+When a cognition of white and a cognition of black arise with respect to different objects, treating both their objects as identical to the cognition would, by the principle that what is identical with the same thing is identical with the other, make black and white identical. This is impossible. Here one term is white, the supposed common term is cognition, and the other term is black. Consequently *ātma-khyāti* is not sustainable.
+
+> **हन्त त्रय्यन्तपक्षे कणभुगभिमतो नावयव्यस्ति कश्चित्**  
+> **संघातो नांशतोऽन्यस्तदणुषु न भवेद्दृश्यतेत्यन्धचोद्यम् ।**  
+> **संसर्गैर्विश्वमेतद्घटत इह यथादृष्टि दृश्याणुपक्षे**  
+> **नादृष्टं कल्पयामः परिणतिभिरसौ दृश्यतादिः श्रुतेः स्यात् ॥ २१ ॥**
+>
+> **Translation.** “In the Vedāntic position there is no whole separate from its parts of the kind admitted by Kaṇāda; an assemblage is not distinct from the elements composing it. Since the ultimate particles are imperceptible, the composite should not be visible.” Such an objection is blind. According to what is experienced, the world is formed through combinations of perceptible elements; we do not invent imperceptible atoms. The visibility of the universe is consistent with the transformations taught by scripture.
+
+**Objection.** If external objects are not really established, *ātma-khyāti* remains necessary. In the Vedānta school you do not accept the *avayavin*, an additional whole over and above the parts, as accepted by the Vaiśeṣika Kaṇāda. A collection of parts does not become a wholly distinct substance separate from those parts. But the particles ultimately making up things are imperceptible. How, then, could the assemblages composing the visible world be directly known? Is it not absurd to claim that external objects are perceptible independently of cognition?
+
+**Reply.** This is called a blind objection because it overlooks the nature of the constituents admitted by the present school. Things in the world are formed through the conjunction and arrangement of elements according to what is actually observed. The series of constituent parts terminates in combinations that are themselves perceptible—the *tryaṇuka* or visible triadic aggregate referred to here—not in the unobservable absolute atoms posited by the Vaiśeṣikas. Pots and similar objects formed through the joining of perceptible constituents can therefore be visible. We do not postulate the invisible atoms which the objection presupposes. Hence there is no difficulty about how a collection of alleged imperceptible atoms becomes visible.
+
+**Further objection.** Even if those atoms are rejected, you hold that Brahman is the material cause (*upādāna-kāraṇa*) of the universe. Brahman is not an object of sense perception. Why should a world issuing from what is imperceptible become perceptible?
+
+**Reply.** The transformations of what scripture establishes as the cause can assume perceptible conditions. The objection wrongly supposes that because a cause exists in a subtle, unmanifest condition, every product of it must remain equally imperceptible.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.20 — Yogācāra identity of cognition and object contradicts experience**
+
+**Sanskrit mūla**
+
+> ज्ञानाकाराधिकं हि प्रथितमिदमिति श्वेतपीतादि बाह्यम्  
+> तादात्म्ये तस्य साध्ये सहमतिनियमाद्यन्यथैवात्र सिद्धम् ।  
+> ग्राह्यात्मत्वान्मृषा स्यान्मतिरपि, यदि वा ग्राह्यमप्यस्तु तथ्यम्  
+> किञ्चान्योन्यं विरुद्धैर्युगपदवगतैर्धीरभिन्ना कथं स्यात् ॥ २० ॥
+
+**English translation of the verse**
+
+The external white, yellow, and other features presented as “this” are experienced as more than merely forms of cognition. If identity between them and cognition is to be proved from their invariable co-apprehension and similar reasons, those reasons are equally explained without identity. If cognition is unreal because it has the nature of the object cognized, then the cognition too becomes false; or else let the object also be accepted as real. Moreover, how can one cognition be identical with mutually incompatible objects that are apprehended simultaneously?
+
+**English translation of the commentary**
+
+The preceding verse concluded the refutation of the Madhyamika, who denies stable pramāṇa and prameya. Svāmi now begins, in verses 20–26, a seven-verse refutation of Yogācāra Buddhism. The Yogācāra admits cognition alone as real, holds cognition to be momentary, and denies external objects. Its theory of error is commonly called *ātmakhyāti*.
+
+The Yogācāra says that cognitions are momentary and have forms (*ākāras*), while external objects are unreal. The white, yellow, and other forms that seem to belong to external objects are in truth forms of cognition itself. Logicians and other realists generally say cognition is formless and that form belongs to the object; they are *nirākāra-jñāna-vādins*. The Yogācāra is a *sākāra-jñāna-vādin*.
+
+The position is summarized by the verse:
+
+> अविभागोऽपि बुद्ध्यात्मा विपर्यासितदर्शनैः ।  
+> ग्राह्यग्राहकसंवित्तिभेदवानिव दृश्यते ॥
+
+“Though cognition is in itself undivided, to distorted vision it appears as though divided into object, subject, and awareness.”
+
+Svāmi replies that external features such as whiteness are experienced as distinct from the form of cognition. Thus, in fidelity to experience, external objects must be admitted.
+
+The opponent asks why difference must be admitted at all.
+
+If external objects were not distinct from cognition, then a cognition that apprehends several other cognitions would itself be non-different from those cognitions, and by transitivity the several cognitions would become non-different from one another. The maxim is:
+
+> तदभिन्नाभिन्नस्य तदभिन्नत्वम्
+
+“What is non-different from that which is non-different from a thing is itself non-different from that thing.”
+
+If two cognitions are each identical with the cognition that apprehends them, they collapse into one. Thus, unless difference between cognition and its object is admitted, difference among cognitions themselves cannot be maintained. The system would slide into Advaita. If even cognition is then denied, it would collapse into Madhyamika nihilism.
+
+How are external objects established? In the very same way cognition itself is established: by unrebutted experience. Experience presents both cognition and an object distinct from cognition.
+
+The Yogācāra invokes inference from *sahopalambha-niyama*, the invariable co-apprehension of cognition and object: cognition and object are always experienced together, therefore they are not different.
+
+Svāmi replies that co-apprehension does not establish identity. Even if the object is distinct from cognition, it can always appear together with the self-manifesting cognition that reveals it.
+
+The opponent says: whatever is truly different from another thing is not invariably apprehended together with it. A pot is not always apprehended together with a cloth. Hence object and cognition, always apprehended together, cannot be different.
+
+This rule too is unsound. As already stated, if the cognition that apprehends several cognitions were identical with each of them, all cognitions would become one. Moreover, the very word **सह**, “together,” in *sahopalambha* indicates association of more than one item. Co-presence or being apprehended together applies only where plurality is already implied. If the intention were strict identity, one would speak simply of one apprehension, not “co-apprehension.” Thus the reason itself points toward difference rather than identity.
+</details>

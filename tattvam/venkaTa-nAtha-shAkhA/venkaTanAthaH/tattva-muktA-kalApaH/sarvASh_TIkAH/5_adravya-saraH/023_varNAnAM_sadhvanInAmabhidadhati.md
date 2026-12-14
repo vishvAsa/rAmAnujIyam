@@ -167,3 +167,73 @@ title = "023 वर्णानां सध्वनीनामभिदधत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.383. Guṇa-sara, verse 23**
+
+**Mūla — Devanāgarī**
+
+> वर्णानां सध्वनीनामभिदधति हरिद्वाससः पुद्गलत्वं  
+> नाक्षादेस्सिद्धमेतन्न च तदभिमते शब्दितः शब्दशब्दः ।  
+> सूक्ष्मद्रव्ये हि धर्मः श्रुतिविषयदशालक्षणो दुस्त्यजस्तैस्तस्मान्नास्मत्समीक्षामतिपतितुममी शक्नुयुस्तद्वदन्ये ॥ २३ ॥
+
+**Translation of the verse**
+The Jainas describe phonemes together with their audible sounds as material aggregates (*pudgala*). But that is not established by perception or other evidence, and the word “sound” is not conventionally applied to the aggregates as their account requires. There is an unavoidable distinction between a subtle material reality and the state of it that becomes an object of hearing. These thinkers, and others holding similar doctrines, cannot therefore escape our analysis.
+
+**Translation of Vedānta Deśika's commentary**
+The *kṣapaṇakas* or Jaina ascetics assert that articulate phonemes, together with audible noises, have the nature of **material aggregates** (*pudgala*). The author alludes to their opinion using the expression “those clothed in the quarters,” a traditional polemical designation for unclothed ascetics.
+
+Why is the claim rejected? It is not established by **perception or the other acknowledged means of knowledge**. Nor is it supported by ordinary language. The term “sound” (*śabda*) has not been learned as denoting **the very material aggregate** posited by their account. Grammar, lexicons, ordinary usage, and the accepted speech of learned persons do not provide the requisite basis for such a meaning. There is also no supporting inference that could establish it, and no auxiliary reasoning capable of making the proposed inference sound.
+
+What is apprehended through hearing is appropriately understood as a **property or state of a subtle material bearer**, not as the bearer itself. The difference between the material reality and its audibly manifest condition cannot simply be dismissed. Thus the proposed material identity of sound is not secured by established evidence, and the authors of that position cannot supersede the examination undertaken here. The same applies to analogous attempts by other schools. Thus ends the rejection of sound as an independent *pudgala* (23).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 23 — The Jain theory of sound as a transformation of subtle matter**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> वर्णानां सध्वनीनामभिदधति हरिद्वाससः पुद्गलत्वं नाक्षादेस्सिद्धमेतन्न च तदभिमते शब्दितः शब्दशब्दः ।  
+> सूक्ष्मद्रव्ये हि धर्मः श्रुतिविषयदशालक्षणो दुस्त्यजस्तैस्तस्मान्नास्मत्समीक्षामतिपतितुममी शक्नुयुस्तद्वदन्ये ॥ २३ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Some Buddhists describe phonemes together with noises as aggregates of material particles. Their account is established neither by the senses nor by their intended ordinary application of the word “sound.” Sound has an undeniable audible character as a property of an underlying fine substance; the material-aggregate theory does not overcome this analysis.
+
+
+The Digambara Jain account treats *pudgala*, a minute material principle, as the basis of the world's material forms. It is held to take transformations appearing as tones or articulated letters, and sound is thereby described as a modification of that subtle material substance.
+
+**Reply.** Neither perception nor another valid means establishes an imperceptible underlying *pudgala* as the thing ordinarily meant by “sound.” Nor does ordinary speech call the subtle, unmanifest state “sound.” In common experience, the name sound belongs to what is heard. Even the opposing account must grant that the minute supporting material comes to have a particular audible condition or determination. This is enough for our position: the audible feature is a characteristic or modification belonging to a material basis; no warrant has been given for identifying its imperceptible base itself with sound.
+
+Our own account likewise regards the manifest universe as an evolution of the subtle substance primordial matter. When a suitable audible condition arises, it is called sound. Nothing is gained by assigning the word to the earlier, inaudible condition. Thus the proposed Jain explanation does not escape the substance–attribute distinction; nor do the other competing accounts considered in this connection dislodge it.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.23 — Refutation of the Jain theory of sound as pudgala**
+
+**Sanskrit mūla**
+
+> वर्णानां सध्वनीनामभिदधति हरिद्वाससः पुद्गलत्वम्  
+> नाक्षादेः सिद्धमेतन्न च तदभिमते शब्दितः शब्दशब्दः ।  
+> सूक्ष्मद्रव्ये हि धर्मः श्रुतिविषयदशालक्षणो दुस्त्यजस्तैः  
+> तस्मान्नास्मत्समीक्षामतिपतितुममी शक्नुयुस्तद्वदन्ये ॥ २३ ॥
+
+**English translation of the verse**
+
+The yellow-clad Jains declare phonemes accompanied by sound to be *pudgala*. This is not established by perception or any other pramāṇa, nor in their own system is the word “sound” conventionally applied to the entity they call *pudgala*. They cannot avoid attributing to the relevant subtle substance the property of becoming an object of hearing. Therefore they cannot escape our analysis; nor can others who similarly turn sound into a substance.
+
+**English translation of the commentary**
+
+Jains accept a category called *pudgala*, matter characterized by increase and decrease, and some of them classify sound as a form of pudgala. Svāmi rejects this.
+
+Nothing in perception establishes that the entity apprehended as sound has the ontological character the Jains assign to pudgala. Nor do grammar, lexicons, or ordinary usage establish “pudgala” as the meaning of the word **शब्द**. The Jains identify pudgala with atoms and aggregates of atoms, but such entities are not ordinarily denoted by the word “sound.”
+
+If they say sound belongs only to aggregates, they must still explain the transition from subtle atoms to a state that is an object of hearing. A single subtle atom is not itself audible. If audibility arises only in an aggregate, then the aggregate has acquired a new condition or property, and the property-bearer distinction has again been admitted.
+
+The commentary notes that **सूक्ष्मद्रव्ये** should be understood in connection with the subtle atom as entering an aggregate. The very need to speak of an atom in one state as inaudible and in another state as contributing to an audible aggregate undermines the claim that sound simply is the atomic matter itself. Ordinary expressions such as **वीणा नाद्यते**, “the vīṇā sounds,” likewise point to sound as a state of a substantive instrument, not as a separate enduring substance.
+
+Accordingly, the Jain account and other substantialist accounts of sound cannot pass the present analysis.
+</details>

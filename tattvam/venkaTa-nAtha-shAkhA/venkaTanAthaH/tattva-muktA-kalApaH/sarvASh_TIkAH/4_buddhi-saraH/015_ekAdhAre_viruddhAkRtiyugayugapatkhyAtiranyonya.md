@@ -750,3 +750,128 @@ Q - कथं चोदितम् इत्य् अत्र कारणम
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.240. Buddhi-sara, verse 15**
+
+**Mūla — Devanāgarī**
+
+> एकाधारे विरुद्घाकृतियुगयुगपत्ख्यातिरन्योन्यबाध्या  
+> डोलाविक्षेपकल्पा तदनियतिरियं धीक्रमे साक्षिणी नः ।  
+> तस्मात्तत्तद्विशेषस्मृतिसमसमयं छन्नतर्त्ताद्वरोधः  
+> ख्यातस्साधारणोऽर्थः परमिह विशये येन बुद्ध्यन्तरं वः ॥ १५ ॥
+
+**Translation of the verse**
+
+The apparently simultaneous presentation of a pair of contradictory forms in one subject would involve cognitions contradicting one another. The oscillation of the mind, like a swing moving to and fro, attests that these occur in succession. Thus, together with the recollection of this or that distinguishing character, there is perceived an object possessing the common character, its distinctive features concealed; subsequently—and only in that qualified sense—another cognition is spoken of as doubt. Why posit any more than this?
+
+**Translation of Vedānta Deśika's commentary**
+
+Someone may now argue: everyone acknowledges doubt as a cognition whose object comprises two incompatible and undetermined alternatives. Because such mutually opposed and indeterminate characters cannot literally belong together to the object, doubt must be the appearance of something otherwise than it is. Unless this is granted, the familiar rule “Reasoning proceeds where there is doubt,” together with teachings enumerating doubt among the objects of inquiry, would lose its application. The author replies “In one substrate.”
+
+If the object immediately before us were apprehended as qualified by being a post, it could not at that very instant also appear as qualified by being a person, as is evident from other cases. The author makes this clear through the inference: the supposed cognition of a post and a person discloses posthood and personhood in different loci, since it is a cognition of a post and a person, like the ordinary cognition of two such distinct objects. The presentation of “this thing before me,” therefore, differs from the presentation of the alternative types “post” and “person.” The immediately perceived object is an upright entity; the post and the man are recalled.
+
+The opponent may say that one person's memory and perception do not occur together. Even when the uncertain underlying object itself is recalled and the alternative possibilities are both matters of recollection, the appearance of the underlying object must first awaken the impressions that cause remembrance of the two alternatives; consequently some order in their manifestations cannot be avoided.
+
+A second argument for succession is conveyed by the image of swinging. Someone overcome by doubt is compared to a person seated upon a swinging platform, or to a mind moving to and fro: the metaphors suggest alternating contact with incompatible alternatives. The use of the particle “or” naturally indicates that one alternative is presented without express mention of the other. It does not mean “and,” for then there would be a simple conjunction without the indeterminacy characteristic of doubt, and one would as readily employ a conjunctive particle. Nor does “or” mean “like,” since the object's identity with either alternative remains undecided; an added or separate sentence would then be needed. Nor is it mutual identification, which cannot be fitted to the deictic “this” pointing at the thing present. Thus the word operates disjunctively: the object is either this or that, but the fact is not yet settled.
+
+Upright objects may be divided into posts and persons; the common erectness may accompany either of those special characters. Here the upright object is experienced without ascertainment of its distinguishing features; the two alternatives are remembered. “Therefore” gathers the conclusion. “At the very same time” describes the nearly uninterrupted occurrence of experience and memory, whose succession may escape separate noticing. Alternatively, a single act of recollection of the three elements could arise collectively from an impression caused by the preceding perception and impressions capable of recalling both alternatives; the verse's language then refers to their joint manifestation in that memory.
+
+“Concealing their opposition” means that the characters distinguishing the one alternative from the other are not apprehended in the presented object. “Common” means qualified by the generic character shared between the alternatives. “Afterward,” or perhaps “only,” indicates that these circumstances suffice for what is called doubt, rather than compelling one to invent an additional cognition by which incompatible qualities are simultaneously ascribed to a single object.
+
+One might reply that such a combination of awareness has never elsewhere been observed to yield the specific conduct associated with doubt. The author counters by pointing to economy of explanation: no more has a special cognition of simultaneous incompatible features been independently observed to produce another distinct cognition called doubt. The conduct itself is already accounted for through the causal conditions the opponent accepts. The same treatment applies to conjecture (*ūha*) and indecisiveness (*anadhyavasāya*), which some classify as forms of doubt, or to their differences from it. The author closes with a verse:
+
+> ऊहानध्यवसायौ च परोक्तौ संशयात्मकौ ।  
+> तदन्यत्वेऽपि निर्वाहस्समानन्यायतः स्थितः ॥
+>
+> “Conjecture and indecision are described by others as doubtful cognitions; even if they are distinguished from doubt, their explanation stands through the same reasoning.”
+
+Thus ends the explanation of the veridical elements in doubt (verse 15).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 15, concluding explanation, and Verse 16: The alleged indescribability of the apparent object**
+
+**Sanskrit root verse (independent Rāmānujīyam Devanāgarī recension; readings require collation with the Kannada print):**
+
+> एकाधारे विरुद्धाकृतियुगयुगपत्ख्यातिरन्योन्यबाध्या डोलाविक्षेपकल्पा तदनियतिरियं धीक्रमे साक्षिणी नः । तस्मात्तत्तद्विशेषस्मृतिसमसमयं छन्नतत्तद्वरोधः ख्यातस्साधारणोऽर्थः परमिह विशये येन बुद्ध्यन्तरं वः ॥ १५ ॥
+
+**English translation of the root verse:** If two incompatible forms are simultaneously ascribed to one support, the resulting cognitions conflict, like a mind swinging between alternatives. Their very alternation bears witness to the instability of the judgment. A common basis is perceived while a previously known distinguishing mark is recalled incompletely, allowing the conflicting feature to remain unrecognized; no exotic new kind of object is required.
+
+
+
+Consequently, in doubt, special characteristics such as being human or being a tree are remembered, while their opposition to the presently perceived object remains unapprehended. What is directly apprehended is only a common feature, along with the memories of distinguishing characteristics. This results in doubt. As with illusion, doubt is not a single qualified cognition that compels the admission of *anyathā-khyāti*.
+
+> **दुःसाधा बाधधीभ्यां सदसदितरता कुत्रचिद्व्याहतत्वात्**  
+> **सत्त्वासत्त्वं च ताभ्यां कथमिव न भवेद्व्याहतेश्चेत्समं तत् ।**  
+> **दृष्टत्वाद्वा विशेषः क्वचिदपि न हि नः सर्वरूपेण सत्त्वं**  
+> **नासत्ता चानुपाधिर्न च विमतिरिह ब्रह्मतुच्छातिरेके ॥ १६ ॥**
+>
+> **Translation.** From the cognition that is subsequently corrected and from the correcting cognition, a status other than existence and nonexistence cannot be established anywhere, since that supposition is contradictory. Why, on the same evidence, should existence and nonexistence not both be predicated? If this too is called contradictory, the difficulty is the same. If a distinction is alleged on grounds of what is experienced, we reply that no thing in our doctrine is existent in absolutely every form, nor nonexistent without qualification; there is no disagreement about the distinction between Brahman and what is utterly null.
+
+The author rejects the theory of *anirvacanīya-khyāti* as it is presented in the current discussion. Those who hold it argue that the silver appearing in the shell is neither existent nor nonexistent, because it both appears and is subsequently sublated. If it were real, the judgment “This is not silver” could not later cancel it; if it were nonexistent, like a hare's horn, it could not appear in the first place. Since it appears and is corrected, they conclude that it is distinct from both existence and nonexistence, or *sad-asad-vilakṣaṇa*. This is their account of being “indescribable.” On such a theory, they ask, what need is there to decide between *anyathā-khyāti* and *akhyāti*?
+
+The reply is that existence and nonexistence are mutually opposed: where existence is wholly denied, nonexistence is asserted, and conversely. It is as though one said there is no light and no darkness where one of these alternatives must apply. The claim that a thing is entirely different from both existence and nonexistence is itself contradictory.
+
+**Objection.** But both appearance and its cancellation are evident. A fully existent thing could not be sublated; a wholly nonexistent thing could not appear. Therefore it must be neither existent nor nonexistent.
+
+**Reply.** If the two experiences license your special class beyond both existence and nonexistence, why should they not instead license predication of both existence and nonexistence with appropriate qualifications? Why insist upon *sad-asad-vilakṣaṇatva* rather than a qualified sense of *sad-asad-rūpatva*? If you answer that the conjunction of existence and nonexistence is contradictory when spoken of the same thing, the very same objection faces the assertion that the thing is beyond both contradictory alternatives.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.15 — Doubt is likewise explained without positing a separate non-veridical cognition**
+
+**Sanskrit mūla**
+
+> एकाधारे विरुद्धाकृतियुगयुगपत्ख्यातिरन्योन्यबाध्या  
+> डोलाविक्षेपकल्पा तदनियतिरियं धीक्रमे साक्षिणी नः ।  
+> तस्मात् तत्तद्विशेषस्मृतिसमसमयं छन्नतत्तद्विरोधः  
+> ख्यातः साधारणोऽर्थः परमिह विशये, येन बुद्ध्यन्तरं वः ॥ १५ ॥
+
+**English translation of the verse**
+
+The simultaneous apprehension, in one substratum, of a pair of mutually opposed characters would be mutually self-defeating. Their alternating appearance is therefore like the movement of a swing, and this non-simultaneity itself testifies to a succession of cognitions. Hence, when the several distinctive characters are remembered, the common object alone is apprehended while the incompatibility of those characters with that substratum remains concealed. The very conditions by which you posit a separate cognition called doubt are sufficient for our account; no additional non-veridical cognition is required.
+
+**English translation of the commentary**
+
+Having rejected *anyathākhyāti* in verses 12–14, Svāmi now states that doubt too need not be treated as a separate non-veridical cognition. Just as there is no independently existing false cognition called *bhrama*, there is no need to posit a distinct *ayathārtha-jñāna* called *saṃśaya*. The very causal factors that the logicians say produce doubt can themselves explain the practical behavior associated with doubt—such as saying “I am uncertain” and refraining from action toward the object.
+
+**Syntactical explanation.** In one and the same substratum, simultaneous cognition of two mutually incompatible forms would involve mutual contradiction. Therefore the mind does not simultaneously cognize the two opposed alternatives; rather, their presentation alternates, like the movement of a swing. This non-simultaneity is evidence for an ordered sequence of cognitions. When the specific characters—such as treeness and personhood—are remembered, and their incompatibility with the presented common substratum is not yet discriminated in the relevant way, what is presently apprehended is the common object. The conditions already admitted for this process suffice; the opponent's additional cognition called “doubt” is unnecessary.
+
+Take the familiar doubt:
+
+> अयं स्थाणुर्वा पुरुषो वा
+
+“Is this a tree-trunk, or is it a man?”
+
+Here there are two *koṭis*, two opposed alternatives: treeness and personhood. “Opposition” means that the two cannot be present in the same locus at the same time in the relevant respect. Just as the properties themselves are mutually incompatible, simultaneous full cognitions affirming both of them of the same object would be incompatible.
+
+Vātsyāyana says:
+
+> सन्दिग्धे तु न्यायः प्रवर्तते
+
+“Inquiry proceeds with regard to what is doubtful.”
+
+Doubt is ordinarily expressed as the cognition “this may be a tree-trunk or a man.” To generate such a situation, one must first apprehend a common substratum—for example, a tall object. One must also remember the distinctive characteristics of a tree-trunk and a man, know their mutual opposition, and apprehend some common feature such as tallness. These cognitions do not all arise in exactly the same manner at one and the same instant.
+
+If the cognitions did not concern opposed alternatives, the particle **वा**, “or,” would have no force. Because doubt employs **वा**, there is alternation or option. Full affirmations of mutually incompatible alternatives do not arise simultaneously in the same locus. Rather, one first apprehends the tall object; then memories of the tree-trunk and the man, or of their relevant features, arise either successively or in an ordered alternation. Even if the substratum is remembered rather than presently perceived, a similar ordering must be admitted, since memory of the distinctive alternatives depends upon prior apprehension of the substratum.
+
+There is a common expression:
+
+> संशयडोलाधिरूढः
+
+“He has mounted the swing of doubt.”
+
+The metaphor is apt. A swing does not occupy both opposite extremities at exactly the same instant; it moves successively between them. So too the mind alternates between the opposed alternatives. This is the force of **वा** as expressing option.
+
+The third quarter of the verse adds that the common substratum and the opposed distinctive properties may be present together in the field of memory in a looser sense: first the tall object is apprehended; then the tree-trunk and man, or their distinctive characters, are remembered. At the time these memories arise, the substratum may also be perceived or remembered. Yet the exact incompatibility of each remembered feature with the presently apprehended object has not been settled. Thus one broad memory-complex can include the relevant materials without there being a single cognition that simultaneously affirms both incompatible alternatives of the same thing.
+
+If the substratum were apprehended together with one of the distinctive properties as definitively belonging to it, there would be no doubt. The alternatives treeness and personhood are known to be mutually incompatible, but the question is which one belongs to the common substratum. Thus the particle **वा** indicates that the substratum is to be connected with one or the other of the two alternatives, not both.
+
+Consequently, the same causal materials that the logician invokes to produce a separate cognition called “doubt” suffice to explain the entire episode. No additional intrinsically non-veridical cognition needs to be posited.
+</details>

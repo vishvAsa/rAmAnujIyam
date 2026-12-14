@@ -2310,3 +2310,229 @@ upadhinaa vichchhinnam na tat-tulya-parimaanam jaayate aavichchhinnam vaa?
 
 (इति कल्प्यपरमाण्वारम्भवादभङ्गः)
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.18. Refutation of the theory that unextended atoms originate a composite whole**
+
+**Mūla — Devanāgarī**
+
+> कार्यं नैवारभेरन्समधिकमणवस्सर्वतस्संप्रयुक्ता दिक्संयोगैकदेश्यान्न घटत इह ते दिक्कृतोऽप्यंशभेदः ।  
+> बुद्धेस्त्वंशानपेक्षा स्फुरति विषयिता विश्रमस्त्वस्तु दृष्टे नो चेदारम्भकांशप्रभृतिषु नियता दुर्निवाराः प्रसङ्गाः ॥ १८ ॥
+
+**Translation of the verse**
+
+Atoms, if joined to one another on all sides, could not originate an effect occupying a greater extension [than themselves]. Their possession of distinct parts cannot be established from direction, conjunction, or occupying one place. Cognition, however, is plainly related to its objects without depending on parts. Let the regress of magnitude terminate in something actually observed; otherwise unavoidable difficulties follow concerning the constituent parts that originate a composite, and the other assumptions.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+**Objection:** The doctrine of fivefold combination establishes that the five elements possess parts intrinsically, that they exist both individually and collectively, and that their constituent portions are absolutely distinct from one another. By the same reasoning, all this holds also for the other categories up to primordial matter. The absolute distinctness of the portions of the elements was also discussed in the verse about the holes in a bamboo. Accordingly, if primordial matter is nothing but a collection of atoms, it is inappropriate to raise against us the criticism directed at the followers of Ulūka [Kaṇāda] in the aphorism:
+
+> महद्दीर्घवद्वा ह्रस्वपरिमण्डलाभ्याम् ।
+
+“Or [the impossibility would be] as with something large and long arising from what is short and spherical.”
+
+In reply the author begins with **“कार्यं”** (“effect”). His intention is this. Where a teaching is directly established by scripture, and no other interpretation is possible, an appropriate account must be accepted in accordance with the principle:
+
+> श्रुतेस्तु शब्दमूलत्वात् ।
+
+“But [it is so] because scripture is the foundation of this teaching.”
+
+In matters to be established by inference, however, one must reason in conformity with observed instances; otherwise anything at all could be inferred. The doctrine of those who posit a composite whole (*avayavin*) is that constituent parts are joined to each other through their own portions and thereby produce the whole. That account proceeds without apparent obstacle down to the two-atom compound, but in accounting for the production of that compound they imagine that partless atoms serve as its constituents.
+
+Here the difficulty arises as follows. If atoms produce a composite whole by joining through their own parts, is each such part itself a constituent, or something different from a constituent? If it is itself a constituent, the same question arises about its parts, and there is an infinite regress. If it is different, is that difference natural or due to a condition? The first would entail both difference and nondifference. On the second, even in relation to the conditioning factor, distinctness of parts is difficult to explain. The only remaining alternative is that atoms, without any differentiation of parts, produce the effect through connections not dependent upon parts at all. But then the alleged impossibility of mutual impenetrability has been abandoned.
+
+If all the atoms occupy no more than the space of a single atom, they cannot originate a product that extends over a greater region. A whole does not exist in a place untouched by its constituent parts: such an occurrence is neither observed nor accepted. **Objection:** When constituent parts are destroyed, there is a moment at which the composite remains without a substratum before itself perishing. **Reply:** Even you, when admitting such a supposition, did not previously allow a cloth to occur in a region not delimited by its constituent threads.
+
+If the origination of an effect of greater extension is impossible, the various magnitudes exhibited by Mount Meru, a mustard seed, and other objects would remain unexplained. Such an argument would destroy something already established in an attempt to prove something unestablished; with the established fact thus abandoned, the projected proof loses its foundation.
+
+**Objection:** Every finite thing is observed to have different parts corresponding to different directions. The same must therefore be admitted of atoms. In reply the author says **“दिक्संयोग”** (“contact with directions”). Differentiation into parts, even when associated with different directions, is observed only in things already having parts; you yourself treat even the visible dust-mote (*trasareṇu*) as composite. For something partless, however, your account of direction as one all-pervading entity cannot provide grounds for distinct parts. Perhaps such parts might be imagined through conjunction with directional conditions, but only if the very same difficulty—whether the conjunction involves parts or no parts—were first overcome.
+
+Thus the conjunctions of the atom with directional conditions, having no distinct locations upon the atom, cannot create distinct conditioned parts. If conditions conjoined without differentiating parts can in certain cases bring about parts, why could the atoms themselves not do just that? In that case, imagining parts is superfluous, because the conjunction is established without them. It is with all these considerations in view that thinkers have said:
+
+> षट्केन युगपद्योगात् परमाणोः षडंशता ।  
+> षण्णां समानदेशत्वे पिण्डः स्यादणुमात्रकः ॥
+
+“Because an atom is simultaneously connected with six [others], it would have six parts. But if all six occupied the same place, the resulting lump would be only the size of an atom.”
+
+**Objection:** Cognition, at any rate, is accepted by all systems—even a Mādhyamika accepts it as conventionally existent. A single cognition is observed and accepted as having many objects. Does it grasp each of them wholly, or by means of a part, despite being partless? Not wholly, since then the other objects would not be presented. Not by means of a part, since cognition is partless. If there is some solution to this difficulty, the same solution should hold for atoms.
+
+The author replies **“बुद्धेस्तु”** (“but in the case of cognition”), with **“तु”** marking his removal of this objection. Cognition's relation to an object (*viṣayitva*) is **observed** without dependence upon parts; no contrary manner of apprehension is observed elsewhere. Accordingly, as experience presents it, one cognition may have many objects just as it may have one. Equally, the possibility of one partless object being the object of many cognitions is well established.
+
+But you yourself never maintain anywhere that the conjunction by which constituent parts originate a composite whole is independent of parts. If you make an exception in just this one case, no principle justifies it. **Objection:** The same difficulty arises for conjunction originating an aggregate. **Reply:** Not so: the aggregate is not something produced by conjunction in the sense required by your account. If such a separate aggregate were admitted, the doctrine of a composite whole would indeed be preferable.
+
+**Objection:** Conjunction itself, existing in several things while being one, cannot escape the dilemma of whole versus part. Nor can you say that conjunction is altogether nonexistent, because it is observed to be established between things that already exist. **Reply:** This too can be resolved in the same way as the relation of cognition to its object: it is not found that conjunction exists in two things by different constituent portions of itself. Relations of ownership and similar cases are likewise not legitimate counterexamples against our account.
+
+**Objection:** Then consider a parallel case involving things that are conjoined. Do all-pervading substances have conjunction with material things or not? If not, conjunction produced by the movement of either one of two relata would disappear, without any relevant distinction. If there is conjunction, and an all-pervading substance is connected **wholly** with one tangible object, how can it subsequently be connected with a second tangible object? If it is connected **partly**, it must have parts.
+
+It is not easy to maintain that an all-pervading substance is either a composite whole or an aggregate. On the former view it would follow that the all-pervading entity is tangible, occurs in its parts, is produced, is non-eternal, and so forth. On the latter it would consist of several things, bringing the dilemma of difference or difference-cum-nondifference. Moreover, are the portions of such an all-pervading substance mutually connected? If they are, the previous difficulties recur; if not, it is not an aggregate.
+
+**Objection:** The differentiation of parts in all-pervading things is merely conditioned. **Reply:** No, because conjunction with a limiting condition still leaves the alternatives concerning parts untouched. **Objection:** Even when a partless thing is conjoined, its very being conjoined serves as a condition that differentiates it. **Reply:** If the difference is effected by a real cutting off of parts, there would be separation of constituents; if not, the doctrine of difference-cum-nondifference becomes the only refuge. The same reasoning refutes the claim that the respective conditions occur in regions of the pervasive substance having the same magnitude as the conditioned objects: the distinction between those very regions is precisely what needs to be established.
+
+**Objection:** The all-pervading substance itself assumes at different places the same magnitude as each material thing. **Reply:** No, both because it is contradictory and because it fails to avoid the previous difficulties. **Objection:** Its conjunction with material things takes place by distinctions of parts that are merely imagined. **Reply:** Then you have in effect said that conjunction really occurs with a thing that remains wholly undivided. Besides, is the imagined differentiation imposed on the bare nature of the all-pervading substance, or upon a part of it? That is a difficult pit to escape.
+
+**Objection:** All-pervading substances, though partless, simply possess by nature the capacity to be conjoined with numerous material things. **Reply:** If that is allowed, the same can be allowed for atoms, since no difference relevant to the question has been shown. The parallel objection concerning dust-motes is to be understood in the same fashion.
+
+Here is our answer: were we seeking to **deny** the qualities occurring in particular regions, we could indeed establish their possibility in atoms by invoking the analogy of all-pervading substances. But our point is different. You yourself admit, in all other cases, the rule that the constituent parts of a composite whole join **through their own parts** to produce it. We say only that your own rule inevitably applies to the imagined atoms too. It cannot be asserted that the rule applies only elsewhere, since the supposed atoms are not observed and there is no inferential sign that can be explained only by positing them.
+
+**Objection:** If division of everything is possible, there seems no end to the subdivision of things. The Sāṅkhya assertion that a final atom is only an aggregate of sattva, rajas, and tamas with all its differentiations reduced to a minimum is groundless. But as the increase of large magnitude terminates somewhere, perhaps the decrease of atomic magnitude must similarly terminate somewhere. The author replies **“विश्रमस्त्वस्तु दृष्टे”** (“let the termination be in something observed”). If the termination can be in an actually observed dust-mote, there is no reason to search for some further, unseen entity. Otherwise the conclusion merely proves something already admitted.
+
+**Objection:** If a dust-mote were itself the ultimate atom, it would have to be imperceptible. But where is that invariable connection established?
+
+> सिद्धो ह्यन्यत्र दृष्टान्तस्साध्ये त्वन्योन्यसंश्रयः ।  
+> त्रसरेणुः पराणुस्सन् किं नाध्यक्षोऽपराणुवत् ॥
+
+“An example must be established independently. If its existence depends upon what is to be proved, there is mutual dependence. Why should a visible dust-mote not be an ultimate atom, just as [one supposed] not to be ultimate is visible?”
+
+**Objection:** The greater or lesser degree to which something is visible follows the greater or lesser magnitude of the object; hence the visibility of a substance is conditioned by its possessing sufficient magnitude. **Reply:** The observed rule is rather that a substance made up of visible constituent parts is itself visible. In that case, if the dust-mote is said to consist of invisible parts, it too should be invisible. How will you escape this difficulty?
+
+**Objection:** We have no other recourse. **Reply:** Then concede that in some cases visibility can exist without the amount of magnitude you postulate. This also refutes the supposition that a dust-mote must be an effect composed of other produced substances because it is material and has magnitude. **Objection:** Let the conclusion instead be inferred simply from its perceptibility by an external sense. **Reply:** No, because nothing contradictory results from its denial. Otherwise nothing prevents an endless series of suppositions that the things producing the dust-mote were themselves made of further produced substances. If you say there is no reason to reject the opposite in that latter case, we have already said that there is equally no reason in the original case.
+
+Thus nothing called a *dyad* (*dvyaṇuka*) is thereby established. The imagined sequence of material constituents would involve unavoidable problems of possessing parts, of being non-eternal—which you claim follows from such constitution—and of having some definite magnitude. The author includes all these matters in **“नो चेत्”** (“otherwise”). He says **“आरम्भक”** (“originating constituent”) to prevent the opponent from dismissing the result as acceptable by granting atoms merely conditioned divisions of parts on the basis of their conjunction, which is supposed to coexist with their own intrinsic absence of parts.
+
+Thus ends section eighteen: **the refutation of the theory that imagined ultimate atoms originate composite wholes**.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 18 — Beginning of the Refutation of Atomism**
+
+**Sanskrit mūlam: opening of the verse**
+
+> कार्यं नैवारभेरन् समधिकमणवः सर्वतः सम्प्रयुक्ताः  
+> दिक्संयोगैकदेशान्न घटत इह ते दिक्कृतोऽंशप्रभेदः ।  
+> [शेषश्लोकस्य पाठः अस्मिन् पत्रे न समाप्तः] ॥१८॥
+
+*[The printed verse continues beyond the current cut-off and will be collated with its next page; no missing quarter has been fabricated.]*
+
+**Translation of the visible part of the verse**
+
+Atoms joined completely in every respect could not produce an effect greater than themselves. Nor is it possible to ground their partial connections in distinctions of direction, because such distinctions of parts arising from directional conjunction are not coherent on the proposed atomic assumptions.
+
+**Translation of the Subodhinī — opening discussion**
+
+The previous discussion established the Supreme Lord as the indwelling Self of all things and as the material cause of the world. The **Vaiśeṣikas**, however, argue that the Supreme may be only the efficient cause, while ultimate **atoms** (*paramāṇus*) serve as the material cause. Their position is now examined and refuted.
+
+**Sarvataḥ samprayuktā aṇavaḥ adhikaṃ kāryaṃ naiva ārabheran**: atoms joined together in their entirety cannot produce an effect having a magnitude greater than the atoms themselves. According to the account under consideration, the minute dust-mote visible in a sunbeam is divided conceptually into still smaller units, and the final atom is treated as one-sixth of that minute visible aggregate [the numerical comparison is taken from the Kannada commentary's presentation of the rival view]. Two atoms combine as a **dyaṇuka**, and three such dyads yield a **tryaṇuka**, according to the Vaiśeṣika construction.
+
+Now consider two atoms combining. Do they unite by being completely superimposed, or by coming into contact only at certain sides? If they become wholly superimposed, there is no basis for the new aggregate having a greater magnitude than either atom. Only if one is alongside another would an aggregate of larger extent seem to result. But the hypothesis of absolutely partless atoms supplies no “this side” and “that side” on which such adjacency could depend. The notion of sides belongs to things having distinguishable parts, such as pots, not to indivisible atoms.
+
+It may be answered that one atom acquires distinctions of east and west through its different relations to directions, and that it can therefore contact other atoms on corresponding sides. This too does not establish the required parts. The connections to the respective directions themselves would have to be localized at different places on the atom; the alleged difference of parts could therefore not be generated by those very directional connections without presupposing it. [The argument continues beyond the scanned leaf translated in this installment.]
+
+---
+
+**Jaḍa-dravya-sara — Continued examination of insentient substance**
+
+**Verse 18 — Conclusion: The impossibility of an indivisible atom as the material cause (scan 33)**
+
+**Sanskrit mūlam, concluding portion, provisionally reconstructed from the Kannada printing:**
+
+> बुद्धेस्त्वंशानपेक्षा स्फुरति विषयिता विश्रमस्त्वस्तु दृष्टे ।  
+> नो चेदारम्भकांशप्रभृतिषु नियता दुर्निवाराः प्रसङ्गाः ॥१८॥
+
+**Translation of the cited lines.** In the case of cognition, its bearing upon objects is manifest without its having parts; but the conclusion should stop with what is actually observed. Otherwise, regarding the constituent parts from which an effect begins and the like, unavoidable difficulties would follow.
+
+**Translation of the Subodhinī.** It is not possible, in a thing which possesses no parts, to designate a particular “side.” Consequently, one cannot escape the difficulty by merely imagining a distinction between sides. Even an imagined distinction must have some conditioning basis (*upādhi*). In ordinary extended things it is the several parts of the things themselves that provide the basis for their relations with different directions. With a partless thing no such basis exists. Thus the alleged conjunction of two partless atoms cannot be established, and a creation of the world grounded on such a conjunction cannot be established either.
+
+An opponent objects: when a single cognition arises having a pot and a cloth for its two objects, a relation of that cognition to both objects must be admitted. Cognition is not regarded as a composite made of spatial parts. How, then, can one cognition be related to two separate objects, if an atom without spatial parts cannot be in conjunction with different things?
+
+The reply is given by *buddhes tv aṃśānapekṣā viṣayitā sphurati*: the object-directedness of cognition is directly manifest without a need to divide cognition into spatial parts. In a matter established by the experience of all, it is idle to raise an objection of this kind. *Atra dṛṣṭe viśramas tv astu*: in the present inquiry, too, let the descent into constituent parts terminate in the visible aggregate, the *tryaṇuka*, whose existence is established by perception. No corresponding experience establishes a further, supersensible atom; one cannot extend to that hypothetical object the appeal to experience that was legitimate in the case of cognition.
+
+The assumption of Vaiśeṣika atoms is therefore unwarranted, and the claim that they constitute the material cause of the world is unsound. The final expression, *no ced ārambhakāṃśa-prabhṛtiṣu niyatā durnivārāḥ prasaṅgāḥ*, adds a further difficulty. If, in defiance of the foregoing objections, a supersensible atom is nevertheless assumed, there is no compelling reason why the succession of parts should stop precisely at that atom. One may equally demand parts of it, and then parts of those parts, without end. The defect of infinite regress (*anavasthā*) follows. For all these reasons, the attempt to establish unperceived atoms as the ultimate material cause is unjustified. Thus ends the explanation of verse 18.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.18 — Why indivisible atoms cannot form larger bodies**
+
+**Sanskrit mūla**
+
+> कार्यं नैवारभेरन् समधिकमणवः सर्वतः संप्रयुक्ताः  
+> दिक्संयोगैकदेश्यात् न घटत इह ते दिक्कृतोऽप्यंशभेदः ।  
+> बुद्धस्त्वंशानपेक्षा स्फुरति विषयिता विश्रमस्त्वस्तु दृष्टे  
+> नो चेदारम्भकांशप्रभृतिषु नियता दुर्निवाराः प्रसङ्गाः ॥१८॥
+
+**English translation of the verse**
+
+Atoms joined in their entirety on every side could never produce an effect of greater magnitude. Nor can a distinction of their parts be grounded in directions, since the relation with direction is itself not restricted to separate portions. Cognition, however, is manifestly object-directed without needing parts. Let the analysis end at what is perceived; otherwise unavoidable difficulties will recur concerning ever further constituent parts and their causes.
+
+**English translation of the commentary**
+
+This verse refutes the doctrine that atoms are the ultimate cause of the world. The Vaiśeṣikas accept that creation proceeds from atoms. Two atoms yield a dyad (**द्व्यणुकम्**), three dyads yield a triad (**त्र्यणुकम्**), and successively greater objects are produced in that fashion. Svāmi explains here why this construction is unacceptable.
+
+One may ask: scripture teaches the principles *prakṛti*, *mahat*, and *ahaṃkāra*. Why admit an atomic account of world causation which contradicts scripture? The logicians respond that Vedāntins themselves accept quintuplication, thereby recognizing that the elements possess parts and that their parts differ from one another. The total assemblage of such parts, they suggest, is ultimately an aggregate of atoms and may be called *prakṛti*. If atomic aggregates are admitted as causes of the world, why did the author of the *Śrībhāṣya* refute the Vaiśeṣikas' attribution of causal status to atoms? Surely their doctrine must then be accepted.
+
+Svāmi responds to this position, establishing that the account of *prakṛti* as cause is free from the proposed defect. We shall explain the reasoning in some detail.
+
+The logicians' conception of atoms cannot be established. Scripture declares that Brahman, who has no constituent parts, is the cause of the world. One may ask how a partless Brahman can cause a world of parts. The reply is that the revealed texts expressly teach Brahman's causality, qualities, and essential attributes. We cannot assign them some entirely different meaning, nor dismiss them as mere praise with no factual purport.
+
+Thus we must accept the partless Brahman as cause exactly as scripture declares. If a difficulty seems to arise, it must be resolved in a way that does not contradict the revelation. The logicians, by contrast, claim that atoms are causes solely through inference; their answers to objections must therefore be justified through valid reasoning. Svāmi maintains that their atomic doctrine lacks satisfactory answers to the difficulties raised.
+
+Logicians acknowledge a whole (*avayavin*) distinct from its parts (*avayavas*): for example, cloth is distinct from the threads from which it is produced. “Parts” means constituent portions of a thing. We shall now state Svāmi's questions to them.
+
+**First question: do atoms have parts?** Do atoms unite through their own portions and thereby produce a whole, the dyad? If so, are these portions themselves further constituents or something other than constituents? Suppose an atom unites with another atom through its constituent parts. The conjunction of any such part would then have to involve that part's further portions. Continuing the explanation in this fashion produces the defect of infinite regress (*anavasthā*).
+
+If the atom's “portions” are not actual constituents but are something different, are they natural parts belonging to the atom's essential nature, or do they arise from restricting conditions (*upādhis*), like speaking of “the ether in a pot” although ether is not intrinsically divided? If a part is identical with the possessor's essential nature, one would have to admit both distinction and nondistinction of the part from the possessor. Identity would follow from its being the very nature of the possessor, and difference from its being a part of it.
+
+If instead the alleged parts of an atom are not intrinsic but generated by *upādhis*, comparable to pot-ether, the account still fails. A relation between an *upādhi* and the atom would have to occur through some portion. If that portion in turn owes its existence to relation with an *upādhi*, yet another such relation is required, and an infinite regress arises again.
+
+Therefore the logicians would have to describe atoms as joining together without reference to parts. They must give up the suggestion that atoms contact one another only through certain parts rather than through their entirety. But if they join without distinction of portions, the conjunction of atoms cannot yield a magnitude greater than that of one atom.
+
+In the world we observe two or three extended objects that contact one another only at some of their portions, while other portions remain separate. On that account they can form an aggregate larger than any one of them. Things truly without parts, however, cannot increase their spatial extent simply by mutual conjunction. This is plain.
+
+Moreover, we observe a whole occupying a location through the portions of its constituents. A pot rests upon the ground through a particular portion of its body, and not through an undifferentiated partless contact.
+
+**Objection.** An entire object can exist for a moment without an existing constituent part. A pot is destroyed when its constituent shard (*kapāla*) is destroyed; at the moment the shard ceases, it may be held that the pot remains for one moment unsupported by that constituent. Likewise, may not atoms exist without parts and nevertheless join one another?
+
+**Answer.** Even according to the logicians' own position, if threads do not touch a particular part of the ground, they do not suppose the cloth constituted by them to rest on that ground. Likewise it is inappropriate to assert that wholly partless atoms establish conjunction with further atoms through portions that they do not possess. The claimed momentary persistence of a whole without its destroyed component does not rescue the atomic hypothesis.
+
+Thus the atomic-cause theory has been shown unsound. If two atoms were united in their entire extent to produce a dyad, the resulting body could not have greater magnitude than the original atom. The logicians explain the vast difference between Mount Meru and a mustard seed by the number of atoms composing them. But if atomic conjunction cannot yield any increase of magnitude, how can the difference of size be accounted for?
+
+The verse's first quarter states this in direct terms: **सर्वतः संप्रयुक्ताः अणवः**, atoms conjoined in all their portions, **समधिकं कार्यं नैव आरभेरन्**, would be unable to produce a larger effect.
+
+This explains the first quarter and rejects the possibility of partless atoms producing extended bodies. Svāmi now considers and rejects the hypothesis that atoms can possess distinct portions through their relation with directions.
+
+All-pervading entities such as ether are considered partless, whereas limited things such as pots are spoken of as having eastern and western sides because of their relation to spatial directions. Could one not understand atoms as having portions distinguished by directions as well?
+
+The logicians argue that two atoms do not contact one another entirely, but only in a certain direction or region, and therefore can produce larger entities without difficulty. Svāmi's reply is that distinctions of directions are appropriate for composite wholes such as triads, which have constituents, but how can such differences in parts arise in an absolutely partless atom? If direction itself is partless, how can relation with direction produce genuine subdivisions in the atom?
+
+Nor can the objection be answered by saying that an atom's portions arise through relation with limiting conditions associated with direction. An *upādhi* here would be another small thing related to the single partless direction so as to permit different conceptual divisions. If that *upādhi* is in contact with the entire atom, it does not demarcate any region of that atom for another object to contact. But if the *upādhi* contacts only one region of the atom, the very regional distinction that needs explaining has already been assumed.
+
+Svāmi cites a verse:
+
+> षट्केन युगपत् योगात् परमाणोः षडंशता ।  
+> षण्णां समानदेशत्वे पिण्डः स्यादणुमात्रकः ॥
+
+“If an atom is joined simultaneously to six [atoms], it must have six parts. If all six occupy the very same place, the aggregate would remain no larger than an atom.”
+
+The meaning is that if one central atom contacts six other atoms simultaneously, six distinct regions of it would seem to be needed. If one avoids that consequence by saying all six contacts occur in the same undifferentiated place, the combined atoms cannot produce a body larger than one atom. Thus such a view fails: **न घटते**, it does not work.
+
+**दिक्संयोगैकदेश्यात्** means that conjunction with the various directions, east and west and so forth, cannot produce a distinction of regions, since the relevant contact is not established as occurring in separately delimited parts. Hence **इह दिक्कृतोऽप्यंशभेदः ते न घटते**, “even differentiation of atomic parts by directions cannot be established for you.”
+
+**Objection concerning cognition.** Cognition is related to its objects. Just as it was held impossible for one atom to be joined with several other atoms simultaneously without possessing parts, how can one cognition relate to several objects at once? Is not cognition, like an atom, without parts? If a cognition is entirely connected with one object, how can it refer to another? Nor could it refer to different objects by distinct portions, since cognition has no physical parts.
+
+Svāmi answers this through the third quarter, **बुद्धेस्त्वंशानपेक्षा**. Cognition apprehends its objects without needing a division into parts. We directly find that a single cognition can serve to apprehend and speak of several things at one time. Similarly one object, though it may be without parts, can be an object of many distinct cognitions. This is established through experience.
+
+The atomic objection therefore cannot be transferred to cognition. Logicians cannot simply say that conjunction (*saṃyoga*) among atoms arises without reference to portions: according to their own account, conjunction among spatial entities must be explained through the locations and portions brought into contact. How could they now deny that requirement for atoms? For cognition, on the other hand, **बुद्धेस्तु अंशानपेक्षा विषयिता स्फुरति** means that object-directedness is experienced directly without any dependence on divided parts.
+
+**विश्रमस्तु अस्तु दृष्टे**: let the analysis come to rest in the smallest object that is actually perceived, the sort of object called a triad (*tryaṇuka*) by the logicians. Why invent still smaller, unseen dyads and atoms beyond the observable one? A perceptible entity does not require separate proof of its reality.
+
+**Objection.** If this smallest visible body itself is called an atom, would not an atom then have to be imperceptible by definition?
+
+**Answer.** There is no unqualified rule that a thing must possess great magnitude (*mahat-parimāṇa*) in order to be perceived. According to the present contention, the smallest directly perceived entity can be designated the atom. If still further parts are postulated for it, and further parts for those parts, there is no end to the construction. Svāmi gives a verse:
+
+> सिद्धो ह्यन्यत्र दृष्टान्तः साध्ये त्वन्योन्यसंश्रयः ।  
+> त्रसरेणुः पराणुः सन् किं नाध्यक्षोऽपराणुवत् ॥
+
+“An example must be established independently in another case; if it depends on what is to be proved, there is mutual dependence. Why could not a visible dust-mote itself be an atom, as another minute entity is?”
+
+The sense is this. The logician argues that if the triad were the atom it could not be perceived. But there is no valid example proving that all atoms must be imperceptible; there is no independently established instance of invariable concomitance between atomicity and imperceptibility. The mental organ (*manas*) is said to be imperceptible, but its atomicity is not independently established, and so it cannot serve as an example. If one attempts to establish the mind's atomicity from its imperceptibility and then establish the imperceptibility of atoms by analogy with mind, mutual dependence results: each proposition relies on the other.
+
+On the opponent's reasoning, various elemental triads and even the individual self, accepted as atomic, would have to be treated alike as imperceptible simply because they are small. But whether a thing can be perceived depends on its possessing qualities, such as colour, through which it can be perceived, not solely on its atomic dimensions.
+
+The fourth quarter is **नो चेदारम्भकांशप्रभृतिषु नियता दुर्निवाराः प्रसङ्गाः**. If one does not stop with the smallest visible body called the triad and instead postulates a dyad as its constituent and an atom as constituent of the dyad, the same reasoning allows one to postulate further unobserved components as causes of those atoms. All the objections directed against atoms then recur without limit in each newly proposed level of constituents. These unavoidable consequences cannot be checked.
+
+Many additional questions and answers are presented in the *Sarvārthasiddhi*. Since writing them all here would greatly expand the account, the Tamil expositor concludes this verse without reproducing the most difficult logical arguments. The point attributed to Svāmi here is that one should stop with the smallest body directly established through perception, instead of multiplying unseen indivisible constituents; the question about conjunction of yet further hypothetical parts then does not arise.
+</details>

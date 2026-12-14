@@ -760,3 +760,76 @@ title = "013 साविद्यं ब्रह्म"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.83. Against the one-embodied-self doctrine (verse 13)**
+
+**Mūla — Devanāgarī**
+
+> साविद्यं ब्रह्म जीवस्स च न बहुतनुर्नेतरे सन्ति जीवाः  
+> स्वप्नादेकस्य लोके बहुविधपुरुषाध्यासवद्विश्वकॢप्तिः ।  
+> नेतः प्राक्कोऽपि मुक्ता न परमपि स तु प्राप्स्यति श्रेय एको  
+> मायोत्थौ बन्धमोक्षाविति च मतमसत्सर्वमानोपरोधात् ॥ १३ ॥
+
+**Translation of the mūla**
+
+Another view says that Brahman with ignorance is the sole individual self, that only one body is truly animated, and that the apparent multitude of living beings is like the numerous dream-persons imagined by one dreamer. On this theory nobody was liberated before, and none will be liberated afterward; only that one experiencer will reach the highest good. Bondage and release are creations of illusion. This position contradicts every means of valid knowledge.
+
+**Translation of the author's commentary**
+
+The verse now states the thesis of one individual self with one living body. The description “Brahman qualified by ignorance is a self” is common to the preceding and present theories; the assertion that no other selves exist marks their difference. The variety of apparent persons is accounted for by the example of dream. Thus only one body has an individual soul; the others are imagined, like bodies encountered in dreams. The claim that Śuka and others have been liberated would conflict with the theory, so its defender asserts “none before.” If no one attained liberation in the past, perhaps no knower of nonduality will do so afterward; the theory accepts this consequence of “none afterward,” while granting that the one living self will somehow attain the highest good. The bondage and liberation of Brahman, eternally free, are then called products of illusion belonging to that single body.
+
+The reply is “this view is false.” Real differences between selves have been established through all means of knowledge. If bodies other than the privileged one are without selves, the favored body would be equally devoid of self, since its apparent animation is also admitted to be imagined. If the defender says “there is a self in other bodies but no distinct individuality; in this one there is both,” the answer is that the substratum of superimposition must also exist wherever the other illusory selves appear. To deny it would allow illusion without a supporting locus. The very economy sought by the dream comparison favors a real dream and dreamer as ordinarily experienced; here the theory itself denies the ultimate reality of both, and so cannot draw the claimed conclusion. [End of verse 13.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 13 — Refuting the one-real-person theory (scans 110–111)**
+
+The second form of the one-self theory maintains that Brahman conditioned by ignorance appears as the sole individual self. There is in truth only one body belonging to that individual; all other bodies and lives are not independently real. The variety of persons and conduct within the world is compared to a dream in which a single dreamer imagines many persons performing different actions.
+
+The dream analogy is intelligible as an account of how multiplicity may appear in a dream, but it does not establish that the entire waking world is a dream of a unique embodied subject. The proposed consequences for bondage and liberation make the difficulty clearer. On the theory as presented, no other independently real soul has previously gained liberation, and in the future there cannot be another distinct soul to obtain it. Ultimately bondage and liberation themselves would be displays of *māyā*, not genuine events undergone by distinct conscious subjects.
+
+The commentator rejects this account as contrary to the recognized means of knowledge. Direct observation, the claims of scripture, and the meaningful distinction of teachers, students, and seekers are all set aside to preserve a conjectured single subject. The imagined comparison with dreams does not justify the wholesale denial of independently experienced persons. This is the conclusion of verse 13.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.13 — Refutation of the one-jīva, one-body doctrine**
+
+**Sanskrit mūla**
+
+> साविद्यं ब्रह्म जीवः स च न बहुतनुः नेतरे सन्ति जीवाः  
+> स्वप्नादेकस्य लोके बहुविधपुरुषाध्यासवत् विश्वक्लृप्तिः ।  
+> नेतः प्राक् केऽपि मुक्ताः न परमपि, स तु प्राप्स्यति श्रेय एकः  
+> मायोत्थौ बन्धमोक्षौ इति च मतमसत्, सर्वमानोपरोधात् ॥ १३ ॥
+
+**English translation of the verse**
+
+“The view that Brahman associated with avidyā is the jīva; that this jīva does not truly possess many bodies and that there are no other jīvas; that the construction of the universe is like the superimposition of many persons in the dream-world of a single dreamer; that no one has been liberated before now and no one else will be liberated hereafter, but this single one alone will attain the highest good; and that both bondage and liberation arise from māyā - this doctrine too is false, for it conflicts with every means of valid knowledge.”
+
+**English translation of the commentary**
+
+Some Advaitins accept, as stated above, that Brahman associated with avidyā is the jīva, but go further and say that this jīva does not actually possess many bodies. There is only one body in which the one jīva genuinely resides, and there is no second jīva.
+
+How then are the many apparently conscious persons of ordinary experience explained? The answer given is that only one body really has a jīva. The other bodies are without genuine selves. Just as, while remaining in one dream-body, a dreamer sees many other bodies and persons, all of which are imagined, so only one body here is genuinely ensouled; the rest are merely appearances. Avidyā truly transforms into only one empirical body, while the others are *prātibhāsika*, merely apparent, like silver seen in mother-of-pearl.
+
+An objection then arises from statements such as “Śuka was liberated” and “Vāmadeva was liberated.” If Śuka or Vāmadeva truly attained liberation, the one saṃsārin should already have disappeared, leaving no present bound jīva.
+
+The opponent answers that those statements are not literally true. No one has been liberated before now, and no one other than the single empirical jīva will be liberated in the future. The one jīva who possesses the genuine empirical body will eventually attain liberation; the others are like dream-persons and have no liberation. Why, then, do all of us study Vedānta? Because each person may entertain the thought, “Perhaps I am that one genuine jīva.” The source notes that Appayya Dīkṣita gives another explanation of this question.
+
+If one asks whether Brahman and the one body must therefore both be real, the opponent replies that bondage and liberation are themselves unreal constructions of avidyā. Māyā is not real; hence the jīva produced through it, bodily relation, and liberation are all ultimately unreal. Thus, the opponent claims, the non-dual thesis that no second reality exists is preserved.
+
+Svāmi rejects this by the phrase **सर्वमानोपरोधात्**, “because it conflicts with all means of knowledge.” The doctrine of one jīva and one body contradicts every valid means of cognition.
+
+If the other bodies are said to have no self, the same can be said of this body. Even the jīvatva attributed to the self in this body is admitted by the opponent to be imagined. What, then, makes this body fundamentally different from the others?
+
+One might answer: “In this body a real self exists, though jīvatva is superimposed upon it; in the other bodies even a self does not exist, and therefore there is not even an imagined jīvatva there.” But then some real substrate must be admitted for the superimposition of those other bodies. If no real substrate is admitted for the illusion of those bodies, Advaita collapses into the Buddhist doctrine of emptiness. Consequently the claim that exactly one body is truly ensouled cannot be sustained.
+
+The dream example is also unsound. In the Siddhānta, both the objects seen in a dream and the dreamer are real entities. An opponent cannot establish his doctrine merely by assuming that the very objects serving as his example are unreal.
+</details>

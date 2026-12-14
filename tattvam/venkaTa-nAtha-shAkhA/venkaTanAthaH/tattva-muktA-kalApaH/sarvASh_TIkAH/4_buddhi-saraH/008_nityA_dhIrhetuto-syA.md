@@ -188,3 +188,90 @@ title = "008 नित्या धीर्हेतुतोऽस्या"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.233. Buddhi-sara, verse 8**
+
+**Mūla — Devanāgarī**
+
+> नित्या धीर्हेतुतोऽस्या भवति विषयितेत्येवमिच्छन्त एव  
+> द्रव्यत्वं नास्ति बुद्धेरिति गुणगणने तामपि स्थापयन्ति ।  
+> अद्रव्यत्वं कथं स्याद्विकृतिमति विकृत्युज्झने पूर्ववत् स्यादित्थंभूताद्विकारान्न भवति यदि नातिप्रसङ्गप्रसङ्गात् ॥ ८ ॥
+
+**Translation of the verse**
+
+Those very people who accept that knowledge is eternal and acquires relation to its objects through causes nevertheless place it among qualities and deny that it is a substance. But how could it be a non-substance if it undergoes modification? If modification is rejected, matters would remain exactly as before. If they say that this particular kind of change does not establish substantiality, the result would be unacceptable overextension.
+
+**Translation of Vedānta Deśika's commentary**
+
+To counter an internal difference of opinion among adherents of the tradition, the author first reports their claim with “Knowledge is eternal.” The restrictive particle “indeed” in their assertion highlights the inconsistency of their own words. “Among qualities” means in the class of qualities excluded from substancehood.
+
+He makes explicit the inconsistency indicated by that particle through the question “How could it be a non-substance?” If knowledge is eternal but, through the operation of differing causal complexes, assumes differing states of being directed towards this or that object, how can it fail to be a substance? Elsewhere no one accepts that something subject to alteration is a non-substance. The neuter expression “what undergoes change” conveys this as a general rule.
+
+The words “if modification is rejected” point out the other difficulty. “It would remain as before” means that even when all the required causes are present, knowledge would no more apprehend a particular object than it did before they arose. The opponent suggests that a change consisting merely in a cognition's relation to an object is not the sort of alteration that can establish substantiality; the author repeats this proposal in “through a change of such a kind.” He answers “No”: once the general defining mark applies, how does the presence of a particular subordinate difference remove a thing from the class so defined? “Because of excessive extension” reveals the absurdity: by selecting distinctive subordinate characteristics among entities already acknowledged as substances, one could equally argue that they too are not substances. The words of fellow adherents must therefore be understood in a sense compatible with the teaching of the *Bhāṣya*. Thus ends the rejection of the theory of knowledge as an eternal non-substantial quality (verse 8).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 8 — Objection from a narrower definition of a quality**
+
+**Sanskrit mūlam (parallel Devanāgarī witness; original source and electronic editions may differ):**
+
+> नित्या धीर्हेतुतोऽस्या भवति विषयितेत्येवमिच्छन्त एव द्रव्यत्वं नास्ति बुद्धेरिति गुणगणने तामपि स्थापयन्ति ।  
+> अद्रव्यत्वं कथं स्याद्विकृतिमति विकृत्युज्झने पूर्ववत् स्यादित्थंभूताद्विकारान्न भवति यदि नातिप्रसङ्गप्रसङ्गात् ॥ ८ ॥
+
+
+
+Certain interpreters within a broadly similar tradition accept the eternity of knowledge and say that its connection with different objects arises through specific conditions. Yet they hesitate to call it a substance. A substance, they argue, would have to stand in the sort of conjunction appropriate to material objects; because cognition does not possess that mode of conjunction, it should be classified only as a quality.
+
+The reply asks how an entity subject to real change could be excluded from the category of substance. When cognition comes to apprehend a given object through appropriate causes, it has undergone a change in the manifestation of its range. If no alteration whatever occurs, knowledge must remain exactly as it was and could never account for a new object becoming known.
+
+The opponent might say that this change is not comparable with the clay becoming a pot. That is true, but it is not necessary for all substances to change in the **same particular way**. The expansion and contraction of the light of a lamp are genuine variations, yet are not the formation of an earthen pot from a lump of clay. If only pottery-like alterations counted as modifications, the light of a lamp could not be a substance either. Since the broader criterion is the possession of modifications or states, and not one particular sort of transformation, consciousness satisfies it. Thus its substancehood cannot be excluded merely because its changes differ from those of common matter.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.8 — Eternal cognition still undergoes real states**
+
+**Sanskrit mūla**
+
+> नित्या धीर्हेतुतोऽस्या भवति विषयितेत्येवमिच्छन्त एव  
+> द्रव्यत्वं नास्ति बुद्धेरिति गुणगणने तामपि स्थापयन्ति ।  
+> अद्रव्यत्वं कथं स्यात् विकृतिमति? विकृत्युज्झने पूर्ववत् स्यात्  
+> इत्थंभूताद्विकारात् न भवति यदि, नातिप्रसङ्ग प्रसङ्गात् ॥ ८ ॥
+
+**English translation of the verse**
+
+Some, while accepting that cognition is eternal and that its relation to an object arises through causal conditions, nevertheless deny that cognition is a substance and place it among qualities alone. But how can non-substantiality belong to that which undergoes modification? If the modification is abandoned, cognition would remain as before, without relation to an object. And if a modification of precisely this sort were denied the power to establish substantiality, excessive consequence would follow, for the same move could deprive pots and the like of substantiality as well.
+
+**English translation of the commentary**
+
+The preceding verse refuted the Vaiśeṣika objection that cognition is only a quality and not a substance. The present verse rejects a view attributed to the teacher Śrī Varadanārāyaṇa Bhaṭṭa: accepting the qualityhood asserted by the Vaiśeṣikas and also accepting the eternality of cognition, which the Vaiśeṣikas do not accept, he nevertheless maintained that cognition is not a substance.
+
+**Syntactical explanation.** Some who hold that **धीः नित्या**, cognition is eternal, and that **अस्याः विषयिता हेतुतो भवति**, its relation to an object arises through a cause, nevertheless place cognition in the class of qualities, saying **बुद्धेः द्रव्यत्वं नास्ति**, cognition has no substantiality. Svāmi asks: **विकृतिमति अद्रव्यत्वं कथं स्यात्?**, how can something that undergoes a real modification fail to be a substance? If one removes the modification, **पूर्ववत् स्यात्**, cognition would remain just as it was before, that is, without relation to an object. If one says that a modification of this kind does not establish substantiality, an over-extension results: by the same reasoning, pots and other admitted substances could also be denied substantiality.
+
+Some within our own doctrinal tradition accept that cognition is eternal, as scripture says, but hold that its relation to an object is produced by the senses and other causal factors. They nevertheless say that cognition is not a substance but only a quality. Svāmi rejects this view.
+
+During deep sleep, because the senses are inactive, cognition is said to be without relation to external objects. On waking, a relation to objects appears. Thus this view accepts that cognition is eternal while *saviṣayakatva*, its being directed toward an object, occurs only at certain times. This is problematic. Cognition, as cognition, should be object-revealing. If cognition is eternal while its object-relation is non-eternal, some genuine change must occur in it.
+
+Svāmi's own position avoids contradiction by accepting both the eternality of cognition and its status as a substance capable of contraction, expansion, and other states. If cognition were only a quality, with no status as a substance, it would be difficult to explain how at one time it lacks an object-relation and at another time it acquires one. If cognition first exists without object-relation and later acquires it, this acquisition is a state (*avasthā*). But once such a state is admitted, cognition, as the substratum of that state, satisfies the definition of substance.
+
+If, on the other hand, no state of object-relation is admitted, cognition would remain as before—like cognition in deep sleep, unrelated to an object. What function would such a cognition perform?
+
+An objection is raised: clay becomes a pot. The alteration of clay into the form of a pot, an *anyathābhāva* or becoming otherwise, is the sort of modification that establishes substantiality. The acquisition of an object-relation by cognition is not the same sort of transformation. Therefore the appearance of a new object-relation in eternal cognition need not establish cognition as a substance.
+
+The answer is that if this distinction were sufficient, one could equally argue that the transformation of clay into a pot and the transformation of threads into cloth are mutually different; then one could arbitrarily declare that only transformation into a pot establishes substantiality and deny substantiality to cloth. That is unacceptable. The acquisition of an object-relation by cognition is itself a genuine modification, a state. Therefore cognition, which is the substratum of such a state, must be accepted as a substance.
+
+Svāmi's definitions apply here:
+
+> अवस्थाश्रयः द्रव्यम् ।
+
+“A substance is the substratum of states.”
+
+> आगन्तुकापृथक्सिद्धधर्मोऽवस्थेति गीयते ।
+
+“A state is an adventitious property that is inseparably established in its substratum.”
+</details>

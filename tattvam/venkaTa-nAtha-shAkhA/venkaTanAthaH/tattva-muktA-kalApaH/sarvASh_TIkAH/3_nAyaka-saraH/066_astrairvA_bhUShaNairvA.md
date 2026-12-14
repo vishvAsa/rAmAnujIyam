@@ -368,3 +368,76 @@ title = "066 अस्त्रैर्वा भूषणैर्वा"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.211. Nāyaka-sara, verse 66**
+
+**Mūla — Devanāgarī**
+
+> अस्त्रैर्वा भूषणैर्वा किमिह भगवतोऽवाप्तकामस्य तस्माद्देवो देहेऽपि वीतावरण इति जगुः केऽपि जैनोपजप्ताः ।  
+> किं वा देहेन विश्वात्मन इति वदतां किं प्रतिब्रूयुरेते  
+> तच्चेत्तस्याश्रितार्थं तदधिकरणकं सर्वमप्येवमस्तु ॥ ६६ ॥
+
+**Translation of the verse**
+
+“What need has the Lord, whose every desire is fulfilled, of weapons and ornaments? Therefore,” say some, beguiled by Jaina-like reasoning, “the deity, even when embodied, is without coverings.” What would such people say to those who ask, “What need has the Self of the world for a body at all?” If a divine body is accepted for the sake of those who depend on Him, let weapons, ornaments, and all similar things be admitted on that very basis.
+
+**Translation of Vedānta Deśika's commentary**
+
+Some suggest that weapons and ornaments are bound up with emotional modes such as heroism and love. Although it may be appropriate for persons possessing the relevant qualifications to contemplate such items in their respective divine forms, this contemplation is unsuitable, they say, for those completely free from desire. Certain descriptions, for example the Lord's peaceful form holding a rosary, are taken to support the exclusion. The supreme Self, whose every end has already been attained and whose qualities are described as faultless and free from what is undesirable, has no unfulfilled need which ornaments could serve. Thus they cite:
+
+> न ते रूपं न चाकारो नायुधानि न चास्पदम् ।
+>
+> “You have no [limited] shape or figure, no weapons and no fixed seat.”
+
+The author recounts their objection through “what use are weapons?” The qualification “even when embodied” is ironic; the particle “even” highlights that they take the nature of the Lord Himself to be free from all covering and therefore draw the same conclusion about His body. The rebuttal is a reciprocal question. Those who ask what use particular weapons or ornaments are to the Lord could likewise ask what use **any special divine body** is to the One whose body is the entire world. If they answer that a chosen divine body provides a support for the minds of worshippers following special contemplative practices, they must accept, by precisely the same evidence, weapons and ornaments as appropriate supports for meditation and worship.
+
+There is no contradiction with the meditation appropriate to tranquility, since the use of weapons and other symbols is determined according to the particular instruction. Contemplating Dāmodara as “bound by a cord” similarly does not deny His unfettered sovereignty. Tradition also describes release from birth for those who understand the Lord's births and manifestations. Mere hypothetical contradictions, without relevant evidence, would prove far too much. Thus ends the answer to the objection that divine weapons and ornaments are impossible (verse 66).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 66 — The Lord's ornaments and weapons are not needless**
+
+Some writers, influenced according to the commentator by the Jains, argue: the Lord has already attained everything he can desire; of what use are weapons or ornaments to him? What need has he of dress or covering? They even maintain, with respect to his divine body, that he is without covering. The commentator remarks that such reasoning invites the question whether he is being represented like a *Digambara* Jain. The criticism is intentionally sharp: absence of an obscuring condition from the Lord's essential nature does not entail that his manifest divine body must lack ornament and attire.
+
+The question can be put against the opponents themselves. If the Lord has all conscious and insentient things as his body, why should there be **any special divine body** at all? What can the Lord obtain from such a body that he could not otherwise obtain?
+
+If their answer is that the special body exists **for the sake of those who depend upon him**, the very same answer applies to the weapons, ornaments and other accessories they reject. He needs none of them to fulfil a private want. Yet they can be admitted as expressions of his grace, divine play and care for devotees. The Lord is eternal, stainless and wholly satisfied; action undertaken merely to satisfy an unmet personal need cannot be attributed to him. If creation, preservation and other divine acts may be understood as performed for the uplift of individual selves or through divine play, the assumption of divine ornaments and weapons may equally be understood in that way.
+
+Moreover, these ornaments and weapons are not insentient worldly objects of the kind used by embodied persons for ordinary practical needs. The *Rahasya* and related authoritative texts describe them as embodiments of principles, as realities appropriate to the Lord's divine manifestation. They should not be judged by the same criterion as armour or a sword employed by a person who lacks the power to protect himself.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.66 — The Lord's weapons, ornaments, and garments also exist for His devotees**
+
+**Sanskrit mūla**
+
+> अस्त्रैर्वा भूषणै र्वा किमिहभगवतोऽवाप्तकामस्य ? तस्मात्  
+> देवो देहेऽपि वीतावरण इति जगुः केऽपि जैनोपतप्ताः ।  
+> किं वा देहेन विश्वात्मन इति वदतां किं प्रतिब्रूयुरेते?  
+> तच्चेत् तस्याश्रितार्थे तदधिकरणं सवमप्येवमस्तु ॥ ६६ ॥
+
+**English translation of the verse**
+
+What could the Lord, whose every desire is fulfilled, have to gain here from weapons or ornaments? On this ground, some persons influenced by the Jains have said that, even though the God has a body, He is without clothing. But what would such people answer those who ask, “What use has the Self of the universe for a body at all?” If that body exists for the sake of those who have taken refuge in Him, then let everything that belongs to that body likewise exist for their sake.
+
+**English translation of the commentary**
+
+In this verse Svāmi raises and answers the question why weapons and ornaments should be admitted for Bhagavān. In the preceding verse he explained Bhagavān's divine auspicious form.
+
+The construction is as follows. Bhagavān is *avāptakāma*, one who has attained everything He desires. What, then, is there for Him to obtain through weapons or ornaments? From this, some people influenced by the Digambara Jains say that although the Lord has a body, He is without coverings or garments, just as the Digambara Jains themselves do not wear clothing.
+
+Some Vedāntins who had received teaching from them likewise maintained that Bhagavān's divine auspicious body has no garments, ornaments, weapons, and so forth.
+
+But if Bhagavān's body is admitted while garments, ornaments, and weapons are denied on the ground that He has no need of them, one may ask: what need does He have for the body itself? If everything has already been attained by Bhagavān, then a body too is unnecessary on that same reasoning.
+
+If the answer is that the divine body exists for the joy of devotees and in order that they may have an auspicious form (*śubhāśraya*) upon which to meditate, then for precisely that same purpose Bhagavān's weapons, ornaments, garments, and the other things belonging to that divine body should also be admitted.
+
+The expression *avāpta-samasta-kāma* means that He possesses the power to attain whatever He wills merely upon willing it, without having to wait for the conjunction of external causes.
+</details>

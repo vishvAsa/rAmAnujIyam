@@ -472,3 +472,108 @@ title = "076 यद्भावित्वेन बुद्धम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.221. Nāyaka-sara, verse 76**
+
+**Mūla — Devanāgarī**
+
+> यद्भावित्वेन बुद्धं भवति तदथ चातीतरूपं तदस्मिन्नुल्लेखो भिद्यते चेदकरणजमतेरैकरूप्यं प्रकुप्येत् ।  
+> प्राचीनोल्लेख एव स्थितवति तु गते भाविबुद्धिर्भ्रमः स्यात्  
+> मैवं पूर्वापरादिक्रमनियतसदोल्लेखसत्यत्वसिद्धेः ॥ ७६ ॥
+
+**Translation of the verse**
+
+If what is known as future later becomes present and then past, and the awareness of it varies with these conditions, the supposed uniformity of God's instrument-independent cognition would seem lost. If the former awareness remained unchanged when the thing had passed into a later condition, He would erroneously know as future what is already present or past. Not so: the truth of the apprehension is secured by its fixed recognition of the real ordering of earlier and later states.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now removes objections to knowledge, power, and other qualities of the Lord who has been established as the cause of the entire universe, showing that they are adequate to universal creation. The problem concerning His knowledge is proposed as follows. Does the eternally omniscient Lord see future things as future? If He does, when **the same thing** becomes present and then past, does He apprehend it through the very same aspect or through a new aspect? If the original apprehension remains, He would see the thing as future even when it is present or past and would therefore be in error. If the apprehension changes, His cognition, which is said to be independent of a sensory instrument in texts such as
+
+> पश्यत्यचक्षुः ।
+>
+> “He sees without eyes,”
+
+would have to involve an endless succession of cognitions or presentations changing moment by moment. Since He is not dependent on sense organs and does not acquire produced knowledge in the usual manner, the critic declares such a series groundless.
+
+If instead the Lord does **not** apprehend future things as future, is that because He does not apprehend them at all, because He apprehends their bare nature without temporal specification, or because He apprehends them as present or past? The first would make Him ignorant of some things. The second leaves the same difficulty concerning their temporal modes. The third would plainly attribute error to Him. Similar alternatives arise for His knowledge of present and past things: is that knowledge present or absent, transient or eternal? Each option seems to lead to the same difficulties.
+
+The verse rehearses these objections and answers “not so.” If one accepts a difference among successive cognitive presentations, the fact that divine knowledge operates without eyes and other instruments is not contradicted: cognition can disclose its object through relevant causal conditions without depending on **those particular instruments**. The preceding cognitive presentation can serve as the condition for the next, and a series of such presentations can be beginningless. Such a regress is not a vicious regress, since there is no demand to find a first member unsupported by any predecessor.
+
+If, instead, one accepts a **single uniform apprehension**, the answer is “through the fixed order of earlier and later.” Every produced object exists at its own proper time; it is not eternally nonexistent. Its occurrence is earlier than one event and later than another. Objects in these different relations are all embraced together by a single enduring divine cognition. Never does that cognition present a thing existing at its proper time as existing at another time.
+
+The descriptions “future” and “past” are **relative**. A thing occurring later than another is future relative to that other when their times stand in the relevant relation of prior absence; a thing occurring earlier is past relative to a later one when its cessation is the relevant condition. These descriptions arise with particular pairs of events and are not absolute attributes intrinsic to a thing without relation to anything else. Nothing is “future” or “past” simply relative to something eternal as such. Thus all things, with their complete real relations, are always apprehended exactly as they are by the omniscient Lord. Both freedom from dependence on sense organs and freedom from error are maintained.
+
+The author concludes with another verse:
+
+> यः खलु स्यादसर्वज्ञः सर्वज्ञं न स बुध्यते । इति तद्बोधबाधार्थी तन्निषेधेऽपि न क्षमः ॥
+>
+> “One who is himself not omniscient cannot comprehend the Omniscient; therefore one who seeks to refute His cognition is not competent even to deny it.”
+
+Thus ends the removal of the alleged impossibility of omniscience (verse 76).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 76 — Omniscience and knowledge of past, present and future**
+
+The next objection addresses the Lord's omniscience. A thing that is future today is present tomorrow, and afterward belongs to the past. Thus the same object successively receives the three temporal determinations “future,” “present” and “past.”
+
+How does it appear in the Lord's cognition? Does his awareness of it change, so that he first knows it **as future**, then **as present**, and later **as past**? Or does it remain eternally one and the same representation? The objector maintains that the first possibility would make the Lord's knowledge non-eternal, because its contents would alter at every moment. The second would make his knowledge erroneous: once an occurrence has passed, to continue apprehending it under the designation “future” would be to misapprehend its temporal status. Either way, the opponent concludes, the doctrine of eternal omniscience encounters a difficulty.
+
+The commentator replies that these are not the only alternatives. In the Lord's enduring knowledge, the relation of objects to their proper past, present and future conditions is correctly apprehended **in their actual temporal order**. Knowledge need not cease to be eternal in order for its objects to be presented according to the relations which properly belong to them. Nor must an event be falsely called future after it has occurred. Although knowledge is one, its objects can be presented as future, then as present, then as past, in accordance with the order of those objects. There is therefore no necessary defect of either transience or falsehood in the Lord's omniscience.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.76 — The Lord's eternal knowledge remains omniscient without becoming erroneous**
+
+**Sanskrit mūla**
+
+> यद्भावित्वेन बुद्धं भवति तदथ चातीतरूपं तदस्मिन्  
+> उल्लेखो भिद्यते चेदकरणजमतेरैकरूप्यं प्रकुप्येत् ।  
+> प्राचीनोल्लेख एव स्थितवति तु गते भाविबुद्धिर्भ्रमः स्यात्  
+> मैवं, पूर्वापरादिक्रमनियतसदोल्लेख सत्यत्वसिद्धेः ॥ ७६ ॥
+
+**English translation of the verse**
+
+What is known as future later becomes present and thereafter assumes the character of past. If the mode under which it is presented in the Lord's cognition were to change accordingly, the uniformity of His cognition, which is not produced by instruments, would seem to be disturbed. But if the original presentation alone remained unchanged, then even after the event had passed there would be an erroneous cognition of it as still future. Not so: the truth of His cognition is established because its presentation is eternally ordered according to the fixed relations of before, after, simultaneity, and the like.
+
+**English translation of the commentary**
+
+In this verse Svāmi teaches that there is no defect in Bhagavān's omniscience. The previous verse had shown that doubts should not be raised merely because Bhagavān's acts are wondrous.
+
+Īśvara is omniscient, and His knowledge is eternal. It is not produced by external causes.
+
+An objection is now raised. Suppose an object is first future, then comes into existence in the present, and afterward becomes past. Does Bhagavān's knowledge apprehend the future object as future or not?
+
+If He apprehends it as future, then when the same object becomes present and later past, would He continue apprehending it under the mode “future”? If so, His cognition would become erroneous.
+
+If instead one says that Bhagavān apprehends the same object differently at the different times—as future while it is future, present while it is present, and past when it is past—then the mode of presentation (*ullekha*, the form under which the object is cognized) in His knowledge varies. But Bhagavān's cognition is beginningless, eternal, and not generated by causes. If different forms such as futurity, presentness, and pastness newly appear in it, would not causes for those changes have to be admitted? That would appear to compromise both the uncaused character and the eternality of divine cognition.
+
+One might attempt another answer: Bhagavān's cognition originally apprehends an object as future, and that original mode never changes. Thus there is no newly produced form in the cognition and no threat to its eternality.
+
+But this creates the opposite difficulty. After the event has become present or has passed, Bhagavān would still cognize it as future. His knowledge would then be erroneous. In this way the opponent seeks to show that complete cognition of all things cannot coherently belong to an eternal divine knowledge.
+
+The Siddhānta answers that Bhagavān knows each object exactly as it stands in its temporal order. His knowledge therefore does not become false. The commentary presents more than one mode of explaining how this is compatible with the eternality of His cognition.
+
+According to one explanation, Bhagavān's knowledge of the objects themselves is eternal and does not depend upon senses or other instruments. Yet the temporal qualifications—future, present, and past—may be grasped through additional cognitions corresponding to inferential awareness. Thus the direct divine cognition of the objects remains eternal, while the temporal aspects are cognized through the relevant cognition of their relations. In this sense one aspect of the total cognition may be spoken of in connection with inference without making Bhagavān dependent upon sense-organs.
+
+The commentary describes this as follows: the direct cognition apprehends the objects and is eternal; a cognition of temporal qualifications such as futurity arises in the manner of inferential cognition. Thus the temporal qualification need not be treated as a newly produced intrinsic modification of the eternal cognition of the object itself.
+
+A second explanation is indicated by the words *maivam*—“not so”—in the verse. On this account Bhagavān's knowledge itself is eternal and yet eternally apprehends the fixed temporal relations among all things. Bhagavān always knows which object is before which other object, which is after another, and which is simultaneous with another. These relations of sequence are themselves determinate and true. Therefore His cognition can eternally present every object in its proper temporal ordering without ever becoming false.
+
+Every object occurs in its own time. Bhagavān never knows an object belonging to the Kali age as though it belonged to some other age. The terms “past,” “present,” and “future” are relational and vary according to the reference point. Bhagavān apprehends each thing just as it is, together with the fixed relations by which one event is earlier than another, later than another, or contemporaneous with another.
+
+An objection might say that the “presentness” of an object means existence at the time of the cognition. Since Bhagavān's cognition is eternal, how can futurity, pastness, or presentness be referred to that cognition in the ordinary way? The answer is that these temporal characteristics can be established relative to the objects themselves and to their determinate relations with other objects. Bhagavān's knowledge need not itself pass through successive temporal states in order to know those relations.
+
+Thus the first explanatory position allows different temporal modes to be known through cognition characterized in an inferential manner, while maintaining that the direct divine cognition of the objects is eternal. The second position, expressed more directly in the verse, does not rely upon that inferential solution: Bhagavān eternally cognizes the fixed relations of before, after, and simultaneity among objects, and therefore His knowledge is at once eternal and invariably true.
+
+The phrase *krama-niyata-sad-ullekha* indicates precisely this: because the sequence is determinate, the modes under which futurity and the other temporal relations are cognized are themselves regularly and truthfully ordered. The commentary adds that even if such temporal qualifications are not regarded as independently appearing forms within divine cognition, their status may be established by implication (*arthāpatti*).
+
+Accordingly, Bhagavān's knowledge can be eternal, uncaused, and omniscient without ever becoming erroneous.
+</details>

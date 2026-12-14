@@ -390,3 +390,128 @@ title = "011 भेदाज्ञानात् प्रवृत्तौ"
 इति भेदाग्रहस्यैव प्रवृत्ति-निवृत्ति-हेतुत्वम् ।  
 इति अख्याति-संवलित-यथार्थ-ख्याति-पक्षः ॥ ११ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.236. Buddhi-sara, verse 11**
+
+**Mūla — Devanāgarī**
+
+> भेदाज्ञानात् प्रवृत्तौ न कथमुपरतिः स्यादभेदाप्रतीत्या  
+> रूप्यारूप्यभ्रमादाविव यदि न यतोऽनिष्टभेदाग्रहात् सा ।  
+> आधारे भेदवर्जं स्फुरति सदृशवस्त्वन्तरे चोपपन्ना  
+> तत्तद्वसूचितैव व्यवहृतिनियतिस्त्वन्मते बुद्धिवन्नः ॥ ११ ॥
+
+**Translation of the verse**
+
+If action results from failing to apprehend a difference, why would cessation not result from failing to apprehend identity, as in uncertainty over whether something is silver or not? Not so, for cessation results from not apprehending a difference from something undesirable. When the underlying subject appears without the discriminating difference, and another similar thing is involved, the distinct transactions directed toward what is desirable and undesirable can be explained through that very state of affairs; in your theory, too, a distinct cognition is similarly required.
+
+**Translation of Vedānta Deśika's commentary**
+
+An opponent objects that everywhere the distinct cause of an event must be determined through concomitance in its presence and absence. Voluntary action proceeds from desire, and desire proceeds from cognition of something as favourable. It is not reasonable, the opponent says, to assign different objects to knowledge, desire, and action. A man may intend to fall on dry ground and yet fall into mud, but such an action performed under compulsion is not a proper analogy here. When one thinks “This is silver,” one acts from a desire to take up the shining object before one as silver. It cannot be explained as action directed to a non-silver object arising from non-apprehension of the distinction from silver, for a mere failure to apprehend has never been observed to produce action. Accordingly the author reports an alleged unwanted consequence of deriving activity from failure to know a distinction: “If action is from failure to know difference.”
+
+If the absence of apprehension of the difference which would cause cessation produces activity, why should the absence of apprehension of identity, which would cause activity, not produce cessation? We observe that apprehension of difference produces withdrawal when one thinks, “This is not silver”; likewise apprehension of identity produces activity when one accurately thinks, “This is silver.” It would follow that, in the absence of the cognition of identity necessary to action, the opposing state of withdrawal should arise instead.
+
+If you respond that even in the case of real silver we observe activity arising merely from not apprehending a difference from silver, and that the same circumstance exists in the case under dispute, consider the reverse. A person seeking silver may sometimes turn away from something other than silver because he does not apprehend its identity with silver. This provides a ground for withdrawal here as well. That is the force of the example “as in a doubt about silver and non-silver.”
+
+The reply begins “Not so.” The author discloses his meaning in “for.” The withdrawal in question does not occur because the person fails to perceive that the object is identical with the silver he wants; it occurs because he does not apprehend its **difference from the non-silver he does not want**. Silver is different from non-silver. A person seeking silver can turn away where he fails to ascertain that required difference. How can both action and withdrawal depend on failure to apprehend difference? Their objects of comparison and their respective causal complexes differ: one acts through not distinguishing an object from what one wants, and withdraws through not distinguishing it from what one does not want.
+
+The fact that there is a general inclination to take hold of something does not rule out its being directed toward a particular object. Lack of discrimination produces the general activity, while the particular configuration of the causes determines its specific direction. Why should this be objectionable?
+
+A second challenge is proposed. Even if neither the locus nor the item compared with it has been apprehended, their distinction will remain unapprehended. Must action then occur even in that case? The author answers “when the substratum appears.” The locus of the relevant difference must itself be manifest, although the distinguishing difference is not. “Appears” includes, according to the circumstances, either actual perception or recollection. “Another similar thing” signifies the other object, whether desired or undesired, with which it is compared. “These respective” refers to the distinct cases of attraction and aversion.
+
+If these qualifications are refused, the rival account based on cognition of a thing as something else would face the same excessive extension. You too hold that a mistaken cognition depends on a causal complex assisted by non-apprehension of distinctions; you do not make wholly ungrounded ignorance of a subject or its comparison-object sufficient by itself. You likewise demand particular causes to explain the distinction between doubt and erroneous certainty. An analogous restriction can therefore explain action and cessation in our account.
+
+A further objection arises: where there is failure to discriminate silver from nacre, there will also be failure to discriminate nacre from nacre. Why, then, should the non-apprehension of nacre's difference from the undesired nacre not cause withdrawal? But in your theory too, in the preceding moment when you posit non-apprehension of nacre's distinction as a cause of error elsewhere, why should that not produce the erroneous apprehension of nacre *in nacre*? You say such error cannot occur; yet you accept the equally unprecedented erroneous thought of silver about nacre. The presentation of a silver-concerned cognition with a non-silver object is no less problematic, since no such cognition has independently been established. If you say that particular forms of non-discrimination make the unprecedented event intelligible, the same reply would allow the other unprecedented case.
+
+If a difference is to be made on the ground that one case is observed and the other is not, that same appeal to observation must be considered in explaining why withdrawal occurs in some situations but not others. This reply deliberately turns the opponent's argument back upon him. It applies equally to the objection that non-apprehension has never been observed as a cause of action: in the opponent's own account it has never independently been observed to cause a special cognition either. If a theoretical positing is necessary in one case, it can be made in the other, with less explanatory complexity on our side. Thus ends the doctrine of true cognition joined to non-apprehension (*akhyāti*) (verse 11).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 11, opening portion — Why nonapprehension can lead to mistaken action**
+
+A difficulty is posed for *akhyāti*. If someone acts upon seeing an apparent silver object because he **does not apprehend the difference** between it and genuine silver, why does he not refrain from acting because he also **does not apprehend their identity**? The absence of a negative judgment cannot by itself supply the positive identification normally required for action.
+
+In the case of actual silver, an individual has the cognition “This is silver,” approaches the object, and obtains the silver. The recognition of the object as silver is the ground of acting upon it. When one approaches mother-of-pearl under the impression that it is silver, the experience is likewise presented as “This is silver.” To explain the first case by cognition of silver-identity but the second merely by nonapprehension of the difference is to employ two unrelated explanatory principles for what is phenomenologically one kind of motivating awareness.
+
+If a uniform rule is to be maintained, the appearance of identity with silver must be acknowledged in the erroneous case too. That is why the theory of *anyathā-khyāti* retains prima facie force. The following commentary develops the way in which the relevant knowledge and ignorance are to be understood together. The argument is **not complete at this boundary**.
+
+---
+
+**Editorial record**
+
+* This installment currently covers surviving material in **PDF scans 238–280**.
+* Two printed pages, 230 and 231, are missing between scans 239 and 240. Their commentary cannot be reconstructed from the supplied file.
+* Metres and citations marked provisional await collation; no clean Sanskrit text has been substituted for corrupt scanned wording without warning.
+
+
+---
+
+**Buddhi-sara — Continuation**
+
+**Source:** The Kannada explanatory commentary in *Tattva Mukta Kalapa Subodhini KSV*, following Part 5; this installment covers PDF scans **281–310**. The Sanskrit root verses have been transcribed in Devanagari, compared against the surviving Kannada-script printing, and checked where feasible against a separately available Sanskrit verse text. These external readings do not replace the Kannada commentary as the translation source. Verse 35 continues beyond this installment. Sanskrit readings with visible discrepancies require further critical checking. The names of schools and the technical categories of error are retained rather than assimilated to modern philosophical terminology. Original running headers, printed page numbers and recognition debris are omitted.
+
+---
+
+**Buddhi-sara — Verse 11, continuation: Error, non-apprehension of difference, and action**
+
+> **भेदाज्ञानात् प्रवृत्तौ न कथमुपरतिः स्यादभेदाप्रतीत्या**  
+> **रूप्यारूप्यभ्रमादाविव यदि न यतोऽनिष्टभेदाग्रहात् सा ।**  
+> **आधारे भेदवर्जं स्फुरति सदृशवस्त्वन्तरे चोपपन्ना**  
+> **तत्तद्वस्तूचितैव व्यवहृतिनियतिस्त्वन्मते बुद्धिवन्नः ॥ ११ ॥**
+>
+> **Translation.** If activity arises from ignorance of difference, why should cessation not likewise arise from the failure to apprehend identity, as in errors concerning silver and what is not silver? Not so; cessation there arises from the failure to apprehend a difference involving what is undesirable. The relevant appearance occurs when the supporting object is apprehended without its differentiating feature, and a different, similar object comes to mind. In our view, as in your account of cognition, the regulation of practical behavior is appropriate to the several kinds of objects.
+
+**Objection.** If, without conceding what has just been established, it is held that activity arises solely from the absence of knowledge differentiating the object from silver, then why should *cessation* from action not arise instead, since there is no apprehension of identity with silver, which is required for action?
+
+**Reply.** This objection is unsound, because the absence of an apprehension of difference in relation to what is undesirable—in this case the shell—accounts for the cessation in question. Here *graha* means apprehension or knowledge. Even in the case of actual silver, one acts because the cognition does not distinguish the object from silver. Thus the non-apprehension of difference provides a common principle in the relevant cases, and the theory does not incur the defect of inconsistency.
+
+**Further objection.** If nothing but failing to distinguish an object from silver suffices to move a person to seek silver, then whenever a pot is perceived, there is no necessary accompanying judgment, “This is not silver.” The distinction from silver remains unapprehended. One should therefore approach the pot seeking silver as well.
+
+**Reply.** The verse restricts the circumstances in which this non-apprehension is operative. The shell, and similar things that serve as the support (*ādhāra*) of the mistake, must be visible, while their particular marks of being a shell remain unmanifest; an impression of silver must also arise from resemblance. Only when such conditions obtain can the failure to apprehend difference lead to action toward supposed silver. Seeing a pot does not present those conditions, and so it does not produce this pursuit.
+
+**Objection.** In approaching genuine silver, the failure to apprehend difference from silver is said to suffice. In approaching a shell mistaken for silver, however, several additional conditions have been imposed. Does that not bring back the defect of unequal explanations?
+
+**Reply.** In your own system, too, cognitions such as illusions vary in their causes and conditions according to the nature of the objects concerned. It is not a fault for practical activity and its causal arrangements to be determined in accordance with the character of each object. The Naiyāyika must himself accept the non-apprehension of the difference from silver as an additional condition for the illusion of silver in a shell; if the difference were clearly recognized, the illusion would not arise. Thus the causes of a veridical cognition of silver and of an illusory appearance of silver cannot be identical in every respect. Common causes should be posited as far as possible, but there is no requirement that every effect have precisely the same set of causes. Everyone must accept causes adapted to the relevant effect. Hence there is no fault in attributing the activity to non-apprehension of difference.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.11 — Non-apprehension, rather than an unreal “otherwise-cognition,” explains action and withdrawal**
+
+**Sanskrit mūla**
+
+> पराक्रान्तं महाप्राज्ञैः देशिकाशयवेदिभिः ।  
+> ख्यातितत्त्वे तदन्विष्य ज्ञातव्यं मादृशैः जनैः ॥  
+> भेदाज्ञानात् प्रवृत्तौ न कथमुपरतिः स्यादभेदाप्रतीत्या  
+> रूप्यारूप्य भ्रमादाविव यदि, न, यतोऽनिष्ट भेदाग्रहात् सा ।  
+> आधारे भेदवर्जं स्फुरति सदृशवस्त्वन्तरे चोपपन्ना  
+> तत्तद्वस्तूचितैव व्यवहृतिनियतिः त्वन्मते बुद्धिवन्नः ॥ ११ ॥
+
+**English translation of the prefatory verse**
+
+Great sages who know the intention of the Ācārya have already labored deeply over the truth concerning theories of error. People such as myself should investigate what they have said and understand the matter from them.
+
+**English translation of the principal verse**
+
+If action arises from ignorance of difference, one may ask why cessation from action should not arise merely from non-apprehension of non-difference, as in cognitions concerning silver and non-silver. That is not so, because withdrawal arises from failure to apprehend the difference from something undesirable. When a substratum appears without its relevant difference being manifested, and a similar object is also presented or remembered, the orderly pattern of conduct follows what is appropriate to the relevant objects. Thus, just as your theory uses cognition to account for action and withdrawal, ours accounts for them without positing an additional erroneous cognition.
+
+**English translation of the commentary**
+
+In this verse Svāmi presents the argument of one who defends *anyathākhyāti* and then shows that the Prābhākara-style account based on non-apprehension of difference is sufficient.
+
+**Syntactical explanation.** The objector says: if **भेदाज्ञानात् प्रवृत्तिः**, action arises because the difference between the presented thing and the desired thing is not known, then **अभेदाप्रतीत्या कथं उपरतिः न स्यात्**, why should mere non-apprehension of their non-difference not produce cessation from action? The reply is **न**, not so, because **सा**, cessation or withdrawal, arises **अनिष्टभेदाग्रहात्**, from failure to apprehend the presented thing's difference from what is undesirable. When the **आधार**, the presented substratum, appears **भेदवर्जम्**, without manifestation of the relevant difference, and a similar other object is also apprehended or remembered, then the ordered conduct appropriate to the several objects is adequately explained. Just as, in your view, different cognitions account for the different practical responses, so in our view the already admitted apprehensions and non-apprehensions account for them without a separate false cognition.
+
+Action (*pravṛtti*) arises from desire. Desire arises from cognition of an object as a means to what one wants (*iṣṭa-sādhanatā-jñāna*). Cognition, desire, and action ordinarily concern the same practical object. Hence the Naiyāyika argues that when a person who wants silver sees a shell and moves toward it, he must have cognized that shell as silver. The cognition of shell as silver is *anyathākhyāti*, and because it attributes silverhood where it is not present it is a false cognition.
+
+Therefore, says the objector, unless false cognition is admitted one cannot explain erroneous action. Merely failing to apprehend the difference between desired silver and the presented shell is not enough.
+
+Svāmi rejects this. A distinct false cognition is not needed. The same causal conditions that the Naiyāyika admits can explain the behavior directly. The opponent asks: if non-apprehension of difference produces approach, why would non-apprehension of non-difference not equally produce withdrawal? The reply is that approach and withdrawal involve different practical structures. Withdrawal from an object occurs when its difference from something undesirable is not apprehended, so that the presented object is taken under the practical shadow of the undesirable item. There is no requirement that a separate erroneous cognition mediate the response.
+
+For example, when the base or substratum is perceived without its discriminating feature being manifest, and a similar remembered object is simultaneously relevant, conduct follows according to the practical significance attached to that remembered or presented content. The differentiation of action and non-action can thus be explained by the appropriate apprehensions and failures of apprehension.
+
+The commentator's point is that whatever explanatory work the Naiyāyika assigns to a separate false cognition can be done by the veridical perception, memory, and non-apprehension already accepted by both sides. The economy of the Prābhākara-style explanation therefore remains intact.
+</details>

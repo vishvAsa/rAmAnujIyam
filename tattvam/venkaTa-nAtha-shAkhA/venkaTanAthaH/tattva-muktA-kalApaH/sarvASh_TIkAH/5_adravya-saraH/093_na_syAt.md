@@ -187,3 +187,70 @@ title = "093 न स्यात्"
 
 इति [[लिङादेष्ट-साधनतार्थकत्वम् अङ्गः|लिङादेर् इष्ट-साधनतार्थकत्व-भङ्गः]] ॥ ९३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.453. Guṇa-sara, verse 93**
+
+**Mūla — Devanāgarī**
+
+> न स्यात् पुंसः प्रवृत्त्यै विदितमपि गिरा स्वेष्टहेतुत्वमात्रं  
+> दुस्साधादावयोगादथ सहकुरुते साध्यतैकार्थयोगः ।  
+> इत्थं शक्तिर्द्वये स्याद्गरिमहतमिदं किञ्चिदत्रार्थतश्चेदिष्टोपायत्वमर्थादुचितमिह ततः खण्डिता मण्डनोक्तिः ॥ ९३ ॥
+
+**Translation of the verse**
+Even learning through speech that an act is a means to one's desired end will not always induce action, since it may be impossible or excessively difficult. If the act's being practicable must also be understood, the word would have to convey two meanings, adding needless complexity. If one meaning is instead obtained by implication, that alone is enough: an act's being a means to a desired end is intelligible as an implication of its being something to do. Thus Maṇḍana's theory is refuted.
+
+**Translation of Vedānta Deśika's commentary**
+Maṇḍana offers a different account: perhaps the optative does not signify verbal prompting but signifies that an action is a means to something desired (*iṣṭa-sādhanatva*). Deśika answers that knowing an act to be conducive to some desire is not in itself enough to produce effort. One may know that a difficult or unattainable task would lead to a welcome outcome without undertaking the task, because one does not regard it as practicably achievable. The opponent may add that the cognition of practicability (*sādhyatā*) assists that of usefulness. But if both “a means to what I want” and “capable of being accomplished by me” must be explicitly conveyed by the one injunctive ending, its semantic meaning becomes unnecessarily heavy. Suppose one of the two is instead known by implication. Then there is no reason to make usefulness the primary directly signified property. The ordinary relation is the other way around: from understanding that an action is to be done in pursuit of an aim, one readily apprehends its usefulness for the aim. People reason, “This is an appropriate means to my end; therefore it should be done,” and act on the resulting practical determination. The act's “being to be done” is the core meaning expressed in the injunction, while the fact that it serves the desired result is grasped through the context and the relation of means to end. Maṇḍana's attempt to substitute usefulness as the optative's direct primary signification is thereby refuted.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 93 — Against desirability as the whole meaning of an injunction**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> न स्यात् पुंसः प्रवृत्त्यै विदितमपि गिरा स्वेष्टहेतुत्वमात्रं दुस्साधादावयोगादथ सहकुरुते साध्यतैकार्थयोगः । इत्थं शक्तिर्द्वये स्याद्गरिमहतमिदं किञ्चिदत्रार्थतश्चेदिष्टोपायत्वमर्थादुचितमिह ततः खण्डिता मण्डनोक्तिः ॥ ९३ ॥
+
+**English translation of the root verse:** Simply learning verbally that something causes a desired result does not invariably move a person to act, since the action may be impossible or difficult. If one adds knowledge that it is practicable, two distinct semantic functions must be assigned, with great complexity. If suitability as a means is learned instead through contextual implication, the interpretation advanced by Maṇḍana loses its force.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Maṇḍana Miśra is presented as identifying *iṣṭa-sādhanatva*, being a means to something desired, as the distinctive meaning expressed in an injunction. The text objects that merely understanding an object or state to be desirable does not induce action when the hearer thinks it unattainable through effort. A command to obtain the impossible will not be followed merely because the result is agreeable.
+
+**Objection:** The hearer also knows that the end is attainable through effort; this additional cognition can cooperate with awareness of desirability. **Reply:** If the suffix directly means both effort-achievability and means-to-a-desired-end, one has unnecessarily multiplied its meanings. If one meaning is direct and the other understood through context, priority should be assigned to the fact that the action is to be done through exertion. In some obligatory actions a person understands a present duty to be undertaken without separately picturing an immediately pleasant result. Thus the general operative signification is effort-achievability, and the relation to a preferred end is supplied from the rest of the statement and its conditions.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.93 — Mere desirability is not the meaning of the injunction**
+
+**Sanskrit mūla**
+
+> न स्यात् पुंसः प्रवृत्त्यै विदितमपि गिरा स्वेष्टहेतुत्वमात्रं  
+> दुस्साधादावयोगादथ सहकुरुते साध्यतैकार्थयोगः ।  
+> इत्थं शक्तिर्द्वये स्याद्गरिमहतमिदं किञ्चिदत्रार्थतश्चे-  
+> दिष्टोपायत्वमर्थादुचितमिह ततः खण्डिता मण्डनोक्तिः ॥ ९३ ॥
+
+**English translation of the verse**
+
+Merely learning from a sentence that something is a means to one's desired end does not invariably produce action, because the desired means may be impossible to accomplish. Hence accomplishability through one's effort must also cooperate. If both were directly denoted, one would have to posit the suffix's semantic power toward two distinct contents, an unnecessary burden. If one is obtained by implication, it is more appropriate that “being a means to the desired end” be inferred, while effort-accomplishability is directly expressed. Thus Maṇḍana's account is rejected.
+
+**English translation of the commentary**
+
+Another Mīmāṃsā proposal makes *iṣṭasādhanatva*—being a means to a desired result—the meaning of the injunctive suffix. Thus in **स्वर्गकामो यजेत**, the sacrifice is presented as a means to heaven, and this cognition motivates action.
+
+Svāmi points out that desirability alone does not suffice. A person might strongly desire the moon and might know that bringing it down would satisfy some wish, yet he does not seriously undertake the impossible act. Motivation toward a prescribed action requires the additional cognition that it is accomplishable by one's effort (*kṛtisādhyatva*).
+
+If the suffix directly expressed both “being a means to the desired result” and “being accomplishable by effort,” one would unnecessarily assign two distinct semantic contents to the same element. A lighter account lets one be primary and derives the other contextually.
+
+The verse chooses *kṛtisādhyatva* as the direct meaning. In a sentence addressed to one desiring heaven, if sacrifice is said to be something to be accomplished by him, its relevance to heaven is naturally inferred from the sentence and context. Thus *iṣṭasādhanatva* is obtained by implication or inference rather than directly encoded in the suffix.
+
+This rejects the view associated with Maṇḍana Miśra that the cognition of desired-meanshood itself is the distinctive prompting content of the injunction.
+</details>

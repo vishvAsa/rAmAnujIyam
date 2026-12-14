@@ -229,3 +229,71 @@ title = "081 द्वारं तत्तत्फलाप्तेः"
 इति शिष्टालापः ॥  
 इति अदृष्टस्य देवता-प्रीत्यादि-रूपत्वम् ॥ ८१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.441. Guṇa-sara, verse 81**
+
+**Mūla — Devanāgarī**
+
+> द्वारं तत्तत्फलाप्तेः श्रुतिभिरवधृतौ देवताप्रीतिकोपौ  
+> व्याचक्रे देवपूजा यजनमिति न तन्न श्रुतं वाक्यविद्भिः ।  
+> आम्नातेऽपेक्षितेऽर्थे न च नयनिपुणैरश्रुतं कल्पनीयं  
+> नो चेत्स्याद्दत्ततोयाञ्जलिरिह भवता रात्रिसत्रादिनीतिः ॥ ८१ ॥
+
+**Translation of the verse**
+Scripture determines that the favor and displeasure of the deity are the means whereby each fruit is obtained. Sacrifice means worship of the deity, as those versed in words know. When scripture itself teaches the required intermediary, an expert interpreter should not imagine another unmentioned one. Otherwise established interpretive examples, including the night-sacrifice, would be abandoned.
+
+**Translation of Vedānta Deśika's commentary**
+He defends the understanding of *adṛṣṭa* through divine favor or displeasure, which was earlier put forward. Hundreds of texts teach that results follow the Lord's gracious or adverse response. He cites statements such as **“स एवैनं भूतिं गमयति”**—“He indeed brings this person to prosperity”; **“स एनं प्रीतः प्रीणाति”**—“Being pleased, he gives that person satisfaction”; **“एष एव साधु कर्म कारयति तम्”**—“He himself makes that person perform good action”; and **“क्षिपाम्यजस्रमशुभान्”**—“I continually cast down the wicked.” The verbal root *yaj* is understood in the sense of worshiping a deity, and worship is well known as a distinctive form of service that produces favor. Therefore the Vedic view is that Bhagavān, propitiated through sacrifice and other duties, gives the appropriate fruit. There is no justification for postulating an additional mysterious medium once scripture has already disclosed the needed causal factor as the Lord's resolve or favor. Mīmāṃsā itself recognizes that matter necessary to understanding an injunction may be supplied by explanatory or laudatory passages (*arthavāda*). For example, in the *rātri-satra* discussions the statement **“प्रतितिष्ठन्ति ह वा एते य एता रात्रीरुपयन्ति”**—“Those who undertake these nights become established”—is used to identify the promised result as establishment or stability. Similarly, while an injunction specifies heaven as the desired result, texts describing it as **“दुःखेन यन्न संभिन्नम्”**—“that which is not mingled with sorrow”—help determine what heaven means. Since such statements fill in what the injunction requires, their factual bearing is recognized. By the same interpretive principle, scriptural declarations concerning divine favor should be accepted as revealing the intermediary through which deeds receive their fruits. Thus the unseen is understood in relation to the deity's favor and displeasure.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 81 — The satisfaction of the deity as the relevant mediation**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> द्वारं तत्तत्फलाप्तेः श्रुतिभिरवधृतौ देवताप्रीतिकोपौ व्याचक्रे देवपूजा यजनमिति न तन्न श्रुतं वाक्यविद्भिः । आम्नातेऽपेक्षितेऽर्थे न च नयनिपुणैरश्रुतं कल्पनीयं नो चेत्स्याद्दत्ततोयाञ्जलिरिह भवतां रात्रिसत्रादिनीतिः ॥ ८१ ॥
+
+**English translation of the root verse:** Scripture identifies the favor and displeasure of deities as relevant to the attainment of corresponding fruits. Thus sacrifice is interpreted as worship of a deity, not as a purely automatic process. When the intended meaning is available from revelation, experts in reasoning should not posit an unmentioned intermediary; otherwise the results of various prescribed offerings would become inexplicable or wrongly generalized.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Scriptural statements describe divine beings as favoring those who perform the relevant acts and bringing about their desired attainments. On this account the positive mediation is the satisfaction or favor of the worshipped deity (*devatā-prīti*), while disfavor accounts for adverse consequences. The verbal root used in the word *yajña* is also explained through divine worship (*devapūjā*): sacrifice is not an unrelated mechanical transaction but an act of propitiation.
+
+**Objection:** The sentences describing divine favor are often *arthavāda*, explanatory or laudatory statements, not direct injunctions. May their apparent descriptive force not be set aside? **Answer:** When a necessary point is actually taught by the Veda, a competent interpreter must not invent an alternative not taught merely because the teaching is supplied by a sentence of praise. We need an explanation for how a short-lived offering produces a later result. Scripture supplies one by describing the corresponding divine agent; an imagined independent *apūrva* should not displace it.
+
+The commentator appeals to the Mīmāṃsā treatment of the *rātri-sattra* and the recognition of a result through a connected explanatory sentence. If opponents dismiss such sentences wherever they bear on results, they must abandon their own accepted reasoning in that case. The ironic expression that they would have to offer the funeral water and sesame to that interpretation points to the inconsistency of preserving it selectively.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.81 — The unseen is divine favor or displeasure, not an independent entity**
+
+**Sanskrit mūla**
+
+> द्वारं तत्तत्फलाप्तेः श्रुतिभिरवधृतौ देवताप्रीतिकोपौ  
+> व्याचक्रे देवपूजा यजनमिति न तन्न श्रुतं वाक्यविद्भिः ।  
+> आम्नातेऽपेक्षितेऽर्थे न च नयनिपुणैरश्रुतं कल्पनीयं  
+> नो चेत् स्यात् दत्ततोयाञ्जलिरिह भवतां राथिसत्रादिनीतिः ॥ ८१ ॥
+
+**English translation of the verse**
+
+Śruti establishes the favor and displeasure of the deity as the mediating cause through which the corresponding fruits are obtained. Grammar too explains *yaj* in the sense of worship of a deity, and this is not something unknown to experts in sentence-interpretation. When the needed explanatory factor has already been stated by revelation, skilled reasoners should not invent an unheard-of entity. Otherwise your own principles concerning the Rātrisatra and similar cases would have to be abandoned.
+
+**English translation of the commentary**
+
+The verse gives the positive siddhānta. Mīmāṃsakas postulate an independent *adṛṣṭa* because ritual acts are momentary while their fruits may arise much later. Svāmi replies that the Veda itself provides the required mediating explanation: the deity is pleased or displeased by the act and, through that divinely ordered favor or displeasure, the corresponding fruit arises.
+
+The commentary cites the sense of śruti statements such as **तृप्त एवैनम् इन्द्रः प्रजया पशुभिः तर्पयति**, “Indra, being satisfied, satisfies him with offspring and cattle.” Such passages directly speak of satisfaction and the granting of fruit. The Brahmasūtras too are understood to affirm divine agency in the distribution of results.
+
+Grammar supports this ordinary meaning of sacrifice: **यज देवपूजादिषु** explains the verbal root *yaj* in senses beginning with worship of a deity. Worship means an act that honors and pleases one worthy of honor. Mīmāṃsakas, who are experts in linguistic and sentence analysis, cannot claim ignorance of this.
+
+The verse then uses Mīmāṃsā's own interpretive rules. In the Rātrisatra case, when a fruit is not stated in the injunction itself but is supplied in an arthavāda, that stated fruit is accepted; only when scripture truly leaves the required element unstated may one supply it by inference or postulation. Likewise, in the Viśvajit case, where no specific fruit is found, a generally desired fruit such as heaven is supplied. The principle is summarized through the Jaiminīya maxim that inference or postulation is used when there is no scriptural statement.
+
+Here, however, scripture already states the relevant satisfaction, divine governance, and bestowal of results. To invent an additional independent *adṛṣṭa* would violate the opponent's own hermeneutic economy. Thus dharma and adharma are to be understood through divine favor and displeasure as taught by revelation.
+</details>

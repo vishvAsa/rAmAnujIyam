@@ -146,3 +146,69 @@ title = "017 बुद्धित्वादिः प्रधाने"
 न तावता तेषां प्रकार-भेदानाम् अप्रामाणिकत्वम् इत्य् अर्थः ॥  
 इति विचित्रावस्थानन्त्यम् ॥ १७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.377. Guṇa-sara, verse 17**
+
+**Mūla — Devanāgarī**
+
+> बुद्धित्वादिः प्रधाने समपरिणतिरित्येवमागन्तुधर्माः  
+> द्रव्येष्वन्येषु चान्ये कतिचन कथिताः केचिदध्यक्षसिद्धाः ।  
+> आनन्त्यादर्थमान्द्याद् दुरवगमतया सूक्ष्मवैषम्यभेदैरैकैकश्येन चिन्तामिह जहति बुधा निश्चितापेक्षितार्थाः ॥ १७ ॥
+
+**Translation of the verse**
+Properties such as the state of being *buddhi* in primordial matter and its equilibrium are adventitious characteristics. Other substances also bear various properties, some taught in scripture and some established by perception. Because their varieties are endless, because enumerating each would yield little, and because minute distinctions are difficult to discern, the wise, having ascertained what is needed, do not undertake a separate examination of every one.
+
+**Translation of Vedānta Deśika's commentary**
+The author has named several modes of *pradhāna*, including that of being *buddhi*, and now points out that **many more cannot be individually enumerated** on account of their number. Yet they are not therefore unreal: insofar as appropriate evidence establishes them, they are to be admitted in primordial matter in both its **causal** and **effect** conditions.
+
+In primordial matter the conditions designated as *buddhi* and so on belong to the **unequal transformations** associated with manifestation, whereas the **equilibrated** condition pertains to cosmic dissolution. Other substances likewise have particular properties, some determined by scripture and some by direct perception. Thus the range of possible qualities is not confined to a short theoretical list.
+
+Nor does a merely inferential challenge have authority to overturn these determinations contrary to the manner in which scriptural evidence establishes them. For instance, an inference purporting to establish the ritual purity of the human head, if in conflict with the relevant scriptural teaching, cannot simply override it. But must **every** property in every substance be separately described? No: the internal kinds of non-substances are indefinitely numerous, and a full item-by-item account would be of limited practical value. Fine distinctions between nearly similar properties may also be exceedingly hard to understand. Persons of sound judgment therefore establish the required fundamental truths without undertaking an exhaustive survey of every individual property. Their restraint does not imply that unenumerated properties lack reality or evidence. Thus concludes the statement about the infinity of varied states (17).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 17 — The innumerable transformations of matter**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> बुद्धित्वादिः प्रधाने समपरिणतिरित्येवमागन्तुधर्माः द्रव्येष्वन्येषु चान्ये कतिचन कथिताः केचिदध्यक्षसिद्धाः ।  
+> आनन्त्यादर्थमान्द्याद् दुरवगमतया सूक्ष्मवैषम्यभेदैरैकैकश्येन चिन्तामिह जहति बुधा निश्चितापेक्षितार्थाः ॥ १७ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Intellect and the other transformations of primordial nature are adventitious characteristics, as are certain further properties in other substances; some are established by direct experience. Because the possible differences are innumerable, minute, and not always important to the purpose of inquiry, the wise do not analyze every one separately.
+
+
+The text turns from primordial nature itself to its transformations. Such states as cosmic intellect (*mahat* or *buddhi*), the principle of self-appropriation (*ahaṃkāra*), and subsequent products are changes associated with the unequal condition of the guṇas; the balanced transformations belong to the subtle state of matter in dissolution. Other kinds of change arise in other substances: time, attributive consciousness, and other admitted categories have particular modes appropriate to their natures.
+
+Some of these transformations are known from authoritative scripture, such as the primordial developments previously explained. Others are immediately apparent, including gross alterations of material things and the changing modes of cognition that each individual recognizes in experience. The realm of such transformations is indefinitely extensive. To distinguish every one in detail would provide very little additional benefit, while exceedingly subtle differences between their states are not easily established. Therefore thoughtful interpreters identify the distinctions essential for understanding the subject rather than trying to enumerate every possible modification one by one. This disciplined limitation of discussion is not a denial of the existence of further variations.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.17 — Adventitious properties are innumerable**
+
+**Sanskrit mūla**
+
+> बुद्धित्वादिः प्रधानेऽसमपरिणतिरित्येवमागन्तुधर्माः  
+> द्रव्येष्वन्येषु चान्ये कतिचन कथिताः केचिदध्यक्षसिद्धाः ।  
+> आनन्त्यादर्थमान्द्याद् दुरवगमतया सूक्ष्मवैषम्यभेदैः  
+> ऐकेकश्येन चिन्तामिह जहति बुधा निश्चितापेक्षितार्थाः ॥ १७ ॥
+
+**English translation of the verse**
+
+In primordial matter, properties such as being mahat and the like arise through unequal transformation; in the other substances too there are many adventitious properties, some taught by scripture and others established by perception. Because they are innumerable, of limited usefulness when separately catalogued, difficult to discern, and divided by subtle differences, the wise - having determined what must actually be known - do not undertake an individual examination of every one of them here.
+
+**English translation of the commentary**
+
+The preceding discussion concerned the enduring guṇas sattva, rajas, and tamas. Svāmi now turns to adventitious or non-eternal properties.
+
+In primordial prakṛti, states such as *mahat*-ness, ahaṃkāra-ness, and the like arise when the equilibrium of the guṇas becomes unequal at the time of creation. These are not eternal qualities; they are properties produced in the course of transformation.
+
+Many such temporary properties are also found in time, the eternal realm, *dharmabhūta-jñāna*, and the various products of prakṛti. Some are taught in śāstra; others are evident to perception. There is no requirement that every one of these countless properties be separately named and discussed. Their number is enormous, the practical benefit of cataloguing each individually is small, and very subtle differences make many of them difficult to isolate precisely.
+
+A competent scholar therefore determines which features are needed for doctrinal understanding and concentrates on those. The commentator notes that the reading **असमपरिणतिः**, “unequal transformation,” has been adopted in accordance with the sense of the commentary.
+</details>

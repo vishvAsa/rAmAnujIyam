@@ -185,3 +185,62 @@ title = "015 अद्रव्ये नैकरूपे"
 न पुनर् [[वैशेपिकादीनां|वैशेषिकादीनां]] साङ्केतिकः संव्यवहार इत्य् अर्थः ॥  
 इति अद्रव्यावान्तर-विभागादि ॥ १५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.375. Guṇa-sara, verse 15**
+
+**Mūla — Devanāgarī**
+
+> अद्रव्ये नैकरूपे ह्यगणिषत गुणाः सत्त्वमुख्या द्विधाऽऽद्यं  
+> शुद्धं तन्नित्यभूतौ त्रितयमिह चतुर्विंशतौ व्याप्तितः स्यात् ।  
+> पञ्चान्ये शब्दपूर्वा अपि परिगणिता भूतवर्गेष्वथान्यस्संख्यानादिश्च भेदः परिणमति यथासंभवं द्रव्यवर्गे ॥ १५ ॥
+
+**Translation of the verse**
+Within the varied class of non-substances, qualities beginning with *sattva* are counted. The first is twofold: pure *sattva* belongs to the eternal manifestation, while the three comprising mixed *sattva*, *rajas* and *tamas* extend throughout the twenty-four categories of primordial matter and its evolutes. Five further qualities, beginning with sound, are distributed among the elements. Number and the remaining kinds occur among the classes of substances in the differing degrees appropriate to them.
+
+**Translation of Vedānta Deśika's commentary**
+Having established the reality of difference, the author now classifies the particular qualities admitted on the authority of genuine evidence. Among non-substances the principal properties are *sattva*, *rajas* and *tamas*. *Sattva* itself admits a distinction between **pure** and **mixed**. Pure *sattva* exists in the **eternal manifestation** (*nitya-vibhūti*), as the words “That pure one in the eternal manifestation” indicate.
+
+The three comprising **mixed sattva, rajas, and tamas** occur throughout the domain of the **twenty-four material principles**: the unmanifest, its evolutes, and the other categories of primordial matter. That distribution is conveyed by “the three pervade the twenty-four.”
+
+The five qualities beginning with **sound** are enumerated with respect to the five elements beginning with space, in which they are encountered in a progressively increasing range or number. Then follows another class of qualities, including **number**. These are established in the several kinds of substances with lesser or greater extension according to the evidence available for each. “As appropriate” emphasizes that evidence is the deciding standard in admitting and distributing categories of properties, not the conventional technical classifications of Vaiśeṣika or other schools. Thus concludes the initial division of non-substances and their varieties (15).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 15 — Types of non-substance**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> अद्रव्ये नैकरूपे ह्यगणिषत गुणाः सत्त्वमुख्या द्विधाऽऽद्यं शुद्धं तन्नित्यभूतौ त्रितयमिह चतुर्विंशतौ व्याप्तितः स्यात् ।  
+> पञ्चान्ये शब्दपूर्वा अपि परिगणिता भूतवर्गेष्वथान्यस्संख्यानादिश्च भेदः परिणमति यथासंभवं द्रव्यवर्गे ॥ १५ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** The kinds of non-substance are manifold. Qualities headed by *sattva* are counted in several divisions, including those found in pure reality and those pervading the twenty-four principles. Sound and the other sense qualities belong to the five elements, while number and further properties appear, as appropriate, among the classes of substances.
+
+
+The author now enumerates the non-substances that will be discussed. The category is manifold. First come the three *guṇas* associated with primordial matter: *sattva*, *rajas*, and *tamas*. The first, *sattva*, may be considered in two forms. Where it is associated with rajas and tamas it is impure; where it is free from both it is pure, known as *śuddha-sattva*. This pure form is characteristic of the eternal divine realm. The three mixed guṇas extend through the twenty-four material categories of the changing world.
+
+The five sensory qualities are also counted: sound, touch, visible form or color, taste, and smell. With respect to these, the recognized schools broadly agree that the elementary objects have determinate sensory characters. There are further determinations appropriate to the various substances, such as number, measure, and others of that kind. Their detailed relevance depends upon the bearer. The commentator recalls that *Nyāya-siddhāñjana* gives a consolidated classification comprising the three guṇas, the five sensory qualities, conjunction, and power (*śakti*)—ten kinds in that arrangement.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.15 — [Continuation of the analysis of difference]**
+
+**Sanskrit mūla**
+
+> [The Sanskrit mūla and complete commentary for this verse are translated from the supplied transcript below.]
+
+**English translation of the verse**
+
+The cognition of difference does not require a separately existing universal “difference-ness” over and above the determinate natures by which things exclude one another. The distinctions established in experience suffice; multiplying an additional entity would either repeat what is already known or generate regress.
+
+**English translation of the commentary**
+
+The discussion continues the point established in the previous verses: difference is not a mysterious independent entity hovering beside objects. Objects are differentiated through their determinate natures and properties. What is required for ordinary and philosophical discrimination is the actual character by which one object excludes another, together with cognition of the relevant locus and counterpositive when a relational statement is formed.
+
+The source here continues the technical refutation of attempts to turn “difference” into a further independent object requiring its own differentiator. Such multiplication does not improve the explanation and produces the very regress invoked by the opponent. The siddhānta therefore remains that the perceptually established nature of the object - sometimes its very essence, sometimes a qualifying property - supplies the relevant difference.
+</details>

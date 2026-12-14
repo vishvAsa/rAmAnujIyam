@@ -394,3 +394,86 @@ title = "133 मानं सर्वोपजीव्या"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.358. Buddhi-sara, verse 133**
+
+**Mūla — Devanāgarī**
+
+> मानं सर्वोपजीव्या प्रथममिह भवेदक्षजन्या मनीषा  
+> तन्मूला चानुमा स्यात्तदुभयजनितस्त्वागमो द्विप्रकारः ।  
+> मूलं न क्वापि बाध्यं क्वचिदधिकबलैर्मूलजातीयबाधः  
+> स्यादेतैः कर्ममालाघटितभवघटीयन्त्रजभ्रान्तिशान्तिः ॥ १३३ ॥
+
+**Translation of the verse**
+Sense-born understanding is the first means of knowledge, indispensable to all. Inference rests upon it; and verbal testimony, established through those two, is of two kinds. A basic means is never invalidated by something that itself depends upon that means, though a weaker cognition of the same general class may sometimes be corrected by stronger evidence. Through a careful distinction among these means, the ignorance born of the revolving apparatus of embodied existence, fashioned by the chain of karma, comes to an end.
+
+**Translation of Vedānta Deśika's commentary**
+Having distinguished the three accepted means, the author explains the practical purpose of distinguishing them. Perception comes first because it underlies inference and the establishment of testimony and is consequently indispensable to all knowers. Inference rests upon perception; the authority and operation of testimony are established with the help of the preceding two.
+
+Testimony itself is described as twofold. It may concern a **perceptible result**, for example a statement about a rite such as the *kārīrī* sacrifice for rain, or an **imperceptible result**, as in teaching actions that lead to heaven. Alternatively, its division is between passages teaching **duties of engaged action** (*pravṛtti-dharma*) and passages teaching **withdrawal or renunciation** (*nivṛtti-dharma*).
+
+Proponents of the unreality of the experienced world argue that, despite serving as its foundation, perception may be overturned by inference or scripture that depends upon it. The words “The foundation is never defeated” reject this reasoning. To invalidate the actual foundational cognition upon which one's allegedly correcting evidence depends would simultaneously undermine the corrective evidence itself.
+
+What then of the ordinary inference that successive flames of a lamp are different, although direct vision apparently apprehends one continuous flame? “Sometimes a cognition of the same general class is corrected” answers that the inference is not actually grounded in **the very appearance of flame-identity that it corrects**. It is based upon perception of a continuing sequence of lamp-fuel, wick and other conditions. An inference may be expressed as: “The disputed set of lamp-conditions is followed immediately by another flame, because it is a set of lamp-conditions, like the set preceding the first observed flame.” Another inference is: “The disappearance of a disputed set of lamp-conditions is followed by the disappearance of its flame, because it is the disappearance of lamp-conditions, as with the last observed set.” These inferential arguments require perceptions of the relevant physical and causal conditions, **not** the apparent visual unity of the flames. The perception relied on is therefore not invalidated; the particular appearance invalidated is not relied upon. That is the crucial distinction.
+
+The general rule for correction is accordingly this: when two apparent cognitions conflict, the cognition which has room for a plausible alternative explanation is corrected, while the cognition without such an alternative prevails. The distinction of having or lacking an alternative interpretation determines their relative strength. A cognition may be open to rejection because a defect places it among merely apparent means of knowledge, as in mistaking nacre for silver. Or it may be restricted to **another object or sphere**, as with a broad prohibition “न हिंस्यात् सर्वाणि भूतानि” (“Do not injure any living beings”) when interpreted alongside a specific sacrificial command “पशुमालभेत” (“One should take the animal for sacrifice”). A cognition without either kind of defeasibility retains its authority, as in the correction “नेदं रजतम्” (“This is not silver”) or in the specific Vedic rule in its intended sphere.
+
+A cause's defect or an actual correcting cognition can show that what looked authoritative is only an apparent cognition. Where neither is found, the cognition remains valid. Our perceptions of the plurality of the world, Deśika argues, do not exhibit the relevant defects of vision, such as the effects of jaundice or faulty optical conditions. Nor is a correction **imagined** by the illusionist sufficient: reasoning constructed to annul worldly perception would, by an analogous construction, annul the very cognitions invoked to establish the illusionist's doctrine. Hence perception and the other acknowledged means stand firm. The denial of the world's reality lacks a valid basis.
+
+When employed with these distinctions, the three means remove ignorance produced by the whirling wheel of successive births driven by karma. Thus concludes verse 133.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 133: The comparative strength of valid knowledge**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> मानं सर्वोपजीव्या प्रथममिह भवेदक्षजन्या मनीषा तन्मूला चानुमा स्यात्तदुभयजनितस्त्वागमो द्विप्रकारः ।  
+> मूलं न क्वापि बाध्यं क्वचिदधिकबलैर्मूलजातीयबाधः स्यादेतैः कर्ममालाघटितभवघटीयन्त्रजभ्रान्तिशान्तिः ॥ १३३ ॥
+
+
+The hierarchy of valid knowledge is explained in terms of dependence. Perception arising from the senses is the first and most generally presupposed means: the original observation of a pervading relation enables a subsequent inference. Hence inference depends upon perception for recognizing what counts as a sign. Testimony is grounded in hearing words and in one's acquisition and use of their meanings; the commentary speaks of its dependence upon both perception and inference and distinguishes worldly and nonworldly testimony.
+
+A genuinely valid means does not destroy the very cognition on which its own validity depends. Consider an inference that successive flames differ while sight seems to present a single continuing flame. The inferential conclusion depends upon observation of differences between causes and results, not upon a valid awareness of an undivided flame that it then negates. If the apparent unbroken identity of the flame is mistaken, what is overcome is a semblance of perception rather than genuine knowledge. Thus it is misleading to describe two sound *pramāṇas* as mutually defeating one another. A valid cognition corrects an error; it is not a valid cognition refuting another valid cognition.
+
+The ultimate benefit of examining these instruments is liberation from the errors perpetuated by the succession of actions. The commentary likens saṃsāra, sustained by chains of karma, to the rotating apparatus of a waterwheel. Discrimination between the reliable and the unreliable makes ascertainment of reality possible, helps extinguish confusion, and permits one to escape the cycle that it sustains.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.133 — The hierarchy and interaction of the three pramāṇas**
+
+**Sanskrit mūla**
+
+> मानं सर्वोपजीव्यं प्रथममिह भवेदक्षजन्या मनीषा  
+> तन्मूला चानुमा स्यात् तदुभयजनितस्त्वागमो द्विप्रकारः ।  
+> मूलं न क्वापि बाध्यं, क्वचिदधिकबलैर्मूलजातीयबाधः  
+> स्यादेतैः कर्ममालाघटितभवघटीयन्त्रजभ्रान्तिशान्तिः ॥ १३३ ॥
+
+**English translation of the verse**
+
+Among the three, cognition born of the senses is the first pramāṇa because all the others depend upon it. Inference has perception as its basis. Verbal knowledge, produced with the aid of both, is of two kinds, concerning results that are perceptible and those that are not. A source-pramāṇa is never defeated by a cognition that depends upon it, though in some cases a cognition of the same general type as the source may be defeated by a stronger pramāṇa. Through these means the delusion produced by the water-wheel of saṃsāra, driven by the chain of karma, is brought to rest.
+
+**English translation of the commentary**
+
+Having established the three pramāṇas, Svāmi explains their order and mutual dependence.
+
+Perception comes first because inference and verbal cognition ultimately require perceptually supplied materials. To infer, one must have acquired the relevant relation or pervasion through prior cognition, and ordinary linguistic understanding likewise depends on perception of words, speakers, contexts, and learned conventions.
+
+Inference therefore rests upon perception. Verbal testimony in turn employs both perceptual and inferential resources in the process of hearing, recognizing language, and determining meaning.
+
+The commentator distinguishes two broad kinds of scriptural teaching by the type of result described. A Vedic sentence may concern a rite such as the Kārīrī iṣṭi, whose result - rain - is perceptible, or a rite such as Darśapūrṇamāsa, whose promised result such as heaven is not presently perceptible. Ordinary reliable speech is also included within the general category of āgama.
+
+A cognition cannot defeat the very source-pramāṇa upon which it depends, because doing so would destroy its own epistemic foundation. However, a stronger cognition can defeat another cognition of the same general class as its source when the defeated cognition was not actually required for the stronger cognition.
+
+The commentary gives the example of a lamp. Perception may present what seems to be “one continuous flame.” Inference from the changing wick, oil, and causal conditions may establish that successive flame-events are distinct. This does not mean inference has destroyed the perceptual data on which it depended; it defeats only a separate perceptual judgment of strict numerical identity that the inference did not need as a premise.
+
+When two pramāṇas appear to conflict, the cognition that can be reinterpreted, shown defective, or assigned another scope yields to the cognition that has no such alternative and is better grounded. This principle is used to reject the Advaita claim that śāstra can simply cancel ordinary perception of difference. The perception of difference is not shown to arise from a defect, nor can it be reassigned to some harmless alternative object; therefore it cannot be casually dismissed.
+
+Through the proper discrimination of perception, inference, and testimony, ignorance is removed. The verse compares saṃsāra to a *ghaṭī-yantra*, a water-lifting wheel of pots that turns again and again. The endless wheel is driven by the chain of merit and demerit; correct knowledge arising from valid pramāṇas brings the delusion sustaining that cycle to an end.
+</details>

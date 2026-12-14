@@ -412,3 +412,80 @@ title = "045 यत्त्वाकाशोऽवकाशप्रद इत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.45. What it means to say that space affords room**
+
+**Mūla — Devanāgarī**
+
+> यत्त्वाकाशोऽवकाशप्रद इति कथितं शास्त्रतस्तत्र याऽसावन्योन्यं(न्य) स्पर्शभाजां विहतिरिह न सा प्राच्यतत्त्वेष्विव स्यात् ।
+> इत्यैदंपर्यमूह्यं न यदि कथमिवान्येषु लभ्योऽवकाशः सिद्धादेः स्वप्रभावाज्जल इव कथितो युज्यते मज्जनादिः ॥ ४५ ॥
+
+**Translation of the mūla**
+
+Scripture says that ether provides space; the intended meaning must be that, unlike the elements possessing touch, it does not obstruct bodies by mutual impact, just as the principles preceding it do not. Otherwise how could other kinds of substances afford room? And how could the immersion and emergence attributed to perfected beings, through their extraordinary powers, take place in earth as readily as in water?
+
+**Translation of the author's commentary**
+
+It is objected that the relevant scriptures teach that ether assists bodies and other things by giving them room. Therefore perhaps the possibility of going in and out does serve as a sign from which its existence may be inferred. The verse recalls this teaching with “what is said,” then instructs us how to understand the assistance intended by scripture.
+
+Ether, unlike earth, water, fire, and air, lacks the kind of tangible resistance by which things with touch impede one another. In this respect it resembles the earlier principles such as egoity and intellect. Its assistance consists in the absence of obstruction to the motion and other activities of living beings. One should carefully determine that to be the intended meaning. There is no other substance called “room” that ether gives.
+
+If ether itself is identified with “room,” the verse replies “otherwise.” Since the states or regions of *mahat* and other earlier principles are likewise devoid of touch, they too should count as room on the same principle. One may counter that things with touch do not invariably block one another: tradition describes perfected beings rising through and sinking into earth. The verse responds with “the perfected and others.” This expression includes those whose extraordinary capacities arise through birth, medicines, mantras, austerity, or concentration, and those assisted by such beings. The comparison with water illustrates entry through the separating of portions and their rapid reunion afterward. Some maintain instead that, for perfected beings, the force of their powers removes obstruction to entering earth and other substances altogether, just as ocular radiation is thought to pass through glass even without visible pores. Here ends the examination of what it means for ether to provide room.
+
+**Textual note:** The parenthesized alternative in the first line, `अन्योन्यं(न्य)`, is a variant/corrupt transcription. The translation follows the contextual reading “mutual obstruction.”
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 45 — Scriptural descriptions of ether as making room (scans 69–70)**
+
+There remains a statement of scripture or traditional teaching that ether “gives room” (*avakāśa-prada*). The opponent argues that such a specific function must establish ether, and asks what other entity could make room for bodies to move.
+
+**Translation of the Subodhinī.** The description is to be interpreted through the ordinary principle that two solid or tangible things (*sparśa-vat*) resist each other when one tries to put them in the very same place. Ether has no tactile quality, and therefore does not obstruct another thing in the way that gross tangible objects do. Saying that ether makes room indicates this absence of mutual obstruction; it does not mean that ether must manufacture a second entity called “space” whenever bodies are present.
+
+If granting room were a unique, causally produced function of ether, a further difficulty would follow: how did entities produced prior to ether in the sequence of cosmic evolution obtain the conditions of existence required for their mutual arrangement? In the creation sequence *ahaṃkāra* and related principles precede the production of ether. There is no reason to require that they suffered spatial obstruction until ether subsequently arose. The passage is therefore not a valid inferential proof of ether as a separate producer of accommodation.
+
+One might object to the general principle of mutual resistance by citing accounts of perfected yogins who enter into the earth or pass through solid bodies. The reply is that such exceptional events are said to take place through the yogins' power of austerity (*tapas-prabhāva*). Just as an ordinary person can enter water, which is itself a tangible substance, so, through an extraordinary power, a perfected person may enter earth. These exceptions do not overturn the ordinary rule governing resistance between gross tangible things. This concludes verse 45.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.45 — What scripture means when it calls ether the giver of space**
+
+**Mūla**
+
+> यत्त्वाकाशोऽवकाशप्रद इति कथितं शास्त्रतः तत्र याऽसौ अन्योन्यस्पर्शभाजां विहतिरिह न सा प्राच्यतत्त्वेष्विव स्यात् ।  
+> इत्यैदंपर्यमूह्यं न यदि कथमिवान्येषु लभ्योऽवकाशः सिद्धादेः स्वप्रभावाज्जल इव कथितो युज्यते मज्जनादिः ॥ ४५ ॥
+
+**Translation of the verse**
+
+When scripture declares that ether gives room, its meaning should be understood thus: unlike things which possess touch and therefore mutually obstruct one another, ether does not cause such obstruction, just as the principles preceding ether do not. Otherwise how could room be found within those prior principles? The reported entrance or immersion of accomplished beings into solid things is possible through their special power, just as one enters water.
+
+**Translation of the commentary**
+
+The preceding verse denied that ether needs to be postulated as a separate cause of movements such as entry and departure. **Objection.** But scripture says **आकाशोऽवकाशप्रदः**, “Ether gives space or room.” Svāmi himself refers to this elsewhere. Moreover the *Nyāya* aphorism
+
+> गन्धक्लेदपाकव्यूहावकाशदानेभ्यः पाञ्चभौतिकं शरीरम् ।
+
+“Because of smell, moistening, cooking or transformation, expansion or arrangement, and the granting of space, the body consists of the five elements”
+
+counts the providing of room as ether's contribution. Does ether not therefore have a causal role in the possibility of movement?
+
+**Answer.** The four elements earth, water, fire and air possess touch. Bodies made of them ordinarily obstruct one another from occupying exactly the same place. When those obstructing material bodies are absent, an unobstructed region is available. The saying “Ether gives room” refers to the fact that ether itself, unlike those four tactile elements, does not bar another extended body from occupying a region. It need not mean that ether positively creates a new entity called “room.”
+
+According to our doctrine ether is not eternal: it is produced from the subtle element of sound (*śabda-tanmātra*). Yet open space or absence of obstruction existed before ether's production. Before gross ether there were earlier principles—*prakṛti*, *mahat*, *ahaṃkāra*—and room in the relevant sense was possible even then. Thus ether cannot be the exclusive producer of spatial openness. Ordinary tactile bodies mutually obstruct: a pot occupying a place prevents another comparable material body from occupying precisely that same place. Ether causes no such obstruction. Scripture's statement is properly understood in that contrast.
+
+**Further objection.** You say two touch-possessing substances cannot occupy the same place, but accomplished beings (*siddhas*) are said to enter the earth, remain there, and later emerge. Their bodies possess touch, and the earth also possesses touch. Does this not disprove your rule?
+
+**Answer.** When accomplished beings enter the earth they displace its constituents to make way, just as we push water aside when entering it. We can move the constituents of water, but how can they separate solid earth without visibly digging through it? That is accomplished by their extraordinary powers, including the special attainments known as *aṇimā* and the rest. Thus their penetration of the earth does not mean that two touch-possessing substances occupy an identical location at once.
+
+Some say that perfected beings pass through earth without displacing its components, just as light from the eye may pass through apparently solid glass even though no openings are seen. Svāmi does not accept that alternative here. Glass has extremely subtle openings through which visual functioning can operate. His preferred account is that the constituents of the earth are displaced by the siddha's special power. Hence the rule regarding mutual obstruction of tactile substances remains valid.
+
+The phrase “Ether grants space” is therefore not to be taken as saying that ether alone makes room possible. It means that ether does not obstruct space in the manner of the four tangible elements. Syntactically, **शास्त्रतः आकाशोऽवकाशप्रद इति यत् कथितम्**, as for scripture's declaration that ether grants room, **अन्योन्यस्पर्शभाजां या विहतिः, सा इह प्राच्यतत्त्वेष्विव न स्यात् इति ऐदंपर्यम् ऊह्यम्**: understand its intention to be that the mutual obstruction found between touch-possessing bodies does not occur for ether, just as it is not found in the principles antecedent to ether. **न यदि, अन्येषु अवकाशः कथमिव लभ्यः**, otherwise how could room exist within those prior principles? **सिद्धादेः स्वप्रभावात् ... जल इव ... मज्जनादिः युज्यते**, the passage and immersion attributed to perfected beings and gods can be explained by their special powers, just as entering water is explained by separation of its constituents.
+
+Ether is established by scripture. Its essential nature and distinctive properties are determined by revelation, while its existence as a spatial object is also accessible to perception. This is the teaching of the *Śrībhāṣyakāra*.
+</details>

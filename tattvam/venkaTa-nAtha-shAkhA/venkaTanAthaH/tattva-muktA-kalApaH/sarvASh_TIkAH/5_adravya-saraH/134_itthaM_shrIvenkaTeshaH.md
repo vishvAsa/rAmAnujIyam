@@ -200,3 +200,71 @@ title = "134 इत्थं श्रीवेङ्कटेशः"
 इत्थम्-भूतं [[मुक्ताका महल मस्वात्|??]] हृदये कलयतेति शिष्याणां [[पुरुषार्थ-साधनोपदेश|पुरुषार्थ-साधनोपदेशः]] ॥  
 इति [[प्रक्षयम्|??]] ॥ १३४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.494. Guṇa-sara, verse 134**
+
+**Mūla — Devanāgarī**
+
+> इत्थं श्रीवेङ्कटेशः श्रुतममत जगन्मूलकन्दं मुकुन्दं  
+> विस्तारो यस्य विश्वं मुनिभिरभिदधे विस्तरो वाङ्मयं च ।  
+> यन्नास्मिन् क्वापि नैतत् क्षममिह कुहकैरिन्द्गजालं न तैस्तैरेकं तत्सर्वसिद्ध्यै कलयत हृदये तत्त्वमुक्ताकलापम् ॥ १३४ ॥
+
+**Translation of the verse**
+Thus Śrī Veṅkaṭeśa has expounded Mukunda, the root and source of the universe, as established by stainless revelation. The universe is his manifestation, and the sacred verbal tradition also unfolds him. Nothing worth knowing lies wholly outside this exposition; the illusionists' tricks cannot prevail against it. For the attainment of every good, hold this single *Tattva-muktā-kalāpa* firmly in your hearts.
+
+**Translation of Vedānta Deśika's commentary**
+As the treatise approaches its end, the author indicates its special character by reference to its speaker, its lineage, and its subject matter. **“श्रीवेङ्कटेशः”**—“Śrī Veṅkaṭeśa”—identifies the author. **“श्रुतममत”**—“established through stainless revelation”—announces its foundation in a trustworthy tradition rather than private invention. **“जगन्मूलकन्दं मुकुन्दम्”**—“Mukunda, the root of the universe”—identifies the supreme subject. These three distinguishing features show why the treatise merits acceptance. Describing the universe as Bhagavān's expansion and the sacred corpus as a further unfolding of him indicates the comprehensive range of what is presented. The expression “what is not here is nowhere” recalls the traditional maxim **“यदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित्”**—“What is here may be elsewhere; what is not here is nowhere.” Deśika's intention is to emphasize the treatise's doctrinal comprehensiveness, not to deny the existence of ordinary subjects outside its pages. The artifices of rival disputants are characterized as conjuring tricks, incapable of upsetting its established conclusions. Finally the command to retain the *Tattva-muktā-kalāpa* in one's heart expresses a practical instruction to disciples: studying and preserving this auspicious work serves the attainment of the desired spiritual end.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 134 — The work as contemplation of Mukunda**
+
+**Sanskrit mūlam (independent Devanāgarī witness; spelling variants remain subject to critical collation):**
+
+> इत्थं श्रीवेङ्कटेशः श्रुतममत जगन्मूलकन्दं मुकुन्दं विस्तारो यस्य विश्वं मुनिभिरभिदधे विस्तरो वाङ्मयं च ।  
+> यन्नास्मिन् क्वापि नैतत् क्षममिह कुहकैरिन्द्रजालं न तैस्तैरेकं तत्सर्वसिद्ध्यै कलयत हृदये तत्त्वमुक्ताकलापम् ॥ १३४ ॥
+
+
+The philosophical treatise closes by returning to its ultimate devotional object. Vedānta Deśika, identified as Śrī Veṅkaṭanātha, has contemplated Mukunda, the Supreme Lord and cause of the world, whose nature he learned through the instruction of his teachers. The universe of things and the realm of words are described by sages as unfolding from Him. The terms associated with expansion convey both the multiplicity of things and the range of their verbal apprehension; they do not represent unrelated realities severed from their divine source.
+
+The Vedic discipline is recalled through the sequence of hearing, reflection, and contemplation. First one receives the teaching from a teacher; then one investigates and confirms it through reasoning; finally one meditates upon its established significance. Because all sentient and insentient things are related to the Lord as His modes or body, inquiry into their true categories belongs within contemplation of Him. The author consequently rejects the notion that the philosophical arguments have been a distraction from devotion.
+
+He urges readers to hold the *Tattva Muktā Kalāpa* within their hearts as an aid to recognizing the connected truth of things. Its ambition is to provide a consistent way of meeting the deceptive arguments of opposing systems and to establish the central vision of reality taught by the tradition.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.134 — Tattvamuktākalāpa should be retained as the comprehensive garland of truths**
+
+**Sanskrit mūla**
+
+> इत्थं श्रीवेङ्कटेशः श्रुतममत जगन्मूलकन्दं मुकुन्दं  
+> विस्तारो यस्य विश्वं मुनिभिरभिदधे विस्तरोऽवाङ्मयं च ।  
+> यन्नाऽस्मिन् क्वाऽपि नैतत् क्षममिह कुहकैरिन्द्रजालं न तैस्तै-  
+> रेकं तत् सर्वसिद्ध्यै कलयत हृदये तत्त्वमुक्ताकलापम् ॥ १३४ ॥
+
+**English translation of the verse**
+
+Thus Śrī Veṅkaṭeśa reflected upon Mukunda, the primal root of the universe, as he had heard Him taught: the sages declare that this universe is His expansion, while the body of sacred speech too extends from Him. Whatever is not established in this work is nowhere securely established; nor can deceivers overturn what is established here by their various displays of illusion. Therefore, for the establishment of all truths, hold in the heart this peerless *Tattvamuktākalāpa*, this garland of pearls of reality.
+
+**English translation of the commentary**
+
+Svāmi now speaks of the excellence and comprehensiveness of the work itself.
+
+The sages teach that the universe is a transformation or expansion dependent upon the Lord. The commentary cites the Viṣṇu Purāṇa statement **यन्मयञ्च जगत् सर्वं यतश्चैतच्चराचरम्**, “of whom this entire universe is constituted and from whom this moving and unmoving world arises.” Likewise the Veda, the great mass of sacred speech, proceeds from the Lord.
+
+Śrī Veṅkaṭeśa, the author of this treatise, learned the truth concerning that Mukunda - the primordial source of the world, the Lord of Śrī - from his teacher Appullār in the traditional manner expressed in the teaching **तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया**: approach, question, and serve the teacher. Having first received the teaching through hearing, he then performed the required *manana*, reasoned reflection, and this treatise is an expression of that reflection.
+
+The honorific **Śrī** in *Śrī Veṅkaṭeśa* is also noted as conforming to the traditional practice that a Brāhmaṇa desiring long life should pronounce his own name together with the auspicious word *Śrī*.
+
+The verse uses closely related expressions for the universe and for sacred speech, displaying the author's verbal skill: the world is an “expansion” of the Lord, and the Vedic word-mass likewise issues forth from Him.
+
+The commentary then gives a strong encomium of the work: what has not been established in the *Tattvamuktākalāpa* has not been adequately established elsewhere, and the matters demonstrated here cannot be overturned by the deceptive dialectical “magic” of opposing disputants. Therefore the student should retain this work in the heart for the establishment of all categories and truths.
+
+The text calls the work **एकम्**, “one” or “peerless,” conveying pre-eminence: however many philosophical works there may be, this one is to be regarded as especially important. By knowing it one gains a comprehensive grasp of the matters treated. The commentator recalls the statement near the beginning of the work, **धार्यो हेतुर्जयादेः**, that it is to be borne as a cause of victory and related attainments.
+</details>

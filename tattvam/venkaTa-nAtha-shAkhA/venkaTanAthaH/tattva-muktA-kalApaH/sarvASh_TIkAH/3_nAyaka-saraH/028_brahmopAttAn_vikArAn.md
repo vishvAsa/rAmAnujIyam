@@ -417,3 +417,148 @@ title = "028 ब्रह्मोपात्तान् विकारान
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.173. Nāyaka-sara, verse 28**
+
+**Mūla — Devanāgarī**
+
+> ब्रह्मोपात्तान् विकारान् कतिचिदभिदधुश्चेतनाचेतनेशान्नैतद्युक्तं यदीशादनधिकमनघं निर्विकारं श्रुतं तत् ।  
+> भिन्नाया ब्रह्मशक्तेर्विकृतय इति चेद् ब्रह्मजन्यत्वभङ्गो  
+> भेदाभेदोपपाद्यं सकलमिति मते सप्तभङ्गी न दूष्या ॥ २८ ॥
+
+**Translation of the verse**
+
+Some declare that the modifications of Brahman are the conscious selves, insentient things, and the Lord. This is untenable: scripture teaches that Brahman is no other than the Lord, is free of defect, and is changeless. If these changes belong instead to a power distinct from Brahman, the claim that they are produced out of Brahman fails. If everything is explained through both difference and non-difference, the sevenfold predication of the Jainas can no longer be condemned.
+
+**Translation of Vedānta Deśika's commentary**
+
+The opponent argues as follows: scripture promises that everything is known by knowing one, and illustrates this through clay and its products. A verse of Kātyāyana says:
+
+> ईश्वराव्याकृतप्राणैर्विराट्सिन्धुरिवोर्मिभिः । यत्प्रनृत्यदिवाभाति तस्मै सद्ब्रह्मणे नमः ॥
+
+‘Salutations to that real Brahman, which appears as though dancing through the waves of the ocean of the cosmic whole—the Lord, the unmanifest, and living selves.’ The opponent therefore concludes that conscious beings, unconscious things, and the Lord are modifications of the ocean of Being, Brahman. The author reproduces that contention with “the modifications of Brahman.”
+
+In reply “this is untenable” is justified as follows. The promise that everything is known by knowing one can be understood as knowledge of the one qualified reality embracing many distinct things, in agreement with numerous unambiguous revelations. The examples merely illustrate that a material source and its products can be spoken of as one in the relevant causal respect. A sage's statement cannot override the rule that apparent conflicts must be resolved in favour of stronger authority: a declaration of a seer that clashes with scripture must be interpreted accordingly, for even a seer is not immune from the need for established knowledge. Hundreds of Vedic and traditional texts affirm the eternality of the relevant realities:
+
+> नित्यो नित्यानां चेतनश्चेतनानाम् ।
+
+‘The eternal among the eternals, the conscious among conscious beings’;
+
+> अजामेकाम् ।
+
+‘The one unborn [nature]’;
+
+> न त्वेवाहं जातु नासम् ।
+
+‘Never was I not’;
+
+> प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि ।
+
+‘Know both nature and the person to be without beginning.’
+
+The verse “since” shows how treating all three as actual modifications contradicts scripture. Passages such as:
+
+> नारायणः परं ब्रह्म ।
+
+‘Nārāyaṇa is Supreme Brahman,’
+
+establish that the Supreme Lord Himself is Brahman. He therefore cannot also be an effect materialized out of Brahman. The Lord is not a product even through the transformations associated with incarnation, and sayings such as “He Himself is created” concern Him as qualified by the created universe. For one who is declared untouched by karma—“He is not increased by good action nor diminished by bad action” and “He neither grows nor diminishes through karma”—it is impossible to transform into the countless embodied selves enslaved by wrongdoing and subject to unavoidable pains such as falling into hell. And how can what is revealed as free from alteration and inertness, in declarations such as:
+
+> नास्य जरयैतज्जीर्यति । सत्यं ज्ञानमनन्तं ब्रह्म ।
+
+‘It does not age as this ages’; ‘Brahman is reality, knowledge, infinity,’
+
+acquire modifications that are the opposites of those characteristics?
+
+The author considers a proposed escape in “a distinct power.” Because denying any difference offers no semblance of a solution, the opponent says a power distinct from Brahman transforms. But then Brahman itself is not the material cause. Moreover the problem of explaining the production of the three eternal realities is not resolved. If the opponent next maintains that the power is simultaneously distinct from and identical to its possessor, and that material causality and changelessness belong to Brahman in different respects, the verse replies “sevenfold predication.” Expressions such as “in some respect it exists” and “in some respect it does not exist” reveal the same contradictions associated with the Jainas' doctrine. Indeed if difference and non-difference can always be reconciled arbitrarily, even an opposing theory could not be faulted, since it would in some respect be identical with one's own. Its opposition would no longer be consistently describable (verse 28). Here ends the rejection of the claim that conscious beings, matter, and the Lord are themselves modifications of Brahman.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 28 — The critique of transformation into consciousness, matter, and Lord (scans 213–214)**
+
+The commentator considers in greater detail the theory attributed to **Yādavaprakāśa**. According to the view described, Brahman endowed with several intrinsic powers transforms into the distinct manifestations of **individual selves, nonconscious entities, and the governing Lord**. But scripture, he argues, establishes the supreme Lord as the divine reality above which there is no further Brahman, and declares him sinless and unchanging. If the Supreme's **own essential substance** literally undergoes the transformations into those different kinds of beings, how can its unchanging divine character be retained?
+
+The advocate of the power-theory may answer that Brahman itself does not change: only a **power distinct from Brahman** changes. But if a distinct power supplies the material transformed into the world, then it appears that the **power**, and not Brahman itself, is the material cause. The doctrine has lost the scriptural proposition it sought to explain. If instead the power is asserted to be **both different and nondifferent** from Brahman so that the change of the power is counted as Brahman's change without altering Brahman, the commentator demands an intelligible account of that simultaneous difference and nondifference.
+
+He observes, with polemical force, that permitting a wholly unqualified conjunction of contradictory difference and nondifference threatens to leave no ground for criticizing the **Jaina sevenfold predication (*sapta-bhaṅgī*)**, which his opponents reject. Rather than locating a transformation in the Lord's own essential substance or in an ambiguously separate power, the accepted doctrine attributes changes to the real dependents who are expressly said to form his body. Their difference from the ruler and their dependence on him are definite and coherent; he is not transformed into a new kind of finite being. Verse 28 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.28 — Yādavaprakāśa's doctrine of Brahman's transformations is untenable**
+
+**Sanskrit mūla**
+
+> ब्रह्मोपात्तान् विकारान् कतिचिदभिदधुश्चेतनाचेतनेशान्  
+> नैतद्युक्तं यदीशादनधिकमनघं निर्विकारं श्रुतं तत् ।  
+> भिन्नाया ब्रह्मशक्तेर्विकृतय इति चेत् ब्रह्मजन्यत्वभङ्गः  
+> भेदाभेदोपपाद्यं सकलमिति मते सप्तभङ्गी न दूष्या ॥ २८ ॥
+
+**English translation of the verse**
+
+Some declare the sentient, the insentient, and the Lord to be transformations whose material basis is Brahman. This is not reasonable, for that Brahman is revealed as none other than the Lord, faultless and changeless. If they are said to be transformations of a power distinct from Brahman, their being produced from Brahman is lost. And if everything is to be explained through both difference and non-difference, then on that doctrine even the Jaina sevenfold predication cannot consistently be condemned.
+
+**English translation of the commentary**
+
+In this verse Svāmi refutes the doctrine of Yādavaprakāśa. According to that position there is a Brahman superior to, or standing behind, the three principles of the sentient, the insentient, and Īśvara; these three are said to be its transformations.
+
+A verse attributed here to Kātyāyana is cited:
+
+> ईश्वराव्याकृतप्राणैर्विराट् सिन्धुरिवोर्मिभिः ।  
+> यत् प्रनृत्यदिवाभाति तस्मै सद्ब्रह्मणे नमः ॥
+
+“Obeisance to that existent Brahman which appears as though dancing forth as Īśvara, the unmanifest, the vital principle, and Virāj, just as the ocean appears through its waves.”
+
+The declaration found in sections such as the *Sadvidyā* that by knowing one thing everything is known—*ekavijñānena sarvavijñāna-pratijñā*—would, they argue, be intelligible if all things are transformations of Brahman. Thus Yādavaprakāśa's doctrine holds that sentient beings, insentient things, and Īśvara arise as transformations through three powers of Brahman.
+
+Svāmi rejects this. *Prakṛti* and the individual selves are eternal realities. This is established by scriptural statements such as:
+
+> गौरणाद्यन्तवती ।
+
+and
+
+> नित्यो नित्यानाम् ।
+
+It is also established that Īśvara Himself is the Supreme Reality, that Brahman is not something distinct from and superior to Him, and that the Lord is Śrī's consort, Nārāyaṇa. Scripture says:
+
+> नारायणः परं ब्रह्म ।
+
+—“Nārāyaṇa is the Supreme Brahman.”
+
+And:
+
+> न कर्मणा वर्धते नो कनीयान् ।
+
+—“He neither increases nor diminishes through action.”
+
+That Brahman is changeless in His own nature is established by:
+
+> निष्कलं निष्क्रियं शान्तं निरवद्यं निरञ्जनम् ।
+
+Therefore it is wrong to say that Īśvara is a transformation of some Brahman beyond Him.
+
+If one replies that the world is instead the transformation of a power distinct from Brahman, then the doctrine that the world is produced from Brahman itself has been abandoned. If the power is not really distinct from Brahman, then transformation has again been admitted in Brahman's own nature, and the scriptural contradiction already described returns.
+
+Scripture establishes *prakṛti*, the individual self, and Īśvara as beginningless realities. To attribute origination to them in the asserted manner contradicts scripture. Yādavaprakāśa also employs a doctrine of both difference and non-difference between power and the possessor of power. But *bhedābheda* is not coherent in reason. Śrībhāṣyakāra discusses this in the *Samanvayādhikaraṇa* while refuting the Śaṅkara position. Udayanācārya too says in the *Nyāyakusumāñjali*:
+
+> परस्परविरोधे हि न प्रकारान्तरस्थितिः ।  
+> नैकतापि विरुद्धानां युक्तिमात्रविरोधतः ॥
+
+“When two things are mutually contradictory, there is no third mode in which they can simultaneously stand; nor can contradictory characters be united as one, for that conflicts with reason itself.”
+
+The *Vedārthasaṅgraha* explains at length the method of refuting Yādavaprakāśa.
+
+The verse adds that those who accept mutually opposed difference and non-difference cannot consistently condemn the Jaina doctrine of sevenfold predication (*saptabhaṅgī*). Jainas use mutually opposed formulations such as:
+
+> स्यादस्ति, स्यान्नास्ति ।
+
+—“In one respect it exists; in one respect it does not exist,”
+
+and develop seven such modes concerning things. If one accepts mutually contradictory difference and non-difference in the same locus, on what basis can one reject the Jaina doctrine for placing apparently contradictory determinations together?
+</details>

@@ -671,3 +671,71 @@ title = "018 व्याप्तास्सर्वत्र जीवास
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.88. Against the omnipresence of individual selves (verse 18)**
+
+**Mūla — Devanāgarī**
+
+> व्याप्तास्सर्वत्र जीवास्सुखतदितरयोस्तत्रतत्रोपलम्भान्निर्वाह्ये देहगत्यागतिरिह वितथा तद्वतोऽपीति चेन्न ।  
+> वक्त्री पञ्चाग्निविद्याप्रभृतिषु भविनां स्वस्वरूपेण सिद्धं  
+> यातायातप्रकारं श्रुतिरगतिरिमां लाधवोक्तिं शृणोतु ॥ १८ ॥
+
+**Translation of the mūla**
+
+“If selves are everywhere, their being associated with pleasure and pain in different places is explained without the trouble of bodily travel, and their departures and returns would be unreal even if the body moves.” No. The teachings of the five-fires meditation and the like describe, as real events, the passage and return of living selves in their own nature; let this mistaken economy of explanation listen to scripture.
+
+**Translation of the author's commentary**
+
+Because the scriptural statement “eternal and all-pervading” combines the two descriptions, some infer omnipresence from eternality. They support that reading by the occurrence of pleasure, pain, cognitions, wishes, and other states in different places; if selves were not pervading, these experiences, they say, could not occur everywhere. Resorting to movements of selves is, according to the objection, explanatorily cumbersome. The answer is “not so”: the all-pervading terminology can mean that members of a common kind enter places everywhere, as with descriptions of fire permeating the world or “the great all-pervading wind.” The movement of selves, moreover, is revealed by scripture and is not a gratuitous supposition. “And the like” includes such descriptions as:
+
+> तेन प्रद्योतेनैष आत्मा निष्क्रामति तमुत्क्रामन्तं प्राणोऽनूत्क्रामति प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्ति ।
+
+“By that luminous guidance the self departs; as it departs the vital breath follows, and as that breath departs all the vital functions follow.” Because these teachings explicitly speak of the self's departure, the alternative reading that attributes the entire departure only to its vital functions is without warrant. [End of verse 18.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 18 — Rejecting the view that the self is all-pervading (scan 115)**
+
+After establishing eternity, the commentator considers the self's magnitude. An opponent advocates an all-pervading self (*vibhu-ātman*). People experience happiness and suffering in various places; an all-pervading self could experience them without itself having to travel. Why attribute movement to the self as well as to the body? Bodily movement is directly observed and sufficient, the opponent claims, to explain why an experience is associated now with one place and later with another. Ascribing a separate movement to the self would add something unnecessary.
+
+The reply is based on the scriptural descriptions of the self's journey between worlds. Teachings such as the *Pañcāgni-vidyā* describe the self itself departing, passing through various conditions, and returning to rebirth. Their wording does not present the process merely as the displacement of an insentient body while a universally extended self remains everywhere. The proposed economy of explanation cannot override an explicit teaching whose sense depends upon the self's own departure and return.
+
+The original argument has force only if human speculation alone decides what is to be admitted. But where authoritative scripture teaches the self's travel in its own nature, the extra supposition is not a conjectural burden. Indeed, forcing a clear scriptural description to refer to bodily movement alone introduces a more serious difficulty by distorting its stated subject. The all-pervading magnitude of an individual self must therefore be rejected. This ends verse 18, and the next verse continues the examination of the self's true magnitude.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.18 — The jīva is atomic, not all-pervasive**
+
+**Sanskrit mūla**
+
+> व्याप्ताः सर्वत्र जीवाः सुख तदितरयोः तत्र तत्रोपलम्भात्  
+> निर्वाह्ये देहगत्या गतिरिह वितथा तद्वतोऽपीति चेन्न ।  
+> वक्री पञ्चाग्निविद्याप्रभृतिषु भविनां स्वस्वरूपेण सिद्धं  
+> यातायातप्रकारं श्रुतिरगतिरिमां लाघवोक्तिं शृणोतु ॥ १८ ॥
+
+**English translation of the verse**
+
+“If it is argued that jīvas are all-pervasive because pleasure and its opposite are experienced in various places, and because their movement can be accounted for merely through the movement of their bodies, so that movement of an all-pervasive self need not be admitted - this is not so. Let the objector attend to the scriptural teaching in the Pañcāgni-vidyā and similar sections, which directly establishes the coming and going of embodied selves in their own essential nature, and abandon this facile claim that there is no movement of the self.”
+
+**English translation of the commentary**
+
+The Naiyāyikas hold that the self is eternal and all-pervasive. They argue: a person experiences pleasure and pain at different places at different times. If the self were atomic and absent from those places, how could those experiences belong to it? Further, when a person moves from one place to another, it is enough to say that the body moves. If the self is all-pervasive it is already everywhere and need not itself travel. Hence, they say, there is no reason to admit movement of the self.
+
+Svāmi replies that scripture itself describes the jīva as departing, traveling, and returning. The Pañcāgni-vidyā and related teachings describe the embodied self itself as going upward and coming downward in accordance with karma. The source cites the scriptural expression:
+
+> तेन प्रद्योतेनैष आत्मा निष्क्रामति
+
+“By that light this self departs.”
+
+Thus movement is predicated of the jīva itself, not merely of its body.
+
+Passages such as **नित्यः सर्वगतः**, “eternal and everywhere-going,” should not be forced to mean that one individual jīva literally pervades all space. They can indicate that jīvas belonging to the same class are found everywhere, or that all regions and beings are occupied by jīvas. Scriptural comparisons concerning fire and air likewise need not imply one numerically single fire or air spread through every location. Therefore such passages do not overturn the scriptural teaching that the individual self is atomic.
+</details>

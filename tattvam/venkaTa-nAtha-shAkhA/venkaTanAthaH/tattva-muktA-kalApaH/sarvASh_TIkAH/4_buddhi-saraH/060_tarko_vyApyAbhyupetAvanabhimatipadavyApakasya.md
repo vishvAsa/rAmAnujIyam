@@ -384,3 +384,83 @@ title = "060 तर्को व्याप्याभ्युपेताव
 
 इति [[सर्क-लक्षण कलावान्तरभेदाङ्गादि|तर्क-लक्षण-फलावान्तर-भेदाङ्गादि]] ॥ ६० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.285. Buddhi-sara, verse 60**
+
+**Mūla — Devanāgarī**
+
+> तर्को व्याप्याभ्युपेतावनभिमतिपदव्यापकस्य प्रसक्तिर्मानप्रत्यूहघातिद्विविषय उदितः पञ्चधाऽऽत्माश्रयादिः ।  
+> विश्रान्तिर्वैपरीत्ये प्रतिहतिविरहोऽनिष्टतोऽनानुकूल्यं  
+> व्याप्तिश्चास्याङ्गमेनं कतिचिदनुमितेस्तादृशं भेदमाहुः ॥ ६० ॥
+
+**Translation of the verse**
+Hypothetical reasoning (*tarka*) consists in drawing out an unwelcome consequence that would follow upon accepting what is pervaded, by appealing to a pervading property the opponent cannot accept. It removes obstacles to knowledge, concerns two opposed alternatives, and is fivefold, beginning with self-dependence. Its components include reaching the contrary result, absence of counter-refutation, undesirability, absence of support for the opposing position, and concomitance. Some regard reasoning of this kind as a variety of inference.
+
+**Translation of Vedānta Deśika's commentary**
+Having described inference, the author now explains the nature of *tarka*, which supports it, the work it performs, its varieties, and its constituent requirements. The definition given in the verse is: when someone accepts a pervaded property, to force upon that acceptance a pervading consequence which he does not desire is *tarka*. Its purpose is stated by “Destroying obstacles to knowledge”: it cuts off doubt about the competing alternative.
+
+The phrase “Concerning two” indicates its fields of application. Reasoning concerns two opposed acts: abandoning something established through the means of knowledge, and accepting something not established thereby. It is fivefold: self-dependence (*ātmāśraya*), mutual dependence (*anyonyāśraya*), circular dependence (*cakraka*), infinite regress (*anavasthā*), and the consequence of something simply unacceptable (*kevalāniṣṭaprasaṅga*). Some describe the parallel or retaliatory argument called *pratibandī* as an additional kind; others classify it as a subtype of the fifth. That is the intention of “Fivefold.”
+
+Its further components are these: “Resting in the reverse” means that the consequence terminates in the contrary result; “absence of obstruction” means that the reasoning is not defeated by a counter-reasoning; “undesirability” means that what is derived must be unacceptable to the person addressed. “Not favorable” means that the hypothetical consequence must not exclusively support the opponent's position, as a contradictory inferential reason might. Something acceptable to both one's own and the other's side is held in common, while something exclusively supporting the other side favors it. A proper *tarka* is neither of these: it is neither an inconclusive reason common to both nor a contradictory reason supporting only the opposing view. Its necessary pervasion is the previously explained *vyāpti*.
+
+Some take this *tarka* to be a variety of inference. Among Nyāya proponents, for example, there are those who cast the argument “This living body is not devoid of a self, because otherwise it would possess breathing and similar functions” as an inferential form. Thus concludes the definition, purpose, varieties, and requirements of hypothetical reasoning (60).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 60 — The structure of *tarka* and the kinds of unacceptable consequence**
+
+*Tarka* is reasoning that tests an assumption by tracing what it would require or imply. The accepted smoke-fire relation provides the familiar example. If someone maintains, “There may be smoke here but no fire,” he is asked to accept the consequences of the assumption: smoke is an effect connected with an appropriate cause; if the cause is altogether absent, the effect cannot remain in the claimed way. By exposing the clash, tarka removes the obstruction to the cognition supplied by the original sign and pervasion. It is an aid to knowledge rather than an arbitrary creator of facts.
+
+The consequences considered in debate can expose *ātma-āśraya*, dependence on the very thing to be established; *anyonyāśraya*, mutual dependence; *cakraka*, dependence proceeding in a circle; *anavasthā*, indefinite regress; and related contradictions or mutually adverse consequences. If someone tries to establish the distinction of objects through different cognitions, the distinction of cognitions through different senses, and the distinction of senses through differences in objects, a circular dependence has been formed. Adding a third step to a mutual dependence produces a longer circle without removing the defect.
+
+Reasoning by unacceptable consequence generally involves something the opponent assumes or grants and something he cannot consistently accept. One must make clear the relevant pervasion between the assumed state and the consequence, and explain why the result would defeat the opponent's position. A person may accept smoke while declining to accept fire, but cannot rationally maintain the necessary effect where the very condition of its existence is denied. A genuine reductio therefore serves to clear away a doubt about an established relation.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.60 — The definition, kinds, and auxiliaries of *tarka***
+
+**Sanskrit mūla**
+
+> तर्को व्याप्याभ्युपेतौ अनभिमतिपदव्यापकस्य प्रसक्तिः  
+> मानप्रत्यूहघाती द्विविषय उदितः, पञ्चधात्माश्रयादिः ।  
+> विश्रान्तिर्वैपरीत्ये प्रतिहतिविरहोऽनिष्टता नानुकूल्यम्  
+> व्याप्तिश्चास्याङ्गम्, एनं कतिचिदनुमितेः तादृशं भेदमाहुः ॥ ६० ॥
+
+**English translation of the verse**
+
+*Tarka* is the implication of an unacceptable pervader upon the opponent's admission of what is pervaded by it. It destroys an obstruction to a pramāṇa. It is said to operate in two ways—forcing abandonment of what is established by pramāṇa or acceptance of what is not so established—and is fivefold, beginning with self-dependence. Its auxiliaries are termination in the contrary, absence of a successful counter-tarka, undesirability of the consequence, non-favorability to the opponent, and pervasion between implicans and implication. Some regard such *tarka* as a special form of inference.
+
+**English translation of the commentary**
+
+The preceding verse said that where doubt remains concerning a pramāṇa one should employ *tarka*. Svāmi now explains the nature of *tarka*.
+
+*Tarka* is a kind of hypothetical cognition used to assist a pramāṇa. Suppose one infers fire from smoke and the opponent doubts the smoke-fire pervasion. One reasons:
+
+> यदि वह्निर्न स्यात् तर्हि धूमोऽपि न स्यात्
+
+“If there were no fire, there would be no smoke either.”
+
+Here absence of fire is provisionally admitted, and from it follows absence of smoke. Absence of fire is the *āpādaka*, the basis of the implication; absence of smoke is the *āpādya*, what is forced as an unacceptable consequence. Since the opponent admits smoke, the consequence is unwanted, and the original doubt is removed. In this way tarka assists inference by eliminating an obstacle to accepting its pervasion.
+
+Broadly, tarka can force either of two unacceptable outcomes: abandonment of something established by pramāṇa, or acceptance of something unsupported by pramāṇa. For example, if one denied causal relation altogether, one might be forced to abandon the empirically established dependence of hunger's cessation upon food; alternatively one might be forced to admit effects without causes.
+
+The commentator enumerates five familiar forms of tarka or unacceptable dependence:
+
+1. **आत्माश्रय** (*ātmāśraya*), self-dependence: something depends upon itself for its production, existence, or cognition.
+2. **अन्योन्याश्रय** (*anyonyāśraya*), mutual dependence: A depends on B while B depends on A.
+3. **अनवस्था** (*anavasthā*), infinite regress: the required chain never reaches a terminating ground.
+4. **चक्रक** (*cakraka*), circular dependence through a longer cycle: A depends on B, B on C, and C again on A.
+5. **अनिष्टप्रसङ्ग** (*aniṣṭa-prasaṅga*), an unwanted consequence, as when denying fire while admitting smoke would force denial of the admitted smoke itself.
+
+For a tarka to function properly, five supporting conditions are stated. First, the reasoning must terminate in the opposite of what was provisionally assumed (*vaiparītye viśrānti*). Second, it must not itself be defeated by an equally cogent counter-tarka. Third, the implied consequence must genuinely be unacceptable to the opponent. Fourth, it must not actually support the opponent's own position. Fifth, there must be an established pervasion between the *āpādaka* and the *āpādya*.
+
+Some regard tarka as an independent pramāṇa; others subsume it under inference. Svāmi's own intention is that tarka is not a separate source of knowledge. It is an auxiliary that removes obstacles to the operation of a pramāṇa.
+
+The commentator adds that the topic is technically demanding. The definitions in the Nyāya-sūtra, the Śrībhāṣya discussion in the *Na vilakṣaṇatvādhikaraṇa*, and the Nyāyapariśuddhi should be studied for the full details.
+</details>

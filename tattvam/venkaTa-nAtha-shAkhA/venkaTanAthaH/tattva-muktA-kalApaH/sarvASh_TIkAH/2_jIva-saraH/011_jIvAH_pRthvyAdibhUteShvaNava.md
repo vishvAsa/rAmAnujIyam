@@ -409,3 +409,72 @@ title = "011 जीवाः पृथ्व्यादिभूतेष्व
 
 [[हति|इति]] ब्रह्म-स्वरूप-स्वाभाविकांश-जीव-भेद-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.81. Intrinsic parts of an undivided Brahman (verse 11)**
+
+**Mūla — Devanāgarī**
+
+> जीवाः पृथ्व्यादिभूतेष्वणव इव मिथो भेदवन्तः स्वतोऽमी  
+> सन्मात्रब्रह्मभागास्तदिह नियतयस्सुस्थिता इत्ययुक्तम् ।  
+> ऐक्यस्याप्यक्षतत्वादनवधि च सति ब्रह्मणि स्यादवद्यं  
+> सत्यं तच्चेत्यभिज्ञैर्बहिरगणि मृषावादतोऽप्येष पक्षः ॥ ११ ॥
+
+**Translation of the mūla**
+
+Nor is it tenable that, like separate atoms among earth and the other elements, individual selves are inherently distinct yet are genuine parts of one Brahman that is sheer being. Identity would still stand alongside difference without reconciliation; moreover such parts would impose defects upon Brahman, whose being admits no bounds. For that reason those who know the matter have counted this position worse even than illusionism.
+
+**Translation of the author's commentary**
+
+He now criticizes the doctrine that individual selves are naturally differing parts of Brahman, maintaining both difference and nondifference. “Identity also” names the unresolved contradiction, which is sufficient to refute this position. “Boundless Brahman” adds an objection shared by both doctrines about parts: if Brahman is sheer being and identical with everything, the descriptions of God as flawless and free from defect would become meaningless. A Lord who recognized himself as identical with suffering beings could not consistently be said to be untouched by their pain. Hence the claim that such identity and difference are both real is, in this respect, less defensible than a theory that treats distressing plurality as produced by ignorance. [End of verse 11: Refutation of naturally distinct parts of Brahman.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 11 — Criticism of an account combining real difference and identity (scans 108–109)**
+
+The author examines a proposal associated with Yādavaprakāśa. It holds that individual selves are genuinely distinct from one another, as particular atoms of earth are distinguished from other atoms and from the totality of earth, while they are still portions of Brahman conceived as undifferentiated existence (*san-mātra*). The proposal is intended to secure the orderly distinctions of pleasure, pain, karma, bondage, and release while retaining the identity of Brahman with what appears as individual reality.
+
+The commentator rejects the compromise. If the real differences of the selves and the world coexist in this way with a real undivided identity with Brahman, the defects and limitations associated with finite persons and worldly objects threaten to become defects of Brahman itself. A pure, unrestricted Brahman would then be implicated in all the afflictions of what is admitted as one with it. This cannot be avoided simply by affirming both difference and nondifference as equal realities.
+
+It is noted that the outright illusionist at least attempts to preserve the perpetual purity of Brahman by calling the apparent defects unreal. The view under discussion admits the defects as real while retaining an unqualified real identity, and thus lacks even that attempted escape. The commentator accordingly judges it more objectionable than a view that explicitly treats the defects as an appearance. The proper relation between Brahman and selves is neither such absolute identity nor a mere fusion of contradictory predicates. This ends verse 11.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.11 — Refutation of Yādavaprakāśa's doctrine of difference-and-non-difference**
+
+**Sanskrit mūla**
+
+> जीवाः पृथ्व्यादि भूतेष्वणव इव मिथो भेदवन्तः स्वतोऽमी  
+> सन्मात्रब्रह्मभागाः तदिह नियतयः सुस्थिता इत्ययुक्तम् ।  
+> ऐक्यस्याप्यक्षतत्वात् अनवधि च सति ब्रह्मणि स्यादवद्यम्  
+> सत्यं तच्चेत्यभिज्ञैः बहिरगणि मृषावादतोऽप्येष पक्षः॥ ११ ॥
+
+**English translation of the verse**
+
+“It is untenable to say: ‘These jīvas are portions of Brahman, whose nature is sheer existence; like the atomic portions found in earth and the other elements, they are mutually distinct by their own nature, and therefore the restrictions governing their respective experiences are securely established.’ For non-difference too remains unimpaired. Moreover, unlimited defect would then belong to the real Brahman, and those defects themselves would be real. For this reason the learned have reckoned this position as lying even outside - and below - the doctrine that calls the world unreal.”
+
+**English translation of the commentary**
+
+There is one reality, Brahman, possessed of three aspects: the jīva, Īśvara, and the insentient. Both difference and non-difference are accepted between these aspects and Brahman. Brahman is compared to an ocean, while the aspects within it are like foam, waves, and bubbles. Both difference and non-difference are held to be natural. This is the position of Yādavaprakāśa, and it is refuted in this verse.
+
+The opponent argues as follows. Jīvas are parts of Brahman, whose nature is existence. Just as the atomic portions of earth and the other elements are mutually different, so the jīvas, which are portions of Brahman, are mutually distinct. In the previously rejected view, there is only one self and no genuinely many jīvas; the one self is spoken of as many because it is delimited by various insentient adjuncts. In that theory one cannot explain the restriction whereby an experience arising in one body is not cognized by another body as its own. That difficulty, the opponent claims, does not arise for Yādavaprakāśa, because mutual difference among jīvas and difference between jīvas and Brahman are admitted as intrinsic. Hence one jīva's experience need not be known by another as its own, and the doctrine should be accepted.
+
+**Reply.** In Yādavaprakāśa's system, however, non-difference is just as intrinsic as difference. Therefore the old difficulty remains: why should one person's experience not be apprehended by another as his own? Further, since jīvas are non-different from Brahman, there is room for all experiences to belong to all. Because jīva and Brahman are non-different, all the defects of all jīvas would attach directly to Brahman. Likewise, because insentient entities are non-different from Brahman, all their modifications would be modifications of Brahman itself.
+
+In Śaṅkara's system such modifications are at least said to be merely imagined. In Yādavaprakāśa's system they are all real. Therefore this view is even more objectionable than the positions of Bhāskara and Śaṅkara. If Īśvara or Brahman is really one with all these entities, one cannot maintain that the sorrow and other defects of the jīvas do not belong to Him.
+
+For this reason Śrī Bhāṣyakāra says in the *Vedārthasaṅgraha*:
+
+> ब्रह्मज्ञानवादादपि पापीयानयं भेदाभेदपक्षः
+
+“This doctrine of difference-and-non-difference is even worse than the Brahma-jñāna-vāda.”
+
+The syntactical explanation is as follows. “These jīvas, like atomic portions in earth and the other elements, are intrinsically mutually different and are portions of Brahman whose nature is existence; therefore the restrictions concerning the several jīvas are well established” - this position is untenable, because non-difference also remains intact. Moreover, limitless defect would accrue to Brahman, which is real, and that defect too would be real rather than merely imagined as in the Śaṅkara position. Therefore competent authorities such as Śrī Bhāṣyakāra have placed this doctrine even outside, and beneath, the illusionist doctrine.
+</details>

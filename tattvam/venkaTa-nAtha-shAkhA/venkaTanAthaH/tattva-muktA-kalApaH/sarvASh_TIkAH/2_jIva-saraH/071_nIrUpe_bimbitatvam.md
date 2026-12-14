@@ -472,3 +472,91 @@ title = "071 नीरूपे बिम्बितत्वम्"
 सर्व-नित्यत्व-वादिनः  
 तत्-तद्-धेतु-भूत-गुण-वैषम्यादेर् अपि क्रम-भावित्वायोगाद् इति ॥ ७१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.141. Objections to reflection, superimposition, and Sāṅkhya liberation (verse 71)**
+
+**Mūla — Devanāgarī**
+
+> नीरूपे बिम्बितत्वं क्वनु भवति कथं रूपशून्यस्य तत्स्यान्निर्लेपे संसृतिः का कथमतिविशदो निष्क्रियश्चैव मुह्येत् ।  
+> नित्यं वा किं न मुह्येदुपधिभिरितरैर्वेत्तु भेदं कथं वा  
+> को वा मोक्षोऽद्य पुंसः प्रथममपि न खल्वस्य दुःखादिगन्धः ॥ ७१ ॥
+
+**Translation of the mūla**
+
+How can there be a reflection in something formless, and how can something without form itself be reflected? What bondage is possible in what is completely untouched by everything? How can a perfectly self-luminous and actionless being fall into delusion? Alternatively, why would it not remain deluded forever, and how could it apprehend difference through other adjuncts? What liberation could now accrue to the person, who even before had not the slightest contact with suffering or its like?
+
+**Translation of the author's commentary**
+
+Having reported their doctrines, the author now criticizes them. The supposition that the soul is nothing but consciousness has already been disproved in establishing that it is a knower. The next claim, reflection, must therefore be examined: is reflection meant literally or figuratively? The opening question “in something formless” defeats its literal sense. Mirrors and other reflectors, and faces and other objects reflected in them, alike possess form. Hence the soul and the internal organ, which are meant to occupy those respective positions, cannot play the analogous roles in the asserted manner. This is the intention of the first two clauses.
+
+Suppose reflection is merely figurative. Someone may say: The self, whose essential nature is the power to see, manifests its own cognition for the sake of its enjoyment; although itself not a cognizer in the strict sense, it thus seems to know. Intellect, naturally clear like water, manifests within itself the power of consciousness inhering in the self; although itself insentient, it therefore appears to cognize. This alone is what the expression “reflection” means. Yet the qualification “the self that transmigrates” cannot be meaningless, since it would then have no place in the proposition. Moreover, without such a qualification the intellect of a liberated person and that person would likewise become mutual manifesters, contradicting the intended distinction. If it does have meaning, it contradicts the declaration that the person is untouched. “What bondage?” brings out the contradiction. It also suggests that the longing for liberation and the inquiry undertaken because of the impact of the threefold suffering—those very motives for beginning the Sāṅkhya teaching—would be impossible on their account.
+
+“How can one so perfectly clear ... fall into delusion?” excludes both failure to apprehend the supposed difference between nature and person and the error allegedly grounded in it. Is the difference of the self from nature its essence or one of its properties? If its essence, the self's nature as consciousness would be perfectly manifest, so that there could be no failure to apprehend the difference, for the distinction is precisely this essence. If it is a property, the Sāṅkhyas have themselves excluded from the self such properties as knowing, acting, and enjoying. The properties common to nature and person—eternity and all-pervasiveness—cannot be the distinctive properties whose failure to be known explains ignorance. If it is argued that the effect-stage of nature lacks these properties and thereby differs, the theory identifies causal and effect nature, so these properties would also have to belong to its effects. Otherwise the Sāṅkhya theory would collapse into a doctrine of production from nonexistence. If a property is identical with its substratum, grasping the substratum necessarily grasps the property. Therefore there is no coherent account of the alleged failure to apprehend difference.
+
+For the same reason the self cannot be deluded. Moreover, it is stipulated to be inactive. Having rejected knowledge as an activity because of concern to preserve the self's inactivity, how can this school then credit that self with any particular apprehension? If they answer that without being deluded the self mistakenly attributes another's delusion to itself, they are merely restating what needs explanation. It is like a person who wishes to give a hundred coins supplying two separate groups of fifty; the supposed alternative does not eliminate the whole amount. The objection might instead appeal to mere proximity to a special transforming adjunct as the self's delusion. “Why not always?” replies that the same proximity could arise at another time, so there could never be a secure end to delusion. If nature is said to have become inactive after completing its task, that does not solve matters for thinkers who affirm everything to be everlasting, since nature's activity too cannot be destroyed on their assumptions. It is equally difficult for them to posit that the activity merely becomes unmanifest, because on that theory its manifestation cannot ultimately cease.
+
+“And how could it apprehend difference?” now blocks the very cognition posited as remedy. The reciprocal superimposition of the properties of nature and spirit has already been rejected. If active nature, borrowing a semblance of consciousness, is declared to grasp the distinction, the answer is that borrowing a semblance of consciousness has already been disproved. If the person never actually apprehends the distinction, the Sāṅkhya account contradicts its own statements that the person “sees nature” and “regards her as having been seen and turns away.” If that seeing is only figurative, the original nonapprehension of difference remains exactly as before.
+
+Grant, however, that nature can know the distinction on behalf of a person she does not really benefit. What benefit is there left for her to bestow upon him? “What liberation?” asks this. If it is cessation of bondage, the verse replies, “even before”: by the opponent's own admission no suffering or similar attribute ever belonged to the self. If someone says that nature need confer no actual benefit, why should she perform an activity supposedly for his sake? The Sāṅkhya assertions “Nature operates for the liberation of the person” and “They reveal all the person's objects and present them to intellect” would become pointless. An appeal to another Sāṅkhya verse does not help:
+
+> रूपैः सप्तभिरेवं बध्नात्यात्मानमात्मना प्रकृतिः । सैव च पुरुषार्थं प्रति विमोचयत्येकरूपेण ॥
+
+“With seven forms, nature thus binds herself by herself; and by one form she releases herself for the person's sake.” This merely repeats the contradiction: “for the person's sake” has no purpose. Finally, how could creation, dissolution, bondage, and release take place in temporal sequence on this scheme? If everything is eternal, the varying balance of the *guṇas*, which supposedly causes those events, cannot intelligibly arise in a successive order. [End of verse 71.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 71 — Problems in the Sāṃkhya explanation of liberation (scan 175; continues)**
+
+The author asks how a reflection is possible when the supposed reflecting and reflected principles have no material visible form. The reflection of a face in a mirror is an event involving a form which appears in a reflecting medium; neither pure puruṣa nor the insentient but subtle principle of buddhi meets those conditions in the literal way presupposed by the comparison. If the Sāṃkhya claims the reflection is only metaphorical, that metaphor by itself cannot explain the production of a real cognitive mistake.
+
+Further, if puruṣa is absolutely untouched (*nirlepa*), how can bondage arise in it at all? If it is wholly inactive, perfectly clear, and devoid of all modifying activity, whence the delusion which is supposed to afflict it? As the adjuncts of material nature are present through the cycles of experience, why would the supposed confusion not endure without interruption? Conversely, how could a wholly actionless and unchanging puruṣa acquire a new cognition of distinction from prakṛti? If it was never actually bound in the first place, what new and valuable event is called its liberation? The continuation of the replies to this theory appears on the next scan.
+
+**Verse 71 — Conclusion: neither real bondage nor a new release can be explained (scan 176)**
+
+The examples of reflection and mutual attribution do not establish that a being absolutely untouched by material nature could actually suffer delusion. An actual mirror reflects objects of form; puruṣa and the subtle intellect have no analogous visible form. If puruṣa is wholly nonparticipating and always detached, the alleged bond is inexplicable; if its bondage is real, the assumption that it never changes has been lost. If bondage, release, and all their accompanying experiences concern *prakṛti* alone, there is no real bondage of the person seeking relief and no genuine emancipation of that person either. The language of seeking, knowing, avoiding, and attaining then becomes empty. Hence the Sāṃkhya characterization of liberation is unacceptable. This concludes verse 71.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.71 — Difficulties in the Sāṃkhya theory of reflection, bondage, and release**
+
+**Sanskrit mūla**
+
+> नीरूपे बिम्बितत्वं क्व भवति कथं रूपशून्यस्य तत् स्यात्  
+> निर्लेपे संसृतिः का कथमतिविशदो निष्क्रियश्चैष मुह्येत् ।  
+> नित्यं वा किन्न मुह्येदुपधिभिरितरैर्वेत्तु भेदं कथं वा  
+> को वा मोक्षोऽद्य पुंसः प्रथममपि न खल्वस्य दुःखादिगन्धः ॥ ७१ ॥
+
+**English translation of the verse**
+
+“How can there be reflection in something devoid of form, and how could something itself devoid of form be reflected? What saṃsāra can belong to a self untouched by all admixture? How could this utterly clear and actionless self fall into delusion? Or, if it can be deluded through other adjuncts, why should it not remain deluded forever? How could it know the distinction [between itself and prakṛti]? And what liberation newly arises for the puruṣa now, since even before it had not the slightest contact with suffering and the like?”
+
+**English translation of the commentary**
+
+In this verse and the next Svāmi rejects the Sāṃkhya doctrine presented in the preceding verse.
+
+First, it is incorrect to say that the self is consciousness alone without any further real attributes; earlier in this Jīva-sāra it has already been established that the self is a knower and possesses knowledge as an attribute.
+
+The Sāṃkhya also says that consciousness is reflected in buddhi and that the qualities of buddhi are, as it were, reflected in the self. Svāmi questions the very intelligibility of this account. Reflection is ordinarily spoken of where an object possessing visible form appears in a suitable reflecting medium, as a face appears in a mirror. The mirror is not absolutely devoid of visible character, and the reflected face itself possesses form. If both buddhi and the self are taken in the relevant sense to be without color or visible form, what exactly grounds the proposed reflection?
+
+Second, if puruṣa is entirely unattached (*nirlepa*), how can saṃsāra ever become connected with it? The Sāṃkhya puruṣa is said to be exceedingly pure, self-revealing, inactive, and devoid of guṇas. How can such a self come under delusion? Since it is self-revealing, how can it apprehend in itself qualities that are not its own? And if it is absolutely without activity, in what sense can even the cognitive episode by which it is said to know anything belong to it?
+
+In Sāṃkhya, the relation of the self to the cognitive activities of buddhi is sometimes described through *upalabdhi*, the manifestation to the self of what occurs in buddhi. But the same problem remains: how can a wholly inactive and unmodified consciousness acquire such a relation?
+
+One might reply that *moha* is not itself an erroneous cognition in puruṣa but only the association of prakṛti with puruṣa. That does not solve the difficulty. If beginningless association with prakṛti, mahat, and the other adjuncts is sufficient for bondage, and those adjuncts continue to exist, why should the puruṣa not remain bound or deluded forever?
+
+A further problem concerns *viveka-khyāti*, discriminative knowledge of the difference between prakṛti and puruṣa. In whom does this cognition arise? It cannot arise as a real attribute of puruṣa if puruṣa is accepted as altogether devoid of such attributes. Nor can it be explained by saying that prakṛti attains discrimination merely because the reflection of consciousness falls upon it, for the possibility of such reflection has already been challenged. And if prakṛti can attain this discrimination without any special relation to a particular conscious self, why did it not do so from the beginning?
+
+Moreover, prakṛti is common to all puruṣas in the Sāṃkhya system. If discriminative cognition belongs to that one common prakṛti, there would be no principled rule by which one particular self is liberated while another is not.
+
+Finally, what exactly is newly achieved by “liberation”? On the Sāṃkhya theory the puruṣa was never truly touched by pain, agency, change, or bondage in the first place. If suffering never really belonged to it, what new state deserving the name mokṣa comes into existence after discrimination?
+
+The commentator states that Svāmi has compressed seven defects of the Sāṃkhya theory into this verse.
+</details>

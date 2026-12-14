@@ -425,3 +425,77 @@ title = "033 नापि ब्रह्मण्यविद्यास्थ
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.178. Nāyaka-sara, verse 33**
+
+**Mūla — Devanāgarī**
+
+> नापि ब्रह्मण्यविद्यास्थगितनिजतनौ विश्वमेतद्विवृत्तं  
+> तस्मिन् सा स्वप्रकाशे कथमिव विलगेत्तत्प्रकाशैकबाध्या ।  
+> न ह्येतस्मिन्नविद्याविलयकृदधिको वृत्तिवेद्यो विशेषो  
+> बाधो वृत्तिस्वरूपाद्यदि भवति तदा ज्ञानबाध्यत्वभङ्गः ॥ ३३ ॥
+
+**Translation of the verse**
+
+Nor can this universe be an apparent transformation of Brahman whose own nature is concealed by ignorance. How could ignorance cling to the self-luminous Brahman when that very luminosity alone is said to destroy it? There is no additional feature of Brahman, accessible through a mental modification, that could make ignorance cease. If the mental modification destroys ignorance by its own nature rather than by cognition, ignorance would no longer be removed by knowledge.
+
+**Translation of Vedānta Deśika's commentary**
+
+Thus the assertions resembling the doctrine of the Jainas have been rejected. The author next examines assertions resembling Buddhist doctrines, beginning with the thesis that changeless Brahman, consisting solely in undifferentiated consciousness after all distinctions are abolished, has its nature concealed by beginningless, indefinable ignorance and appears as the manifold world. The verse says “nor ...”. The expression “in self-luminous Brahman” questions not merely concealment but whether ignorance could even come into existence in the presence of eternally self-revealing Brahman, just as darkness cannot arise in the presence of light. To counter the analogy of soot arising from a lamp, “destroyed by that very illumination” makes explicit the contradiction between ignorance and the light said to remove it.
+
+The non-dualist might reply that Brahman's intrinsic illumination does not dispel ignorance, but establishes ignorance as an object of witness-consciousness; only a mental modification produced by a sentence revealing the truth removes it. The author then asks whether the mental modification destroys ignorance by illuminating some distinguishing feature in its object or by a power intrinsic to its own occurrence. The first alternative is dismissed by “there is no additional feature.” Brahman has no feature distinct from its own nature that, when illuminated by cognition, could serve as the condition for ignorance to disappear. And if the mental modification is supposed to dispel ignorance by presenting an imaginary characteristic of Brahman, that ignorance is not in fact being destroyed by cognition of reality.
+
+The second alternative is stated in “if the destruction is produced by the mental modification itself.” In that event the modification would function like a lamp, flame, or hammer through a power independent of illuminating a reality. But then ignorance would not be removed *by knowledge* as the opponent insists, and it would not possess the defining feature assigned to what is false, namely being removable by true cognition. Thus ends the rejection of the theory that Brahman, concealed by ignorance, apparently becomes the world (verse 33).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 33 — Why illusion cannot be projected upon wholly self-luminous, undifferentiated Brahman (scans 218–220)**
+
+The discussion returns to the *vivarta* theory, according to which the world is not a real transformation but an **illusion projected upon Brahman**, with beginningless *avidyā* concealing Brahman's true nature. The familiar illustration is a snake superimposed upon a rope. The rope supplies the real underlying object; partial ignorance, faulty sight, and the recollection of a snake contribute to the erroneous attribution. Correct recognition of the rope as a rope removes the mistake.
+
+But Brahman, according to the opposing doctrine, is **eternally self-luminous consciousness** and has no distinct aspects. How can such Brahman be obscured by ignorance? In the rope example an observer initially has some awareness of the underlying object, but does not apprehend its specific nature as a rope. Later he apprehends the previously unrecognized distinguishing feature and corrects the error. In the case of a wholly unqualified Brahman, what **newly disclosed characteristic** could remove an ignorance which was allegedly compatible with its already self-luminous essence? The opponent denies all features of Brahman beyond its bare conscious nature. There is accordingly no difference between a 'general' disclosure sustaining error and a 'special' disclosure correcting it.
+
+If the opponent proposes a mental modification (*vṛtti-jñāna*) that removes ignorance, that modification cannot reveal a genuinely new aspect of Brahman, for none exists according to the theory. If instead the mental modification removes the supposed world through its **own operative force**, irrespective of disclosing the nature of its substratum, the analogy of canceling a rope–snake cognition ceases to apply. It begins to resemble a medicine acting against an actual disease—an effect which would imply a real condition requiring a real cause. The opponent thus cannot both claim the world is a mere projection extinguished by knowing its substrate and deny the distinguishing conditions that make such extinction intelligible.
+
+Knowledge of the substratum must have a coherent role in the production and removal of illusion. Because an absolutely undifferentiated and ever-revealed Brahman allows no newly apprehended feature, the account fails to explain either why an illusion takes hold or why a particular cognition later dispels it. Verse 33 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.33 — Avidyā cannot conceal self-luminous Brahman and then be destroyed by a mental vṛtti**
+
+**Sanskrit mūla**
+
+> नापि ब्रह्मण्यविद्यास्थगितनिजतनौ विश्वमेतद्विवृत्तम्  
+> तस्मिन् सा स्वप्रकाशे कथमिव विलगेत् तत्प्रकाशैकबाध्या ।  
+> न ह्येतस्मिन्नविद्याविलयकृदधिको वृत्तिवेद्यो विशेषः  
+> बाधो वृत्तिस्वरूपाद्यदि, भवति तदा ज्ञानबाध्यत्वभङ्गः ॥ ३३ ॥
+
+**English translation of the verse**
+
+Nor can this universe be a mere illusory manifestation upon Brahman whose own nature has been concealed by avidyā. How could avidyā abide in self-luminous Brahman when it is supposed to be destroyed by the manifestation of that very Brahman? Nor is there in Brahman some further distinguishing feature, cognized by a mental vṛtti, whose cognition alone destroys avidyā. If avidyā is destroyed merely by the vṛtti as such, then the doctrine that avidyā is sublated by knowledge is abandoned.
+
+**English translation of the commentary**
+
+In the preceding five verses Svāmi refuted varieties of *bhedābheda* doctrine. In this verse he begins the refutation of Śaṅkara's doctrine of *vivarta*.
+
+According to that position, Brahman is concealed by an indescribable entity called *avidyā*. Because Brahman's true nature is obscured, this world of many distinctions is superimposed upon it. The superimposition of the world on Brahman is called *vivarta*. Svāmi says that this doctrine is untenable.
+
+Brahman is not an inert object like a shell. When the specific character of an inert shell is not apprehended, silver may be superimposed upon it and the cognition “this is silver” arises. Brahman, however, is self-luminous. On the Advaitin's own view there is no real distinguishing feature (*viśeṣa*) in Brahman over and above its pure consciousness. How, then, can an avidyā whose removal is supposed to occur through the manifestation of Brahman reside in Brahman at all? Brahman is not inert; it is always luminous.
+
+The Advaitin may reply: although Brahman is self-luminous consciousness, Brahman in its bare nature does not remove avidyā. A cognition in which consciousness is delimited by a modification of the internal organ—*vṛtty-avacchinna-caitanya*—destroys avidyā. Thus the bare consciousness that is Brahman may remain while avidyā is removed only when an appropriate *vṛtti* arises.
+
+But this too is unsatisfactory. If the vṛtti removes avidyā because it reveals something not already revealed by Brahman's own nature, then one must admit a distinguishing character in Brahman that is not presented in the bare self-luminosity of Brahman but becomes known through the vṛtti. Yet your doctrine says that Brahman is without distinctions and contains no such avidyā-opposing feature.
+
+In the case of a shell, error arises when the shell's distinctive character—*śuktitva*, its being a shell—is not apprehended; when that feature is known, the error disappears. In your account of Brahman there is no comparable distinguishing feature.
+
+If, on the other hand, it is not Brahman qualified by the vṛtti but the mental vṛtti itself—an insentient modification of the internal organ—that destroys avidyā, then avidyā is being removed by an insentient entity rather than by knowledge or consciousness. This contradicts the Advaitin's own doctrine that avidyā is destroyed by knowledge alone.
+
+This verse is a concise restatement of arguments developed by Śrībhāṣyakāra in the discussion of the sevenfold untenability of avidyā (*saptavidhānupapatti*) and related passages of the *Śrībhāṣya*.
+</details>

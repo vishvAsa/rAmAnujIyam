@@ -137,3 +137,73 @@ title = "128 धर्मो धर्मी"
 प्रणिहित-मनसः [[अवहितम् अनमः|अवहित-मनसः]] पश्यतेति पदानाम् अन्वयः ॥  
 इति अनित्य-समवाय-पक्ष-विशेष-दूषणम् ॥ १२८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.488. Guṇa-sara, verse 128**
+
+**Mūla — Devanāgarī**
+
+> धर्मो धर्मी द्वयं वा कृतकमभिमतं यत्र संबन्धमत्र  
+> प्राहुः कार्यं स्वभावात्तदुभयघटितं केऽपि दत्तोत्तरं तत् ।  
+> सिद्धेऽसिद्धे समं वा तदुदय इति तु प्रेक्ष्य पक्षत्रयेऽपि  
+> प्रागुक्तेभ्योऽतिरिक्तान् प्रणिहितमनसः पश्यत प्रत्यवायान् ॥ १२८ ॥
+
+**Translation of the verse**
+Some teach that, wherever a property, its bearer, or both are produced, the relation of inherence also arises as an effect and connects them naturally. This has already been answered. Consider whether the relation comes into being when its terms already exist, before they exist, or simultaneously with them: attentive thinkers should recognize fresh objections in each alternative, beyond those already stated.
+
+**Translation of Vedānta Deśika's commentary**
+He addresses a variant attributed to the Prābhākara school, according to which inherence is not invariably eternal. In cases where the quality, its bearer, or both are newly produced, the relation of inherence is said to arise as a new effect and to bind its terms naturally. The preceding objections to a relation distinct from the connected things already apply. Deśika now adds a dilemma concerning the time of its production. Does this inherence arise after its bearer or relata have been established? That is not satisfactory, for the supposed whole or qualified entity, such as a pot with its features, cannot be established in the manner assumed without the very relation said to connect its parts or attributes. Does inherence arise before its terms are produced? Then it would have no existing terms to relate or locus in which to arise. Is it produced simultaneously with the terms? On the proponent's model an inherent relation is supposed to depend on what it connects; the simultaneous production of both it and its needed support cannot be straightforwardly modeled on the arising of a quality in an already established pot. Each temporal alternative introduces a difficulty in addition to the regress and redundancy previously demonstrated. Thus the thesis of a newly arising inherence does not rescue the category.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 128 — The Prābhākara version of a produced inherence**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> धर्मो धर्मी द्वयं वा कृतकमभिमतं यत्र संबन्धमत्र प्राहुः कार्यं स्वभावात्तदुभयघटितं केऽपि दत्तोत्तरं तत् । सिद्धेऽसिद्धे समं वा तदुदय इति तु प्रेक्ष्य पक्षत्रयेऽपि प्रागुक्तेभ्योऽतिरिक्तान् प्रणिहितमनसः पश्यत प्रत्यवायान् ॥ १२८ ॥
+
+**English translation of the root verse:** Some Prābhākaras say that the bond between a quality and its bearer is produced, arising through the nature of one or both terms. The reply has already been provided. Whether the terms exist beforehand, fail to exist, or are jointly produced, all three alternatives give rise to further faults besides those previously shown; none establishes the independent relation.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Some Prābhākara writers maintain a relation between characteristic and bearer which is produced where either one or both relata are produced. Unlike the permanently existing inherence of the Vaiśeṣika, this relation is allowed to arise in conformity with the things joined.
+
+The commentator offers a threefold dilemma. Does the relation arise after the relata have already been established, before they exist, or exactly with their coming into existence? If it arises afterwards, the two are already established and their dependence must be intelligible without it, making the extra relation unnecessary. If it arises before, there are not yet two established subjects for it to relate. If all arise together, the supposed explanatory order between the relation and its subjects is not established merely by their simultaneity. The problems associated with adding an entity distinct from an inseparable relationship remain and are, in some respects, greater when the relation is declared to be newly produced.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.128 — The Prābhākara version of produced samavāya also fails**
+
+**Sanskrit mūla**
+
+> धर्मो धर्मी द्वयं वा कृतकमभिमतं यत्र संबन्धमत्र  
+> प्राहुः कार्यं स्वभावात् तदुभयघटितं केऽपि दत्तोत्तरन्तत् ।  
+> सिद्धेऽसिद्धे समं वा तदुदय इति तु प्रेक्ष्य पक्षत्रयेऽपि  
+> प्रागुक्तेभ्योऽतिरिक्तान् प्रणिहितमनसः पश्यत प्रत्यवायान् ॥ १२८ ॥
+
+**English translation of the verse**
+
+Some say that wherever the property, the possessor of the property, or both are produced, the relation constituted by those two is itself produced, while relating to them by its own nature. This position has already received its answer. Moreover, examine whether that relation arises when the terms are already established, when they are not yet established, or simultaneously with them: in each of the three alternatives attentive thinkers will find defects beyond those already stated.
+
+**English translation of the commentary**
+
+Prābhākara Mīmāṃsakas also accept a relation called *samavāya*, but their account differs from the classical Vaiśeṣika one. Where the entities to be related are non-eternal, they take the relation itself to be non-eternal. A property such as color may be produced; its substratum, such as a pot, may be produced; or both may be produced. In such cases, they say, the inherence relation is produced as well. Where the relata are eternal, the relation is eternal. They also maintain that *samavāya* relates to its terms by its own nature and needs no further relation.
+
+The first difficulty has already been stated: if the Prābhākara is willing to say that *samavāya* is naturally related to its terms without an additional connector, the siddhāntin can say more simply that the property and substance themselves are naturally inseparable. The additional relation is unnecessary.
+
+Svāmi then asks how a produced *samavāya* comes into being. Three possibilities exist.
+
+First, perhaps the property and the substance already exist and the relation subsequently arises. But if both relata already stand there as the very property and the very substance they are, what explanatory need remains for a later relation?
+
+Second, perhaps the relation arises before the property and the substance exist. That is impossible, because a relation cannot arise between non-existent terms.
+
+Third, perhaps the property, substance, and relation all arise at the same instant. But *samavāya* is supposed to be dependent upon the relata as that which connects them. A substratum must be available for what depends upon it. If the relation and its supporting relata arise in exactly the same way and at exactly the same time, the required order of dependence becomes unintelligible.
+
+Thus, in addition to the earlier objections, every account of the production of *samavāya* generates further defects. The Prābhākara form of the theory is therefore no more acceptable than the Vaiśeṣika form.
+</details>

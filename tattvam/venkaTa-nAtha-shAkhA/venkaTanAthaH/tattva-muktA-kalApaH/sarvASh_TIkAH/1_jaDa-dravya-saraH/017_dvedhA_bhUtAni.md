@@ -572,3 +572,136 @@ title = "017 द्वेधा भूतानि"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.17. The fivefold combination of the gross elements**
+
+**Mūla — Devanāgarī**
+
+> द्वेधा भूतानि भित्त्वा पुनरपि च भिनत्त्यर्धमेकं चतुर्धा तैरेकैकस्य भागैः परमनुकलयत्यर्धमर्धं चतुर्भिः ।  
+> इत्थं पञ्चीकृतैस्तैर्जनयति स जगद्धेतुरण्डादिकार्याण्यैदंपर्यं त्रिवृत्त्वश्रुतिरधिकगिरामक्षमैका निरोद्धुम् ॥ १७ ॥
+
+**Translation of the verse**
+
+Having divided each element into two, He again divides one half into four parts, and with those four parts He blends the undivided half of each of the other elements. With these elements thus made fivefold, He, the cause of the world, produces the cosmic egg and the other effects. The Vedic teaching of threefold combination states the main purport; by itself it cannot invalidate more extensive scriptural declarations.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+With **“द्वेधा”** (“in two”), the author further shows that the other principles depend upon the Lord, by recounting the production of differentiated things and related creative events.
+
+He, the first creator, divides each of the five elements He has created into two. He keeps one half of each intact and divides the other half into four. He then blends each preserved half with one of the four parts belonging to each of the other elements. Thus it has been said:
+
+> एवं जातेषु भूतानि प्रत्येकं स्युर्द्विधा ततः ।  
+> चतुर्धा भिन्नमेकैकमर्धमर्धं ततः स्थितम् ॥
+
+“When the elements have thus arisen, each is divided into two. Thereafter one half of each is divided into four, while the other half remains.”
+
+> व्योम्नोऽर्धभागाश्चत्वारो वायुतेजःपयोभुवाम् ।  
+> अर्धानि यानि वायोस्तु व्योमतेजः पयोभुवाम् ॥
+
+“The four quarter-parts of the half of space [are combined with] the halves of air, fire, water, and earth; and [the quarter-parts] of air with the halves of space, fire, water, and earth.” [The passage is quoted only to this point in the supplied text.]
+
+This refutes the account given by some others, according to which all the parts, after division into five, are placed into the five remaining halves. With **“इत्थम्”** (“thus”) the author states that the elements combined fivefold are then employed in producing particular products. One should also understand **“together with *mahat* and the other principles,”** because passages beginning
+
+> महदाद्या विशेषान्ताः ।
+
+“Those beginning with *mahat* and ending with the particular differentiations ...” [quotation incomplete in the supplied source]
+
+teach their participation.
+
+**Objection:** Scripture begins with
+
+> हन्ताहमिमास्तिस्रो देवताः ।
+
+“Come, let Me [enter] these three deities ...” [quotation incomplete],
+
+and proceeds with:
+
+> तासां त्रिवृतंत्रिवृतमेकैकां करवाणि ।
+
+“I shall make each of these threefold.”
+
+> त्रिवृतंत्रिवृतमेकैकामकरोत् ।
+
+“He made each of them threefold.”
+
+Since scripture thus teaches threefold combination, the smṛti passage about fivefold combination must have some other intention.
+
+The author answers with **“ऐदंपर्यम्”**, meaning **“तात्पर्यम्”** (“intended purport”). It has been established here that numerous texts devoted directly to the question carry greater authority and that additional, necessary, and non-contradictory information, even if not stated in one place, should be supplied from another. It has also been explained that the description of threefold combination serves to exhibit the principle of fivefold combination. Thus ends section seventeen: **the process of fivefold combination (*pañcīkaraṇa*)**.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 17 — The Process of Pañcīkaraṇa**
+
+**Sanskrit mūlam**
+
+> द्वेधा भूतानि भित्त्वा पुनरपि च भिनत्त्यर्धमेकं चतुर्धा  
+> तैरेकैकस्य भागैः परमणुकलयत्यर्धमर्धं चतुर्भिः ।  
+> इत्थं पञ्चीकृतैस्तैर्जनयति स जगद्धेतुरण्डादिकार्याण्  
+> नैकं त्रिवृत्श्रुतिरधिकगिरामैक्यमै[... अस्पष्टम्] ॥१७॥
+
+*[The fourth quarter is defective in this particular scan. Its argument is unambiguous from the Kannada prose.]*
+
+**Translation of the verse**
+
+The Lord divides each of the elements into two portions and subdivides one of those halves into four. The four subdivisions are combined with the remaining half of another element in the prescribed proportions. With the five elements thus compounded, he, the cause of the world, creates the cosmic egg and the other products. A single passage concerning threefold combination cannot overturn the import of many authoritative declarations that support this account.
+
+**Translation of the Subodhinī**
+
+Having concluded the discussion of the primary creation of principles and affirmed the Supreme Lord's universal causality, the Ācārya explains **pañcīkaraṇa**, the fivefold combination which forms the basis of the differentiated physical world.
+
+**Bhūtāni dvedhā bhittvā**: each of the five gross elements—ether and the rest—is first divided into two halves. **Punara api ekam ardhaṃ caturdhā bhinatti**: one of these halves is then divided into four equal portions. **Ekaikasya taiś caturbhir bhāgaiḥ param ardham ardham anukalayati**: the remaining half of each element is combined with one such quarter of the half from each of the other four elements. A gross composite accordingly contains a dominant half of one element and contributions from the remaining four. The subdivisions are each one-eighth of the original element.
+
+**Itthaṃ pañcīkṛtais taiḥ sa jagad-hetur aṇḍādi-kāryāṇi janayati**: the Lord, the cause of the world, produces the cosmic egg and the other formed products through those five elements after they have been compounded in this way.
+
+The **Chāndogya Upaniṣad** speaks of **trivṛt-karaṇa**, threefold combination. How, then, is fivefold combination established? The reply is that a single passage about threefold combination does not, by itself, compel the abandonment of the interpretation supported by numerous sayings of the ancient authorities familiar with the Vedic teaching.
+
+In the present explanation, the passage describing threefold combination is not taken as a denial of the primary account of the five elements. It is understood in relation to another particular process or to later developments in embodied existence. One ought not reject numerous reasoned explanations of the ancient seers on the sole basis of a text capable of receiving another appropriate interpretation. This is the purport of the verse.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.17 — The process of quintuplication**
+
+**Sanskrit mūla**
+
+> द्वेधा भूतानि भित्त्वा पुनरपि च भिनत्त्यर्धमेकं चतुर्धा  
+> तैरेकैकस्य भागैः परमनुकलयत्यर्धमर्धं चतुर्भिः ।  
+> इत्थं पञ्चीकृतैस्तैर्जनयति स जगद्धेतुरण्डादिकार्याणि  
+> ऐदंपर्यं त्रिवृत्त्वश्रुतिरधिकगिरामक्षमैका निरोद्धम् ॥१७॥
+
+**English translation of the verse**
+
+The cause of the universe first divides each element into two, then divides one half again into four. He combines the remaining half of each element with one quarter of the half of each of the other four. Using the elements thus quintuplicated, he produces the cosmic egg and the other effects. The single revealed passage concerning threefold combination is unable to exclude the fuller statements of this intended process.
+
+**English translation of the commentary**
+
+This verse describes the process called *pañcīkaraṇa*, quintuplication. The doctrine is that every reality other than Īśvara depends upon him; this was explained in the previous verse. The present verse clarifies the same matter through the account of particular creation (*vyaṣṭi-sṛṣṭi*).
+
+Creation prior to the process of quintuplication is called collective creation (*samaṣṭi-sṛṣṭi*), and the creation that occurs afterwards is called particular creation (*vyaṣṭi-sṛṣṭi*). This has already been mentioned.
+
+*Pañcīkaraṇa* means dividing into five. More precisely, when each gross element is apportioned so that it includes portions of the other four elements, it comes to consist of all five. Making each into a fivefold composite is the sense of the word *pañcīkaraṇa*.
+
+Svāmi explains the method beautifully. There are five gross elements: ether, air, fire, water, and earth. The Lord divides each into two equal halves. Keeping one half of each unchanged, he divides the other half equally into four. Each of those four parts is thus one-eighth of the whole original element. He combines each of the four one-eighth portions with the preserved half of one of the other four elements.
+
+As a result, the quintuplicated entity called ether comprises one-half ether and, in the remaining half, one-eighth each of air, fire, water, and earth. The same arrangement applies to each of the other elements after quintuplication. Since one-half of a composite always consists of its own primary element, each composite retains the name of that element.
+
+Revelation itself does not explicitly present quintuplication under that name. The process is explained in Smṛti texts. Revelation teaches **त्रिवृत्करणम्**, threefold combination. This means the combination of three elements, fire, water, and earth. After threefold combination, the composite termed fire has one-half fire, one-quarter water, and one-quarter earth. Explanations of both threefold combination and quintuplication, including diagrams, are also available in English books.
+
+The teaching of threefold combination in one revealed passage cannot override the purport of the numerous texts that teach quintuplication. Therefore the revealed word **त्रिवृत्करणम्** is compatible with the further process of quintuplication.
+
+**Syntactical interpretation of the verse.** **द्वेधा भूतानि भित्त्वा**, understood as **भूतानि द्वेधा भित्त्वा**, means “having divided the elements equally into two.” **एकमर्धं पुनरपि चतुर्धा भिनत्ति**: the Lord again divides one half into four. **तैः चतुर्भिः भागैः**, with these four pieces taken from each element, **परम् अर्धमर्धम् अनुकलयति**, he combines them with the remaining halves of the other elements. **इत्थम्**, in this way, **पञ्चीकृतैः तैः**, through those quintuplicated elements, **जगद्धेतुः सः**, that Lord who is the cause of the world, **अण्डादिकार्याणि जनयति**, produces the cosmic egg and the other effects. **त्रिवृत्त्वश्रुतिः**, the single Chāndogya revealed passage that mentions threefold combination, is **अधिकगिराम् निरोद्धुम् अक्षमा**, unable to invalidate other statements that speak of the more extensive quintuplication.
+
+The following Smṛti statement describes quintuplication:
+
+> व्योम्नोऽर्धभागाश्चत्वारो वायुतेजःपयोभुवाम् ।  
+> अर्धानि यानि वायोस्तु व्योमतेजःपयोभुवाम् ॥
+
+“Four portions are formed from a half of ether and apportioned among air, fire, water, and earth; similarly the half-portions of air are apportioned among ether, fire, water, and earth.”
+
+Its purport is the same as that of the present verse.
+</details>

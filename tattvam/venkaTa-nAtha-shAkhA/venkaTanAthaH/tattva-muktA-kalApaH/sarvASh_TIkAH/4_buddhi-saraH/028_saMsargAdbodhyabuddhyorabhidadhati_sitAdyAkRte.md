@@ -350,3 +350,107 @@ title = "028 संसर्गाद्बोध्यबुद्ध्यो�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.253. Buddhi-sara, verse 28**
+
+**Mūla — Devanāgarī**
+
+> संसर्गाद्बोध्यबुद्ध्योशोरभिदधति सिताद्याकृतेस्सिद्धिमन्ये  
+> सादेश्यात् तन्मतेऽसौ न तु भवति तथा कालजोऽतिप्रसक्तः ।  
+> व्यंशे नैवाभिमुख्यं विषयविषयिताऽत्राकृतेः प्रागसिद्धा  
+> क्वास्यास्संसृष्टनाशे जनिरिति कुसृतिः पूगताम्बूलनीतिः ॥ २८ ॥
+
+**Translation of the verse**
+
+Others say that a form such as white or red is produced through contact between the cognized object and cognition. But such contact cannot arise through occupying the same place; contact based on time likewise entails overextension. Directional facing is impossible between partless entities; a relation of object and cognizer cannot explain a form before that form has arisen. When the things in contact have perished, where could the form arise? Thus the doctrine modelled upon the mixing of betel nut and betel leaf is a false path.
+
+**Translation of Vedānta Deśika's commentary**
+
+Others maintain that cognition and its object are in reality both formless, but that a form such as white or red is produced when they are joined, as colour arises upon mixing turmeric and a powder. The author restates their position with “Through contact.” He then considers various possible ways to determine the claimed contact, beginning by rejecting its establishment through occupying the same place: “From sharing a place.” Turmeric and powder may be mutually conjoined, or stand without an intervening gap, because they occupy very closely adjacent positions. There is no comparable situation here, since cognitions can concern distant objects and even things existing at different times. In such cases there is no contact, so a resulting form cannot be produced by it. Moreover the cognition of an object's own appearance is acknowledged no less in the case of a past object than in that of a present object. Under the opponent's view, too, there is no distinct entity called place which could establish their sharing a place.
+
+Perhaps the opponent will say that a form produced by contact arises only when the two are near in time, while impressions generate such forms in other circumstances. Against this the author says “Likewise.” Would the temporally produced form arise merely from an uninterrupted succession of object and cognition, or from their being simultaneous? Either alternative overextends the result. If the opponent appeals to an intrinsic restriction in their natures to avoid that consequence, why postulate contact with an object at all? The special nature of cognition itself could account for the limitation, in the manner of the consciousness-only doctrine.
+
+The opponent might cite a lodestone and the bodily change of iron facing it, or the corresponding changes of moonstone and sunstone when turned toward the moon or sun. A special form might likewise arise when an object and cognition stand in a particular orientation. The answer is “In what is without parts.” Such facing or directionality is possible only for things with distinguishable parts. The opponent, however, holds both cognition and its object to be partless. It is therefore impossible here; and for things existing at different times this impossibility is especially clear.
+
+Perhaps the opponent will invoke the relation of being an object and being its cognizer, which everyone admits even when the things belong to different times. That relation, he says, could itself constitute the contact from which a form arises. This is also refuted by “Object and cognizer.” Does the form arise *after* the cognized thing has been apprehended as itself formless, or after it has been apprehended as already possessing a form? Not the former, since the opponent denies that the object is directly apprehended before the form arises; and since both object and cognition are supposed to have perished by the moment when the resulting form arises, the theory would require the production and apprehension of a form without a bearer. It would also face the dilemma whether a single form resides in both entities or only in one. Not the latter, for the assertion that apprehending a formed object produces the form, while its having a form is required for apprehension, is mutually dependent.
+
+A further difficulty appears in “Where could it arise?” If the form were produced through conjunction of two momentary things, at the moment when both perish it could not remain in either of them or somewhere else. If it were without any substrate, it could not be apprehended as the form of an object or of cognition. The theory of a form produced by contact is therefore called a mistaken path, both because it lacks evidence and because it conflicts with the very subject it seeks to explain.
+
+A further implication is that such a form, arising *after* the encounter between object and knowledge, could not be apprehended by the original perception. During the cognition there would be no resultant form; when the form arose, that cognition would already have been destroyed. The analogy is advanced to establish plausibility through ordinary observation. Yet what ordinary experience shows is a production of redness and the like through conjunction of coloured and tangible substances. Some things not themselves visible may nonetheless be classifiable in terms of colour and tangibility, but cognition cannot be classified in that fashion. Hence no blue form could arise through contact between cognition and the object, whether located in both or in only one.
+
+The earlier dilemmas also return: if one form exists in two substrates the opponent's doctrine is shaken; if it inheres in the object alone, the object bearing that form becomes perceptible; if it inheres only in cognition, no external object is required. Thus ends the rejection of the contact-produced-form account (verse 28).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 28: Refutation of the doctrine that cognitive form arises through conjunction**
+
+> **संसर्गाद्बोध्यबुद्ध्योरभिदधति सिताद्याकृतेः सिद्धिमन्ये**  
+> **सादेश्यात्तन्मतेऽसौ न तु भवति तथा कालजोऽतिप्रसक्तः ।**  
+> **व्यंशे नैवाभिमुख्यं विषयविषयितात्राकृतेः प्रागसिद्धा**  
+> **क्वास्याः संसृष्टनाशे जनिरिति कुसृतिः पूगताम्बूलनीतिः ॥ २८ ॥**
+>
+> **Translation.** Some explain the manifestation of forms such as whiteness by the conjunction of the object known and cognition. But in their system this cannot be a conjunction in one place; if it is a conjunction in time, the explanation overextends. There is no facing toward another in what has no parts; and the relation of object and knower is not established before the form appears. How could the form be born once the connected things have perished? The analogy of betel nut and betel leaf is therefore a mistaken expedient.
+
+The author rejects a variation within Sautrāntika theory. Some philosophers accept a connection between cognition and its object and claim that the form appearing in awareness is produced by the contact of the two. The comparison offered is the red color arising in connection with betel leaf, areca nut and lime: neither part is said to possess precisely that resulting color before their combination. Similarly, they propose, neither cognition nor its object independently has the form displayed in knowing, but the form arises through their conjunction.
+
+This too is unsound. What does it mean that cognition and object are conjoined? Are they in the same place, present at the same time, oriented toward one another as iron is toward a magnet, or joined by the relation of subject and object?
+
+The first alternative is impossible because the Buddhist system does not accept space as a distinct substantive locus in the manner required. The second is inadequate because being present at the same time would allow everything simultaneous to be connected to every cognition. It offers no distinguishing principle for why one particular thing is known rather than all others.
+
+Nor will mutual orientation or facing help. It is meaningful to speak of facing or not facing another in the case of shaped things with parts; cognition has no such spatial structure. Thus the supposed relation cannot be explained through orientation.
+
+**Objection.** Let the relation be simply that between a knower and what is known.
+
+**Reply.** Prior to the alleged emergence of the object's form in cognition, the very relation of object and knower which is invoked to explain the form has not yet been established. To use it as the cause is to assume what is to be explained. Moreover, as all the entities are held to be momentary, by the time the proposed connection is to produce the form its constituents have already perished. The analogy of areca nut and betel leaf concerns substances conjoined together at one place and time, conditions which the momentarist account does not secure. Their example is therefore misconceived, and a relation linking cognitive awareness with its external object has not been established on these principles.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.28 — The betel-and-areca analogy cannot explain the arising of a cognitive form**
+
+**Sanskrit mūla**
+
+> संसर्गात् बोध्यबुद्ध्योः अभिदधति सिताद्याकृतेः सिद्धिमन्ये  
+> सादेश्यात् तन्मतेऽसौ न तु भवति तथाकालजोऽतिप्रसक्तः ।  
+> व्यंशे नैवाभिमुख्यं विषयविषयिताऽत्राकृतेः प्रागसिद्धा  
+> कास्याः संसृष्टनाशे जनिरिति कुसृतिः पूगताम्बूलनीतिः ॥ २८ ॥
+
+**English translation of the verse**
+
+Others say that a form such as whiteness arises through conjunction between the object to be known and the cognition. But on their doctrine no such contact can arise through co-location, while a relation grounded merely in contemporaneity would extend too far. In entities without parts there can be no facing toward one another; and before the form has arisen, objecthood and subjecthood are themselves unestablished. How could that form arise after the entities said to be connected have perished? Thus the analogy of areca nut and betel leaf is a false path.
+
+**English translation of the commentary**
+
+The Sautrāntika theory that the object deposits its form in cognition has just been rejected. Some among them propose a modified view: the cognitive form arises through a relation between cognition and object. Just as a new red color appears when betel leaf and areca nut are combined, a new form may arise when cognition and its object enter into relation. Svāmi refutes that proposal here.
+
+**Syntactical explanation.** Some say that whiteness and other forms come into being through the mutual conjunction of cognition and the object to be known. But, according to their own system, this relation cannot be explained by the two occupying one place, since spatial location is not admitted in the needed independent sense. Nor can mere contemporaneity explain it, for then the relation would over-extend to every cognition and every object existing at that time. Nor is mutual facing (*abhimukhya*) possible in entities without parts. In this case the relation of object and subject cannot be established before the relevant form arises. And once the two entities alleged to be related have perished, in what substrate could this form arise? Thus the analogy of betel leaf and areca nut is an erroneous path.
+
+The opponent states the view more explicitly. Cognition and object may originally be without the relevant form. Yet just as lime or turmeric combined with another substance may give rise to a new red coloration, so the cognitive form may newly arise from the conjunction of cognition and object. Therefore, it is argued, the Buddhist position is not defective.
+
+Svāmi asks what produces this special conjunction.
+
+The opponent first says that it is their being in one place.
+
+But the Buddhist system does not admit place as an independent entity in the manner required. Hence “being in the same place” cannot explain the relation.
+
+The opponent then suggests that cognition and object stand in this relation because they exist at the same time.
+
+If contemporaneity alone were sufficient, every other cognition existing at that same time would bear the same relation to this object, and every other object existing then would bear the same relation to this cognition. The result would be indiscriminate over-extension.
+
+The opponent appeals to examples such as the moonstone and the moon, or the sunstone and the sun. A moonstone is affected specifically by the moon because it faces the moon; likewise there may be a special mutual orientation between one cognition and one object. Thus no indiscriminate relation follows.
+
+Svāmi replies that “facing” (*abhimukhatva*) presupposes parts and spatial orientation. The moon and a moonstone possess parts, but the momentary object and cognition as conceived by these Buddhists are partless. The Buddhists regard the physical object ultimately as a collection of atoms, each of which is partless. Hence the proposed relation of mutual facing cannot be established in the way required.
+
+The opponent then says that cognition and object already possess the relation of subject and object (*viṣayi-viṣaya-bhāva*), and that this relation causes the form to arise.
+
+If the object is first cognized without the form and only afterward the form arises, then the external object has already been directly cognized prior to the form. The Sautrāntika denial of direct perception of the external object has thereby been abandoned. Moreover, by the time the alleged form arises, both the momentary object and the momentary cognition have perished; one would therefore have to admit a property existing without a substrate.
+
+If, instead, it is said that the object is first cognized only together with the form, and that cognition of the object then causes the form, reciprocal dependence follows: the form must exist for object-cognition to arise, while object-cognition must exist for the form to arise. Svāmi expresses this by saying that the object-subject relation is unestablished prior to the form.
+
+Nor can the form arise after the two relata—the object and cognition—have been destroyed. A property cannot arise when no substrate remains in which it might inhere. Hence the analogy according to which cognition and object combine like betel leaf and areca nut and thereby generate a new form is untenable.
+</details>

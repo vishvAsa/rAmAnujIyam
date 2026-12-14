@@ -383,3 +383,129 @@ title = "009 रुद्रेन्द्रादिश्च यत्र"
 अतो नैतैर् एकः परः स्यात्,  
 सर्वेषां च सर्वस्मात् परत्वं व्याघात-दुःस्थम् इति भावः ॥ ९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.154. Nāyaka-sara, verse 9**
+
+**Mūla — Devanāgarī**
+
+> रुद्रेन्द्रादिश्च यत्र स्फुरति परतयाऽनन्यथासिद्धलिङ्गैस्तत्तत्तत्त्वैर्विशिष्टो हरिरखिलतनुस्तासु विद्यासु वेद्यः ।  
+> पारम्यं त्वान्यपर्यान्न भवति न किरित्यादिभिः स्तोत्रवाक्यैरन्याकूतैर्नमस्यादिभिरपि न परः स्यादनैकान्त्यदुःस्थैः ॥ ९ ॥
+
+**Translation of the verse**
+
+Where Rudra, Indra, or another appears as supreme, the reality known through those meditations is Hari, whose body is the universe, qualified by the entities in question, as shown by marks that cannot otherwise be explained. Hymnic praise such as “none indeed ...” does not establish independent supremacy; nor do repeated salutations and similar expressions uttered with other intentions, because such proofs fail through their inconclusiveness.
+
+**Translation of Vedānta Deśika's commentary**
+
+One might ask about meditations conducive to liberation that, through such signs as the slaying of Tvaṣṭṛ's son, seem directed to the familiar Indra or another deity. The author answers “Rudra, Indra, and others.” Where signs of a well-known deity and signs of the Supreme Self are equally definite and admit no other explanation, one must interpret the instruction as worship of Brahman qualified by that deity, whether the deity is included through an intervening relation or directly as a mode of Brahman. This respects both kinds of sign.
+
+In passages belonging to ritual injunctions, praises such as:
+
+> न किरिन्द्र त्वदुत्तरः ।
+
+‘Indeed, O Indra, there is none superior to You,’
+
+are directed to the praise of the deity relevant to that ritual context, and do not demonstrate its supreme ontological rank. The expression in the hymn to Indra can be true as asserting that none among the Vasus, Ādityas, and similar gods outranks him. Similarly:
+
+> एक एव रुद्रो न द्वितीयाय तस्थे ।
+
+‘Rudra alone stood; he did not stand for a second,’
+
+has been explained by the Mīmāṃsā commentators and others as excluding a second deity in connection with the particular sacrificial animal discussed there. Comparable sentences should be handled according to the requirements of their respective contexts.
+
+To those who infer supremacy elsewhere from an abundance of salutations, repetition across many passages, or narratives celebrating exceptional deeds, the author replies “uttered with other intentions.” Salutation is observed even in the Veda, as in ordinary life, as an expression of appeasement motivated by fear of harm:
+
+> नमस्ते अस्तु मा मा हिंसीः ।
+
+‘Salutations to You; do not injure me.’
+
+Frequent salutations may therefore express abundant fear rather than supreme status. Salutations, multiple hymns and ritual passages, and celebrated exploits are found for many distinct deities. These cannot prove any particular deity supremely above all, for accepting all such claims would make every deity superior to every other, a contradiction (verse 9).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 9 — Worship of Indra and Rudra does not establish their independent supremacy (scans 190–191)**
+
+In the Kauṣītaki Upaniṣad, for example, Indra tells Pratardana to worship him. Some texts describing Rudra also attach lofty divine attributes to him. The opponent argues that these must establish Indra or Rudra as independent highest gods and thus unsettle the identification of Nārāyaṇa as the sole object of ultimate Brahma-vidyā.
+
+The commentator distinguishes the **external deity named in a passage** from the **Supreme indwelling Self** of that deity. Because all beings are sustained as the body of the Supreme, the ultimate worshiped reality in a passage whose essential characteristics unambiguously point to Brahman is the Lord who indwells that named deity. The extraordinary marks establishing supreme Brahman are decisive; a finite deity's familiar name does not independently acquire the absolute characteristics of universal cause and final liberator.
+
+Likewise, praises in ritual contexts must be read with attention to their **function as praise**. A hymn might address Indra as having none superior to him. Such words exalt the deity connected with the particular rite; they do not necessarily present a systematic metaphysical claim that overrides clearer revelation concerning the one origin of the universe. Statements of homage also have multiple possible intentions: reverence, acknowledgment of a particular deity's delegated authority, a desire for favor, or a request to avoid harm. The familiar injunction “Salutations to you; do not injure me” cannot by itself establish that the recipient of that salute is the absolute creator. The same care applies to ritual praises of Rudra and others. The independent supremacy of those deities is not proved by names, praises, or salutations considered without their context. Verse 9 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.9 — Deities named in Brahma-vidyās are bodies of Hari, not independent supreme realities**
+
+**Sanskrit mūla**
+
+> रुद्रेन्द्रादिश्च यत्र स्फुरति परतयाऽनन्यथासिद्धलिङ्गैः  
+> तत्तत्त्वैर्विशिष्टो हरिरखिलतनुस्तासु विद्यासु वेद्यः ।  
+> पारम्यं त्वान्यपर्यान्न भवति, न किरित्यादिभिः स्तोत्रवाक्यैः  
+> अन्याकूतैर्नमस्यादिभिरपि न परः स्यादनैकान्त्यदुःस्थैः ॥ ९ ॥
+
+**English translation of the verse**
+
+Where Rudra, Indra, or another deity appears in a liberating vidyā as though supreme, accompanied by marks that unmistakably belong to that deity, Hari - whose body is the whole universe - is to be known there as qualified by that deity. Statements of praise such as “there is none higher than you, O Indra” do not establish absolute supremacy, because they have another contextual purpose. Nor do acts such as salutation establish someone as supreme, for such marks are inconclusive and are applied even to lesser beings for other reasons.
+
+**English translation of the commentary**
+
+In the preceding verse Svāmi established that the Puruṣa of the Puruṣasūkta is Nārāyaṇa. General words such as *sat*, *brahman*, and *ātman* occur in other passages about the cause, and this might create doubt as to whether the causal reality is truly Viṣṇu. That doubt was removed by the distinctive mark of being the Lord of Lakṣmī, which is taught in the following *anuvāka*, and by the fact that the Nārāyaṇa Anuvāka uses the words *brahman* and *ātman* together with the word “Nārāyaṇa.” Thus the Puruṣa of the Puruṣasūkta is decisively Nārāyaṇa.
+
+The present verse answers a further question. In some passages that teach meditation for liberation, distinctive marks associated with well-known deities such as Indra or Rudra are mentioned. How can such passages still concern Nārāyaṇa?
+
+**Syntactical explanation.** In whichever liberating vidyā **रुद्र इन्द्रादिश्च**, Rudra, Indra, or some other deity, appears **परतया स्फुरति**, as though supreme, through **अनन्यथासिद्धलिङ्गैः**, characteristic marks that cannot naturally be transferred away from that deity, in those vidyās **अखिलतनुः हरिः**, Hari, who has all entities as His body, is **तत्तत्त्वैः विशिष्टः**, qualified by that particular deity, and is **वेद्यः**, the true object of meditation. Because the relevant passages have **अन्यपर्याय** or another contextual purpose, praise-statements such as
+
+> न किरिन्द्र त्वदुत्तरः
+
+“O Indra, there is none higher than you,”
+
+do not establish absolute supremacy for Indra or another finite deity. Likewise, because acts such as salutation are **अनैकान्त्यदुःस्थ**, inconclusive as signs of supremacy and can be directed even toward lesser beings for other motives, Rudra and the rest do not become the Supreme Reality merely because scripture prescribes or records salutations to them.
+
+The Pratardana-vidyā, for example, teaches a meditation connected with liberation in which Indra appears as the object to be meditated upon. One cannot simply say that the word **इन्द्र** there directly means Bhagavān, because the passage also mentions distinctive features of the well-known Indra, such as the slaying of Tvaṣṭṛ's son. Those marks do not belong directly to the Supreme Self. The correct interpretation is that one is to meditate upon Bhagavān who has the individual self called Indra as His body. Thus there is no contradiction with the doctrine that Hari alone is the Supreme Self and that He alone is to be meditated upon for liberation.
+
+Svāmi's maxim in the *Nyāyasiddhāñjana* is relevant here:
+
+> तल्लिङ्गानन्यथासिद्धौ तद्विशिष्टावलम्बिनी
+
+“When the distinctive mark cannot otherwise be accounted for, the teaching rests upon [the Supreme] as qualified by that entity.”
+
+The statement
+
+> न किरिन्द्र त्वदुत्तरः
+
+“O Indra, there is none higher than you,”
+
+means that Indra is superior among a specified class of deities such as the Vasus; it does not mean that Indra is superior to absolutely everyone.
+
+**Question.** What about the statement
+
+> एक एव रुद्रो न द्वितीयाय तस्थे
+
+“Rudra alone [stands]; there is no second”? Does this not establish Rudra's supremacy and causal status?
+
+**Answer.** The passage concerns a ritual context in which, among several Rudras, one Rudra alone has a particular relation to the sacrificial animal or material in question, whereas the other Rudras do not stand in that same relation. Śabara Svāmin, the Mīmāṃsā commentator, explains:
+
+> एकरुद्रदेवत्ये एको रुद्रः शतरुद्रदेवत्ये शतं रुद्रा इत्यविरोधः
+
+“In a rite whose deity is one Rudra there is one Rudra; in a rite whose deities are the hundred Rudras there are a hundred Rudras. There is no contradiction.”
+
+Svāmi has discussed this matter in the *Seśvaramīmāṃsā*.
+
+**Question.** Rudra is saluted in many ways, and the Veda repeatedly celebrates his greatness. Can we not infer from this that he is the Supreme Reality?
+
+**Answer.** Being saluted is not by itself a sufficient reason for supreme status. Even in ordinary life, a superior may salute or placate an inferior out of fear or for some practical purpose. In Vedic contexts too Rudra is worshipped and saluted so that he may not cause harm. The statement
+
+> नमस्ते अस्तु मा मा हिंसीः
+
+“Salutation to you; do not injure me,”
+
+should be kept in mind. Such salutation clearly has a protective or propitiatory purpose rather than functioning as a declaration of absolute metaphysical supremacy. Therefore the fact that Rudra is repeatedly saluted and praised in the Veda does not prove that he is the Supreme Reality.
+
+Thus Nārāyaṇa, the Lord of Lakṣmī, alone is the Supreme Reality.
+</details>

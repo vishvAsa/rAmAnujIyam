@@ -463,3 +463,95 @@ title = "056 अश्लेषः पाप्मभिश्चेत्प्
 अतः पापानां विनाशवद् अश्लेषो ऽपि विद्या-साध्यं फलम् इति ॥ ५६ ॥  
 इति प्रामादिकोत्तराघाश्लेषोपपत्तिः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.126. The nonattachment of sin to the enlightened person (verse 56)**
+
+**Mūla — Devanāgarī**
+
+> अश्लेषः पाप्मभिश्चेत्प्रसजति वितथा दुश्चरित्रान्निवृत्तिस्तेषु प्रामादिकेष्वप्यमतिकनिपतद्बीजवत्स्यात्प्ररोहः ।  
+> मैवं शास्त्रैकवेद्ये फलफलिविषये युक्तयो ह्यस्वतन्त्राः  
+> शास्त्राद्बाधस्तु तिष्ठेन्मतिकृतविषये शब्दशक्त्यादिभिर्नः ॥ ५६ ॥
+
+**Translation of the mūla**
+
+“If sins do not attach to a knower, restraint from wrongdoing is pointless; even accidental sins will begin to bear fruit like seeds that fall unwittingly.” Not so. On relations of fruit and means that are known only from scripture, reasoning has no independent authority. Scriptural prohibitions remain applicable to intentional conduct, as determined by the force of their words and context.
+
+**Translation of the author's commentary**
+
+An objector grants that knowledge, like other expiation, might end sins already committed, but denies that it prevents future sins from attaching. An expiation normally presupposes an offense that has arisen. Sometimes the fear that an offense may already have occurred can warrant expiation, since even a possible fault may need removing; but the mere possibility of an offense in the future is not the occasion named by expiatory rules. Statements that sin does not attach to one who knows Brahman, and that someone knowing its supreme abode is not stained by evil works, would therefore be mere praise. Their literal application would permit the enlightened to behave without restraints, by appeal to the command that a knower should become as a child. But scripture also says:
+
+> नाविरतो दुश्चरितात् ।
+
+“One who has not turned away from wrongful conduct ... [cannot attain that knowledge].” The aphorism permits otherwise excluded foods only in a life-threatening emergency. Even yogins cultivating indifference to bodily concerns are instructed not to corrupt the way of the good.
+
+“Not attaching” states the objection, and “accidental ones” clarifies that, if nonattachment applies even to unintentional misdeeds, scriptural prohibition must still be reconciled with it. The image of an unwittingly dropped seed indicates that accidental acts might otherwise mature into effects. If accidental misdeeds could never have results, why would expiation for them ever be enjoined? Does reasoning or scripture overrule the statements of nonattachment? “Not so” rejects independent reasoning here: the connection of invisible fruit with its means is known only through scriptural testimony, so a speculative argument cannot cancel the testimony.
+
+Scripture also does not contradict itself: different words have different scopes. “Not withdrawing from wrongdoing” refers to the continuation of conduct with conscious intention, and forbids that attitude. Uṣasti, when starving, ate food already tasted by a keeper of elephants, yet declined leftover drinking water. He explained that without the food he would not have lived but had no comparable necessity for the water. His example requires even a Brahman-knower to avoid deliberate prohibitions when no emergency exists. A remembered rule states:
+
+> अपि चेत्पातकं किंचिद्योगी कुर्यात्प्रमादतः । योगमेव निषेवेत नान्यं यज्ञं समाचरेत् ॥
+
+“If a yogin commits some sin by inadvertence, he should continue in yoga and not undertake another sacrifice.” This is not an additional injunction to expiate a sin that is already unattached; it warns the yogin not to interrupt yoga in order to undertake other expiatory rites. Restrictions concerning the imminent loss of life apply to knowers and non-knowers alike. The special force of the nonattachment doctrine concerns unintentional lapses outside such emergency conditions: they do not bind the perfected aspirant by virtue of knowledge. Hence prevention of attachment is itself a promised result of liberating knowledge, just as destruction of prior sins is. [End of verse 56: Nonattachment of accidental subsequent sin.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 56 — Why nonattachment of sin does not license deliberate wrongdoing (scans 159–160)**
+
+The declaration that sin does not adhere to the knower of Brahman must not be taken to make scriptural prohibitions meaningless. If even the results of deliberately immoral conduct were said never to attach to such a person, why should the injunction to refrain from evil conduct retain its force? The objection cites the scriptural requirement that the aspirant give up misconduct:
+
+> **नाविरतो दुश्चरितात् ...**
+>
+> “Not one who has failed to turn away from misconduct ...” [Quotation abbreviated in the source discussion.]
+
+The answer is that the nonattachment taught in this context concerns **unintended** deeds rather than a supposed exemption for knowingly undertaken offenses. The meaning of an expression such as “he committed a sin” ordinarily presupposes agency with some awareness and purpose. For example, if someone asleep unknowingly kicks another person, ordinary judgment does not treat the sleeper as culpable in the same sense as a person who intentionally attacks another. There is a material difference between an involuntary occurrence and the willing performance of a prohibited act.
+
+Scriptural declarations about the connection between action and consequence establish matters not directly discernible by perception. They cannot be canceled by arguments based only on ordinary inference; but interpreting the **scope of a word** remains subject to the established expressive power of language. In the present case the apparent universal immunity cannot be extended to intentional sin against the plainly stated prohibition of bad conduct. The knower's moral discipline has not been suspended. The scripture concerning nonattachment of evil properly concerns faults committed without the intention constitutive of deliberate wrongdoing. Verse 56 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.56 — Future inadvertent faults do not adhere to the Brahma-knower**
+
+**Sanskrit mūla**
+
+> अश्लेषः पाप्मभिश्चेत् प्रसजति वितथा दुश्चरित्रान्निवृत्तिः  
+> तेषु प्रामादिकेष्वप्यमतिकनिपतद्बीजवत् स्यात् प्ररोहः ।  
+> मैवं शास्त्रैकवेद्ये फलफलिविषये युक्तयो ह्यस्वतन्त्राः  
+> शास्त्राद्बाधस्तु तिष्ठेत् मतिकृतविषये शब्दशक्त्यादिभिर्नः ॥ ५६ ॥
+
+**English translation of the verse**
+
+“If sins do not adhere to the knower, would not abstention from bad conduct become pointless? Even in faults committed through inadvertence, there should be a sprouting of results, like seeds that fall unintentionally. Not so. In matters of causes and fruits knowable only from scripture, reasoning is not independent. The apparent contradiction from scripture is restricted, by the force of its wording and related considerations, to the case of deliberately committed wrongdoing.”
+
+**English translation of the commentary**
+
+The question is now whether Brahma-vidyā removes only sins already committed or also prevents attachment of sins that may arise later through inadvertence.
+
+Ordinary prāyaścittas address a fault that has already occurred, or at least one whose occurrence is reasonably suspected. No one normally performs an expiation merely because some fault might happen in the future. Therefore, it may be asked, how can Brahma-vidyā serve in advance as an expiation for sins not yet committed?
+
+Śruti says that for such a knower sinful karma does not adhere. The objection is that this might merely be praise of Brahma-vidyā. Otherwise the command that the aspirant must cease from bad conduct would become useless. The text **बाल्येन तिष्ठासेत्**, “he should abide in childlike simplicity,” does not authorize childish license in eating, speaking, and conduct; it is interpreted in a restricted manner. Similarly, it is argued, the declaration that sin does not adhere should not be taken literally in a way that conflicts with:
+
+> नाविरतो दुश्चरितात् ...
+
+“One who has not ceased from bad conduct ...”
+
+Moreover, even an unintended action can produce an effect, just as seeds that fall to the ground unintentionally may nevertheless sprout. Why should inadvertent faults committed after the arising of Brahma-vidyā be exempt from producing karmic consequences?
+
+Svāmi replies that in matters where both causal relation and fruit are known only through śāstra, independent reasoning cannot overrule explicit revelation. He recalls the principle:
+
+> न हि वचनविरोधे न्यायः प्रवर्तते ।
+
+“Reasoning does not operate against an explicit scriptural statement.”
+
+The apparently conflicting passage **नाविरतो दुश्चरितात्** is, through the force of its words, context, and purport, directed to deliberate persistence in prohibited conduct. It does not negate the scriptural teaching that faults arising without deliberate intention after the maturation of Brahma-vidyā fail to adhere to the knower.
+
+The Brahma-knower may not knowingly continue prohibited acts out of desire. The commentator adds that an act otherwise prohibited may, in exceptional circumstances, be performed without desire merely for preservation of the body where śāstra permits the relevant necessity; this is not the deliberate sinful persistence condemned by the passage.
+
+Thus the verse establishes that, by the greatness of Brahma-vidyā, later inadvertent sins (*prāmādika pāpa*) do not attach themselves to the knower.
+</details>

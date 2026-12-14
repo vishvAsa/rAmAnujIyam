@@ -486,3 +486,79 @@ title = "063 निस्सङ्कोचा समस्तम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.208. Nāyaka-sara, verse 63**
+
+**Mūla — Devanāgarī**
+
+> निस्संकोचा समस्तं चुलकयति मतिर्नित्यमुक्तेश्वराणां  
+> बद्धानां नित्यभूतिर्न विलसति ततः कस्य सा स्वप्रकाशा ।  
+> मैवं नित्येश्वरादेस्सति मतिविभवे साऽस्तु तेनानपेक्षा  
+> वेद्यानुद्भासकाले मतिरिव न तु सा बन्धकाले विभाति ॥ ६३ ॥
+
+**Translation of the verse**
+
+The cognition of eternally free, liberated, and divine selves, being unrestricted, embraces everything. Yet the eternal manifestation does not appear to the bound. For whom, then, could it be self-luminous? Not so: even in the presence of the knowledge of the eternals and of the Lord, it may manifest itself independently of that knowledge, just as cognition does; it need not shine to the bound, just as cognition does not shine when it has no occasion to present its object to them.
+
+**Translation of Vedānta Deśika's commentary**
+
+An objection claims that only the **inert** alternative is tenable. No entity can manifest without reference to some conscious person. The supreme Lord, the eternally free, and the liberated are omniscient and directly behold everything through their unrestricted attributive consciousness. The bound, however, do not behold the eternal manifestation. How, then, could that manifestation be self-luminous? This is the difficulty introduced by “unrestricted.”
+
+The reply, “not so,” favors the straightforward interpretation of the esoteric testimony. The point is explained by “the eternals and the Lord.” The natures of individual selves are eternally self-manifest even when they are also apprehended through someone's attributive knowledge. Likewise the pure *sattva* directly apprehended by the omniscient through their knowledge can remain intrinsically self-luminous. Apprehension through another's cognition does not eliminate a substance's own power of manifestation.
+
+The objection continues: “If it is intrinsically manifest, why does it not shine for the bound too?” The answer is “when it illuminates no object.” Attributive knowledge illuminates itself to its **own** substrate when it apprehends its object; its manifestation is regulated by circumstances and by the particular persons concerned. Correspondingly, pure *sattva* may illuminate itself for the very persons who directly apprehend it, without illuminating itself to people in bondage. Dependence on the knower's circumstances does not inhibit the intrinsic nature of the object.
+
+It may be asked whether this luminosity is a property of a cognition having the manifestation as object or a property of the manifestation itself. If the former, self-luminosity is surrendered. If the latter, is the property beginningless or newly arising? If beginningless, the opponent argues, it should manifest to the bound from beginningless time. If newly arising, what explains its production? The author replies that not every special cause of a contingent condition must be identified in every detail by us. The fact that we have not identified a cause does not establish that none exists. Its general cause is the will and related agency of the creator of the world, which scripture already establishes. The same will accounts for the variable sequences of voluntary actions and purposes among the eternal and liberated beings. Thus the doctrine that eternal manifestation is non-inert remains possible (verse 63).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 63 — How the eternal realm can be self-manifesting**
+
+A further question concerns the alleged self-manifesting character (*svaprakāśatva*) of *nitya-vibhūti*. Why must it be described as self-luminous? The consciousness functioning as an attribute of the eternal beings, the liberated souls, and the Supreme Lord is completely expanded and not subject to contraction. Consequently these beings are already capable of knowing every object belonging to the eternal realm. From their perspective it may seem unnecessary to postulate that the eternal realm is self-manifesting in its own right. The bound souls, on the other hand, do not perceive that realm at all. To which class of beings, then, is the realm supposed to manifest itself independently?
+
+**Reply:** This difficulty does not arise. Although the knowledge of the eternal and liberated beings and of the Lord has the power to comprehend the eternal realm, that realm can nevertheless be established or manifest without depending on their knowledge as the means that makes it manifest. Within our accepted doctrine, the essential self and attribute-consciousness can be objects of a second awareness; their capacity to be known by another does not contradict their own self-luminosity. So too here.
+
+As for bound beings, the presence of something self-manifesting does not require that it appear to everyone under every condition. Consciousness is eternal and self-revealing, yet in states such as deep sleep objects are not manifest in the ordinary way. Even when the eternal realm is self-manifesting, it need not appear in the experience of a bound soul whose circumstances prevent such apprehension. The Lord himself is self-revealing, and nevertheless the ignorant do not see him as he truly is.
+
+Why, it may still be asked, insist on self-luminosity at all? Would it not suffice to establish the realm through appropriate evidence, as an ordinary pot is established? The answer is that when the nature of a reality is determined, our personal convenience or inconvenience is not the criterion. What matters is the nature of the object established by the authoritative teaching. A divine and auspicious form belonging to the Lord cannot be treated as merely another insentient body like our own. For these reasons the eternal realm that supplies the ground of that divine form is maintained to be free from insentience and self-manifesting.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.63 — Self-luminosity of nityavibhūti is compatible with its being known by the liberated**
+
+**Sanskrit mūla**
+
+> निस्संकोचा समस्तं चुलकयति मतिः नित्यमुक्तेश्वराणां  
+> बद्धानां नित्यभूतिर्न विलसति ततः कस्य सा स्वप्रकाशा ।  
+> मैवं नित्येश्वरादेः सति मतिविभवे सास्तु तेनानपेक्षा  
+> वेद्यानुद्भासकाले मतिरिव न तु सा बन्धकाले विभाति ॥ ६३ ॥
+
+**English translation of the verse**
+
+The unrestricted knowledge of the eternal ones, liberated selves, and the Lord comprehends everything; yet nityavibhūti does not appear to bound souls. One should not therefore ask, “For whom, then, is it self-luminous?” Even when the cognition of the eternal ones and the Lord is fully expanded, nityavibhūti may be independent of that cognition for its own manifestation. Like cognition itself, which is self-manifest when its object is revealed yet does not manifest in the same way when no object is presented, nityavibhūti does not appear to the bound soul during bondage.
+
+**English translation of the commentary**
+
+The previous verse first mentioned the view that nityavibhūti is insentient and then gave scriptural grounds for the view that it is luminous in nature. The present verse explains why there is no contradiction in calling it self-luminous.
+
+Knowledge is relational in the sense that a cognition manifests together with an object for a knower; Śrībhāṣyakāra explains this in many places. If nityavibhūti is itself self-luminous, one may ask: for whom does it shine?
+
+The eternal attendants, the liberated selves, and Bhagavān are omniscient in the relevant sense. Their *dharmabhūta-jñāna* is uncontracted and can apprehend nityavibhūti whether or not that realm is itself self-luminous. Thus, says the objector, its self-luminosity is unnecessary for them.
+
+Nor does it shine for bound souls. A saṃsārin ordinarily does not directly perceive nityavibhūti at all. Only after an object appears can one ask whether it appears through another cognition or without dependence on another cognition. Since nityavibhūti does not appear to the bound soul, in what sense can it be called self-luminous?
+
+The answer is that being an object of another's knowledge does not destroy self-luminosity. The individual self is always self-luminous, yet it can also be an object of *dharmabhūta-jñāna*. In the same way, even though nityasūris, liberated selves, and Bhagavān know nityavibhūti through their expanded knowledge, this does not remove its own intrinsic luminosity.
+
+Nor is intrinsic luminosity required merely because the knower would otherwise be incapable of knowing the object. A thing may possess an intrinsic nature even when another cause would suffice for a particular epistemic relation. The fact that the fully expanded knowledge of the eternal ones could reveal nityavibhūti does not abolish the realm's own *svaprakāśatva*.
+
+The commentary compares the case with *dharmabhūta-jñāna*. Cognition is self-manifest to its own supporting self when it functions in relation to an object; in deep sleep, where such object-relation is absent, that cognition is not manifest in the same operative way. Likewise nityavibhūti, though intrinsically self-luminous, manifests to those who directly realize it and does not manifest to bound beings during saṃsāra.
+
+The term *mati-vibhava* denotes the excellence or expansion of knowledge by which all objects can be apprehended.
+</details>

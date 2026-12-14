@@ -220,3 +220,85 @@ title = "012 स्यादस्ति स्याच्च"
 सर्वो व्याघातस् [[सम्पनी-पद्येतेति|सम्पद्येतेति]] भावः ॥  
 इति [[सप्तमङ्गमः|सप्त-भङ्गः]] ॥ १२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.372. Guṇa-sara, verse 12**
+
+**Mūla — Devanāgarī**
+
+> स्यादस्ति स्याच्च नास्ति द्वितयमनुभयं स्यात्त्रिभिश्चान्तिमं त्रिस्सैषोक्ता सप्तभङ्गी जिनसमयजडैर्द्रव्यपर्यायवर्गे ।  
+> इष्टां सार्वत्रिकीं तां स्वपरमतकथातत्फलादौ विवक्षन्  
+> कक्षीकुर्वीत धूतः कथकपरिषदा कां दिशं कान्दिशीकः ॥ १२ ॥
+
+**Translation of the verse**
+“It may be”; “it may not be”; “it may both be and not be”; “it may be neither”: combining the last with the first three gives seven predications. This sevenfold account is propounded by adherents of Jina concerning substances and their modes. If a disputant dismissed by an assembly of learned debaters were to demand that all seven apply universally—to his own doctrine, its rival, the debate and its result—in what direction could he flee in confusion?
+
+**Translation of Vedānta Deśika's commentary**
+An advocate of *anekānta*, unwilling to accept the foregoing criticism, puts forward the celebrated **sevenfold predication** (*sapta-bhaṅgī*). The proposed formulas are: “In some respect it exists”; “in some respect it does not exist”; “in some respect it both exists and does not exist”; and “in some respect it is different from both existence and nonexistence,” understood as indescribable in their terms. Combining the last alternative with each of the first three yields three further formulations: existence with indescribability, nonexistence with indescribability, and existence-and-nonexistence with indescribability. Together these amount to seven predicates.
+
+The opponent argues that every object must be expressible through these alternatives. Substance is the underlying thing as it truly exists; a *paryāya* is its adventitious condition or mode. Through substance and mode the world can be described in terms of both existence and nonexistence, and every formulation is said to be justified by distinguishing agreement and difference. The opening of the verse restates that claim.
+
+“The final one with the three, three times” indicates the combinatory principle: the fourth or last alternative, that which is different from both existence and nonexistence, is joined **separately** to the first three. Those three composite forms added to the original four yield the sevenfold scheme. This is the system Deśika attributes to the Jaina or *Jina* tradition. His polemical description of the speakers as “dull” expresses his own appraisal; the commentator says he regards even advancing the proposal as displaying the speaker's confusion.
+
+The author answers with the second half of the verse. If someone insists that this **indeterminate sevenfold predication** must govern everything, then it must govern the disputant's **own doctrine**, the **opponent's doctrine**, the proceedings of **debate**, and the supposed **results** of that debate. A person thus committed could be described as both defending and denying his own standpoint, finding in his own doctrine its opposite, regarding an objection as a commendation, and recognizing defeat as victory. Even a supposed affirmation of public behavior might count as silence. Deśika presents these results as practical contradictions undermining the proposed universal extension of the sevenfold doctrine. A disputant ejected by an assembly for taking such positions would have no consistent direction in which to flee. Thus concludes the author's rejection of the sevenfold predication (12).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 12 — The refutation of the Jain sevenfold predication**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> स्यादस्ति स्याच्च नास्ति द्वितयमनुभयं स्यात्त्रिभिश्चान्तिमं त्रिस्सैषोक्ता सप्तभङ्गी जिनसमयजडैर्द्रव्यपर्यायवर्गे ।  
+> इष्टां सार्वत्रिकीं तां स्वपरमतकथातत्फलादौ विवक्षन् कक्षीकुर्वीत धूतः कथकपरिषदा कां दिशं कान्दिशीकः ॥ १२ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** The sevenfold predication of the Jain school is set out as “in some respect it exists,” “in some respect it does not,” their conjunction, inexpressibility, and the three combinations involving inexpressibility. Anyone who insists that this scheme applies to every statement—including his own and his opponents’ claims and their results—must answer how any determinate debate could proceed.
+
+
+The Jain account of the seven *bhaṅgas* is set out before it is rejected. The expressions are commonly formulated as **स्यादस्ति** (“in a certain respect, it exists”), **स्यान्नास्ति** (“in a certain respect, it does not exist”), **स्यादस्ति नास्ति** (“in certain respects, it exists and does not exist”), and **स्यादवक्तव्यम्** (“in a certain respect, it is inexpressible”). By combining the fourth determination with the first three, the account produces seven modes in all: existence, nonexistence, existence-and-nonexistence, inexpressibility, existence-and-inexpressibility, nonexistence-and-inexpressibility, and existence-and-nonexistence-and-inexpressibility.
+
+The advocates of this method maintain that no thing has just one nature exclusive of contrary descriptions. Existence and nonexistence appear to ordinary people to be radically opposed. Yet, the Jain argues, the same pot exists as a pot and does not exist as a cloth. It exists here and not there; it exists now, and may not exist at some later time. Relative to its own nature, place, and time it exists; relative to another nature, place, or time it does not. In that sense even the seemingly opposed assertions are not inconsistent. The same reasoning is extended to other determinations.
+
+The particle *syāt* is treated in their doctrine as a qualifying indeclinable that allows the appropriately limited assertion. One may say “it exists,” “it does not exist,” or affirm both with their differing qualifications. Inexpressibility is then invoked where the object allegedly cannot be described unconditionally as existent, nonexistent, or a combination of the two. This is the basis of the sevenfold scheme.
+
+The commentary notes that the Jain applies these predications also to the relation between substance (*dravya*) and modes (*paryāya*). A pot is described as continuing from the point of view of the underlying substance and changing, therefore not continuing in the same way, from the point of view of its transformations. These claims are offered as illustrations of the sevenfold method, but the author does not grant that qualifying different subjects or different respects establishes an actual identity of contradiction within one subject.
+
+If the sevenfold doctrine is to be applied universally, it must also apply to the Jain's own thesis, the rival thesis, and the result of dispute between them. The author asks, in a deliberately satirical manner, where a champion of this doctrine will run when the learned assembly of disputants rejects him. He cannot coherently insist that his own system is true and the rival system false while maintaining that both acceptance and rejection are equally appropriate everywhere. On that basis victory and defeat would become indistinguishable. Even choosing a particular direction in which to flee requires a definite preference rather than unrestrained simultaneous assertions of opposed alternatives. The satirical illustration is intended to expose the practical and dialectical failure of unrestricted many-sided predication.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.12 — Refutation of the Jain sevenfold predication**
+
+**Sanskrit mūla**
+
+> स्यादस्ति स्याच्च नास्ति द्वितयमनुभयं स्यात्रिभिश्चान्तिमं त्रिः  
+> सैषोक्ता सप्तभङ्गी जिनसमयजडैर्द्रव्यपर्यायवर्गे ।  
+> इष्टां सार्वत्रिकीं तां स्वपरमतकथातत्फलादौ विवक्षन्  
+> कक्षी कुर्वीत धूतः कथकपरिषदा कां दिशं कान्दिशीकः ॥ १२ ॥
+
+**English translation of the verse**
+
+“It may be,” “it may not be,” “it may be both,” “it may be neither,” and three further formulations combining inexpressibility with these - this is the sevenfold scheme proclaimed by the dull adherents of the Jina with respect to substances and their modes. One who wishes to apply this doctrine universally, even to the statement of his own view, the refutation of another's view, debate, victory, and defeat, will be cast out by the assembly of disputants; terrified and fleeing, what direction could he take as his refuge?
+
+**English translation of the commentary**
+
+The Jains employ the doctrine of *saptabhaṅgī*, sevenfold predication, to defend *anekāntavāda*. The seven formulations are presented as follows:
+
+> १. स्यादस्ति  
+> २. स्यान्नास्ति  
+> ३. स्यादस्ति च नास्ति च  
+> ४. स्यादस्ति नास्ति विलक्षणम्  
+> ५. स्यादपि विलक्षणम् (अनिर्वचनीयम्)  
+> ६. स्यान्नास्ति विलक्षणम् (अनिर्वचनीयम्)  
+> ७. स्यादस्ति च नास्ति च विलक्षणम् (अनिर्वचनीयम्)
+
+That is: a thing may exist; it may not exist; it may in some sense both exist and not exist; it may be distinct from both existence and nonexistence; it may be indescribable in relation to existence; indescribable in relation to nonexistence; or indescribable in relation to both. The particle **स्यात्** is taken adverbially to indicate conditionality or non-exclusion.
+
+Jains apply this sevenfold method to substances and to the modes (*paryāyas*) of substances. Svāmi's objection is practical and dialectical. If every assertion is subject to the same sevenfold indeterminacy, then the Jain's own doctrine cannot be determinately true, the opponent's doctrine cannot be determinately false, and no debate can yield determinate victory or defeat. The distinction between one's own position and the rival position itself becomes unstable.
+
+Thus a Jain who insists on universalizing *saptabhaṅgī* deprives himself of the very fixed distinctions needed to argue for it. He would be expelled from an assembly of competent disputants and would have no intellectual refuge. The essence of the doctrine is the attempt to remove contradiction by making every object multiply qualified from different standpoints; Svāmi maintains that this reduces again to the rejected doctrine of difference-and-non-difference.
+</details>

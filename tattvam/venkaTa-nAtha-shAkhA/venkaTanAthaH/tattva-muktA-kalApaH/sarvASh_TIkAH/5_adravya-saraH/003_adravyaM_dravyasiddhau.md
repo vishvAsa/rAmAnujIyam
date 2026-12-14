@@ -358,3 +358,85 @@ title = "003 अद्रव्यं द्रव्यसिद्धौ"
 अतो ऽपि विशिष्टो यद्य् अस्ति स्वर्ग-वासी,  
 सो ऽपीति [[भाव|भावः]] ॥ ३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.363. Guṇa-sara, verse 3**
+
+**Mūla — Devanāgarī**
+
+> अद्रव्यं द्रव्यसिद्धौ तदुपहिततया तच्च लक्ष्येत तस्मादेकासिद्धौ द्वयं नेत्यपि न सदुभयान्योन्यवैशिष्टयदृष्टेः ।  
+> आधारे द्रव्यशब्दस्तदधिकरणकेनाश्रये त्वन्यदित्थं  
+> व्युत्पत्तिर्विश्वहृद्या न तदपलपति स्वर्गकर्णीसुतोऽपि ॥ ३ ॥
+
+**Translation of the verse**
+“If a non-substance is established only along with a substance, and substance itself is understood as possessing such attributes, neither can be established without the other.” This is not valid, for both are experienced as reciprocally qualified in one cognition. The word “substance” is learned for the support, and the other designation for what exists in that support. Such familiar linguistic learning is welcomed by all; even the most extreme denier would not consistently repudiate it.
+
+**Translation of Vedānta Deśika's commentary**
+Here an advocate of universal denial tries to dismiss the distinction between substance and non-substance as well. A non-substance, he says, is established only when substance is established, because it is understood **in relation to** a substance. Conversely, substance is established only once non-substance is established: it has been defined as that which possesses states, and states belong to the category of non-substance. The two categories thus supposedly presuppose one another in a vicious circle and neither can ever be known.
+
+The verse repeats that objection and rejects it with “This is not valid,” because it would undermine every distinction and ultimately all discourse. What, precisely, does the alleged mutual dependence make impossible? The **apprehension** of substances and properties, or only the **practical application of words** to them? Neither objection holds. The substantive bearer and its qualification are simultaneously apprehended in one cognitive act, each in its relation to the other, without any preliminary series of separate apprehensions. This is the meaning of “They are experienced as reciprocally qualified.”
+
+Linguistic practice is no more subject to circularity. Speech and understanding depend upon learning word meanings, and the words “substance” and “non-substance,” when applied to the familiar pair of support and supported attribute, can be learned **together**. The support and what exists dependently upon it are seen simultaneously; the two words can likewise be acquired in response to those two distinguishable aspects at the same time. There is therefore no necessity that comprehension of one expression precede comprehension of the other, nor any resulting vicious circle in their use or understanding.
+
+In fact this is how ordinary people, including children, learn to speak. They apprehend objects as qualified by properties, not as wholly undifferentiated entities at one time and bare attributes at another. Since the stream of worldly communication has no beginning, children are taught through predecessors' conventional usage in which the qualified object and its attribute are already identified together. Without such simultaneous learning how could their linguistic practice, or their choice of action, display determinate regularity? The mere threat of “mutual dependence” cannot overturn what is manifest in common human behavior. Formal instruction through statements may subsequently refine these previously acquired usages. Instruction in treatises does not start with pupils who possess **no** word meanings at all; the treatises enrich the understanding of people already instructed by ordinary usage.
+
+Accordingly the distinction of substance and non-substance should follow the observed distinction between substantive and qualifying aspects. The universal skeptic could not even remain a disputant if he eliminated these distinctions. An argument requires distinctions between valid means and what they establish, between expression and what it expresses, and between proponent and respondent. No disputant can act as such while eliminating them. Nor does anyone conducting an actual philosophical discussion remain mute by arguing in an endless circle that cognition of a means presupposes cognition of an object and cognition of the object presupposes cognition of the means.
+
+Different items and their divisions may be **simultaneously** apprehended, as we perceive the several parts of an army, a forest or a grove at one glance. They can likewise be the objects of contemporaneous understanding and reference. Because spoken words unfold one after another, our **utterances** concerning existence and nonexistence, supporter and supported, signified and signifier, seem sequential; this does not establish a corresponding necessary temporal sequence in the underlying cognitions.
+
+Consider knowledge of absence. The absence of a pot may sometimes be recognized after awareness of the pot, but when appropriate conditions are present, the locations respectively possessing a pot and lacking a pot can be apprehended in the same perceptual encounter. Awareness that a given place lacks a pot refers to that pot as a correlate, but the need to apprehend the correlate together with the negation does not prove that a **temporally earlier** apprehension of the correlate is indispensable. Recognizing one is not independent of recognizing the other, but simultaneity remains possible.
+
+If ordinary, conditioned relations such as qualifier-and-qualified, cognizer-and-known, and word-and-meaning could not function without a further relation to make them function, the negative disputant could not even explain the **relation between his objection and the doctrine he objects to**. The whirlwind of the allegation that every defining characteristic requires another defining characteristic is thus defeated by the very contradiction it engenders. The author's fierce image is that the storm which would destroy every distinction of definition and defined is swallowed through the thousand mouths of the serpent of contradiction and reduced to ashes by the fire within its belly.
+
+The phrase “Even a son of someone living in heaven” hyperbolically extends this conclusion beyond the sophists living here—nihilists and similar disputants—to anyone allegedly more ingenious living elsewhere. Even he could not coherently reject the practical distinctions. Thus concludes verse 3.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 3: The alleged mutual dependence of substance and attribute**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> अद्रव्यं द्रव्यसिद्धौ तदुपहिततया तच्च लक्ष्येत तस्मादेकासिद्धौ द्वयं नेत्यपि न सदुभयान्योन्यवैशिष्ट्यदृष्टेः ।  
+> आधारे द्रव्यशब्दस्तदधिकरणकेनाश्रये त्वन्यदित्थं व्युत्पत्तिर्विश्वहृद्या न तदपलपति स्वर्गकर्णीसुतोऽपि ॥ ३ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** If non-substance is apprehended only through an already established substance as its qualifier, it does not follow that both fail when either is unestablished: experience discloses their mutual qualification. The word “substance” designates the supporting locus, and another term the quality supported in that locus. This is an intelligible account of linguistic usage, not something disproved by the opposing grammarian.
+
+
+**Objection.** The word “non-substance” can be understood only when the meaning of “substance” is established. Yet in actual recognition, a substance such as earth is known through its smell or other characteristic; without the attribute, how would one recognize its bearer? Thus knowledge of each depends on knowledge of the other. If a circular dependence is present, neither can be definitively established. One might think that rejecting one member also destroys the basis for the other.
+
+**Reply.** This verbal argument misdescribes the perceptual fact. In the perception “This is a dark pot” or “This is a blue pot,” one becomes aware of both the pot and its color in a single qualified cognition. There is no successive procedure in which the knower must first establish a wholly unknown substance from an already established color and then establish that same color from the substance. The alleged circularity is introduced by the opponent's way of describing the fact, not discovered within the cognition. Children and adults alike perceive qualified things without getting trapped in this alleged regress.
+
+The etymological distinction between the terms is intelligible: the entity presented as the support is called a substance; a dependent entity, existing in or qualifying that support without self-subsistence of its own, is called a non-substance. In a deliberately humorous expression, the commentator says that even an utterly shameless robber appearing from heaven could not deny such plainly evident experience. Consequently the paired categories can be understood and affirmed without contradiction.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.3 — There is no mutual-dependence defect in knowing substance and attribute**
+
+**Sanskrit mūla**
+
+> अद्रव्यं द्रव्यसिद्धौ तदुपहिततया तच्च लक्ष्येत तस्मात्  
+> एकासिद्धौ द्वयं नेत्यपि न यदुभयान्योन्यवैशिष्ट्यदृष्टेः ।  
+> आधारे द्रव्यशब्दस्तदधिकरणकेऽनाश्रये त्वन्य इत्थं  
+> व्युत्पत्तिर्विश्वहृद्या न तदपलपति स्वर्गकर्णीसुतोऽपि ॥ ३ ॥
+
+**English translation of the verse**
+
+A non-substance is known in the establishment of a substance, while the substance itself is known as qualified by that non-substance. It does not follow that failure to establish one would prevent both from being established, for their mutual qualification is directly perceived. The word “substance” is learned with reference to the supporting locus, while the other expression is learned with reference to that which resides in such a locus and is not itself such a support. This acquisition of meaning is agreeable to everyone; not even the celestial offspring of Karṇī, the archetypal thieves, could steal it away.
+
+**English translation of the commentary**
+
+An objection is raised that the distinction between substance and non-substance involves mutual dependence. A non-substance is defined as what is other than a substance, so one must first know substance. But a substance is described as the bearer of states or attributes, and therefore one must already know non-substance in order to know substance. If each presupposes the other, neither would be established.
+
+Svāmi replies that there is no such defect. Substance and property are apprehended together in a single cognition. Mutual dependence becomes vicious only if one entity must be established by one cognition before a second, independent cognition can establish the other. Here both appear as mutually qualified in one and the same experience. When one cognizes “a pot,” the substantive and its properties are simultaneously present to awareness.
+
+The same is true of linguistic usage. A word denoting a substance is learned in connection with the supporting bearer, while a word denoting a property is learned in connection with something that resides in such a bearer and is not itself an independent bearer in that way. Yet in ordinary learning the qualified object is grasped as a whole; the substance and its property are not first learned in isolation and only later stitched together.
+
+The verse humorously says that even the sons of Karṇī who dwell in heaven would not steal away this universally accepted acquisition of word-meaning. The commentary explains that Karṇī is represented as an originator of the lore of theft, and her descendants as celestial thieves. The word “heavenly” is added to heighten the figure: even the greatest of thieves could not rob ordinary experience of the evident distinction between substance and property.
+
+Thus the Buddhist denial of any real division between substance and attribute fails. Both are given together, without vicious circularity.
+</details>

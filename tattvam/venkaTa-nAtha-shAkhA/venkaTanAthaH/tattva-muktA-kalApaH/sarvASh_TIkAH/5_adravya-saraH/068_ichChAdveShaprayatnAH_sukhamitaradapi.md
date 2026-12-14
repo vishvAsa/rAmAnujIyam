@@ -137,3 +137,67 @@ $3 [[अस्मत्सथैः|अस्मत्-स्थैः]] कै�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.428. Guṇa-sara, verse 68**
+
+**Mūla — Devanāgarī**
+
+> इच्छाद्वेषप्रयत्नाः सुखमितरदपि ज्ञानतो नातिरिक्ता  
+> या धीस्तद्धेतुरिष्टा न तदधिकतया कल्पने कोऽपि लाभः ।  
+> पर्यायत्वं विशेषे न तु भवति यथा प्रत्यभिज्ञादिभेदे  
+> नो चेदीर्ष्याभ्यसूयाभयधृतिकरुणाशद्यन्यदन्यञ्च कल्प्यम् ॥ ६८ ॥
+
+**Translation of the verse**
+Desire, aversion, effort, pleasure, and its opposite are not realities separate from cognition. The cognition directed toward a favorable or unfavorable object already explains these designations; positing further qualities yields no gain. Their names need not be synonyms any more than the names of recognition, memory, and other kinds of cognition are synonyms. Otherwise one would have to invent still more qualities for jealousy, envy, fear, steadfastness, compassion, and innumerable other states.
+
+**Translation of Vedānta Deśika's commentary**
+Other philosophers assert that desire, aversion, pleasure, pain, and the rest are qualities completely distinct from knowledge. He challenges the claim through explanatory economy. A cognition of an object as congenial, uncongenial, or conducive to some objective already supplies the conditions for the relevant experiences and uses of the words “desire,” “aversion,” and so forth. Nothing is gained by adding a separate ontological quality for each name; the sole result is increased theoretical complexity. The objector says that if all these states are kinds of cognition, the different words for knowledge and desire would become synonymous. The reply is that being kinds of knowledge does not prevent real differences of state and intention: recognition, remembrance, inference, and immediate experience are all cognitions, but those expressions are not interchangeable. In the same way a range of desirable, undesirable, pleasurable, and painful presentations may constitute distinguishable cognitive states without being distinct substances or independent qualities external to cognition. Otherwise the principle of multiplying qualities to match words would extend without check: envy, malicious jealousy, fear, determination, compassion, peace, contentment, and countless other psychological descriptions would each require a newly hypothesized quality. Their meaningful distinctions do not justify that unwarranted multiplication. Thus these experiences are distinguished as kinds or states of knowledge.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 68 — Desire, aversion, effort, pleasure, and pain as modes of cognition**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> इच्छाद्वेषप्रयत्नाः सुखमितरदपि ज्ञानतो नातिरिक्ता या धीस्तद्धेतुरिष्टा न तदधिकतया कल्पने कोऽपि लाभः । पर्यायत्वं विशेषे न तु भवति यथा प्रत्यभिज्ञादिभेदे नो चेदीर्ष्याभ्यसूयाभयधृतिकरुणाद्यन्यदन्यच्च कल्प्यम् ॥ ६८ ॥
+
+**English translation of the root verse:** Desire, aversion, effort, pleasure, and other such states are not substances or attributes separate from cognition. Even when a cognition is their cause, nothing is gained by inventing an additional independent item. The terms mark genuine specific forms of cognition, just as recognition and similar kinds do; otherwise envy, malice, fear, fortitude, compassion, and countless others would each demand a new category.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Desire, aversion, pleasure, pain, and the relevant conative states are not additional independent substances or qualities wholly separate from attributive consciousness. They are distinctive conditions or modes of that consciousness. The cognition serving as a cause of such a state can, under the appropriate conditions, assume that differentiated form; multiplying a distinct underlying entity wherever experience acquires a specific mode serves no need.
+
+**Objection:** If each of these is cognition, should the words desire, aversion, and pleasure not be exact synonyms of knowledge? **Reply:** A shared general nature does not make distinct modes verbally identical. Recognition is a kind of perception, but *recognition* and *perception* are not simply interchangeable expressions in every context. Their differentiation indicates a mode, not an altogether new category.
+
+If every differentiated experiential condition required a distinct metaphysical quality, the enumeration would have to be enlarged indefinitely with jealousy, envy, fear, fortitude, compassion, and the many further states encountered in experience. Such proliferation is unnecessary once the special states of consciousness are admitted.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.68 — Desire, aversion, effort, pleasure and pain are modes of cognition**
+
+**Sanskrit mūla**
+
+> इच्छाद्वेषप्रयत्नाः सुखमितरदापि ज्ञानतो नातिरिक्ता  
+> या धीः तद्धेतुरिष्टा, न तदस्थिकतया कल्पने कोऽपि लाभः ।  
+> पर्यायत्वं विशेषे न भवति यथा प्रत्यभिज्ञादि भेदे  
+> नो चेत्, ईर्ष्याभ्यसूयाभयधृतिकरुणाद्यन्यदन्यच्च कल्प्यम् ॥ ६८ ॥
+
+**English translation of the verse**
+
+Desire, aversion, effort, pleasure, and pain are not realities distinct from cognition. The very cognition admitted as their causal basis can, in those differentiated states, be these modes; no benefit follows from positing them as additional entities. This does not make their names redundant, just as the different names for recognition, memory, and other forms of cognition are not redundant. Otherwise envy, malice, fear, courage, compassion, and every other mental state would each have to be postulated as a separate quality.
+
+**English translation of the commentary**
+
+Naiyāyikas count desire, aversion, effort, pleasure, and pain as qualities of the self distinct from cognition. Svāmi rejects that multiplication. The cognition whose differentiated state gives rise to and constitutes a desire is itself, under that form, what is called desire. The same is true of aversion, effort, pleasure, and pain.
+
+This is no stranger than distinguishing memory, recognition, doubt, and other cognitive forms while still treating them all as modes of cognition. Different names mark different determinate modes; they do not require numerically independent ontological categories.
+
+If every psychologically distinctive condition were made a separate quality, there would be no principled stopping point. Envy, resentment, jealousy, fear, steadfastness, compassion, and innumerable other affective states would all have to be promoted into independent categories. It is more coherent to regard them as differentiated modes of the self's cognitive attribute.
+</details>

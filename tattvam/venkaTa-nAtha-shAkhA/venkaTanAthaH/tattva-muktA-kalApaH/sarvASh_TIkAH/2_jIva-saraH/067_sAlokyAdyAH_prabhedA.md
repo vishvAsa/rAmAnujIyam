@@ -587,3 +587,103 @@ title = "067 सालोक्याद्याः प्रभेदा"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.137. The unity of liberation through sāyujya (verse 67)**
+
+**Mūla — Devanāgarī**
+
+> सालोक्याद्याः प्रभेदा ननु परिपठिताः क्वापि मोक्षस्य मैवं  
+> सायुज्यस्यैव तत्त्वात्तदितरविषये मुक्तिशब्दस्तु भाक्तः ।  
+> तस्मिंस्ते च त्रयस्स्युस्तदपि च सयुजोर्भाव इत्यैकरस्यं  
+> युक्साम्यं [लोक]योगसाम्यादिवदपदुधियां तावतैवैक्यमोहः ॥ ६७ ॥
+
+**Translation of the mūla**
+
+“But are there not accounts of distinct liberations such as residence in the same world?” No: only *sāyujya* is liberation in the principal sense; the word “liberation” applied to anything else is figurative. The other three attainments are contained within it. Moreover, *sāyujya* is the condition of being conjoined, a sharing together—not absolute numerical identity. Just as similarity of residence or of association does not imply identity, the notion of oneness on this basis is the delusion of the undiscerning.
+
+**Translation of the author's commentary**
+
+The opponent proposes: Just as we recognize degrees of heavenly reward corresponding to the differing practices of Agnihotra, the new-moon and full-moon sacrifices, and other disciplines, so there might be degrees of liberation. Otherwise, how could trustworthy religious texts sometimes describe distinct releases beginning with *sālokya*? The reply, “No,” denies that in all those cases the term “liberation” has its primary sense. “Only sāyujya” identifies its primary referent. “With respect to the others” explains the usage elsewhere as figurative. A traditional statement distinguishes them:
+
+> लोकेषु विष्णोर्निवसन्ति केचित्समीपमिच्छन्ति च केचिदन्ये । अन्ये तु रूपं सदृशं भजन्ते सायुज्यमन्ये स तु मोक्ष उक्तः ॥
+
+“Some dwell in Viṣṇu's worlds; others desire proximity to him; still others acquire a form resembling his; others attain sāyujya—and that is called liberation.”
+
+Then, someone objects, if sāyujya alone is liberation, residence in the same world and similar enjoyments would not be included within it; the aphorism concerning equality of enjoyment would apply only to a limited case. “The three are within it” replies that *sālokya* and the other two attainments are included in sāyujya, as a hundred is included within a thousand. Thus where a single scriptural sentence coordinates *brahma-sāyujya* and *brahma-sālokya*, the juxtaposition can be understood as mentioning the included alongside what includes it, or as accommodating different aspirants seeking liberation in the primary or secondary senses.
+
+But if sāyujya alone is liberation, is the equality of enjoyment asserted earlier lost? The opponent assumes that sāyujya means becoming numerically one; who then would share enjoyment with whom? The author says, “That also.” The word denotes the condition of two who are *sayuj*, associated together. The opponent argues that this must involve their merging so completely that only the already existing bliss of Brahman survives; no pair of experiencers would remain. To avoid that consequence, “equality of conjunction” identifies what *yuj* signifies here: a common object of enjoyment, in line with the examples of residence in the same world and other associations. Thus equality of enjoyment is implied; when sāyujya and *sārṣṭi* are mentioned together, the relevant excellence is expressly stated. *Sayuj* is never simply synonymous with “one”; ordinary usage does not support that meaning. Scripture says:
+
+> द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते ।
+
+“Two birds, companions conjoined together, cling to the same tree.” It uses the expression precisely of **two** and goes on to say:
+
+> तयोरन्यः ।
+
+“Of the two, one ...,” explicitly preserving their difference.
+
+Likewise, scripture speaks of “sāyujya with these very deities.” Is identity with a plurality of gods acquired at once or one after another? Not at once, since one thing cannot simultaneously become numerically identical with distinct beings. Not successively either, for whether the supposed prior identities remain divisible or indivisible, contradictions result. If separable, there is only a special conjunction. If not separable, successive identification would leave just one entity, contradicting the intended plurality. Such an occurrence is neither observed nor desired. Should some lexicographer explain sāyujya simply as identity, that should be disregarded as the product of sectarian attachment or a failure to comprehend the expression's actual power. Even if one speaks of a single aggregate, as in the mingling of river and ocean waters, the members remain conceptually distinguishable. Thus liberated experience is uniform as sāyujya, characterized by shared enjoyment. [End of verse 67.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 67 — Sālokya, sāmīpya, sārūpya, and sāyujya (scans 171–172)**
+
+The Pāñcarātra scriptures speak of four descriptions conventionally called kinds of liberation: **sālokya**, dwelling in the same world as the Lord; **sāmīpya**, nearness to him; **sārūpya**, similarity of form; and **sāyujya**, close communion or likeness. An opponent takes this fourfold language as evidence that one kind of liberation is superior to another and that gradations exist among the released.
+
+The reply assigns the primary sense of final liberation to **sāyujya**. The other three are intimately associated attainments and are therefore called liberation by extension (*gauṇa*, a secondary usage), not because each constitutes an independently graded final release. The scriptures themselves, after distinguishing the several conditions, single out sāyujya as properly called liberation. This is not a denial that one who attains sāyujya also obtains the other blessings. Rather, those three are included within the perfected condition: one who truly enjoys the Lord's company has not lost nearness, dwelling in the divine world, or fitting beauty of form.
+
+What, precisely, does *sāyujya* mean? The commentator interprets the word as a mode of **similarity in spiritual happiness and enjoyment**, not the numerical merger of the soul into the Lord. In ordinary speech 'being in the same world' establishes a relation of shared residence without making all residents a single individual. So too union or communion in the description of sāyujya does not destroy the real distinction of participant and Supreme object of enjoyment. People of weak understanding may mistake expressions of equality or conjunction for absolute identity, but the scriptural division of the Lord's own qualities from those of dependent selves rules out that reading.
+
+Sālokya means reaching Viṣṇu's divine world; sāmīpya signifies attaining his presence; sārūpya refers, for example, to a form resembling the Lord's, adorned with four arms and the emblems of conch and discus; sāyujya is the fully realized relation of enjoyment and likeness in which these associated attainments are comprehended. No inequality among liberated persons follows from the four expressions. Verse 67 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.67 — Sāyujya alone is mokṣa in the primary sense**
+
+**Sanskrit mūla**
+
+> सालोक्याद्याः प्रभेदाः ननु परिपठिताः क्वापि मोक्षस्य मैवम्  
+> सायुज्यस्यैव तत्त्वात् तदितरविषये मुक्तिशब्दस्तु भाक्तः ।  
+> तस्मिंस्ते च त्रयः स्युः तदपि च सयुजोर्भाव इत्यैकरस्यम्  
+> युक्साम्यं लोकसाम्यादिवदपटुधियां तावतैवैक्यमोहः ॥ ६७ ॥
+
+**English translation of the verse**
+
+“But are not sālokya and the other states recited somewhere as distinct kinds of liberation? Not so, because sāyujya alone has the true nature of liberation; in the other cases the word ‘liberation’ is secondary. Those other three are included within sāyujya. And sāyujya means the condition of two who are conjoined in a common enjoyment—an equality of enjoyment, just as sālokya is equality of location. The less discerning are deluded merely by the word into imagining identity.”
+
+**English translation of the commentary**
+
+The previous verse taught that nityasūris and muktas do not differ from Bhagavān in the degree of blissful enjoyment. Svāmi now explains the true meaning of *sāyujya*, the liberation taught by śruti.
+
+An objection cites a verse that appears to describe four forms of mokṣa:
+
+> लोकेषु विष्णोर्निवसन्ति केचित्  
+> समीपमृच्छन्ति च केचिदन्ये ।  
+> अन्ये तु रूपं सदृशं भजन्ते  
+> सायुज्यमन्ये स तु मोक्ष उक्तः ॥
+
+“Some dwell in the worlds of Viṣṇu; some others attain proximity to Him; others obtain a form similar to His; others attain sāyujya—and that is called liberation.”
+
+These are commonly described as: (1) *sālokya*, dwelling in Viṣṇu's world; (2) *sāmīpya*, dwelling in His proximity; (3) *sārūpya*, receiving a form similar to His; and (4) *sāyujya*, attaining equal divine enjoyment. If there are four liberations, one might argue, there must be gradation in mokṣa.
+
+Svāmi replies that sāyujya alone is mokṣa in the primary sense. Sālokya, sāmīpya, and sārūpya can occur as states or rewards even for those who have not attained final liberation. When such conditions are themselves called “mokṣa,” the word is used secondarily or figuratively (*bhākta*).
+
+In the true state of sāyujya, however, the other three are also present: the liberated self is in the divine realm, near the Lord, and endowed with a suitable divine form. Thus they are included in sāyujya rather than constituting separate grades of final liberation.
+
+A further question concerns the word *sāyujya*. Some take it to mean becoming literally one with Brahman. Svāmi rejects that interpretation. The word denotes the state of those who are *sayuj*—joined in a common mode of enjoyment. Just as *sālokya* means sharing one locus or world, *sāyujya* indicates equality with respect to enjoyment, not numerical identity of persons.
+
+Śruti itself uses the dual expression:
+
+> द्वा सुपर्णा सयुजा सखाया ।
+
+“Two birds, united companions ...”
+
+Here *sayujā* is predicated of two distinct beings. The word therefore does not require ontological identity. The notion that sāyujya means the extinction of all distinction arises, according to the commentator, from an Advaitic predisposition and from overreading the word. Its intended meaning here is equality in blissful enjoyment.
+</details>

@@ -196,3 +196,68 @@ title = "110 कर्मोत्क्षेपादिभेदात् क
 न तु पञ्चत्वम् (स्व-नियम) इति ॥  
 इति कर्मावान्तर-[[मेदनिरूपणम्|भेद-निरूपणम्]] ॥ ११० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.470. Guṇa-sara, verse 110**
+
+**Mūla — Devanāgarī**
+
+> कर्मोत्क्षेपादिभेदात् कतिचिदकथयन् पञ्चधा तच्च मन्दं  
+> दिग्भेदात्तस्य भेदे दशविधमपि तत्कल्पनं सांप्रतं स्यात् ।  
+> यत्किञ्चिद्भेदकाच्चेदनवधिकभिदा कर्भहेतुर्ध्रुवाच्चेदव्याप्तिर्बुद्धितश्चेदियमितरसमा संकरस्त्वत्र सह्यः ॥ ११० ॥
+
+**Translation of the verse**
+Some divide motion into five kinds, such as upward throwing, but this classification is weak. If direction determines the divisions, even ten kinds should be admitted for different directions. If any difference whatever determines them, they become innumerable. If the cause decides, the classification is not universally applicable; and if cognition decides, other varieties must be counted too, while overlapping descriptions are unavoidable.
+
+**Translation of Vedānta Deśika's commentary**
+Continuing the discussion of action, Deśika questions the familiar fivefold Vaiśeṣika division into throwing upward, throwing downward, contraction, extension, and going. Why stop at five if what matters is direction? Differences of direction would license more divisions, including ten corresponding to the several directions. If the criterion is any distinctive character whatever, there is no fixed limit: motions vary in indefinitely many ways. If one instead appeals to their specific producing causes, no single such causal distinction is uniformly present in every member of a supposedly fixed class. If the five kinds are defined simply by our different cognitions of lifting, lowering, and so on, parallel cognitions of rotation, discharging, and innumerable other actions would equally demand separate kinds. Nor are the verbal and cognitive classifications mutually exclusive. A single occurrence may be described as going or returning, emerging or entering, according to its relation to different places or observers. Such overlap is evident in common usage. Therefore there is no demonstrated necessity that action possess exactly five ultimate subdivisions; one may distinguish particular motions according to their actually observed qualifying conditions.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 110 — No demonstrably exhaustive fivefold classification of movement**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> कर्मोत्क्षेपादिभेदात् कतिचिदकथयन् पञ्चधा तच्च मन्दं दिग्भेदात्तस्य भेदे दशविधमपि तत्कल्पनं सांप्रतं स्यात् । यत्किञ्चिद्भेदकाच्चेदनवधिकभिदा कर्महेतुर्ध्रुवाच्चेदव्याप्तिर्बुद्धितश्चेदियमितरसमा संकरस्त्वत्र सह्यः ॥ ११० ॥
+
+**English translation of the root verse:** Some divide motion into five classes, such as throwing upward, but the principle of distinguishing directions could yield ten or more classes. If any differentiating circumstance warrants a kind, the division is unlimited; if a fixed causal basis is demanded, the classification is too narrow; and if cognitive usage alone determines it, comparable overlap is unavoidable. The fivefold scheme lacks a decisive foundation.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The traditional five kinds of motion are upward projection (*utkṣepaṇa*), downward projection (*avakṣepaṇa*), contraction (*ākuñcana*), extension (*prasāraṇa*), and locomotion (*gamana*). The commentator asks why motion must be restricted to these five. If direction explains the kinds, the recognized directions are more numerous than the two singled out by upward and downward movements; if every distinct direction justified a new class, the enumeration would expand.
+
+If physical intention or effort distinguishes the five, identical results can occur through different efforts and one complex effort can produce different movements. The motion described as departure by an observer at one location is arrival from the viewpoint of another. These descriptions cannot always be assigned to mutually exclusive inherent kinds. The conceptual overlap shows that the fivefold division is useful for some practical purposes but is not proved to be an exhaustive inventory of real species of motion.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.110 — The fivefold classification of motion is not exhaustive or exclusive**
+
+**Sanskrit mūla**
+
+> कर्मोत्क्षेपादिभेदात् कतिचिदकथयन् पञ्चधा तच्च मन्दं  
+> दिग्भेदात्तस्य भेदे दशविधमिति तत्कल्पनं सांप्रतं स्यात् ।  
+> यत्किञ्चिद्भेदकाच्चेदनवधिकभिदा कर्महेतोर्ध्रुवाचेद-  
+> व्याप्तिर्बुद्धितश्चेदियमितरसमा सङ्करस्त्वत्र सह्यः ॥ ११० ॥
+
+**English translation of the verse**
+
+Some divide action into five—upward movement, downward movement, contraction, expansion, and locomotion. This classification is weak. If direction grounds the division, the ten directions would justify ten kinds. If any differentiating feature may generate a kind, the divisions become endless. If the division follows determinate causes such as effort, motions not produced by such causes are omitted. If it follows cognition, the same problem recurs with the other forms, and overlap becomes unavoidable. Hence the fivefold scheme has no strict ontological force.
+
+**English translation of the commentary**
+
+Nyāya-Vaiśeṣika famously enumerates five kinds of action: *utkṣepaṇa* (upward motion), *avakṣepaṇa* (downward motion), *ākuñcana* (contraction), *prasāraṇa* (expansion), and *gamana* (locomotion). Svāmi does not deny the usefulness of these descriptions but rejects their presentation as an exhaustive, mutually exclusive metaphysical division.
+
+If upward and downward direction justify distinct species, why stop with two? Traditional cosmology recognizes ten directions; movement toward each could be made a separate species by the same principle.
+
+If any distinctive causal or phenomenal feature can ground a new class, actions can be divided without limit. If the division is instead made according to the agent's efforts, many motions produced without conscious effort—such as a ball's subsequent movement after impact—will fall outside the scheme.
+
+Nor are the alleged species mutually exclusive. Upward movement is still *gamana*, locomotion. Expansion and contraction can also involve locomotion of parts. The properties cross-classify one another, creating *saṅkara*, overlap.
+
+Thus the five names can serve practical description, but they should not be treated as a rigid ontological partition of action itself.
+</details>

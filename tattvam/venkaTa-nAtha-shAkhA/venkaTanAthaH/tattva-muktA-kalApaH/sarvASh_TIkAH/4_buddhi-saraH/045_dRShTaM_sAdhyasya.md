@@ -282,3 +282,117 @@ title = "045 दृष्टं साध्यस्य"
 हेतोर् असाध्य-व्याप्यताम् अप्य् अपहरतीति [[भाव•|भावः]] ॥  
 इति उपाधेर् दूषकत्व-[[प्रकारो|प्रकारः]] ॥ ४५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.270. Buddhi-sara, verse 45**
+
+**Mūla — Devanāgarī**
+
+> दृष्टं साध्यस्य यत्स्यात् सममधिकमपि क्वापि पक्षान्यता वा  
+> तस्याभावेऽपि साध्ये सति यदि न भवेद्बाधकं व्यापि नैतत् ।  
+> दुर्वारे बाधके तद्द्वयमपि दहनानुष्णतादावुपाधिः  
+> साध्यं तद्व्याप्यतां वा हरतु स विरहात् पक्षतो हेतुतश्च ॥ ४५ ॥
+
+**Translation of the verse**
+
+A proposed condition, whether coextensive with or more extensive than the probandum—even, in some cases, the property of being other than the subject—is not a pervader if the probandum can occur despite its absence without a defeating consequence. When an unavoidable defeater is present, however, either a coextensive or wider condition can be an upādhi, as in the inference that fire is not hot. Such a condition removes the probandum or destroys the alleged pervasion of the reason through its absence from the subject and from the proposed reason.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author clarifies both how an upādhi may pervade the probandum, admitting the alternatives of coextensive and wider pervasion, and exactly how it constitutes an objection. This begins with “What is observed.” In the preceding section, being other than the subject was rejected as an upādhi. Here even that may be admitted as an upādhi under special circumstances, as indicated by “In some cases.” For instance, in an inference attempting to establish that fire is not hot, the alleged conclusion is directly disproved in the very subject. In such a case, being other than the subject can function as an upādhi. Where no such defeater is present, it cannot. The distinction must be maintained.
+
+The author explains how the pervading character of a condition is determined with “Even in its absence.” If one calls some property a pervader of a probandum, one must ask whether allowing the probandum to exist without that property gives rise to a reasoned contradiction. If so, the property is a pervader. For example, in the absence of dietary conditions such as the effects of eating particular vegetables, a specific complexion attributed to them would not occur under the proposed causal account. The supporting reasoning is that otherwise an effect would arise without its cause. Where such a defeating argument exists, pervasion is established. But the particular effects of consuming milk and similar foodstuffs do not universally pervade darkness of complexion; their absence does not yield the necessary contradiction. That is the intended distinction.
+
+Consequently, in the inference “Fire is not hot,” perception directly contradicts the proposed conclusion concerning the subject, while other reasoning also reveals a contradiction involving conditions which the proof itself needs. Whether the proposed limiting condition is coextensive with the probandum or more extensive, “being other than the subject,” “being free from the complex of causes of fire other than the subject,” and related conditions may in that context serve as upādhis. The author indicates this with “When the defeater is unavoidable.” “Both kinds” refers to coextensive and more extensive conditions.
+
+Finally, “It removes the probandum” explains how an upādhi defeats an inference. If it removes the proposed property from the subject, the inference suffers direct contradiction (*bādha*). If it removes the alleged pervasion of the reason by the probandum, the pervasion of the reason has not been established. An upādhi is thus a condition with pervading force which, by being absent from the subject, can exclude the probandum, and by being absent from instances of the reason can exclude that reason's supposed invariable concomitance with the probandum. Thus ends the treatment of limiting conditions and their removal (verse 45).
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 45 — How an *upādhi* defeats a faulty inference**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> दृष्टं साध्यस्य यत्स्यात् सममधिकमपि क्वापि पक्षान्यता वा तस्याभावेऽपि साध्ये सति यदि न भवेद्बाधकं व्यापि नैतत् । दुर्वारे बाधके तद्द्वयमपि दहनानुष्णतादावुपाधिः साध्यं तद्व्याप्यतां वा हरतु स विरहात् पक्षतो हेतुतश्च ॥ ४५ ॥
+
+**English translation of the root verse:** A proposed condition may occur as widely as, or more widely than, what is to be proved, yet that is not enough by itself: one must still identify whether its absence supplies a genuine defeating case. If the appropriate defeating condition is unavoidable, an inference claiming, for example, that fire is not hot cannot stand. Such a condition may defeat the probandum itself or the claimed relation of pervasion; its status must be examined in the subject and in the reason, not assumed by a verbal formula.
+
+
+
+The author distinguishes conditions coextensive with the property being proved from those more extensive than it. A limitation capable of defeating an inference must possess the appropriate logical relation to the target property. In a straightforward case an actual defeating condition shows that, without the condition, the target property cannot be maintained where the proposed reason was thought sufficient. The faulty inferential sign is thereby exposed as irregular.
+
+Consider again the attempted inference of smoke from fire. The relation of smoke to appropriate fuel conditions, and the existence of fire in a heated metal mass without smoke, show why fire alone cannot be a regular sign of smoke. An objection can take the form of demonstrating the counterinstance, or of proving the absence of the target in a case where the relevant required condition is absent. A limiting condition may thus act by showing deviation of the reason from the property to be inferred, or by directly showing the absence of that property in the subject.
+
+The commentator notes that an artificial property such as “being other than the subject” may have a role when the absence of the proposed predicate in that very subject has already been established. For example, “Fire is cold because it is a substance” is opposed by direct experience of heat, and the claimed inferential property cannot override the perceptual contradiction. But in cases without such a known contradiction, merely inventing such a property yields no genuine limiting condition.
+
+The test for being a pervader involves counterfactual reasoning: if the proposed pervader were absent, could the property alleged to depend upon it nevertheless remain? If it could, the alleged pervasion is not established. Thus smoke's dependence upon fire is defended through the impossibility of smoke without its requisite cause; a more specified condition for smoke production is investigated in like manner. Where perception already decisively contradicts the desired predicate, the objection is unavoidable. These distinctions explain the actual force of the *upādhi* and complete verse 45.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.45 — How an *upādhi* defeats an inference**
+
+**Sanskrit mūla**
+
+> दृष्टं साध्यस्य यत् स्यात् सममधिकमपि क्वापि पक्षान्यता वा  
+> तस्याभावेऽपि साध्ये सति यदि न भवेत् बाधकं व्यापि नैतत् ।  
+> दुर्वारे बाधके तद् द्वयमपि दहनानुष्णतादावुपाधिः  
+> साध्यं तद्व्याप्यतां वा हरतु स विरहात् पक्षतो हेतुतश्च ॥ ४५ ॥
+
+**English translation of the verse**
+
+Whatever is observed to be coextensive with the probandum, or even merely more extensive so as to pervade it, may in a suitable case be an *upādhi*; even being other than the subject may be so. But if, when that condition is absent, there is no compelling reason that the probandum must also be absent, then it is not established as pervasive of the probandum. Where a compelling defeater does exist—as in the inference that fire is non-hot—either kind of condition may function as an *upādhi*. By its absence in the subject it may remove the probandum, or by its failure to accompany the reason it may remove the reason's pervasion by the probandum.
+
+**English translation of the commentary**
+
+Some define an *upādhi* as coextensive with the probandum while failing to pervade the reason. Others require only that it pervade the probandum, without insisting that the probandum also pervade it. Svāmi says both approaches can be useful, because both are attested in inferential practice.
+
+An apparent problem arises from “being other than the subject.” The preceding verse denied that mere *pakṣetaratva* can always be an *upādhi*, since otherwise every inference would collapse. Svāmi himself elsewhere states:
+
+> नोपाधिः पक्षतोऽन्यत्वं साधनं न विपक्षतः ।  
+> बाधनं न सपक्षेभ्यः सर्वानुमितिबाधनात् ॥
+
+“Being other than the subject is not [universally] an *upādhi*; nor may the reason be rejected merely from counterinstances, nor a positive instance merely because it differs from the subject—for that would destroy all inference.”
+
+How, then, can “being other than the subject” sometimes function as an *upādhi*?
+
+Consider the false inference “fire is non-hot because it is an entity.” We directly know that heat is present in fire, so absence of heat in the subject is decisively sublated. In such a context “being other than fire”—the difference from the subject—may be known to pervade instances of non-heat. The logicians call such a condition **बाधोन्नीतपक्षेतरत्वम्**, “being other than the subject as disclosed through a sublating cognition.” The condition does not arise arbitrarily in every inference; it functions only where the absence of the probandum in the subject is already firmly established by another pramāṇa.
+
+How is the pervasion of an *upādhi* with the probandum established? Suppose one asks: “Could the probandum still exist even if the alleged *upādhi* were absent?” If there is no cogent reasoning excluding that possibility, then pervasion has not been established and the proposed condition is not a valid *upādhi*. But if a compelling counterfactual reason (*bādhaka-tarka*) shows that the probandum cannot occur without it, its pervasive relation is established.
+
+For example, if one asks whether smoke could occur without fire, causal reasoning blocks that possibility: fire is a necessary cause in the relevant production of smoke. This supports fire's pervasive relation to smoke. Likewise, in the Maitrī-son example, the relevant dietary transformation is invoked as the causal condition for the complexion being inferred. If complexion could arise wholly without its causal condition, effects would occur without causes. Such counterfactual reasoning establishes the intended dependence.
+
+In the inference “fire is non-hot,” direct perception itself decisively establishes heat in fire and therefore defeats the proposed absence of heat. Since inference relies upon perception as a more fundamental source in this case, inference cannot legitimately establish the negation of what perception has fixed. Thus “difference from fire” can serve as an *upādhi* only in this specially sublated setting.
+
+How exactly does an *upādhi* defeat the original inference? In two principal ways.
+
+First, if the *upādhi* pervades the probandum but is known to be absent in the subject, then the probandum itself must be absent in the subject. In **स श्यामः मैत्रीतनयत्वात्**, if the dietary condition required for dark complexion is absent in Maitrī's son, its absence establishes absence of the complexion to be proved. The inference then suffers from a sublating defect with respect to its conclusion.
+
+Second, because the proposed reason deviates from the *upādhi* that pervades the probandum, it is thereby shown to deviate from the probandum itself. The claimed pervasion of the reason by the probandum is destroyed. Logicians summarize this function as:
+
+> व्यभिचारस्यानुमानम् उपाधेः प्रयोजनम्
+
+“The function of an *upādhi* is to establish deviation.”
+
+Some logicians say that knowledge of the *upādhi* instead generates a *satpratipakṣa*, an equally strong counter-reason. In the Maitrī example one may formulate:
+
+> स श्यामत्वाभाववान् शाकाद्याहारपरिणामाभावात्
+
+“He lacks dark complexion because the relevant transformation from vegetable diet is absent.”
+
+One might ask why, in an inference such as “fire is non-hot,” we should bother to introduce an *upādhi* when perception already directly supplies *bādha*, sublation. The answer is that although direct sublation is certainly present, the inferential defect also involves absence of pervasion. Introducing the *upādhi* makes explicit the general rule that apparent reasons lacking genuine pervasion can be exposed through a restricting condition.
+
+Which technical defect should be named when an *upādhi* is present—deviation, counterbalanced reason, non-establishment of pervasion, or sublation? Svāmi uses **व्याप्यत्वासिद्धि**, non-establishment of the reason's being pervaded by the probandum:
+
+> हेतोः साध्यव्याप्यत्वापहारे व्याप्यत्वासिद्धिः
+
+“When the reason's being pervaded by the probandum is removed, there is *vyāpyatvāsiddhi*.”
+
+Thus even where additional defects such as *bādha* may also be admitted, the central point is that the reason fails to establish the required pervasion.
+</details>

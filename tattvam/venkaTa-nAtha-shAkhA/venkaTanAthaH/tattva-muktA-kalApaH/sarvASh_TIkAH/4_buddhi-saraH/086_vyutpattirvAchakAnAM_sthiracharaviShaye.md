@@ -318,3 +318,70 @@ title = "086 व्युत्पत्तिर्वाचकानां स
 
 इति वाच्यार्थ-विवेचनम् ; ब्रह्मणः सर्व-शब्द-वाच्यत्वे व्युत्पत्ति-विरोध-परिहारः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.311. Buddhi-sara, verse 86**
+
+**Mūla — Devanāgarī**
+
+> व्युत्पत्तिर्वाचकानां स्थिरचरविषये लोकतो नेश्वरादावव्युत्पन्नार्थवृत्तिस्त्वधिपतिनयतः स्यादमुख्येति चेन्न ।  
+> व्युत्पत्तेः पूरणं हि श्रुतिशिरसि कृतं नोपरोधः कथंचिद्देहित्वं चाधिपत्यात् समधिकमिह खल्वक्षपादप्रणीतात् ॥ ८६ ॥
+
+**Translation of the verse**
+Word-meanings concerning moving and unmoving things are learned from ordinary practice, not from direct application to God. Therefore one might say that extending such words to Him is merely figurative, like applying a country-name to its ruler. Not so: the Upaniṣads complete, rather than contradict, the earlier learning of meanings. The Lord's being the indwelling embodied Self is more than mere rulership such as Akṣapāda teaches.
+
+**Translation of Vedānta Deśika's commentary**
+An objection is raised: if Brahman is the referent of every word, this seems opposed to ordinary acquisition of word-meanings. People learn the words “pot,” “cloth” and so forth in relation to pots and cloths, not by being shown the Supreme Lord. How can this conflict with learned usage be endured? The verse puts the objection with “Learning of denotative words.”
+
+How, the opponent asks, can such expressions then apply to God? He offers a figurative explanation: just as “the king is the kingdom” or an expression identifying king and realm rests on the king's sovereignty, the application of words for the world to God could rest merely on His overlordship. The author rejects this with “Not so.”
+
+The meaning is that the Upaniṣads **complete** the preliminary acquisition of words and do not abolish it. Upon listening to the Upaniṣadic teaching, one learns the fuller structure of the qualified referent. A similar supplementation occurs when a term like “god” has first been learned in relation to the bodily form in ritual discourse and is later understood to extend to the embodied self, which is distinct from the body. In the same way, knowledge that the Lord is the indwelling Self of the world completes the earlier understanding of worldly terms. Thus “There is no obstruction” means no genuine contradiction of ordinary verbal usage exists.
+
+One might ask: Akṣapāda too admits God to be creator of the world; what more is gained by calling Him the embodied Self of the cosmos? The reply is “Embodiment is more than sovereignty.” If Akṣapāda accepted that the Lord upholds and controls the world, that the world exists solely for His purpose, and that words for a body ultimately refer to its embodied possessor, we could accept his view on those points. If he did not, the present reasoning opposes him. Akṣapāda as interpreted by the rival school speaks chiefly of sovereignty; our doctrine speaks of the whole world as God's body, and consequently of all words for the universe reaching Him. Thus concludes the reconciliation of ordinary learned word-meanings with Brahman's universal denotation (86).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 86 — Ordinary language and the scriptural expansion of its reference**
+
+**Objection:** “If every word ultimately refers to the Lord, why do ordinary speakers use words merely for pots, cows, and persons? They have not first learned each word through an explicit identification with God.”
+
+**Reply:** The common process of learning establishes the distinct object or class ordinarily denoted. Scripture then discloses the deeper relation by which each such object depends upon the Supreme as its inner self. The later teaching completes the understanding without cancelling its legitimate earlier portion. The same word may have a stable ordinary application and a richer scriptural reference because of the ontological relation between the thing described and the indwelling Lord.
+
+This is not an arbitrary replacement of the conventional meaning, as if the word “pot” suddenly ceased to distinguish a pot from a cloth. Rather, the pot is understood as a real object with its attributes and relations, itself inseparable in the stated way from Brahman. The limitation of an ordinary speaker's knowledge does not determine the full extent of the referent's nature. Thus the Upaniṣads can teach the Supreme as the inner reality of all without making common linguistic practice impossible.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.86 — Full linguistic competence is completed by Vedānta**
+
+**Sanskrit mūla**
+
+> व्युत्पत्तिर्वाचकानां स्थिरचरविषये लोकतो नेश्वरादौ  
+> अव्युत्पन्नार्थवृत्तिस्त्वधिपतिनयतः स्यादमुख्येति चेन्न ।  
+> व्युत्पत्तेः पूरणं हि श्रुतिशिरसि कृतम्, नोपरोधः कथाचित्  
+> देहित्वं चाधिपत्यात् समधिकमिह खल्वक्षपादप्रणीतात् ॥ ८६ ॥
+
+**English translation of the verse**
+
+One may object: “From ordinary usage the denotative force of words is learned only with respect to moving and unmoving worldly things, not with respect to the Lord and the self. Therefore their application to an unlearned further referent such as God must be secondary, like speaking of a kingdom by the name of its ruler.” Not so. The completion of linguistic learning is accomplished in the Upaniṣads, and there is no obstruction in this. Moreover, the relation of being embodied is here a deeper relation than mere lordship such as that admitted by Akṣapāda.
+
+**English translation of the commentary**
+
+The preceding verse established that all non-abstracting words can ultimately reach the Supreme Self. The present verse explains why this does not conflict with ordinary linguistic usage.
+
+The objection is that in everyday life one learns the meanings of words such as “pot,” “cloth,” “cow,” and so forth only with reference to their familiar moving or unmoving objects. One does not initially learn that those words denote Brahman. If, after ordinary linguistic learning is already complete, scripture says that all words refer to Brahman, would that not contradict the previously learned word-meaning relation?
+
+The reply is that scripture itself reveals the fuller reach of those same words. Statements such as **ज्योतींषि विष्णुः**, “the luminaries are Viṣṇu,” and many similar expressions of co-reference reveal that the Supreme Self is the inner Self of the entities denoted in ordinary usage. Hence there is no contradiction between worldly usage and Vedic teaching.
+
+An opponent may still say that such scriptural co-reference should be taken only in a secondary sense. In **राजा राष्ट्रम्**, “the king is the kingdom,” the ruler may be spoken of by the name of what he governs, or vice versa, because of the relation of lordship. Likewise, perhaps worldly words are merely transferred secondarily to Īśvara because he is their ruler.
+
+Svāmi rejects this. Ordinary linguistic learning concerning pots and the like is not yet complete if the learner has not understood their ultimate body-self relation to the Lord. Hearing Vedānta completes the earlier *vyutpatti*. This is the position stated by Rāmānuja in the *Vedārthasaṅgraha* and *Śrībhāṣya*: worldly learning gives the proximate denotation, while the Upaniṣads reveal its full metaphysical range.
+
+The Lord is not merely an external ruler standing over the universe. He is its support, controller, and *śeṣin*, and therefore its inner Self. Since words denoting a body extend primarily to the self whose body it is, as already shown with expressions such as “cow,” “human,” and “deva,” words denoting the universe can likewise extend primarily to the Lord whose body the universe is.
+
+If the logicians accepted in the same full sense that all things are the Lord's body, there would be no disagreement. But their notion of divine lordship or control is a weaker external relation. The Vedāntic body-self relation is more intimate than mere rulership. The general principle is therefore maintained: a word denoting an inseparably existent property or entity can directly denote the substratum in which it is inseparably established.
+</details>

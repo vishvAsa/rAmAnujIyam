@@ -444,3 +444,135 @@ title = "005 आवापोद्वापतस्स्युः कतिक
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.5. How knowledge of reality dispels error**
+
+**Mūla — Devanāgarī**
+
+> आवापोद्वापतस्स्युः कतिकति कविधीचित्रवत्तत्तदर्थेष्वानन्त्यादस्तिनास्त्योरनवधिकुहनायुक्तिकान्ताः कृतान्ताः ।  
+> तत्त्वालोकस्तु लोप्तुं प्रभवति सहसा निस्समस्तान्समस्तान् पुंस्त्वे तत्त्वेन दृष्टे पुनरपि न खलु प्राणिता स्थाणुतादिः ॥ ५ ॥
+
+**Translation of the verse**
+
+Through the endless assertions and denials concerning different matters, how many doctrines may there not arise by addition and omission, like the countless creations of poets' minds, made attractive by unlimited specious arguments! Yet the light of reality can at once efface every one of these doctrines, however unrivalled it may seem. Once a person's humanity has been correctly recognized, mistaken perceptions such as his being a tree stump do not spring up again.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+A further doubt is raised: **The claim “I shall establish every relevant truth after removing all the disagreements produced by every opposing doctrine” appears impossible, since the varieties of doctrinal positions arising in the past, present, and future are without limit.** Taking up this objection, the author establishes, by instructing the person concerned in the decisive principle, that it is nevertheless possible to remove the entire class of undesirable consequences and secure everything desired. He begins with **“आवाप”** (“addition”).
+
+Even within a single philosophical system, different commentators may add certain objects of knowledge or omit them; this is why there are designations for adherents who accept only a part of a doctrine.
+
+**“कविधीचित्रवत्”** (“like the creations of poets' minds”): poetry and similar compositions produced by the intellects of poets constitute such creations; likewise, varieties of doctrines can arise in endless numbers. The construction is: “because the assertions that things exist and that they do not exist concerning this and that object are limitless.” The words **“अस्ति”** (“it exists”) and **“नास्ति”** (“it does not exist”) refer to assertions or usages.
+
+**“कुहना”** means pretence or deception. The **specious arguments** associated with it take the forms of fallacious reasons (*hetvābhāsa*), quibbling (*chala*), and futile rejoinders (*jāti*). To say that philosophical conclusions are “adorned” by these arguments is to say that they appear to be correct.
+
+**“तत्त्वालोकः”** (“the light of reality”) signifies a true and determinate cognition of things. The word **“सहसा”** (“at once”) is used because no further condition is required to dispel the doubt under discussion. **“निस्सम”** (“without equal”) also suggests unsurpassed strength: something unobstructed and incapable of being defeated or contradicted.
+
+The author then adds a further illustration, one that supports his statement and conveys a special meaning of the conclusion of the Vedas, beginning with **“पुंस्त्वे”** (“when the state of being a human being is recognized”). **“पुनर्न प्राणिता”** (“are not brought to life again”) means that the erroneous appearances do not reappear, because the conditions that produce doubt and mistaken judgment have ceased. Thus ends the fifth section: the purpose of knowledge of reality.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 5 — The Defeat of Present and Future Rival Theories**
+
+**Sanskrit mūlam**
+
+> आवापोद्वापतः स्युः कतिकति कविधीचित्रवत्तत्तदर्थेष्वानन्त्याद्  
+> अस्तिनास्त्योरनवधिकुहनायुक्तिकान्ताः कृतान्ताः ।  
+> तत्त्वालोकस्तु लोप्तुं प्रभवति सहसा निस्समस्तान् समस्तान्  
+> पुंस्त्वे तत्त्वेन दृष्टे पुनरपि न खलु प्राणिता स्थाणुतादिः ॥५॥
+
+*[Line division in the first half is editorial, following the long metrical line as it appears in the scanned printing.]*
+
+**Translation of the verse**
+
+Through additions and omissions, how many innumerable doctrines may arise concerning each subject, like the wonderful inventions of poets' minds, adorned by endless deceptive arguments about what exists and what does not! But an unrivalled illumination of truth can destroy them all at once. Once something has really been recognized as a person, it cannot again be apprehended as a post or the like.
+
+**Translation of the Subodhinī**
+
+How can all rival positions be rejected now? Might there not arise some new opposing position in a future age? To remove this doubt the Ācārya speaks as follows.
+
+By adding or removing a particular assertion from a doctrine, as poets produce different and ingenious creations of their imagination, numerous schools may be produced regarding each topic. There may be without end discussions insisting, “It is so,” or “It is not so.” The arguments used in these theories may be merely ingenious deceptions, even when they have an outward appearance of plausibility. Thus there can be countless such doctrines. Nevertheless, an incomparable knowledge of reality is able to terminate all these seeming doctrines at once.
+
+An illustration is supplied. When the thing in front of us has been correctly determined to be a human being, the earlier idea that it might be a stump or post cannot continue. *Sthāṇu* means a stump or fixed post. Seeing something standing at a distance, one may doubt whether it is a man or a stump. On drawing near one ascertains, “This certainly is a man.” Once the matter has been settled, the remarks of others do not shake that knowledge. Likewise, when the actual nature of a thing has been established, arguments raised by later opponents cannot change that thing's real nature or invalidate its right apprehension.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.5 — True insight dispels countless contrary doctrines**
+
+**Sanskrit mūla**
+
+> आवापोद्वापतः स्युः कतिकति कविधीचित्रवत् तत्तदर्थेषु  
+> आनन्त्यादस्तिनास्त्योः अनवधिकुहनायुक्तिकान्ताः कृतान्ताः ।  
+> तत्त्वालोकस्तु लोप्तुं प्रभवति सहसा निस्समस्तान् समस्तान्  
+> पुंस्त्वे तत्त्वेन दृष्टे पुनरपि न खलु प्राणिता स्थाणुतादिः ॥५॥
+
+**English translation of the verse**
+
+Through adopting and rejecting different positions on various objects, there may be countless doctrines, like the varied creations of poets, attractive through endless deceptive reasonings concerning what exists and what does not. Yet illumination of reality can at once remove all these false positions completely. Once the nature of the Supreme Person has been seen truly, the status of Rudra and others is no longer entertained as that of the Supreme Person.
+
+**English translation of the commentary**
+
+**The point.** In the preceding verse Svāmi undertook to establish all realities free from the confusions generated by other schools. A question now arises. The opposing schools are numerous. In the past there were many different doctrines; there are many being propagated at present; and further doctrines may arise in the future. Is it not impossible to learn all these doctrines? If so, how can Svāmi's undertaking to remove the confusions that rival teachings generate concerning things be justified? In this verse he explains the doubt and gives its resolution.
+
+One may ask why other doctrines are innumerable. Each school adopts certain realities accepted by other schools and does not accept certain others. By such addition and omission of realities, endless formulations arise regarding the self, the Lord, and other categories: “This exists” or “This does not exist.” Because such formulations are innumerable, there can be very many theories made attractive by endlessly contrived reasonings. Just as poets fashion many different literary works concerning a single subject, different doctrines can arise by taking mutually contradictory positions concerning one thing.
+
+One theory says that a self distinct from the body exists; another says that it does not. One declares that the self is eternal; another holds that the self lasts only for a moment. One asserts that the self is intrinsically consciousness but has no consciousness as an attribute; another states that it is both of the nature of consciousness and possessed of consciousness. Such theories are made to seem attractive by numerous deceptive arguments. The doubt is that it is impossible either to know or to refute all these limitless rival systems.
+
+Clear knowledge of the truth, however, can dispel all these innumerable doctrines. When lucid insight into the actual state of things arises, knowledge based on false doctrines no longer arises thereafter; the former erroneous cognitions become ineffective. Once true knowledge is gained, properties that are not truly present will not appear as present. When the nature of a person has been clearly perceived, the nature of a tree is not then apprehended in his place. Similarly, once reality is definitively established, doubt no longer arises.
+
+In the expression **पुंस्त्वे तत्त्वेन दृष्टे**, **पुंस्त्वम्** means “being the Supreme Person” (*puruṣatva*).
+
+The Āraṇyaka declares:
+
+> पूर्वमेवाहमिहासमिति । तत्पुरुषस्य पुरुषत्वम् । स सहस्रशीर्षा पुरुषः ।
+
+“‘I alone was here before’; that is the Person's state of being the Person. That Person has a thousand heads.”
+
+This passage indicates that the Person is he who is the original cause of the entire universe. That is the Person proclaimed in the *Puruṣasūkta*. The *Bṛhadāraṇyaka* teaches that the primordial one who removes everyone's sins is the Person. Once such *puruṣatva* is clearly seen according to reality (*tattvena*), Rudra, the four-faced Brahmā, and others no longer appear as that Person.
+
+To see according to truth means to acquire the firm understanding that being the Supreme Person belongs to Nārāyaṇa, accompanied by Śrī, and to no one else. **स्थाणुः** means Rudra. When knowledge arises that *puruṣatva* belongs to the husband of Lakṣmī alone, the attribution of *puruṣatva* to Rudra and the like ceases. The intended meaning is that, once it is certain that being the Person is a property of the husband of Śrī, both the erroneous idea “Rudra is the Supreme Person” and the doubt “Might Rudra be the Supreme Person?” are removed.
+
+This verse is also found in *Śrīmad Rahasyatrayasāra*. The elders say that Svāmi intended a further special significance here.
+
+In a section establishing the Lord, Udayanācārya, a sovereign among those who accept the Veda, writes:
+
+> न ह्येष स्थाणोरपराधः यदेनमन्धो न पश्यति ।
+
+“It is not the fault of the standing tree/pole (*sthāṇu*) that a blind man fails to see it.”
+
+Udayanācārya is distinguished by the title *Nyāyācārya* in scholastic works. Svāmi Deśika also customarily cites Udayana's sayings from time to time. It is well known that Svāmi Deśika calls Kiḍāmbi Āccān, an intimate disciple of Emperumānār, “Vedānta Udayana.” Udayanācārya, however, was a Śaiva. His statement means, at the obvious level, that a blind person's failure to see a tree is not a defect of the tree. It contains a pun: *Sthāṇu* is also Rudra, and the intended sense is that if a blind unbeliever fails to perceive Rudra as Lord, it is not the Lord's defect. Svāmi Deśika has indirectly criticized this expression.
+
+A person with ordinary sight is superior to a blind man: he understands Rudra to be the Lord. But one who truly knows reality neither acquires the mistaken cognition that the Supreme Person is Rudra nor entertains the doubt that Rudra might be the Supreme Person. This is explained through the words:
+
+> पुंस्त्वे तत्त्वेन दृष्टे पुनरपि न खलु प्राणिता स्थाणुतादिः ।
+
+“When the character of the Person has been perceived as it truly is, Rudrahood and the like are certainly no longer brought into cognition.”
+
+Here **न प्राणिता** means “not made an object of cognition.”
+
+It seems that the closing portions of this verse can also be explained differently. **तत्त्वालोकः** means knowledge of reality. [The transcript here reads *yathārtha-jñānangaḷai* (“true cognitions”); in context “erroneous cognitions” seems intended, since correct knowledge removes error.] Thereafter, as the knower undertakes reflection (*manana*) and progressively reaches the states of supreme devotion (*parabhakti*), supreme knowledge (*parajñāna*), and supreme devotion in its highest form (*paramabhakti*), he does not acquire conditions such as the state of being a tree.
+
+Consider the following revelation and remembered scripture:
+
+> तस्मिन् दृष्टे परावरे ।
+
+“When the higher and lower [Brahman] is seen.”
+
+> ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परन्तप ।
+
+“To know me, to see me in truth, and to enter into me, O scorcher of foes.”
+
+From studying such texts it is learned that liberation is attained upon the emergence of a knowledge having the same character as direct vision (**दर्शनसमानाकारज्ञानम्**). Whoever has attained liberation does not return. Such a person no longer undergoes the *saṃsāra* that includes being born as a tree. Consequently it is not objectionable to understand **तत्त्वेन दृष्टे** as referring to knowledge resembling direct vision. Scripture establishes that such a knower has no return to states such as being a tree. On this interpretation **न प्राणिता** must mean “do not occur.” Here the source additionally describes **प्राणिता** as a grammatical formation from the root **अन्**, with the *luṭ* future affix [editorial note: this grammatical detail is retained as given, but the transmitted form merits independent checking].
+
+**आवापः** means adopting or accepting something, and **उद्वापः** means dropping or rejecting it. Regarding **अस्तिनास्त्योः**, the properties “existing” and “not existing” cannot belong to one and the same thing in the same respect at the same time. Even though a single pot cannot have both **अस्तित्वम्** (existence) and **नास्तित्वम्** (nonexistence) at one time, statements asserting existence and nonexistence may both be formulated about it. Accordingly Svāmi states:
+
+> अस्तिनास्त्योरिति प्रयोगपरम् ।
+
+“‘Exists’ and ‘does not exist’ here refer to usages or propositions.”
+</details>

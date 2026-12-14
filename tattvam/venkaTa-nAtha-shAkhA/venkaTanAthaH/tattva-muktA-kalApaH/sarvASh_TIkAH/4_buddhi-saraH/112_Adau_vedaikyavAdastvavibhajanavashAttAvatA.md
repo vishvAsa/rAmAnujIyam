@@ -172,3 +172,73 @@ title = "112 आदौ वेदैक्यवादस्त्वविभज
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.337. Buddhi-sara, verse 112**
+
+**Mūla — Devanāgarī**
+
+> आदौ वेदैक्यवादस्त्वविभजनवशात्तावता नान्यसृष्टिस्सर्वेषामेकवेदान्वयमपि जगदुः कालभेदप्रतिष्ठम् ।  
+> तत्तच्छाखाविभागः प्रवचननियता काठकाद्या समाख्या  
+> द्रष्टा मन्त्रादिकर्ता परिहृत इह चानित्ययोगः प्रवाहैः ॥ ११२ ॥
+
+**Translation of the verse**
+The assertion that there was one Veda in the beginning means that it had not yet been divided; it does not imply repeated new creations of the Vedas. The affiliation of all branches with one Veda is itself explained through differences of time. The division into branches, names such as Kāṭhaka arising from their transmission, and the description of a seer as a maker of mantras must all be understood accordingly. The connection of the eternal with the non-eternal is explained by beginningless series.
+
+**Translation of Vedānta Deśika's commentary**
+The opponent objects that the Veda is described as one at the beginning of a cosmic age, which suggests that different Vedas are newly created at various times. “At the beginning” replies that unity then means the branches had not yet been differentiated. It does not show that the Veda itself was newly produced.
+
+Why then is every Veda described as deriving from one Veda? That, too, can be explained by the temporal arrangement under which recitation and divisions become established. The same explains statements concerning the later division into Vedic branches. Similarly, a designation such as *Kāṭhaka* is connected with a particular teacher's promulgation or teaching; it does not imply that the teacher originally composed those statements. An ancient seer's being called the “maker” of a mantra is likewise to be interpreted in the light of his being its **seer**, the one to whom it became manifest.
+
+How, however, can an eternal Veda refer to transient persons and objects? “By series” answers that the identity of the arrangement of Vedic sentences has no beginning, and the series of non-eternal things associated with those statements is likewise beginningless in terms of recurring kinds. Items such as sacrificial implements, potsherds, and rice cakes recur in uninterrupted successions of comparable objects. So the eternal stream of Vedic expressions can speak of otherwise impermanent referents through their recurring kinds. Thus concludes verse 112.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 112 — Compilation and division do not imply composition**
+
+**Sanskrit mūlam (independent Devanāgarī witness; confirm difficult readings against the printing):**
+
+> आदौ वेदैक्यवादस्त्वविभजनवशात्तावता नान्यसृष्टिस्सर्वेषामेकवेदान्वयमपि जगदुः कालभेदप्रतिष्ठम् । तत्तच्छाखाविभागः प्रवचननियता काठकाद्या समाख्या द्रष्टा मन्त्रादिकर्ता परिहृत इह चानित्ययोगः प्रवाहैः ॥ ११२ ॥
+
+**English translation of the root verse:** The saying that the Veda was one at first reflects its undivided state, not its new creation. Study of one Veda or four belongs to distinct periods. Branches and names such as Kāṭhaka arise from transmission; the “makers” of mantras are their seers. Connection with impermanent individuals is explained by the recurring cosmic succession.
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent Kannada transcription):**
+
+An objection arises from the statement that there was originally one Veda, subsequently divided into four. Such language does not establish a newly created set of Vedic statements. At first the already existent revelation had not been separated into the familiar divisions; hence it was described as “one.” At a later period, as people's power of comprehension and study diminished, the teaching was arranged into distinct divisions suitable for transmission. Accounts of this arrangement can accordingly speak of an earlier study of a single Veda and a later study of four without implying that a human being then composed their contents.
+
+This also explains the existence of Vedic branches (*śākhās*), such as the Taittirīya and Vājasaneya recensions. Their distinctions arise within the inherited body of the Veda. When a branch is called *Kāṭhaka* or given a similar name, this identifies a teacher, such as Kaṭha, through whom it was taught and handed down. It need not identify the first creator of the words. Likewise the expression “maker of a mantra” is used of a sage because he saw or made known a previously existent mantra: “maker” here can designate a seer or transmitter. One cannot infer poetic composition from that conventional designation alone.
+
+A further objection points to the names of impermanent persons, including Vasiṣṭha and Viśvāmitra, in an allegedly eternal text. The reply invokes the beginningless continuity of cosmic cycles: in the recurring succession of creations persons bearing the same names and associated with the corresponding offices or narratives appear again. Reference to such persons is therefore not incompatible, in this account, with the eternal continuity of the Vedic wording. The argument distinguishes division, revelation, recitation, and transmission from initial manufacture.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.112 — The one Veda is divided, not newly created**
+
+**Sanskrit mūla**
+
+> आदौ तदैक्यवादस्त्वविभजनवशात् तावता नान्यसृष्टिः  
+> सर्वेषामेकवेदान्वयमपि जगदुः कालभेदप्रतिष्ठम् ।  
+> तद्वच्छाखाविभागः प्रवचननियता काठकाद्या समाख्या  
+> द्रष्टा मन्त्रादिकर्ता, परिहृत इह चानित्ययोगः प्रवाहैः ॥ ११२ ॥
+
+**English translation of the verse**
+
+The statement that in the beginning the Veda was one refers to its then-undivided condition; it does not imply a later creation of other Vedas. The inclusion of all of them in “one Veda” has likewise been taught as belonging to a particular temporal condition. In the same way there is later division into branches; names such as Kāṭhaka are fixed by lines of recitation. A “maker” of a mantra is really its seer; and the objection that an eternal Veda becomes connected with non-eternal persons is removed by the recurring streams of such persons.
+
+**English translation of the commentary**
+
+Having rejected personal authorship, Svāmi explains passages that speak of “one Veda” and of later divisions. These do not teach that new Vedas were created after an original single Veda. At the beginning of a cosmic cycle the Veda was undivided; later the same Veda was arranged into distinct divisions and branches.
+
+Thus **एको वेदः** means that the Vedic corpus was then one undivided collection. Statements such as **अनन्ता वै वेदाः**, “the Vedas are endless,” are not contradictory, because the one Vedic tree may have many branches and subdivisions. Unity and plurality apply at different levels and in different temporal arrangements.
+
+Names such as *Kāṭhaka* or *Kālāpa* do not prove that Kaṭha or other sages composed those sections. A branch receives the sage’s name because he prominently taught, transmitted, or recited it. Naming by the transmitter does not imply authorship of the text.
+
+Likewise, passages that call a sage a “maker of a mantra” are to be understood as referring to the sage who directly saw or realized the mantra, not as one who created its wording from nothing. The ṛṣi is a *draṣṭṛ*, a seer.
+
+A further objection says that an eternal Veda cannot eternally refer to non-eternal persons such as Viśvāmitra, because before the birth of a particular Viśvāmitra a sentence mentioning him would lack an object. The reply is that such names recur in beginningless cosmic streams. Individuals bearing those names arise again and again in the appropriate cycles. Thus the Veda’s relation to apparently non-eternal named persons does not force the Veda itself to be newly produced.
+</details>

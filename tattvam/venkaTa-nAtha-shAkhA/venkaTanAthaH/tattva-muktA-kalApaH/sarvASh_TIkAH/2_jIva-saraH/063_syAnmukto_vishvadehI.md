@@ -389,3 +389,100 @@ title = "063 स्यान्मुक्तो विश्वदेही"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.133. Freedom and the reservation of cosmic government to God (verse 63)**
+
+**Mūla — Devanāgarī**
+
+> स्यान्मुक्तो विश्वदेही यदि भवति जगद्व्यापृतौ तस्य शक्तिः  
+> स्वातन्त्र्यं क्वाप्यशक्तौ विगलति स च नः स स्वराडित्यधीतः ।  
+> धत्तेऽनुच्छेद्यसारा तदियमुभयतःपाशतां तर्करज्जुर्मैवं देवस्तदिच्छां क्वचिदपि न विहन्त्येवमस्तु स्वराट् सः ॥ ६३ ॥
+
+**Translation of the mūla**
+
+“If a liberated soul has power to direct the world, it would be the soul of the entire universe. If it cannot do so, its freedom is diminished, although scripture calls it self-governing.” Such reasoning binds the opponent from both sides like a rope that cannot be cut. Not so. The Lord never thwarts a liberated soul's wishes; in that sense it truly is self-governing.
+
+**Translation of the author's commentary**
+
+It has been said that the liberated self may voluntarily take bodies and is like God. Yet the end of the Vedānta treatise establishes that its lordly powers exclude the work of creating, maintaining, and dissolving the universe. Does the liberated person have that power but refrain from exercising it, or lack that power? The first alternative seems to demand that it possess the universe as body; how else could it enact a cosmic will like “May I become many”? But granting many liberated persons the same position as cosmic indwellers is unsupported by evidence and resisted by scripture and reasoning. Hence even a soul capable of exercising some such power could be unable to undertake it because its necessary conditions were absent. This undermines the first horn.
+
+On the second, “freedom” appears endangered. Tradition says:
+
+> पारतन्त्र्यं परे पुंसि प्राप्य निर्गतबन्धनः । स्वातन्त्र्यमतुलं प्राप्य तेनैव सह मोदते ॥
+
+“Released from bondage and having attained dependence on the Supreme Person, he gains incomparable freedom and rejoices with him.” Scripture likewise says:
+
+> स स्वराड्भवति ।
+
+“He becomes self-ruling.” If the soul is powerless in one respect, does that not contradict its extraordinary freedom? “The rope of reasoning” describes the resulting apparently inescapable dilemma. “Not so” accepts the second alternative in the relevant respect while distinguishing meanings of freedom. For a being no longer subject to karma, freedom is that its intention is never frustrated in the legitimate field of its action. The Lord sometimes restricts the desires of bound persons according to karma; he never restrains the liberated person's desire for an appropriate act such as manifesting a body for itself. The liberated person need not be the independent world-creator to enjoy unrestricted freedom of this kind. [End of verse 63: The soul's nonfrustrated freedom despite dependence on God.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 63 — The freedom of the liberated person and the Lord's unique sovereignty (scans 167–168)**
+
+The Upaniṣads describe the liberated self as independently sovereign:
+
+> **स स्वराड् भवति।**
+>
+> “He becomes self-governing.”
+
+Does this sovereignty include the power of creating and governing the universe? If it does, the liberated soul would have to become the indwelling controller of all beings in the same sense as the Lord. But there are innumerable liberated selves; it would be incoherent to assign to each independent ultimate control over the same world. If, on the other hand, the liberated self is unable to create and govern the universe, his independence appears incomplete, contrary to the phrase “he becomes self-governing.” The opponent likens this dilemma to a cord tightening from both ends: either complete power is admitted with impossible consequences, or unrestricted freedom is denied against the sacred declaration.
+
+The reply draws upon the Brahma-sūtras' distinctions between the Lord's exclusive cosmic operations and the enjoyment of the released selves, referring to the principles expressed as *jagad-vyāpāra-varjam* and *bhoga-mātra-sāmya-liṅgāc ca*. The liberated person's equality to the Lord is an equality **in unhindered spiritual enjoyment and developed knowledge**, not an identity of every cosmic office. The Lord alone is the supreme source and ruler of worlds. A plurality of selves thus does not result in innumerable independent creators.
+
+The expression “self-governing” is still warranted. The Lord does not frustrate the liberated person's legitimate wishes, and the liberated person's knowledge is fully expanded and consonant with the Lord's will. His power is not a capacity to conflict with the Supreme or usurp divine functions. Since there is no discrepancy between what he rightly wills and the Lord's beneficent ordering, the self experiences no constraint, frustration, or sorrow. The scripture speaking of the undefiled knower attaining 'supreme likeness' does not assert numerical identity or duplication of the Lord's exclusive attributes. This concludes verse 63.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.63 — The freedom of the liberated self does not include lordship over cosmic creation**
+
+**Sanskrit mūla**
+
+> स्यान्मुक्तो विश्वदेही यदि भवति जगद्व्यापृतौ तस्य शक्तिः  
+> स्वातन्त्र्यं क्वाप्यशक्तौ विगलति स च नः स स्वराडित्यधीतः ।  
+> धत्तेऽनुच्छेद्यसारा तदियमुभयतःस्पाशतां तर्करज्जुः  
+> मैवं देवस्तदिच्छां क्वचिदपि न विहन्त्येवमस्तु स्वराट् सः ॥ ६३ ॥
+
+**English translation of the verse**
+
+“If the liberated self has power over the operations of the universe, he would become the indwelling self of the whole cosmos. But if he lacks power in even one matter, his independence would seem to fail, although scripture says of him, ‘he becomes self-ruling.’ Thus the rope of argument appears to have an uncuttable knot at both ends. Not so. The Lord never frustrates the liberated one's will in any matter proper to him; in this sense let him be ‘self-ruling.’”
+
+**English translation of the commentary**
+
+The preceding verse said that the liberated self may assume a body by his own resolve. Scripture and the Brahma-sūtras also speak of his extraordinary freedom. This raises a question about the extent of that freedom.
+
+The Brahma-sūtras teach that the mukta possesses freedom in all matters except the cosmic functions—**जगद्व्यापारवर्जम्**, “excluding the operations of the universe,” such as creation, maintenance, and dissolution.
+
+Does this mean that the mukta has the intrinsic power to create worlds but simply chooses not to exercise it? Or does he lack that power?
+
+If he really had power over cosmic creation, he would become an indwelling ruler of the universe. This conflicts with scripture, which admits only the Supreme Lord as the universal inner controller. The acceptance of several independent universal inner rulers would also be unreasonable.
+
+But if the mukta lacks this power, it may appear that the limitless freedom attributed to him is compromised. The commentator cites:
+
+> पारतन्त्र्यं परे पुंसि प्राप्य निर्गतबन्धनः ।  
+> स्वातन्त्र्यमतुलं प्राप्य तेनैव सह मोदते ॥
+
+“Having accepted dependence upon the Supreme Person and become free from bondage, he obtains incomparable freedom and rejoices together with Him.”
+
+Scripture also says:
+
+> स स्वराट् भवति ।
+
+“He becomes self-ruling.”
+
+Thus either alternative appears difficult: grant cosmic power and the mukta becomes another universal Lord; deny it and his scripturally stated freedom seems incomplete. Svāmi compares the dilemma to a rope knotted on both sides.
+
+The resolution lies in the meaning of *svātantrya* in this context. The mukta is no longer under the control of merit and demerit. His freedom is **अकर्मवश्यस्याप्रतिहतेच्छत्वम्**—the unobstructed will of one who is no longer subject to karma.
+
+In saṃsāra the Lord may, in accordance with a being's karmas, block or redirect that being's desires. The liberated self has no such karmic limitation. He may, for example, manifest bodies suited to his enjoyment and service, and the Lord does not frustrate his purified will.
+
+This does not mean that the mukta acquires the Lord's unique power of cosmic creation. He remains dependent upon Bhagavān in the ontological sense. The term *svātantrya* denies subjection to anything like merit and demerit that is other than himself; it does not deny his eternal dependence upon the Supreme. This is the essence of the answer.
+</details>

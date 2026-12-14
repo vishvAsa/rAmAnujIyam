@@ -4622,3 +4622,409 @@ title = "011 स्वच्छन्देनागमेन प्रकृत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.11. The scriptural establishment of primordial matter, *mahat*, egoity, subtle elements, and senses**
+
+**Mūla — Devanāgarī**
+
+> स्वच्छन्देनागमेन प्रकृतिमहदहङ्कारमात्राक्षसिद्धिर्नाध्यक्षेणाप्रतीतेर्न पुनरनुमया व्याप्तिलिङ्गाद्यसिद्धेः ।  
+> सत्त्वाद्युन्मेषभिन्नान्महत इह तथा स्यादहङ्कारभेदः प्राच्यादक्षाणि मात्राः प्रजनयति परो मध्यमस्तूभयार्थः ॥ ११ ॥
+
+**Translation of the verse**
+
+Primordial matter, *mahat*, egoity, the subtle elements, and the senses are established by scripture, which independently reveals matters within its competence—not by perception, since these categories are not perceived, and not by inference, since the necessary invariable concomitance, inferential marks, and other conditions remain unestablished. In this account, *mahat* is differentiated according to the predominance of sattva and the other guṇas, and the divisions of egoity are similarly differentiated. The first produces the senses; the last produces the subtle elements; the middle serves both productions.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+Having established substance and non-substance in general terms, the author now first investigates the three-guṇa substance, which was named first among substances.
+
+Someone objects: Bṛhaspati, the preceptor of the gods and a recognized example of intelligence, composed the Lokāyata teaching and asserted that there are only four principles, earth and the other elements. The mention and classification of these alone, together with the denial of a conscious principle distinct from them, exclude additional principles. Is the objector citing the Lokāyata aphorisms as independently authoritative, or only as a means of presenting that teaching? Not the former, since we do not accept their authority; the preceptor's words, like the instruction to Virocana, were intended to delude the demons. Nor the latter, since there is no disagreement regarding the acknowledged elements, while the denial of further principles lacks evidence.
+
+**Objection:** The further principles are denied because they are not perceived. **Reply:** No, since they are not entities for which appropriate non-perception is established; the non-perception of something not fit for perception cannot negate it. If perception is your ground for accepting the four elements, what offence has space committed? Space too is apprehended throughout ordinary experience. Its lack of tangible contact and similar features is no objection: otherwise, on account of their lack of visible form or other features, you would also have to deny air and the remaining elements. More will be said below.
+
+If, on the strength of apprehension, you grant space as well, you must likewise accept a subject that brings together into connected awareness objects experienced as different and nondifferent. **Objection:** Let there then be six constituent principles, as studied by the Adhvaryu priests. **Reply:** The study of four by the Udgātṛ priests would by the same reasoning yield a four-principle doctrine. **Objection:** What is not mentioned in one passage, provided it does not contradict it, can be learned from another. **Reply:** Exactly the same principle applies on our side, where the preponderance of texts and the abundance of supporting explanations add further weight. Nor does an apparent disagreement require dismissing the texts as empty passages of mere praise: when they are properly assisted by reasoning, relative strength resolves the apparent contradiction.
+
+Some say that terms such as *prakṛti* stand for the unseen causal potency (*adṛṣṭa*) and similar things. Udayana, for example, says in a verse [quoted in part]:
+
+> इत्येषा सहकारिशक्तिरसमा माया दुरुन्नीतितो मूलत्वात्प्रकृतिरित्यादि ।
+
+“Thus this unequalled assisting power, being difficult to ascertain, is *māyā*; because it is a root, it is *prakṛti* ...” [The supplied text gives only the beginning of this quotation.]
+
+That interpretation is not satisfactory. Scripture teaches an ordered sequence of causes and modifications, each succeeding another in a fixed progression. In the absence of any defeating consideration, it is improper to treat those terms as figurative; otherwise one would be abandoning what scripture actually says and imagining what scripture does not say in every instance. With all these considerations in view, the author says **“स्वच्छन्देन”** (“independently”).
+
+The independence of scripture means its capacity, in the absence of proof for or against from another source, to disclose its own distinctive subject matter. Here *scripture* (*āgama*) includes śruti, smṛti, the epics, and related sources. Since these are free from defects in their causes and from cognitions that would overturn them, scriptural statements concerning things beyond the senses of people like us deserve confidence just as perception does. The word **“सिद्धिः”** (“establishment”) therefore indicates that one may be certain even of the existence of entities learned from scripture.
+
+**Objection:** You say that earth and the other elements, established by perception, are themselves primordial matter in its effect-state. If so, they must also be that same substance in its cause-state; how, then, can primordial matter be imperceptible? Even children and others who have neither studied scripture nor determined the pervasions needed for inference speak of eyes and other sense-instruments. How can the existence of these depend upon scripture? To answer, the author says **“नाध्यक्षेण”** (“not by perception”), and, against the charge that this contradicts perception, **“अप्रतीतेः”** (“because they are not apprehended”). No one perceives the state of primordial matter and the other states as such. It is a familiar fact that the same thing is perceptible in one state and imperceptible in another.
+
+When ordinary people speak of eyes and other organs, their usage concerns the physical locations of the organs alone. Even the expression **“I know by the mind”** refers to a special mode of cognition. The immediate awareness **“I”** does not disclose either *mahat* or the *ahaṃkāra* principle: it is the inward self that appears as “I.” Determination and the other relevant activities are, in reality, attributes of the self; they are figuratively assigned to particular inner instruments because they are dependent upon differences in those instruments. Even in perceptible things such as earth, how many aspects are known only from scripture! Much more must that be the case with other things. Thus the three-guṇa substance, in its extraordinary character, is known through scripture. The definitions of these principles and their internal varieties must be accepted in accordance both with scripture and with experience. Some distinctions, like differences among the tastes of milk, molasses, and the like, are difficult to formulate even though they are incontestably established by experience.
+
+**Objection:** Primordial matter (*pradhāna*) and the other principles can be established by the inferences advanced by the Sāṅkhyas. To answer, the author says **“न पुनरनुमया”** (“but not by inference”). His reason is **“व्याप्तिलिङ्गाद्यसिद्धेः”**: according to the case, there is a failure to establish the invariable connection, the inferential sign, the subject, or the example.
+
+Consider first the contention that unmanifest matter is proved because effects have the qualities of their causes. The argument means: every effect has the qualities of its cause, just as cloth has the qualities of its threads. Similarly the aggregate of effects beginning with *mahat* consists of pleasure, pain, and delusion and must accordingly be constituted by corresponding qualities present in its cause. Hence that cause, *pradhāna*, consists of pleasure, pain, and the like.
+
+But what exactly does it mean for cloth to have the qualities of its cause? Is cloth **identical with** the qualities of the causal threads? Is it **subordinate as a quality** to its cause? Is it merely **non-primary** in relation to the cause? Is it **possessed of the cause's qualities**? Does it have qualities **of the same kinds** as the cause? Or is some other meaning intended?
+
+The first alternative has not been established. Cloth is not observed to be identical with the whiteness and other qualities of its threads. If it were, production of the threads with their qualities would by itself be production of the cloth. This consequence is unacceptable, since the theory that effects merely become manifest, and similar theories, will be refuted. For the same reason a substance is not identical with a quality; **“the cloth is white”** is not an expression of two synonyms.
+
+The second alternative also fails for lack of observation. **Objection:** Cloth is called a quality of its threads because it inheres in them. **Reply:** No, since you yourself do not recognize the composite whole and the relation of inherence [in the requisite sense]. **Objection:** But cloth is observed to be situated in its threads. **Reply:** What of that? It would establish no more than that effect-states reside in causal substance, not that its cause-state already consists of pleasure and similar qualities. A cause as such is already acknowledged and is not the disputed thesis.
+
+On the third alternative, what precisely is the effect's subordinate standing in relation to its cause? If it means simply **being the effect** of that cause, this proves only what is already admitted and is not different from the proposition to be proved. We do not claim any effect lacks a cause. Nor does proving that the effect assists its cause, or something similar, establish the intended conclusion.
+
+The fourth alternative is unavailable if a whole different from its parts is accepted, since the thread-and-cloth illustration would then fail: the qualities of the threads generate qualities in the cloth. If instead the eternity of substance is upheld, the assertion proves only what is already established, whereas an attempt to prove that the effect-state necessarily has the qualities fixed in the cause-state is contradictory.
+
+The fifth is refuted because effects can be the bearers of qualities such as magnitude that differ from those in their causes. If all that is sought is possession of **some** quality of the same kind, that is already admitted. If possession of no qualitatively different feature is proposed, there would be no distinction between effect and cause. If the intended similarity is a sameness of causal nature determining particular effects—as in clay and gold—it is not invariable, because scorpions and other creatures arise from cow dung, insects, and similar sources. The aphorism beginning **“दृश्यते तु”** (“but it is observed”) likewise points to this consideration.
+
+Nor can the sixth alternative be accepted as proof: insofar as it exists only in your thought, it is beyond productive examination; insofar as it denotes something familiar in ordinary experience, an answer much like those already given applies. Therefore inference to the proposition that an effect has a cause with qualities resembling its own is afflicted by inconclusiveness, just as an inference that actions yield results matching their own subject and character would be.
+
+The Sāṅkhyas also give reasons beginning **“भेदानां परिमाणात्”** (“because differentiated things are limited in extent”). But there is no invariable concomitance between finitude and being caused: the atomic character and eternity of the individual self will be established later. Are *mahat* and the other principles, whose forms are taken as the subject of inference, themselves supposed to be established by inference or by scripture? Not the first, because no adequate inferential sign for them is established.
+
+**Objection:** If consciousness naturally extended to all possible objects, liberation could never occur; it must therefore have some channel through which it operates. This cannot consist merely of the eyes and other external senses, since conceptions and similar experiences occur even when their activity ceases. Nor does the series end with mind, since even when it is inactive, a person in a dream may regard himself as a tiger or another creature. Nor does the series end with *ahaṃkāra*, since when this is quiescent in deep sleep, *mahat* must still exist as the substratum of the effort causing inspiration and expiration. Nor can this be the end of the sequence of principles, since *mahat* too is limited and thus caused. We have grounds for holding that its unmanifest cause is unlimited; if a still further cause were posited, an infinite regress would result. Thus the varying activities establish *mahat* and the other principles, from which we infer an unmanifest, unlimited first cause.
+
+All that is mere talk. According to the teachers of the Vedānta, the power of consciousness of individual selves, although intrinsically capable of apprehending everything, is contracted by karma during worldly existence and operates through channels themselves produced by karma, to the extent permitted by that karma. Conceptions and the like do not compel the postulation of a separate mind: they can be explained through the channels of latent impressions. Otherwise even a mind would not explain their production. Nor must an instrument necessarily be a substance.
+
+Dreaming that one is a tiger or the like does not compel the postulation of an additional *ahaṃkāra* principle: the mind, accompanied by the corresponding latent impressions, suffices. It is equally wrong to postulate *mahat* as the substratum of an effort that causes breathing. By the power of the unseen factor (*adṛṣṭa*) alone, the movement of air within the body, just like air outside it, is intelligible. It has not previously been established that the unseen factor must inhere in *mahat*. When it is later established that breathing depends upon the Lord's effort, one need not imagine even an individual self's effort directed toward continued life, much less an effort belonging to some insentient substance.
+
+Whence, moreover, the alleged limitation of *mahat*? **Objection:** Its operation is observed only within a body. **Reply:** No. In your own theory an all-pervading self operates in a region limited by the body. Likewise, a *mahat* that pervades could operate only in particular places through the efficacy of special assisting factors. Nor may we imagine different inner instruments simply because their operations differ, since scripture, beginning **“कामः सङ्कल्पः”** (“desire, resolve ...”), teaches numerous kinds of activity in the mind itself.
+
+**Objection:** The expressions placing desire and the other things in grammatical apposition with mind are figurative, like **“आयुर्घृतम्”** (“ghee is life”). **Reply:** But you yourself accept *mahat* as the locus of eight mutually opposed dispositions, together with pleasure, pain, and other features. It is also unjustified to assign observation and other activities separately to the external senses, mind, and *ahaṃkāra*, since the differences among assisting conditions could allow all these activities to belong to *mahat* itself. Thus, even after scripture has established *mahat* and the other principles, we must not invent their being distinct instruments or distinct bearers of such activities. Expressions assigning acts of apprehension to sight and the other senses are to be understood accordingly.
+
+Nor does the second alternative—that *mahat* and the others are established by scripture but their production from *pradhāna* requires inference—succeed. Once scripture establishes them, it also establishes, directly or indirectly, their derivation from *pradhāna*, leaving nothing further to infer.
+
+> एकप्रमाणवेद्यत्वे कार्यकारणयोर्मिथः । बोध्यबोधकते न स्तः सहदृष्टाग्निधूमवत् ॥
+
+“When effect and cause are both known through one and the same means of knowledge, they cannot stand in the relation of what is to be established and what establishes it, just as fire and smoke seen together cannot [serve those roles in that instance].”
+
+**Objection:** Inference is nevertheless useful when addressed to someone who disputes the point. **Reply:** No: whether that person admits *mahat* and the other principles or does not admit them, there is no coherent dispute regarding their having the unmanifest as cause that can be settled by this inference.
+
+It is further said that effects invariably arise from something of greater magnitude than themselves. This is also false: in cloth and other products, the contrary is observed. Hundreds of scriptural passages, such as **“तमसः परस्तान्मृत्युं भिनत्ति”** (“he crosses death beyond darkness”), establish that the unmanifest itself has a limit. Statements describing it as all-pervading, endless, or possessing uncountably great measure could hold without its being absolutely omnipresent. Even pots and the like arise from portions of lumps [of clay] whose magnitude is less than that of the resulting products.
+
+Again, what exactly is meant by the **uniform presence** (*samanvaya*) [appealed to by the Sāṅkhyas]? Where does it occur, in what, and in what manner? **Objection:** Sattva and the other guṇas uniformly occur in effects consisting of pleasure and the like. **Reply:** What follows from that? There is no rule that what occurs in numerous effects must be their cause; whiteness and cowness occur in many things without causing them. Otherwise the attributes common to the manifest and unmanifest would be causes of both, leading to more categories of principles than your own theory allows.
+
+For the same reason the inference **“the disputed effect has a cause that continues through it, because it is an effect, like a pot or a shallow earthen vessel”** is refuted. The clayness occurring in pots and similar objects is not established as their cause; and the clay substance, whether differentiated into pot-forms or not, is not observed to remain uniformly present in them in the manner intended.
+
+The view that all things possessing one common form must have one material cause has likewise been refuted both on our principles and on the opponents' own. If the reason is similarity in every respect, distinctions among the categories of reality would disappear. If it is similarity merely in some respect, the inference is inconclusive. Proving an immediately common material cause would upset the order of creation and other acknowledged distinctions and would deny the differences between such material causes as clay and threads. If “one cause” is meant only through a series of causes, the illustration of clay and pots does not establish the claim.
+
+You yourselves list characteristics such as being a witness as common to eternal selves, yet do not regard those common characteristics as their causes. Because the manifest and unmanifest are both described as **“त्रिगुणमविवेकि”** (“possessing the three guṇas, non-discriminating”), the same alleged inference would absurdly make them share one material cause. Even if “provided it is an effect” is added, the conclusion is inconclusive because pots may arise from two lumps of clay, scorpions from varied materials such as cow dung, and cloth from many threads. If these examples too are counted among the things to be proved, the illustrative instance is no longer established.
+
+Even where the reason is meant to apply through the absence of a known counterinstance, one cannot deny observed diversity of causes or insist on positing a further single cause. Effects are already explained by the acknowledged perceptible causes together with unseen factors. Nor, apart from scripture, is it established that sattva and the other guṇas universally characterize the world, such that one might infer a cause constituted by them.
+
+**Objection:** Pleasure, pain, and delusion are at least established through one's own experiences—“I am happy,” “I suffer,” “I am bewildered.” Being effects, they require causes corresponding to them. Particular objects are seen to produce liking, dislike, and despondency in different people and at different times. This is reasonably accounted for by the diverse special guṇas in those objects. **Reply:** No: everything can be explained through the powers of the already acknowledged visible and invisible causes. There is no warrant for inventing another threefold constitution over and above them. Even the statement that guṇas are discernible only through their effects is learned from scripture. Otherwise one would require a further threefold set of explanatory principles to account for the different manifestations of the three guṇas, and there would be no end to the regress. An unending multiplicity of jointly acting conditions, however, is recognized by everyone and is not a fault; on the contrary, it is appropriate to such causal explanations.
+
+It is also difficult for one who posits a cause constituted by **three** guṇas to maintain that the entire universe has **one** material cause. **Objection:** Prakṛti is the aggregate of sattva, rajas, and tamas in a state of equilibrium; therefore there is one cause. **Reply:** No. Just as a multicoloured cloth is begun by a collection of white, black, and red threads, close analysis requires us to recognize distinct causes appropriate to the respective effects. This refutes the further supposition that differentiated things, being transformations, must have one undifferentiated cause. The three guṇas themselves are different and are subject to change. If some further cause, not different in nature from the original principles, is imagined, the desired fixed number of your categories is contradicted, apart from the difficulty posed by your own acceptance of sattva and the others as distinct substances.
+
+The argument **“because operation results from power”** is also weak. If the effect arises from a cause's power, how does the unmanifest become established? **Objection:** According to the doctrine that the effect already exists, the “power of the cause” is nothing but the effect's unmanifest condition, as oil is present in sesame seeds. Thus the manifest [substratum of] all effects is proved. **Reply:** No. If one accepts a substratum of the unmanifest condition in the way sesame is the substratum of oil, one once again contradicts the preferred enumeration of categories. If one does not, the example of sesame and oil is inapposite.
+
+**Objection:** The example need not be pressed. As curds arise from milk, so the world will arise from itself in a subtle condition. **Reply:** Even so, why not stop with the sequence of categories already acknowledged? Or, if every subtle condition requires an even subtler one, how can the number of categories be fixed?
+
+This also refutes the Sāṅkhya postulate of a subtle body. They speak of a previously produced unmanifest [body], and so forth; but there is no proof of the subtle body designated by the word *liṅga*. It is not perceived as the gross body is, for nobody perceives it. **Objection:** Because scripture speaks of the all-pervading self going to heaven and elsewhere, a subtle body must be postulated to make sense of the journey. **Reply:** No. Even if such a body were postulated, in your system the journey of that body would only be figuratively attributed to the all-pervading self. It would be preferable to speak figuratively of movement from one place to another merely because bodies are produced in the different places through the efficacy of unseen factors.
+
+**Objection:** One may infer: “A knowing self existing between two gross bodies is possessed of a body during that interval, because it is a knowing self, like a knowing self existing at another time.” **Reply:** No: there is no contradiction in the counter-instance to rule it out; and the supposed difficulty concerning statements about movement has already been removed. **Objection:** Without a body, the self would be liberated. **Reply:** No, for its bodilessness would be compatible with bondage, just as at the time of cosmic dissolution. **Objection:** Even at dissolution, a person is qualified by subtle insentient matter. **Reply:** If that much alone is intended here, your inference proves only what has already been admitted.
+
+Scripture's statements concerning a state of transit can be accounted for by no more than an aggregate of subtle constituents drawn from the previous body. The aphorism
+
+> सूक्ष्मं प्रमाणतश्च तथोपलब्धेः ।
+
+“[The elements accompanying the departing self are] subtle, because of the means of knowledge, and because they are apprehended as such,”
+
+also concerns just that much. The description of a body made up of the eight constituents of the *puryaṣṭaka* does not intend to prove the existence of a permanently distinct subtle body located inside the gross body.
+
+The reasoning beginning **“कारणकार्यविभागादविभागात्”** (“from the separation and non-separation of cause and effect”) has already been refuted by examining the alternatives that *mahat* and the other principles are established or unestablished. In addition, the attempt is to establish *pradhāna* as the locus where the many kinds of effects are divided and undivided, on the assumption that separation and non-separation between actual effects and their cause always occur in a fixed way. There is no such rule. The division and non-division observed between pots and clay do not occur in precisely the same way between cloth and threads; a cloth is not a part of a single thread, as would be required for the analogy with a pot.
+
+This also destroys the assumption that many things must arise from one source; indeed, you yourselves maintain that the world arises from a combination of sattva and the other guṇas. And wherever division and non-division are observed in effects, material causality does not necessarily obtain; the phenomena can sometimes be found with an efficient cause, as fire produced by friction from wood. The earthy part of the wood is not the material cause of fire, nor is the fiery part the material cause of smoke.
+
+Consequently no inference of this kind establishes the unmanifest alone. One might just as well infer an efficient cause of the universe, which could be different in kind [from its effects]. Moreover, just as pots and similar things are undivided [before their production] in collections of clay-particles, why should not the respective elementary and compound objects be so related to collections of atoms of earth and the other elements? What need would then remain to invent additional principles?
+
+**Objection:** Collections of atoms cannot be causes because the conjunction of atoms, whether complete or involving parts, is unintelligible. **Reply:** No: exactly the same dilemma about conjunction arises when one postulates an aggregate of all-pervading substances such as sattva and the other guṇas. **Objection:** If atoms were connected wholly with one another, a product of extended magnitude could not arise, whereas this does not apply to all-pervading entities. **Reply:** No. When such all-pervading entities are wholly interconnected and produce numerous effects smaller than themselves, one may equally ask for each effect whether the cause is separated from it wholly or in part. Either the other effects cannot be produced, or the cause must have parts. Where the material cause is known from revelation, however, the aphorism supplies the answer:
+
+> श्रुतेस्तु शब्दमूलत्वात् ।
+
+“But [the difficulty is removed] by scripture, for [this matter] is grounded in verbal revelation.”
+
+Further, since it is established by the examples of milk becoming curds and gold fashioned first as one ornament and then as another (such as *rucaka* and *svastika*) that a substance in an earlier special state can itself be the material cause of its later state, why hunt elsewhere for division and non-division? Even pots are materially constituted by the relevant parts of lumps of clay, not by the lumps as wholes.
+
+The illustration of a tortoise's limbs is also weak here. In that case, by contraction and extension, the limbs are covered or uncovered by other parts, and this yields a distinction between an unmanifest and a manifest condition; no relation of material cause and product is thereby established. Nor does anyone describe such a case as the destruction and origination of the limbs themselves. Consequently, no kind of inference establishes the unmanifest and the other proposed principles.
+
+> आगमेन विना सिद्धिस्तन्मात्राणां च दुर्वचा । उद्भवानुद्भवाद्यैस्तु लोके सूक्ष्मादिकल्पना ॥
+
+“Without scripture it is equally difficult to establish the subtle elements. In ordinary life, the attribution of subtlety and the like rests on emergence, non-emergence, and similar phenomena.”
+
+With regard to the senses, speech and the other functions can be explained by specific constituents of the corresponding [bodily organs] when undamaged and supplied with the proper auxiliary conditions. There is therefore no reason to imagine separate **organs of action**. The apprehension of colour and other things can likewise result from their respective physical seats, provided these are in the appropriate condition. Even if something further is postulated, one can explain the organs as constituted by material elements, as the followers of Kaṇāda and others do with support from particular smṛti passages. Accordingly, without revelation the alleged senses produced from *ahaṃkāra* cannot be established.
+
+> कल्पनागौरवभयात्कलाकाष्ठाद्यकल्पयन् । अविशेषात्प्रधानादिकल्पनामप्यपास्य तु ॥
+
+“One who refrains, for fear of multiplying suppositions, from imagining subdivisions such as *kalā* and *kāṣṭhā*, should for the same reason reject unsupported postulates such as *pradhāna*.”
+
+> षड्विंशत्तत्त्ववादश्च यदि युक्त्या समर्थ्यते । सांख्यवत्प्रतिवक्तव्यो न विस्रम्भस्तदागमे ॥
+
+“If a doctrine of twenty-six principles is defended by reasoning, it should be answered just like the Sāṅkhya doctrine; one cannot place confidence in its scripture [merely on that account].”
+
+> तं षड्विंशकमित्याहुस्सप्तविंशमथापरे । इत्यत्र न विरोधस्स्याच्छ्रुतिमात्रानुसारतः ॥
+
+“Some describe that one as the twenty-sixth, and others as the twenty-seventh. There would be no contradiction here if the statement is understood strictly according to the scriptural enumeration.”
+
+Having thus established the scriptural basis of *mahat* and the other principles, he goes on to describe their differentiations, which depend upon distinct transformations determined by different periods, with the words **“सत्त्वादि”** (“sattva and the rest”). From *pradhāna*, the substratum of the three guṇas, *mahat* is produced in three forms—sāttvika, rājasa, and tāmasa—because sattva and the other guṇas become prominent in different ways. From these three forms of *mahat* there arise in the same manner three kinds of *ahaṃkāra*. From the first arise the eleven senses. The last, called *bhūtādi*, successively produces the subtle elements (*tanmātras*). The middle, named *taijasa*, serves both productions by assisting the preceding and subsequent forms; thus it contributes to both types of creation.
+
+The word **“तु”** (“but”) distinguishes this account from a different view. Some adherents of other treatises have imagined that the organs of action arise from rājasa *ahaṃkāra*, on the ground that they are active by nature. That is improper: in a matter that can be learned only through scripture, reasoning cannot arbitrarily remake the scriptural account.
+
+Thus ends section eleven: **the scriptural character of primordial matter, *mahat*, and the subsequent categories, and the manner of their production**.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 11 — The Origin of the Twenty-Four Principles**
+
+**Sanskrit mūlam**
+
+> स्वच्छन्देनागमेन प्रकृतिमहदहङ्कारमात्राक्षसिद्धिः  
+> नाध्यक्षेणाप्रतीतेर्न पुनरनुमया व्याप्तिलिङ्गाद्यसिद्धेः ।  
+> सत्त्वाद्युन्मेषभिन्नान्महत इह तथा स्यादहङ्कारभेदः  
+> प्राच्यादक्षाणि मात्राः प्रजनयति परो मध्यमस्तूभयार्थः ॥११॥
+
+**Translation of the verse**
+
+*Prakṛti*, the great principle (*mahat*), egoity (*ahaṅkāra*), the subtle elements (*tanmātras*), and the sense faculties are established by authoritative revelation, which is independently competent to teach them; they are not established by perception, since they are not perceived, nor by inference, since the requisite invariable concomitance and inferential signs have not been established. From the great principle, differentiated according to the emergence of *sattva* and the other qualities, there arises a corresponding differentiation of egoity. From the first kind the faculties originate; the last produces the subtle elements; the middle serves both.
+
+**Translation of the Subodhinī**
+
+After establishing the division into substance and non-substance, the Ācārya takes up the first insentient substance, **prakṛti**, and the processes connected with it.
+
+**Svच्छन्देन आगमेन प्रकृति-महद्-अहङ्कार-मात्र-अक्ष-सिद्धिः**: the existence of *prakṛti*, *mahat*, *ahaṅkāra*, the eleven faculties, and the five subtle elements is established by revelation itself, without requiring another proof to corroborate it. These comprise nineteen principles in this particular enumeration, with *prakṛti* included.
+
+**Na adhyakṣeṇa apratīteḥ**: these principles are not established by sense-perception, for they are beyond direct sensory observation. **Na punar anumayā vyāpti-liṅgādy-asiddheḥ**: neither can they be established by inference, since the necessary knowledge of an inferential mark and its unfailing connection with the thing to be inferred has not been secured in these cases. Consequently scripture alone is the authoritative means of knowledge concerning them.
+
+The Sāṅkhyas attempt to establish primordial nature and related principles through inference. The Vedāntin's position here is that these extremely supersensible things cannot be settled by independent inference of that kind; for their proper determination, scriptural testimony is decisive.
+
+**Sattvādy-unmeṣa-bhinnān mahataḥ ... ahaṅkāra-bhedaḥ**: as the great principle is considered in relation to the three qualities—*sattva*, *rajas*, and *tamas*—the *ahaṅkāra* arising from it is likewise distinguished as **sāttvika**, **rājasa**, and **tāmasa**.
+
+**Prācyād akṣāṇi**: from the first, sāttvika *ahaṅkāra*, the eleven faculties originate. These are the five faculties of knowledge—smell, taste, sight, touch, and hearing; the five faculties of action—speech, hands, feet, excretion, and generation; and the inner faculty, **manas**.
+
+**Paraḥ mātrāḥ prajanayati**: the last, tāmasa *ahaṅkāra*, produces the five subtle elements, namely the subtle bases of sound, touch, form or color, taste, and smell. **Madhyamas tu ubhayārthaḥ**: the middle, rājasa form, assists both processes of production. The remaining sequence of creation is explained in the next verse.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.11 — The authority for prakṛti and its evolutes**
+
+**Sanskrit mūla**
+
+> स्वच्छन्देनाऽऽगमेन प्रकृतिमहदहंकारमात्राक्षसिद्धिः  
+> नाध्यक्षेणाप्रतीतेः, न पुनरनुमया व्याप्तिलिङ्गाद्यसिद्धेः ।  
+> सत्त्वाद्युन्मेषभिन्नान्महत इह तथा स्यादहंकारभेदः  
+> प्राच्यादक्षाणि मात्राः प्रजनयति परो मध्यमस्तूभयार्थः ॥११॥
+
+**English translation of the verse**
+
+Prakṛti, *mahat*, *ahaṃkāra*, the subtle elements and the sense faculties are established by the independent authority of scripture, not by perception, since they are not perceived, and not by inference either, since the required pervasion, inferential mark, and other factors cannot be established. From *mahat*, differentiated by the predominance of *sattva* and the other qualities, arise different forms of *ahaṃkāra*: from the first arise the senses, the last produces the subtle elements, and the middle assists both.
+
+**English translation of the commentary**
+
+The principal teaching of this verse is that entities such as *prakṛti* are known through the Veda and other scriptural means of knowledge. It also explains how things come forth from *prakṛti*.
+
+**The verse's essential import.** Scripture is an independent means of valid knowledge. Even where no other means of proof is available to establish or deny a thing, scripture is capable of establishing it. The entities *prakṛti*, *mahat*, *ahaṃkāra*, the *tanmātras*, and the senses are established through scriptural proof. They are not known either by direct perception or by inference. From *mahat*, the various *ahaṃkāras* arise according to the predominance of *sattva*, *rajas*, or *tamas*. There are three kinds of *ahaṃkāra*: sāttvika, rājasa, and tāmasa. The sense organs emerge from the sāttvika *ahaṃkāra*, and the subtle elements (*tanmātras*) from the tāmasa *ahaṃkāra*. The rājasa *ahaṃkāra* is an assisting cause for both.
+
+In this verse Svāmi also describes the Sāṃkhya doctrine carefully and refutes its conclusions. The subject is treated very extensively in the *Sarvārthasiddhi*. As far as possible we shall reproduce that discussion in Tamil. If the Sāṃkhya treatises themselves were studied and their essential teachings also included, the account would become too extensive. We therefore collect and present the matters as they are set out in the *Sarvārthasiddhi*.
+
+**Entities such as prakṛti must indeed be admitted.**
+
+Reality was divided into two kinds, substance and non-substance. Substance was further divided into six kinds. The first among these is *prakṛti*.
+
+**The Cārvāka system.** The Cārvāka doctrine, also called Lokāyata, is associated with Bṛhaspati. According to that school there are just four realities: earth, water, fire, and air. Apart from these four elements no other reality exists.
+
+**Criticism of this view.** Do the Lokāyata sūtras constitute a means of valid knowledge without depending on some other original source of authority? Or do they point to such an original means of proof and acquire their authority from it? The first alternative cannot be accepted, because the Cārvākas themselves acknowledge their sūtras as authoritative by reference to the intellect of Bṛhaspati. If the original authority is taken to be the Veda, there is no disagreement concerning the reality of earth, water, fire, and air, which the Veda accepts. But it would be improper to declare other entities, such as ether and the self, unauthoritative or without evidence.
+
+The Cārvāka may argue that nothing exists apart from the four elements, for if it did it would be perceived by the senses, whereas it is not. If so, they should also admit ether (*ākāśa*), apprehended by everyone. People perceive the sky and speak of it as:
+
+> नीलं नभः ।
+
+“The sky is dark blue.”
+
+The contention that ether is imperceptible because it lacks touch (**आकाशम् अप्रत्यक्षम्, स्पर्शशून्यत्वात्**) is inappropriate. Were one to infer the nonperceptibility of the sky despite its being perceived, one could equally argue that air is not perceptible because it lacks colour (**वायुः प्रत्यक्षभिन्नः, रूपशून्यत्वात्**). Once ether is admitted on perceptual grounds as something distinct from earth and the other elements, one must also accept the enduring self. The remembrance in this birth of an object experienced in a former birth, and the recollection later in the same life of something experienced in childhood, cannot be explained without admitting an enduring self which underlies both the earlier experience and the later memory.
+
+Neither can one simply accept six entities—earth, water, fire, air, ether, and the self—and stop there; this would be the six-element doctrine (**षड्धातुवादः**). The Taittirīya recension says:
+
+> आत्मन आकाशः संभूतः, आकाशाद्वायुः, वायोरग्निः, अग्नेरापः, अद्भ्यः पृथिवी ।
+
+“From the Self arose ether; from ether, air; from air, fire; from fire, water; and from water, earth.”
+
+If one restricted oneself to six entities on this basis, another might reason that the sixth *prapāṭhaka* of the *Chāndogyopaniṣad* mentions only four—the Self designated *sat*, fire, water, and earth—and conclude that four are enough. If there is no contradiction in accepting ether and air even though they were not explicitly mentioned in that Chāndogya passage, on the strength of other texts, then entities such as *prakṛti*, taught in many Upaniṣadic passages and the supplementary explanatory Smṛtis, must likewise be admitted.
+
+**Udayana's position.** Udayanācārya, who is described as a foremost Nyāya teacher, established the Lord through inference. He did not acknowledge substances such as *prakṛti*, holding instead that atoms cause the world. He interpreted “prakṛti” as merit and demerit. In the *Nyāyakusumāñjali* he says:
+
+> इत्येषा सहकारिशक्तिरसमा माया दुरुन्नीतितः, मूलत्वात् प्रकृतिः ।
+
+Here unseen merit and demerit (*adṛṣṭa*), being the root of all other things, are spoken of as *prakṛti*.
+
+Svāmi Deśika differs from him. Revelation and Smṛti first mention *prakṛti* and then its transformations such as *mahat*. They preserve a definite sequence and do not arbitrarily interchange the order of the original and its evolutes. Were their statements inconsistent in their ordering, one could attempt secondary interpretations of these words to suit perception. But *prakṛti* and the other things are exceptional entities that can be learned through scripture alone. It is therefore proper to accept what scripture actually says about them. It would be inappropriate to invent figurative or secondary meanings (*gauṇa-arthas*) according to one's individual understanding. If this were permitted, scriptural interpretation would lose all orderly discipline. Since scripture is independently authoritative, entities such as *prakṛti* must be accepted as scripture presents them. The principles and accounts of creation relied upon by Cārvākas and some logicians are to be discarded where they contradict scripture.
+
+**Why perception does not establish these entities.** Although earth and the other elements are perceptible in their manifest state, they are not directly perceptible when contained in their causal states such as *prakṛti* and *mahat*. Hence entities such as *prakṛti* must be known by scripture. One and the same reality can be perceptible or imperceptible according to the difference of its state (**अवस्थाभेदेन**). Earth and the other elements are perceptible as effects but not as concealed within their cause.
+
+The eye and other sense faculties are not themselves directly perceived. We see the bodily organs which serve as their physical supports. Nor does the experience:
+
+> मनसा जानामि ।
+
+“I know through the mind,”
+
+prove direct perception of the internal sense called mind. Such awareness takes as its object a cognition that does not depend upon external sense organs. Our direct awareness “I” (**अहम्**) apprehends the individual self; it does not apprehend the *ahaṃkāra* postulated by the Sāṃkhyas, nor their *mahat*, both of which are imperceptible.
+
+The Sāṃkhyas define intellect (*buddhi*) and egoity (*ahaṃkāra*) as follows:
+
+> अध्यवसायो बुद्धिः, अभिमानोऽहंकारः ।
+
+“Determination belongs to *buddhi*; self-appropriation belongs to *ahaṃkāra*.”
+
+They maintain that determination (*adhyavasāya*, or *niścaya*) is a property of the principle called *buddhi* and that self-appropriation (*abhimāna*) is a property of *ahaṃkāra*. According to the Vedānta doctrine, however, all these are particular states (*avasthāviśeṣas*) of the self's attributive consciousness (*dharmabhūtajñāna*). *Abhimāna* is a special kind of erroneous cognition. Thus neither the sense faculties, nor the *ahaṃkāras*, nor *mahat*, nor *prakṛti* are objects of direct perception.
+
+**Inference cannot establish them either.** Prakṛti and its evolutes, including *mahat*, cannot be objects of a successful inference. Inference requires known pervasion (*vyāpti*), the reason's belonging to the subject (*pakṣadharmatā*), and other conditions. The subject (*pakṣa*) is where an attribute is to be proved, and the reason (*hetu*) is what is employed to prove it. Without these elements inference cannot establish *prakṛti*.
+
+**Inferences proposed by the Sāṃkhyas.** The Sāṃkhyas offer many reasons to establish original prakṛti (*mūlaprakṛti*). One is that an effect is of the nature of the qualities of its cause, from which a suitable cause can be established. Their inference is:
+
+> महदादिकं कारणगुणात्मकम्, कार्यत्वात्, घटवत् ।
+
+“*Mahat* and the other principles consist of the qualities of their cause because they are effects, just like a pot.”
+
+*Mahattattva* and the other principles, they say, consist of the qualities of their cause. One sees in the world that effects such as cloth exhibit the qualities of their cause, the threads. Similarly *mahat* must be constituted by pleasure, pain, and delusion (*sukha*, *duḥkha*, *moha*) as the characteristics of its cause.
+
+In Sāṃkhya, *prakṛti* is precisely the collection of the qualities *sattva*, *rajas*, and *tamas*, rather than a separate substance supporting them. For this reason its adherents use **गुणात्मकम्**, “consisting of qualities,” in their inference. In the example of threads, however, the thread is the underlying possessor of properties: the cause is a substantive support of qualities. The expression *guṇātmaka* allows both senses.
+
+Svāmi Deśika rejects the reasoning in this way. What is meant by being of the nature of the qualities of a cause (*kāraṇaguṇātmakatva*)? Is the effect identical with the qualities of its cause? Is it a quality of the cause? Is it qualified by the cause's qualities? Or does it possess qualities merely similar to those of its cause? Svāmi examines these alternatives.
+
+The preceding verses have already established that a quality and its possessor are not identical. If whiteness (**शुक्लत्वम्**) and a pot were one, then just as one apprehends **शुक्लः घटः**, “a white pot,” one should also apprehend **शौक्ल्यं घटः**, “whiteness is a pot.” No such cognition occurs in ordinary experience. The claim that an effect is qualified by the very qualities of its cause is also not valid for theories in which cause and effect are distinct, since their respective qualities differ. In the Vedāntins' doctrine, in which cause and effect are substantially one through transformation, it is acceptable that the effect is qualified by the qualities of its cause. The other suggested meanings also fail, as Svāmi shows in the *Sarvārthasiddhi*. Only an abbreviated indication of his intention is given here [by the Tamil commentator].
+
+**Refuting the other reasons.** The Sāṃkhyas maintain that the unmanifest original prakṛti is established by the following verse:
+
+> भेदानां परिमाणात् समन्वयात् शक्तितः प्रवृत्तेश्च ।  
+> कारणकार्यविभागादविभागाद्वैश्वरूप्यस्य ॥
+
+The complete relevant verse of the *Sāṃkhyakārikā* (15) concludes:
+
+> कारणमस्त्यव्यक्तम् ।
+
+“For the differences are limited in measure, there is commonality, activity depends on power, and the manifold world undergoes differentiation and nondifferentiation of cause and effect; therefore an unmanifest cause exists.”
+
+On this basis the Sāṃkhyas claim to establish *prakṛti* as the cause of *mahat* and the rest. Svāmi explains and refutes the doctrine in the *Sarvārthasiddhi*.
+
+The arguments implicit in the verse may be set out as follows. First:
+
+> महदादिकं सकारणकम्, परिमितत्वात्, घटवत् ।
+
+“*Mahat* and the rest possess a cause because they are limited, like a pot.”
+
+Second:
+
+> सुखदुःखादिकं समनुगतकारणकं, कार्यत्वात्, घटवत् ।
+
+“Pleasure, pain, and the like have a common underlying cause because they are effects, like a pot.”
+
+Pleasure and pain are taken to be produced by qualities such as *sattva*, which continue through effects; in Sāṃkhya, the aggregate of *sattva*, *rajas*, and *tamas* constitutes *prakṛti*. The example offered is that the cause called clay continues through such products as pots.
+
+Third:
+
+> महदादिकं शक्त्यधीनम्, उत्पत्तिमत्त्वात्, घटवत् ।
+
+“*Mahat* and the rest are dependent upon power because they originate, like a pot.”
+
+A cause cannot produce an effect without power. The causal power is understood as the effect's existence while still unmanifest.
+
+Fourth:
+
+> विश्वं साक्षात् परम्परया वा स्वाविर्भावतिरोभावप्रतिसम्बन्धि किञ्चित्कारणकम्, कार्यत्वात् ।
+
+“The universe has some cause related to its appearance and disappearance, directly or through an intervening series, because it is an effect.”
+
+For Sāṃkhya, origination is the manifestation (*āvirbhāva*) of something already existing in the cause; destruction is its concealment (*tirobhāva*). These require a cause. This inference comes from the words **कारणकार्यविभागादविभागाद्वैश्वरूप्यस्य**. Some commentators distinguish two inferences in this portion. **वैश्वरूप्यस्य** means “of the world.” Such inferences, say the Sāṃkhyas, establish a cause called the unmanifest. We shall see how Svāmi rejects them.
+
+**Reply to the first inference, from limitation.** The assertion that limited effects necessarily have a primary cause is false. Our individual self is atomic in extent, but the established doctrine holds that it has no cause and is eternal. Therefore limited extent does not invariably entail having a cause.
+
+Moreover, *mahat* and the other entities form the subject (*pakṣa*) of this inference. Are they themselves known through inference, or are they known through scripture? They cannot be independently established through inference. The Sāṃkhyas imagine the principles as follows. Consciousness belongs to the self. If the self can apprehend objects without any need for sense organs, activity might continue without interruption, and liberation as the cessation of activity could never be attained. If instead the self knows objects only through such senses as the eye, thoughts and intentions would cease whenever those senses did not function. They therefore postulate the mental organ as a cause of intention (*saṃkalpa*).
+
+During dreaming a person may have the erroneous cognition “I am a tiger.” The Sāṃkhyas attribute that experience to *ahaṃkāra*. During deep sleep (*suṣupti*) breathing continues even without the activities of those previously mentioned faculties, so they attribute it to *mahat*. These principles, which are limited in extent, are in turn said to demand an unlimited or pervasive original principle, the unmanifest (*avyakta*). In this way the opponent proposes to infer *avyakta*.
+
+Svāmi answers that, according to the Vedāntins, attributive knowledge is naturally capable of apprehending everything, but in the transmigratory condition its range is obstructed by merit and demerit. It is therefore not true that liberation would be impossible if knowledge were intrinsically capable of having all things as objects. In Sāṃkhya, the power of consciousness signifies the self itself, and no distinct eternal knowledge is acknowledged. In our doctrine there are two forms of consciousness, the self's essential consciousness and its attributive knowledge. The latter's potential to apprehend all things therefore gives rise to none of the proposed difficulties. Nor is the mental organ established merely by the occurrence of determination and alternative thought.
+
+If impressions (*saṃskāras*) give rise to memory and memory gives rise to intention (*saṃkalpa*), no separate mental organ would be required on the proposed inferential grounds. Furthermore, if the notion “I am a tiger” occurs during dreams through impressions already present in the mind, why must an additional principle called *ahaṃkāra* be invented? The continuation of breathing in deep sleep cannot establish *mahat* either, for it can be explained through merit and demerit. There is no need to introduce a distinct principle for that purpose. Svāmi's contention is therefore that the reasons by which Sāṃkhya tries to establish these principles are unsuccessful.
+
+Nor is it established that *mahat* is limited in extent. You Sāṃkhyas say that the self is pervasive even though its activity takes place only in the bodily region. Why then would it be objectionable to suppose that *mahat* too is pervasive? Hence the alleged limitation of *mahat* cannot be demonstrated.
+
+Nor will it do to claim that, while *mahat* and the rest are known from scripture, their cause *avyakta* is proved through inference. Since *prakṛti* too is known from that very scripture, there is no separate necessity to prove it. Just as fire is not inferred from smoke where both fire and smoke have already been directly seen together, *prakṛti* need not be inferred from *mahat* when both are disclosed by the same scripture. This is shown in the verse:
+
+> एकप्रमाणवेद्यत्वे कार्यकारणयोः मिथः ।  
+> बोध्यबोधकते न स्तः सहदृष्टाग्निधूमवत् ॥
+
+“When an effect and its cause are both known through one and the same means of knowledge, they are not respectively what must be established and what establishes it—just as with fire and smoke seen together.”
+
+To understand the Sāṃkhya position in this matter, the discussion in the first *stabaka* of the *Nyāyakusumāñjali* is worth consulting. It is also false that effects must be produced by causes greater than themselves; cloth and other products are seen to arise from threads and other causes individually smaller than the completed effects.
+
+**Reply to the second inference, from commonality (*samanvaya*).** The Sāṃkhyas argue that *sattva* and the other qualities persist in the effects, such as pleasure, and therefore must be their underlying cause. Svāmi replies: potness (*ghaṭatva*) continues in every pot, yet potness is not thereby the cause of a pot. Thus the argument fails. Furthermore, the characteristics common to the unmanifest and manifest are properties such as substantiality (*dravyatva*), and even the Sāṃkhyas do not accept these as the causes of the manifest and unmanifest. Otherwise substantiality and the like would have to be enumerated as additional principles.
+
+The Sāṃkhya may say that, just as clay continues in different clay vessels and causes them, *mahat* and the other entities arise from *prakṛti* constituted by *sattva* and the other continuing qualities. This too fails. The abstract “clayness” that continues in all pots is not itself regarded as their cause. The clay-substance present in one vessel is different from the particular clay-substance present in another. Thus one cannot speak of one numerically identical clay persisting in all products in the required manner.
+
+Another inference is:
+
+> महदादिकं एकोपादानकम्, एकरूपान्वितत्वात् ।
+
+“*Mahat* and the other entities have one material cause, since one common character pervades them.”
+
+What is meant by “one character”? Svāmi asks. If it means agreement in every respect, there would cease to be different principles called *mahat* and *ahaṃkāra*. If it means agreement only in some respect, a pot and a cloth also have such agreement, and one would have to admit a cause–effect relation between them. If all the principles are said to arise directly from a single cause, there would be no ordered sequence of creation, and the specific rules that clay is the material cause of pots and threads of cloth would be lost. If *prakṛti* is directly the cause of absolutely everything, it would also have to be taken as the direct cause of a pot. If the claim is instead that *mahat* and the subsequent principles arise from *prakṛti* indirectly, through stages, there is no conflict with the Vedāntins. They too teach, on scriptural authority, that the principles emerge in sequence from *prakṛti*.
+
+A further question may be raised. Pleasure, pain, and bewilderment are established in experience through cognitions such as:
+
+> अहं सुख्यामि । अहं दुःख्यामि । अहं मुह्यामि ।
+
+“I am happy; I suffer; I am bewildered.”
+
+Effects such as pleasure and pain point to corresponding causes. Objects such as pots produce liking, dislike, or distress in different persons at different times. Such features of objects, it may be argued, arise from their diverse constituents *sattva*, *rajas*, and *tamas*. Does that not establish *prakṛti* as composed of those qualities?
+
+The answer is that without the assistance of scripture one cannot establish the cause of *mahat* and the other principles. It is possible to account for effects through perceptible and imperceptible causes without separately postulating *sattva* and the other qualities. Why construct them merely through inference? The statement of the author of the *Śrībhāṣya* that *sattva* and the rest are known through their effects does not mean that they are inferred independently from their effects. Scripture teaches them as the causes of pleasure and related experiences. The author of the *Śrībhāṣya* was expounding that scripturally established causal relation, not claiming that inference independently discovers it.
+
+If one tries to establish the threefold *prakṛti* by inference alone, a further entity must be postulated to explain why one particular quality becomes predominant (*unmeṣa*) at one time rather than another. If another entity is said to activate that entity, infinite regress (*anavasthā*) follows. One would again have to ask why the second agent acts at precisely that time and invent a further cause. Consequently a merely speculative inference cannot secure the proposed qualities; indeed, the order of creation could be explained without such an inference. And if *prakṛti* is simply the three distinct qualities *sattva*, *rajas*, and *tamas*, how could the material cause of the world be described as one rather than three?
+
+**Reply to the third inference, from causal power.** The Sāṃkhyakārikā gives **शक्तितः प्रवृत्तेः**, “because operation proceeds from power,” as its third reason for the existence of unmanifest *prakṛti*. The inference is formulated:
+
+> महदादिकं शक्त्यधीनं सत् प्रवर्तते, कार्यत्वात् ।
+
+“*Mahat* and the other entities begin functioning dependent upon causal power, since they are effects.”
+
+In the world, effects such as pots arise through the powers of their causes. The cause's power with respect to *mahat* is said to be its unmanifest condition. Thus *mahat* acts through the power of its cause, *prakṛti*.
+
+Take an example: oil exists in sesame seeds. Sesame has the causal capacity to produce oil. That causal capacity is the oil in an unmanifest state (**अनभिव्यक्तं तैलम्**). Likewise the power of the unmanifest *prakṛti* is *mahat* in an unmanifest state (**अनभिव्यक्तमहत्तत्त्वम्**). Since effects such as *mahat* cannot function without causal power, Sāṃkhya maintains that the *prakṛti* possessing that power is established.
+
+Svāmi rejects this position. Is the oil unmanifest in the sesame distinct from the sesame, or not? If it is distinct, just as sesame is one thing and the oil considered its power is another, *prakṛti* as unmanifest would be distinct from its causal power or its condition of unmanifestness. This would contradict the Sāṃkhya enumeration of only twenty-five principles, for the separately counted power would increase the number beyond twenty-five.
+
+If the power called unmanifestness is not distinct from the unmanifest, the analogy with sesame and oil becomes inapplicable, since the oil and the sesame are admitted by all to be different things.
+
+The Sāṃkhyas may object: curds arise from milk, and the two are one substance under transformation. They are not different in the manner of sesame and oil. Likewise, *avyakta* and *mahat* are nondifferent, and the power of the unmanifest is just *mahat* nondifferent from it. Thus the unmanifest cause of all products is established.
+
+The answer is: if such is the reasoning, why should one admit subtle elements (*tanmātras*) and the other principles, since only ether, air, fire, water, and earth are accessible without the aid of scripture? Moreover, if one goes on inferring further and further subtle causal entities from the assumed powers of their immediate effects, one may postulate a subtler cause of the unmanifest itself, and there is no end to the construction. Hence the inference based on **शक्तितः प्रवृत्तेः** is unsound.
+
+**Reply to the fourth inference, from differentiation and nondifferentiation.** The last part of the cited Sāṃkhyakārikā is:
+
+> कारणकार्यविभागादविभागाद्वैश्वरूप्यस्य ।
+
+On this basis the Sāṃkhyas claim that unmanifest *prakṛti* is the cause of the world. But the established doctrine is that *prakṛti* and *mahat* are known through the means of proof consisting of revelation, Smṛti, and so forth.
+
+The Sāṃkhyas say that, just as a child emerges from the mother's womb, pots and similar things emerge from clay. In emerging they become distinct or separated (*vibhāga*), and in disappearing they lose their separation (*avibhāga*): the pot and its like return to the clay that was their cause. From this, they argue, we learn that the universe as an effect must have a cause connected with its differentiation and reunion. The inference may be expressed as:
+
+> विश्वं साक्षात् परम्परया वा स्वभागविभागप्रतिसम्बन्धि किञ्चित्कारणकम् ।
+
+“The universe has some cause corresponding to the separation and union of its parts, directly or through a causal series.”
+
+This inference is not valid. Clay is related to the differentiation and nondifferentiation of pots and similar effects, but the same account does not apply to the production of cloth from threads. Separation from a cause means that some portion of the material cause abandons its previous configuration and takes on a different configuration, becoming distinct from the former. That is how a pot is separated from clay. Its return to nondifferentiation is its becoming clay again. One cannot describe the relation between threads and cloth in exactly that fashion.
+
+Furthermore, can such an inference establish an unmanifest cause of *mahat*, *ahaṃkāra*, and the other entities? Those entities are established by scripture; hence their cause, the unmanifest, is also established by scripture. Inference is therefore not needed. If *mahat* and the other principles were not known from scripture, they could not even be supplied as the subject (*pakṣa*) of an inference from which one intends to establish their cause. Thus entities such as *prakṛti* are to be learned through scripture itself.
+
+**Closing interpretation of the verse.** The first two quarters teach that *prakṛti*, *mahat*, *ahaṃkāra*, the five subtle elements, and the eleven sense faculties are known from scripture alone. The last two quarters describe the sequence of creation from *prakṛti* and its subsequent manifestations.
+
+**स्वच्छन्देनागमेन प्रकृतिमहदहंकारमात्राक्षसिद्धिः** means that independent revelation establishes *prakṛti*, *mahat*, *ahaṃkāra*, the subtle elements, and the senses. **नाध्यक्षेणाप्रतीतेः** means that they cannot be established through direct perception because they are not directly perceived by anyone. **न पुनरनुमया व्याप्तिलिङ्गाद्यसिद्धेः** means that they cannot be known through inference: an inference requires an invariable relation (*vyāpti*) between the reason and what is to be proved, along with a valid inferential mark (*liṅga*), neither of which has been demonstrated here.
+
+One may ask why Svāmi separately mentions *liṅga* when the absence of an established *vyāpti* already makes the reason ineffective. Some of the Sāṃkhya arguments lack a reason altogether; in others a proposed reason is present but an invariable concomitance is lacking. The **आदि** in **लिङ्गादि** indicates the further absence, where relevant, of a properly established subject (*pakṣa*) or example (*dṛṣṭānta*).
+
+*Prakṛti* contains the qualities *sattva*, *rajas*, and *tamas*. *Mahat* arises from *prakṛti*. According to which of those qualities comes to prominence at a given moment in *mahat*, an *ahaṃkāra* of the corresponding type arises. When *sattva* becomes prominent in *mahat*, the resulting *ahaṃkāra* is sāttvika.
+
+**प्राच्यात्**, “from the first,” means that the eleven senses (**अक्षाणि**) emerge from the sāttvika *ahaṃkāra*. **परः**, “the other or last,” refers to the tāmasa *ahaṃkāra*, which **मात्राः प्रजनयति**, “produces the subtle elements.” **मध्यमस्तु**, “the middle one, however,” is the rājasa *ahaṃkāra*, and **उभयार्थः** means that it functions as an auxiliary cause for both of the other productions. The word **तु**, “however,” marks the difference of the rājasa variety.
+
+Although Svāmi Deśika expounds the Sāṃkhya position and its extensive refutation at length in the *Sarvārthasiddhi*, the present Tamil account explains only some of those matters.
+</details>

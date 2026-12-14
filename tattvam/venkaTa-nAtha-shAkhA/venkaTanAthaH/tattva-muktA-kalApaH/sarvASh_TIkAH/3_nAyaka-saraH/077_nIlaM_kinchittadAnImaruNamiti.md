@@ -297,3 +297,76 @@ title = "077 नीलं किञ्चित्तदानीमरुणम
 [[त च|तच् च]] विरोधाभावात् युज्यत एवेति ॥  
 इति सर्व-शक्तित्व-स्थापनम् ॥ ७७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.222. Nāyaka-sara, verse 77**
+
+**Mūla — Devanāgarī**
+
+> नीलं किंचित्तदानीमस्यामिति न खल्विन्द्रजालादृतेऽद्धा  
+> नो चेदेवं विरोधः क्वचिदपि न भवेत् कश्च जैनेऽपराधः ।  
+> तस्मादीशो विरुद्धद्वितपमघटयन् सर्वशक्तिः कथं स्यान्मैवं व्याघातशून्येष्वनितरसुशकेष्वस्य तादृक्त्वसिद्धेः ॥ ७७ ॥
+
+**Translation of the verse**
+
+“At the very same moment a thing cannot truly be both blue and red except through magic; otherwise contradiction would never arise anywhere, and what offense could be found with the Jains? Since the Lord does not bring about contradictory pairs, how can He be omnipotent?” Not so: omnipotence means His capacity to do whatever is coherent and is beyond the powers of others, not an obligation to actualize what is intrinsically contradictory.
+
+**Translation of Vedānta Deśika's commentary**
+
+Someone wishing to deny the Lord's omnipotence first offers an unmistakable example of contradiction: one and the same thing cannot be **blue** and **red** in the same respect and at the same time. A person deluded by conjuring might believe otherwise, but such a conjunction cannot actually occur. If this principle of contradiction is denied, no logical objection or debate could have force. There would be no grounds for rejecting the sevenfold contradictory predication adopted in some Jain accounts, and one could no longer find fault with the Jains for it.
+
+The objector then asks how the Lord can be all-powerful if He cannot actualize such contradictions. Power always has a **possible object**, whereas a genuinely contradictory state of affairs is not a possible object. Thus, if omnipotence meant making the impossible possible, it seems it could never be affirmed.
+
+The author answers that this objection misconstrues the intended assertion. We do not say that God is omnipotent because He produces contradictions. We say that He can accomplish **every genuinely possible task**, including things that no other agent could achieve. That is the omnipotence intended by scriptural testimony. It is entirely coherent and has no need to cancel the principle of contradiction. Thus ends the establishment of omnipotence (verse 77).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 77, opening portion — Omnipotence and seemingly incompatible properties**
+
+The next challenge concerns omnipotence. Can the Lord cause something blue to be red **at that very same moment**? If he cannot, it is alleged that his power is limited. If he can, the objection continues, he would have to make genuinely incompatible properties coexist in a way that ordinarily seems impossible, rather than merely creating a magical appearance of one colour as another.
+
+The commentator introduces the issue by distinguishing real possibilities for the exercise of power from a formula that merely places mutually contradictory conditions together. A demand to realize incompatible predicates as such is not obviously a genuine task whose nonperformance would count as lack of power. The fuller answer is developed beyond the end of the present portion.
+
+The objection is pressed further. If the Lord could make a thing really blue and really red in the very same respect and at the very same time, then distinctions which appear contradictory would no longer be contradictory at all. The Jain philosophers, who maintain the possibility of predicating conflicting characteristics under different conditions, would then seem to be vindicated even in formulations the objector considers unacceptable. Yet if the Lord cannot bring the supposed contradictory state into being, how could he be omnipotent?
+
+The commentator answers that *omnipotence* means the ability to accomplish whatever is genuinely possible and free from intrinsic contradiction, including what no other being can accomplish. It does not mean the production of a logically self-contradictory condition precisely as a contradiction. Asking why a mutually impossible combination is not achieved does not identify a limitation on power.
+
+Another question takes the form: if the Lord is omnipotent, why has he not produced horns on a hare? The reply distinguishes **possessing a power** from **choosing to use that power in a particular, pointless fashion**. A person may be perfectly capable of putting dirt into his own mouth, yet ordinarily does not do so. It would be an irrational question to claim that his refraining proves he lacks the bodily ability. Likewise the Supreme is no madman who must realize every arbitrary suggestion made by an objector. The orderly nature of his actions and his not producing purposeless contradictions are excellences, not defects. So the objection against omnipotence is rejected, and verse 77 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.77 — Omnipotence does not mean making contradictions true**
+
+**Sanskrit mūla**
+
+> नीलं किञ्चित् तदानीं अरुणमिति न खल्विन्द्रजालात् ऋतेऽद्धा  
+> नो चेदेवं विरोधः कचिदपि न भवेत्, कश्च जैनेऽपराधः ।  
+> तस्मात् ईशो विरुद्धद्वितयमघटयन् सर्वशक्तिः कथं स्यात्?  
+> मैवं व्याघाततशून्येष्वनितरसुशकेष्वस्य तादृत्तवसिद्धेः ॥ ७७ ॥
+
+**English translation of the verse**
+
+A thing that is blue cannot at that very moment truly be red, except as an appearance produced by magic. If this were not so, contradiction would nowhere exist, and what fault could then be found with the Jain doctrine? One may therefore ask: if the Lord cannot bring two mutually contradictory states together, how can He be omnipotent? Not so. His omnipotence is established by His power to accomplish, among things free from contradiction, what no one else can accomplish.
+
+**English translation of the commentary**
+
+The preceding verse showed that there is no difficulty in ascribing omniscience to Īśvara. This verse answers the objection that omnipotence cannot coherently belong to Him.
+
+A single object may, through magical illusion, appear at one and the same time to be both blue and red. But without such an illusion the same object cannot truly possess two mutually contradictory colors at the same time. Even in a magical display, the two opposed characteristics are not both really present in the same object; they are only apprehended as though they were.
+
+If mutually contradictory characteristics could really coexist in the same locus at the same time, there would be no genuine opposition between a positive state and its negation. Yet contradiction precisely means that two opposed states cannot coexist in the same locus at the same time.
+
+If this principle of contradiction is abandoned, then there would be no basis for Vedāntins to criticize the Jains for ascribing mutually opposed characteristics to a single thing. Therefore the opposition between a state and its negation, and more generally between genuinely contradictory properties, must be admitted.
+
+The objection then presses the consequence. If two mutually contradictory properties cannot be united in one locus, then even Īśvara cannot make them coexist. If there are things that He cannot do, how can He be called omnipotent? In what respect would such a Lord be different from limited beings like ourselves?
+
+The answer is that Bhagavān does not unite genuinely mutually contradictory properties or entities in one and the same respect. The Siddhānta never claims that He does. There is therefore no conflict with the law of contradiction.
+
+His omnipotence consists in His accomplishing all things that are intrinsically free from contradiction, including extraordinary acts that no other being has the power to accomplish. This is the omnipotence established by scripture. The inability to make an incoherent contradiction into a real state of affairs is not a deficiency in divine power.
+</details>

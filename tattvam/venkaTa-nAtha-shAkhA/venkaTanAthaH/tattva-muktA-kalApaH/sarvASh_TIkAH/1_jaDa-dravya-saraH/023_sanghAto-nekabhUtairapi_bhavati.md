@@ -840,3 +840,156 @@ title = "023 सङ्घातोऽनेकभूतैरपि भवति
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.23. Aggregates containing more than one element**
+
+**Mūla — Devanāgarī**
+
+> संघातोऽनेकभूतैरपि भवति यथा ह्येकभूतस्य भागैर्
+> देहादिः पञ्चभूतात्मक इति निगमाद्युक्तिभिश्च प्रसिद्धम् ।
+> न त्वेवं संकरः स्याद्व्यवहृतिनियमस्सूत्रितस्तारतम्याद्
+> देहादौ येन भूतान्तरयुजि भवतो भौमतादिव्यवस्था ॥ २३ ॥
+
+**Translation of the mūla**
+
+An aggregate may arise from several different elements, just as it may arise from parts of a single element. Scripture and other authorities establish that a body and the like consist of the five elements. This does not produce an illicit mixture [of distinct elemental kinds]. The restriction governing ordinary designations has been explained in the sūtras in terms of relative predominance; thus even you classify a body and the like as earthly and so forth although other elements are present in them.
+
+**Translation of the author's commentary**
+
+There is yet another supposition to be rejected. According to it, although bodies and the like contain several different elements—earth, water and so on—only one element constitutes the material cause and the other elements are merely associated with it. The author refutes this by “an aggregate.” If one holds the doctrine of a composite whole, must one restrict each such whole to a single material nature, or need one not? Under the aggregate theory everything which constitutes the observed assembly serves as its material constituent, according to what is perceived.
+
+Nor can the aggregation of heterogeneous elements be denied: that would conflict with observation and even with the opponent's own doctrine. Otherwise, how could the opponent attribute gravity and similar properties to gold and the like, which he considers to belong to the category of fire? Furthermore the *Garbha Upaniṣad* speaks of the body as consisting of the four types of food, with the threefold combination of elements employed in differentiating names and forms:
+
+> त्रिवृत्करणं नामरूपव्याकरणार्थं चतुर्विधाहारमयं शरीरम् ।
+
+“The body, constituted from the four types of food, is connected with the threefold combination of elements for the differentiation of names and forms.”
+
+Likewise traditional texts state:
+
+> पञ्चभूतात्मकं वपुः ।
+
+“The body is constituted of the five elements.”
+
+This is what is intended by “the body and the like.” As with the apparent unity of a tree formed through the interweaving and growth of saplings of different kinds, one could think that a whole composed of different elements would be incompatible with those different elemental kinds. To prevent this suggestion the verse states, “but not thus.” The word *evam* may refer to the reason already given: no unprecedented substance arises. Even on the account which posits a newly produced whole, however, it does not follow that the categories become improperly mingled: a composite entity different from both its kinds of components is possible, as illustrated by Narasiṃha, and the opponent too admits a variegated colour over and above the component colours.
+
+This also answers the objection: how can something produced from members of one class belong to a different class? For even the opponent accepts that a thing not belonging to the class “thread” can be produced from things which do belong to it. Or let earthhood, waterhood and the others all be present in a single aggregate. What harm follows? Observation and non-observation themselves prevent overextension, just as they govern situations where supposedly mutually exclusive distinguishing conditions are discussed as occurring together.
+
+But it may be asked: in a body composed of all five elements, how can the name of only one element be used? And how can there be a regularity in the particular practical effects belonging to each? You yourself distinguish bodies dominated by earth and those dominated by water, even though they contain other elements. How, further, are specific descriptions such as “earth is its body” to be understood in the mantras and explanatory passages of scripture?
+
+This is answered by “the rule governing designation.” The principle has been formulated in the sūtras:
+
+> वैशेष्यात्तु तद्वादः ।
+
+“But that designation is made because of its special predominance.”
+
+And:
+
+> त्र्यात्मकत्वात्तु भूयस्त्वात् ।
+
+“But [the designation proceeds] because of threefold constitution and predominance.”
+
+With “in bodies and the like,” the author puts an objection back to the opponent. The word “whereby” refers to relative predominance. Even according to him, heaps consisting of heterogeneous things, which do not produce an independent composite whole, are called by the predominant member, as common usage demonstrates. And in cots and gateway towers produced from different kinds of wood, stone and so on, a particular class-name is assigned according to the relevant constituents. If a separate composite whole is not produced even there, our position is confirmed for all such cases.
+
+> विभागादविभागाच्च भूतभौतिकभेदधीः । सत्येव यदि वा द्रव्ये सिद्धसाध्यदशाद्वयात् ॥
+
+“The cognition of difference between elements and elemental products can arise from separation and nonseparation—or within a single existing substance, from the two conditions of being already established and being yet to be produced.”
+
+> एकत्वं च बहुत्वं च मृत्पिण्डकरकादिवत् । समष्टितव्यष्टिनीत्यैव त्रिगुणे वदति श्रुतिः ॥
+
+“Scripture speaks of unity and multiplicity in the three-guṇa substance according to the distinction between the collective and the individual condition, as in a lump of clay and its pitchers and other products.”
+
+> ईदृक्सत्कार्यवादश्च वैदिकैः परिगृह्यते । द्रव्यस्य पूर्वसिद्धस्य साध्यावस्थाविशेषतः ॥
+
+“This is the doctrine of the preexistence of the effect accepted by those who follow the Veda: a previously existing substance acquires a particular state yet to be brought about.”
+
+But if the substance has eternally existed, the opponent asks, how can there be a product at all once the Sāṅkhya interpretation is rejected? The newly arising state was not previously present. How, then, can we maintain the doctrine of the effect's preexistence? In this way: it is the substance, which did previously exist, that is a product in the guise of its qualification by a different state. Both common and Vedic ways of speaking are established on precisely that basis. Thus ends section 23: the constitution of bodies and similar things from the five elements.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 23 — Why a body is called ‘earthy’ although made from all five elements (scans 39–40)**
+
+Here an objection is anticipated. If a body is a combination of the five elements, what justifies calling it an “earthy” or *pārthiva* body? The opponent thinks that admitting an additional whole would solve this difficulty: the body as a separate whole could be designated earthy while the other constituents are subsidiary.
+
+**Recoverable portions of the Sanskrit mūlam:**
+
+> ... नैकभूतैरपि भवति यथा ह्येकभूतस्य भागैः ।  
+> देहादिः पञ्चभूतात्मक इति निगमाद्युक्तिभिश्च प्रसिद्धम् ॥
+
+*[The first quarter and the continuation require collation; only legible segments are reproduced here.]*
+
+**Translation:** Just as an aggregate can arise from portions of a single element, so too it can arise from several elements. Scripture and reasoning establish that the body and similar things are composed of all five elements.
+
+**Translation of the Subodhinī.** There is no difficulty. Just as many particles of earth may constitute the aggregate known as a pot or other earthen object, so parts of different elements can constitute a single aggregate. Earth, water, fire, air, and ether come together into a particular configuration that bears the name “body.” Although pots and cloth are composed of the earth element, they receive different names by reason of the ways in which their material is arranged. A body can accordingly be constituted by the five elements and yet receive its own distinctive designation.
+
+That bodies and similar things are *pañca-bhūtātmaka*, composed of five elements rather than earth alone, is affirmed by scripture, including a passage of the *Garbha Upaniṣad* beginning with an expression of the form *pañcātmakaṃ ...* [quotation not fully recoverable from this impression], and by ordinary reasoning.
+
+Nor does the combination of the five elements cause an illegitimate confusion among the classes “earthhood,” “waterhood,” and the rest. The elements retain their appropriate characteristic qualities in the composite. Their practical designation is governed by predominance (*tāratamya*): since earth is the chief constituent of our gross body, we ordinarily call the body “earthy,” even though the other elements are also present. The principle is expressed by the sūtra:
+
+> वैशेष्यात्तु तद्वादः ।
+
+**Translation:** “But that designation is used because of predominance [or a distinctive preponderance].”
+
+The meaning is that, although fivefold combination results in the participation of all five elements in gross things, the object is designated according to the element most prominent within it. The same rule must be accepted by the Vaiśeṣika. They too call the body earthy in spite of the acknowledged presence of the other elements, holding that earth alone is the material cause and the rest serve as auxiliaries, because earth predominates. If, instead, one takes the five elements as constituents of the material cause, the predominance of earth explains the usage equally well. There is no defect in the account. This concludes verse 23.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.23 — Bodies arise from the five elements, not earth alone**
+
+**Mūla**
+
+> संघातो नैकभूतैरपि भवति यथा ह्येकभूतस्य भागैः देहादिः पञ्चभूतात्मक इति निगमाद्युक्तिभिश्च प्रसिद्धम् ।  
+> न त्वेवं संकरः स्यात् व्यवहृतिनियमः सूत्रितः तारतम्यात् देहादौ येन भूतान्तरयुजि भवतो भौमतादिव्यवस्था ॥ २३ ॥
+
+**Translation of the verse**
+
+An aggregate may arise from several different elements, just as it arises from parts of a single element. Scripture and reasoning alike establish that bodies and similar things consist of the five elements. This does not produce an illicit mixture of incompatible classifications, because ordinary designation is regulated by predominance, as taught in the aphorisms. Thus even a body associated with other elements is consistently described as earthy, and so on.
+
+**Translation of the commentary**
+
+Up to the preceding verse it was established that there is no separate whole beyond the parts. In this verse Svāmi refutes the Vaiśeṣika claim that the human body is produced materially from the earth-element alone, with the other elements merely joined to it. According to Vedic doctrine all five elements are material causes of the body. Just as parts of earth are present in it, so are the constituent portions of other elements. Thus all five contribute materially.
+
+Our doctrine may be described as that of an aggregate (*saṃghāta-vāda*). Just as parts of the same element combine as an object, portions of differing elements can come together to form the aggregate called a body. The Veda and other means of knowledge declare the body to be constituted of five elements (*pañcabhūtātmaka*).
+
+**Objection.** If the body is not earth alone, does this not cause *sāṅkarya*, the confusion of mutually incompatible universal natures? *Sāṅkarya* occurs when two opposed generic properties are attributed to one substratum. Being earth and being water are mutually opposed and are found in different entities. Attributing both to a single body would therefore introduce confusion. No such difficulty arises for the logicians, who admit only earthness in the human body, not waterness and the other elemental natures. Does this not invalidate our position?
+
+**Answer.** We do not propose that a fresh substance, independently distinct from its constituents, is produced. If such a new whole were the subject of mutually opposed characteristics of earth and water, confusion might indeed follow. We call the conjoined presence of earth together with the remaining elements the body. Each elemental component continues to have its own elemental nature. Therefore incompatible properties are not predicated of one and the same constituent, and *sāṅkarya* does not arise.
+
+Although things contain more than one elemental kind, they are conventionally designated “earth,” “water,” “fire,” and so on according to the predominance of the relevant constituent. This is taught by the *Brahma-sūtras*:
+
+> त्र्यात्मकत्वात्तु भूयस्त्वात् । वैशेष्यात्तु तद्वादस्तद्वादः ।
+
+“Yet because of their threefold [elemental] composition, and because of predominance [there is such designation]. But that manner of speaking is due to the distinctive predominance; that manner of speaking indeed.” [**Textual note:** The source runs the sūtra quotation together as **त्र्यात्मकत्वात्तु भूयस्त्वात् वैशेष्यात्तु तद्वादस्तद्वादः**; punctuation here separates the expressions without adding material.]
+
+Your own system also invokes degrees of predominance. You regard the body as earthy, but when all five elements—earth, water, fire, air, and ether—are present before bodily formation, why say that earth alone produces the body? You must answer that the others are associated with earth in lesser measure and that earth predominates. We use the same explanation for calling a five-element body “earthy”: the earthly portion is greater.
+
+Svāmi further condenses the teaching of verse 23 in three verses:
+
+> विभागादविभागाच भूतभौतिकभेदधीः ।  
+> सत्येव यदि वा द्रव्ये सिद्धसाध्यदशान्वयात् ॥ १ ॥
+
+“Distinct cognitions of elements and of elemental products arise from separation and non-separation; alternatively, although the substance remains real and one, they arise from its association with a state already realized and a state yet to be realized.”
+
+> एकत्वं च बहुत्वं च मृत्पिण्डकरकादिवत् ।  
+> समष्टिव्यष्टिनीत्यैव त्रिगुणे वदति श्रुतिः ॥ २ ॥
+
+“As with a lump of clay and the various vessels made from it, scripture speaks of unity and plurality in the three-guṇa substance according to the distinction between collective and distributed condition.”
+
+> ईदृक् सत्कार्यवादश्च वैदिकैः परिगृह्यते ।  
+> द्रव्यस्य पूर्वसिद्धस्य साध्यावस्थाविशेषतः ॥ ३ ॥
+
+“And it is this sort of doctrine of the preexistence of the effect that Vedic authorities accept: a substance already existent acquires a distinctive state which is brought about.”
+
+Their purport is the following. No entities altogether different from the elements, such as ether, arise. The elements themselves enter the states in which we encounter such objects as pots and cloths. **Question.** If so, why do we have distinct cognitions of an element (*bhūta*) and its elemental product (*bhautika*)? How is one and the same substance apprehended differently? The first verse answers: earth as an element is an aggregate of constituent things; a pot may be made by separating and reconstituting material from that aggregate. Accordingly the element and elemental product are differentiated in our cognition. Equally, we may call one substance an element on account of its prior state and a product on account of a newly attained state.
+
+A mass of clay can be counted as one, and when made into pots and lamps the resulting objects can be counted as many. Such differences in their conditions account for altered descriptions even though the material is one. The second verse supplies another illustration: the elements before *pañcīkaraṇa* are spoken of under the collective condition (*samaṣṭi*), and those after their differentiation under the individual or differentiated condition (*vyaṣṭi*). Thus the names vary because their states vary. This is precisely the *satkāryavāda* accepted by Vedic thinkers: an existent substance attains a new state, and that is termed an effect.
+
+**Question.** If substance preexists and is enduring, how does your position differ from that of the Sāṃkhyas, who are also *satkāryavādins*? They say that the effect, already existing, subsequently becomes manifest (*abhivyakta*). You say that a new state arises in a preexistent thing and that the thing is then called an effect. Is there a substantial difference? Moreover, if the state called being an effect is newly produced, could not you also be called adherents of *asatkāryavāda*?
+
+**Answer.** The substance which existed earlier is subsequently called an effect insofar as it has acquired another state. The previously existent substance itself receives the designation “effect”; hence it is entirely appropriate to call this *satkāryavāda*. The fact that a state is newly attained does not turn our position into *asatkāryavāda*. The *Śrībhāṣya* explains this at greater length.
+</details>

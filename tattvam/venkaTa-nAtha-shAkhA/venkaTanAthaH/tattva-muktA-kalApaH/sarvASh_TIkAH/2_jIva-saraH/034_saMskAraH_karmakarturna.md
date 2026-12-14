@@ -503,3 +503,78 @@ title = "034 संस्कारः कर्मकर्तुर्न"
 सूत्राण्य् अत्र 'आवृत्तिर् असकृद् उपदेशाद् इत्यादीनि' ॥ ३४ ॥  
 इति विद्यायाः कर्म-कर्तृ-संस्कारत्व-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.104. Liberating meditation is not merely a consecration of the performer (verse 34)**
+
+**Mūla — Devanāgarī**
+
+> संस्कारः कर्मकर्तुर्न भवति विहितं मुक्तये ज्ञानमन्यन्नाप्येतत्कर्मणोऽङ्गं न च सकृदसकृत्त्वाप्रयाणानुवृत्तम् ।  
+> अङ्गं तस्यासनाद्यं प्रणिधिसमुचितौ देशकालप्रभेदावित्याद्यं साङ्गयोगप्रकरणविततं सूत्रभाष्यादिषूक्तम् ॥ ३४ ॥
+
+**Translation of the mūla**
+
+The liberating knowledge prescribed in scripture is not a mere refinement of the performer of rituals. It is something different, and is not a subordinate component of ritual either. Nor is it performed once: it is repeated until life's end. Sitting posture and other practices assist it, while particular places and times are appropriate to concentrated contemplation. This complete discipline is explained in aphorisms, commentaries, and related texts.
+
+**Translation of the author's commentary**
+
+Some say the individual performing ritual is sanctified by knowledge of himself obtained through Vedic recitation, and the Upaniṣads praise only that sanctified performer and that knowledge. “Not a refinement” rejects this. “Different knowledge prescribed for liberation” provides three lines of distinction. Ordinary propositional knowledge produced by a sentence is not directly enjoined, since it may arise through investigation without an injunction and is not itself the liberating cognition, as will be shown. The injunction concerns a distinct form of knowledge, worshipful meditation, different from understanding the meaning of a sentence and directed beyond the individual self.
+
+One might object that action and knowledge are mentioned together as means of attaining God; if rituals are auxiliaries of knowledge, why not conversely make knowledge an auxiliary of ritual? “Not a component of ritual” rejects the inference. Mere co-mention does not establish subordination; one must have a genuine principle assigning one to the other. “Nor once” adds that this meditative knowledge is repeatedly cultivated, unlike a single act of ritual consecration. It cannot be limited to repetition within a single day, for scriptural passages enjoin meditation up to death:
+
+> प्रायणान्तमोङ्कारमभिध्यायीत ।
+
+“One should meditate on the syllable Om until departure.”
+
+> स खल्वेवं वर्तयन् यावदायुषम् ।
+
+“Conducting himself in this way as long as he lives ...”
+
+If contemplation is continuous, ought it to be obligatory even while walking and performing other activities? “Sitting and so forth” explains that continuous uninterrupted recollection is maintained in a sitting posture; when moving, rules of continued remembrance operate with intervals. “And so forth” includes keeping the trunk, neck, and head straight. “Concentrated attention” is singleness of mind; corresponding accessory practices include peacefulness and fearlessness. Aphorisms beginning with the requirement of repetition because scripture teaches it repeatedly discuss these conditions. [End of verse 34: Knowledge is not a mere consecration of a ritual agent.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 34 — Vedānta is not a mere subsidiary to Vedic ritual (scans 133–134)**
+
+Some non-theistic Mīmāṃsakas argue that the Upaniṣadic statements about knowledge are intended to make a performer of ritual more fit for prescribed actions. On their account the passages do not establish a separate, supreme Brahman as a final end; terms such as “supreme Brahman” can be interpreted as referring to the individual agent who has gained a high condition through repeated rituals. Knowledge of this agent's true character is then treated as a purification or qualification of the sacrificer, and the Upaniṣads become subsidiary to the ritual portion of the Veda.
+
+The commentator rejects this reversal. Knowledge specifically enjoined for liberation cannot be reduced to a quality acquired by a ritual performer for some different ritual objective. An action appointed for a definite result cannot, simply on the opponent's wish, make an independently enjoined and differently directed contemplation its own accessory. Further, the meditation under discussion is not completed by a single act like an individual sacrifice. It is repeatedly pursued for the remainder of the embodied life, until the self leaves its body. The repetition and continuity are part of its prescribed nature.
+
+It also has its own supporting practices. The extended teaching of yoga identifies posture, disciplines of concentration, and favorable differences of time and place as accessories for the sustained meditation. These are explained in the sūtras, commentaries, and other authoritative expositions. They provide a framework appropriate to an ongoing spiritual discipline rather than a mere ritualist's occasional preparation.
+
+Though the earlier and later Mīmāṃsās form one connected scriptural inquiry, this unity does not make the final teachings on Brahman subordinate to earlier ritual commands. Rather, actions taught in the prior portion can become means assisting the higher contemplation. The Brahman presented in the Upaniṣads is radically distinct from the finite agent and is himself the highest human goal; he is not simply that finite sacrificer rewarded with an elevated station. Thus the Upaniṣads are not an appendage to ritual, and the liberating knowledge enjoined there is not an incidental qualification of ritual agency. The precise way in which ritual becomes an accessory to Brahma-vidyā is treated next. Verse 34 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.34 — Liberating knowledge is repeated upāsanā, not a ritual qualification**
+
+**Sanskrit mūla**
+
+> संस्कारः कर्मकर्तुः न भवति विहितं मुक्तये ज्ञानमन्यत्  
+> नाप्येतत् कर्मणोऽङ्गम्, न च सकृत्, असकृत्वाप्रयाणानुवृत्तम् ।  
+> अङ्गं तस्याऽऽसनादि प्रणिधिसमुचितौ देशकालप्रभेदौ  
+> इत्याद्यं साङ्गयोगप्रकरणविततं सूत्रभाष्यादिषूक्तम् ॥ ३४ ॥
+
+**English translation of the verse**
+
+“The knowledge enjoined for liberation is not merely a refinement or consecrating cognition of the ritual agent; it is a distinct knowledge whose purpose is liberation. Nor is that knowledge merely a limb of ritual action. Nor is a single occurrence sufficient: it is to be repeated continuously until departure from the body. Its auxiliaries include posture and the like, and distinctions of place and time suitable for concentration. These and the other limbs are elaborated in the section on yoga with its auxiliaries and are taught in the Sūtras, the Bhāṣya, and related works.”
+
+**English translation of the commentary**
+
+Some thinkers, represented here by Kumārila Bhaṭṭa, argue that the performer of Vedic karma studies the Veda and thereby acquires knowledge of himself as the ritual agent; this knowledge merely refines or qualifies the agent, and the Upaniṣads praise that agent and such cognition. Svāmi rejects this interpretation.
+
+The knowledge taught in the Upaniṣads is not a mere *saṃskāra*, a cognitive refinement of the ritual performer. It has a different object and a different purpose: it is knowledge of the Supreme prescribed for liberation. Nor is it simply an auxiliary to ritual action.
+
+The verse's words **अन्यत्**, “different,” **विहितम्**, “enjoined,” and **मुक्तये**, “for liberation,” supply three distinct reasons for rejecting the idea that Upaniṣadic knowledge merely qualifies the ritual agent. The detailed argument is found in the *Puruṣārthādhikaraṇa*.
+
+A further point is that merely hearing a sentence and obtaining a one-time cognition of its meaning cannot itself be the enjoined liberating act. Cognition caused immediately by a sentence is not something one can simply command to occur. What scripture enjoins is sustained upāsanā. Therefore a single cognition does not suffice; the meditation is to be repeated again and again and continued until the end of life.
+
+The practice has its own auxiliaries: proper posture, a place and time suited to mental steadiness, and other disciplines that facilitate concentrated meditation. These are explained in the Brahma-sūtras - for example in the section beginning **आसीनः संभवात्**, “seated, because that is possible” - and in Śrībhāṣya and related works. Thus the Upaniṣadic teaching concerns a structured, repeated yogic contemplation directed toward liberation, not an incidental cognition subordinated to ritual.
+</details>

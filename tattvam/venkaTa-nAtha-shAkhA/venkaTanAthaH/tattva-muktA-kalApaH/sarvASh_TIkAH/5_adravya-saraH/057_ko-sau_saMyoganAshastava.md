@@ -177,3 +177,69 @@ title = "057 कोऽसौ संयोगनाशस्तव"
 सर्वे ऽपि वादिन इत्थम् एव खलु भावाभाव-विवेकं परिकल्पयन्तीति भावः ॥  
 इति संयोग-नाश-रूप-शोधनम् ॥ ५७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.417. Guṇa-sara, verse 57**
+
+**Mūla — Devanāgarī**
+
+> कोऽसौ संयोगनाशस्तव मत इति चेत् सोऽयमन्यत्र योगस्तस्य प्राचा विरोधात् स तु मिषति तथाऽऽलोचितस्त[स्य]द्विनाशः ।  
+> अज्ञातप्राच्ययोगः परमभिमनुते स्वेन रूपेण चैनं  
+> सर्वोऽप्येवं ह्यभावः स्फुटमिह न पुनः कश्चिदन्योऽस्ति दृष्टः ॥ ५७ ॥
+
+**Translation of the verse**
+If you ask what the destruction of conjunction is on our view, it is the relation established somewhere else, because that later relation is incompatible with the earlier one. When considered as incompatible with the former conjunction, it appears as that conjunction's destruction; considered simply in itself, the same thing is apprehended positively. All absences are similarly intelligible; no independent absent entity is actually observed.
+
+**Translation of Vedānta Deśika's commentary**
+Having defended separation as the cessation of conjunction, he examines the nature of such cessation itself. Asked “What exactly is the destruction of connection?”, he answers: a thing's new conjunction with a different place constitutes the destruction of its earlier conjunction with the former place, for the two specific relations are incompatible. When that newly established conjunction is understood by contrast with the earlier one it is apprehended under the aspect “the former conjunction no longer exists.” When it is considered on its own, without explicit attention to the earlier connection, it is apprehended simply as a positive connection in a new place. Thus one and the same real occurrence supports two sorts of cognition: a negative judgment for someone who considers its opposition to the previous state, and a positive judgment for someone who apprehends only its present character. The author extends this treatment to absences generally. Those who maintain that the absence of one positive thing is understood through another positive thing need not invent a further independent entity called “absence.” This does not mean that all positive realities are to be denied. Wherever something is clearly perceived as positive, it must be accepted as such; where an absence is adequately understood through incompatibility with another positively established reality, the negative usage is explained in that way. Philosophers of every school must distinguish positive and negative predications by the available evidence. Thus the destruction of conjunction is made intelligible without an independently existing destruction-substance or disjunction-quality.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 57 — What is the cessation of conjunction?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> कोऽसौ संयोगनाशस्तव मत इति चेत् सोऽयमन्यत्र योगस्तस्य प्राचा विरोधात् स तु मिषति तथाऽऽलोचितस्त(स्य)द्विनाशः । अज्ञातप्राच्ययोगः परमभिमनुते स्वेन रूपेण चैनं सर्वोऽप्येवं ह्यभावः स्फुटमिह न पुनः कश्चिदन्योऽस्ति दृष्टः ॥ ५७ ॥
+
+**English translation of the root verse:** What, then, is the destruction of conjunction? It is a different conjunction whose occurrence is incompatible with the earlier one, considered as the cessation of that previous contact. Someone unaware of the former contact apprehends the presently existing state simply as it is. So too absence in general is intelligible through such determinate conditions; no separately existent absence has been perceived.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The opponent asks a question about the accepted theory itself. If absence is not a separate category, what exactly is the destruction of a conjunction? The answer is that it consists in another determinate conjunction, incompatible with the previous one. When an object moves from one place to another, it acquires a new spatial relation. That new relation excludes its simultaneous persistence in the earlier one, and hence it can properly be considered the destruction of that former conjunction.
+
+**Objection:** Then both conjunction and its destruction would be conjunction; how can two things that are opposed to one another have the same name? **Reply:** It is not the new conjunction taken abstractly and the former conjunction taken abstractly that are identical. It is the new joining *there* and the old joining *here* that are mutually incompatible. Their incompatibility makes it intelligible to treat the former as ceased, while recognizing the present relation as an actual conjunction.
+
+Why does a person who encounters only the later relation perceive a positive conjunction, rather than the absence of the former one? The knowledge of a cessation requires apprehension of the state whose cessation is at issue. A person who never knew the earlier joining simply perceives the present condition. Someone who knows both can judge that the old connection has disappeared. This is the usual operation of negative discourse. The same place can be described positively by its present condition and negatively as 'without light' if light is the relevant counterpositive.
+
+The final clarification prevents a misunderstanding: it does not follow that *all* positive entities are nothing but absences of others. The very explanation of one thing as absent in comparison with another presupposes positive realities to serve as the terms of comparison. Without these, attempts to explain every entity purely as the absence of another would lead to mutual dependence. What has been denied is the need for another independently existent category of absence, not the reality of the things and situations whose differences make negative statements true.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.57 — What the destruction of conjunction amounts to**
+
+**Sanskrit mūla**
+
+> कोऽसौ संयोगनाश तव मत इति चेत् सोsयमन्यत्र योगः  
+> तस्य प्राचाविरोधात् स तु मिषति तथोssलोचितः तस्य नाशः ।  
+> अज्ञातप्राच्ययोगः परममभिमनुते स्वेन रूपेण चैनम्  
+> सर्वोऽप्येवं ह्यभावः स्फुटमिह न पुनः कन्चिदन्योऽसित दृष्टः ॥ ५७ ॥
+
+**English translation of the verse**
+
+If it is asked, “What, on your view, is this destruction of conjunction?” it is the new conjunction elsewhere. Because that later conjunction is opposed to the earlier one, when apprehended in relation to the former it appears as the destruction of the former. One who does not know the earlier conjunction apprehends the later condition simply in its own positive form. Every absence is of this kind: when viewed against a remembered counter-correlate it functions as its absence; no wholly different negative entity is separately perceived.
+
+**English translation of the commentary**
+
+The opponent presses the siddhāntin: if disjunction is merely destruction of conjunction, what exactly is a “destruction” in the ontology of this system? The answer follows the account of absence already used elsewhere. Suppose two objects were formerly conjoined in one arrangement and, after movement, acquire a different conjunction—for example, each becomes conjoined with another place or object. The later positive state is incompatible with the former conjunction.
+
+When the former conjunction is remembered, this incompatible later state is cognized as “the destruction of the former conjunction.” A person who never knew the former conjunction would simply cognize the present positive conjunction or arrangement and would not describe it as destruction of the old one.
+
+This exemplifies the system's general account of absence. An absence need not be a mysterious entity wholly distinct from positive reality. A positive state, when apprehended as incompatible with a remembered counter-correlate, is spoken of as that counter-correlate's absence. Thus the same present condition can be described positively in itself or negatively in relation to what preceded it.
+
+Accordingly, no independently existing “non-being” has been perceived over and above positive states. This also supports the claim that disjunction need not be a separate quality.
+</details>

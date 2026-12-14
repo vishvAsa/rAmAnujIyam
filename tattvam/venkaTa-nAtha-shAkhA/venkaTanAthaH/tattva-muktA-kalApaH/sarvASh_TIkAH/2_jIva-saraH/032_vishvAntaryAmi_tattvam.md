@@ -233,3 +233,90 @@ ii) पिऱ विद्यैकळ् :- ब्रह्मत्तैत�
 मोक्षश् च 'तम् एव विदित्वा ऽतिमृत्युम् एति' इत्य् अवधारितः ॥ ३२ ॥  
 इति त्रि-वर्गापवर्गार्थ-विद्या-विभागः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.102. Which meditations result in liberation? (verse 32)**
+
+**Mūla — Devanāgarī**
+
+> विश्वान्तर्यामि तत्त्वं स्वयमिह चिदचिद्विग्रहैर्वा विशिष्टं  
+> यस्यामालम्बनं सा भवभयशमनी वीतरागस्य विद्या ।  
+> यस्तूपास्ते यथोक्तं तदितरदखिलं ब्रह्मदृष्ट्या स्वतो वा  
+> नैतस्य ब्रह्मनाड्योद्गतिरपि न पदव्यर्चिरादिर्न मोक्षः ॥ ३२ ॥
+
+**Translation of the mūla**
+
+The knowledge that ends fear of transmigration for the dispassionate person has as its object the indweller of the world, whether considered in himself or qualified by sentient and insentient bodies. But someone who contemplates other realities, whether through superimposing Brahman-identity on them or according to their own individual nature, does not obtain ascent through the Brahman-channel, the path of light, or liberation.
+
+**Translation of the author's commentary**
+
+An objector says that all Upaniṣadic meditations address seekers of freedom, so they should all be mutually optional means to liberation. “The indweller of the world” divides meditations by their object and by the qualification of the meditator. “In himself” may mean Brahman as characterized by his defining and distinguishing attributes, or by his own divine forms. The phrase “with sentient and insentient bodies” includes forms such as Indra or vital breath, considered as bodies of the indwelling Lord. “Dispassionate” indicates that even devotion to the Supreme, when undertaken by one seeking a finite reward, grants that finite reward. A traditional summary states that devotion-yoga may be a means to complete lordly power for one who seeks it.
+
+“According to the prescribed manner” can mean taking an entity according to the classification into sentient and insentient, or following the special meditative treatment set forth in a given teaching. “As itself” means neither referring the object finally to Brahman nor contemplating it under a superimposed Brahman-character. “He does not” then states the consequences. Scripture distinguishes the channels of departure:
+
+> तयोरूर्ध्वमायन्नमृतत्वमेति विष्वङ्ङन्या उत्क्रमणे भवन्ति ।
+
+“Ascending through one of them he reaches immortality; the others are channels of departure in different directions.” Tradition likewise speaks of a single upward channel. The path beginning with light is taught for knowers of Brahman. The aphorism states:
+
+> अप्रतीकालम्बनान्नयति ।
+
+“It leads those whose objects are not merely symbols [to Brahman].” Liberation itself is restricted by the declaration:
+
+> तमेव विदित्वाऽतिमृत्युमेति ।
+
+“Only by knowing him does one pass beyond death.” [End of verse 32: Distinction between meditations for worldly fruits and for liberation.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 32 — Liberating Brahma-vidyā distinguished from meditations for particular rewards (scans 131–132)**
+
+Not all meditations appearing in the Upaniṣads are intended to yield liberation. The source distinguishes meditation undertaken without desire for lesser rewards from meditations aimed at specific results (*kāmya-upāsanā*) and forms of contemplation that take something other than the Supreme as a symbol (*pratīka-upāsanā*).
+
+The liberating discipline has the Supreme himself as its object, whether contemplated simply in his own nature or as the indwelling Self whose body consists of conscious or insentient realities. Thus there are three variations: worship of the Supreme directly, contemplation of the Supreme as the inner controller of conscious beings, and contemplation of him as the inner controller of nonconscious things. The world and its beings are not worshiped independently in these cases; Brahman, related to them as their self, remains the genuine object. For those free of the longing for lesser pleasures, such meditations remove the fear of saṃsāra and yield liberation.
+
+The commentator assigns a common postmortem course to practitioners of such genuine Brahma-vidyā: departure through the *suṣumṇā* channel, passage by the route beginning with light (*arcirādi-mārga*), and attainment of the Supreme. The differences among the contemplations do not produce different highest fruits.
+
+Other disciplines include treating a finite conscious or insentient thing as Brahman by a prescribed devotional superimposition, and meditating upon such a finite object by itself. These are sometimes referred to as symbolic worship or a special injunction to view a symbol in a certain way. The source cites teachings about regarding wind as the covering of the directions, with a particular promised protection from grief, and regarding the mind as Brahman. The aim and promised reward are limited. Such worship does not thereby bring departure through the Brahman-channel, travel by the path of light, or ultimate release. The practitioner receives the fruit assigned to the specific contemplation, not the fruit of Brahman-realization. This completes verse 32.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.32 — Which vidyās lead to liberation**
+
+**Sanskrit mūla**
+
+> विश्वान्तर्यामि तत्त्वं स्वयमिह चिदचिद्विग्रहैर्वा विशिष्टम्  
+> यस्यामालम्बनं सा भवभयशमनी वीतरागस्य विद्या ।  
+> यस्तूपास्ते यथोक्तं तदितरदखिलं ब्रह्मदृष्ट्या स्वतो वा  
+> नैतस्य ब्रह्मनाड्योद्गतिरपि न पदव्यर्चिरादिर्न मोक्षः ॥ ३२ ॥
+
+**English translation of the verse**
+
+“That vidyā removes the fear of saṃsāra for the desireless aspirant in which the object of meditation is the Reality that is the indwelling Self of the universe - either contemplated in its own nature or as qualified by conscious and non-conscious beings as its body. But one who, as prescribed, meditates on anything else - whether viewing it as Brahman or merely as itself - does not depart through the Brahma-nāḍī, does not travel by the path beginning with light, and does not obtain liberation.”
+
+**English translation of the commentary**
+
+This verse distinguishes the vidyās that genuinely lead to mokṣa from other forms of meditation.
+
+Svāmi indicates three ways in which Brahman may be the object of a liberating vidyā:
+
+1. Bhagavān may be contemplated in His own nature, endowed with the attributes that define His essential reality - truth, knowledge, infinitude, bliss, freedom from impurity - together with His other auspicious attributes and divine form.
+2. Brahman may be contemplated as qualified by conscious beings, with the totality of sentient selves forming His body.
+3. Brahman may be contemplated as qualified by insentient reality, with the non-conscious universe forming His body.
+
+In all these cases the object is ultimately the Supreme Reality who is the indwelling Self of the universe. Such a vidyā is a *para-vidyā* and, for one who has become free from attachment to lesser fruits, removes the fear of saṃsāra.
+
+Other meditations are not liberating in this sense. Examples include meditating on the mind as Brahman, as in:
+
+> मनो ब्रह्मेत्युपासीत
+
+“One should meditate upon the mind as Brahman.”
+
+A person may meditate upon a finite entity either by superimposing Brahmanhood upon it or simply by contemplating that entity according to the particular injunction. Such meditations may have their own stated fruits, but they do not bring the departure through the Brahma-nāḍī, the journey along the *arcirādi-mārga* beginning with light, or final liberation.
+</details>

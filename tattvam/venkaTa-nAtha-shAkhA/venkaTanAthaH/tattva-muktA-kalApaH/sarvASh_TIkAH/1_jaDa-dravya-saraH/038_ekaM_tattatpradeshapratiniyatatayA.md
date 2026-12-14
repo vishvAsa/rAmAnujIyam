@@ -695,3 +695,85 @@ title = "038 एकं तत्तत्प्रदेशप्रतिनि
 
 इत्येकेन्द्रियवादभङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.38. Refutation of a single external sense**
+
+**Mūla — Devanāgarī**
+
+> एकं तत्तत्प्रदेशप्रतिनियततया शक्तिभेदं प्रपन्नं देहव्यापीन्द्रियं चेत्प्रथममिह भवेदागमेनैव बाधः ।
+> नो चेत्स्याद्देहभेदप्रतिनियततया सर्वजन्तोस्तदेकं भेदाम्नानादकॢप्तेरपि न च भजते देह एवेन्द्रियत्वम् ॥ ३८ ॥
+
+**Translation of the mūla**
+
+If it is maintained that there is one sense organ pervading the body, whose different powers are assigned to its respective bodily regions, the first objection is that revelation itself contradicts this view. Otherwise one might equally make it a single sense organ common to all creatures, its powers being restricted according to their different bodies. Because scripture teaches a distinction, and because the proposed reduction is not established, the body itself cannot be treated as the organ.
+
+**Translation of the author's commentary**
+
+An objector says: By this reasoning the distinction among the external instruments too could be rejected. Just as diverse operations of one mind justify separate descriptions of its activities, the different functions assigned to the external organs might be operations of only one instrument. Indeed, some who accept only one external organ say:
+
+> एकैकदेहेष्वेकमेवेन्द्रियम् ।
+
+“In each individual body there is only one sense organ.” Its capacities to reveal colour and the other objects are determined by differences of bodily location. Even the scriptural teaching concerning the six sense-bases could be understood in this manner, since distinct underlying substances would serve no purpose. Nor, they say, may one argue:
+
+> कल्प्यते शक्तिभेदश्चेच्छक्तिरेवेन्द्रियं भवेत् ।
+
+“If separate capacities are postulated, let those capacities themselves be the senses.” For postulating different properties is preferable to postulating different possessors of properties.
+
+It might be objected that if the relevant bodily parts themselves can function as instruments, it is pointless to postulate any organ attached to those parts. Not so: both sides admit a tactile sense extending through the body, yet observe differences in its power of detecting contact in the palm, forearm, mouth, eyes and elsewhere. Consequently this one thing might be tactile throughout the body, while also serving as sight and the other senses at its respective locations. This is the position repeated in the verse beginning “one.”
+
+The question is whether the diversification of powers is assigned to a *single sense established by scripture* or to one merely imagined. With “first” the verse rejects the former: the contradiction is already furnished by scripture itself, the very means of knowledge that establishes the alleged entity. “First” indicates how forceful this defect is even before further objections arise. The fault of cumbersome postulation must be directed against the hypothetical view, not against ours. The separate postulation of the senses has already been defended.
+
+To show that imagining only one sense would have unacceptable consequences, he says “otherwise.” The Vaiśeṣikas and others imagine a single ether serving different individuals through delimitations formed by their ear cavities, which arise through each person's unseen merit and demerit. In precisely the same manner, the opponent could invent a single sense organ common to everybody, its service restricted by the different bodily seats of enjoyment. Saying “let it be so” is not permissible, since it contradicts the opponent's own position.
+
+One may ask how a single organ can occupy many separate bodies. But then how, on the opponent's assumption, do the different parts of an alleged single organ occupy regions bounded by the eyeball and the other seats? If the opponent admits that they cannot, he has already embraced many organs. If he says they constitute a single aggregate, what has been gained? The components which perform the acts of apprehension remain separated from one another. A further suggestion that the totality is both distinct from, and nondistinct from, its parts falls under the Jaina manner of assertion and opposes every valid means of knowledge. In the words of the supplementary verse:
+
+> न च तत्ता तदन्यस्य न च तस्य ततोऽन्यता ।
+> सत्ताद्यैर्जैनवद्वाच्या सर्वमानविरोधतः ॥
+
+“One may not affirm its identity with the other, nor its difference from that other, by appealing, like the Jainas, to existence and similar categories; such assertions conflict with all means of knowledge.”
+
+It is also untenable that the eyes and the other organs are only parts of one aggregate called the tactile sense, since there is no principle determining such an arrangement. If their unity is imagined by supposing one composite whole, a common universal, resemblance, exclusion, or some other device, it either contradicts the opponent's system or incurs the earlier excessive consequences. For this view, however, there is no point in separately imagining senses distinct from the body. Abandoning that imagined distinction would neither overturn anything perceived nor require positing something unperceived: why, then, accuse this economical position of cumbersome postulation? Even theorists who posit senses beyond the body must acknowledge that particular bodily parts furnish their prescribed assistance.
+
+If the opponent now elects to identify the senses with the bodily parts, the verse replies “because the difference is taught.” Revelation distinguishes the senses from the material body by declaring that the former have the *sāttvika ahaṃkāra* as their material source. Thus the reduction is both contrary to scripture and open to objection. Appealing to its apparent economy is therefore useless. Here ends the refutation of the theory of a single sense organ.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 38 — Why the external senses cannot all be reduced to one faculty (scans 61–62)**
+
+An opponent asks: if the many names of mental functions denote one mind, why not treat seeing, hearing, smelling, and the other external functions as activities of only one external sense? One might say that a single faculty develops different powers through its respective locations in the body and is consequently called by different names.
+
+**Translation of the Subodhinī.** This position is first contradicted by scripture, which establishes a plurality of external senses. If one disregards that testimony and argues solely from economy of postulation, further reductions would follow without justification. One might say that the same one sense belongs to all creatures, being differently specified only by its occurrence in different bodies. Or one might go farther and identify the whole body with the sole sense, eliminating an additional faculty entirely in the name of simplicity. These consequences reveal that the proposed economy is not a sound method of determination.
+
+In particular, the scriptures distinguish the body from the sense faculties. The gross body cannot therefore be declared identical with the faculty that cognizes simply because both are present at the same location. Nor is it legitimate to infer that all the separate senses are one faculty solely because a single mind has different operations. The bodily organs have their several distinct instrumental capacities; the mind's many operations do not establish their substantial identity with one another. This concludes verse 38.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.38 — The proposal of one all-pervading bodily sense is untenable**
+
+**Mūla**
+
+> एकं तत्तत्प्रदेशप्रतिनियततया शक्तिभेदं प्रपन्नम् देहव्यापीन्द्रियं चेत्, प्रथममिह भवेदागमेनैव बाधः ।  
+> नो चेत् स्यात् देहभेदप्रतिनियततया सर्वजन्तोस्तदेकम् भेदाम्नानादक्लृप्तेरपि न च भजते देह एवेन्द्रियत्वम् ॥ ३८ ॥
+
+**Translation of the verse**
+
+If it is proposed that one sense faculty pervades the body, taking on distinct powers confined to its respective regions, scripture itself first contradicts that view. If that objection is ignored, one might just as well posit a single sense for all living beings, restricting its functioning according to their different bodies. Nor can the body itself serve as the sense, for scripture distinguishes them and such identity is not otherwise established.
+
+**Translation of the commentary**
+
+In the preceding verse Svāmi established that mind alone is the internal sense. He now refutes the proposal that multiple faculties such as sight and hearing are unnecessary because a single sense could perform every role.
+
+**Objection.** Each living being has only one faculty of sensation extending throughout its body. In each bodily region that one faculty has a different power, such as seeing in the eye region and hearing in the ear region. Thus no plurality of senses is necessary. Just as the one vital air (*prāṇa*) carries out different functions in the heart and other bodily sites, so a single faculty has various powers depending on where it is situated.
+
+**Answer.** Scripture explicitly speaks of the eye, ear and other faculties as different senses. The single-faculty account therefore conflicts with revelation. If the proponent disregards that conflict and insists on only one sense per body, a still more economical proposal becomes possible: why not posit one sense shared by *all* living beings? Differences in experience could be attributed to the different bodies through which the one common faculty operates. If the objector says that one faculty for all would entail a single experience for everyone, one could reply that different bodily conditions account for different experiences. On the opponent's reasoning this universal single-faculty view would seem preferable to positing one per individual.
+
+An even simpler proposal is that the body itself is the sense organ. But this also fails. Body and sense faculties have several distinct properties and are distinguished by scripture. The body is produced from the elements, while the faculties derive from *ahaṃkāra*. Senses are extremely subtle; the gross body is comparatively accessible to perception. Hence body and senses are distinct, and the body cannot simply be identified with the sense faculty.
+
+In construction: **तत्तत्प्रदेशप्रतिनियततया शक्तिभेदं प्रपन्नम् देहव्यापि एकम् इन्द्रियं चेत्**, if one body-pervading faculty has various powers according to different regions, **प्रथमं ... आगमेनैव बाधः भवेत्**, scripture contradicts it in the first place. **नो चेत्**, if this is disregarded or the objection evaded, **सर्वजन्तोः तत् एकं स्यात्**, one faculty could be attributed to every being, with differences in experiences delimited by the particular body (**देहभेदप्रतिनियततया**). Nor can one embrace the still more economical view that **देह एव इन्द्रियत्वं भजते**, the body itself has sensehood. **भेदाम्नानात्**, scripture teaches the difference between body and sense, and **अकॢप्तेरपि**, no valid means of knowledge otherwise establishes their identity. Therefore multiple faculties must indeed be admitted.
+</details>

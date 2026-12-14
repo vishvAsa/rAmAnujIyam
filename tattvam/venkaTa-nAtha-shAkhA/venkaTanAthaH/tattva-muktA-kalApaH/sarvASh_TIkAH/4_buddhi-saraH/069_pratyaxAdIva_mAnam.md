@@ -258,3 +258,66 @@ title = "069 प्रत्यक्षादीव मानम्"
 एवम् आगमस्येति ॥  
 इति निर्दोष-वाक्य-प्रामाण्यम् ॥ ६९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.294. Buddhi-sara, verse 69**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्षादीव मानं विमतिपदवचो हेतुदोषाद्यभावाद्वाक्यत्वादप्रमाणं विमतमिति यदि स्वोक्तिबाधादयः स्युः ।  
+> अव्युत्पन्नस्य बोधं न जनयति वचस्संगतिज्ञानहानेर्लिङ्गं व्याप्तिप्रतीतेः पुरत इव न चावद्यमेतावताऽस्य ॥ ६९ ॥
+
+**Translation of the verse**
+A disputed statement can be a means of knowledge, like perception and inference, when defects of its cause and defeating cognitions are absent. Should one argue instead that every disputed sentence is invalid merely because it is a sentence, the claim refutes itself and leads to other defects. Words do not convey their meanings to someone untrained in them because he lacks knowledge of their association with those meanings. Just as the inferential sign fails to establish a conclusion for one ignorant of its pervasion, this does not constitute a defect in language.
+
+**Translation of Vedānta Deśika's commentary**
+The author rejects the claim that all sentences are invalid, beginning with “Like perception.” The proof is: “A disputed sentence is a means of knowledge because it is free from defects in its causal conditions and from any countervailing or defeating cognition.” Perception or inference provides the illustrative case.
+
+He anticipates a counter-inference and replies in “Because it is a sentence.” If the opponent infers “The disputed sentence is not a means of knowledge because it is a sentence,” his own assertion defeats itself. The expression “Self-refutation and the rest” includes contradiction of what he has admitted and contradiction of his own activity. If every sentence were invalid, his teacher's statement would also be invalid; distinctions between his own doctrine and the rival doctrines, being conveyed through words, could not be established. Thus his denial of verbal knowledge destroys the very discourse through which it is expressed.
+
+Another objection is raised: if language truly is a means of knowledge, it should illuminate meaning for an untrained person as a lamp illuminates an object. A lamp does not distinguish people who have learned the names of objects from those who have not. The author replies “For the untrained,” giving the reason “Because knowledge of the association is absent.” Awareness of the relation between signifier and signified is a necessary assisting condition for knowledge through testimony, but not in the same manner for perception. Where that auxiliary condition is missing, speech does not produce comprehension; no defect in speech follows.
+
+The example is “An inferential mark.” A reason does not generate cognition of the probandum in someone who has not learned the requisite concomitance. That does not make the reason intrinsically defective. It is the same with testimony and knowledge of the word-meaning relation. Thus concludes the validity of sentences free from defects (69).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 69 — Against a universal rejection of testimony**
+
+To show a cognition invalid, one must normally point to a defect in its cause or to a later cognition that actually contradicts it. In perception, an abnormal condition of a sense organ may account for an error; an apparent object may be corrected by more favorable observation. In sound verbal cognition no such defect or contradiction has been established merely by noticing that the cognition arises from language.
+
+If an opponent reasons, “Every verbal cognition is invalid because it is sentence-produced,” the assertion defeats itself, being communicated as a sentence and depending upon the listener's comprehension. Without crediting any verbal act the opponent cannot convey the argument by which verbal testimony is to be defeated.
+
+**Objection:** “A person can say, ‘A hundred herds of elephants stand upon the tip of my finger.’ Such a sentence can be heard, although its asserted content is impossible. Does this not show that words have no reliable relation to things?”
+
+**Reply:** A sentence may be false through inconsistency, impossible combination, or the speaker's intention to mislead, while its words remain intelligible through known meanings. The occurrence of false testimony demonstrates the need to examine defects and contradictions; it does not prove that all signification or all verbal knowledge is invalid. The account of verbal authority therefore requires careful attention to how word-meaning relations are established.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.69 — A defect-free sentence is a valid means of knowledge**
+
+**Sanskrit mūla**
+
+> प्रत्यक्षादीव मानं विमतिपदवचो हेतुदोषाद्यभावात्  
+> वाक्यत्वादप्रमाणं विमतमिति यदि, स्वोक्तिबाधादयः स्युः ।  
+> अव्युत्पन्नस्य बोधं न जनयति वच: संगतिज्ञानहानेः  
+> लिङ्गं व्याप्तिप्रतीतेः पुरत इव, न चावद्यमेतावताऽस्य ॥ ६९ ॥
+
+**English translation of the verse**
+
+The disputed sentence is a valid means of knowledge, like perception and the other pramāṇas, because defects in its causal conditions and defeating cognition are absent. If it is said that the disputed sentence is invalid merely because it is a sentence, one's own assertion would thereby be defeated and other absurdities would follow. A sentence does not generate understanding in one who has not learned the word-meaning relation, because cognition of that relation is absent—just as an inferential mark does not generate inference before pervasion is understood. This dependence is no fault in verbal testimony.
+
+**English translation of the commentary**
+
+In the preceding verse Svāmi established that inferential cognition and verbal cognition must be accepted as indirect cognitions distinct from perception and memory. Here he establishes that a sentence free from defects has pramāṇa-status.
+
+The thesis that all sentences are invalid is untenable. Just as perception cannot be declared invalid when there is no defect in the sense-organ and no subsequent cognition that sublates it, so a sentence cannot be declared invalid when the relevant causal defects and a defeating cognition are absent.
+
+Nor can “being a sentence” itself be offered as the reason for invalidity: “The disputed statement is not a pramāṇa because it is a sentence.” For the opponent's very assertion “a sentence is not a pramāṇa” is itself a sentence. If sentencehood entailed invalidity, that statement too would be invalid. The words of the opponent's own teacher would likewise become invalid. The distinction between one's own side and the opponent's side would collapse.
+
+An objection is raised: a lamp reveals an object alike to one trained and one untrained; why, then, should speech not reveal its meaning even to one who has not learned the language? The reply is that when the hearer has no cognition of the relation between a word and its meaning, the word does not produce verbal understanding. This does not compromise its status as a pramāṇa. An inferential sign likewise fails to generate inferential knowledge before the hearer knows the relevant pervasion. Dependence upon the cognition of the word-meaning relation (*vyutpatti* or *saṅgati-jñāna*) no more disqualifies śabda than dependence upon vyāpti-jñāna disqualifies inference.
+</details>

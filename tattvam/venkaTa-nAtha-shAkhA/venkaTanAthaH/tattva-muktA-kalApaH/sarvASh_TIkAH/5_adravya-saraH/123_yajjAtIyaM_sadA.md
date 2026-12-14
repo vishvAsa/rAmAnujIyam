@@ -216,3 +216,67 @@ title = "123 यज्जातीयं सदा"
 
 मु[[??]]
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.483. Guṇa-sara, verse 123**
+
+**Mūla — Devanāgarī**
+
+> यञ्जातीयं सदा यद्यदवधिगुणकं यत्र न ह्यन्यदीदृक्  
+> दृष्टैरित्यं विशेषैर्जगति विषमतां वक्ति वैशेषिकोऽपि ।  
+> नित्येष्वत्यन्ततुल्येष्वपि नियतदशाभेदयोगोऽस्ति शास्त्रात्  
+> प्राच्योपाध्यादयो वा विदुरतिभिदुरान् योगिवर्यादयस्तान् ॥ १२३ ॥
+
+**Translation of the verse**
+Whatever belongs to a particular kind, at a particular time, with particular characteristics and in a particular place, differs from other things possessing different conditions. The Vaiśeṣika too acknowledges such observed distinctions. Even among eternally existing things that are very similar, scripture teaches determinate differences of states; and eminent yogins may know their distinct earlier qualifying conditions.
+
+**Translation of Vedānta Deśika's commentary**
+Having addressed universals, he begins to show that the special category of ultimate particularity (*viśeṣa*) postulated by the Vaiśeṣikas is unnecessary. We commonly distinguish things by conditions that are already known: their kind (*jāti*), time, intrinsic nature, distinctive qualities, and place. A thing of one kind, existing at a given time and location with determinate qualities, is not numerically identical to some other thing otherwise characterized. The Vaiśeṣika himself recognizes the differentiation of worldly objects through these evident features. The objection concerns eternally existing objects alleged to be otherwise exactly alike, such as liberated selves or atoms, where a further particularizer is imagined. But for those following scriptural authority, even eternal selves may possess distinct states or conditions. The world remains under the Lord's governance through its processes, and liberated beings are described in scripture as enjoying activity—**“जक्षत्क्रीडन् रममाणः”**—“Eating, playing, and delighting.” Moreover, differences in the prior qualifications or histories belonging to distinct liberated selves can mark them even if those earlier conditions no longer bind them in liberation. One may ask who knows such distinguishing features. Eminent yogins and other beings with exceptional knowledge can apprehend these differences; their not being manifest to ordinary observers is not proof of their impossibility. Thus the claim of complete indiscernibility does not establish an additional ultimate *viśeṣa*.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 123 — Particularity (*viśeṣa*) needs no independent category**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> यज्जातीयं सदा यद्यदवधिगुणकं यत्र न ह्यन्यदीदृक् दृष्टैरित्थं विशेषैर्जगति विषमतां वक्ति वैशेषिकोऽपि । नित्येष्वत्यन्ततुल्येष्वपि नियतदशाभेदयोगोऽस्ति शास्त्रात् प्राच्योपाध्यादयो वा विदुरतिभिदुरान् योगिवर्यादयस्तान् ॥ १२३ ॥
+
+**English translation of the root verse:** Even the Vaiśeṣika describes worldly differentiation through observed specific characters, kinds, limits, and qualities. Eternal things that seem exactly alike may nevertheless admit distinct conditions established by Scripture; or outstanding yogins may distinguish them through previous relations and other limiting circumstances. No further category of ultimate particularity is thereby compelled.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The Vaiśeṣika postulates particularity to distinguish realities that may agree completely in general character. Yet even on the opponent's own account, a thing is recognized through its kind, its temporal and spatial situation, and its specific conditions and properties. We say, “Such-and-such a thing, of such a kind, possessed of this determinate character, was present at this time in that place.” These determinations explain why the individual recognized is not confused with another. To postulate a further, inaccessible entity called *viśeṣa* adds no recognizable contribution to the account.
+
+**Objection:** Eternal things that are otherwise alike may not be separated through such conditions. **Reply:** Scripture teaches distinctive relationships and conditions even of eternally free beings; in the case of liberated individuals, former histories and relationships furnish determinate distinctions. Yogis and other exceptionally capable knowers may apprehend those distinctions even when ordinary people cannot. One should not infer, merely from one's inability to enumerate every distinctive condition, that an additional metaphysical category exists. The recognized circumstances of things provide the appropriate basis of determinate difference.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.123 — Distinctness can be established without a separate category of viśeṣa**
+
+**Sanskrit mūla**
+
+> यज्जातीयं यदा यद् यदवधिगुणकं यत्र न ह्यन्यदीदृग्  
+> दृष्टैरित्थं विशेषैर्जगति विषमतां वक्ति वैशेषिकोऽपि ।  
+> नित्येष्वत्यन्ततुल्येष्वपि नियतदशाभेदयोगोऽस्ति शास्त्रात्  
+> प्राच्योपाध्यादयो वा विदुरतिभिदुरान् योगिवर्य्यादयस्तान् ॥ १२३ ॥
+
+**English translation of the verse**
+
+Whatever thing, at whatever time and place, possesses its particular class-character and qualities determined in relation to their proper standards, no other thing is wholly identical with it. Even the Vaiśeṣika explains worldly difference through such observed distinctions. In eternal entities that seem perfectly alike there are, according to scripture, determinate differences of condition; or prior limiting conditions such as earlier karmic histories may distinguish them, and exalted yogins may apprehend such exceedingly subtle distinctions.
+
+**English translation of the commentary**
+
+The previous verse rejected an independently existing universal called *sattā*. This verse turns to another Vaiśeṣika category, *viśeṣa*, the ultimate particularizer, and argues that no such separate entity is required.
+
+A concrete thing is already determinately characterized by its time, place, class-character, qualities, states, relations, and other features. A thing occurring at one time and place, possessing one set of characteristics and one determinate relation to other things, cannot be numerically identical with another thing whose determinations differ. Even the Vaiśeṣika relies upon such experienced distinctions when explaining ordinary differences in the world.
+
+The opponent invokes eternal entities, especially liberated selves and atoms, which he regards as otherwise absolutely alike. Svāmi replies that even in the case of liberated selves scripture permits determinate differences of condition. One may distinguish those who attained liberation earlier and later, or distinguish them through the different histories of karmic bondage that preceded liberation. Such prior limiting conditions can account for numerical distinction even though the karmic bonds themselves have ceased.
+
+These distinctions may not be available to ordinary perception. That does not force the postulation of an imperceptible category called *viśeṣa*. Exalted yogins may apprehend subtle differentiating features that are not available to us. Hence ordinary and scripturally disclosed determinations are enough to account for difference; the special Vaiśeṣika category of ultimate particularity is unnecessary.
+</details>

@@ -1066,3 +1066,87 @@ title = "026 कर्तोपादानमेव स्वसुखमुख
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.171. Nāyaka-sara, verse 26**
+
+**Mūla — Devanāgarī**
+
+> कर्तोपादानमेव खसुखमुखगुणे स्वप्रयत्नप्रसूते  
+> संयोगं स्वस्य मूर्तैस्स्वयमुपजनयन्नीश्वरोऽप्येवमिष्टः ।  
+> सर्वोपादानभावस्तत इह घटते सर्वकर्तर्यमुष्मिन्  
+> सर्वश्रुत्यैकरस्यप्रणयिभिरुचितं द्वारमत्राभ्युपेतम् ॥ २६ ॥
+
+**Translation of the verse**
+
+A maker can himself be the material cause of qualities such as his own pleasure that arise from his exertion. Even on your theory God produces His own conjunction with embodied things and is its material substratum. Therefore it is coherent that the universal Maker is also the material cause of all things. Those who seek harmony among all Vedic texts rightly understand this through the mediation of His body.
+
+**Translation of Vedānta Deśika's commentary**
+
+The objection is that what is an efficient cause of a given thing cannot be its material cause, either directly or through an intermediary. The author answers using the opponent's own procedure with “a maker.” You admit that an individual self, through various means, produces his own pleasure and related qualities, while also being the *samavāyi*, or inherent material substrate, of those qualities. This is precisely the combination of efficient and material causality. The opponent must admit something similar in the case of God, who voluntarily brings about His conjunction with material things and is the substrate in which that conjunction subsists. There is no reason to call the material causality in these examples figurative; on the contrary, a figurative interpretation would be the more strained.
+
+Hence “the material cause of all” means that the teaching of Brahman as the material cause, established in the *Prakṛti-adhikaraṇa*, cannot be rejected. But why not interpret scriptural statements such as:
+
+> सोऽकामयत । तदात्मानं स्वयमकुरुत ।
+
+‘He desired’; ‘He made Himself,’
+
+as saying that Brahman's own substance, without any intervening body, directly transforms, as taught in different ways by Brahmadatta and Bhāskara? The answer is “the harmony of all revelations.” Such an interpretation would imply that individual selves are created and destroyed with every cosmic cycle, producing undeserved experiences, loss of the fruits of actions already performed, and inconsistency with karma-based inequalities of creation. It would also attach the sufferings of beginningless selves to Brahman, or to a part of the Supreme Lord, when He wills to become many. If change is placed in a part constituted by the three qualities, the Lord would still become the repository of every evil and bear mutually contradictory attributes. Therefore persons who know the whole Vedic teaching conclude that His becoming many and His other creative acts take place through sentient and insentient realities as His body (verse 26). Thus the Lord's being both efficient and material cause is reconciled.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 26 — One and the same reality can be efficient and material cause (scans 211–212)**
+
+The opponent insists that an efficient cause and a material cause are normally different: the **potter** is the maker, and **clay** the material. How can the Supreme fill both roles without a contradiction? The commentator adduces cases where the same living subject is both the intentional initiator and the **supporting substratum of a resulting change**. A person, through his own action or activity, comes to possess pleasure or a changed bodily relation; the individual is the agent in the causal sequence and remains the bearer of the resulting state. Since the Lord is omnipresent and supremely powerful, the division familiar from a potter and clay does not impose an inflexible law that every effect must always have numerically different efficient and material causes.
+
+The Supreme, through sovereign will, occasions the emergence and configuration of the world, and as the inner self of all the conscious and insentient realities he remains their enduring ground. He therefore has a legitimate title to both **makerhood and material causality**. Yet the commentator does not dispense with *cit* and *acit* and assert that the divine essential nature is simply altered into matter. The conscious and insentient constituents are indispensable to the coherent account because **different Vedic statements must be reconciled**.
+
+Some passages say that Brahman himself becomes the universe, while others affirm that he is stainless, pure, and without the defects or changes of a mundane thing. If the material changes are located in the dependent conscious and insentient realities which are **his body**, both sets of texts can speak truly. The constituents' transformations remain genuine; the Lord is still their material ground insofar as the body cannot be abstracted from the being of whom it is the body. He remains intrinsically free from deformity and corruption. It is for this reason, not from a wish to multiply independent ultimate principles, that the teachers recognize the real eternal existence of **souls and matter as dependent modes** of Brahman. Verse 26 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.26 — The same Lord can be both efficient and material cause**
+
+**Sanskrit mūla**
+
+> कर्तोपादानमेव स्वसुखमुखगणे स्वप्रयत्नप्रसूते  
+> संयोगं स्वस्य मूर्तेः स्वयमुपमनयन् ईश्वरोऽप्येवमिष्टः ।  
+> सर्वोपादानभावस्तत इह घटते सर्वकर्तर्यमुष्मिन्  
+> सर्वश्रुत्यैकरस्यप्रणयिभिरुचितं द्वारमत्राभ्युपेतम् ॥ २६ ॥
+
+**English translation of the verse**
+
+The individual self, although the agent in producing its own pleasure and the like through its own effort, is itself also their substrate and material basis. Likewise, Īśvara, who Himself produces the conjunction of Himself with corporeal substances, is admitted to be both kinds of cause. Hence universal material causality is coherent in this Lord who is the maker of all; those who seek a single harmonious purport for all scripture accept here the appropriate mediating relation.
+
+**English translation of the commentary**
+
+A further question is raised. Īśvara is the efficient cause of the world; how can He also be its material cause? The potter who is the efficient cause of a pot is not its material cause. The present verse gives the reply.
+
+The individual self, through its own effort, is the efficient cause of the pleasure, pain, and similar states that arise in itself. Yet that very self, being their locus, also serves as their material basis. Likewise Bhagavān is all-pervading. Conjunctions arise between Him and all measurable or corporeal (*mūrta*) substances. Bhagavān Himself is the efficient cause of those conjunctions, and He is also their material substrate.
+
+Since examples exist in which one and the same entity is both efficient and material cause, there is no obstacle to Bhagavān's being both the efficient and material cause of the universe.
+
+An objection follows. Scripture says that Bhagavān is changeless, and scripture also says that He is the material cause. The former is expressed in statements such as:
+
+> निष्कलं निष्क्रियम् ।
+
+—“Partless and without change-producing activity.”
+
+The latter is expressed, for example, in:
+
+> ब्रह्म वनं ब्रह्म स वृक्ष आसीत् ।
+
+—“Brahman was the forest; Brahman was that tree.”
+
+If these two attributes cannot coexist in one thing, should not material causality be understood only figuratively?
+
+The reply is that all the scriptural passages must be given one harmonious purport. It is improper simply to declare one passage secondary or non-primary. Bhagavān's material causality is itself primary. His essential nature is changeless. Although material causality is predicated of Him, no transformation occurs in His own essence; the transformation occurs in *prakṛti*, which is His body. Through that body as the mediating avenue (*dvāra*), Bhagavān is spoken of as undergoing transformation and is genuinely the material cause. In this way all the scriptural texts retain one consistent purport.
+
+There are ordinary usages of precisely this type. Even when water is brought by means of a pot, one says “he brings the water.” The presence of an intervening medium does not make the statement figurative. Similarly, even though Bhagavān's material causality operates through *prakṛti* as His body, there is no difficulty in calling it material causality in the primary sense.
+</details>

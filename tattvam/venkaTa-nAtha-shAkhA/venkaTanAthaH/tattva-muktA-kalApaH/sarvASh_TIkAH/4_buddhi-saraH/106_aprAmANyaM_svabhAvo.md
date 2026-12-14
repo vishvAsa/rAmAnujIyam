@@ -279,3 +279,73 @@ title = "106 अप्रामाण्यं स्वभावो"
 
 इति [[अप्रामाण्य-स्वाभाविकत्वम् अङ्गः|अप्रामाण्य-स्वाभाविकत्व-भङ्गः]] ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.331. Buddhi-sara, verse 106**
+
+**Mūla — Devanāgarī**
+
+> अप्रामाण्यं स्वभावो गुणत इतरदित्यत्र न ह्यस्ति हेतुर्नाभावो हेत्वपेक्षस्त्विति च न नियमादन्यथाऽतिप्रसङ्गात् ।  
+> किंचाभावोऽपि भावान्तरमिति मथने स्वेष्टभङ्गश्च भावी  
+> मुक्तौ शुद्धां हि बुद्धिं वदसि न यदि सा विभ्रमः स्यान्न वा स्यात् ॥ १०६ ॥
+
+**Translation of the verse**
+There is no sufficient reason to say that invalidity is natural while validity arises from excellent conditions. Nor is absence necessarily independent of causes; otherwise unacceptable consequences follow. If absence is itself understood as another positive state, the opponent's case also collapses. You speak of pure cognition in liberation: if it were naturally erroneous, either liberation's knowledge would itself be delusion or such knowledge could not exist.
+
+**Translation of Vedānta Deśika's commentary**
+An opponent asks: even if one admits that correctness may be natural, why could incorrectness not also be natural, or even be the sole natural state with validity arising from a special excellence? The author replies with “No reason exists.” Validity characterizes cognition generally, whereas invalidity is not found everywhere. Its distribution in selected circumstances shows that it depends on a special condition, like the redness apparently belonging to a clear crystal because of a nearby red hibiscus. There is no reason to treat invalidity, which is not universal, as a necessary intrinsic constituent of cognition.
+
+The opponent says that invalidity is an absence and, because absence is void, it requires no cause. But there is no universal rule that absence is causally independent. A pot's destruction follows the blow of a hammer and similar conditions in a fixed causal order; the corresponding absence is not encountered before the destruction-producing event. If absence could occur without any cause despite the causal succession just observed, positive entities could likewise arise without causes even when their occurrence follows causes regularly. That would destroy the distinction on which the opponent's own theory relies.
+
+This answer considers absence as something distinguishable from positive existence. Another answer is available for the theory that every absence is actually another positive state. On that view the absence of cowhood is horsehood or another incompatible feature, and the absence of whiteness is blackness or something comparable. If absence is itself positive in this fashion, it can no longer be used as a ground for treating invalidity as naturally causeless **because it is an absence**. Thus the proposed reason fails on the opponent's other account of absence as well.
+
+The general rule is instead this: what is attached to the nature of something, whether construed as presence or absence, is natural; what depends upon a further conditioning factor is adventitious. Correctness belongs to cognition's own nature, for even doubt and error are not erroneous concerning the mere substratum or character of the cognized subject. In presenting existence, manifestation and the common grounding of cognition, they possess an element of validity difficult to deny. Doubt or falsity lies in a particular attribute wrongly presented, or in uncertainty about such an attribute. Hence validity is intrinsic while invalidity depends on additional conditions. Thus concludes the rejection of invalidity as cognition's natural state (106).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 106 — Why invalidity cannot be intrinsic**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; compare uncertain variants with the scan):**
+
+> अप्रामाण्यं स्वभावो गुणत इतरदित्यत्र न ह्यस्ति हेतुर्नाभावो हेत्वपेक्षस्त्विति च न नियमादन्यथाऽतिप्रसङ्गात् । किंचाभावोऽपि भावान्तरमिति मथने स्वेष्टभङ्गश्च भावी मुक्तौ शुद्धां हि बुद्धिं वदसि न यदि सा विभ्रमः स्यान्न वा स्यात् ॥ १०६ ॥
+
+**English translation of the root verse:** There is no reason to say that invalidity is natural while validity arises through a special favorable quality. Nor is it a rule that an absence requires no cause; otherwise unwelcome consequences follow. Upon examination, absence too is a different positive state. And you yourself admit pure cognition in liberation: without conceding truth to it, that cognition must either be illusion or fail to exist.
+
+**Expanded translation of the Kannada *Subodhinī* explanation:**
+
+No valid reason has been provided for the proposition that a cognition is necessarily erroneous by its nature, whereas veracity is produced only by a special favorable quality. One may try to defend the proposition by saying that invalidity is an absence, and an absence requires no cause; accordingly, it exists by default. The author replies that this is not a general rule. Ordinary conjunctions and separations demonstrate causal circumstances for absence as well: a thing's nonpresence or destruction may depend upon an event. Disregarding the observed connection between cause and effect in these matters would license unrestrained conclusions elsewhere.
+
+There is another objection to using “absence” as an unexplained fundamental. On close examination, what is called an absence can be understood in terms of a different real state or positive condition, the account of which is to be developed in the following section of the treatise. Therefore neither the absence-theory nor the proposed contrast between intrinsic error and specially produced truth supplies the claimed argument.
+
+The opponent's own description of liberation generates a decisive difficulty. He admits that in the liberated state cognition is pure, devoid of the defilements of embodied life. Is that knowledge essentially erroneous? If its invalidity is natural, it would remain a delusion even after liberation, making liberation itself objectionable. If it is not invalid, then one has conceded a true cognition whose character is not dependent upon the special defects alleged for ordinary knowledge. Denying both options reduces liberated cognition to nonexistence. Thus the commentator concludes that validity must be the natural principle and that specific erroneous presentations must be explained through additional conditions.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.106 — Intrinsic invalidity has no adequate basis**
+
+**Sanskrit mūla**
+
+> अप्रामाण्यं स्वभावो गुणत इतरत् इत्यत्र न ह्यस्ति हेतुः  
+> नाभावो हेत्वपेक्षस्त्विति च न, नियमात्, अन्यथातिप्रसङ्गात् ।  
+> किञ्चाभावोऽपि भावान्तरमतिमथने स्वेष्टभङ्गश्च भावी  
+> मुक्तौ शुद्धां हि बुद्धिं वदसि न यदि सा विभ्रमः स्यान्न वा स्यात् ॥ १०६ ॥
+
+**English translation of the verse**
+
+There is no reason for saying that invalidity is natural while validity arises from an added quality. Nor is it correct to say that, being a mere absence, invalidity requires no cause; regular dependence shows otherwise, and without such dependence over-extension follows. Moreover, on proper analysis even an absence is another positive state, which destroys what the opponent wishes to maintain. And in liberation you yourself speak of pure cognition: if that cognition were not true, liberation would either be error or would not be liberation at all.
+
+**English translation of the commentary**
+
+The Buddhist may reverse the Vedāntin position: why not say that falsity is natural to cognition and truth arises only when some additional positive condition intervenes? Svāmi replies that there is no independent reason for privileging invalidity in this way.
+
+The opponent may then define invalidity negatively, as merely the absence of validity, and argue that an absence requires no cause. This too fails. We observe a regular dependence: error arises only when some particular causal defect is present. If absences in general required no conditions, then one could equally ask why positive entities should require causes. The regularity of occurrence shows that the state called invalidity is causally conditioned.
+
+Furthermore, in the Viśiṣṭādvaita analysis an absence is itself a real state or condition associated with a locus, not a sheer nothing. The destruction of a pot, for example, is a real condition of the resulting fragments. If the opponent insists that invalidity is merely absence of validity, that absence would also occur in things that are not cognitions at all, such as pots; they too would then become “invalid.” Hence invalidity cannot be adequately defined as mere absence of validity. It is the positive condition of being erroneous, produced by defect.
+
+The Buddhist account of liberation creates a further problem. Yogācāra and related theories speak of liberation as a stream of cognition without external object, a pure or objectless cognitive continuum. If such liberated cognition is admitted to be true without an added truth-producing quality, intrinsic veridicality has been conceded. If it is said to be false, liberation itself becomes an error. If it is said to be neither true nor false, then it no longer functions coherently as cognition. Thus the thesis of natural invalidity cannot be sustained.
+</details>

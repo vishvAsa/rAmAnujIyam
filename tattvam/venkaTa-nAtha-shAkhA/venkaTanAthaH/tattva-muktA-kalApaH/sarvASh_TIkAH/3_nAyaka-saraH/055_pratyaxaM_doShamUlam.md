@@ -539,3 +539,81 @@ title = "055 प्रत्यक्षं दोषमूलम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.200. Nāyaka-sara, verse 55**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्षं दोषमूलं श्रुतिरिह न तथा पौरुषेयत्वहानेस्तस्मात्सा बाधिकाऽस्येत्यसदखिलधियामन्ततो दोषसाम्यात् ।  
+> शास्त्रस्यापि ह्यविद्याप्रभृतिभिरुदयस्संमतस्त्वन्मतस्थैस्तस्यानाविद्यभावे न हि निखिलभिदापह्नवश्शक्यशङ्कः ॥ ५५ ॥
+
+**Translation of the verse**
+
+“Perception rests on defects, whereas scripture is not thus defective because it is not humanly authored; therefore scripture invalidates perception.” This is unsound, because the argument ultimately afflicts every cognition with the same defects. Adherents of your own position acknowledge that scripture itself arises through ignorance and similar factors; if scripture were independent of ignorance, it could not coherently deny all distinction.
+
+**Translation of Vedānta Deśika's commentary**
+
+The objection returns: perception, the opponent claims, has not been established to be faultless. His proposed inference is: “The disputed perception is rooted in a defect, because it is perception, just like the perception of two moons.” Consequently even an inference grounded in such perception would be defective. Scripture differs, he says, for the Veda is transmitted in an identical form in every cosmic cycle and cannot have a human author; therefore the faults of a speaker cannot attach to it. Here the subject matter—Brahman and the denial of difference—belongs exclusively to scriptural testimony, which alone determines its meaning. Scripture should accordingly overturn perception.
+
+The author rejects the argument as self-contradictory and subject to the previously discussed faults. The supposed universal rule that **every** perception arises from a defect is inconclusive, because the reason applies also to self-luminous, immediate consciousness. If the opponent qualifies his reason as “being noneternal perception,” it still reaches the direct apprehension of supreme Brahman, whether produced by meditation or by a scriptural utterance, which the opponent himself desires. If even that knowledge comes from a defect, how could the necessary realization of truth ever arise? If truth may nevertheless be obtained from defective cognition, any appearance might equally count as proof, and the proposed dismissal of inference because it rests on faulty perception loses its force.
+
+If mere perceptual status proves that awareness of earth and other objects is defective, why should not a parallel reason—“because it conveys information”—prove that scriptural statements of Brahman's nonduality are defective? The opponent replies that no independently known verbal fault occurs in the latter statements. The same holds for ordinary perception under dispute: no independently established defect appears there. What prevents someone from inferring an additional defect in scriptural language just as the opponent invents one for perception?
+
+The opponent says that perception is afflicted by the latent tendency to apprehend distinctions. But the corresponding condition occurs in verbal cognition as well. He cannot regard discriminations among roots and affixes, words and sentences, verbal meanings and sentence meanings, and other necessary linguistic factors as arising independently of prior tendencies or *vāsanās*. An impression is not defective merely **because it is an impression**: even the impressions connected with two-moon perception count as defects because they produce error. The tendency to see difference would therefore be defective only if it led to cognition of difference where no difference exists. Otherwise the opponent's **tendency to nonduality** would count as a defect on exactly the same basis.
+
+Perhaps the tendencies behind perception are defective because they were produced by erroneous experiences. But then the opposing experience can be proved erroneous only if the tendency has already been established defective, while that defective status depends on the experience being erroneous. This is reciprocal dependence. The claim that the tendency is defective simply because it produces cognitions of difference suffers the same circularity: the cognitions of distinctions among earthly things must first be shown erroneous in order to call their causes faulty; then those causes are used to dismiss the cognitions.
+
+The opponent might argue that the difference-cognitions are first known to be false because scripture teaches reality without difference, and only then does one infer their defects. But scripture could be accepted as conveying reality free from difference only once perception was proven to arise from the defective tendency; that is itself supposedly established after the perceptual cognitions have been declared erroneous through scripture. The chain runs in a circle. If the argument is shortened, the reciprocal dependence becomes direct.
+
+Nor is it reasonable to say that **all** perception is dependent on impressions of difference. Even the opponent does not recognize the most primitive indeterminate cognition (*nirvikalpaka-pratyakṣa*) as generated through such impressions. Those who maintain that perception is accompanied by language also recognize the first awareness arising through initial contact with a sense organ without dependence on such a tendency. The appearance of words interpreted as transformation or modification in their systems depends on subsequent impressions, rather than furnishing an explanation for that first contact.
+
+The opponent might then make universal *māyā* itself the defect behind even indeterminate perception. But scripture, and knowledge derived from scripture, are likewise offspring of the same *māyā* on his own theory, and so are afflicted equally. This is the point of “scripture too.” The phrase “ignorance and so forth” includes tendencies to perceive difference and the erroneous distinction allegedly arising from them. We must therefore conclude that simply making all perception defective would destroy the possibility of any cognition admitted to be faultless.
+
+The author finally considers the suggestion, held by an unsophisticated nondualist, that scripture, like Brahman, is beginningless and therefore **not** derived from ignorance. If scripture itself has a genuinely beginningless, defect-free existence, different from Brahman and from ignorance and its transformations, the opponent has admitted a further **real** entity, breaking his own nonduality. Consequently neither version makes scripture an appropriate means of indiscriminately overturning perception. Thus ends the argument that the alleged defects would apply equally to scripture and perception (verse 55).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 55 — The claim that scripture is faultless while perception is defective**
+
+An opponent maintains that perception generally arises from a defect and so cannot establish the reality of the world. Seeing two moons when there is only one is offered as an example of an erroneous perception. The Veda, however, has no human author, and therefore, the opponent says, it does not suffer from the defects to which a human perceiver is liable. Scripture must accordingly cancel the testimony of perception.
+
+The commentator rejects this distinction as it is applied by the nondualist. On the opponent's own theory, all cognitions ultimately share a basis in ignorance. **The same opponent admits that scripture itself, in its appearance and functioning for us, is connected with avidyā.** The two proposed sources of knowledge thus share the alleged defect. It is not possible to reject all perception by appealing to a scripture which the proponent has himself placed within the domain of illusion.
+
+If scriptural knowledge were *not* a product of ignorance, it would have to be admitted as a genuinely valid source distinct from Brahman. In that case the proposed denial of everything different from Brahman would no longer be sustainable. If it *is* founded on ignorance, the mere claim that it was encountered later does not show that it can cancel every previous cognition.
+
+The case of double vision is different. When a person perceives two moons through pressure applied to the eye, the defect is identifiable. The ordinary perception of one moon lacks that particular defect. We therefore have a reason to reject the former and trust the latter. We have no reason to declare the two perceptions equally invalid simply because one of them is defective. On the contrary, if the opponent insists that every cognition of difference is a manifestation of ignorance, he must explain why knowledge of scripture alone escapes the same consequence. The proposed primacy of scripture over perception has thus not been established in the sense necessary to deny the world.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.55 — If all cognition arises through avidyā, scripture has no privileged power to sublate perception**
+
+**Sanskrit mūla**
+
+> प्रत्यक्षं दोषमूलं श्रुतिरिह न तथा पौरुषेयत्वहानेः  
+> तस्मात् सा बाधिकास्येत्यसदखिलधियामन्ततो दोषसाम्यात् ।  
+> शास्त्रस्यापि ह्यविद्याप्रभृतिभिरुदयः संमतस्त्वन्मतस्थैः  
+> तस्यानाविद्यभावे न हि निखिलभिदापह्नवः शक्यशङ्कः ॥ ५५ ॥
+
+**English translation of the verse**
+
+The claim “perception arises from defect, whereas revelation does not, because the Veda is not of human authorship; therefore revelation can sublate perception” is unsound, because on your doctrine all cognitions are ultimately alike in arising from defect. Indeed, those who hold your view admit that scripture itself arises through avidyā and associated factors. And if scripture were not a product of avidyā, one could no longer maintain that every distinction is merely an avidyā-born appearance.
+
+**English translation of the commentary**
+
+The previous verse asked how defect-free perception could be sublated by another means of knowledge. The Advaitin now replies that perception itself is rooted in defect, whereas revelation is not.
+
+The Veda is not composed by a human author. Therefore it is not subject to the defects that enter human utterances through error, incapacity, carelessness, and the like. Scripture is thus free from the defects affecting perception and may defeat the perception that presents the world as real. That is the objection.
+
+Svāmi answers that on the Advaitin's own theory all cognitions are ultimately products of defect. Avidyā is the fundamental defect, and the world is taken to be its transformation or manifestation. If so, perceptual cognition, inferential cognition, and scriptural cognition alike arise within the domain produced by avidyā. Why, then, should the cognition generated by scripture possess an intrinsic superiority enabling it to sublate perception?
+
+Moreover, Advaitins themselves hold that the empirical manifestation of scripture arises in association with avidyā, latent impressions of difference, and the differentiated cognitive structure generated from them. If the Veda were not in any way an avidyā-produced appearance, it would have to be real like Brahman. Then a real entity distinct from Brahman—the Veda—would have been admitted, contradicting Advaita.
+
+Conversely, if scripture is included among the products of avidyā, the cognition it generates has no defect-free status from which it may globally invalidate the other cognition generated in the same avidyā-governed domain. Thus the proposed hierarchy cannot be maintained.
+</details>

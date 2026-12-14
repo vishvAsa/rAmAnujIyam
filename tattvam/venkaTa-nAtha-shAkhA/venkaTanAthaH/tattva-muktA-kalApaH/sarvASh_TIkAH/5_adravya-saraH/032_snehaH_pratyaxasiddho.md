@@ -180,3 +180,65 @@ title = "032 स्नेहः प्रत्यक्षसिद्धो"
 स्नेह-वैषम्ये द्रवत्व-वैषम्यं चास्तीति [[केपाञ्चित्|केषाञ्चित्]] पक्षः ॥  
 इति स्नेहो गुणान्तरम् इति मतम् ॥ ३२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.392. Guṇa-sara, verse 32**
+
+**Mūla — Devanāgarī**
+
+> स्नेहः प्रत्यक्षसिद्धो यदुपधिरुदके स्निग्धधीस्सद्रवत्वात्तोयत्वाच्चातिरिक्तः क्वचिदिह यदसौ भाति ताभ्यां विनाऽपि ।  
+> सौवर्णादिद्रवाणां न च भवति यतः पांसुसंग्राहकत्वं  
+> पर्यायानुक्तिरस्मिन् भवति विषमता चेति केचिद् गृणन्ति ॥ ३२ ॥
+
+**Translation of the verse**
+Some hold that cohesion or oiliness (*sneha*) is a distinct quality established by perception, on which the cognition of water as cohesive depends. It is different from fluidity and waterhood, for it sometimes appears in their absence. Liquefied gold and other metals do not bind particles of dust; nor are the expressions for cohesion and fluidity synonymous, and their degrees are not the same. So certain thinkers maintain.
+
+**Translation of Vedānta Deśika's commentary**
+Some posit a separate quality called *sneha*—cohesion, adhesiveness, or oiliness—while others include it among color or other recognized qualities. He presents the arguments for these two positions in turn, since both occur as positions held within the broader tradition. First he invokes perception: **“Cohesion is established by perception.”** By **“on which the cognition ... depends”** he means that the cognition of water as *snigdha*, cohesive or oily, is explained by this special quality. Someone argues that cohesion is not distinct from either fluidity or waterhood. He replies **“different”**, and gives the reason **“sometimes”**: the property is encountered in cases involving earth without either fluidity or waterhood, which shows that it cannot be identified with those two. If cohesion were simply fluidity, melted gold and similar fluid substances would bind loose particles of dust, but they do not do so. Thus cohesion cannot be reduced to fluidity. Moreover, the lack of synonymy between their names indicates a difference: ordinary language does not invariably say that wherever there is smooth or oily adhesiveness there must also be fluidity. The different patterns or degrees of fluidity and cohesion provide a further ground. On the view being presented, variation in fluidity can occur without corresponding variation in cohesion and vice versa. This concludes the position that *sneha* is an additional quality.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 32 — The argument for *sneha* as a separate quality**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> स्नेहः प्रत्यक्षसिद्धो यदुपधिरुदके स्निग्धधीस्सद्रवत्वात्तोयत्वाच्चातिरिक्तः क्वचिदिह यदसौ भाति ताभ्यां विनाऽपि ।  
+> सौवर्णादिद्रवाणां न च भवति यतः पांसुसंग्राहकत्वं पर्यायानुक्तिरस्मिन् भवति विषमता चेति केचिद् गृणन्ति ॥ ३२ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Some establish viscosity or cohesion (*sneha*) as directly perceived, as a condition for the thought that water is unctuous. They argue it must be distinct from fluidity and being water, since unctuousness is sometimes observed without either, while molten gold and similar fluids do not bind dust. They claim these contrasts require another property, not merely a different state.
+
+
+The commentary next considers qualities admitted in the Vaiśeṣika system and begins with *sneha*, often understood as adhesion, cohesion, or an unctuous character. One account treats *sneha* as directly experienced in the power of water to gather particles of dust into a cohesive lump. On this account it is an additional quality of water, not merely liquidity (*dravatva*) or the class-character of being water (*jalatva*).
+
+**Argument.** Liquidity occurs in molten gold and other melted substances, yet they do not have precisely the same ability to gather dust into a cohesive lump. Conversely, a gemstone's light or a complexion can be described as *snigdha*, even where waterhood and liquidity are absent. Therefore the usage and the apparent effects of *sneha* are not strictly coextensive with those two proposed substitutes. Words for liquidity are not automatically used where *sneha* is used, and the two may admit different variations. This account concludes that *sneha* is a distinct quality rather than a mere alternative name for liquidity or for waterhood.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.32 — The Vaiśeṣika theory of sneha**
+
+**Sanskrit mūla**
+
+> स्नेहः प्रत्यक्षसिद्धो यदुपाधिरुदके स्निग्धधीः स द्रवत्वात्  
+> तोयत्वाच्चातिरिक्तः क्वचिदिह यदसौ भाति ताभ्यां विनापि ।  
+> सौवर्णादिद्रवाणां न च भवति यतः पांसुसंग्राहकत्वम्  
+> पर्यायानुक्तिरस्मिन् भवति विषमता चेति केचिद् गृणन्ति ॥ ३२ ॥
+
+**English translation of the verse**
+
+Some say that *sneha*, oiliness or cohesive unctuousness, is directly perceived in water as that by which water is known as “unctuous.” It must be distinct from fluidity and from water-ness, since something similar appears elsewhere even without those two, and molten gold and other fluids do not bind powder into a mass. The words for fluidity and unctuousness are not synonymous, and the effects differ; thus some philosophers posit a separate quality.
+
+**English translation of the commentary**
+
+Vaiśeṣikas posit *sneha* as an independent quality. Water can bind flour or other powder into a lump; they say this capacity is caused by the quality *sneha*. The same property is supposed to be what gives rise to the cognition “the water is oily/unctuous.”
+
+They distinguish *sneha* from both fluidity (*dravatva*) and water-ness (*toyattva*). Something resembling unctuousness is experienced in ghee and oil, which are earthy products rather than water itself. Conversely, substances such as molten gold may be fluid but do not bind powder into cohesive lumps. Hence fluidity and unctuousness cannot simply be the same quality.
+
+They further observe that the words for fluidity and unctuousness are not used as exact synonyms, and the causal effects associated with them differ. From these considerations the Vaiśeṣika concludes that *sneha* is a distinct quality.
+
+Svāmi presents this position here in preparation for the following discussion, where alternative explanations are considered.
+</details>

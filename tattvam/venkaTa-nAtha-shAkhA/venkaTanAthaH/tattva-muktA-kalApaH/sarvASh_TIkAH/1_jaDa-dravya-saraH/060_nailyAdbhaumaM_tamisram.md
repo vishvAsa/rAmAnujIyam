@@ -878,3 +878,138 @@ title = "060 नैल्याद्भौमं तमिस्रम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.60. Darkness as a form of earthly substance**
+
+**Mūla — Devanāgarī**
+
+> नैल्याद्भौमं तमिस्रं चटुलबहलताद्यन्वयात्तन्न नैल्यं छायावत्पारतन्त्र्यं त्वयस इव मणौ दृष्टिसिद्धात्स्वभावात् ।
+> स्पर्शाख्यातिर्न रूपं हरति हरिशिलाऽऽलोकवत्तत्र चाक्ष्णोर्नालोकोऽर्थ्यस्ससिद्धाञ्जननयनदिवाभीतदृष्ट्यादिनीतेः ॥ ६० ॥
+
+**Translation of the mūla**
+
+Darkness is earthly, since it is blue or black and exhibits movement, density, and similar features. Its colour cannot simply be denied. Although it follows other things, as a shadow does, dependence does not annul its own nature, just as iron follows a magnet. Failure to discern its touch does not destroy its visible form, any more than in the case of the radiance of a blue-green gem. Nor must sight always have light as a cooperating cause, as cases of specially empowered vision, medicinal collyrium, and creatures that see in darkness show.
+
+**Translation of the author's commentary**
+
+After considering fire, the author finds no disputed issue requiring a corresponding treatment of water and passes to the question of darkness, classifying it under earth with “because of blackness.” Some philosophers hold:
+
+> तमः खलु चलं नीलं परा[वं]परविभागवत् ।
+> प्रसिद्धद्रव्यवैधर्म्यान्नवभ्यो भेत्तुमर्हति ॥
+
+“Darkness is moving, dark-coloured, and subject to distinctions of nearer and farther; being different from the recognised substances, it ought to be distinguished from the nine.”
+
+Against them, its commonly admitted dark-blue or black appearance supports its earthly status without the burden of inventing another kind of substance. Minor differences between members of one elemental class do not establish entirely separate classes. Even theories which compare darkness to radiance, or to ocular rays withdrawing as bile might, do not remove the reason from its black colour.
+
+Others say darkness is merely the black quality of fine earth-particles spread through the air. The verse responds “its colour cannot be denied.” On that account a seemingly free-standing apprehension of blackness without the relevant underlying bearer becomes difficult to establish. “Movement” gives another reason. Mobility, density, rarity, and similar features belong properly to substances. Their appearance in darkness cannot be denied any more than the awareness of its colour, without contradicting everyone. Nor may movement be attributed merely to the accidental superimposition caused by shifts in illumination, for perceptual illusions are not found to have a bare quality without an appropriate substrate as their basis. Even the ordinary expression “a fragrance is moving” refers ultimately to a fragrant substance.
+
+If darkness is an independent substance, why does it move as other things move? The verse answers “as a shadow.” Iron, a distinct substance, moves and comes to rest in correspondence with a magnet. Likewise the dependence of darkness upon other conditions does not conflict with its status as a separate substance: the nature of its behavior must be established according to observation.
+
+An objection says that being earthly, as well as being coloured, is invariably associated with touch; but no touch is perceived in darkness. The verse responds “not apprehending touch.” Its touch is simply not suited to perception under the relevant conditions. The blue-green gem and its radiance furnish the comparison, in view also of a similar appearance of blue. Another opponent infers that anything blue must be seen by the eye assisted by light; darkness is not so seen, so its supposed blackness must be illusory. The verse answers that no light need be required in this case. Just as perceiving light does not require some second light to illuminate it, perception of darkness need not require light. The opponent may claim that light is a special case because it independently serves as its own auxiliary; but that is already an admission that differences between objects permit different conditions of visibility.
+
+There are other decisive examples. Eyes assisted by certain prepared collyria see objects even in deep darkness. If this is attributed to the action of special auxiliaries, the absence of light may equally be admitted as the relevant assisting condition for the sight of darkness. Some things need strong light for visibility, others only weak light; similarly, according to the observed rule, some need light and some do not. There are differences in the nature of the seer as well: creatures such as owls apprehend things without ordinary daylight, and objects may possess corresponding special characteristics. Why not admit a comparable condition for darkness?
+
+Why, then, is darkness not perceived in the middle of bright light? Some say it is destroyed by light; others, that it is driven away; others, that its appearance is overpowered, as the light of a torch is overwhelmed by midday sunshine. A further verse explains that the expression “primary darkness” is sometimes used to exclude theories which deny that darkness is a substance at all:
+
+> अद्रव्यत्वादिपक्षाणामत्रासंभवसिद्धये ।
+> आद्यमेव तमो ध्वान्तमिति केचिदुपाचरन् ॥
+
+“To show the impossibility of views such as the non-substantiality of darkness, some designated darkness simply as the first form of gloom.”
+
+Scripture also speaks of darkness as a body, as it does of fire; of the creation of darkness amid light; and of the dissolution of darkness and fire at the same time. These establish that darkness is an elemental, material substance. Its possession of visible colour excludes its reduction to air and the earlier elements, while its black colour distinguishes it from fire and water. Scripture says:
+
+> यत्कृष्णं तदन्नस्य ।
+
+“What is black belongs to food,” that is, to the earthly element.
+
+Some compare the obscuring of objects by darkness to the ignorance supposedly veiling supreme Brahman. But the analogy fails. A supplementary verse states:
+
+> तमोव्यवहितालोकस्थितनानार्थदर्शनात् ।
+> दृग्गतेरविरुद्धस्य दृश्यच्छादकता कथम् ॥
+
+“Since many objects illuminated on the far side of darkness are nevertheless seen, how can darkness cover an object when the movement of the visual faculty is unobstructed?”
+
+It follows:
+
+> अतो मर्त्यादिदृष्टीनां दृश्यसंबन्धमात्रतः ।
+> दर्शनप्रतिघातित्वं स्वभावात्तमसि स्थितम् ॥
+
+“Thus darkness has, by its own nature, the capacity to impede the perception of humans and others even when the visual faculty makes contact with the object.”
+
+Here ends the argument that darkness is of the nature of earth.
+
+**Textual note:** The cited line `परा[वं]परविभागवत्` retains the transcript's uncertain reading; the translation follows the clear reference to relative positions or divisions.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 60 — Darkness is presented as a substantial, earthy reality (scans 84–85)**
+
+The author now considers darkness (*tamas*, *timisra*). Certain Vaiśeṣikas take darkness to be no positive entity at all, but merely the absence of light. Others describe it as a dark or blue quality without any supporting substance. The established position advanced here rejects both views, treating darkness as an earthy or material substance.
+
+**Translation of the Subodhinī.** Darkness is experienced as dark-blue or black. This appearance is associated with familiar changes of density, thinness, and movement. Such features cannot belong to a mere absence, and a color cannot occur without something possessing the color. Darkness therefore cannot be reduced to blue coloration by itself. The visible and qualitative phenomena lead the commentator to regard it as *pārthiva dravya*, a substantial reality belonging to earth.
+
+An objection is made: if darkness were a separate substance, it ought to be possible to move it about freely, as one moves a pot or a cloth. But substances need not possess the same freedom of independent motion. An iron piece's motion can be dependent upon a magnet; likewise a shadow follows the movement of the object that casts it. Its dependence upon a cause does not turn a material thing into pure nonexistence. Even pots and other familiar substances depend upon their causes in definite respects.
+
+If darkness belongs to the earthy class, why do we not experience the hardness or palpable contact expected of earth? Not every perceptible determination has to be perceived together with every other. The light surrounding a sapphire or another jewel may present its coloration while its associated tactile quality is not apprehended. Failure to apprehend touch does not cancel the evident perception of color.
+
+Finally, an object normally requires light if it is to be seen, whereas darkness seems to be seen precisely when light is absent. The reply is that the conditions of visual apprehension are not identical for every object or every visual faculty. Certain kinds of prepared eyes, and animals such as owls, are said to see in circumstances where ordinary daylight is absent. Moreover, the light itself does not require a further light to become visible. In an analogous manner, the direct apprehension of darkness need not require the same external illumination that an ordinary pot requires. The commentary thus concludes that darkness is a positive material reality rather than merely the absence of luminous fire. This completes verse 60.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.60 — Darkness Is an Earthy Substance**
+
+**Mūla**
+
+> नैल्याद्भौमं तमिस्रं चटुलबहुलताद्यन्वयात्तन्न नैल्यम्  
+> छायावत् पारतन्त्र्यं त्वयस इव मणौ दृष्टिसिद्धात् स्वभावात् ।  
+> स्पर्शाख्यातिर्न रूपं हरति हरिशिलालोकवत् तत्र चाक्ष्णो  
+> र्नालोकोऽर्थ्यः ससिद्धाञ्जननयनदिवाभीतदृष्ट्यादिनीतेः ॥ ६० ॥
+
+**Translation of the verse**
+
+Darkness belongs to earth because it is dark blue; it is not the mere property of blueness, since it manifests motion, density and similar features. Through its perceptually established nature it is dependent [on other conditions], as shadow is, like iron in relation to a magnet. Failure to perceive touch does not negate colour, as in the light of a green or blue-green jewel. Nor does the eye require external illumination in apprehending darkness, as shown by examples such as eyes endowed with perfected collyrium and the sight of creatures that shun daylight.
+
+**Translation of the commentary**
+
+The preceding verse examined the fire element and established that metals such as gold belong to earth. In this verse Svāmi establishes that darkness (*tamas*) is itself a substance belonging to the earth element. After treating fire one would ordinarily explain water, but since there is no special controversy regarding water, the present verse returns to a question about earth.
+
+Darkness moves, has a dark-blue colour and admits distinctions such as distance and nearness. Some thinkers say that because it displays traits distinct from those of ordinarily accepted substances, it must be an additional, independent substance. Its motion and colour indeed establish that it is a substance; yet, according to this view, it is a substance different from every commonly recognized substance.
+
+Our established doctrine accepts darkness as a substance, but classifies it as earth because it possesses dark-blue colour. To introduce an entirely new class of substance would be an unnecessary complication. Others propose that darkness is simply the black colour belonging to earthy particles dispersed through the sky. This too is mistaken: how can blackness exist without something supporting it? In addition, motion, density and other characteristics are apprehended in darkness, and these belong to a substance, not to a quality taken alone. Darkness cannot therefore be identical merely with the quality of blackness.
+
+Another theory says: “Darkness does not naturally move; through the movement of illumination its blackness only *appears* to move.” This too fails. How could an illusion concerning activity arise with a mere quality such as blackness as its principal object? When someone says **गन्धो वाति**, “the fragrance blows,” the cognition concerns the substance possessing the fragrance, not a fragrance acting independently.
+
+Just as a nearby piece of iron moves in response to a magnet while remaining a thing different from the magnet, darkness, an independent substance, moves in dependence upon illumination while remaining distinct from the light. This is the dependence mentioned in the verse.
+
+**Objection.** Touch cannot be apprehended in darkness; therefore darkness is not earth. Furthermore, since there cannot be colour where there is no touch, darkness must lack colour.
+
+**Reply.** Merely because touch is not apprehended, it does not follow that darkness lacks colour or earthy character. Nor is the following objection valid: “Darkness cannot really have dark-blue colour, because a coloured object is seen by eyes assisted by light, whereas darkness is visible precisely when light is absent.” Just as a light does not need some other light for its own perception, darkness too does not require light to be perceived. Eyes endowed with the extraordinary collyrium of accomplished adepts are said to perceive things without illumination. Similarly, an owl that cannot see properly in daylight sees objects at night without daylight illumination. Likewise the eye does not require light when perceiving darkness.
+
+The classification of darkness as earth may also be reached through another argument. Scripture says that darkness, like fire, is the body of the Supreme Self:
+
+> यस्य तमः शरीरम् ।
+
+“Whose body darkness is.” Bodyhood belongs to a substance. Darkness must therefore be a substance. It cannot be defined merely as the absence of light (*ālokābhāva*). A scriptural expression speaks of its creation even during the day:
+
+> तमस्ससर्ज दिवसे ।
+
+“He created darkness in the daytime.” Since darkness is described as created in a situation where daylight exists, it is not simply the contradictory absence of light. The passages describing its creation and its dissolution along with fire similarly oppose a theory that darkness consists only in the nonexistence of light. Thus darkness is established as a transformation of *prakṛti* and a substance. Its colour excludes its classification as ether or air. Its dark-blue colour also distinguishes it from water and fire. Scripture says:
+
+> यत्कृष्णं तदन्नस्य ।
+
+“Whatever is dark belongs to food [the earth principle].” This supports the conclusion that darkness is a variety of earth.
+
+Some Advaitins compare this darkness to *avidyā*, which they hold to conceal the very nature of Brahman. Asked how ignorance covers Brahman, they answer, “Just as darkness conceals objects.” That example is unsound. The eye passes through darkness and apprehends objects in the light beyond. Darkness does not obstruct the eye's passage or operation (*dṛg-gati*). How can darkness, which does not prevent this, be said to conceal those objects in the alleged way? Thus Svāmi clarifies the conclusion that darkness is a substance belonging to the earth element.
+
+Advaitins and followers of Madhva also accept darkness as a substance, though they do not classify it as earth. Within the doctrine of the author of the *Śrībhāṣya*, its dark-blue colour, and the scriptural statement **यत्कृष्णं तदन्नस्य** assigning darkness or dark colour to the earth element, establish its earthy character. Vaiśeṣikas regard darkness as the mere absence of illumination. Svāmi Deśika reports that Śrī Parāśara Bhaṭṭar, in the *Tattvaratnākara*, identified darkness with primordial *prakṛti* as our school's position. Each of these accounts has supporting lines of reasoning, but the position of the *Śrībhāṣya* has more favourable reasoning and the additional strength of scriptural testimony.
+
+**Syntactical explanation.** **तमिस्रं नैल्यात् भौमम्**, darkness is earth because of its blue-black colour. **तत् चटुलबहुलताद्यन्वयात् नैल्यं न**, its possession of motion, density and similar features shows that it is not simply the quality of blueness. **दृष्टिसिद्धात् स्वभावात्**, owing to its experienced nature; **मणौ अयस इव**, like iron in the presence of a magnet; **छायावत् पारतन्त्र्यम्**, it depends on another condition, as shadow does. **स्पर्शाख्यातिः रूपं न हरति**, failure to apprehend touch does not annul its colour; **हरिशिलालोकवत्**, as with light belonging to a green or indranīla jewel, colour may be present though touch is not apprehended. By examples of **ससिद्धाञ्जननयन-दिवाभीतदृष्ट्यादि**, the eyes of persons using perfected collyrium and the sight of creatures such as owls that avoid day; **तत्र च अक्ष्णोः आलोको न अर्थ्यः**, the eye does not need illumination for perceiving darkness.
+
+Svāmi examines in his *Nyāyasiddhāñjana* the position on darkness propounded in the *Tattvaratnākara*.
+</details>

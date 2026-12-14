@@ -426,3 +426,73 @@ title = "039 मन्दस्यापि प्रवृत्तिः"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.109. Why obligatory duties are not all merely optional (verse 39)**
+
+**Mūla — Devanāgarī**
+
+> मन्दस्यापि प्रवृत्तिः किमपि फलमनुद्दिश्य कस्यापि न स्यात्  
+> नित्येऽनर्थोपरोधप्रभृति फलमतः काम्यतैवेति चेन्न ।  
+> नित्येष्टोऽनर्थरोधस्तदितरदतथा किंच शिष्टो विधीनामाज्ञानुज्ञाविभागस्सुगम इह निरुक्त्यैव नैमित्तिकांशः ॥ ३९ ॥
+
+**Translation of the mūla**
+
+“Not even an unintelligent person acts without desiring some result. Since obligatory duties yield avoidance of harm and similar benefits, they too must be desire-motivated.” No. Prevention of harm is always desired, while other results are not. Moreover, the distinction between commands and permissions is intelligible here, and the separate definition of occasion-bound rites is equally straightforward.
+
+**Translation of the author's commentary**
+
+Someone argues that since every intelligent action seeks something, duties cannot be classified into obligatory, desired-fruit, and occasion-bound types. “Avoidance of harm and the like” includes removal of sin, as in the prayer “May they protect us from sins.” The objector treats any intended benefit as making an action *kāmya*, or optional for a desired fruit; this would absorb regular and occasion-bound duties. “Prevention of harm is always desired” explains the distinction despite both possessing results. Everybody constantly seeks to avoid misfortune, so a duty serving that unavoidable interest ought always to be performed and is classed as *nitya*. “The other” refers to pleasures, which are not desired constantly: even dreamless sleep without experienced pleasure is sought. An action aiming at such a contingent pleasure is accordingly *kāmya*. More broadly, injunctions include authoritative commands and permissions, like a king's governance; the Lord's different forms of prescription establish different kinds of acts. What about two kinds of occasion-bound rites, including expiation for an incurred evil and rites whose omission is itself harmful? Are they not absorbed into the obligatory category? “Easily defined” indicates that the finer distinctions will now be given. [End of verse 39.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 39 — The avoidance of fault does not make daily duties reward-seeking rites (scans 139–140)**
+
+A critic argues that even an ordinary, unlearned person does not act entirely without a result in view. If failure to perform the daily duties incurs sin, their performance must aim at preventing sin. Prevention of sin is itself a desirable result. Why, then, should these duties not be counted among *kāmya* acts?
+
+The reply distinguishes avoiding harm from pursuing an additional positive enjoyment. People who have become indifferent to worldly pleasures may still properly avoid wrongdoing or misfortune. Prevention of an unwelcome consequence is not the same kind of desire as seeking the pleasures or worldly fruits for which optional acts are prescribed. An obligatory practice does not lose its status as obligatory because compliance prevents a penalty.
+
+The commentator also differentiates scriptural commands that genuinely enjoin performance from those that authorize an otherwise permissible act. Some provisions of scripture have the force of command (*ājñā*), while others function as permission (*anujñā*). One determines the distinction by considering the wording and the context of the relevant injunction. Failure to perform a commanded daily act incurs fault, but omission of a permitted optional act does not produce the same fault. This distinction also explains why certain forms of penance, though directed toward the removal of sin, need not be undertaken when no relevant sin has occurred and no corrective action is needed.
+
+A further classification must be introduced: acts occasioned by particular circumstances (*naimittika-karman*). Their character is examined next. This completes verse 39.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.39 — Why nitya and kāmya karmas remain distinct**
+
+**Sanskrit mūla**
+
+> मन्दस्यापि प्रवृत्तिः किमपि फलमनुद्दिश्य कस्यापि न स्यात्  
+> नित्येऽनर्थोपरोधप्रभृतिफलमतः काम्यतैवेति चेन्न ।  
+> नित्येष्टोऽनर्थरोधस्तदितरतथा किंच शिष्टो विधीनाम्  
+> आज्ञानुज्ञाविभागः सुगम इह निरुक्त्यैव नैमित्तिकांशः ॥ ३९ ॥
+
+**English translation of the verse**
+
+“If it is argued that not even a fool acts without some result in view, and therefore nitya acts too must have a fruit such as prevention of evil and should consequently count as kāmya, the answer is no. Prevention of evil is always desired, whereas other fruits are not desired by everyone at all times. Moreover, scripture itself distinguishes injunctions that are commands from those that are permissions. And the separate category of naimittika action is readily understood from the very derivation of the term.”
+
+**English translation of the commentary**
+
+The objection invokes Kumārila Bhaṭṭa's maxim:
+
+> प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते
+
+“Not even a fool engages in action without some purpose in view.”
+
+If so, even the performer of a nitya rite acts for some result - for example, to avoid the sin of omission or to remove existing sins, as implied by scriptural expressions such as “may sins protectively fall away.” Why not therefore classify nitya and naimittika rites as kāmya as well?
+
+The reply is that there is a significant difference in the type of result. Avoidance or removal of sin is something desired by everyone at all times. Particular positive fruits such as obtaining a son are not desired by everyone, nor always even by the same person. Acts directed toward such optional benefits are called kāmya; acts whose obligation remains because avoidance of fault is universally relevant are nitya or naimittika.
+
+A second way to distinguish them is through the character of the divine injunction. Nitya and naimittika duties are performed under an obligatory command of Īśvara that may not simply be disregarded. Kāmya acts stand under permission: one who desires the specified fruit may perform them, while one who does not desire it incurs no fault by omission. Agnihotra, for example, must be performed by the qualified person, whereas a rite such as Kārīrī for rain is undertaken if the relevant fruit is desired.
+
+**Objection.** Naimittika duties, such as expiations or bathing at an eclipse, seem reducible to nitya duties. Why posit a separate category?
+
+**Reply.** The very word *naimittika* reveals the distinction. It is an act whose occasioning condition (*nimitta*), such as a lunar eclipse, does not occur constantly. A nitya duty has a continuously present condition, such as the agent's continued life and qualification. Although both classes may share the feature that omission is undesirable and neither is undertaken for an optional positive fruit, they remain distinct according to the regularity of their occasion.
+</details>

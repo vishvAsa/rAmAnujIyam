@@ -275,3 +275,78 @@ NA
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.216. Nāyaka-sara, verse 71**
+
+**Mūla — Devanāgarī**
+
+> त्रिव्यूहः क्वापि देवः क्वचिदपि हि चतुर्व्यूह उक्तस्तदेवं  
+> व्याघातेऽन्योन्यबाधादुभयमिदमसत्कल्पनामात्रमस्तु ।  
+> तन्नाद्ये न्यूहभेदे त्रियुगगुणतया चिन्तनीये परस्माद्युक्ता भेदाविवक्षा तदनुपगमने तत्त्वसंख्यादिबाधः ॥ ७१ ॥
+
+**Translation of the verse**
+
+“In some passages the deity is said to have three emanations, in others four; because the assertions conflict and invalidate each other, both must be merely imaginary arrangements.” Not so. In the threefold enumeration, the first form is contemplated as the Supreme possessed of the six divine qualities, without a separate division from that Supreme. If such contextual enumeration were forbidden, the established counts of the principles and other categories would collapse.
+
+**Translation of Vedānta Deśika's commentary**
+
+Those who would rob valid evidence of its objects object that statements about three and four divine emanations contradict one another. Their proposal is that the entire account be understood merely as imaginary figures for the sake of meditation. The author restates it with “in some passages ... three emanations,” and rejects it with “not so.”
+
+The apparent contradiction is dissolved by attending to the first form. Although there are **four** emanations in the complete account, the original Vāsudeva-form is meditated on as characterized by all six qualities and as nondifferent from the Supreme. When the count of **three** is given, it prescinds from that original form as separately numbered. Hence the two numbers do not invalidate each other.
+
+If differing enumerations themselves entailed contradiction, anything left unstated in one passage could never be learned from another. Combining attributes taught in distinct meditations on a single subject would become impossible. The *Chāndogya* speaks of three elements, the *Taittirīya* of five, and other scriptures count principles differently according to their respective purposes. Under the opponent's rule all coherent classification of the principles would disappear. The particle “and the like” includes enumerations of the divine conductors along the way to liberation (*ātivāhikas*) and similar matters. The same interpretive principle also preserves enumerations of five divine forms and other arrangements. Thus ends the reconciliation of the differing numbers of emanations (verse 71).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 71 — Three *vyūhas* and four *vyūhas***
+
+Certain texts speak of three manifestations: Saṅkarṣaṇa, Pradyumna and Aniruddha. Others add Vāsudeva and speak of four. It may seem that the two classes of scriptural account cancel one another, leaving the whole doctrine of *vyūhas* as a mere invention.
+
+That conclusion is rejected. Para-Vāsudeva is the supreme manifestation, in whom the six principal divine qualities are contemplated together. The *vyūha* Vāsudeva also possesses all six, and the divine qualities are fully manifest in him. When the contemplation treats Para-Vāsudeva and Vyūha-Vāsudeva as **one for the specified purpose**, it counts the three differentiated manifestations beginning with Saṅkarṣaṇa. When it attends to the difference of manifestation between the supreme Vāsudeva and the *vyūha* Vāsudeva, it speaks of four manifestations. The two statements therefore rest on different intended classifications and need not contradict one another.
+
+If legitimate differences of scope and emphasis were never allowed in understanding Vedic teaching, it would be impossible to reconcile the *Chāndogya* account that names the production of three elements with the *Taittirīya* account naming the production of five. Both are authoritative texts. One must find the appropriate difference of presentation rather than pronounce both invalid merely because their enumerations differ. The same reasoning applies to the classification of the *vyūhas*. It is thus proper to reconcile scriptural enumerations by attending to what each is intended to include.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.71 — “Three Vyūhas” and “four Vyūhas” are not contradictory**
+
+**Sanskrit mūla**
+
+> त्रिव्यूहः क्वापि देवः क्वचिदपि हि चतुर्व्यूह उक्तस्तदेवम्  
+> व्याघातेऽन्योन्यबाधात् उभयमिदमसत्कल्पनामात्रमस्तु ।  
+> तन्नाये व्यूहभेदे त्रियुगगुणतया चिन्तनीये परस्मात्  
+> युक्ता भेदाविवक्षा तदनुपगमने तत्त्वसंख्यादिबाधः ॥ ७१ ॥
+
+**English translation of the verse**
+
+In one passage the Lord is said to have three Vyūhas, while elsewhere He is said to have four. One might therefore claim that, because the two statements conflict and mutually cancel one another, both are unreal and are merely conceptual constructions for meditation. Not so. In the first Vyūha, which is to be contemplated as possessing the full set of six qualities, it is proper not to intend a distinction from the Supreme Vāsudeva. If this manner of understanding is rejected, the same difficulty would arise concerning scriptural enumerations of the tattvas and similar matters.
+
+**English translation of the commentary**
+
+In this verse Svāmi examines and resolves the question whether there are three Vyūhas or four.
+
+In one section of the Bhagavat-śāstra Bhagavān is described as having four Vyūhas. Elsewhere three Vyūhas are spoken of. Some therefore argue as follows: these two accounts are mutually contradictory. Since each would invalidate the other, neither can describe an objectively real arrangement. Both must instead be mere conceptual constructions fashioned for the convenience of meditation.
+
+This is incorrect. There are four Vyūhas when Vāsudeva is included together with Saṅkarṣaṇa, Pradyumna, and Aniruddha. The first Vyūha, Vāsudeva, is to be contemplated as endowed with all six qualities. Since the remaining three are likewise forms of that same Vāsudeva, the expression “three Vyūhas” may be used without intending a distinction between Vāsudeva as the supreme form and the three derivative Vyūha manifestations. Thus the statement of three need not exclude the fourth.
+
+If a smaller number stated in one passage were necessarily contradictory to a larger number stated elsewhere, the hermeneutical principle:
+
+> अनुक्तमन्यतो ग्राह्यम् ।
+
+“What has not been stated here is to be supplied from another passage,”
+
+would become unusable. Likewise, where meditations taught in two places are one and the same, the rule requiring the gathering together (*upasaṃhāra*) of qualities stated in the different passages could no longer operate.
+
+Therefore, even where only three Vyūhas are explicitly mentioned, the fourth is to be understood from the other teaching.
+
+The same principle is seen elsewhere in scripture. The Chāndogya speaks in one context of only three elements. One cannot therefore exclude ākāśa and vāyu, which are taught in the Taittirīya, from the full enumeration of the elements. Similarly, in accounts of the *ātivāhikas*, the guiding deities on the path after death, entities mentioned in one text are combined with those taught in another in order to obtain the complete enumeration. If such supplementation is legitimate there, the fourth Vyūha must likewise be admitted where only three are expressly mentioned.
+
+**Editorial note:** The supplied transcript repeats verse 3.71 and its entire commentary verbatim under the same source marker 3.216. The duplicate has been omitted.
+</details>

@@ -590,3 +590,145 @@ title = "054 नाभुक्तं कल्पकोट्याऽप्य
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.124. How liberating knowledge removes previously acquired karma (verse 54)**
+
+**Mūla — Devanāgarī**
+
+> नाभुक्तं कल्पकोट्याऽप्युपशमनमियात्कर्म निष्कृत्यभावे  
+> विद्यातस्तद्विनाशश्रुतिरिह तदसौ तत्प्रशंसेति चेन्न ।  
+> तादृग्विद्यैव तन्निष्कृतिरिति हि विदांचक्रुराम्नायवृद्धा  
+> नान्यद्ब्रह्मानुभूतिप्रतिभटदुरितध्वंसतस्साध्यमत्र ॥ ५४ ॥
+
+**Translation of the mūla**
+
+“Unless expiated, karma not yet enjoyed cannot subside even after millions of cosmic ages; statements that knowledge destroys it are merely praise of knowledge.” Not so. The elders of the Vedic tradition themselves teach that this knowledge is precisely the expiation in question. Nothing remains to be achieved here beyond removing the karmic obstructions to the experience of Brahman.
+
+**Translation of the author's commentary**
+
+An objection framed in response to the criticism of nondual liberation alleges that our own doctrine faces an equal obstacle: no knowledge could remove accumulated karmas. Tradition says:
+
+> अवश्यमनुभोक्तव्यं कृतं कर्म शुभाशुभम् । नाभुक्तं क्षीयते कर्म कल्पकोटिशतैरपि ॥
+
+“Good and bad action already performed must certainly be experienced; unless enjoyed, karma does not perish even in hundreds of millions of cosmic aeons.” The objection qualifies this with “unless expiated,” since otherwise scriptural expiation would be useless. Yet revelation also states that a person's sins are consumed as a tuft of reed-fiber thrown into fire, that the knower shakes off both merit and sin, and that his good and evil deeds are shaken away. Tradition similarly says:
+
+> न कर्मणां क्षयो भूप जन्मनामयुतैरपि । ऋते योगात्कर्मकक्षं योगाग्निः क्षपयेत्परम् ॥
+
+“O king, karma does not perish even in ten thousand births, except through yoga; the fire of yoga utterly consumes the forest of karma.” [The source also alludes to a verse beginning “As fire with raised flames ...”.] Thus scriptural knowledge appears capable of ending karma without the prior enjoyment of its fruit.
+
+The objector interprets these descriptions as praise. Even the philosophical formula “from knowledge of the truth, attainment of the highest good” need not conflict with ordinary karmic causality, because the accompanying explanation says the successive removal of false knowledge, faults, activity, birth, and suffering happens in that order. Knowledge stops fresh action through the removal of wrong understanding, while already performed action ends through its own fruit. The author replies “not so,” because the rule requiring karmic fruition applies where expiation has not occurred. But the opponent insists that on our doctrine there has been no special expiation. “This knowledge itself” means meditation on the Supreme Brahman as commanded in Vedānta. The ancient authorities transmitting revelation acknowledge the sight of the Lord as a comprehensive expiation. The source refers to traditional statements beginning “Sacrifice, conduct, giving, noninjury,” “All expiations,” and “Its one expiation,” as testimony to this point.
+
+Why call yoga an occasional expiatory means when it is taught as a means to Brahman, a positive goal? “Nothing beyond” explains that the person's experience of Brahman is intrinsically available, as in the eternally liberated attendants; it is withheld in transmigration only by karmic obstructions. The practice removes those obstructors, so the description as expiation is appropriate. The word “sin” here includes even merit that binds, for merit producing finite reward becomes an obstacle to the awakened aspirant. Tradition calls even heavenly rewards “hells” in comparison with the supreme abode, and scripture groups what is ordinarily called good action with “sins” that depart from the realized person. When karma constricting knowledge is removed, expansion of knowledge itself constitutes experience of Brahman; the expression “desiring Brahman-experience” remains appropriate. The same principle may be applied elsewhere to the removal of impediments. [End of verse 54: Knowledge's power to destroy sin and binding karma.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 54 — How Brahma-vidyā removes the obstacle posed by past deeds (scans 157–158)**
+
+An objection now arises against liberation even on the accepted doctrine: a deed performed must ordinarily bear its result; it cannot be exhausted merely by the passage of countless ages without being experienced. Consequently, how can anyone attain liberation while the accumulation of deeds remains? The opponent maintains that the scriptural declarations concerning the disappearance of evil through knowledge must be understood as praise of Brahma-vidyā rather than statements of actual destruction. One of the relevant declarations is:
+
+> **सर्वे पाप्मानः प्रदूयन्ते।**
+>
+> “All evils are shaken off.”
+
+The reply rejects a merely ornamental reading. Those versed in the purport of scripture understand that Brahma-vidyā itself functions as an effective expiation (*prāyaścitta*) for the deeds that obstruct the realization of Brahman. Its goal is the direct experience of Brahman; the removal of obstructing acts and their effects is the necessary accomplishment by which this goal is reached. Once the obstacle is gone, the experience that was obstructed becomes possible.
+
+The assertion that all actions must be experienced is a **general rule**, not an exceptionless prohibition against expiation. If deeds could never be canceled by an appropriate means, the entire body of scriptural directions concerning expiatory rites would become purposeless. Such expiations are accepted as capable of removing the consequences of wrong action; Brahma-vidyā, by scriptural authority, can accomplish the removal of the specific obstacles to its own fruit. The Bhagavad Gītā likewise says:
+
+> **ज्ञानाग्निः सर्वकर्माणि भस्मसात्कुरुते।**
+>
+> “The fire of knowledge reduces all deeds to ashes.”
+
+Thus the scriptural claims have a real referent and do not merely exaggerate the excellence of contemplative knowledge. Liberation through the exhaustion of deeds by Brahma-vidyā remains possible. This concludes verse 54.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.54 — Brahma-vidyā itself removes the karmic obstruction to liberation**
+
+**Sanskrit mūla**
+
+> नाभुक्तं कल्पकोट्याप्युपशमनमियात् कर्म निष्कृत्यभावे  
+> विद्यातस्तद्विनाशश्रुतिरिह तदसौ तत्प्रशंसेति चेन्न ।  
+> तादृग्विद्यैव तन्निष्कृतिरिति हि विदांचक्रुराम्नायवृद्धाः  
+> नान्यद्ब्रह्मानुभूतिप्रतिभटदुरितध्वंसतः साध्यमत्र ॥ ५४ ॥
+
+**English translation of the verse**
+
+“Unexperienced karma does not come to an end even in crores of kalpas in the absence of expiation. If it is said that the scriptural declaration of its destruction through knowledge is therefore merely praise of that knowledge—no. Those ancient knowers of revelation understood that such knowledge itself is the expiation. Here there is no other result to be accomplished than the destruction of the demerit that obstructs the experience of Brahman.”
+
+**English translation of the commentary**
+
+Beginning with this verse, Svāmi turns from criticism of the opposing account to an exposition of his own siddhānta concerning liberation.
+
+An objection is raised: if Advaita cannot explain liberation through knowledge, how can the Viśiṣṭādvaitin say that knowledge leads to liberation?
+
+The reply is that the Siddhāntin does not say that everything other than Brahman is merely imagined. Therefore the defects just raised against the Advaita account do not arise in the same form.
+
+A further objection appeals to the well-known smṛti:
+
+> अवश्यमेव भोक्तव्यं कृतं कर्म शुभाशुभम् ।  
+> नाभुक्तं क्षीयते कर्म कल्पकोटिशतैरपि ॥
+
+“Good and evil karma that has been performed must necessarily be experienced. Karma does not perish without being experienced even through hundreds of crores of kalpas.”
+
+If every karmic result must be experienced unless a prāyaścitta is performed, how can Brahma-vidyā alone destroy merit and demerit and thereby make liberation possible?
+
+The reply is that śruti explicitly says:
+
+> विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति ।
+
+“The knower, shaking off merit and demerit and becoming stainless, attains the highest likeness.”
+
+There are many such passages. They establish that Brahma-vidyā can remove merit and demerit without the performance of a separate expiatory rite.
+
+The opponent may say that such passages merely glorify Brahma-vidyā rather than state a literal causal result. But that cannot be accepted. Otherwise one would conflict with the Nyāya-sūtra statement:
+
+> तत्त्वज्ञानान्निःश्रेयसाधिगमः ।
+
+“From knowledge of reality comes attainment of the highest good.”
+
+The opponent replies that the following Nyāya-sūtra explains liberation through a sequence in which true knowledge removes false knowledge, thereby stopping defects and activity rather than directly destroying already accumulated karmas:
+
+> दुःखजन्मप्रवृत्तिदोषमिथ्याज्ञानानामुत्तरोत्तरापाये तदनन्तरापायादपवर्गः ।
+
+“With the successive disappearance, in reverse order, of false knowledge, defects, activity, birth, and suffering, liberation results from the disappearance of what immediately precedes it.”
+
+The Siddhāntin answers that it is indeed true that sins ordinarily require either experience of their fruits or an expiatory means. But Brahma-vidyā itself is the highest prāyaścitta. The ancient sages, knowers of Veda, declare realization of the Lord to be the supreme expiation for every fault. The commentator cites:
+
+> इज्याचारदमाहिंसा दानस्वाध्यायकर्मणाम् ।  
+> अयं तु परमो धर्मो यद्योगेनात्मदर्शनम् ॥
+
+“Sacrifice, right conduct, self-restraint, non-violence, giving, and Vedic study are duties; but the highest dharma is that by yoga one attains vision of the self.”
+
+And:
+
+> प्रायश्चित्तान्यशेषाणि तपः कर्मात्मकानि वै ।  
+> यानि तेषामशेषाणां कृष्णानुस्मरणं परम् ॥
+
+“Whatever expiations exist in the form of austerities and rites, remembrance of Kṛṣṇa is the highest of them all.”
+
+Another objection asks how upāsanā, which is enjoined as the means for attaining Brahman, can simultaneously function as prāyaścitta. An expiatory act is naimittika, performed upon the occurrence of a fault, whereas Brahma-vidyā appears kāmya insofar as one undertakes it when desiring Brahman. How can the same thing be both?
+
+The answer is that full experience of Brahman is natural to the self but is concealed in saṃsāra by merit and demerit, which contract its knowledge. Brahma-vidyā removes that obstruction and restores the natural expansion of knowledge. Precisely because it destroys the karmic obstacle, it functions as prāyaścitta. Precisely because the aspirant seeks the manifestation of Brahman-experience, it may also be spoken of as connected with desire for that fruit. There is no contradiction.
+
+The verse uses *durita*, “evil” or “sin,” broadly. Merit and demerit are both obstacles to mokṣa, and therefore even merit can be included under “sin” from this perspective. Śruti first says:
+
+> न सुकृतं न दुष्कृतम्
+
+“Neither good deed nor evil deed,”
+
+and then gathers both under:
+
+> सर्वे पाप्मानोऽतो निवर्तन्ते ।
+
+“All sins turn away from him.”
+
+Thus Brahma-vidyā is an expiatory means because it destroys the karmic cause of the contraction of knowledge; and since the expansion of knowledge is itself the manifestation of Brahman-experience, calling Brahma-vidyā a desired means to that experience is also appropriate.
+</details>

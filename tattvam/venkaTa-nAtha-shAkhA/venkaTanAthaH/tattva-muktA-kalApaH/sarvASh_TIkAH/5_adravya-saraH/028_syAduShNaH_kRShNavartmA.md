@@ -229,3 +229,66 @@ e ( तथाद्
 अयम् अत्र [[भाव|भावः]] ।  
 इति शीतोष्ण-भ्रम (भूत १) नियमः ॥ २८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.388. Guṇa-sara, verse 28**
+
+**Mūla — Devanāgarī**
+
+> स्यादुष्णः कृष्णवर्त्मा सलिलमपि तथा शीतमस्तु प्रकृत्या  
+> स्पर्शोऽन्योऽप्यत्र दृष्टस्स तु भवतु रुमाक्षिप्तलावण्यवच्चेत् ।  
+> मैवं संसृष्टवस्तूपधिनियततया तद्विवेकस्य युक्तेः  
+> प्रायश्शीतो भवेतिप्रभृतिकमपि तद्दाहकत्वादिरोधात् ॥ २८ ॥
+
+**Translation of the verse**
+Fire is naturally hot, and water likewise is naturally cold. Someone may say that another kind of touch sometimes perceived in these is a transformation of their own qualities, like the salinity imparted to wood and the like by salty ground. Not so: it is proper to distinguish the touch produced by the limiting influence of conjoined substances; moreover, expressions such as “Become cool” do not contradict the nature of fire as something capable of burning.
+
+**Translation of Vedānta Deśika's commentary**
+With **“Fire is hot”** he explains that even the allocation of hot and cold touch to the elements must follow what is actually perceived. Fire is naturally perceived as hot, and water as cold. An interlocutor objects: at times another kind of touch is encountered both in fire and water. That must be a special modification of each substance itself, as when pieces of wood and similar things acquire salinity through immersion or contact with saline conditions. This is the suggestion introduced at **“another touch.”** He rejects it at **“Not so.”** A transformation such as the imparting of salinity to wood is warranted by the directly observed pattern of varying qualities. In the present instances, however, one actually observes the conjunction of external conditions: water becomes warm through contact with fire and other hot things; other elements become cool through contact with water. That difference must be respected. **“Through conjoined substances”** clarifies the argument. Then, does the address to fire, **“Become cool for Hanumān”**—*शीतो भव हनूमतः*—show that fire itself assumes coldness? This is answered through **“moreover.”** The point is not that coldness arises in fire. Rather, through Sītā's particular resolve or wish, its *capacity to burn* is restrained in that instance. Consequently there is no conflict with its naturally hot character. This concludes the rule distinguishing natural heat and cold from misleading appearances under special conditions.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 28 — Fire's heat and water's coldness**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> स्यादुष्णः कृष्णवर्त्मा सलिलमपि तथा शोतमस्तु प्रकृत्या स्पर्शोऽन्योऽप्यत्र दृष्टस्स तु भवतु रुमाक्षिप्तलावण्यवच्चेत् ।  
+> मैवं संसृष्टवस्तूपधिनियततया तद्विवेकस्य युक्तेः प्रायश्शीतो भवेतिप्रभृतिकमपि तद्दाहकत्वादिरोधात् ॥ २८ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** One may propose that fire is hot by nature and that water is naturally cold, yet their observed tactile variety must still be explained. Attributing contrary touches to substances mixed with them allows the differences to be distinguished. Ordinary expressions such as “mostly cold” do not establish that water itself burns or possesses an incompatible intrinsic heat.
+
+
+Fire has hot touch by its nature, while water naturally has cold touch. The opponent notes cases in which water becomes hot after being placed near fire and scriptural or epic narratives in which fire becomes cool. Might the elements themselves then exchange intrinsic tactile natures?
+
+The author answers that alteration under particular conditions is not proof of a change in inherent character. An object may become associated with a quality through something in contact with it, just as a wooden piece kept among salt may acquire the relevant salty condition by contact. Water heated by fire is hot under that condition, not naturally hot in the sense at issue. A passage of the Rāmāyaṇa speaks of fire being cool for Hanumān. The meaning is not that the fire lost its burning power in every respect: the same fire could still burn Laṅkā. Rather, through Sītā's power and chastity, its harmful burning effects were restrained with respect to Hanumān. Hence the cited story does not upset the distinction between fire's intrinsic heat and water's intrinsic coldness.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.28 — Water is naturally cold and fire naturally hot**
+
+**Sanskrit mūla**
+
+> स्यादुष्णः कृष्णवर्त्मा सलिलमपि तथा शीतमस्तु प्रकृत्या  
+> स्पर्शोऽन्योऽप्यत्र दृष्टः स तु भवतु लवणाक्षिप्तलावण्यवच्चेत् ।  
+> मैवं संसृष्टवस्तूपधिनियततया तद्विवेकस्य युक्तेः  
+> प्रायः शीतो भवेतिप्रभृतिकमपि तद्दाहकत्वादिरोधात् ॥ २८ ॥
+
+**English translation of the verse**
+
+Fire is naturally hot and water naturally cold. If another touch is sometimes perceived in either, it is due to association with something else, as an object placed in salt acquires saltiness. Their distinction is justified by the regular dependence on the associated object. Even expressions such as “be cool” addressed to fire indicate chiefly the restraint of its burning power, not an intrinsic reversal of its nature.
+
+**English translation of the commentary**
+
+Water's natural touch is coldness; fire's natural touch is heat. If heat is experienced in water or coolness in something fiery, the altered experience must be explained through association with another substance, just as an object placed in a salty region or medium takes on saltiness.
+
+The regularity is important. Water becomes hot when connected with fire, and loses that heat when the fiery condition is absent. This shows that the experienced heat belongs ultimately to the associated fire, not to water's intrinsic nature.
+
+The commentary invokes the Rāmāyaṇa episode in which Sītā addresses the fire on Hanumān's tail with the words **शीतो भव हनूमतः**, “be cool for Hanumān.” This does not prove that coolness is a natural property of fire. Through Sītā's grace the fire's burning power is restrained. “Be cool” therefore means, in effect, “become such that your power to burn is checked.”
+
+Accordingly, coolness is not intrinsic to fire and heat is not intrinsic to water.
+</details>

@@ -245,3 +245,91 @@ title = "055 प्राणापानाख्यभस्त्रारभ�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.55. The digestive fire, vital breath, and their non-selfhood**
+
+**Mūla — Devanāgarī**
+
+> प्राणापानाख्यभस्त्रारभसविसृमरः प्राप्य वैश्वानराख्यां मध्येदेहं हुताशो वसति जलनिधावौर्ववत्सर्वभक्षः ।
+> तत्तद्विद्यासु वे(द्यस्त्वन)द्यं त्वन इव हि परज्योतिषः सोऽपि रूपं नात्मानौ तौ जडत्वाज्जनिविलयमुखैर्भेदकण्ठोक्तिभिश्च ॥ ५५ ॥
+
+**Translation of the mūla**
+
+Fire, fanned vigorously by the bellows called *prāṇa* and *apāna*, takes the name Vaiśvānara and dwells in the body's midst, consuming food as the submarine fire dwells in the ocean. Taught in particular meditations, it is, like vital breath, a manifestation of the supreme Light. Yet neither is the self, since both are insentient and subject to origination, dissolution, and other differentiating characteristics explicitly taught in scripture.
+
+**Translation of the author's commentary**
+
+After air, the next element is fire. Since vital breath was just discussed, the author first explains the connection between it and Vaiśvānara, the internal digestive fire. Scriptural passages such as:
+
+> तस्य मध्ये महानग्निः ।
+
+“In its midst there is a great fire,”
+
+should be recalled here. The comparison with submarine fire (*vāḍava* or *aurva*) excludes the objection that an internal fire must be extinguished by the moisture surrounding it, just as the fire associated with the ocean is represented as abiding amid water.
+
+The author then points out the importance of investigating both vital breath and Vaiśvānara for the principal subject matter of scripture, saying “in the respective meditations.” The term *anas* here refers to *prāṇa*. The Chāndogya recites, beginning:
+
+> अथ यदतः परो दिवो ज्योतिर्दीप्यते ।
+
+“Now that light which shines beyond this heaven,”
+
+and then:
+
+> इदं वाव तद् यदिदमस्मिन्नन्तः पुरुषे ज्योतिः ।
+
+“This indeed is that light which is here within the person.”
+
+Taking the opportunity to dismiss those who wrongly identify the self with merely physiological or material processes, the author anticipates what will be taught in the second section of the treatise with “neither is the self.” The self will be established as conscious, eternal, and different from elemental and element-derived things. Vital air and digestive fire are therefore not the self. Here ends the relation of vital breath and Vaiśvānara and their difference from the self.
+
+**Textual note:** The transcript's `वे(द्यस्त्वन)द्यं` is corrupt; the translation follows the context given by the commentary's discussion of the individual *vidyās* and the supreme Light.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 55 — The digestive Vaiśvānara fire, and its relation to the Lord (scan 80)**
+
+The exposition moves from air to the element fire or light (*tejas*). Having discussed the functions of vital air in sustaining the living being, it first takes up an especially important function of internal fire.
+
+**Recoverable Sanskrit expressions:**
+
+> प्राणापानाख्यभस्त्रारभसविसृतः ... वैश्वानराख्यां  
+> मध्ये देहं हुताशो वसति जलनिधावौर्ववत् सर्वभक्षः ।  
+> ... परज्योतिषः सोऽपि रूपम् ... ॥५५॥
+
+**Translation of the Subodhinī.** Within the body dwells the fire called *Vaiśvānara*, sustained or quickened by the bellows-like movement of the two vital currents, *prāṇa* and *apāna*. The commentary compares its activity to the submarine fire (*auṛva*, *baḍabāgni*) said to exist within the ocean, consuming what is supplied to it. Within the body this internal fire performs the work of digestion and transformation of nourishment.
+
+This *Vaiśvānara*, like the vital air, is also represented in particular contemplative teachings (*vidyās*) as an associated form or manifestation of the supreme light, the Supreme Self. The scriptural expression is invoked:
+
+> अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः ।
+
+**Translation:** “Becoming the digestive fire Vaiśvānara, I abide in the bodies of living beings.”
+
+The identification for worship does not turn ordinary fire or vital breath into an independent conscious supreme principle. They are insentient material realities and are distinguished by their characteristic functions and origins. Their role in the contemplative passages is to serve as the embodied or qualified mode through which the Supreme Self is approached. In the established ontological enumeration they belong within the elemental order rather than constituting additional self-subsistent ultimate realities. This completes verse 55.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.55 — The Vaiśvānara Fire Within the Body**
+
+**Mūla**
+
+> प्राणापानाख्यभस्त्रारभसविसृमरः प्राप्य वैश्वानराख्यां मध्येदेहं हुताशो वसति जलनिधावौर्ववत्सर्वभक्षः । तत्तद्विद्यासु वे(द्यस्त्वन)द्यं त्वन इव हि परज्योतिषः सोऽपि रूपं नात्मानौ तौ जडत्वाज्जनिविलयमुखैर्भेदकण्ठोक्तिभिश्च ॥ ५५ ॥
+
+**Translation of the verse**
+
+Fire, spread forcefully by the bellows called *prāṇa* and *apāna*, dwells in the middle of the body under the name *Vaiśvānara*, consuming everything, like the submarine fire within the ocean. In the respective meditations it is to be contemplated, just as vital breath is, for it too is a form of the Supreme Light. Yet neither of these two is a conscious self: both are insentient, subject to origination and dissolution, and expressly distinguished [from conscious beings] in scripture.
+
+**Translation of the commentary**
+
+In the preceding verses air was established. Since fire is produced from air, the examination of air would normally be followed by the examination of fire. But, having just considered vital breath as a special form of air, Svāmi now discusses the particular fire that accompanies vital breath, namely *Vaiśvānara*. The fire in the stomach is called *Vaiśvānara-agni*. The body resembles a bag made of skin. Such a leather bag is called a *bhastrā*, a bellows. Deśika also uses **भस्त्रायन्त्र**, “bellows apparatus,” in his hymn *Gopālaviṃśati*. This body is filled with air in its vital forms called *prāṇa* and *apāna*. Aided by those bodily winds, fire spreads within it. The *Vaiśvānara* fire dwells in our body just as *baḍavāgni*, the submarine fire, is said to be present in the midst of the ocean. Discussing vital breath and Vaiśvānara fire is necessary for the study of Vedānta.
+
+In *Prāṇavidyā* meditation, vital breath is contemplated as a form or body of the Lord. Similarly, in *Vaiśvānaravidyā*, Vaiśvānara fire is contemplated as the form or body of the Supreme Self. It is therefore necessary to explain that fire here. Neither vital air nor Vaiśvānara fire, however, is itself the individual self or the Supreme Self. These two are not conscious by nature; the individual self and Supreme Self are of the nature of consciousness. Again, both the individual self and Supreme Self are eternal, whereas vital air and this fire are non-eternal. Scripture teaches the origination, destruction and other transformations of vital breath and fire. Being physical, they cannot be identified with either the individual or the Supreme Self. This point will be taken up in the *Jīva-sāra*.
+
+The verbal construction is **हुताशः प्राणापानाख्यभस्त्रारभसविसृमरः**, fire is spread by the powerful winds of the bellows called *prāṇa* and *apāna*; **देहमध्ये वैश्वानराख्यां प्राप्य जलनिधौ और्ववत् सर्वभक्षः वसति**, in the middle of the body, assuming the name Vaiśvānara, it consumes things like the submarine fire in the sea. **तत्तद्विद्यासु अन इव वेद्यः**, in the appropriate respective meditations fire, like vital breath, is to be contemplated; **हि परज्योतिषः सोऽपि रूपम्**, since fire too is a body or manifestation of the Supreme Light, Brahman. **तौ न आत्मानौ**, neither vital air nor fire belongs to the class of conscious selves, **जडत्वात्**, because they are insentient and are illuminated by another; **जनिविलयमुखैः भेदकण्ठोक्तिभिश्च**, because scripture speaks of their origination, destruction and other changes and explicitly distinguishes them from conscious beings.
+
+[Editorial note: The mūla supplied for verse 55 contains a visibly corrupt bracketed reading, **वे(द्यस्त्वन)द्यं**, in the third quarter. The sense is restored from the adjacent Tamil gloss, which reads “*tattadvidyāsu … ana iva vedyaḥ*,” comparing meditation on Vaiśvānara fire with meditation on vital breath. The bracketed transcript has been retained above to make the uncertainty visible rather than silently printing a conjectural Sanskrit reconstruction.]
+</details>

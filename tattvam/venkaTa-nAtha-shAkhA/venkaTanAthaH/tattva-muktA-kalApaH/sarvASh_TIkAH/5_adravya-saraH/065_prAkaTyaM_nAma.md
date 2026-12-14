@@ -223,3 +223,70 @@ title = "065 प्राकट्यं नाम"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.425. Guṇa-sara, verse 65**
+
+**Mūla — Devanāgarī**
+
+> प्राकट्यं नाम धर्मं कतिचन विषये बुद्धिसंबन्धजन्यं  
+> मन्यन्ते तन्न दृष्टं व्यवहरणविधावानुगुण्यं तु भानम् ।  
+> क्वापि स्वाभाविकं स्यात् क्वचन भवति धीगोचरत्वात्मकं तत्  
+> भातीत्यादिप्रयोगः स्वदत इति नयात्तत्र कर्मत्वगर्भः ॥ ६५ ॥
+
+**Translation of the verse**
+Some imagine a quality named “manifestness” in the object, produced by its relation to cognition. Such a quality is not observed. What renders ordinary dealings possible is simply being manifest: this is natural in self-revealing things and, elsewhere, consists in becoming the object of cognition. Usage such as “it shines” can be explained like “the sweetmeat tastes pleasant,” where the grammatical description implicitly involves the object of another's experience.
+
+**Translation of Vedānta Deśika's commentary**
+Some philosophers posit in an object an extra quality called *prākaṭya* (“manifestness”), over and above the luminosity constituted by cognition itself. This supposed quality arises through the object's relation to cognition. He states and rejects the proposal, beginning **“Manifestness.”** No distinct such quality is actually perceived. What people mean when they say that something is revealed or manifest is that it becomes accessible for appropriate cognition and practical use. In something self-revealing this intelligibility belongs to it by nature; in other things it consists in being apprehended by cognition. The objector asks why, if manifestation resides in cognition, speakers grammatically predicate the verb “shines” or “appears” of the thing itself. Deśika answers by comparison. One says **“देवदत्ताय स्वदते मोदकः”**—“The sweetmeat tastes pleasant to Devadatta.” The sweetmeat is properly the object of Devadatta's tasting or enjoyment, even though it is grammatically treated as the subject of “tastes pleasant.” Similarly an object may be said to “shine” or “appear” even where the underlying cognitive fact is its being an object of knowing; the usage involves objecthood without requiring a separate quality of manifestness inhering in the thing. This defeats the unnecessary postulation of *prākaṭya*.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 65 — Rejecting a new property called manifestness (*prākaṭya*)**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> प्राकट्यं नाम धर्मं कतिचन विषये बुद्धिसंबन्धजन्यं मन्यन्ते तन्न दृष्टं व्यवहरणविधावानुगुण्यं तु भानम् । क्वापि स्वाभाविकं स्यात् क्वचन भवति धीगोचरत्वात्मकं तत् भातीत्यादिप्रयोगः स्वदत इति नयात्तत्र कर्मत्वगर्भः ॥ ६५ ॥
+
+**English translation of the root verse:** Some suppose that a quality called 'manifestness' is produced in an object by its connection with cognition. Such an additional quality is not perceived. What serves practical discourse is simply the object's appearing: sometimes this is natural, and sometimes it consists in being an object of knowledge. The expression 'it shines' or 'it appears' can thus include the sense of being an object, without postulating another property.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+A different proposal, attributed to certain Bhāṭṭa Mīmāṃsakas, is then examined. These thinkers hold that an additional attribute, **prākaṭya** or manifestness, is produced in an object when it becomes related to cognition. They appeal to ordinary speech: 'the pot appears' (*ghaṭaḥ bhāti*). Does this not testify to a newly produced property in the pot itself?
+
+The commentator denies that manifestness, conceived as an extra ontological quality of the object, is ever separately observed. An object is said to appear because it has become available for successful cognitional conduct. When it cannot be known, meaningful dealings grounded in awareness of it do not proceed; when cognition presents it, those dealings become possible. 'Appearance' may therefore mean the suitability of the object for such activity, without the postulation of an additional quality generated inside it.
+
+Two uses must be distinguished. In some cases manifestness belongs naturally to the thing itself: cognition is called self-luminous (*svayaṃprakāśa*) because it is known in its own occurrence. In other cases an object such as a pot is manifest because it is the object of a cognition; the expression indicates the known-object relation. Neither use proves a third separately produced property called *prākaṭya*.
+
+An appeal to verb forms does not alter the conclusion. The objection takes 'it appears' to make the pot a grammatical agent or bearer of a new attribute, on the model of 'he goes'. The reply invokes verbs like *svadate*, 'it tastes [pleasant]' or 'is relished', where the honey or other object named does not itself perform the act of tasting: it is what is tasted. Likewise *bhāti* as applied to a pot can express that the pot is what appears *to a knower*, the object (*karman*) of the cognitive presentation, not the seat of a new ontic property. Hence a distinct manifestness is not required. Verse 66 will further test this account using 'desired', 'hated', and 'known'.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.65 — No new “knownness” need be produced in the object**
+
+**Sanskrit mūla**
+
+> प्राकट्यं नाम धर्म कतिचन विषये बुद्धिसम्बन्ध जन्यं  
+> मन्यन्ते, तन्न दृष्टं, व्यहरणविधौ आनुसम्बन्ध जन्यं  
+> स्वापि स्वाभाविकं स्यात् क्वचन भवति धीगोचरत्वात्मकं तत्  
+> भातीत्यादिप्रयोगः स्वदत इति नयात् तत्र कर्मत्वगर्भः ॥ ६५ ॥
+
+**English translation of the verse**
+
+Some hold that cognition produces in its object a property called manifestation, “knownness.” No such additional property is perceived. What is required for the relevant usage is simply the object's fitness for cognition: in some cases it is natural, and in others it consists in becoming the object of a cognition. Expressions such as “it shines” or “it is manifest” can, like “it tastes,” contain an objective sense without requiring a new property produced in the object.
+
+**English translation of the commentary**
+
+The Bhāṭṭa Mīmāṃsakas say that when a pot is known, cognition produces in the pot a new property called *jñātatā*, *prākaṭya*, *prakāśa*, or “knownness/manifestness.” From the subsequent cognition or usage “the pot is known,” they infer the preceding cognition that generated this property.
+
+Svāmi rejects the need for such an entity. “Being known” is simply the object's being the object of cognition and thereby being available for the relevant cognition and practical usage. No additional property is perceived as arising in the pot.
+
+For self-luminous realities such as the self, availability to cognition may belong naturally. In the case of an external pot, the relevant condition is its relation to the cognition that takes it as object. Either way, nothing further called *jñātatā* need be introduced.
+
+The opponent points to expressions such as **घटो भाति**, “the pot shines/appears,” and **घटो ज्ञायते**, “the pot is known.” How can the same pot appear as though it were an agent in the first and an object in the second? The commentary answers that verbal usage need not establish a newly produced property. Both usages ultimately concern the pot's relation to cognition. Just as one may say “this tastes pleasant” without turning the tasted object into a metaphysical agent of tasting, “it appears” can encode the object's manifestation to cognition.
+</details>

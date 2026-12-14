@@ -254,3 +254,71 @@ title = "059 अन्यश्चेदन्यकर्मप्रजनि�
 
 इति प्रियाप्रिययोर् विद्वत्-कर्म-फल-समान-सृष्टेः स्व-कर्म-फलत्वम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.129. Fruits remain governed by one's own actions (verse 59)**
+
+**Mūla — Devanāgarī**
+
+> अन्यश्चेदन्यकर्मप्रजनितफलभुक् शास्त्रवैयाकुली स्याद्ब्रह्मज्ञैरुज्झितानां क्वचिदपि न ततः कर्मणां संक्रमः स्यात् ।  
+> उद्वेलस्स्याच्च धातेत्यसदविषमताद्यन्वितेनैव धात्रा  
+> विद्यानिष्ठोपकाराद्युचितफलमिदं दीयते वर्गयुग्मे ॥ ५९ ॥
+
+**Translation of the mūla**
+
+“If one person experienced a reward caused by another person's karma, scripture's orderly scheme would collapse. No deeds discarded by Brahman-knowers can really migrate to others, and the creator would exceed his own rule.” This is false. The creator, characterized by impartiality, awards appropriate results to two classes—those who benefit and those who injure the knower—according to their treatment of one established in knowledge.
+
+**Translation of the author's commentary**
+
+The objector presses the problem of scriptural consistency. If someone receives the fruit of another's deed, the rule “scripture's fruit belongs to the agent undertaking it” is broken. Rituals undertaken by priests or well-wishers on another's behalf are different, because their specific purpose is that other person's benefit. A rite intended to harm an enemy can be the means of an enemy's suffering because the enemy's own prior wrongdoing allows that result; the performer himself receives his own achievement, such as the enemy's death. But an enlightened person's past merits and faults, supposedly discarded upon liberation, do not admit of a corresponding literal transfer—either as deeds or as fruits. Moreover God would then violate his own rules, a further objection suggested by “the creator would exceed his limit.”
+
+“False” replies that the two doubts both arise from forgetting that each receives the result of that person's own conduct. “Impartial” is the key: a friend who assists a Brahman-knower, or an enemy who harms that knower, performs a deed of extraordinary moral consequence. The impartial Lord assigns an appropriate result to that assistance or injury. The expressions that a knower's merits and sins “go” to friend or enemy describe the equality in reward or punishment, not the physical movement of someone else's actions. This also explains the unusually great fruits assigned to helping or hurting a knower of Brahman. [End of verse 59: The fruits allocated to friends and enemies remain fruits of their own actions.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 59 — The rule of personal action and divine impartiality remain intact (scans 163–164)**
+
+It may still be objected that if one person experiences the fruit of a different person's deeds, the scriptural teaching of action and reward is thrown into confusion. The Lord would seem to act arbitrarily, granting consequences irrespective of what a person has done. Thus, the opponent says, no transference of the departed knower's merits and offenses to his friends and enemies should be allowed.
+
+The reply insists that the Lord is **orderly and without partiality**, and that the friends and enemies are not arbitrarily receiving the results of actions they did not undertake. The friend's kindness toward the knower of Brahman is itself an act performed by the friend; the enemy's harm or hostility toward him is an act performed by the enemy. The divine bestowal of favorable or unfavorable consequences is proportionate to the worth and character of those acts. Ordinary actions of helpfulness and injury already bring differing consequences; those differences legitimately vary with the recipient's character, the proper time, and the occasion. A service offered to a fit recipient at an appropriate time need not yield the same fruit as assistance offered under contrary circumstances.
+
+The knower of Brahman is a supremely worthy recipient. Help directed to him therefore occasions exceptional good, while injury or ill will directed against him occasions corresponding evil. The scriptural statement about his merit and demerit reaching friend and enemy describes precisely this dispensation of consequences. Each friend or enemy still encounters the fruits of **his own** conduct toward the knower. Neither karmic causality nor the Lord's impartiality is thereby damaged. Verse 59 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.59 — The Lord's justice is not violated by the so-called transfer**
+
+**Sanskrit mūla**
+
+> अन्यश्चेदन्यकर्मप्रजनितफलभुक् शास्त्रवैयाकुली स्यात्  
+> ब्रह्मज्ञैरुज्झितानां क्वचिदपि न ततः कर्मणां संक्रमः स्यात् ।  
+> उद्वेलः स्याच्च धातेत्यसदविषमताद्यन्वितेनैव धात्रा  
+> विद्यानिष्ठोपकाराद्युचितफलमिदं दीयते वर्गयुग्मे ॥ ५९ ॥
+
+**English translation of the verse**
+
+“If one person were to experience the fruit generated by another person's action, scripture would be thrown into confusion; therefore the karmas abandoned by Brahma-knowers cannot literally pass elsewhere. Nor does the Creator thereby act without rule. This objection is unsound: the Creator, precisely while remaining free from partiality and the like, gives to the two classes—the knower's friends and enemies—the fruits appropriate to the help or harm they have rendered to one established in Brahma-vidyā.”
+
+**English translation of the commentary**
+
+The previous verse explained the scriptural language of transfer. A further objection is now raised.
+
+There is a rule that the fruit taught by śāstra belongs to the performer of the enjoined act: **शास्त्रफलं प्रयोक्तरि**, “the scripturally stated fruit accrues to the agent.” If one person's action could simply produce its fruit for another person, the order of śāstra would be confused.
+
+The case of a priest performing a sacrifice for a yajamāna does not overturn this principle. The sacrifice is enjoined precisely with the yajamāna's fruit in view, and therefore it is the yajamāna who receives that fruit even though the ritual priest performs particular physical acts. The governing principle is that an act produces the fruit for the person for whose sake and fruit it is enjoined.
+
+Consequently, one should not say that the fruits of deeds performed by the Brahma-knower literally migrate to his friends or enemies. Such a view would also suggest that the Lord arbitrarily gives the result of one person's deed to another and thus ceases to be an impartial giver of karmic fruits.
+
+The reply is that Vedānta establishes the Lord as distributing fruits without partiality, in precise conformity with the karmas of beings. The “transfer” therefore cannot mean an arbitrary reassignment of one person's accumulated karma.
+
+Rather, the Lord knows the assistance and injury that other persons have rendered to one established in Brahma-vidyā. These acts of helping or harming the knower are themselves the relevant deeds of those persons. The Lord gives them favorable or unfavorable results appropriate to those deeds. Thus the friend's good result and the enemy's bad result arise from their own relation to and treatment of the Brahma-knower.
+
+Accordingly, the scriptural statement that friends obtain the Brahma-knower's merit and enemies his demerit is not to be understood as literal transfer of the very karmic fruit generated by the knower's own acts. It teaches that the Lord gives those persons results corresponding to the help or harm they themselves directed toward the knower. Divine impartiality and the scriptural rule of karmic responsibility therefore remain intact.
+</details>

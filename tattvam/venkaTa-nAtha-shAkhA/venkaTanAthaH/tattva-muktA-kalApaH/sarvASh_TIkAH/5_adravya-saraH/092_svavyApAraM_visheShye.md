@@ -227,3 +227,72 @@ title = "092 स्वव्यापारं विशेष्ये"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.452. Guṇa-sara, verse 92**
+
+**Mūla — Devanāgarī**
+
+> स्वव्यापारं विशेष्ये स्वयमभिदधते नैव शब्दाः कदाचित्  
+> श्रुत्वा लिङ्व्यापृतिं वा कुत इह यतनं स्वोपयोगाद्यबोधे ।  
+> तस्मादास्माकतत्तद्यतनकृदभिधा स्वस्य वाच्या लिङादेरित्युक्तिं बह्ववद्याममनिषत बुधास्त्रस्तरीमात्ररूपाम् ॥ ९२ ॥
+
+**Translation of the verse**
+Words do not themselves state their own operation upon the things they signify. Why would merely understanding the optative's verbal operation make someone act without realizing its usefulness? What produces our respective efforts is the denotation's apprehension of an act to be performed. Wise critics therefore regard the claim that the optative denotes its own “verbal prompting” as burdened with many faults and worthy of ridicule.
+
+**Translation of Vedānta Deśika's commentary**
+He now rejects the Kumārila account of *śabda-bhāvanā*, an allegedly distinct verbal prompting signified by an optative or injunctive ending. According to that theory the optative names the word's own activity of instigation; knowledge of that linguistic act stimulates the agent's practical activity (*artha-bhāvanā*). Deśika finds both claims untenable. Words do not ordinarily denote their own act of denoting. Denotation is directed toward an object or state of affairs: words such as “pot” signify pots, not the word's operation as an independent referent. The optative, likewise, conveys something connected with the act or result intended, not the grammatical sign's own self-referential activity. Further, merely becoming conscious that “an optative operates” would not cause a person to undertake a sacrifice or any other task. People act when they understand how an action relates to their purposes or duties. The relevant word-meaning is therefore what helps them recognize the action to be performed, and thereby occasions actual striving. An explanation that makes the optative directly denote its own verbal prompting suffers from abandonment of the intended signified content, needless supplementation, and explanatory pointlessness. Critics regard the proposed construction as a verbal contrivance rather than an independently grounded meaning. Thus the claim that *śabda-bhāvanā* itself is the optative's denotation is rejected.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 92 — Rejecting verbal motivation as the word's reference to itself**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> स्वव्यापारं विशेष्ये स्वयमभिदधते नैव शब्दाः कदाचित् श्रुत्वा लिङ्व्यापृतिं वा कुत इह यतनं स्वोपयोगाद्यबोधे । तस्मादास्माकतत्तद्यतनकृदभिधा स्वस्य वाच्या लिङादेरित्युक्तिं बह्ववद्याममनिषत बुधास्त्रस्तरीमात्ररूपाम् ॥ ९२ ॥
+
+**English translation of the root verse:** Words do not ordinarily denote their own semantic operation as a qualification of what they denote. Nor would merely hearing the operation of an injunction move one to act without understanding its relevance and benefit. Thus the claim that the suffix directly expresses its own act of impelling the hearer's effort is fraught with faults and has been dismissed as a baseless construction.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The Bhāṭṭa account distinguishes a verbal impulsion (*śābdī-bhāvanā*) from the agent's practical activity (*ārthī-bhāvanā*). When a person utters an injunction, the hearer understands that the speaker intends to move him toward an act; the hearer's undertaking is another part of the total process. In the Veda, where no ordinary bodily speaker is present, some identify the motivating force with the verbal expression itself and treat this as something the injunction conveys.
+
+The reply is that a word ordinarily communicates a meaning other than the word's own intrinsic capacity to communicate. In saying that a sound is sweet, one refers to the sound as an object through some expression; the sound is not by that fact naming its own act of utterance. Likewise an imperative may express a particular action as to-be-done, but it does not thereby name its own linguistic force as its object.
+
+Moreover, cognition of a speaker's motivating intent is not enough to make a hearer act. The hearer must recognize an act relevant to what he seeks and as something he can undertake. The alleged purely verbal impulsion therefore does not replace the agent-directed meaning of the verbal form.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.92 — Refutation of the Bhāṭṭa “verbal prompting” theory**
+
+**Sanskrit mūla**
+
+> स्वव्यापारं विशेष्ये स्वयमभिदधते नैव शब्दाः कदाचित्-  
+> छ्रुत्वा लिङ्व्यापृतिं वा कुत इह यतनं स्वोपयोगाद्यबोधे ।  
+> तस्मादास्माकतत्तद्यतनकृदभिधा स्वस्य वाच्या लिङादे-  
+> रित्यक्तिं बह्ववद्याममनिषत बुधास्त्रस्तरीमात्ररूपाम् ॥ ९२ ॥
+
+**English translation of the verse**
+
+Words never ordinarily denote their own act of denotation as the principal object of the sentence. Nor would hearing merely the “operation of the optative” generate effort unless the hearer already knew that something useful to him was at stake. Hence the doctrine that the denotative activity (*abhidhā*) of *liṅ*—understood as what generates our several efforts—is itself the meaning of the suffix has many defects and has been regarded by learned thinkers as little more than a strained construction.
+
+**English translation of the commentary**
+
+A Bhāṭṭa theory associated with writers such as Pārthasārathi Miśra identifies the meaning of the optative with *śābdī-bhāvanā*, verbal prompting. In worldly commands the king's intention moves a subordinate to act. The Veda, being authorless on the Mīmāṃsā view, has no human speaker whose intention can play this role. The prompting must therefore be located in the Vedic expression itself.
+
+On this account, the suffix *liṅ* possesses a denotative activity that prompts the hearer to undertake the corresponding action. When asked why he acts, a ritualist might say in effect, “the optative impels me,” just as a servant says, “the king impels me.” The denotative function, or *abhidhā-bhāvanā*, is then treated as what the suffix expresses.
+
+Svāmi objects first that words do not normally make their own semantic operation the thing primarily denoted. To say that a suffix's own power of conveying an action is itself what the suffix denotes is linguistically unnatural.
+
+Second, mere awareness that a suffix has a prompting function cannot produce effort. A person acts when he understands something as relevant to a desired end or as binding upon him. If he has no cognition that the proposed action bears upon his good, simply learning “this suffix has prompting power” does not explain motivation.
+
+Thus the elaborate account creates more difficulties than it solves. Later Mīmāṃsakas themselves criticized variants of this theory. The commentator notes that Svāmi elsewhere, particularly in the *Nyāyapariśuddhi* and *Seśvaramīmāṃsā*, argues that one should not abandon the scripturally grounded framework of divine command in favor of newly invented semantic entities.
+</details>

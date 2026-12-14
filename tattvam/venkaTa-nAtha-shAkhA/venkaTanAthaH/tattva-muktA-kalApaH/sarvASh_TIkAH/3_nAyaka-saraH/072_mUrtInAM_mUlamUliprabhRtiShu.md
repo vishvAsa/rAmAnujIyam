@@ -225,3 +225,68 @@ title = "072 मूर्तीनां मूलमूलिप्रभृत
 अन्यथा तत्रापि [[विपरीतापतिर्|विपरीतापत्तिर्]] इति ॥  
 इति प्रादुर्भावादि-प्रक्रियान्तरोपपत्तिः ॥ ७२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.217. Nāyaka-sara, verse 72**
+
+**Mūla — Devanāgarī**
+
+> मूर्तीनां मूलमूलिप्रभृतिषु बहुधा वैपरीत्यप्रतीतेर्वर्णादौ बीजतादिव्यवहृतिवदियं वर्णना भावनार्था ।  
+> मैवं कालादिभेदात् प्रशमितविहतौ कल्पितत्वं न कल्प्यं  
+> नो चेद् ब्रह्माद्युदन्तेष्वपि विषमकथाभेदवैयाकुली स्यात् ॥ ७२ ॥
+
+**Translation of the verse**
+
+“Descriptions of the source and the sourced among divine forms and the like vary and sometimes reverse each other; these descriptions must therefore be only meditative devices, like calling a letter a seed or a product.” Not so. When contradictions are removed by differences of time and circumstance, mere imagination need not be posited. Otherwise varying accounts of Brahmā and other deities would all be thrown into confusion.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author reports another attempt to dismiss the reality of the Lord's manifestations. Different *saṃhitās* sometimes describe divine forms bearing the **same name** as having distinct originating forms or causes, and associate them with different colors, numbers of arms, or other appearances. The critic therefore treats these descriptions as instructions in imaginative meditation, comparable to calling one syllable of a mantra the “seed” of another, or prescribing white and red colors for letters solely as objects of mental concentration.
+
+The answer “not so” removes the supposed contradiction through differences of time and the other contextual factors. A real form may have particular appearances or relations at different times and in different circumstances. When those distinctions supply a coherent interpretation, the accounts cannot be reduced to illusion merely because their words vary.
+
+Otherwise precisely the same suspicion would follow for familiar accounts of other divine persons. There are seven births of four-faced Brahmā; Rudra is described sometimes as Brahmā's son and sometimes as his younger brother; and the causes of Indra and other celestial beings also differ in different narratives. These descriptions are reconciled by taking account of differences among cosmic cycles (*kalpas*) and other circumstances. No one needs to declare them imaginary for that reason. The divine manifestations should be understood in the same manner; otherwise the unwanted conclusion would apply to those accepted accounts too. Thus ends the justification of varying descriptions of manifestations and their origins (verse 72).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 72 — Variations in descriptions of divine manifestations**
+
+A second doubt arises because the *Pāñcarātra* accounts of the emergence of forms such as Saṅkarṣaṇa sometimes differ from one text to another. One opponent therefore proposes that these accounts should be taken as **imaginative presentations for contemplation**, like the convention of associating a particular syllable with a deity as a *bīja*, or seed-syllable. The syllable cannot be the actual productive cause of the deity, who was not brought into existence by it; it is used for worship. Similarly, the different descriptions of divine manifestations should, on this suggestion, be treated as merely contemplative fabrications rather than accounts of real manifestations.
+
+The answer is that a variation of description does not make the described reality imaginary when the apparent conflict can be explained by differences of **time, place, function or method of contemplation**. If such contextual distinctions remove the conflict, there is no warrant to infer that the forms themselves are unreal. The objector would otherwise face the same supposed contradiction in descriptions of the origin of the four-faced Brahmā, who is represented in different settings as appearing from the Lord's eye, navel and other places. Those passages too admit explanations grounded in their different contexts; they need not all be declared false. Likewise the varied presentations of the *vyūhas* can be understood as different actual or instructional modes of manifestation. One must not infer unreality solely from plurality of scriptural description.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.72 — Variations in the accounts of divine forms do not make them imaginary**
+
+**Sanskrit mūla**
+
+> मूर्तीनां मूलमूलिप्रभृतिषु बहुधा वैपरीत्यप्रतीतेः  
+> वर्णादौ बीजतादिव्यवहृतिवदियं वर्णना भावनार्था ।  
+> मैवं कालादिभेदात् प्रशमितविहतौ कल्पितत्वं न कल्प्यम्  
+> नो चेत्, ब्रह्माद्युदन्तेष्वपि विषमकथा भेदवैयाकुली स्यात् ॥ ७२ ॥
+
+**English translation of the verse**
+
+Because the accounts of the divine forms differ in many ways concerning which is the source and which proceeds from it, one might say that these descriptions are intended only for meditation, like the designation of seed, power, and so forth with respect to mantra-syllables. Not so. Where the apparent conflict is removed by differences of time and other circumstances, imaginativeness should not be postulated. Otherwise the differing narratives concerning Brahmā and the other deities would likewise produce irresolvable confusion.
+
+**English translation of the commentary**
+
+In this verse Svāmi removes a doubt arising from the different descriptions of Bhagavān's forms, especially concerning which form is cause and which is effect.
+
+Different passages describe the causal relation among the divine manifestations in different ways. There are also variations regarding such matters as the colors of the forms and the number of their arms. An objector therefore argues that the forms of Bhagavān must be imagined rather than real. How, it is asked, can mutually opposed characteristics truly belong to the one Bhagavān?
+
+On this view, the forms are conceptual devices introduced for the sake of meditation. The comparison is with mantra practice, in which particular syllables are contemplated as *bīja*, *śakti*, *kavaca*, and so forth. Just as such designations are adopted for contemplative purposes, perhaps the various Vyūha forms are likewise only imagined for meditation.
+
+Svāmi rejects this conclusion. The fact that the causal order among the forms is not described identically in every context does not establish unreality. The causal sequence may vary at different times. Thus differences in the order in which the Vyūhas become manifest, differences in their color at different times, or differences in the number of arms need produce no contradiction.
+
+The same principle is familiar from Purāṇic narratives. In one cycle Rudra may be described as a son of Brahmā, while in another account involving another time or cosmic circumstance a different relationship may be stated. Such narratives need not be contradictory because the relevant events occur under different conditions and at different times.
+
+So too, the differing accounts of causal relations among Bhagavān's forms can be reconciled through differences of time and circumstance. It is therefore incorrect to treat contemplation of the Vyūhas as merely analogous to superimposing *bīja*-hood and similar contemplative designations upon mantra-syllables.
+</details>

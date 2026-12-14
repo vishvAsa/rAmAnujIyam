@@ -227,3 +227,69 @@ title = "109 केचित्कर्मादिरूपं जगदुर
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.469. Guṇa-sara, verse 109**
+
+**Mūla — Devanāgarī**
+
+> केचित्कर्मादिरूपं जगदुरसमवाय्याह्वयं हेतुभेदं  
+> कि तैरेवं निमित्ताश्रयमिह जनकं नानिमित्तं विभक्तम् ।  
+> तत्प्रत्यासत्तिमात्रं व्यभिचरति यदि स्वावकॢप्तेऽपि तुल्यं  
+> युक्त्या नैयत्यमत्रेत्यपि सममथवा स्वस्ति वः स्वैरवाग्भ्यः ॥ १०९ ॥
+
+**Translation of the verse**
+Some establish an additional kind of cause called the *non-inherent cause*, particularly in the case of motion and similar events. What is gained by this? Why not equally distinguish a cause specially proximate to an instrumental cause from other causes? If mere proximity is insufficient because it is irregular, the same objection applies to the category they invented. If explanatory reasoning supplies the required restriction in one case, it can do so in the other; then their unrestricted terminology becomes arbitrary.
+
+**Translation of Vedānta Deśika's commentary**
+Having discussed the perceptibility of motion, he challenges the Vaiśeṣika convention of classifying its causal role as *asamavāyi-kāraṇa*. They distinguish the inherent cause (*samavāyi-kāraṇa*), another factor proximate to the inherent cause called the non-inherent cause, and a further instrumental cause (*nimitta*), such as God or time. Deśika uses a parallel construction to question this classification. If special proximity to the inherent cause creates an independent causal class, why should proximity to an instrumental cause not create a fourth class, provisionally termed the *non-instrumental cause*? The opponent might reply that mere proximity to an instrumental cause is too broad, since not everything proximate to it contributes to the effect. But proximity to an inherent cause is equally broad: not every quality found in its neighborhood is accepted as a non-inherent cause. If one saves the established category by restricting it, on rational grounds, to factors proved genuinely effective, precisely the same restriction could be applied to the proposed fourth class. Hence what distinguishes the convention is the chosen label, not a necessary ontological division. The closing dismissal of the opponents' unrestricted speech is deliberately ironic: they are free to invent further names if they wish, but those names establish no corresponding new kind of reality.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 109 — Critique of a separate non-inherent cause**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> केचित्कर्मादिरूपं जगदुरसमवाय्याह्वयं हेतुभेदं किं तैरेवं निमित्ताश्रयमिह जनकं नानिमित्तं विभक्तम् । तत्प्रत्यासत्तिमात्रं व्यभिचरति यदि स्वावकॢप्तेऽपि तुल्यं युक्त्या नैयत्यमत्रेत्यपि सममथवा स्वस्ति वः स्वैरवाग्भ्यः ॥ १०९ ॥
+
+**English translation of the root verse:** Some designate motion and similar conditions as an 'inherent-related but not inhering' type of cause (*asamavāyi-kāraṇa*). What is gained by the extra label, when the effect can be explained through its already known causal support? If mere closeness is not invariable, the same objection applies to the rival's own construction. Additional necessary conditions must be established on common grounds, not by unconstrained terminology.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Vaiśeṣika divides causes into inherent causes, non-inherent causes, and efficient or instrumental causes. Motions and conjunctions may be placed in the second group when they reside in what is taken as the inherent cause. The commentator questions why merely residing in the inherent cause should be metaphysically decisive. If location in a designated basis alone establishes a new causal class, why should conditions resident in the efficient cause not generate an analogous separately named causal class?
+
+The opponent says that residing in the inherent cause involves a special closeness necessary for producing the effect. But other causal relations also possess forms of dependence and relevance. If causal proximity is analyzed without a further decisive test, one may multiply categories in an arbitrary manner. The concern is not to deny distinctions of causal operation but to resist claiming a unique independent type of causation on the basis of a classification that has not been consistently justified.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.109 — No need for a special class of “non-inherent causes”**
+
+**Sanskrit mūla**
+
+> केचित् कर्मादिरूपं जगदुरसमवाय्याह्वयं हेतुभेदं  
+> किन्तैरेवं निमित्ताश्रयमिह जनकं नानिमित्तं विभक्तम् ।  
+> तत्प्रत्यासत्तिमात्रं व्यभिचरति यदि स्वावक्लृप्तेऽपि तुल्यं  
+> युक्त्या 'नैयत्यमत्रेत्यपि सममथवा स्वस्ति वः स्वैरवाग्भ्यः ॥ १०९ ॥
+
+**English translation of the verse**
+
+Some posit a special causal category called the non-inherent cause, consisting of motion, conjunction, and similar states. If so, why not equally distinguish an “a-nimitta cause” consisting of something residing in an efficient cause? If mere proximity to the relevant substrate overextends, the same objection affects the opponent's non-inherent cause. If the answer is that reasoning determines which associated factor is causally necessary, precisely the same reasoning can be used without the special category. Better, then, to leave arbitrary terminology to itself.
+
+**English translation of the commentary**
+
+Nyāya-Vaiśeṣika distinguishes *samavāyi-kāraṇa* (inherent/material cause), *asamavāyi-kāraṇa* (non-inherent cause), and *nimitta-kāraṇa* (efficient cause). Conjunction of threads, for example, is treated as a non-inherent cause of cloth because it resides in the material cause rather than constituting the material itself.
+
+Svāmi questions the need for this special third causal type. If “residing in the material cause while helping produce the effect” generates a separate category called non-inherent cause, why should “residing in the efficient cause while helping produce the effect” not generate an equally separate category—humorously, an “a-nimitta cause”?
+
+The opponent replies that not everything residing in a causal substrate is itself causal. Thread-color or an irrelevant conjunction may be present without producing the cloth. Only factors shown by positive and negative concomitance to be necessary are counted.
+
+But this concession undermines the need for the special label. If causal necessity is independently fixed by reasoning, the same reasoning can identify relevant associated factors without creating a metaphysically distinct category of non-inherent cause. The terminology adds classificatory complexity without corresponding explanatory gain.
+
+The verse closes ironically: if the opponent wishes to use such freely coined terminology, may those words prosper—but they do not compel the siddhānta to multiply causal categories.
+</details>

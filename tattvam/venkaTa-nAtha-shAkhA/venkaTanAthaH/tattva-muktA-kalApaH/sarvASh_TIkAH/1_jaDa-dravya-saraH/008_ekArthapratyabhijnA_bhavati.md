@@ -3191,3 +3191,308 @@ title = "008 एकार्थप्रत्यभिज्ञा भवति
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.8. Establishing a substance distinct from its attributes; rejecting the identity of all material things**
+
+**Mūla — Devanāgarī**
+
+> एकार्थप्रत्यभिज्ञा भवति दृढतरा दर्शनस्पर्शनाभ्यां संघातादेरयोगादवगमयति सा वस्तु रूपादतोऽन्यत् ।  
+> एकस्मिन् दूरतादेरविशदविशदप्रत्यभिज्ञादि तद्वत् नैकत्वेऽप्यक्षभेदाद्भिदुरमिव मिथस्संश्रयादिप्रसङ्गात् ॥ ८ ॥
+
+**Translation of the verse**
+
+The firm recognition of one and the same thing through sight and touch establishes an entity distinct from colour and the other qualities, since an aggregate and similar proposed alternatives cannot account for it. Likewise, the indistinct and distinct recognition, and other experiences, of the same thing owing to distance and the like [establish a bearer of attributes]. Nor, if only one entity is admitted, can it seem differentiated merely because of differences among the senses, since this would incur mutual dependence and other faults.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+Someone might say that neither *substance* nor *non-substance* can be established, either because colour and the like have no substratum, or because there exists only one thing that is variously conceived as colour and so forth. With a single verse, beginning **“एकार्थ”** (“one object”), the author rejects both these positions.
+
+The Vaibhāṣikas speak as follows: there are four categories, beginning with colour, which are without substrata and without attributes of their own. Each is apprehended by just one corresponding sense, beginning with sight.
+
+> वात्सीपुत्रास्तु शब्दादीन् पञ्च वैभाषिका विदुः । शब्दात्मानश्चतुर्ष्वेव केचिदित्यपरेऽब्रुवन् ॥
+
+The Vātsīputras, however, recognize five [categories], including sound; some Vaibhāṣikas maintain that sound is included in the other four, according to another account.
+
+The author first refutes their lack of a substratum by appealing to a particular kind of connected recognition. There is, after all, a cognition concerning an object accessible to two senses: **“I am touching the very thing that I saw.”** This cognition is not a doubt, since no indeterminate alternatives opposed to each other are found to be its objects. Nor is it an erroneous cognition, because no spontaneous correction of it is observed, and its occurrence cannot otherwise be satisfactorily accounted for. Both points are conveyed by **“दृढतरा”** (“exceedingly firm”). The term *recognition* (*pratyabhijñā*) is used, where mere *apprehension* could have been used, to make evident the persistence of both knower and known.
+
+This recognition cannot have colour alone as its object: colour is not an object of touch. Otherwise even a blind person would perceive colour through touching. Nor can it have touch alone as its object, since touch is not an object of vision; otherwise one who has not touched anything could cognize its tactile character merely by looking at it. Nor can the cognition concern both colour and touch merely as such, for sight and touch each have their own respective objects. Accordingly, the recognition illuminates an entity over and above colour and the other qualities, a substratum belonging to them: **“This is possessed of colour and touch.”**
+
+**Objection:** Even if colour and touch are known through determinate senses, their different conditions would allow the two experiences to be connected. **Reply:** They would not. In your system there is nothing enduring and capable of passing through different conditions as there is in ours. The position of a Vaibhāṣika who introduces divisions [without accepting such a bearer] is especially weak. On that account there would be merely the difference between aggregated and unaggregated particular entities. But neither the nature of the supposed aggregate nor its status as the object of connected recognition is intelligible. Hence the expression **“संघातादेरयोगात्”** (“because an aggregate and the like are untenable”).
+
+Is an aggregate identical in nature with its constituents, or something other than them? In the first case, there is no ground for connected recognition. If it is other than them, is it real or unreal? If real, it would be preferable to accept the doctrine of substance, or else to acknowledge a property called *conjunction*. This also disposes of the suggestion that the aggregate consists merely of constituents qualified by one another: there is no additional qualified entity apart from qualifier, qualified, and their connection. If the aggregate is unreal, how could it perform the function of producing recognition?
+
+The account on which an aggregate is simply an uninterrupted [continuous] configuration likewise cannot support recognition through another sense, any more than the theory that recognizes only separate particulars can. Otherwise such recognition would result whenever tastes and similar particulars were gathered together. This also refutes the statement that an aggregate is merely **unity of place**: objects occupying one place at different times would thereby all constitute one aggregate. **Objection:** The place itself differs from moment to moment. **Reply:** No, because momentariness will be refuted subsequently. Nor can the place be space and the like, for you have described space as nothing more than the absence of obstruction and similar negations. Nor can place be the material cause, since you accept distinct material causes for touch, colour, and the other items at different moments. If there were just one material cause, that itself would be the substance.
+
+Moreover, if an aggregate is constituted by the spatial unity of earth and the other elements, one would either have an infinite regress, through the need for an additional aggregate, or mutual dependence. In your view, earth and the other elements are nothing over and above aggregates of colour and similar particulars. Equally, the unity of place of earth and the other elements is not something beyond an aggregate of those elements. If it were something additional, the spatial unity of earth and the other elements would require yet another unity of the places occupied by them, over and above that collection of places. Thus an infinite regress follows. If, on the contrary, one does not appeal to one place as the cause of the aggregate of earth and the rest, then the aggregated character of colour and the other items would be explained by the aggregated character of earth and the rest, while the latter would be explained by the former. That is mutual dependence.
+
+**Another objection:** Touch could have been inferred beforehand from the colour already perceived. Consequently the subsequent recognition means only, “I am touching what was already seen and inferred to have touch.” **Reply:** No inference of that sort has been established, because one could not ascertain the invariable concomitance without first cognizing that the two qualities occupy the same substratum. **Objection:** Since the seen colour and the touched tactile quality are not apprehended as different, people think and say, “I touch exactly what I saw.” **Reply:** No, because these qualities are themselves apprehended as different; furthermore the same reasoning would extend improperly to tastes and so forth.
+
+**Objection:** Such recognition might be objectless and arise from latent impressions. **Reply:** No, because the method of the Yogācāras would then equally permit the denial of colour and the other things. **Objection:** The cases can be distinguished by the presence or absence of subsequent contradiction. **Reply:** No: no spontaneous contradiction is seen in this recognition, and a purported contradiction drawn from reasoning applies equally to the other side. Thus it is exceedingly difficult to deny what everyone acknowledges: in the cognition **“This has colour and touch,”** there is one qualified entity and there are mutually distinct qualifying attributes.
+
+There is another view: air, considered as a particular entity, consists exclusively of touch, while fire and the other [elements] possess respectively two, three, or four natures. Thus fire and the others are apprehensible through two senses [or more]. This too is wrong, because one single thing cannot have numerous *essential natures* in that sense. If that is allowed, the Jain position would follow. If instead the meaning is numerous *attributes*, our own doctrine has been established. **Objection:** We simply imagine distinct natures, such as colour, in one and the same object. **Reply:** No. What has never been established anywhere cannot legitimately be imagined; and if it has been established somewhere, the doctrine of substance has already been admitted.
+
+The preceding reasoning also answers the argument that nondifference follows from the failure to apprehend a difference. One can just as well state the converse. Nobody anywhere apprehends a pot or the like by saying **“This is colour”**; rather, one apprehends it as **“possessed of colour.”** We shall also refute the fourfold line of reasoning beginning with the rule of necessary concomitant apprehension. Nor is there such a rule of concomitant apprehension between colour and its bearer: in an illusion such as a yellow conch, the bearer is apprehended without its [actual] colour, and colour is apprehended without the [corresponding actual] bearer. Nor has some other conch suddenly come into existence on that occasion; nor is this [perceived] conch-shaped thing merely a transformation of bile, for touch confirms **“This is the very same conch.”** The reasoning applies equally to touch and the rest.
+
+If that proposed reason is admitted, what fault could be found with those who say:
+
+> सहोपलम्भनियमादभेदो नीलतद्धियोः ।
+
+“Because they are invariably apprehended together, blue and the cognition of blue are not different.”
+
+Thus the alleged necessity of simultaneous apprehension actually supports the difference between a quality and its substratum. Further, even you cannot easily establish a necessity of jointly cognizing colour and touch. Since they are apprehended at different times, their identity is not established; the difference from them of the one object recognized across the two experiences is therefore evident.
+
+Recall also your own statement made elsewhere:
+
+> अनुपप्लवभूतार्थस्वभावस्य विपर्ययैः । न बाधो यत्नवत्त्वेऽपि बुद्धेस्तत्पक्षपाततः ॥
+
+“Even with strenuous efforts, erroneous apprehensions do not invalidate a cognition whose nature consists in an actual object free from disturbance, because cognition inclines to that [real object].”
+
+That statement should be considered here. The author goes on, with the expression **“एकस्मिन्”** (“in one thing”), to indicate further cognitions, generated by the same sense-organ, that defeat the opposing account. Someone who has seen an object nearby and then gone farther away recognizes it indistinctly; one who has seen it from afar and then approached recognizes it distinctly. The same contrast occurs successively because of bright and dim lighting and similar circumstances.
+
+To apprehend a thing as qualified by fewer attributes is to apprehend it **indistinctly**; to apprehend it as qualified by more attributes is to apprehend it **distinctly**. This is not merely a matter of seeing fewer or more things. Otherwise seeing both a pot and a cloth, as compared with seeing the pot alone, would have to count as distinct and indistinct perception. Nor is it simply colour that appears indistinctly or distinctly, since the object is still recognized in this way even when, in the illusion of a yellow conch and similar cases, it appears to possess a different colour. Nor is it magnitude: you do not accept magnitude as an ultimately real thing, and at a distance the object appears to possess a different magnitude. For the same reason it cannot be the numerical quality of oneness, because the object is recognized as the same even when it is understood as one or as many according to its being near or far.
+
+The later **“and so forth”** in the verse also includes cognitions of doubt and error. Doubt and error arise when their underlying subject is apprehended, its distinctive attribute is not apprehended, and some common attribute is apprehended. The regularity with which these conditions are observed cannot simply be explained away.
+
+> अधिष्ठानस्य कार्त्स्न्येन भानेऽभाने च न भ्रमः । भाताभाताकृतिभिदा कथं निर्धर्मके भवेत् ॥
+
+“Neither when the substratum appears completely nor when it does not appear at all does error arise. How can there be a distinction between its disclosed and undisclosed aspects in a thing without attributes?”
+
+The correcting cognition, moreover, has as its object a distinctive attribute of the substratum other than the substratum itself, since mere apprehension of the substratum's essence is compatible with superimposition. Inquiry does not concern what has never been apprehended at all, since no such case is observed. Nor does it concern what is already known exhaustively, since there is nothing left to learn. Therefore the object of inquiry must have some aspects known and others unknown. Taking all this into account, even advocates of difference-cum-nondifference have said:
+
+> आविर्भावतिरोभावधर्मकेष्वनुयायि यत् । तद्धर्मि यत्र वा ज्ञानं प्राग्धर्मग्रहणाद्भवेत् ॥
+
+“That which persists through features subject to manifestation and concealment is their bearer; or the bearer is that of which there can be cognition before its attributes are apprehended.”
+
+We do not, however, admit the apprehension of an attribute-bearer while **all** its attributes remain unapprehended. The Buddhists have also said:
+
+> धर्मोपकारशक्तीनां भेदे तास्तस्य किं यदि ।  
+> नोपकारस्ततस्तासां तथा स्यादनवस्थितिः ॥  
+> नानोपाध्युपकाराङ्गशक्त्यभिन्नात्मनो ग्रहे ।  
+> सर्वात्मनोपकार्यस्य को भेदः स्यादनिश्चितः ॥
+
+“If the powers enabling the qualities to render assistance are distinct, what do they do for that [thing]? If there is no assistance [from the thing to those powers], the same problem yields an infinite regress. When something is apprehended whose very nature is not different from the powers that serve as factors in assistance by various conditions, what distinction could remain undetermined in the thing receiving that assistance, when its entire nature is apprehended?”
+
+That reasoning is also weak. Conditions possess different natures because of the diversity of causes and other factors established by positive and negative concomitance. Their occurrences are not invariably coincident with one another, and each is made known by an appropriate combination of conditions; thus it is perfectly explicable that some are apprehended while others are not.
+
+**Objection:** Granted that connected recognition establishes something accessible to two senses. But we still cannot accept that it consists of colour, taste, and so on, or that it is a substratum of those qualities, since those qualities themselves do not exist. It is only because the perceiving instruments differ that we have cognitions of the several attributes in one single object. Thus different revealing media, such as gems, sword blades, and mirrors, produce apprehensions of a face as small or large, dirty or clean, and even reversed as to right and left.
+
+The author rejects this position with **“नैकत्वेऽप्यक्षभेदाद्भिदुरमिव”** (“Even on the hypothesis of oneness it cannot appear divided through difference of sense-organs”). It was already shown that what is nowhere established cannot legitimately be imagined. He now states a further difficulty with **“मिथः”** (“mutually”). The heterogeneity of perceiving instruments, such as the eye, is inferred from differences in the forms of things perceived. Without having established these differences in the objects, how can one establish a difference in the instruments? And without such a difference in the instruments, how can the diversity of perceived forms be explained from those very instruments? If a difference between cognitions is inserted in between, a *circle* of dependence results.
+
+**Objection:** Let the diversity of the senses be inferred from differences among their causes. **Reply:** No, because nothing is perceived that could determine the distinct classes of senses in this manner. If the diversity of the causes is itself imagined on the basis of the senses, there is again mutual dependence.
+
+**Objection:** Different reflecting instruments, such as mirrors, are actually seen to reverse left and right and to occasion representations of largeness, smallness, purity, and impurity in a perceived object. **Reply:** That is true. We directly observe the mirror and the relevant features separately; we therefore admit, in accordance with experience, differences of superimposition depending on those media. But this is not the case here. Nor could the externally imagined colours and the like reside in the sense-organs themselves.
+
+**Objection:** Let this cognition of distinctions due to conditioning factors arise without cognition of the factors themselves, just as a person whose eyes are smeared with frog fat perceives snakes in bamboo stalks. **Reply:** No: in that instance the particular illusion is explicable through the powers of the particular defect, while the imagined form is also possible in some real instances. **Objection:** The natures of sight and the other senses are themselves defects that produce the illusions of colour and the other qualities. **Reply:** No: that would destroy confidence even in the supposed *unique particular* (*svalakṣaṇa*) taken as the support of all imagination.
+
+Moreover, a distinction between the natures of the sense-organs would itself be difficult to establish. If a supporting basis for illusion is required, cognition itself would suffice. There would then be no need to postulate differing natures of the senses, since varieties of subsequent cognitions could be explained by the varying powers of antecedent cognitions.
+
+**Objection:** Different parts of the tactile organ, located in the palm, forearm, and so forth but not independently observed, bring about the readily discriminable appearances of touch. **Reply:** No: what is noticed there is not a difference in touch itself. These imperceptible constituents, entering the body like particles of fire, merely bring about changes in it. Unequal degrees of change in different regions are readily explained, just as they are in the case of fire and similar agents.
+
+**Objection:** The differing senses of human beings, domestic animals, wild animals, and others are observed to produce contrary experiences of suitability or unsuitability in respect of food and similar things, as well as differences of degree. The objects themselves cannot be both congenial and uncongenial by nature, since these are contradictory; everyone does not invariably encounter both characteristics without distinction; and we do not accept the doctrine of manifold-sided reality. In the same way, then, the distinction between visual and other senses could generate the erroneous appearance of differences between colour and the rest.
+
+**Reply:** That does not follow. The suitability or unsuitability of things for particular beings can be explained by the diverse efficacy of their respective karma. To be congenial or uncongenial is simply to produce pleasure or pain. But even you accept pleasure and pain as distinct forms of cognition. Here, accordingly, the difference between cognitions depends upon a difference in their objects.
+
+**Objection:** Then that difference between objects would, in turn, be caused by the difference in cognition; mutual dependence would follow. **Reply:** No: distinctions between objects depend on their own causes and other conditions, not on differences in the cognitions they produce. Both are established by valid means of knowledge without requiring cognition of one through the other. The examples of apprehending shortness and length in one thing because of distinct conditioning factors are to be treated in the same manner.
+
+As before, the word **“and so forth”** also includes the impossibility, on the opposing position, of doubt and similar cognitions and of differences such as blue versus yellow, cold versus hot, or sweet versus sour. Differences between blue and other colours plainly cannot be attributed to differences among the sense-organs. **Objection:** If distinctions such as colour versus touch are illusory, the differences within colour, such as blue versus yellow, must likewise be illusory, as waves seen in a mirage. **Reply:** No: one unestablished proposition cannot be proven by another unestablished proposition. Where each is invoked to illustrate the other, mutual dependence follows; and if a mere illustration were enough, everything whatsoever could be denied.
+
+**Objection:** Even so, let one object have numerous natures. **Reply:** No. We are not admitting plurality of essential identity; plurality of attributes is not contradictory.
+
+> वेद्यहेतुफलाकारैर्भिन्नैरेका समेति धीः । तथा बाह्येऽपि दृष्टत्वाद्युगपत्क्रमशोऽपि नः ॥
+
+“One cognition is connected with distinct aspects, such as its object of knowledge, its cause, and its result. Similarly, in our view, the same is observed of external things, whether simultaneously or in succession.”
+
+> प्रतिसंबन्ध्यनेकत्वं यथा नैकस्य बाधकम् । तथा संबन्ध्यनेकत्वं स्वाभीष्टे च समत्वतः ॥
+
+“Just as plurality of correlative terms does not contradict the unity of one term, so too plurality of things related to it does not [contradict that unity]; and the same consideration applies to what you yourself accept.”
+
+Thus ends section eight: **the establishment of substance and the refutation of the doctrine that substance alone exists without distinct attributes**.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 8 — Establishing Substance as Distinct from Qualities**
+
+**Sanskrit mūlam**
+
+> एकार्थप्रत्यभिज्ञा भवति दृढतरा दर्शनस्पर्शनाभ्यां  
+> संघातादेरयोगादवगमयति सा वस्तु रूपादितोऽन्यत् ।  
+> एकस्मिन् दूरतोऽ[... अस्पष्ट ...] अविशदविशदप्रत्यभिज्ञादि तद्वत्  
+> सैकत्वेऽक्षभेदाद्विषम इव न [ ... ] संश्रयादिप्रसङ्गात् ॥८॥
+
+*[The two concluding quarters contain uncertain compound readings in the Kannada printing. Legible portions are retained rather than inventing a continuous text.]*
+
+**Translation of the verse**
+
+There is a particularly firm recognition of one and the same object through sight and touch. Because mere aggregation of qualities cannot account for this, recognition establishes an object distinct from color and the other qualities. Recognition of something first indistinctly and later distinctly points to the same conclusion. Nor can an apparent difference be ascribed merely to the difference of sense organs while the things known are one, since this produces dependence problems and other unacceptable consequences.
+
+**Translation of the Subodhinī**
+
+Scriptural investigation proceeds in three ways: **uddeśa**, stating what the subjects are; **lakṣaṇa**, describing their distinguishing characteristics; and **parīkṣā**, testing by consideration whether the account is tenable. Stating and classifying subjects is *uddeśa*. Stating their peculiar nature is *lakṣaṇa*. Examining the correctness of an account is *parīkṣā*. The first two have now been given. The inquiry into their validity begins, starting with the objection that the very division between substance and non-substance is unjustified.
+
+The Buddhists known as **Vaibhāṣikas** maintain that only four things—color, taste, smell, and touch—are real. These are qualities, that is, non-substances. They deny an underlying substance serving as their support. If no substrate exists, there can be no valid division into substance and non-substance. Their position is now refuted.
+
+Through the eye and the organ of touch one unmistakably recognizes the **same** object: “I am touching precisely what I saw.” Such an experience is familiar to all. The eye grasps color, not touch. The skin grasps touch, not color. Yet the object grasped by the eye is recognized as identical with the object contacted by the skin. Therefore there must be something over and above these two qualities, serving as their common substrate. That distinct entity is substance.
+
+The claim that color and touch are simply joined together does not help. For colors and contacts are not things that can collect into a heap. They cannot be combined as milk and water are combined. If “together” means that both occupy a single location, like two friends standing in one place, that very account requires a common locus where the two are present. That common locus is the substance. Hence the recognition “I touch what I saw” cannot be explained without admitting a substance different from the non-substances.
+
+Nor can this recognition be dismissed as an illusion. When a rope is taken for a snake, a subsequent contrary cognition arises: “It is not a snake; it is a rope.” If the earlier recognition were an error, there ought likewise to arise an awareness, “I am not touching what I saw.” No such correcting cognition appears. Therefore the recognition is not a mistaken apprehension but a genuine one. This is the point of calling it **dṛḍhatarā**, exceedingly firm.
+
+The same conclusion follows when an object first appears obscurely at a distance and afterwards distinctly, because one has come closer or because more light is available. Initially one can recognize the existence of something without knowing its color; subsequently the same object and its color are clearly apprehended. If there were no distinction between substance and color, it could not be that the one was known without the other. Similarly, in jaundice a white conch can look yellow. The conch is apprehended, but its color is misapprehended. Such cases show that the substance is other than its color. Hence the substance–non-substance division is justified.
+
+Another objection is advanced: color and touch may really be a single thing that appears different only because it is apprehended by different sense organs. In reality, it is suggested, there is only one object; when the eye grasps it we call it “color,” and when the skin grasps it we call it “touch.” There would then be no need to posit distinct qualities.
+
+This will not do, because it gives rise to **mutual dependence** (*anyonyāśraya*). How is it known that the sense organs are distinct? The difference of the objects they apprehend is what establishes the distinction of their cognitive functions. But on the proposed theory the difference of the objects is itself established only by the difference of the sense organs. The distinction of sense organs is thus proved by the distinction of sense objects, while the distinction of sense objects is proved by the distinction of sense organs. Neither is independently available. The objection consequently fails; substance cannot be reduced to the several qualities or to sense-dependent appearances.
+
+The division into substance and non-substance is connected with **dharma–dharmin-bhāva**, the relation between a property and its possessor, and **ādhāra–ādheya-bhāva**, the relation between a support and what is supported. The substance is the possessor (*dharmin*) and support (*ādhāra*); the non-substance is a property (*dharma*) and that which is supported (*ādheya*). Buddhist opponents also challenge these relations. The property–possessor relation is considered next, and the support–supported relation after that.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.8 — The distinction between a property and its possessor**
+
+**Sanskrit mūla**
+
+> एकार्थप्रत्यभिज्ञा भवति दृढ़तरा दर्शनस्पर्शनाभ्यां  
+> संघातादेरयोगात् अवगमयति सा वस्तु रूपादितोऽन्यत् ।  
+> एकस्मिन् दूरतादेरविशदविशद प्रत्यभिज्ञादि तद्वत्  
+> नैकत्वेऽप्यक्षभेदाद्भिदुरमिव मिथः संश्रयादिप्रसङ्गात् ॥८॥
+
+**English translation of the verse**
+
+Through seeing and touching arises a very firm recognition of one and the same object. Since an aggregation and the like cannot account for this, that recognition reveals an entity distinct from colour and the other qualities. Similarly, the less distinct and more distinct recognition of a single thing according to distance, and cognitions of that kind, establish the same distinction. Nor can one maintain that, although there is but one thing, it only appears differentiated through the difference of the sense organs: this would lead to mutual dependence and other defects.
+
+**English translation of the commentary**
+
+In the previous verse a substance was defined as that which possesses states. In this verse Svāmi refutes the Buddhist claim that there are no two distinct categories, property (*dharma*) and possessor of the property (*dharmin*).
+
+**The Buddhist doctrine.** The followers of the Buddha are divided into four: Vaibhāṣikas, Sautrāntikas, Yogācāras, and Mādhyamikas. Several explanations are given for the origins of these names. The Vaibhāṣikas are those who follow the Vaibhāṣika system. They accept two means of valid cognition, perception and inference. Svāmi principally refutes their position here.
+
+The Vaibhāṣikas themselves fall into two groups. The Vātsīputras are one group among them. According to the Vātsīputras, the five entities—colour/form (*rūpa*), taste (*rasa*), smell (*gandha*), touch (*sparśa*), and sound (*śabda*)—exist, but there is no entity underlying them. The mother of a Vaibhāṣika teacher was named Vātsī; the followers of her son are known as Vātsīputras (**वात्सीपुत्राः**).
+
+Colour and the other qualities are grasped separately through the eye and their other respective sense organs. The five qualities—colour, taste, smell, touch, and sound—when combined are designated earth (*pṛthivī*). When the other four exist without smell, the combination is called water; the three colour, touch, and sound are called fire (*tejas*); and the two touch and sound are called air. In the Buddhist doctrine there is no separate substance called ether (*ākāśa*). Apart from the properties no separately existent property-possessor is admitted.
+
+Other Vaibhāṣikas, apart from the Vātsīputras, do not separately acknowledge sound. Yet others among the Vaibhāṣikas say that the substance itself appears as colour and so forth, and therefore there is no property distinct from the substance. Svāmi cites a Buddhist verse as evidence for these positions:
+
+> वात्सीपुत्रास्तु शब्दादीन् पश्च वैभाषिका विदुः ।  
+> शब्दात्मानः चतुर्ष्वेव केचिदित्यपरेऽब्रुवन् ॥
+
+“The Vātsīputras recognize five, beginning with sound; some other Vaibhāṣikas speak of only four, treating sound in relation to them.”
+
+[Editorial note: The supplied citation reads **पश्च**, but the context appears to require **पञ्च** (“five”). The translation adopts that reading. The second hemistich is also textually awkward and is translated conservatively.] Thus the Buddhist doctrine has been outlined. Svāmi first criticizes the position that colour, taste, and the other qualities have no underlying possessor.
+
+A person has the perceptual experience **दृष्टमेव स्पृशामि**, “I am touching precisely what I previously saw.” This is called recognition (*pratyabhijñā*). The object of this cognition cannot be colour alone. Colour is not something that can be touched; if it could be, a blind person might know colours by feeling them. Nor is touch alone the object of this recognition, because touch is not perceived by the eye. Otherwise one would be obliged to accept that tactile qualities can be known simply through sight without touching the object.
+
+It is also inappropriate to take the two qualities, colour and touch, together as the object of this cognition. Experience establishes that recognition presents one single entity. Therefore one must admit a substantive entity, a *dharmin*, possessing both colour and touch and distinct from them, as the object of this recognition.
+
+Here someone may ask: vision, the perception of colour, occurred earlier; tactile perception is occurring now. Could not the same thing have appeared as colour earlier and as touch now? Buddhists cannot raise this reply, since in their doctrine everything is momentary and no enduring thing exists at all. Thus they cannot account for the same enduring thing appearing at two times. Nor does this difficulty arise in our doctrine. At the very time when one person apprehends colour, another may apprehend touch. It is consequently unacceptable to suppose that an entity was colour formerly and has now become touch. Since different persons apprehend both colour and touch simultaneously, both properties exist at the same time in the object, and there is a separate substantive possessor underlying them.
+
+This recognition cannot be dismissed as a doubt (*saṃśaya*) or an error (*bhrama*). Thus an underlying possessor of properties, different from those properties, is established. In this way the first quarter of the verse, **एकार्थप्रत्यभिज्ञा भवति दृढतरा दर्शनस्पर्शनाभ्याम्**, has been explained. We now turn to its second quarter.
+
+**Objection.** According to the Buddhists, colour and the other qualities, when existing separately, are apprehended through their respective sense organs. But when they enter into an aggregate (*saṃghāta*), that aggregate is apprehended by two sense organs. Hence it is the assemblage of colour, touch, and the like which is the object of the perception. There is therefore no difficulty in accounting for recognition without admitting a separate underlying substance.
+
+**Answer.** If the aggregate is not something distinct from the particular components contained in it, the recognition cannot be accounted for, because the two sense organs would still apprehend different entities. If the aggregate is itself a separate object, the question arises whether that aggregate is real or unreal. If it is held to be a real entity distinct from the component things, it would be more reasonable to acknowledge, in its place, the substance (*dravya*) which underlies the properties as their *dharmin*.
+
+The spontaneous import of the experience “I am touching what I saw” is that it refers to one substance supporting both colour and touch. Svāmi also asks the Buddhist: if the aggregate of colours and other qualities is admitted as real, why not admit a real relation among those qualities?
+
+The alternative position that the aggregate is distinct from its components but unreal is likewise unsound. An unreal collection of colours and the other qualities cannot produce the successful activity (*arthakriyā*) called recognition. In the Buddhist position only what is real can accomplish a successful effect; a real thing is termed **अर्थक्रियाकारि**, a producer of effective action. Another position is that an aggregate means the **निरन्तरस्वरूपम्**, the state of its constituents being without intervening gaps. Yet this also fails, because an object of one sense cannot merely for that reason become the object of another.
+
+The entity apprehended by sight is distinct from that apprehended by touch. Buddhists do not accept any further entity termed the aggregate that is apprehended by both. The absence of gaps is not another substance. If it is a separate entity, one must ask whether it is a property of colour and the other qualities; if so, the relation between property and possessor must be acknowledged.
+
+A further objection is raised. The perceptual experience **दृष्टमेव स्पृशामि**, “I touch the very thing I saw,” is said to arise through an inference. First colour is perceived. Then touch is inferred from colour, using an inference such as:
+
+> इदं स्पर्शवत् रूपात् ।
+
+“This has a tactile quality because it has colour.”
+
+Thereafter the cognition “I am touching what I saw” takes as its object the touch inferred from colour. Thus no single underlying entity supporting both qualities need be accepted.
+
+The answer is that unless colour and touch have first been apprehended in one common substratum (*dharmin*), no invariable concomitance (*vyāpti*) between them—“where there is colour, there is invariably touch”—can be known. Hence the proposed inference cannot explain the recognition.
+
+Some try to defend the Buddhist position by suggesting that colour was seen first and touch perceived later, but their difference was not apprehended (*bhedāgraha*); therefore “I touch what I saw” arises. This also fails, for the premise that the difference between colour and touch is not known is itself false. Colour and touch are distinctly apprehended.
+
+Others maintain that air has touch alone as its nature, while fire and the other elements have two or more natures. Fire has touch and colour; water has touch, colour, and taste; and earth, with the addition of smell, has four natures. They deny any distinction between a nature and the entity possessing it. Air and similar items are called particular characteristics (*svalakṣaṇas*); each individual particular is designated a *svalakṣaṇa*. On this account, they hold that fire and the other elements can be perceived through two or more sense organs.
+
+This is erroneous too. Mutually distinct characters such as tactile quality and colour cannot be identified as one nature in the manner proposed. The construction is thus untenable. To accept several opposed natures in one entity would approach the Jaina position. But if one recognizes a single *dharmin* possessing the natures of colour, taste, and so forth, one has adopted the Vedāntins' own position.
+
+Some claim that, since a difference between colour and the substance alleged to support it is not perceived, property and possessor are identical (*aikya*). This is also wrong. We directly apprehend their difference. Nobody perceives a pot as “this is the colour.” Everyone knows, rather, “this pot has colour.” Accordingly the difference between property and possessor must be accepted. This completes the explanation of the second quarter.
+
+**The third quarter.** We shall now explain **एकस्मिन् दूरतादेरविशदविशदप्रत्यभिज्ञादि**. Svāmi has established the distinction of property and possessor from a recognition involving two sense organs. He now refutes the Buddhist position by referring to cognitions produced through a single sense organ.
+
+Someone first sees a pot nearby. After some time, when he sees that very pot at a distance, he recognizes it with the thought:
+
+> सोऽयं घटः ।
+
+“This is that same pot.”
+
+This cognition is indistinct (*aviśada*). Similarly, when one sees nearby an object previously seen at a distance, clear (*viśada*) cognition arises. Such clarity and lack of clarity arise because one apprehends respectively more or fewer properties in the same entity:
+
+> भूयोधर्मविशिष्टतया ग्रहणं विशदग्रहणम्, अल्पधर्मविशिष्टतया ग्रहणं अविशदग्रहणम् ।
+
+“Apprehension as qualified by more properties is distinct apprehension; apprehension as qualified by fewer properties is indistinct apprehension.”
+
+**Question.** Why should one admit a *dharmin* distinct from properties? Could it not simply be that apprehending fewer entities is indistinct apprehension while apprehending more is distinct apprehension?
+
+**Answer.** If so, after seeing both a pot and a cloth, when one subsequently looks at the pot alone, that perception of the pot would have to be called indistinct. Nor can the same colour be taken as appearing both clearly and indistinctly in this fashion. Nor can it be said that distinct perception is apprehension of a colour as it really is, while indistinct perception is apprehending it otherwise. Consider the illusory experience:
+
+> पीतः शङ्खः ।
+
+“The conch is yellow.”
+
+The colour yellow is distinctly apprehended in this perception, which everyone accepts as a clear perception; yet what is apprehended is the yellowness belonging to bile as though it belonged to the conch. Thus distinctness and indistinctness in perception cannot be accounted for without accepting the distinction of property and possessor.
+
+In **प्रत्यभिज्ञादि**, the word *ādi*, “and so forth,” includes doubt, erroneous cognition, sublating knowledge (*bādhaka-jñāna*), and desire to know (*jijñāsā*).
+
+In worldly experience doubt (*saṃśaya*) arises when one has apprehended an object and a feature common to alternatives but not its distinctive character (*asādhāraṇākāratva*). If someone observes a property common to a tree and a human being without apprehending the distinctive property identifying which of the two is before him, doubt naturally occurs. Thus cognition of the possessor of properties, combined with the absence of knowledge of its distinctive property, produces doubt. Svāmi asks how Buddhists could explain doubt if they deny the distinction between property and possessor.
+
+Likewise erroneous cognition cannot be explained without acknowledging that distinction. Consider the erroneous awareness “This is silver,” **इदं रजतम्**, when the object is mother-of-pearl. If one refuses to distinguish properties from the mother-of-pearl that is their underlying possessor, what makes the awareness erroneous when that possessor has in fact been apprehended? Svāmi sets forth an elegant argument here.
+
+**Question.** Does the underlying possessor (*dharmin*) appear in erroneous knowledge in its entirety, or does it not? If it appears in its entirety, the cognition cannot be called erroneous, because to know a thing in its entirety is to know all the properties in its possessor. That very explanation would admit that properties are distinct from the possessor. If, refusing to admit separate properties, one speaks of apprehending the possessor and apprehending it “in its entirety,” there would be no difference between these two expressions. To know the possessor accompanied by all its actual properties is not erroneous knowledge. But if the possessor is not apprehended at all, erroneous knowledge again cannot arise.
+
+Consequently erroneous cognition must be understood as arising when the substratum (*adhiṣṭhāna*) is apprehended together with certain general properties, while its distinctive properties remain unapprehended and inappropriate properties are presented. Thus property and possessor must be distinguished to explain error: some properties appear while the possessor appears, and others do not. The explanation would be impossible without the property–possessor relation. Svāmi states:
+
+> अधिष्ठानस्य कार्त्स्न्येन भानेऽभाने च न भ्रमः ।  
+> भाताभाताकृतिभिदा कथं निर्धर्मके भवेत् ॥
+
+“There can be no illusion either when the substratum is manifested in its entirety or when it is not manifested. In something devoid of properties, how could there be a distinction between features that appear and features that do not appear?”
+
+Moreover, without acknowledging a property beyond mere essential nature, one could not establish that the awareness “This is mother-of-pearl,” **इयं शुक्तिः**, sublates the previous awareness “This is silver,” **इदं रजतम्**. Sublating knowledge apprehends the distinctive character of mother-of-pearl, its being mother-of-pearl (*śuktitva*). It will not suffice to say that it sublates an ignorance which apprehended only the possessor of properties: that possessor was already apprehended in the erroneous cognition. The sublating cognition must therefore apprehend something absent from the earlier cognition. This is another reason to accept a distinction between the possessor and its properties.
+
+An objection may be made here: only the essential substratum (*adhiṣṭhāna*) is real. The properties appearing upon it are not real. The cognition in which the substratum appears without those properties is sublating knowledge; therefore one need not establish any property–possessor relation in order to explain sublation.
+
+The answer is that experience contradicts the claim that apprehension of the substratum alone sublates erroneous cognition. Consequently one must admit that the sublating knowledge apprehends a property distinct from the underlying nature.
+
+Furthermore, without the distinction between property and possessor one cannot explain *jijñāsā*, the desire to know. A desire to know does not arise concerning an entity entirely unknown, nor concerning one known in its entirety. Such a desire arises when something has been known under one aspect but remains unknown under another. Thus *jijñāsā* too is inexplicable unless the relation of property and possessor is admitted. This completes the third quarter.
+
+**The fourth quarter.** We now explain **नैकत्वेऽप्यक्षभेदात् भिदुरमिव मिथः संश्रयादिप्रसङ्गात्**. It has been shown in the preceding quarters that the recognition “I touch what I saw” requires properties to be distinguished from their possessor. The first quarter established through that special cognition a thing distinct from the properties of colour, taste, and so forth. The second rejected the position that an aggregate of such properties itself constitutes the substance, so that no additional possessor need exist. The third established that properties are distinct from the essential nature of the substance.
+
+The next suggestion is that distinct properties and additional entities alike are unnecessary. There is only one entity, appearing as colour and other qualities to different sense organs. The recognition “I touch what I saw” would not be contradicted, for the defender of the established doctrine also says that the cognition discloses one thing known both through sight and through the skin (*tvagindriya*).
+
+According to this suggestion, diversity in the instruments of apprehension (*grāhaka*) produces diversity in the aspects under which the one entity appears. A single object reflected in mirrors and other reflecting things appears in differing ways. Likewise one and the same thing is held to appear as colour, taste, and the rest through the difference between the eye and the other senses. The fourth quarter, beginning **नैकत्वेऽपि**, rejects this explanation of there being only one substantive entity.
+
+Here the opponent's thesis extends through **भिदुरमिव**. Even if a substance is established as one thing, the opponent says, it should not be regarded as consisting of distinct properties such as colour and taste, since that would require admitting multiple realities. Neither should it be regarded as the support of colour and taste, for that would amount to accepting the property–possessor distinction. Therefore only one entity is real, no other substance exists, and that entity itself appears as colour or taste merely because the sense organs are different. Svāmi expresses the proposal through **एकत्वेऽपि**, “even when it is one.”
+
+The position that, although the substance is one (**एकत्वेऽपि**), it only appears divided (**भिदुरमिव**) because the senses differ (**अक्षभेदात्**), is not correct (**न**), on account of the consequence of mutual dependence and other faults (**मिथः संश्रयादिप्रसङ्गात्**).
+
+Svāmi now supplies the reasons for rejecting it. **मिथः संश्रयः** means mutual dependence (*anyonyāśraya*). The distinction among the sense organs would be established on the basis that they apprehend different aspects (*ākāras*) of the objects. The organs are not themselves directly perceived. The scientific texts therefore explain the difference among senses from the difference among the things they grasp. Once the difference among senses has been ascertained, one then proposes to establish a difference among the aspects colour, taste, and the rest from that difference. This is a circular mutual dependence. One first knows the difference of the senses from the difference of what they apprehend, and then determines the difference of colour and taste from the senses. This defect arises if the distinctions among colours and other properties are claimed not to be real. It does not arise if those properties are recognized as real effects of the causes proper to the entities supporting them.
+
+In **मिथः संश्रयादि**, the word **आदि** additionally conveys the defect called **चक्रकम्**, a reasoning circle. The differences among the sense organs are supposed to cause differences among cognitions; differences among cognitions then establish differences among the aspects of colour, taste, and so on; and the differences among these aspects in turn establish differences among the sense organs. This is the circularity called *cakraka*. [An explanatory distinction:] When something is actually present in an object it is called a property (*dharma*). Whether or not that thing is present, when an object appears under its guise, that presented form may be called an aspect (*ākāra*).
+
+**Objection.** Owing to differences among mirrors and other reflecting media, one and the same object appears larger or smaller, dirty or clean. Could not the same be said of colour, taste, and other aspects arising from differences among the sense organs?
+
+**Answer.** Mirrors and similar media are independently established as different entities, and their properties are likewise known to be different. It is consequently possible for the cognitions to differ according to the qualities of individual mirrors. Qualities such as smallness are already known by us to occur elsewhere and may be attributed to appearances in mirrors. One cannot make a parallel claim for colour and the other properties. In the opponent's theory such colour-properties are not admitted to exist truly anywhere else. Hence this analogy fails.
+
+**Recapitulation of the verse.** The first quarter, **एकार्थप्रत्यभिज्ञा भवति दृढतरा दर्शनस्पर्शनाभ्याम्**, establishes that the recognition “I touch what I have seen” presents a single thing seen and touched. The properties “having been seen” (**दृष्टत्वम्**) and “being touched” (**स्पृश्यमानत्वम्**) are apprehended through different senses; they cannot belong merely to one of the two properties colour or touch. Nevertheless the recognition presents one entity. We must therefore accept an entity supporting colour and touch and distinct from them. The syntactical meaning is: “Through sight and touch (**दर्शनस्पर्शनाभ्याम्**) there arises (**भवति**) recognition of one entity (**एकार्थप्रत्यभिज्ञा**), disclosing an object distinct from colour and touch.” Svāmi uses **दृढतरा**, “very firm,” to show that this is valid, veridical cognition.
+
+The second quarter, **संघातादेरयोगात् अवगमयति सा वस्तु रूपादितोऽन्यत्**, addresses the proposal that colour and the other properties are separately perceived by their own senses but collectively perceived by several senses when aggregated, so that an independent possessor is unnecessary. Since the supposed aggregate (*saṃghāta*) cannot itself be established, **सा**, “that recognition,” reveals a substance different from colour and the other qualities: **रूपादितः अन्यत् वस्तु अवगमयति**. By the word **आदि** in **संघातादेः**, the inadequacy of the Buddhist inferences discussed above is also indicated.
+
+The third quarter, **एकस्मिन् दूरतादेरविशदविशदप्रत्यभिज्ञादि तद्वत्**, establishes the difference between a substantive nature and its properties from two cognitions through one sense. **एकस्मिन्**, “in one object”; **दूरतादेः**, “because of distance, nearness, and so forth”; **अविशद–विशद**, “indistinct and distinct”: these words concern cognitions in which an object is seen with less or greater clarity. Recognition and such experiences as doubt, erroneous knowledge, and the desire to know likewise reveal a thing distinct from its properties (**तद्वत्**, “in the same way”). Such forms of cognition would not occur if the relation between property and possessor were unreal, as explained earlier.
+
+In the fourth quarter, **नैकत्वेऽप्यक्षभेदाद्भिदुरमिव मिथः संश्रयादिप्रसङ्गात्**, Svāmi also refutes the assertion that there is really only one substance and that its diverse presentations as colour and other aspects arise solely from differences among the senses. That view incurs mutual dependence (*anyonyāśraya*), circularity (*cakraka*), and the other faults already explained. The syntactical construction has been supplied above.
+
+[Final parenthetical note in the source:] In writing the explanation of this verse the expression **धर्मि**, “possessor of a property,” was used in several places. Strictly, the word **स्वरूपम्**, “essential nature,” should have appeared there. Nevertheless *dharmin* was employed for the reader's convenience. For in the Buddhist system, ultimately, neither real properties nor a real property-possessor are admitted.
+</details>

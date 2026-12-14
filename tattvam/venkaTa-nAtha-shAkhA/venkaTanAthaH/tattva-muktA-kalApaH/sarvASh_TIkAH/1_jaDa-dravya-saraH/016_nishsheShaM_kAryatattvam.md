@@ -363,3 +363,188 @@ title = "016 निश्शेषं कार्यतत्त्वम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.16. The Lord as the inner controller of the creative principles**
+
+**Mūla — Devanāgarī**
+
+> निश्शेषं कार्यतत्त्वं जनयति स परो हेतुतत्त्वैश्शरीरी तत्तत्कार्यान्तरात्मा भवति च तदसौ विश्रुतो विश्वरूपः ।  
+> तेजोऽबन्नाभिधेये बहुभवनमभिध्यानलिङ्गं च दृष्टं तस्मादीशाननिघ्नाः प्रकृतिविकृतयस्स्वस्वकार्यप्रसूतौ ॥ १६ ॥
+
+**Translation of the verse**
+
+The Supreme Person, who possesses the causal principles as His body, brings into being the entirety of the world of effects. He becomes the inner Self of each created product and is therefore celebrated as having the universe for His form. In the entities called fire, water, and food, scripture describes the resolve to become many and the marks of conscious intention. Consequently, primordial causes and their modifications depend upon the Lord in producing their respective effects.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+The Sāṅkhya says concerning the causes beginning with primordial matter, already under consideration, that the benefit of the puruṣa alone is the motive and **no one makes an instrument act**. The author shows, with **“निश्शेषम्”** (“the entirety”), that unambiguously applicable passages of śruti and other authorities defeat this doctrine. The point is established by passages such as:
+
+> यत्किंचित्सृज्यते येन ।
+
+“Whatever is created by anything ...” [quotation incomplete in the supplied source],
+
+and
+
+> जगत्सर्वं शरीरं ते ।
+
+“The whole universe is Your body.”
+
+With **“तत्तत्”** (“each such”), he states the meaning of texts beginning:
+
+> तत्सृष्ट्वा तदेवानुप्राविशत् ।
+
+“Having created that, He entered that very thing.”
+
+With **“तदसौ”** (“therefore He”), he confirms the teaching familiar from the *Antaryāmin Brāhmaṇa*, the Subāla Upaniṣad, and related sources. He is **celebrated**, being directly established by the Vedic text as distinct from both primordial matter and the individual puruṣa and as having the universe for His body; in some passages He is even designated **“Viśvarūpa”** (“He whose form is the universe”).
+
+The author then brings out, with **“तेजस्”** (“fire”), the intention of the following particular declarations:
+
+> तत्तेज ऐक्षत ।
+
+“That fire deliberated.”
+
+> बहु स्याम् ।
+
+“May I become many.”
+
+> ता आप ऐक्षन्त बह्व्यः स्याम ।
+
+“Those waters deliberated: ‘May we become many.’”
+
+Neither a merely insentient entity nor a being subject to karma who at that moment has not yet acquired its instruments and body can reasonably be the substratum of a resolve to become many. A figurative interpretation is excluded here too by the reasoning of the aphorism:
+
+> गौणश्चेन्नात्मशब्दात् ।
+
+“If [the expression is said to be] figurative, no, because of the word ‘Self.’”
+
+The deliberation under discussion is deliberation in its primary sense; since that meaning is possible here, no other interpretation is appropriate. Under the guise of his conclusion, the author also makes known passages such as the following:
+
+> विकारजननीमज्ञामष्टरूपामजां ध्रुवाम् ।  
+> ध्यायतेऽध्यासिता तेन तन्यते प्रेर्यते पुनः ॥  
+> सूयते पुरुषार्थं च तेनैवाधिष्ठिता जगत् ॥
+
+“He contemplates the unborn, enduring, unconscious one, of eight forms, who generates transformations. Permeated by Him, she is unfolded and set in motion; and, governed by Him alone, she produces the world for the sake of the puruṣa.”
+
+And:
+
+> मयाऽध्यक्षेण प्रकृतिस्सूयते सचराचरम् ।
+
+“Under My supervision, primordial matter brings forth the moving and the unmoving.”
+
+And:
+
+> यत्किंचिद्वर्तते लोके सर्वं तन्मद्विचेष्टितम् ॥
+
+“Whatever takes place in the world, all of it is brought about through My activity.”
+
+All this is indicated by **“तस्मात्”** (“therefore”). Thus ends section sixteen: **all principles produce effects under the governing presence of the Lord**.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 16 — The Supreme Self as the Cause Throughout Creation**
+
+**Sanskrit mūlam**
+
+> निश्शेषं कार्यतत्त्वं जनयति स परो हेतुतत्त्वैः शरीरी  
+> तत्तत्कार्यान्तरात्मा भवति च तदसौ विश्रुतो विश्वरूपः ।  
+> तेजोऽबन्नाभिधेये बहुभवनमभिध्यानलिङ्गं च दृष्टं  
+> तस्मादीशानविघ्नाः प्रकृतिविकृतयः स्वस्वकार्यप्रसूतौ ॥१६॥
+
+*[The last quarter's reading is uncertain in the scan; its meaning is clarified by the continuous Kannada explanation.]*
+
+**Translation of the verse**
+
+The Supreme, as the indwelling Self of the causal principles, produces all the resultant entities; he remains the inner Self of each effect and is therefore known as the One whose form is the universe. Scripture describes the many forms assumed through the entities denoted by fire, water, and food, and also the act of resolve preceding their production. Thus both the causal natures and the modifications carry out their respective operations under the Lord's governance.
+
+**Translation of the Subodhinī**
+
+If one principle produces another principle in the course of creation, what becomes of the doctrine that the **Supreme Self alone is the cause of the entire world**? This doubt is removed here.
+
+**Sa paraḥ hetu-tattvaiḥ śarīrī san niśśeṣaṃ kārya-tattvaṃ janayati**: the Supreme, being the indwelling Self of the antecedent causal principles, brings forth all the resultant principles. **Tattat-kāryāntarātmā ca bhavati**: the same Supreme also becomes the inner Self of the effects so produced. Consequently he is celebrated as **viśva-rūpa**, having the whole world for his body.
+
+The evidence is supplied by the scriptural account of the three elements designated **tejas**, **āpas**, and **anna**, fire, water, and food or earth. The texts attribute the undertaking of manifold existence to them and describe a special resolve preceding their further differentiation. That is the **abhidhyāna-liṅga**, the indication furnished by an act of willing or contemplation. In reality the will is that of the Supreme Lord dwelling within the elements, not independent volition belonging to unconscious fire or water.
+
+Both **prakṛtis** and **vikṛtis** therefore perform their appropriate causal operations subject to the rule of the Supreme Being. When a text declares that water is produced from fire, the meaning is that the Supreme who has fire for his body becomes the Supreme who has water for his body. Thus expressions such as
+
+> तेज ऐक्षत ।
+>
+> Fire contemplated [or willed].
+
+are intelligible through the indwelling Lord. The unconscious element does not literally possess an independent faculty of thought. The Lord is the true cause operating within and through it.
+
+The expression **saviśeṣādvaita**, or **viśiṣṭādvaita**, can accordingly be explained in two related ways. One meaning is that **the Supreme Brahman qualified by the sentient and the insentient is one**. Another is that the very same Supreme Brahman is present in the causal and effect states of the world: the Lord is not replaced by a different ultimate cause when the elements change. Since he is the inner Self of all realities, all realities are his body; hence his designation as **viśva-rūpa**. Therefore the Supreme alone is, in the final analysis, the universal cause.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.16 — The Lord as inner controller of causes and effects**
+
+**Sanskrit mūla**
+
+> निश्शेषं कार्यतत्त्वं जनयति स परो हेतुतत्त्वैः शरीरी  
+> तत्तत्कार्यान्तरात्मा भवति च तदसौ विश्रुतो विश्वरूपः ।  
+> तेजोऽबन्नाभिधेये बहुभवनमभिध्यानलिङ्गं च दृष्टं  
+> तस्मादीशाननिघ्नाः प्रकृतिविकृतयः स्वस्वकार्यप्रसूतौ ॥१६॥
+
+**English translation of the verse**
+
+That Supreme One, having the causal principles as his body, produces every principle that is an effect; he is also the indwelling self of each of those effects. Thus he is proclaimed to have the universe as his form. Scripture describes the becoming-many of fire, water, and food, and the sign of deliberative will in them. Therefore the original causes and their transformations are dependent upon the Lord when producing their own respective effects.
+
+**English translation of the commentary**
+
+The previous verse and those before it explained which principles are causes and which are transformations, as well as how the subtle elements and the other principles are created. The present verse teaches that original causes and transformations perform their activities of producing effects only in dependence on the Lord. The Sāṃkhyas assert that the senses possess causal efficacy without any direction from another entity. Their statement is:
+
+> न कञ्चित् करणम् ।
+
+“No instrument is impelled by another.”
+
+[Editorial note: The transmitted Tamil gives this Sanskrit in a shortened or possibly corrupt form; its sense is supplied by the adjacent Tamil explanation.] In our doctrine, everything that functions as a cause requires the Lord's regulation and impelling activity. Some principles function as original causes and others as transformations because Brahman is their inner controller (*antaryāmin*).
+
+**सः परः**: that well-known Supreme Self, **हेतुतत्त्वैः शरीरी**, possessing causal principles such as *prakṛti* and *mahat* as his body and being their indwelling soul, **निश्शेषं कार्यतत्त्वं जनयति**, creates all effects.
+
+Revelation and Smṛti declare:
+
+> जगत्सर्वं शरीरं ते ।
+
+“The whole universe is your body.”
+
+> यत्किञ्चित् सृज्यते येन भूतं स्थावरजङ्गमम् ।  
+> तस्य सृज्यस्य संभूतौ तत्सर्वं वै हरेः तनुः ।
+
+“Whatever beings, motionless or moving, are produced by any material, all that which enters into their production is indeed the body of Hari.”
+
+These statements teach that all entities are bodies of Bhagavān, and that Bhagavān, having those entities as his bodies, is present as cause and effect. The Sāṃkhya claim that sense instruments perform their functions without another impelling agency is accordingly opposed to revelation and other authoritative sources.
+
+Bhagavān, dwelling within the causes, brings about the effects, and then dwells within those effects as their inner self. This is the meaning of **तत्तत्कार्यान्तरात्मा भवति**. It too is established by revelation.
+
+The expression **तदसौ विश्रुतो विश्वरूपः** explains how: **असौ**, this Supreme Reality, is **विश्रुतः**, specially proclaimed in the Vedas as different in nature from *prakṛti* and individual selves. Revelation declares that Bhagavān has the entire world for his body. The *Antaryāmibrāhmaṇa* of the *Bṛhadāraṇyaka* and the *Subālopaniṣad* clearly teach that all conscious and nonconscious beings form his body and that he alone is the inward ruler of all. Svāmi alludes to these statements through **विश्रुतो विश्वरूपः**. **विश्वरूपः** means “one who has the universe as his body.”
+
+Consider **तेजोऽबन्नाभिधेये बहुभवनमभिध्यानलिङ्गं च दृष्टम्**. Revelation contains statements such as:
+
+> तत्तेज ऐक्षत ।
+
+“That fire considered [or willed].”
+
+> बहुस्यां प्रजायेय ।
+
+“May I become many; may I be born manifold.”
+
+> ता आप ऐक्षन्त ।
+
+“Those waters considered [or willed].”
+
+> बह्व्यः स्याम ।
+
+“May we become many.”
+
+The verse means that with respect to entities called **तेजः** (fire), **अप्** (water), and **अन्न** (earth or food), revelation describes both **बहुभवनम्**, becoming many, and **अभिध्यानलिङ्गम्**, the mark of deliberation or willing.
+
+Fire, water, and earth are insentient. Of themselves they cannot deliberately will and intentionally become many unless Bhagavān as a conscious being dwells within them as their inner controller. Accordingly words such as *tejas* in those revealed passages actually designate the indwelling ruler of the respective elements. **अभिध्यानलिङ्गम्**, the mark of deliberative willing, serves as the sign or reason (*hetu*) by which we ascertain that the Supreme Self is intended.
+
+**तस्मात्**, therefore, **ईशाननिघ्नाः**, dependent upon the Lord, **प्रकृतिविकृतयः**, both causes and modifications, function **स्वस्वकार्यप्रसूतौ**, in producing their respective effects. The verse teaches that Bhagavān, qualified by both sentient and insentient entities, is himself the cause and, with these as his body, is present in the effects too.
+</details>

@@ -459,3 +459,140 @@ title = "034 शब्दात् प्रागर्थसिद्धेः
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.259. Buddhi-sara, verse 34**
+
+**Mūla — Devanāgarī**
+
+> शब्दात् प्रागर्थसिद्धेः परमपि च तयोरक्षभेदादिबोधात्  
+> शब्दैक्ये वाच्यभेदादपि बहुषु पदेष्वेकवाच्यप्रसिद्धेः ।  
+> साम्यासत्त्याद्ययोगाद्युगपदवगतेर्व्यक्तिजात्यादिशब्दैः  
+> शब्दाध्यासो न युक्तः प्रथयति विषयं किंतु संज्ञा तटस्था ॥ ३४ ॥
+
+**Translation of the verse**
+
+Since an object is established before a word, and even after a word is known, and since the two are apprehended through different senses and in other different ways; since one word can denote different things and different words can denote one thing; since likeness, proximity and other such conditions do not support identity, and since an individual is simultaneously understood through words for individual, class, and the like, no superimposition of a word upon its object is defensible. Rather, a name, remaining distinct, makes its object known.
+
+**Translation of Vedānta Deśika's commentary**
+
+An opponent says that all determinate cognitions are seen to be permeated by words. The word imposes its own nature upon the thing that determinate cognition presents, just as a conch which has become yellow is apprehended as “a yellow conch.” A separate apprehension of word and object in cases not involving error is precisely what makes superimposition possible. Therefore determinate cognition cannot be valid cognition, since it presents an object which is not of the nature of a word *as though it were of that nature*.
+
+The author first asks whether this is said of all determinate cognitions or only a certain class of them. Taking the first alternative, he rejects it with “Before the word.” Not every determinate cognition arises filled with verbal colouring. It is impossible that such colouring necessarily occurs for animals and people who have never learned the relevant words. Even among those who know the words, remembering a particular name presupposes apprehending an object qualified by the attribute that licenses use of that name; otherwise the name could not be recalled in its determinate application. Hence the object is apprehended before the name: this is the first reason.
+
+A second reason is “And even after.” A person who has forgotten a word may apprehend the corresponding object without any apprehension of the word. Here too word-awareness is not necessary. Moreover, words are perceived with the faculty of hearing, while their referents are perceived, as appropriate, with one or another of the other faculties. This difference concerns the apprehending instruments themselves, and the verse mentions it only as one example of the wider distinction. Given that the means of apprehension characteristically differ, it makes no sense to say that apprehending the word just is apprehending the object. This is indicated by “the two.” Superimposition of words on objects is thus untenable even for the proposed special class of determinate cognitions. In the yellow-conch case, colour and conch can both be visually apprehended by the same faculty; a mistaken superimposition of their relation is intelligible there, but it is not comparable with the alleged superimposition of sound on something apprehended by another sense.
+
+Further, owing to differences in the conventional powers of words, one and the same word can express several objects, even mutually incompatible ones. In such a case the objects cannot all be understood as identical with one single sound. Hence the verse says “With identity of word, diversity of referents.” Conversely, different words with mutually distinct characters may express one thing, as happens with synonyms. A single referent cannot reasonably be understood as identical with all those different words at once. This is expressed by “With many words.”
+
+We also experience dissimilarity of meanings where the words are similar, and difference among words where their objects are similar. Similarity may arise from membership in one class or possession of an attribute sharing one form. Again, the object may be far away while the word is close, or the word far off while the object is close. Words and objects may differ in intensity or faintness, clarity or indistinctness, and many comparable properties. Such diverse discrepancies prevent perception through their mutual superimposition, as indicated by “resemblance, proximity, and so forth.” Alternatively “likeness” may here mean occupying the same spatial location; the remaining terms are understood in the same general way as before.
+
+“Simultaneously apprehended” also rules out superimposition of word upon object. In a sentence whose words have one grammatical referent, a single thing is comprehended at once through different expressions designating the individual, a class character, or another determination, even though the expressions have distinct verbal natures. Likewise in sentences with separate grammatical referents, words and their objects and the connections between them manifest themselves as distinct.
+
+How, then, does a name illuminate its object when determinate cognition seems to join the name to the thing? The answer is “But makes it known.” A name stands apart from its referent, like another qualifying indicator, and is apprehended precisely as that which denotes the referent, not as the referent's very substance. If it were apprehended *as* the object, how could it at the same time be apprehended as the signifier of that object?
+
+It has accordingly been said:
+
+> संज्ञा तु स्मर्यमाणाऽपि प्रत्यक्षत्वं न बाधते ।  
+> संज्ञिनस्सा तटस्था हि न रूपाच्छादनक्षमा ॥
+
+“Even when a name is remembered, it does not annul the perceptual status of its referent. The name remains apart from what is named and is incapable of concealing its form.”
+
+The conclusion is also stated in a verse:
+
+> परस्परविरुद्धत्वप्रतिभासानुरोधतः ।  
+> सविकल्पकविज्ञाने शब्दाध्यासो न युज्यते ॥
+
+“Because words and objects appear as possessing mutually incompatible characters, their superimposition is untenable within determinate cognition.” Thus ends the refutation of the superimposition of words (verse 34).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 34, conclusion, and Verse 35, opening: Against the supposed universal admixture of words in cognition**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> शब्दात् प्रागर्थसिद्धेः परमपि च तयोरक्षभेदादिबोधात् शब्दैक्ये वाच्यभेदादपि बहुषु पदेष्वेकवाच्यप्रसिद्धेः । साम्यासत्त्याद्ययोगाद्युगपदवगतेर्व्यक्तिजात्यादिशब्दैः शब्दाध्यासो न युक्तः प्रथयति विषयं किन्तु संज्ञा तटस्था ॥ ३४ ॥
+
+**English translation of the root verse:** An object may be established before one learns its name; moreover, words and things are differently apprehended. One expression may have different meanings, while several expressions may designate one object. Words for individuals and classes may be understood together without becoming identical with their referents. Accordingly verbal designation does not impose an intrinsic word-form upon every cognition: a name makes an already intelligible subject known through convention.
+
+
+
+One word may have many meanings. The word *Hari*, for example, is used for different referents, but in a given occurrence one meaning alone is understood. If word and meaning were identical, all the meanings associated with such a word would necessarily appear at once whenever it was heard. Conversely, there are many words for one and the same object. If the meanings were identical to all their designations, then on apprehending the object one would apprehend every synonymous word together. This also contradicts experience.
+
+There is no relevant condition of resemblance or proximity which could produce the proposed superimposition of a word upon its object. When silver seems present in a shell, resemblance is invoked; when clear glass appears red through the nearness of a red hibiscus, proximity explains the appearance. Neither of these conditions brings words and the things signified by them into identity.
+
+Nor can the simultaneous apprehension of what is expressed by words denoting an individual, a class and a quality establish an identity of words and referents. In “the blue pot,” the quality blue and the class-characteristic pot are apprehended together through the words involved. If this required each meaning to be identified with its word by superimposition, blue and pothood themselves would become one, which is unacceptable. For all these reasons *śabdādhyāsa*, the theory that a word itself appears in the form of its object, is not correct.
+
+**Question.** Why then does hearing a word immediately give rise to knowledge of the corresponding thing?
+
+**Reply.** The word is a designation (*saṃjñā*) distinct from the thing designated. Because there is an established relation between denoting and denoted, the word communicates its object from a distinct position; it does not turn into that object. That is sufficient to explain verbal knowledge.
+
+> **धीत्वाच्छब्दानुविद्धां विमतमतिमृशन्त्यत्र शाब्दा न सत्त-**  
+> **स्यार्थः स्मार्यभावात्स्फुरति च स कथं बालमूकादिबोधे ।**  
+> **सूक्ष्मा वाङ्मात्रकल्प्या न हि समधिकता तादृशी क्वापि संज्ञा**  
+> **वाचः सूक्ष्माद्यवस्थाकथनमपि विदुर्भानवाद्यर्थमाप्ताः ॥ ३५ ॥**
+>
+> **Translation.** Certain theorists of language infer that cognition is always interwoven with words merely because it is cognition. That is unwarranted: the intended meaning need not be called to mind through speech, and how would speech be involved in the understanding of infants or those without language? A supposed subtle form of speech is only imagined and lacks independent establishment; descriptions of subtle states of speech are explained by authorities for particular doctrinal purposes. [The commentary continues.]
+
+The author next rejects *śabdānuvedha-vāda*, the view underlying the theory of word-superimposition. Earlier grammarians, including Bhartṛhari, claim that all experiences whatsoever are accompanied by words simply because they are acts of cognition. [The explanation continues in the following section.]
+
+---
+
+**Buddhi-sara — Continuation (source scans 311–380)**
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.34 — Refutation of the theory that every cognition contains a superimposed word**
+
+**Sanskrit mūla**
+
+> शब्दात् प्रागर्थसिद्धेः, परमपि च तयोरक्षभेदादिबोधात्  
+> शब्दैक्ये वाच्यभेदादपि बहुषु पदेष्वेकवाच्यप्रसिद्धेः ।  
+> साम्यासत्याद्ययोगात् युगपदवगतेः व्यक्तिजात्यादि शब्दैः  
+> शब्दाध्यासो न युक्तः प्रथयति विषयं किन्तु संज्ञा तटस्था ॥ ३४ ॥
+
+**English translation of the verse**
+
+Because an object is established even prior to the word, and can also be known afterward apart from the word; because word and object are apprehended through different senses and other means; because one word may denote different objects and many words may denote a single object; because similarity, proximity, and the other causes of superimposition are absent; and because an individual, its class, and other mutually distinct aspects are cognized simultaneously through different words—superimposition of the word upon the object is untenable. Rather, a name, remaining distinct, makes its object known.
+
+**English translation of the commentary**
+
+The preceding verse discussed savikalpaka perception. One variety of savikalpaka cognition apprehends an object together with its name. Some hold that every cognition in fact contains a word and that the word is superimposed upon the object. Svāmi now rejects this *śabdādhyāsa* theory.
+
+Just as a conch may erroneously appear yellow, these theorists say that in every cognition the object appears together with its linguistic designation. But this cannot be universal. Animals such as goats and cows cognize objects without cognizing linguistic names. Even in persons who know the conventional relation “this word denotes this object,” cognition of the object need not literally contain the word as part of its object. Rather, after the object is cognized, its name may be remembered. Hence an object can be known before the corresponding word is present in cognition.
+
+There is also an ontological point. Objects may exist before a name is assigned to them: a child exists before it is named. The source also notes the traditional cosmogonic idea that objects may be brought forth in accordance with words after the utterance of the relevant designation; either way, word and object are not numerically one and the cognition of the object need not always include the word. The commentator notes that Śrī U. Ve. Uttamūr Svāmi gives the first explanation as primary while also recording the second.
+
+Even after one has learned a name, an object may sometimes be cognized while its name is forgotten. Such a cognition apprehends the object alone. This too is indicated by **परमपि** in the verse. Therefore it is false that every object-cognition must have a word as part of its content.
+
+Word and object are also grasped through different instruments. Sound is apprehended by the auditory sense; visible objects are apprehended by the eye; in some contexts words or meanings may be known through inference and other pramāṇas. Since the cognitive routes differ, word and object cannot simply be identical.
+
+If word and meaning were one, a single word such as **हरि** could not denote mutually different things—Viṣṇu, the sun, the moon, Yama, a horse, and so forth. If the one word were literally identical with all of them, the principle that what is identical with the same thing is mutually identical would collapse all those distinct referents into one.
+
+Conversely, several words may denote one object. **हस्तः** and **करः**, for instance, may both denote the hand. If each word were literally identical with the object, the two words themselves would have to be identical with one another.
+
+Thus sometimes one linguistic form has several referents, and sometimes one referent has several names. Word may be near while the object is far, or vice versa. Such differences show that no identity or mutual superimposition between word and object can be maintained. Nor are the familiar causes of illusion—similarity, extreme proximity, and the like—present so as to explain a universal superimposition of words upon things.
+
+Consider the sentence **नीलम् उत्पलम्**, “the lotus is blue.” It is a *samānādhikaraṇa* construction in which the same substantive is presented through distinct qualifying forms. Blue color and lotus-nature are not one and the same property. If they were identical, the sentence would become no more informative than saying “lotus is lotus.” The properties are distinct, yet both are cognized simultaneously as qualifying one substrate. If words were simply identical with their referents, these simultaneously presented distinct characters would be forced into an incoherent identity. Svāmi makes the same point through constructions such as **उत्पलस्य नीलत्वम्**, “the blueness of the lotus,” where the distinctness of substantive and attribute is grammatically explicit.
+
+Similarly, in **अयं देवदत्तः**, “this is Devadatta,” the name “Devadatta,” as remembered linguistic designation, can function as a qualifier in cognition without being identical with the man himself. A word can qualify or identify an object while remaining distinct from it.
+
+The opponent asks: if cognition of the object does not necessarily cognize the word, how can the word cause cognition of the object, and how can the object be characterized through the word?
+
+The reply is that Svāmi rejects only the claim that every cognition of an object must simultaneously apprehend the word or that word and object are identical. A remembered name can function as an external or adventitious qualifier just as other qualifiers do. In “this is Devadatta,” the remembered name identifies the person without becoming numerically identical with him.
+
+A Mīmāṃsā verse addressed against the Buddhists states:
+
+> संज्ञा तु स्मर्यमाणापि प्रत्यक्षत्वं न बाधते ।  
+> संज्ञिनः सा तटस्थाहि न रूपाच्छादनक्षमा ॥
+
+“Even when a name is remembered, it does not destroy the perceptual character [of the cognition]; for the name remains distinct from the thing named and cannot conceal its own perceptible form.”
+
+The Buddhists argue that savikalpaka cognition is not perception because it apprehends both word and object; only cognition of the bare particular (*svalakṣaṇa*) is perceptual. The reply is that the remembered name does not interfere with the sensory relation to the object. Since it is distinct from the object, its presence does not transform the cognition into non-perception.
+
+Thus this verse rejects *śabdādhyāsa*. The theory may be construed either as literal superimposition or as an alleged identity (*tādātmya*) of word and meaning. Svāmi rejects both. The grammarians' technical notion of *tādātmya* is subtler than simple numerical identity—it is described as **भेदसहिष्णुरभेदः**, “a non-difference compatible with difference”—but the universal claim that cognition necessarily apprehends word as object is nevertheless denied here.
+</details>

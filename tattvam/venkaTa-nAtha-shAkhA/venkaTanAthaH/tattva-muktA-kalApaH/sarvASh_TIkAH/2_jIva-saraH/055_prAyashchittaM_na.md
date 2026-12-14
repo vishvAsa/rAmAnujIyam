@@ -300,3 +300,88 @@ title = "055 प्रायश्चित्तं न"
 अत एव हि "त्रैवर्गिकांस् त्यजेद् धर्मान्" इति मुमुक्षुं प्रत्य् अनुशिष्यते ॥ ५५ ॥  
 इति त्रैवर्गिक-सुकृतस्यापि विद्या-नाश्यत्वम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.125. Even merit directed toward finite ends may be binding (verse 55)**
+
+**Mūla — Devanāgarī**
+
+> प्रायश्चित्तं न पुण्ये न च सुकृतमनुश्रूयते धर्मबाध्यं  
+> नाधर्मत्वं विधानान्न यदि सुचरितं त्वङ्गमस्याश्च न स्यात् ।  
+> मैवं धर्मोऽप्यधर्मो भवति हि बहुधाऽधिक्रियादेर्विशेषात्  
+> धर्मं त्रैवर्गिकं तु स्वयमिह निगमः पाप्मकोटौ पपाठ ॥ ५५ ॥
+
+**Translation of the mūla**
+
+“There is no expiation for merit, nor is it said that good action can be cancelled by dharma; a duty prescribed in scripture cannot be irreligious; and if it were, it could not assist knowledge.” Not so. An action called dharma may have the character of adharma relative to particular persons, circumstances, or eligibility. Scripture itself places acts directed toward the three ordinary goals of life within the category of what is to be removed as sin.
+
+**Translation of the author's commentary**
+
+An objector says the expression “sin” cannot cover meritorious acts because the two are opposed. Perhaps, as in speaking of “umbrella-bearers” for a group not all carrying umbrellas, a single term is extended collectively—but it cannot be literally true. Expiation is never prescribed for merit as merit; scripture says “through dharma one removes sin,” not “through dharma one removes dharma.” If even a desired-fruit rite were unrighteous and could be cancelled through dharma, its explicit scriptural authorization for a fruit would be inexplicable. It is not like the rite of the hawk and other harmful practices, since its procedure or result has not been specifically forbidden. And if merit were itself adharma, it could not serve as a limb of liberating knowledge. These are the four reasons raised.
+
+“Not so” shows they rely on an undiscriminating use of ethical categories. For a person ineligible to perform an act or acting under contrary conditions, the very act may be harmful, so an expiation can reasonably be prescribed for that person. “Through dharma one removes sin” can use the word sin in the broad sense appropriate to such cases. Prescription confers righteousness upon an act in relation to a properly qualified performer but does not prevent it from being wrong for a different person or in a different context. Moreover, the same practices, when done without attachment to fruits, can become forms of renunciatory duty and aid meditation. A traditional verse says:
+
+> स एव धर्मस्सोऽधर्मस्तं तं प्रति नरं भवेत् । पात्रकर्मविशेषेण देशकालावपेक्ष्य च ॥
+
+“The same thing can be dharma or adharma for different persons, according to the person, the deed, the place, and the time.” Thus the grouping of merit under sin in scripture need not be merely figurative when the merit is aimed at limited purposes. Hence one seeking liberation is told to abandon duties directed solely to the three worldly ends. [End of verse 55: Merit for worldly ends may itself be removed by knowledge.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 55 — The disappearance of merit as well as demerit (scans 158–159)**
+
+A subtler objection concerns **merit**. Expiation is generally prescribed for sinful action, not for meritorious action. The Upaniṣads speak of removing sin through dharma; they do not ordinarily direct one to expiate good deeds. Furthermore, sacred duties such as the Agnihotra are positively enjoined; an act scripture prescribes cannot in itself simply be branded evil. If those very rites were evil, they could not have been accepted earlier as subsidiary aids to Brahma-vidyā. Hence, says the objector, knowledge may remove sin but not accumulated merit. Without removal of both, all karmic obstacles cannot be exhausted. Attempts to construe scriptural references to merit and demerit collectively under the label *pāpmānaḥ* are insufficient without explanation.
+
+The commentator answers that what counts as *dharma* or *adharma* in relation to a particular desired end depends in part upon the qualified agent and the end intended. Persons differ in their eligibility and aims. A meritorious act performed for enjoyments in heaven is indeed a cause of a desired result for one seeking such enjoyments; for the person exclusively seeking release it can prolong worldly existence and therefore function as an **obstacle**. Something normally good may be adverse relative to the particular goal now pursued.
+
+The Vedic discourse on liberation distinguishes acts directed toward the familiar three human ends of *dharma*, *artha*, and *kāma* from the final end. Even meritorious acts sought solely for their worldly or heavenly reward can fall among the obstructions which must disappear if release is to be attained. The commentator notes the example of the sage Saubhari, who had the power to undergo and exhaust the consequences of his own accumulated merits. Such a case is an exercise of special capacity, not a rule requiring every aspirant to experience the fruition of every good deed before release.
+
+Accordingly, the reference to the elimination of all karmic obstructions includes both undesirable demerit and meritorious activity that would prevent the attainment of the sought liberation. This is the point of verse 55.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.55 — Even merit may function as an obstacle and be called “sin”**
+
+**Sanskrit mūla**
+
+> प्रायश्चित्तं न पुण्ये, न च सुकृतमनूश्रूयते धर्मबाध्यम्  
+> नाधर्मत्वं विधानात्, न यदि सुचरितं त्वङ्गमस्याश्च न स्यात् ।  
+> मैवं धर्मोऽप्यधर्मो भवति हि बहुधाऽधिक्रियादेर्विशेषात्  
+> धर्मं त्रैवर्गिकं तु स्वयमिह निगमः पाप्मकोटौ पपाठ ॥ ५५ ॥
+
+**English translation of the verse**
+
+“There is no expiation prescribed for merit, nor do we hear that good action is annulled by dharma. Since it is enjoined, it cannot be adharma; and if it were adharma, good conduct could not be an auxiliary of this Brahma-vidyā. Not so. Even dharma becomes adharma in many ways through differences of eligibility and the like. Here the Veda itself has placed the dharma directed to the three worldly aims in the class of sins.”
+
+**English translation of the commentary**
+
+Svāmi now explains why merit produced by Vedic acts undertaken for results such as heaven or wealth is also removed by Brahma-vidyā, and why such merit can be spoken of as *pāpa* from the standpoint of liberation.
+
+The objection has four parts.
+
+First, prāyaścitta is prescribed for sin, not for merit. Therefore, if Brahma-vidyā functions as prāyaścitta, how could it destroy merit?
+
+Second, scripture says:
+
+> धर्मेण पापमपनुदति ।
+
+“By dharma he drives away sin.”
+
+It does not say that dharma destroys dharma itself.
+
+Third, meritorious Vedic rites cannot simply be called adharma, because the Veda itself enjoins them for their appropriate fruits.
+
+Fourth, if acts such as Agnihotra were intrinsically adharma, they could not at the same time serve as auxiliaries to Brahma-vidyā, which leads to liberation.
+
+The reply is that the same action may be dharma relative to one qualified person and function as adharma relative to another because of differences in eligibility, place, time, purpose, and other conditions. A sacrifice undertaken by one who desires heaven may be dharma with respect to that prescribed aim. The same sacrifice, if undertaken by one established in Brahma-vidyā for the sake of heaven, is contrary to that person's liberating orientation and becomes an obstacle.
+
+Scripture itself first distinguishes good and evil action by saying **न सुकृतं न दुष्कृतम्**, “neither good deed nor evil deed,” and then places both together under **सर्वे पाप्मानः**, “all sins,” because both bind the aspirant when they generate further worldly results.
+
+Thus merit is not called evil because its immediate fruit is painful—it may indeed produce heaven and other pleasant fruits—but because, when directed to the three worldly aims of dharma, artha, and kāma, it remains a cause of saṃsāra and an obstacle to mokṣa. In that relative and technical sense even such merit may be grouped under *pāpa* for the Brahma-vidyā-niṣṭha.
+</details>

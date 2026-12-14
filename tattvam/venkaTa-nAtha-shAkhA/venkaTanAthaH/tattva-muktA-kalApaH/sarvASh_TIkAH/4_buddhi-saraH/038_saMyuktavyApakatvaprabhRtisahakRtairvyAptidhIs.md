@@ -242,3 +242,84 @@
 
 इति [[सयुक्त-व्यापकत्वादेर्|संयुक्त-व्यापकत्वादेर्]] [[अक्ष-व्यापारत्वम् अगः|अक्ष-व्यापारत्व-भङ्गः]] ॥ ३८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.263. Buddhi-sara, verse 38**
+
+**Mūla — Devanāgarī**
+
+> संयुक्तव्यापकत्वप्रभृतिसहकृतैर्व्याप्तिधीसव्यपेक्षै-  
+> रक्षैरेवानुमाधीर्भवतु किमितरत्कल्पयित्वेति चेन्न ।  
+> निर्व्यापारेन्द्रियस्याप्युदयति खलु सा भूतभाव्यादिलिङ्गैः  
+> स्मृत्यारूढैः श्रुतैर्वा मन इह सकलज्ञानसामान्यमिष्टम् ॥ ३८ ॥
+
+**Translation of the verse**
+
+If someone claims that cognition normally called inference arises from the senses themselves, assisted by cognition of pervasion and by such features as what is connected with the object, and asks why another means of knowledge must be invented, the answer is no. That cognition also arises when the senses are inactive, from remembered or verbally communicated signs concerning past, future and other things. The mind is accepted here as a common condition of every kind of cognition.
+
+**Translation of Vedānta Deśika's commentary**
+
+It has been shown that things beyond ordinary experience, such as the objects claimed for yogic perception, cannot be proved in the suggested manner. The author now considers whether things such as fire, ordinarily known by inference, might instead be known through ordinary perception. Someone argues: Let the sense organ which is in contact with smoke apprehend fire itself. Why posit inference separately? With sufficient auxiliary conditions, the entire process can be explained. The eye's contact with smoke is the first auxiliary condition, and apprehension of pervasion and of the presence of the reason in the subject are further auxiliaries. Why invent another means of knowledge? This objection is presented with “Connected, pervading, and the like.”
+
+The answer “No” is explained by “Even when the sense organ is inactive.” In the cognition of fire at issue, the sense organ is the instrument that apprehends smoke and the like, not the instrument that apprehends fire. Consequently the cognition of fire is not the result of perceptual knowledge: the cognition of smoke itself generates the cognition of fire.
+
+Perhaps one says that the cognition of smoke is an intermediate operation of perception, so that perception produces the cognition of fire through it. But fire is also inferred from signs relating to past and future events which are merely recalled or learned from another person's words, without a presently occurring apprehension of smoke caused by sense–object contact. Therefore the cognition of smoke cannot always be the intermediary activity of a present perception.
+
+There is a more formal difficulty. The stated definition of an intermediate activity is that it is what an instrument necessarily produces in order to produce its ultimate result. The cognition of smoke does not meet this definition: one can apprehend fire directly without first apprehending smoke; such direct apprehension is commonly experienced. Therefore the establishment of the proposed conclusion belongs to inference, not to perception. Otherwise, since knowledge of words intervenes before one understands what words mean, the cognition of sentence-meaning would equally have to be called perception. This would erase the distinction between indirect and immediate cognition.
+
+The opponent may still propose that the mind, conceived as a sense organ engaged in every cognition, directly apprehends the fire, making the conclusion a mental perception. The author responds with “Mind.” The mind is common to all cognition, including doubt, error and memory; hence merely being produced with its participation does not establish that a cognition is perception. This ends verse 38.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 38 — Inference is not a special form of perception**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> संयुक्तव्यापकत्वप्रभृतिसहकृतैर्व्याप्तिधीसव्यपेक्षैरक्षैरेवानुमाधीर्भवतु किमितरत्कल्पयित्वेति चेन्न । निर्व्यापारेन्द्रियस्याप्युदयति खलु सा भूतभाव्यादिलिङ्गैः स्मृत्यारूढैः श्रुतैर्वा मन इह सकलज्ञानसामान्यमिष्टम् ॥ ३८ ॥
+
+**English translation of the root verse:** One might say inference is only a special perception aided by the relation of a sign to its pervader and by knowledge of invariable concomitance. But inferential cognition can arise when the external senses are not currently operating, through signs remembered or learned by testimony, even concerning past and future things. The fact that mind participates in both does not collapse every kind of cognition into perception.
+
+
+
+A further objection proposes that inference should be classified under perception. When someone sees smoke on a mountain and knows that smoke is pervaded by fire, why should the cognition of fire not be considered a special perception produced through a relation between the eye, smoke, and fire? Naiyāyika explanations already recognize several kinds of sense-object relation, including conjunction and other mediated relations. The opponent wishes to add the condition that the smoke visible to the eye is connected through pervasion with the fire, treating the resultant cognition as sensory.
+
+**Reply:** The cognition of fire can arise where no presently operating eye is in contact with smoke. Someone may remember an earlier report of smoke, hear from another that smoke has appeared, or reason from the indication of smoke in the past or future. Such a person can infer the fire while not seeing the smoke. Hence the visual sense cannot be the indispensable immediate cause of the cognition of fire. To make the eye's mediated contact the definition would leave these admitted inferences inexplicable.
+
+The mind is indeed involved in such cognition, but the mind is also involved in remembrance and many other kinds of awareness. If mental involvement alone were enough to classify inference as perception, memory would also have to be perception. Thus the causal process of inference is genuinely distinct from the immediate manifestation produced by the senses.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.38 — Inferential cognition cannot be reduced to perception**
+
+**Sanskrit mūla**
+
+> संयुक्तव्यापकत्वप्रभृतिसहकृतैः व्याप्तिधीसव्यपेक्षैः  
+> अक्षैरेवानुमाधीर्भवतु, किमितरत् कल्पयित्वेति चेन्न ।  
+> निर्व्यापारेन्द्रियस्याप्युदयति खलु सा भूतभाव्यादि लिङ्गैः  
+> स्मृत्यारूढैः श्रुतैर्वा, मन इह सकलज्ञानसामान्यमिष्टम् ॥ ३८ ॥
+
+**English translation of the verse**
+
+If it be said: “Let inferential cognition itself be produced by the senses, assisted by relations such as being connected with what is pervaded or pervasive and by dependence upon cognition of pervasion; why posit another means of knowledge?”—no. For inference arises even when the external sense is no longer operating, from signs belonging to the past or future that are remembered or learned through testimony. The mind, moreover, is accepted here only as a common cause of all cognitions.
+
+**English translation of the commentary**
+
+Perception arises from the relation of a sense-organ with its object. The opponent asks why inferential cognition should not be explained in exactly the same broad way and absorbed into perception.
+
+Take inference of fire from smoke. The eye is conjoined with smoke. Smoke is pervaded by fire, or fire is pervasive with respect to smoke. Why not say that the eye, through the chain of relation “conjoined with what is pervaded by fire,” apprehends the fire itself? If cognition of the smoke-fire pervasion is additionally required, let that cognition serve as an auxiliary condition. Then the cognition of fire would still ultimately arise from a sense-organ assisted by knowledge of pervasion. What need is there to posit inference as a distinct pramāṇa?
+
+Svāmi replies that inferential cognition arises even when the inferential sign is not at that time connected with a sense-organ. A sign may be remembered from an earlier experience or may be learned from another person's words, and an inference can then arise. In such cases present sense-contact cannot be the distinctive cause.
+
+The same applies when the inferential sign belongs to the past or points to something future. One may infer from a remembered past event or from a sign known verbally without presently perceiving it. Even with a presently existing sign, if it is known through testimony rather than through current sense-contact, inference still occurs. Hence inference cannot be reduced to perception simply by tracing some remote sensory contribution somewhere in the causal history.
+
+The opponent says that the mind directly or with the help of the external senses apprehends all objects. Why not therefore call the cognition of fire a mental perception?
+
+The answer is that the mind is a common condition of doubt, error, memory, inference, and indeed all ordinary cognition. A common cause does not determine the specific epistemic type. Ordinary usage and epistemic classification follow the distinctive or extraordinary cause. Therefore the fact that mind participates in inferential cognition does not make inference a species of mental perception.
+
+Thus cognition of fire arising from a smoke-sign that need not be presently connected with a sense-organ is genuinely distinct from perception.
+</details>

@@ -496,3 +496,93 @@ title = "014 स्वस्य स्वेनोपदेशो"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.84. The impossibility of instruction to a solitary deluded self (verse 14)**
+
+**Mūla — Devanāgarī**
+
+> स्वस्य स्वेनोपदेशो न भवति न परब्रह्मणा निष्कलत्वा  
+> न्नाविद्या चेतयित्री स्वतनुसमधिकं वर्ष्म निर्जीवमात्थ ।  
+> कश्चित्तत्त्वं ब्रवीतीत्ययमुपनिपतद्भ्रान्तिरुन्मुच्यते चेत्  
+> तादृग्भ्रान्तिः पुराऽपि ह्यभवदिति न ते किं तदैवैष मुक्तः ॥ १४ ॥
+
+**Translation of the mūla**
+
+One cannot impart instruction to oneself; partless supreme Brahman cannot be the other instructor; ignorance cannot teach, being insentient; and you say other bodies lack selves. Suppose a sudden error occurs that someone speaks the truth of reality and is later corrected. Why would just such an error not have occurred before—would not the sole self already have been liberated then?
+
+**Translation of the author's commentary**
+
+The verse argues that there can be no liberation on the solitary-self theory because no instructor is possible. Is the self its own teacher, or the disembodied supreme Brahman, or ignorance responsible for the illusion of the world, or some supposed person perceived in a different body? The first half of the verse follows these four alternatives and rejects each in order. The objector might quote “when the individual self, asleep through beginningless illusion, awakens,” to suggest that understanding happens eventually without instruction. But that text does not say it needs no conditions. If the singular “self” supposedly excludes an instructor, its singular number can simply denote one member of a kind and does not establish absolute solitude.
+
+Even granting enlightenment without normal instruction, the verse poses a further objection: suppose one merely has the mistaken thought that someone has revealed the truth. Such a useful mistake ought to have arisen earlier in the cases of Śuka and other supposed liberated persons, in which case the solitary real self should already have been released. Perhaps those earlier representations taught others rather than oneself; but the cognition “nonduality is being taught” would already suffice, by implication, to supply the delusion of instruction to oneself. Thus a necessary cause of release is impossible and release is eternally unattainable; alternatively, if causeless liberation or eternal liberation is accepted, scriptures prescribing liberation become purposeless and the original position is abandoned. There is then no point in the dispute. [End of verse 14: Refutation of one embodied self.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 14 — The impossibility of teaching and learning on the one-self theory (scan 111)**
+
+The teacher-student relationship is acknowledged throughout the philosophical traditions. If only one person exists, however, who teaches whom? The conditioned individual cannot literally instruct another individual, since another does not exist. If pure Brahman is proposed as the teacher, it is said by the proponent to be unconditioned by ignorance and without the activity necessary for the proposed teaching. Ignorance itself, being insentient, cannot act as an instructor. Nor, on the theory that all other bodies are mere appearances, does any second living agent exist in another body who could supply an actual teaching.
+
+A defender might say that an imagined guru can communicate an imagined teaching, and the apparently instructed pupil can thereby be freed. But the tradition of such teaching is accepted as beginningless. If the one self was already present through all the apparently earlier teachers and pupils, why did it not gain liberation upon those earlier occasions? There is no numerically distinct learner who could be freed then while leaving the learner of the present occasion still bound. The theory cannot explain why liberation apparently succeeds only now, after innumerable instances of the same purported process.
+
+If the condition of the sole self has already changed through the earlier teaching, the present predicament should not remain. If it has not changed, the efficacy of the entire method is unaccounted for. The doctrine thus fails to make room for real instruction, effort, bondage, or release. This completes verse 14.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.14 — The one-jīva doctrine cannot account for liberating instruction**
+
+**Sanskrit mūla**
+
+> स्वस्य स्वेनोपदेशो न भवति, न परब्रह्मणा निष्कलत्वात्  
+> नाविद्या चेतयित्री, स्वतनुसमधिकं वर्ष्म निर्जीवमात्थ ।  
+> कश्चित् तत्त्वं ब्रतीति इत्युपनिपतद्भ्रान्तिरुन्मुच्यते चेत्,  
+> तादृक्भ्रान्तिः पुरापि ह्यभवदिति न ते किं तदैवैष मुक्तः ॥ १४ ॥
+
+**English translation of the verse**
+
+“One cannot instruct oneself; nor can the attributeless Supreme Brahman instruct, because it is without differentiating parts or qualifications. Avidyā is not conscious. And you yourself have declared every body other than the one belonging to the jīva to be devoid of a jīva. If you say that liberation comes through the illusion, ‘Someone teaches the truth,’ then an illusion of just that kind existed long ago as well. Why, then, was this very jīva not liberated already at that time?”
+
+**English translation of the commentary**
+
+Svāmi points out a further impossibility in the one-jīva theory, including the version in which there is one genuine jīva and one genuine body. Who gives the instruction necessary for liberation? Four possibilities can be imagined, and all four fail.
+
+1. The jīva cannot instruct itself, because the teacher and the recipient of instruction cannot be numerically the same in the relevant act of teaching.
+2. Pure Brahman cannot give the instruction. On the opponent's own theory Brahman has no attributes, qualifications, or parts. How could such a featureless Brahman perform the act of teaching?
+3. Avidyā cannot teach, because it is insentient.
+4. Nor can a jīva appearing in another body teach, because the opponent has already declared all bodies other than the one genuine body to be without any genuine jīva.
+
+**Objection.** Knowledge sufficient for liberation may arise without instruction. The *Māṇḍūkya-kārikā* says:
+
+> अनादिमायया सुप्तो यदा जीवः प्रबुध्यते
+
+“When the jīva, asleep through beginningless māyā, awakens...”
+
+This suggests that the jīva can awaken to knowledge without a teacher. Therefore the question “Who teaches?” need not arise.
+
+**Reply.** Even granting the authority of that statement for the opponent, it nowhere says that instruction is unnecessary.
+
+**Objection.** In **यदा जीवः प्रबुध्यते**, “when the jīva awakens,” *jīva* occurs in the singular. That proves there is only one jīva and, by implication, that another instructor is unnecessary.
+
+**Reply.** The singular there is a generic singular (*jāty-ekavacana*); it does not establish that only one individual jīva exists. The Kaṭha Upaniṣad says:
+
+> अनन्यप्रोक्ते गतिरत्र नास्ति
+
+“Without instruction by another [competent teacher], there is no way here.”
+
+Thus instruction cannot simply be dispensed with.
+
+**Objection.** In our theory the jīva is liberated through the illusion, “Someone is teaching me the truth.” No actually distinct teacher need exist.
+
+**Reply.** An illusion of that very sort must have existed long ago in connection with Śuka, Vāmadeva, and others. Why, then, was the one jīva not liberated at that time itself? If there is only one jīva, and if merely the cognition that someone teaches the truth is sufficient for liberation, the present continued bondage of that jīva is inexplicable.
+
+**Objection.** Śuka and the others did not have the illusion that another person instructed *them*. They merely had the illusion that they themselves instructed someone else. Therefore the requisite cognition did not arise for the one jīva.
+
+**Reply.** Even so, Śuka and the others possessed cognition of Advaita through such discourse. Why should that not have produced liberation? It makes no difference to the cognition of the truth to whom the teaching is directed. Thus the one-jīva system cannot account for an instruction that causes liberation. Without an adequate cause, liberation itself cannot be established; and if liberation can occur without such a cause, the scriptures teaching the means to liberation become useless. Once scriptural instruction is rendered useless, the doctrine itself is abandoned. Thus the thesis that there is one genuine jīva in one body and none in others is refuted.
+</details>

@@ -648,3 +648,87 @@ title = "037 स्वाजन्मान्यस्वदेश्यस्�
 
 इति पञ्चपादिका-विवरणोक्त-[[भाव-रूपाज्ञानानुमानम् अङ्गः|भाव-रूपाज्ञानानुमान-भङ्गः]] ॥ ३७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.182. Nāyaka-sara, verse 37**
+
+**Mūla — Devanāgarī**
+
+> स्वाजन्मान्यस्वदेश्यस्वविषयवृतिकृत्स्वव्यपोह्यार्थपूर्वात्  
+> ध्वान्तोत्थाद्यप्रभावद्विमतमितिरिहापूर्वनिर्भासनाच्चेत् ।  
+> अज्ञानाज्ञानभेत्त्री किमियमनुमितिः स्वेष्टभङ्गोऽन्यथा तु  
+> व्यर्थाऽसाविन्द्रियादिष्वतिचरणमसिद्ध्यादि च स्याद्विकल्पे ॥ ३७ ॥
+
+**Translation of the verse**
+
+Suppose it is argued that a disputed cognition must be preceded by an entity other than its own prior nonexistence, situated in the same locus, covering its object, and removed by it, because it first illuminates something not previously manifest—like the light of a lamp first arising in darkness. Does this inference dispel the ignorance concerning ignorance itself? If so, it defeats your position; if not, it is useless. According to the different interpretations of the reason, there is also overextension to the senses and other factors, failure of establishment, and further defects.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now restates an inference presented in the *Pañcapādikā-vivaraṇa*: “A valid cognition under dispute is preceded by an entity different from its own prior absence, residing in the same locus, covering the object of that cognition, and removable by the cognition, because it illuminates a previously unilluminated object, just as the radiance of a lamp first arising in darkness does.”
+
+First the author asks whether this inferential cognition itself removes the obscuration of its own object. This is indicated by “does this [inference] dispel the ignorance concerning ignorance?” If the opponent grants that it does, the result is “the defeat of your own position.” For if ignorance is covered by a second ignorance, that second must similarly be covered by a third, creating the needless postulation of endlessly many ignorances. An ignorance so covered could not be seen by the witness; deprived of the witness's illuminating glance, it would be no more capable of producing its effects than a barren woman's son could produce offspring. Thus the opponent cannot consistently admit that the inference itself discloses and destroys an ignorance that covers its object.
+
+The second possibility is stated and criticized through “otherwise, it is useless.” If this inference does not remove ignorance about ignorance, it has no result: there would be no obscuration for it to eliminate, or it would simply illuminate what is already manifest. Furthermore, is the inferential cognition itself included in the class of cognitions forming the subject of its thesis, or does it lie outside that class? If included, its thesis is contradicted at least in part. If excluded, the reason overextends to this inference itself.
+
+The words “to the senses and so forth” introduce defects in the possible interpretations of the probans. What exactly is meant by being a *cause of manifestation*? Does it mean (1) causing knowledge, (2) being an instrument of knowledge, (3) assisting knowledge, (4) being itself knowledge, (5) consisting in the appearance of the object, (6) removing the covering of its own object, or (7) some other meaning?
+
+The first is unacceptable because the purported reason is also found in the self, unseen karmic factors, and the like, and because it is not invariably the case that knowledge causes knowledge. For this reason the second and third interpretations likewise fail; there is also overextension to the sense organs and their auxiliaries. The fourth fails because the lamp's radiance, offered as the example, does not possess the proposed reason in the required sense; moreover the reason occurs in witnessing cognition on the contrary side, while not occurring in an appropriate positive instance, and so becomes *viruddha*, a contradictory reason. The fifth likewise fails because the reason is not established in either the subject or the positive example. The sixth simply builds the desired conclusion into the reason and thus presupposes what is to be proved. No definite seventh interpretation is even apparent. The particle “and” in the verse points to additional objections.
+
+In particular, separately specifying “different from its own prior absence” and “located in the same locus” is redundant: the limitation to something other than absence already excludes the prior nonexistence of the cognition or the manifestation of the cognized object. Moreover, as stated previously, if the covering of an object's cognition actually persists, the cognition itself could not arise at all. Finally, the ignorance said by the opponent to be the material basis of the world and to reside in Brahman cannot reasonably be located, like an ordinary ignorance of a pot, in the same locus as a particular valid cognition. Thus ends the criticism of the inference for positive ignorance advanced in the *Pañcapādikā-vivaraṇa* (verse 37).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 37 — Critique of the inferential proof of positive ignorance from first illumination (scans 223–225)**
+
+The commentator examines a more formal argument attributed to the *Vivaraṇa* tradition. It asserts that a true cognition which **first reveals a previously unknown object** must be preceded, in its locus and in relation to that object, by a **positive concealing factor**, different from the mere prior nonexistence of that cognition, which the cognition itself removes. The example is the first appearance of a lamp's light in a dark room: the lamp illuminates objects previously concealed by darkness. The proponent understands darkness as **something positive**, rather than merely the absence of light, and infers a parallel positively existing ignorance before first knowledge of the self.
+
+The inference is formulated with several restrictions in order to avoid immediate counterexamples. The previously existing factor is supposed to occupy the same locus, conceal the same object, be different from the cognition's mere prior absence, and be specifically removable by the subsequent cognition. A bare absence of knowledge would not suffice for the proponent's conclusion. The commentator nevertheless objects that the argument has not established the indispensable **invariable connection** between first cognition and the destruction of an additional positive ignorance.
+
+One dilemma concerns what the inferential cognition itself achieves. Does the inference remove the **ignorance about positive ignorance**? If it does, then the proponent is compelled to explain how that second ignorance is related to the first and how successive cognitions about ignorance avoid an infinite regress. If it does **not** remove ignorance concerning the alleged thing, the inference fails to establish the supposed positive ignorance as a known entity. The proof becomes pointless: it is offered as knowledge, yet on its own theory has not removed the ignorance about what it intends to establish.
+
+A further set of objections examines the **reason (*hetu*)**. If 'revealing what was not previously revealed' simply means being a **cause of manifestation**, sensory organs also qualify, yet they have not been shown to remove an independent positive ignorance of the kind claimed. The reason is then too broad, or **deviant (*vyabhicāra*)**. If it is tightened to signify **being the instrument of direct illumination** in a special epistemic sense, the proposed lamp-light example may not satisfy the stipulated condition, making the example itself unestablished. The inference oscillates between excessive generality and an example that no longer shows the desired property.
+
+Consequently the additional positive entity named ignorance is not proved by this version of the lamp analogy. The work next turns to a different inference attributed to Cit-sukha, which begins in the last portion of the available scan. Verse 37 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.37 — Inference does not establish a positive avidyā**
+
+**Sanskrit mūla**
+
+> स्वजन्मान्यदेश्यस्वविषयवृतिकृत् स्वव्यपोह्यार्थपूर्वा  
+> ध्वान्तोत्थाद्यप्रभावाद् विमतमतिरिहापूर्वनिर्भासनाच्चेत् ।  
+> अज्ञानाज्ञानभेत्री किमियमनुमितिः स्वेष्टभङ्गोऽन्यथा तु  
+> व्यर्था साविन्द्रियादिष्वतिचरणमसिद्ध्यादि च स्याद्विकल्पे ॥ ३७ ॥
+
+**English translation of the verse**
+
+If it is inferred, from the fact that a disputed valid cognition reveals something not previously manifest, that it must be preceded by an entity distinct from its own prior absence, located in the same locus, concealing its object, and removable by that cognition—just as the first light arising in darkness is preceded by darkness—then does this inference itself destroy ignorance concerning the very avidyā it seeks to prove? If so, the desired doctrine is undermined; if not, the inference is useless. And when its reason is reformulated, over-extension to the senses and similar entities, non-establishment, and other defects arise.
+
+**English translation of the commentary**
+
+Svāmi now rejects the Advaitin's attempt to establish positive avidyā by inference. He first states the inference found in the *Vivaraṇa* tradition and then refutes it.
+
+The inference is given as follows:
+
+> विवादपदं प्रमाणज्ञानं स्वप्रागभावव्यतिरिक्त-स्वविषयावरण-स्वनिवर्त्य-स्वदेशगत-वस्त्वन्तरपूर्वकम्, अप्रकाशितार्थप्रकाशकत्वात्, अन्धकारे प्रथमोत्पन्नप्रदीपप्रभावात् ।
+
+“The valid cognition under dispute is preceded by another entity which is distinct from its own prior non-existence, resides in the same locus, conceals its object, and is removable by that cognition, because that cognition reveals an object not previously manifested—just as the first light of a lamp arising in darkness is preceded by darkness.”
+
+The inference is discussed in works such as the *Pañcapādikā-vivaraṇa*, *Śrutaprakāśikā*, and *Śatadūṣaṇī*. Its essential claim is this: when a new valid cognition arises, it must presuppose something other than the prior absence of that cognition—something that covers the object, is located where the cognition arises, and is destroyed by the cognition. Since the cognition makes previously unknown content manifest, it must remove ignorance concerning that content. Just as the first light appearing in a dark place presupposes and dispels darkness, a valid cognition presupposes and removes an ignorance comparable to darkness. Therefore, the Advaitin argues, there must be a positive ignorance removable by knowledge.
+
+Some Advaitins say this inference is not needed to prove avidyā itself, because avidyā is already manifest to the witnessing consciousness; the inference serves only to deny that ignorance is a mere absence. The commentary says this reply is not satisfactory, since if that were all the inference intended, many of its elaborate qualifications would be unnecessary.
+
+There is also a restriction in the Advaitin's argument: in a sequence of two or three cognitions of the same object, only the first cognition is said to remove the relevant avidyā; later cognitions do not. Therefore the inferential subject must be specifically the first valid cognition concerning the object.
+
+Svāmi then raises the key problem. Does this very inference remove ignorance concerning the avidyā it purports to prove? If it does, then the avidyā is destroyed in the very act of establishing it, frustrating the intended proof. If it does not remove ignorance concerning its own object, then the inference fails to perform the function attributed to valid cognition and becomes pointless for establishing that object.
+
+If the inferential reason is modified in order to escape this difficulty, further defects arise. Depending on the reformulation, the reason may extend improperly to the senses and other entities (*aticharaṇa*, over-extension), or it may fail to be established in the subject (*asiddhi*), along with related inferential faults. Thus positive avidyā is not proved by this inference.
+</details>

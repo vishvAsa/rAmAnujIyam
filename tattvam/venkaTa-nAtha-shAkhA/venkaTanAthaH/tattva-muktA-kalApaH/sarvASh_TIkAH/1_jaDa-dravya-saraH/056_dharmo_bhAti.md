@@ -532,3 +532,71 @@ title = "056 धर्मो भाति"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.56. Radiance as a distinctive manifestation of fire**
+
+**Mūla — Devanāgarī**
+
+> धर्मो भाति प्रभैका बहलविरलताद्यत्र दृष्टानुसारात् सा दीपांशा विशीर्णा इति यदि बहुधा कल्पनागौरवादिः ।
+> रत्नादीनां स्थिराणां विशरणविहतेर्निष्प्रभत्वादि च स्यात् तेजस्तत्सप्रभाकं तिमिरहरतया साऽपि तेजोविशेषः ॥ ५६ ॥
+
+**Translation of the mūla**
+
+Radiance appears as one attribute of its bearer, despite variations of density and sparsity, as experience shows. If it is claimed to be scattered particles of the lamp, the account demands multiple cumbersome suppositions; it would also deprive enduring jewels and similar things of radiance, since their parts do not scatter away. Fire therefore exists along with its radiance, and radiance itself is a special form of fire insofar as it dispels darkness.
+
+**Translation of the author's commentary**
+
+The author now introduces an account of radiance given in the commentary on the aphorisms, consonant with ordinary experience. It provides an example of a bearer and its attribute being of the same elemental class. Radiance belongs to a lamp or another luminous thing and appears to everyone as one continuous spread, like a piece of fine cloth intricately woven from small threads. Differences of thickness, thinness, heat, or lesser heat at its base and outer parts do not by themselves overthrow this unity: otherwise variations between the broad base and slender tip of a flame would likewise destroy the identity of the flame.
+
+The proposed alternative is that radiance consists of lamp-particles scattering outward. The verse answers that this involves burdensome assumptions. One must imagine quickly moving particles of fire assembled from formerly moving particles into a lamp-composite, the assembly of some particles into what seems the lamp, their immediate scattering in the next moment, their tendency to rise but also to spread sideways and downward in differing quantities, and special variations of speed and dispersal to explain relative density. These are numerous kinds of unobserved entities and processes gratuitously invented. “And so forth” includes contradiction with universal experience and scripture.
+
+Another difficulty is supplied by “jewels and the like.” Stones and gems are well-known cases of comparatively enduring, recognisable things. It is not reasonable to suppose their destruction and the scattering of their parts at every moment. If radiance arose only through such scattering, these durable things could not have any shine. The author therefore states his own view: the fiery substance of a lamp arises as qualified by radiance. A further objection claims that radiance is not separately counted among the principles and therefore cannot be a substance beyond the dispersed fire-particles; it cannot belong among the elements up to air, since it has colour; not to water or earth, since it lacks taste and smell; and not to fire, since we have identified it as fire's attribute. The verse replies “because it removes darkness.” Removing darkness through its manifest luminosity establishes its fire-character, and “a special form” acknowledges the distinguishing features evident to perception.
+
+The inference is not circular: the relevant reason is being endowed with manifest luminous colour, not merely being called fire. Another reason would be that radiance has colour while being without taste. Thus radiance is of the fiery class, though distinguishable as an attribute of a fiery source. Here ends the account of radiance as fire, distinct from the physical parts composing its luminous source.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 56 — The distinction between a lamp and its illumination (scan 81)**
+
+The author takes up a special question concerning luminous objects. Is the light of a lamp a quality of the lamp, or should it be understood as a host of tiny particles departing from the flame?
+
+**Translation of the Subodhinī.** Common perception presents one light or radiance (*prabhā*) as a property of the lamp. The fact that illumination is dense or intense near the source and grows weaker at a greater distance must be accommodated, but it does not require the postulation of countless detached bits of the lamp as a separate explanation of the illumination. Were the luminous appearance merely the lamp's disintegrating particles, one would have to invent many additional hypotheses about the precise continuous scattering of these particles, their arrangement at each instant, and their production from a flame of particular form. All this would burden the account without being required by direct perception. Even an ordinary observer judges that the lamp has or emits light; this is the natural ground of the distinction.
+
+The particle hypothesis would be especially unsuitable for stable luminous jewels. If their radiance necessarily consisted of portions constantly separating from the jewel, their durability would be difficult to understand, and one might be driven to the unreasonable consequence that a permanent jewel could have no radiance. The sensible account is that the fire-element substance has luminosity as its relevant quality.
+
+An additional nuance is retained: radiance itself may be spoken of as a particular manifestation of *tejas*, because it dispels darkness. The lamp and its radiance are not simply unrelated things, nor can their distinction be eliminated by calling them numerically identical in every respect. The judgments “the lamp's light” and “a lamp possessing abundant light” establish a relation of the bearer and what belongs to it (*dharmin* and *dharma*), together with their inseparable association. Such is the established conclusion concerning the lamp and its illumination. This completes verse 56.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.56 — Light Is One Connected Manifestation of Fire, Not Scattered Particles**
+
+**Mūla**
+
+> धर्मो भाति प्रभैका बहुलविरलताद्यत्र दृष्टानुसारात् सा दीपांशा विशीर्णा इति यदि बहुधा कल्पनागौरवादिः । रत्नादीनां स्थिराणां विशरणविहतेः निष्प्रभत्वादि च स्यात् तेजस्तत्सप्रभाकं तिमिरहरतया सापि तेजोविशेषः ॥ ५६ ॥
+
+**Translation of the verse**
+
+Radiance appears as a property and as one thing, although differences such as density and tenuity must be allowed according to observation. If it is claimed that radiance consists of dispersed parts of the lamp, the theory is burdened with many inventions; in enduring things such as jewels, dispersal would be incompatible with their persistence and would entail such consequences as their becoming devoid of radiance. Fire therefore exists together with its radiance; radiance itself is a particular form of fire because it dispels darkness.
+
+**Translation of the commentary**
+
+The previous verse explained Vaiśvānara fire within the stomach. Now Svāmi treats another manifestation of fire, radiance (*prabhā*). The subject was also raised in the *Śrībhāṣya*. Radiance is a property of a lamp. Although it is one, it spreads out; we perceive it to be dense in one place and thin in another, warm in one location and lacking warmth in another. **Objection.** “Since it has these differing conditions, it cannot be one.” **Reply.** The cognition that a lamp has one radiance is given in experience, so we should accept its unity. The flame of a lamp is broader below and narrower above, yet we still perceive it as one flame. Thus differing attributes within a radiance do not require the radiance supporting those attributes to be many distinct things.
+
+Some hold that what we call radiance is simply the parts of the lamp dispersed outward. This is mistaken and entails many difficult assumptions. If the parts of the lamp themselves separate and spread out, a process of dispersal must be postulated for the lamp. The fiery parts rise swiftly to produce the flame, and then its dense component parts separate. Although parts of flame naturally move upward, they would have to move sideways and downward as well. Some would need to move faster, producing a dense radiance, while other parts move more slowly, producing radiance perceived intermittently. This requires an elaborate set of invented movements and conditions. Therefore the explanation is unsound.
+
+There is another difficulty. If a lamp shines by losing constituents, then a jewel, which is also a luminous substance, must lose constituents when it shines. A precious jewel maintained over many years ought eventually to diminish and disappear if its radiance consists of the very parts separated from it. We could no longer recognize it as “the same jewel.” Hence radiance cannot be produced through such disintegration of constituents. The defender of that theory would have to say that a jewel has no radiance, which contradicts experience.
+
+Accordingly, a lamp comes into being already possessing its radiance. Radiance is a property (*guṇa*) of the lamp, but is also a substance (*dravya*); it does not abandon the lamp while the lamp exists. Scripture does not list radiance as an independent basic principle. One might argue: “Radiance cannot belong to the principles antecedent to fire, for those are colorless; it cannot be water, because it lacks taste; and it cannot be earth, because it lacks odor. But how can it be fire, when it is the *property* of a lamp, and the lamp is itself fire? Must we not return to the theory that the lamp's constituent pieces separate off and become radiance?”
+
+Svāmi answers that radiance is indeed a particular form of fire, because it dispels darkness (*timirahara*). But is this not circular? Fire is established as what removes darkness, so to say that radiance is fire because it removes darkness appears to make the reason and the conclusion identical. The intended inference, however, is that radiance dispels darkness *because it possesses a luminous form or shining color* (**भास्वररूपविशिष्टत्वात्**). That luminous form is the ground by which its darkness-dispelling power is known; firehood is inferred thereafter.
+
+The objection can also be formulated differently: if we can establish the property of dispelling darkness only after establishing firehood, then the reason “dispels darkness” will itself be as unestablished before the inference as the conclusion “is fire.” This would be the fallacy called *sādhyāviśiṣṭatva*. Svāmi replies that the property of dispelling darkness is known from luminous color, not first inferred from firehood. The reason is therefore ascertainable independently of the proposed conclusion. Radiance too is a form of fire.
+
+The verbal construction: **प्रभा धर्मः एका भाति**, light is apprehended as a property and as one thing. **अत्र बहुलविरलतादि दृष्टानुसारात्**, the differences of density and tenuity are to be admitted as experience requires. **सा विशीर्णा दीपांशाः यदि**, if light were the lamp's scattered constituents, **बहुधा कल्पनागौरवादिः**, many heavy explanatory suppositions would be necessary. **स्थिराणां रत्नादीनां विशरणविहतेः निष्प्रभत्वादि च स्यात्**, the integrity of enduring jewels would be opposed to that dispersal, and the theory would lead to the untenable conclusion that such jewels must be deprived of light. Thus **तेजः तत् सप्रभाकम्**, the luminous substance possesses radiance along with itself, and **सा अपि तिमिरहरतया तेजोविशेषः**, that radiance is a special manifestation of fire because it removes darkness.
+</details>

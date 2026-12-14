@@ -150,3 +150,71 @@ title = "132 नाभावः कारणानाम्"
 कार्य-कारण-भावादि–सर्व-स्वभाव-नियमेन भवद्-उक्त-शेष-शङ्का ऽपि  
 इति अभावस्य निःस्वभावत्व-[[भङ्गा|भङ्गः]] ॥ १३२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.492. Guṇa-sara, verse 132**
+
+**Mūla — Devanāgarī**
+
+> नाभावः कारणानां कथमपि विषयी निःस्वभावत्वयुक्तेः  
+> नाशोऽप्यस्यानपेक्ष्यः स्वयमसत इति प्रागभावादि नित्यम् ।  
+> स्वाभावग्रस्तमेतन्निखिलमपि जगन्निःस्वभावं ततः स्यात्  
+> मैवं भावान्तरात्मन्यधिकवपुषि वा तत्स्वभावत्वदृष्टेः ॥ १३२ ॥
+
+**Translation of the verse**
+One opponent holds that absence, lacking any intrinsic character, can never be produced by causes or itself destroyed; hence prior absence and the rest are eternal. Since everything is surrounded by its absences, the entire world would consequently become devoid of nature. This is wrong: what is spoken of as absence has a determinate character either as another positive state or as a more elaborately qualified state.
+
+**Translation of Vedānta Deśika's commentary**
+Deśika sets out and refutes an extreme doctrine, associated in the passage with an external school. Its proponent argues that absence has no nature of its own. What has no intrinsic character cannot be the effect of causes and thus cannot be produced; nor can its destruction be required, because what is already nonexistent cannot be made nonexistent anew. Prior absence and similar absences would consequently be eternal and indestructible. But, since each object is surrounded by an indefinite number of its negations—the absence of other things in it and its own absence elsewhere—one could use these eternal absences to reduce all things to being without intrinsic natures. The result would be the doctrine that the world is empty. Deśika denies this consequence at its foundation. What is correctly referred to as the nonoccurrence of one thing in a particular context is grounded in a positive other state, or in a positive state possessing additional relevant determinations. Those states have knowable natures and stand in the causal and temporal relations appropriate to them. Therefore neither the assertion of an intrinsically characterless absence nor the inference to a wholly natureless world follows. The determinate character of reality prevents the attempted derivation of universal emptiness.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 132 — Refutation of the view that everything is sheer nothingness**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> नाभावः कारणानां कथमपि विषयो निःस्वभावत्वयुक्तेः नाशोऽप्यस्यानपेक्ष्यः स्वयमसत इति प्रागभावादि नित्यम् । स्वाभावग्रस्तमेतन्निखिलमपि जगन्निःस्वभावं ततः स्यात् मैवं भावान्तरात्मन्यधिकवपुषि वा तत्स्वभावत्वदृष्टेः ॥ १३२ ॥
+
+**English translation of the root verse:** One might argue that sheer absence, being without nature, cannot be an object of causal action and needs no destruction, so prior absence and similar categories are eternal; from this it could be claimed that all the world is bound by absence and void of intrinsic nature. Not so. The relevant negation is intelligible as another positive state or as an appropriate difference within real being, and does not entail universal nihilism.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+A Buddhist argument associated with the radical emptiness position is introduced: if prior absence and destruction are not themselves produced by causes, because absence has no intrinsic nature, then absence may be said neither to arise nor to perish. Since things are preceded and followed by absence, the whole world is ultimately deprived of any real intrinsic nature. The commentator distinguishes this claim from his own account.
+
+The discussion refers to alternative accounts of dependence, production, and conceptual imputation—*paratantra*, *pariniṣpanna*, and *parikalpita*—and to the attempt to deny substantial reality under each description. But the argument for the alleged emptiness itself uses cognitions of real or purportedly real conditions. When absence is spoken of, the judgment depends upon an object and an opposed state. Knowledge is always knowledge *of something*. Without any genuinely determinable objects there is no basis for saying either “this exists” or “this does not exist,” and no coherent ground for the very denial being advanced.
+
+Whether a particular absence is explained as a different real state, as the commentator proposes, or as a separate alleged entity, the experience appealed to in the debate has a determinate object. It cannot establish a universal denial of all reality. Therefore the claim that the world's reality is dissolved into sheer absence is rejected.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.132 — Abhāva is not an utterly natureless non-entity**
+
+**Sanskrit mūla**
+
+> नाऽभावः कारणानां कथमपि विषयो निःस्वभावत्वयुक्ते-  
+> र्नाशोऽप्यस्यानपेक्ष्यः स्वयमसत इति प्रागभावादि नित्यम् ।  
+> स्वाभावग्रस्तमेतन्निखिलमपि जगन्निःस्वभावं ततः स्यान्  
+> मैवं भावान्तरात्मन्यधिकवपुषि वा तत्स्वभावत्वदृष्टेः ॥ १३२ ॥
+
+**English translation of the verse**
+
+Do not say: “Absence, being devoid of any nature, can never be the effect of causes; because it is itself non-existent, its destruction too requires nothing, and therefore prior absence and the rest must be eternal. Consequently the whole world is swallowed by its own absence and becomes natureless.” This does not follow, for whether absence is understood as another positive state or even as an entity with an additional distinct form, it is experienced as having its own determinate character.
+
+**English translation of the commentary**
+
+An older opposing view treats absence as an absolutely non-existent item comparable to a hare's horn. Svāmi rejects that conception.
+
+The opponent reasons as follows. An absence has no intrinsic nature of its own. Because it lacks a nature, it cannot be produced by causes. Likewise, an absence cannot itself be destroyed, because what is already non-existent has nothing whose destruction could be produced. Thus prior absence and other absences must be beginningless and endless.
+
+But if every object is accompanied by an eternal absence of itself, the consequence is disastrous. Every positive object would be consumed by its own permanent non-being; the entire world would become without determinate nature. This tends toward a nihilistic position.
+
+The siddhānta replies that the basic premise is mistaken. Whether one explains absence, as here, through another positive state, or even if one were to accept absence as a separately constituted entity, it cannot be said to have absolutely no nature. We do in fact cognize determinate differences among absences: absence of a pot, absence of cloth, prior absence, destruction, and so on.
+
+Indeed, the very assertion “absence is natureless” attributes a determinate character - naturelessness - to absence. If even that description is denied to be a character, then some other ground must explain the assertion. Thus the claim that absence is utterly without nature cannot be coherently maintained. The experienced determinate character of what is called absence prevents the collapse into a wholly non-existent hare's-horn-like entity.
+</details>

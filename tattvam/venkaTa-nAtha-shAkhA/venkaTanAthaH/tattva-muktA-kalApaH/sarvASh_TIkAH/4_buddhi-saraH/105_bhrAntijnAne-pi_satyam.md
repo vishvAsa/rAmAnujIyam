@@ -145,3 +145,76 @@ title = "105 भ्रान्तिज्ञानेऽपि सत्यम
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.330. Buddhi-sara, verse 105**
+
+**Mūla — Devanāgarī**
+
+> भ्रान्तिज्ञानेऽपि सत्यं किमपि तव मतेऽप्यस्त्यधिष्ठानपूर्वं  
+> सत्यैकालम्बि चैकं समयिभिरखिलैर्दुस्त्यजं स्वार्थसिद्ध्यै ।  
+> बुद्धेस्तत्पक्षपातः स्वयमपि कथितस्सौगतैरेव कैश्चित्  
+> स्वात्मांशे सत्यता च स्वत इति तदसौ वैदिकोक्ते वृथेर्ष्या ॥ १०५ ॥
+
+**Translation of the verse**
+Even on your theory, some truth is present in erroneous cognition, beginning with the substrate. Every school is compelled, to establish its own teaching, to acknowledge cognitions that depend upon truth alone. Certain Buddhists themselves have described cognition's inherent preference for its object; the truth of its own self-presentation is natural. The non-Vedic thinker therefore envies the Vedic teaching of intrinsic validity to no purpose.
+
+**Translation of Vedānta Deśika's commentary**
+A Buddhist now maintains that invalidity rather than validity is intrinsic to cognition. The author replies with “Even in erroneous knowledge.” Even the defender of natural invalidity must acknowledge intrinsic correctness at least in the element of cognition that presents the substrate of an illusion. Otherwise errors without any substrate would follow, a result not sustainable by the opponent.
+
+Moreover, all disputants who seek to establish any thesis must rely upon cognitions which reveal truth. Expressions like “An object is established through a means of knowledge” and “Speech supported by sound reasoning is to be accepted” are indispensable to everyone who argues for a doctrine. Such statements take truth as their sole support. Denying that any cognition can have natural validity would contradict the speaker's own undertaking to establish his theory. This is what “Dependent upon truth alone” signifies.
+
+Some Buddhists themselves have spoken of cognition as naturally directed toward a true object. They regard nonconceptual cognition, uncorrupted by latent impressions, as valid by nature. Even conceptual cognition, in being self-revealing, cannot avoid being correct concerning its own existence as cognition. What conceptual construction adds in relation to an external object can be false, non-correspondent to reality, or distorted by impressions; but its own self-manifestation cannot simply be dismissed as untrue. The expression “Truth in its own part” identifies that unavoidable admission.
+
+Since a measure of intrinsic correctness is thus acknowledged even by the opponent, hostility toward the Vedic account of the natural validity of cognition is pointless. Thus concludes verse 105.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 105 — Against the view that invalidity is inherent**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; compare uncertain variants with the scan):**
+
+> भ्रान्तिज्ञानेऽपि सत्यं किमपि तव मतेऽप्यस्त्यधिष्ठानपूर्वं सत्यैकालम्बि चैकं समयिभिरखिलैर्दुस्त्यजं स्वार्थसिद्ध्यै । बुद्धेस्तत्पक्षपातः स्वयमपि कथितस्सौगतैरेव कैश्चित् स्वात्मांशे सत्यता च स्वत इति तदसौ वैदिकोक्ते वृथेर्ष्या ॥ १०५ ॥
+
+**English translation of the root verse:** Even in erroneous awareness your own system admits something real, beginning with its substratum; every philosophical school must accept at least one cognition directed toward reality to establish itself. Certain Buddhists have themselves allowed cognition's natural leaning toward truth and its intrinsic truth concerning itself. Their opposition to the Vedic account on this point is therefore without good reason.
+
+**Expanded translation of the Kannada *Subodhinī* explanation:**
+
+The opponent considered here is the Buddhist who says that invalidity belongs to cognition by its own nature and that truth, when attained, must be accounted for by another condition. The reply begins with a concession in the Buddhist's own account of error: an illusion occurs in relation to something serving as its basis (*adhiṣṭhāna*). Even if the appearance imposed upon it is false, the basis is not denied in every respect. Moreover a philosophical system cannot establish any of its claims without accepting at least one act of knowledge as actually concerning its subject. If the declaration “all cognition is false” is false, it cannot establish the doctrine; if it is true, then it is an exception to what it asserts.
+
+The commentator refers to the Buddhist distinction under which immediate, nonconceptual acquaintance with a unique particular is treated as the genuine perception while subsequent conceptual cognitions are called erroneous or constructed. Since speech, discrimination, and ordinary activity involve those subsequent cognitions, such a theory must still admit an intelligible basis for their use. Error as an intelligible relation cannot be explained by denying every form of true apprehension.
+
+He further observes that some Buddhist authors concede a natural orientation of awareness toward truth; at least they accept that a cognition is accurate about its own occurrence even when its account of an external thing is disputed. The occurrence of a cognition is not itself wiped away merely because an object's attributes were presented mistakenly. These admissions are taken to support the original principle that knowledge is naturally valid, and hence the commentator regards opposition to the corresponding Vedic conclusion as needless.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.105 — Even Buddhist theories cannot avoid admitting some naturally true cognition**
+
+**Sanskrit mūla**
+
+> भ्रान्तिज्ञानेऽपि सत्यं किमपि तव मतेऽप्यस्त्यधिष्ठानपूर्वम्  
+> सत्यैकालम्बि चैकं समयिभिरखिलैर्दुस्त्यजं स्वार्थसिद्ध्यै ।  
+> बुद्धेस्तत्पक्षपातः स्वयमपि कथितः सौगतैरेव कैश्चित्  
+> स्वात्मांशे सत्यता च स्वत इति तदसौ वैदिकोक्ते वृथेर्ष्या ॥ १०५ ॥
+
+**English translation of the verse**
+
+Even in an erroneous cognition, according to your own view, there is some true factor, beginning with a real substratum. And every school, in order to establish its own position, must admit at least one cognition that rests only on truth. Some Buddhists themselves have said that cognition naturally inclines toward its real object; and cognition’s truth with respect to its own occurrence is also admitted as intrinsic. Hence resentment toward the Vedic doctrine of intrinsic validity is pointless.
+
+**English translation of the commentary**
+
+Buddhist schools that maintain that invalidity is natural to cognition cannot consistently apply that thesis without exception. Even an erroneous cognition must involve something real. If an illusion had no real substratum at all, it would become an illusion without any locus, a position difficult to defend even for the opponent.
+
+Moreover, every philosophical school needs at least some cognition that it treats as true in order to establish its own doctrine. A statement such as **प्रमाणात् प्रमेयसिद्धिः**, “the object of knowledge is established through a pramāṇa,” can perform philosophical work only if at least that cognition is accepted as reliable. Hence an unrestricted doctrine that all cognition is intrinsically false destroys the very reasoning used to state the doctrine.
+
+Some Buddhists also accept that *nirvikalpaka* cognition, which presents the bare particular without conceptual construction, is veridical because it is not shaped by memory-impressions. The commentary cites the Buddhist idea that the unadulterated nature of an object is not overturned by later conceptual distortion because cognition has a natural orientation toward that real particular.
+
+Even where conceptual cognition is regarded as erroneous with respect to the external object, Buddhists often treat cognition as self-manifesting and therefore true at least with respect to its own occurrence. Thus the truth of cognition in some respect is conceded as intrinsic.
+
+Once such concessions are made, there is no ground for objecting to the Vedāntin doctrine of *svataḥ-prāmāṇya*, intrinsic validity. The Vedic account simply gives systematic form to a principle that the opponent is forced to accept in limited cases as well.
+</details>

@@ -140,3 +140,67 @@ title = "116 युज्येतोपाधितश्चेदनुगत�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.476. Guṇa-sara, verse 116**
+
+**Mūla — Devanāgarī**
+
+> युज्येतोपाधितश्चेदनुगतधिषणा तत्र नेष्टाऽन्यकॢप्तिस्तस्मात् संघातवर्गेष्ववयवरचनाभेदतोऽन्यन्न सिध्येत् ।  
+> सौसादृश्यात्तु जातिव्यवहृतिनियमस्तेन नातिप्रसक्तिर्नो चेन्मूर्तत्वमुख्यैस्त्वदभिमतिनयाद्व्यज्यतां जातिरन्या ॥ ११६ ॥
+
+**Translation of the verse**
+If recurring cognition is adequately explained by a qualifying condition, there is no reason to invent an additional universal. Among composites the arrangement of their parts supplies the relevant differences. Exact or close resemblance explains the regular application of class terms without indiscriminate extension. Otherwise, on your principles, further universals would have to be manifested by being embodied, and the like.
+
+**Translation of Vedānta Deśika's commentary**
+Having refuted universals construed as Buddhist exclusions, Deśika challenges the additional universals that the Vaiśeṣikas and similar thinkers posit beyond distinctive characteristics. The very purpose of a universal is to explain repeated cognition and application of a common designation. If recurrent recognition can be explained through an appropriate qualifying feature (*upādhi*), adding another universal accomplishes nothing. In a composite whole, a configuration or arrangement of parts can function as that feature; it is not necessary to infer a further entity beyond configurations. A recurrent class designation based on likeness is not so unrestricted that everything becomes a member of every class, for the relevant likeness is a particularly close or precise similarity (*sausādṛśya*), not any faint resemblance whatever. Without accepting such a constraint grounded in actual recognition, the opponent's own ontology would multiply universals excessively. By the argument used for cowhood, why should terms such as “embodied” or “possessing physical form” not also require independent universals of embodiedness and the like, manifested by the same kinds of individuals? Thus an allegedly separate cowhood, over and above the determinative characteristics of the cows, has not been proved. The distinguishing configuration itself is adequate wherever configurations are present.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 116 — Common recognition can arise from shared configuration**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> युज्येतोपाधितश्चेदनुगतधिषणा तत्र नेष्टाऽन्यकॢप्तिस्तस्मात् संघातवर्गेष्ववयवरचनाभेदतोऽन्यन्न सिध्येत् । सौसादृस्यात्तु जातिव्यवहृतिनियमस्तेन नातिप्रसक्तिर्नो चेन्मूर्तत्वमुख्यैस्त्वदभिमतिनयाद्व्यज्यतां जातिरन्या ॥ ११६ ॥
+
+**English translation of the root verse:** If recurring recognition arises through an appropriate determining condition, there is no reason to introduce a separate universal. In classes of aggregates, distinct arrangements of parts can account for the common presentation. Practices of naming kinds follow definite resemblances, not arbitrary overextension. Otherwise, according to the opponent's own method, still more universals would have to be assumed for corporeality and other shared features.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+While rejecting *apoha* as the whole meaning of general terms, the commentator also declines to multiply transcendent entities called universals wherever resemblance and configuration already explain common usage. In composite bodies, a characteristic organization of members can give rise to an apprehension of kind. Separate cows have separate sets of limbs, but their arrangements may be alike in a comprehensive manner, *sausatṛśya*, sufficient for ordinary recurring designation.
+
+Because this resemblance is highly determinate, not a random resemblance in any isolated respect, it need not make every vaguely similar animal a cow. If the opponent calls particular characteristics such as materiality and elementhood “limiting conditions” rather than extra universals, the same kind of explanation should be considered for other classifications. A difference in technical vocabulary is not by itself proof that one more independently existing genus has been discovered.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.116 — Configuration and strong resemblance can explain class-usage**
+
+**Sanskrit mūla**
+
+> युज्येतोपाधितश्चेदनुगतधिषणा तत्र नेष्टान्यक्लृति-  
+> स्तस्मात् सङ्घातवर्गेष्ववयवरचनाभेदतोऽन्यन्न सिद्ध्येत् ।  
+> सौसादृश्यात्तु जातिव्यवहृतिनियमस्तेन नातिप्रसक्ति-  
+> र्नो चेन्मूर्त्तत्वमुख्यैस्त्वदभिमतिनयाद्व्यज्यतां जातिरन्या ॥ ११६ ॥
+
+**English translation of the verse**
+
+If recurrent cognition can be accounted for through an appropriate limiting condition, there is no reason to invent another entity. Thus, in aggregates, nothing distinct from the particular arrangement of the parts need be established. Regular class-usage is explained by very close resemblance, so overextension does not follow. If this is rejected, then by the opponent's own reasoning another universal should equally be postulated as manifested by such features as corporeality and elementhood.
+
+**English translation of the commentary**
+
+The Buddhist theory of exclusion has been rejected. Svāmi now turns against the Naiyāyika claim that a separately existing universal must be admitted in addition to the configuration (*saṃsthāna*) of an object.
+
+When the same form of cognition recurs with respect to many objects, there must indeed be an explanation. But if an appropriate feature of the objects already explains the recurrence, it is unnecessary to posit a further universal merely to do the same work.
+
+In composite objects such as pots, what is called configuration is the arrangement of the constituent parts. The siddhānta does not admit a further whole (*avayavin*) existing as a separate substance over and above the parts. Different arrangements of parts distinguish pots from other objects. Across different pots the configurations are numerically distinct, but they display a very high degree of resemblance. On the strength of this close resemblance, the uniform cognition and linguistic usage “pot, pot” arise.
+
+This does not make the usage overextend to horses, cloths, or every other object. A slight resemblance may be found between almost any two things, but the particular strong resemblance relevant to pot-usage is absent in non-pots. Thus *sausādṛśya*, close resemblance, supplies the required regulation.
+
+If the opponent insists that a distinct universal must still be manifested through the configuration, he faces his own exclusions. Naiyāyikas deny universal-status to such proposed properties as *mūrtatva* and *bhūtatva* because of alleged overlap. But by the very reasoning used to posit a separate universal behind pot-configurations, another universal could be postulated behind these features as well. The special restriction is therefore unmotivated.
+</details>

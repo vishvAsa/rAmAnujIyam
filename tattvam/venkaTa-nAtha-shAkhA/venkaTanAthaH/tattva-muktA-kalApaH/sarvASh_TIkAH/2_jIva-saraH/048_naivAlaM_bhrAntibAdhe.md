@@ -487,3 +487,90 @@ title = "048 नैवालं भ्रान्तिबाधे"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.118. Whether “you are that” cancels the alleged illusion (verse 48)**
+
+**Mūla — Devanāgarī**
+
+> नैवालं भ्रान्तिबाधे परमपि तदिदं तत्त्वमस्यादिवाक्यं  
+> भ्रान्तोक्तिर्यद्वदादौ श्रुतिकृतनिखिलभ्रान्तिमूलत्वबोधात् ।  
+> रञ्जौ सर्पभ्रमे किं जनयति विदितभ्रान्तवाक्सर्पबाधं  
+> स्वप्नेऽहिः स्वप्नबुद्ध्या किमु गलति यदा तत्र च स्वाप्नताधीः ॥ ४८ ॥
+
+**Translation of the mūla**
+
+Even the statement “you are that” cannot cancel error if it is itself an utterance sprung from error, for one has been taught at the outset that everything derived from scripture, except Brahman, originates in ignorance. When someone mistaking a rope for a serpent knows that the speaker is deluded, will that speaker's words remove the serpent? And does a serpent in a dream disappear through the mere dream-thought that it is a dream?
+
+**Translation of the author's commentary**
+
+An opponent claims that the cognition produced by “you are that” cancels all ignorance and its products. Perception and other sources arise from dispositions producing apparent difference and tell only of differing things, while identity-statements reveal reality. The cognition of difference comes earlier and nondual knowledge later; by a rule of resolving successive contradictions, the later cognition cancels the former. An aphoristic saying states:
+
+> पूर्वाबाधेन नोत्पत्तिरुत्तरस्य हि सेत्स्यति ।
+
+“The later cognition will not be established without cancellation of the earlier.” Thus liberation is alleged to be the cancellation of ignorance by true knowledge.
+
+The verse rejects this. Its “this very statement” points out that, on the opponent's assumptions, the teaching itself belongs to what is grounded in ignorance. Mere succession in time cannot make a later cognition a valid defeater; otherwise absurd results follow, and the opposing hermeneutic principle of beginnings could just as well reverse which is primary. A subsequent Madhyamaka text could then cancel Advaita statements by the same rule. Perhaps the difference depends on defective causal instruments being present earlier but absent later. Yet perception and the other normal means do not necessarily arise from defects, so that cannot distinguish them. If defects often produce sensory error, and therefore all perception is unreliable, parallel suspicion would fall on scriptural speech; the opponent expressly regards both difference-dispositions and the apparatus of instruction as ignorance-based.
+
+Even where two cognitions are faulty in like ways, the later may seem to correct the earlier; but once the shared defect is known, one cannot trust either as a valid correction. At best one has uncertainty. The Veda is eternal and cannot suffer a speaker's personal defect, someone objects. But the alleged originating ignorance is itself admitted to underlie the diversity of words and their understanding, even without a defective human speaker. This yields the illustration of an explicitly deluded speaker. Once one knows the statement “there is no snake” is uttered by a deluded person, one cannot trust it to cancel the apparent snake. “At the outset” points to the opponent's initial theological instruction that everything except Brahman is false. Efforts to secure direct perception from scripture then lack a trustworthy basis, just as one would not trust perceptual impressions produced by a trickster.
+
+The second illustration shows that even when an illusory statement is followed by a changed illusory experience, both the genuine removal of error and removal of its fear are not thereby secured. A person in a dream who dreams “that snake is only a dream” can continue to be afraid of the dream-snake so long as the illusion and its dream character persist. A concluding verse says:
+
+> भ्रान्तिसिद्धं च धूमादि स्वरूपासिद्धिदोषतः । यदृच्छयाऽर्थसद्भावेऽप्यमानमनुमन्यसे ॥
+
+“You yourself regard smoke and the like established through illusion as an invalid inferential sign, because their nature is not established—even if the intended object happens to exist by chance.” [End of verse 48: Refutation of cancellation of the world by “you are that.”]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 48 — A sentence held to be false cannot reliably remove the universal appearance (scans 151–152)**
+
+The author presses a different defect in the theory that everything other than undifferentiated Brahman is false. The instruction “You are that,” insofar as it is a spoken sentence, belongs to the world whose reality the theory denies. The disciple has been told through scripture that all distinctions are ultimately illusory. How, then, can a subsequent sentence, itself among the alleged appearances, acquire the authority to destroy the earlier appearance of a real world?
+
+Consider a rope mistaken for a snake. If someone says “This is a rope, not a snake,” the correction can ordinarily remove the illusion. But if the hearer has already formed the certain judgment that the speaker is deluded and that the speaker's testimony is false, the purported correction will not carry the necessary authority. In the disputed doctrine, the universal judgment “everything other than Brahman is false” appears to undermine the authority of the very instructional sentence on which liberation depends.
+
+The opponent adduces dreams: a person may dream that a rope is a snake and later, still within the dream, hear someone say that it is a rope; the dreamed instruction may dispel the earlier dream fear. Similarly, perhaps the unreal scriptural instruction can cancel the unreal appearance of the world. The commentator replies that the example does not reproduce the crucial condition. Within the dream the later assertion is accepted as a valid correction; its hearer does not necessarily recognize it, at the moment of acceptance, as an utterly unreliable dream statement. If the hearer clearly grasps the corrective statement itself as only an illusion, what power has been established for it to certify that the original belief was false?
+
+The opponent also mentions a true perception of silver which might be displaced by a deceiver's false claim that it is a shell. This shows that one cognition can affect another even when one is mistaken, but it does not establish that the *subjectively recognized unreliability* of the corrective cognition plays no role. Nor does it prove that a sentence declared fundamentally unreal in all respects could gain authoritative standing as the final destroyer of all appearance. The universal denial of reality includes the means of instruction and so defeats the appeal to their final authority. This concludes verse 48.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.48 — An allegedly illusory scripture cannot sublate an allegedly illusory world**
+
+**Sanskrit mūla**
+
+> नैवालं भ्रान्तिबाधे परमपि तदिदं तत्त्वमस्यादिवाक्यम्  
+> भ्रान्तोक्तिर्यद्वदादौ श्रुतिकृतनिखिलभ्रान्तिमूलत्वबोधात् ।  
+> रज्जौ सर्पभ्रमे किं जनयति विदितभ्रान्तवाक् सर्पबाधम्  
+> स्वप्नेऽहिः स्वप्रबुद्ध्या किमु गलति, यदा तत्र च स्वाप्नताधीः ॥ ४८ ॥
+
+**English translation of the verse**
+
+“The sentence ‘That thou art’ and the like are not capable of sublating the prior error of plurality once, through scriptural teaching itself, one has accepted that the whole field of ordinary cognition and expression arises from beginningless error. A statement uttered by someone known to be mistaken does not remove a rope-snake illusion. Nor, in a dream, does the dream-snake truly disappear through the dream-cognition ‘this is not a snake’ when that very corrective cognition is itself recognized as belonging to the dream.”
+
+**English translation of the commentary**
+
+The previous verse argued that Advaita cannot coherently account for instruction. This verse adds that, even if instruction is provisionally admitted, it cannot perform the work assigned to it.
+
+Advaitins say that perception and the other ordinary means of knowledge operate under beginningless impressions of duality and therefore present difference. Later, sentences such as **तत्त्वमसि** generate knowledge of non-difference. Since the later cognition contradicts the earlier cognition, the earlier dualistic cognition is sublated. A traditional principle is cited:
+
+> पूर्वाबाधेन नोत्पत्तिरुत्तरस्य हि सिद्ध्यति
+
+“When two cognitions are contradictory, the later cannot be established without sublating the earlier.”
+
+Svāmi replies that mere temporal posteriority does not give a cognition greater authority. If a later non-dual cognition automatically defeated earlier duality merely because it came later, a still later nihilist cognition - “nothing whatsoever exists” - could in turn defeat Advaita. One must therefore appeal to the intrinsic strength of means of knowledge, not simple chronological order. Pūrva-mīmāṃsā itself contains interpretive contexts in which an earlier Vedic statement is stronger than a later one; posterior occurrence alone establishes no superiority.
+
+More fundamentally, Advaita says that the entire world of plurality, together with ordinary cognition and language, is projected through avidyā. But on that account the Vedic sentences **तत्त्वमसि** and the cognitions generated by them also occur within the field projected by avidyā. If the causal source is itself included in the allegedly illusory order, why should the resulting non-dual cognition alone be exempt and treated as absolutely true?
+
+A defective cause may generate a false cognition, as in the illusion of silver in mother-of-pearl. In the same way, if the scriptural sentence itself belongs to the avidyā-produced order, the cognition it produces cannot simply be assumed to have the absolute reality necessary to eliminate all other appearances.
+
+Consider a rope mistaken for a snake. If someone whom you already know to be confused or unreliable says, “There is no snake,” his statement does not necessarily sublate the illusion. Or consider a dream: one sees a snake, and within the same dream one later thinks, “This is not a snake.” If one simultaneously understands that the second cognition too belongs wholly to the dream, that dream-cognition does not acquire waking authority merely by contradicting an earlier dream-cognition.
+
+Likewise, once the Advaitin says that the Vedic words and the verbal cognition they generate are themselves included in avidyā's projected order, it is difficult to explain how they acquire an absolute status capable of sublating every dualistic cognition. According to the theory's own premises, the **तत्त्वमसि** cognition too arises within the defective causal order.
+</details>

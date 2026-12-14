@@ -239,3 +239,78 @@ title = "117 या मूलम्"
 अतो [[नित्यानुमेय-वेद-मूलत्व|नित्यानुमेय-वेद-मूलत्वं]] स्मृतीनाम् अप्रामाण्य-कारणम् इति ॥  
 इति अष्टकादेर् नित्यानुमेय-श्रुति-मूलत्व-भङ्गः ॥ ११७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.342. Buddhi-sara, verse 117**
+
+**Mūla — Devanāgarī**
+
+> या मूलं त्वष्टकादेरियमपि मनुजैः क्वाप्यधीता श्रुतित्वात्  
+> सा चेन्नित्यानुमेया प्रसजति न कथं तादृशाध्यक्षकॢप्तिः ।  
+> सर्वस्मिन् पूर्वपूर्वस्मृतिरपि निगमोपज्ञमित्याचरिष्णौ  
+> नित्यादृश्ये च मूले नियतमिह भवेदन्धसन्ताननीतिः ॥ ११७ ॥
+
+**Translation of the verse**
+If a Vedic passage underlies rites such as the aṣṭakā and is indeed a Vedic passage, it must have been studied somewhere by human beings. If it is said that such a passage can be inferred forever without being heard, why could an equally unobserved perception not be posited? If everyone performs a rite on the authority of a preceding tradition, believing it Veda-based, while its original foundation has never been encountered, the result would be the predicament of a succession of blind men.
+
+**Translation of Vedānta Deśika's commentary**
+After demonstrating that remembered tradition is based on the Veda, the author rejects the Prābhākara claim that observances such as the *aṣṭakā* rite originate in a Vedic passage **permanently available only through inference**. Their proposed inference is: “The Vedic passage serving as the basis for practices such as the aṣṭakā must be studied somewhere else, because it is scripture, just like scripture now actually heard.”
+
+Suppose the defender calls that passage “perpetually inferred.” This conflicts with its being Vedic speech. What is scripture, in this context, but a particular combination of phonemes being pronounced somewhere by movements of the palate and other articulatory organs? How can such a passage remain permanently an object of inference alone? At the occasion of its recitation it is heard by speaker and listener.
+
+If instead the origin of a traditional rule may simply be a Vedic passage that is always inferred and never encountered, why not invent a similarly forever-inferred **sense perception** as its source? The opponent says there is no evidence for such perception; but the same difficulty applies to the supposed unencountered Veda. “The existence of remembered tradition itself proves an underlying source,” the opponent replies. Certainly it may indicate that there was a source. Yet it does not demonstrate that this source is forever inferable and never heard.
+
+Perhaps the Veda serving as the basis of tradition has no other source, so it must be permanently inferred. But the Vedic passage could instead be **actually preserved, though scattered among different teachers or places**. What need is there for a permanently invisible scriptural origin?
+
+There is a further difficulty. On the Prābhākara's account all practitioners follow the remembered tradition of their predecessors, and no one ever encounters the scripture underlying the series. Each person therefore relies exclusively upon another person's belief; because no one has apprehended the foundational evidence, acceptance of the practice would resemble a file of blind men following one another without any seeing guide. The hypothesis of an eternally inferred Veda, then, would undermine rather than secure the authority of genuine remembered tradition. Thus ends the rejection of the alleged perpetually inferred scriptural source of the aṣṭakā (117).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 117 — The argument from lost Vedic branches**
+
+**Sanskrit mūlam (independent Devanāgarī witness; confirm difficult readings against the printing):**
+
+> या मूलं त्वष्टकादेरियमपि मनुजैः क्वाप्यधीता श्रुतित्वात् सा चेन्नित्यानुमेया प्रसजति न कथं तादृशाध्यक्षकॢप्तिः । सर्वस्मिन् पूर्वपूर्वस्मृतिरपि निगमोपज्ञमित्याचरिष्णौ नित्यादृश्ये च मूले नियतमिह भवेदन्धसन्ताननीतिः ॥ ११७ ॥
+
+**English translation of the root verse:** The Vedic source of rites such as the aṣṭakā must also have been studied somewhere, precisely because it is Śruti. If its text is said to be always inferred and never heard, why could another kind of unknown source not be invented? If every earlier observance merely cites an earlier Smṛti, an endlessly unseen original produces a blind succession.
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent Kannada transcription):**
+
+The objection is taken from inherited practices such as the *aṣṭakā* ancestral observances. These are prescribed in Smṛti, yet the specific Vedic statements supposed to ground some details are not presently available for reading. Two explanations are considered. The Prābhākara account makes the relevant Śruti “perpetually inferable” (*nityānumeyā*) rather than a text that was once heard and later lost. The Naiyāyika account says instead that it was once recited and has since become inaccessible. This verse takes up the former account first.
+
+If a passage constitutes Śruti, the author argues, it must at some point have been the subject of human Vedic study. To call a linguistic revelation one which was never uttered, taught, or recited, but existed only as an inference, is to sever its character as verbal revelation from the succession of speech by which it is known. If inference of a never-heard text is allowed without an originally attested utterance, one might just as well conjecture an otherwise unknown perceptual event as the foundation of the practice. Neither hypothesis has secured what needs explaining.
+
+Suppose that in every generation the practitioner simply follows a Smṛti that was itself learned from an earlier Smṛti. Eventually one must ask what established the truth of the earliest such recollection. If it too depends on a predecessor without ever arriving at original evidence, the explanation has the fault compared to a blind succession guiding one another. A memory cannot receive its authority by being an endless succession of ungrounded memories. Therefore the chain must ultimately reach a Vedic statement actually studied and transmitted. Whether the words remain accessible to us today is a separate question, addressed in the following verse.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.117 — A permanently unrecited inferred śruti cannot be the source of smārta practice**
+
+**Sanskrit mūla**
+
+> या मूलं त्वष्टकादेरियमपि मनुजैः क्वाप्यधीता श्रुतित्वात्  
+> सा नित्यानुमेया, प्रसजति न कथं तादृशाध्यक्षक्लृप्तिः ।  
+> सर्वस्मिन् पूर्वपूर्वस्मृतिरपि निगमोपज्ञमित्याचरिष्णौ  
+> नित्यादृश्ये च मूले नियतामिह भवेदन्धसन्ताननीतिः ॥ ११७ ॥
+
+**English translation of the verse**
+
+Whatever śruti is the source of rites such as the Aṣṭakā must, being śruti, have been actually studied somewhere by human transmitters. If it were forever merely inferred, why should one not equally invent some corresponding unseen perception as the source? If every practitioner simply follows an earlier smṛti said to be Veda-derived while the Vedic source is eternally unseen, the situation becomes fixed as a lineage of blind men following one another.
+
+**English translation of the commentary**
+
+The verse rejects a Prābhākara theory concerning practices such as the Aṣṭakā śrāddha. According to that theory, the Vedic passage originally authorizing the rite is no longer available and perhaps was never directly recited within the known tradition; its existence is permanently inferred from the surviving smārta practice.
+
+Svāmi argues that if it is truly śruti, it should have been actually studied in some transmission somewhere. To call it “śruti” while also insisting that it is eternally only inferred is internally strained.
+
+If one permits an eternally unobserved source to be invented merely because some present practice needs an explanation, one could just as easily posit an eternally unobserved perception as the source. The mere need for a source does not privilege an inaccessible hypothetical Vedic sentence.
+
+Suppose further that every practitioner learned the rite only from an earlier smṛti, and every earlier smṛti from still another smṛti, while the alleged Vedic basis is never directly known by anyone. The result is like a line of blind men following one another: each depends on a predecessor who possesses no independent vision of the path. Such a chain cannot establish the claimed Vedic foundation.
+
+Therefore one should not posit an eternally unrecited, merely inferred Veda as the source of the rite.
+</details>

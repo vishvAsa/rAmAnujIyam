@@ -608,3 +608,90 @@ title = "031 दीपादीनां कदाचित्सदृशवि
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.31. Extinction of a flame does not prove annihilation without remainder**
+
+**Mūla — Devanāgarī**
+
+> दीपादीनां कदाचित्सदृशविसदृशाशेषसन्तत्यपेते
+> ध्वंसे दृष्टेऽप्यशक्या तदितरविषयेऽनन्वयध्वंसकॢप्तिः ।
+> बाधादेर्दर्शितत्वादपि च दृढमिते सान्वयेऽस्मिन्घटादौ
+> दुर्दर्शावस्थया स्युः पयसि लवणवल्लीनदीपादिभागाः ॥ ३१ ॥
+
+**Translation of the mūla**
+
+Even if one sometimes observes the extinction of lamps and similar things without any remaining succession, similar or dissimilar, this does not justify supposing annihilation without continuity in other cases. For reasons of contradiction already demonstrated, and because continuity is firmly established in pots and other such things, portions of a lamp can persist in a state difficult to observe, like salt dissolved in water.
+
+**Translation of the author's commentary**
+
+Here the author rejects an illustration offered for the claim that both cessation through deliberative knowledge (*pratisaṃkhyānirodha*) and cessation not brought about by such deliberation (*apratisaṃkhyānirodha*) involve destruction without any persisting material continuity. The words “lamps and the like” include lightning flashes, bubbles and similar things.
+
+> स निरन्वयनाशः स्याद्धर्मो धर्म्यपि वा पुनः । पूर्वसङ्घातभागो वा यद्भावेनानुवर्तते ॥
+
+“Whether destruction without a remainder is regarded as a property, as the bearer of a property, or as a component of the preceding aggregate, [the issue is whether] something continues in virtue of it.”
+
+> उत्पत्तिश्च तथाभूता निरन्वयसमुद्भवा । तावुभौ सर्वभावानां नियताविति सौगताः ॥
+
+“And arising too is described as coming to be without a material continuation. The Buddhists say that both these processes are determinate features of all entities.”
+
+The inference “Whatever is destruction is destruction without a remainder, as in the final extinguishing of a lamp; the things that arise are destroyed; therefore their destruction too is without any remaining continuity” cannot be established. The author explains this with “because of contradiction and the like.” The recognition of enduring objects has already been shown to contradict the general inference, as have the difficulties it creates regarding purposeful activity and similar matters.
+
+Moreover the reverse inference is legitimate: “Even the extinction of the final lamp involves continuity, because it is destruction, like the destruction of cloth and similar things.” If the opponent says that these examples lack the relevant property, we reply that continued material constituents, continued properties such as smell, or enduring bearers of attributes such as blackness and redness are all securely observed, according to the case. “Difficult to observe” is used to meet the objection from nonperception. The word “may persist” indicates the existence of the thing itself even when its visible state has ended.
+
+It might be said that the comparison with salt dissolved in water is inappropriate, since salt too undergoes annihilation without remainder. That is incorrect: its subtle constituents are inferred from the taste of the water. If it is argued that no corresponding sign proves the persistence of the lamp's parts, this too fails: some warmth is perceived in the region above the lamp, so that the passage of its minute constituents is readily understood. The heat and perspiration experienced by someone near many lamps arise from the same cause. Thus even when the last visible flame is extinguished, invisible portions spread outward.
+
+The failure to perceive parts of an extinguished lamp is therefore due to their entering a nonvisible state. The example of destruction with material continuity, established by uncontradicted observation, is consequently the better example. And if nothing whatever were produced from the last lamp, it would lack causal efficacy and, according to the opponent's own criterion, would be nonexistent. The opponent may say that it causes a cognition or something similar. No, because such an effect does not necessarily occur. He may instead say that its effect is destruction. No, because he regards destruction as sheer nothingness and, since it is inevitable, as uncaused. If the last lamp were therefore nonexistent, the preceding succession of its causes would likewise be reduced to nonexistence. Thus ends section 31: the rejection of universal momentariness.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 31 — Refuting destruction without material continuity (scans 53–55)**
+
+The defenders of transformation maintain that a material entity continues under another form even when a familiar object is said to be destroyed. The Buddhists attempt to rebut this by citing a lamp. The flame changes continually as oil and wick are consumed, so successive flames may be regarded as distinct. At last the flame is extinguished. The Buddhists take these facts to establish two kinds of cessation: the gradual or imperceptible succession of cessations, called *apratisaṃkhyā-nirodha*, and complete cessation, called *pratisaṃkhyā-nirodha*. [The Kannada printing employs these two technical names; their specific application here is the commentator's representation of the opponent's position.] They hold that after complete extinction the former flame has no continuation whatever; by analogy they deny continuity even in the other kind of cessation. This, for them, is *nir-anvaya-vināśa*, absolute destruction without a material remainder.
+
+**Cited Sanskrit expressions, readings provisional:**
+
+> दीपादीनां कदाचित् सदृशविसदृशाशेषसन्तत्यपेते  
+> ध्वंसे दृष्टेऽपि ... तदितरविषयेऽनन्वयत्वं ... ।  
+> ... पयसि लवणवन्नीलिनोऽस्याविभागाः ॥३१॥
+
+**Translation of the Subodhinī.** The Vedāntin, on the other hand, maintains *sānvaya-vināśa*: whatever is destroyed continues in a different form, through changes in its material constituents. Even after a lamp is put out, the subtle portions associated with the oil, wick, flame, and products of combustion may be dispersed so widely that they can no longer be seen. Their invisibility does not establish that they have been annihilated without any remainder.
+
+Suppose, for the sake of argument, one thought an extinguished lamp furnished an example of absolute cessation: it would still be illegitimate to transfer that conclusion to pots and all other objects, where direct experience establishes material persistence after the familiar form is broken. The generalization would be contradicted by perception and the other means of knowledge. The established position does not, in truth, accept absolute destruction even in the lamp's case; the contrary inference may be drawn from familiar transformations.
+
+When a pot is broken, its material remains in the form of shards. When a flame changes, differences in the supply of oil and wick explain the successive visible states. When it finally goes out, its subtle constituents are dispersed into the surrounding space and cease to be available to sight. The comparison offered is salt dissolved in water: the salt becomes invisible in its former visible form, yet it has not on that account been reduced to absolute nothingness. Since material continuity explains the phenomena in both the pot and the lamp, the theory of wholly discontinuous destruction cannot be admitted. Thus ends verse 31.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.31 — Destruction is not the annihilation of the underlying substance**
+
+**Mūla**
+
+> दीपादीनां कदाचित् सदृशविसदृशाशेषसन्तत्यपेते ध्वंसे दृष्टेऽप्यशक्या तदितरविषयेऽनन्वयध्वंसकॢप्तिः ।  
+> बाधादेर्दर्शितत्वात् अपि च दृढमिते सान्वयेऽस्मिन् घटादौ दुर्दर्शावस्थया स्युः पयसि लवणवल्लीनदीपादिभागाः ॥ ३१ ॥
+
+**Translation of the verse**
+
+Although at times a lamp and similar things are observed to cease, with all continuities of like and unlike flames disappearing, one cannot thereby imagine annihilation without any remainder in the case of other objects. For contradiction by established knowledge has already been shown, and the continued material basis of pots and the like is firmly perceived. Even the parts of extinguished lamps may remain in a state difficult to discern, as salt remains dissolved in water.
+
+**Translation of the commentary**
+
+Buddhists, and also logicians in a different way, hold that when a pot or another thing is destroyed, the underlying entity itself is destroyed just as its configuration is destroyed. Our established position is that when a pot is broken with a pestle, its pot-shaped condition ceases, but the material clay remains. Clay as substance enters the pot-state; the loss of that state does not destroy the underlying substance. This has already been explained.
+
+Svāmi here refutes the Buddhist view. The logicians say that the pestle or another agent causes the destruction of a pot, understood as the destruction of the pot-substance together with its arrangement. The Buddhists accept at least that much but go further: because every entity is momentary, each moment the pot perishes and a new pot arises, which in turn perishes in the succeeding moment. They call this imperceptible instant-by-instant cessation **अप्रतिसंख्यानिरोधः**, non-analytical cessation. *Saṃkhyā* denotes knowledge; *pratisaṃkhyā* indicates discriminative cognition, especially cognition of absence. When a pestle breaks a pot, the cognition “The pot is no longer here” arises. The destruction known in that way is called **प्रतिसंख्यानिरोधः**, cessation accompanied by such discriminative cognition. But the pot's supposed cessation at each imperceptible instant does not ordinarily produce a cognition “the pot has been destroyed,” so Buddhists call it *apratisaṃkhyā-nirodha*. Both are forms of **निरन्वयविनाशः**, destruction without a continuing material residue: the supporting entity is said to disappear along with its configuration, and a new entity with a fresh configuration takes its place. This verse rejects their analogy by showing that the chosen example does not establish such annihilation.
+
+The argument is as follows. Buddhists say: a lamp perishes moment by moment; similarly every pot and other object must perish in each moment. Even when it is acknowledged that the lamp-flame changes at each instant, we explain it as changing states (*avasthās*) of the underlying fiery substance. The claim that the entire material substance of the flame disappears without residue is not established.
+
+The Buddhists might say: while a lamp burns, its flame sometimes appears similar to the preceding flame, and sometimes larger, smaller or otherwise unlike it. After burning for a time it finally disappears without leaving any visible trace. Vedāntins, too, admit that successive flames differ, since the particular portions of oil and wick sustaining them differ. Thus distinct flames arise in successive instants. When the lamp is finally extinguished, does perception not prove its complete cessation? Since the final cessation of the flame is an annihilation without residue, the successive earlier cessations must be just the same; and, by analogy, pots and all other objects perish altogether each instant.
+
+Svāmi answers first with **अशक्या तदितरविषयेऽनन्वयध्वंसकॢप्तिः**: even if one conceded the complete disappearance of the lamp, one could not therefore assert the same for other objects such as pots. The reason is supplied by **बाधादेर्दर्शितत्वात्**. When a pot is broken, its shards and dust remain directly visible, disproving the claim that its substance is annihilated. Recognition also relates the prior pot to the later remains as the same underlying matter. Therefore the momentary annihilation of that material is contradicted. If complete annihilation does not occur even when a pot is struck and broken, much less is it established at every ordinary instant during which the pot is seen to persist.
+
+Indeed, once that kind of complete annihilation is rejected for pots, it can also be rejected for lamps. Just as a lump of salt dissolves into water and is no longer visible, yet remains present in the water, so the extinguished lamp's constituents can persist in a form too subtle to see. Their lack of visibility is no demonstration of their nonexistence. Thus Svāmi rejects the Buddhist assertion of *niranvaya-vināśa* and with it the claim of universal momentariness.
+
+The verse explains this step by step. **दीपादीनाम्**, of lamps and the like; **कदाचित्**, sometimes; **सदृशविसदृशाशेषसन्तत्यपेते ध्वंसे दृष्टेऽपि**, even when destruction is observed in which the complete series of similar and dissimilar flames is no longer found; **तदितरविषये अनन्वयध्वंसकॢप्तिः अशक्या**, it is impossible to infer residue-free annihilation in other things. The defect of contradiction (*bādha*) has been shown by recognition of the same pot before and after relevant alterations. In **अस्मिन् घटादौ सान्वये दृढमिते**, the continuing substance of a broken pot and the like is firmly established through perception of shards and further material forms. Finally **लीनदीपादिभागाः ... पयसि लवणवत् ... दुर्दर्शावस्थया स्युः**: hidden portions of a lamp and similar things may remain in a condition hard to perceive, like salt in water. Hence the lamp, too, fails as an example of annihilation without remainder.
+</details>

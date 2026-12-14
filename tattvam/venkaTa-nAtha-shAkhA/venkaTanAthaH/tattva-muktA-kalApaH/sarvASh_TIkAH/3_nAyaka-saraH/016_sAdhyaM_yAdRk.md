@@ -495,3 +495,91 @@ title = "016 साध्यं यादृक्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.161. Nāyaka-sara, verse 16**
+
+**Mūla — Devanāgarī**
+
+> साध्यं यादृक् सपक्षे नियतमवगतं' स्याद्धि पक्षेऽपि तादृक्  
+> तस्मात्कर्मादियुक्तः प्रसजति विमते कार्यताद्यैस्तु कर्त्ता ।  
+> एतत्तत्सिद्ध्यसिद्ध्योर्न घटत इति न क्ष्मादिपक्षे सपक्षव्याप्ताकारप्रसङ्गात्तदनुपगमने न क्वचित्स्यात्प्रसङ्गः ॥ १६ ॥
+
+**Translation of the verse**
+
+A conclusion is inferred in a disputed subject only in the form in which it is invariably observed in accepted positive examples. Consequently, an agent inferred for disputed products such as earth must possess karma and the other conditions associated with known agents. It is no reply that the inference is impossible whether such an agent has been established or not: the unacceptable consequence is applied to earth and the other admitted subjects, where the probandum would carry the concomitant features of the positive examples. Deny this and reductio reasoning would fail everywhere.
+
+**Translation of Vedānta Deśika's commentary**
+
+Some logicians summarize numerous inferences thus:
+
+> कार्यायोजनधृत्यादेः पदात्प्रत्ययतः श्रुतेः । वाक्यात्संख्याविशेषाच्च साध्यो विश्वसृडविदव्ययः ॥
+
+‘From being an effect, arrangement, support, and other grounds; from words, knowledge, the Veda, sentences, and particular numerical structures, the imperishable, intelligent Maker of the world is to be proved.’ Regarding the inferences that claim positive concomitance, the author explains their common defect with “the thing to be proved.” “In the positive example” means “established as pervaded by the proposed reason in a specified character.” “In the disputed subject too” means that one cannot infer fire on a mountain while simply discarding the fire's heat. If it is said that heat is established by its later observation even when the fire is hidden, consider lotus leaves that crackle from frost: if one infers a latent fire in their vicinity to explain the crackling, its heat is not subsequently established. Nor may one infer a non-hot fire there, because that would no longer explain the crackling in the appropriate way. Were there a kind of fire that could cook without being hot, why not instead infer that the snow, present and absent together with the phenomenon, is the cooking agent? The invariant features of a known effect's explanation cannot be discarded arbitrarily.
+
+Having recalled the general principle, the author states the unwanted consequence in “consequently.” If the status of earth, grass, and the like as products establishes a maker, that maker would possess a body, instruments, karma, and the other conditions concomitant with makers in accepted examples. But this is not what the theistic logician admits. Thus the inference leads to something unacceptable; rejecting those conditions destroys the intended proof.
+
+The opponent raises a challenge. A reductio, like inference, must have an established subject: otherwise where can the alleged implication be predicated, and to what could the unwanted conclusion attach? If God is already known without a body, an inference attributing bodily conditions is inconsistent with that prior knowledge. If God is not established, there is no locus for the reductio. The author anticipates this with “this ...” and answers “no,” since the locus of our counter-argument is the very subject that the opponent himself accepts for his inferential reason. “In the subject earth ...” explains it: we are not starting with God as a pre-established subject. In that case the dilemma of His existence or nonexistence might arise. Nor are we independently inferring a bodily maker for earth and grass by causality alone, for such an inference might fail in respect of grass and would not constitute the intended counter-argument. Rather, earth and other things are the common, accepted subject, and we show that, once the opponent's proposed predicate ‘having a maker’ is attached, the concomitant conditions of a known maker must follow. Thus no contradiction arises.
+
+If the opponent demands that a reductio refer directly to the precise thesis advanced by the opposing party, it would destroy the very practice of drawing unacceptable consequences. If one accepts the particular thesis of the opponent, there is no conflict to expose; if one excludes it, the reductio would lack its target. On either horn, such an objection abolishes the technique itself (verse 16).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 16 — The 'world is an effect, therefore it has a maker' inference (scans 197–198)**
+
+The standard Naiyāyika argument runs:
+
+> **पृथिव्यादिकं सकर्तृकं कार्यत्वात् घटवत्।**
+>
+> “Earth and the like have a maker, because they are effects, like a pot.” [Normalized statement of the inference discussed in the Kannada commentary.]
+
+The author examines the actual scope of the **invariable connection (*vyāpti*)** established by its example. We observe that a pot is made by a potter, but the potter is an embodied agent with limited knowledge, dependence on materials and implements, and activity conditioned by previous karma. If the proponent transfers the pattern of the observed example to the entire world, why should the inferred maker be utterly unlike the observed maker with respect to dependence on karma? A maker resembling the known class of producers, rather than an unconditioned divine creator, is what the example would most naturally warrant.
+
+The Naiyāyika may protest that one cannot attribute karmic dependence to an inferred Īśvara without first either accepting his existence, in which case the inference should not be rejected, or denying his existence, in which case no such subject remains for predication. The reply explains the structure of **counterreasoning (*tarka*)**. The critic may conditionally accept an opponent's claim for the sake of argument and show that, given the opponent's proposed ground and comparison, unwanted consequences follow. This does not require the critic to assert the opponent's claim as an established truth. Otherwise no argument could expose defects in a rival inference. The example of the potter can accordingly be used against the attempted proof: the properties known in the example are not selectively available to establish an omniscient and karma-free maker. This completes verse 16.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.16 — An affirmative inference would make the inferred creator resemble embodied makers**
+
+**Sanskrit mūla**
+
+> साध्यं यादृक् सपक्षे नियतमवगतं, स्याद्धि पक्षेऽपि तादृक्  
+> तस्मात् कर्मादियुक्तः प्रसजति विमते कार्यताद्यैस्तु कर्ता ।  
+> एतत् तत्सिद्ध्यसिद्ध्योर्न घटत इति न, क्ष्मादिपक्षे सपक्ष-  
+> व्याप्ताकारप्रसङ्गात्, तदनुपगमने न क्वचित् स्यात् प्रसङ्गः ॥ १६ ॥
+
+**English translation of the verse**
+
+Whatever form the probandum is invariably known to possess in the positive example must likewise belong to it in the inferential subject. Therefore, if a maker is inferred for disputed objects such as the earth from reasons such as their being effects, that maker would have to possess karma, a body, and the other features found in familiar makers. It will not do to say that this objection fails whether the Lord is already established or not: once the pervasion is learned from the positive example, the same qualifying form of the probandum threatens to carry over to the earth and the other subjects; and if that principle is refused, analogous consequences could never be drawn in any inference.
+
+**English translation of the commentary**
+
+This verse points out a difficulty in Udayanācārya's well-known verse:
+
+> कार्यायोजनधृत्यादेः पदात् प्रत्ययतः श्रुतेः ।  
+> वाक्यात् संख्याविशेषाच्च साध्यो विश्वविदव्ययः ॥
+
+“The imperishable knower of the universe is to be established from effect, combination, support, word, cognition, revelation, sentence, and particular number.”
+
+That verse contains several proposed inferences for Īśvara. Here Svāmi criticizes those that are *anvayin* or affirmative inferences - inferences in which the pervasion between the reason and the probandum is learned from their observed co-presence in positive examples.
+
+**Syntactical explanation.** In a **सपक्ष**, a positive example possessing both the reason and the property to be proved, whatever **साध्यम्**, probandum, is **यादृक् नियतमवगतम्**, known invariably in a particular qualified form, must be known **पक्षेऽपि तादृक्**, in that same qualified form in the subject of inference as well. **तस्मात्**, therefore, when one infers **कर्ता**, a maker, in disputed entities such as earth, mountains, and oceans **कार्यताद्यैः**, from effecthood and similar reasons, the inferred maker would become **कर्मादियुक्तः**, endowed with karma, body, limbs or instruments, and other characteristics observed in familiar makers.
+
+One cannot escape by saying: “This consequence does not arise either if Īśvara is already established or if He is not established.” In the inferential subject, earth and the rest, **सपक्षव्याप्ताकारप्रसङ्गात्**, the form in which the probandum was grasped in the positive example threatens to be carried over. If one refuses this transfer altogether, then **क्वचित् प्रसङ्गो न स्यात्**, no analogous consequence could ever legitimately be drawn from an example in any inferential reasoning.
+
+Udayanācārya seeks to establish Īśvara through reasons such as *kāryatva*, being an effect. A pot, for example, is an effect and has a potter as its maker; similarly, the universe, being an effect, must have a maker. The logicians nevertheless wish the inferred maker of the universe to differ sharply from ordinary makers: unlike the potter, He is supposed to have no karmically produced body and no bodily organs.
+
+Svāmi's objection is that the same positive examples from which the relation between effecthood and a maker is learned present the maker as embodied and equipped with instruments, and as a finite agent connected with prior conditions and actions. If the example is what teaches us what sort of entity the *sādhya* “maker” is, on what basis may all those observed qualifications be discarded precisely when the maker of the world is inferred? If the familiar potter is the model through which “having a maker” becomes inferentially intelligible, the inferred cosmic maker threatens to inherit the potter's relevant features, including embodiment.
+
+Consider a standard inference from smoke to fire on a mountain. We learn the smoke-fire pervasion in places such as a kitchen. There the fire is also known as hot. When fire is later inferred on the mountain, we do not suppose that the inferred fire is somehow non-hot merely because heat was not separately included in the verbal statement of the inference. The fire that is established is fire of the same relevant kind as that encountered in the examples.
+
+One might say: “Heat is not an object of the inference; only fire is inferred.” But even this cannot simply sever all connection with the observed nature of fire. Suppose dry grass is seen with a pattern that allows one to infer the presence of an unseen fire responsible for drying it. If one permitted the inferred fire to be non-hot, the very explanatory connection between fire and drying would collapse. In a snowy place, if there were no hot fire, the drying of the grass could not occur. Thus it is incorrect to claim that when an unseen fire is inferred, its heat is wholly irrelevant or unknown in principle.
+
+Likewise, if the maker inferred from effects is learned through examples of embodied makers, the inference does not automatically yield the bodiless, karma-free Īśvara desired by the logician. That is the burden of Svāmi's criticism.
+</details>

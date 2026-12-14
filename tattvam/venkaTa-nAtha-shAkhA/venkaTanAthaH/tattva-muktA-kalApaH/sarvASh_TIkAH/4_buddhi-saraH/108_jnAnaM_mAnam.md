@@ -242,3 +242,64 @@ title = "108 ज्ञानं मानम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.333. Buddhi-sara, verse 108**
+
+**Mūla — Devanāgarī**
+
+> ज्ञानं मानं स्वतश्चेत्कथमिव विशयः कस्यचित्क्वापि भावी  
+> मीमांसा चानपेक्ष्येत्यसदुपधिकृताकारशङ्कोपपत्तेः ।  
+> नेत्रालोकादिनीतेर्भवति च निगमोऽप्यत्र मीसांसयाऽर्थी  
+> हेतूनां साध्यसिद्धौ सहकृदनुविधिर्हेतुभावं न हन्ति ॥ १०८ ॥
+
+**Translation of the verse**
+If cognition is intrinsically valid, how could anyone ever doubt its validity, and why would inquiry be required? This objection is groundless, since a cognition may be suspected of bearing a distortion caused by special conditions. Just as the eye, naturally competent to apprehend visible things, nonetheless needs light and other auxiliaries, scripture needs Mīmāṃsā in ascertaining its meaning. The dependence of causes upon cooperating conditions does not destroy their being causes.
+
+**Translation of Vedānta Deśika's commentary**
+The opponent asks: if cognition is valid by its very nature, there should never be doubt whether a particular cognition is valid or invalid. Systematic investigation (*Mīmāṃsā*) would thus be unnecessary. The verse rejects the inference with “Unsound.” Although validity is natural, one may legitimately suspect that a special condition has introduced an erroneous feature. Mīmāṃsā is needed to eliminate such doubts about a particular cognition, rather than to manufacture an intrinsic correctness that was otherwise absent.
+
+The analogy is the eye. It is by nature a means of knowing colors and visible forms, yet its effective operation frequently depends on the presence of light and similar assisting factors. In the same manner the Veda can be naturally authoritative while the precise determination of its intended meaning still calls for interpretive investigation. Thus “The Veda too seeks Mīmāṃsā” expresses a need for assistance, not a denial of basic validity.
+
+This is not peculiar to means of knowledge. Causes generally may require the cooperation of other causes for their effects to be produced. Their need for such cooperation does not remove their own causal character. The verse concludes by explicitly affirming that an assisting condition's participation in establishing the result does not negate the genuine efficacy of the principal cause. Thus ends the rebuttal of reasoning alleged to contradict the doctrine of intrinsic validity (108).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 108 — Doubt and hermeneutics do not cancel intrinsic validity**
+
+**Objection:** If knowledge is naturally valid, why does uncertainty arise concerning the Veda or concerning a particular apprehension? Why are methods of interpretation necessary?
+
+**Reply:** Even when an eye is by nature an instrument for apprehending color, it requires light. Without light it cannot manifest visible form, but its dependence on illumination does not strip it of the status of a visual faculty. Likewise a person may possess the ability to write yet require a pen. The necessity of a cooperative condition for exercising a power does not negate the power itself. Scriptural investigation supplies clarification, resolves difficulties, and determines the intended connection of expressions; it need not be the ultimate source of the Veda's validity.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.108 — Intrinsic validity does not eliminate doubt or the need for Mīmāṃsā**
+
+**Sanskrit mūla**
+
+> ज्ञानं मानं स्वतश्चेत् कथमिव विशयः कस्यचित् क्वापि भावी  
+> मीमांसा चानपेक्ष्येत्यसदुपधिकृताकारशङ्कोपपत्तेः ।  
+> नेत्रालोकादिनीतेर्भवति च निगमोऽप्यत्र मीमांसयाऽर्थी  
+> हेतूनां साध्यसिद्धौ सहकृदनुविधिः हेतुभावं न हन्ति ॥ १०८ ॥
+
+**English translation of the verse**
+
+If cognition is valid of itself, how can anyone ever entertain doubt, and would not Mīmāṃsā become unnecessary? This objection is unsound, because doubt can arise concerning a mode produced or distorted by an adventitious condition. Moreover, just as sight requires light and other auxiliaries, the Veda too may require Mīmāṃsā in this respect. A cause’s dependence upon a co-operating condition for the accomplishment of its effect does not destroy its causal status.
+
+**English translation of the commentary**
+
+The Naiyāyika objects: if a cognition presents its own validity at the same time that it presents its object, how can doubt about that cognition ever arise? And if Vedic cognition is already intrinsically valid, why would the discipline of Mīmāṃsā be needed to settle doubts and disputes about Vedic passages?
+
+The reply is that intrinsic validity does not make every later doubt psychologically impossible. A cognition may arise as veridical, yet a subsequent awareness of possible defects, unusual conditions, or competing interpretations may generate doubt about some feature of what was cognized. Thus the validity first presented can itself later become the object of doubt.
+
+Mīmāṃsā has the role of removing such secondary uncertainty by examining the causal and contextual conditions of Vedic cognition. It does not manufacture truth from outside.
+
+The relation is compared to vision. The eye is the principal organ of visual cognition, but it may require light and other auxiliary conditions. Its need for auxiliaries does not mean that the eye ceases to be the visual organ. Likewise, the Veda is the principal source of knowledge in its proper domain, while Mīmāṃsā serves as an auxiliary for resolving interpretive doubts and excluding apparent defects.
+
+A principal cause does not lose its causal nature merely because it operates together with a co-cause. The potter remains a cause of the pot even though clay, stick, wheel, and other auxiliaries are required. Hence *svataḥ-prāmāṇya* is fully compatible with disciplined scriptural inquiry.
+</details>

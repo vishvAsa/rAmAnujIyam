@@ -424,3 +424,108 @@ title = "010 नाथैरुक्ता यथार्था"
 
 [[चरमों|चरमां]] सम्प्रतिष्ठां व्यवहार-विसंवाद-निदानाम् इत्य् अर्थः ॥ १२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.235. Buddhi-sara, verse 10**
+
+**Mūla — Devanāgarī**
+
+> नाथैरुक्ता यथार्था विमतमतिरपि न्यायतत्त्वे तदेतद्भाष्येऽनूक्तं तदत्र व्यवहृतिरुभयी बाधिताबाधिताख्या ।  
+> शुक्तौ रूप्यं प्रभाम्भः श्रुतिनयवशतः स्वाप्नमप्यस्तु सत्यं  
+> योग्यायोग्यादिभेदाग्रह इह चरमां गाहते संप्रतिष्ठाम् ॥ १० ॥
+
+**Translation of the verse**
+
+Even a disputed cognition was declared to be true by our masters in the *Nyāya-tattva*; that position was also reported in the *Bhāṣya*. Here practical dealings are twofold: those contradicted and those not contradicted. Let the silver in nacre, water in a sunbeam, and even a dream-object be real according to scriptural reasoning; the failure to apprehend the difference between what is suitable and what is unsuitable, and analogous distinctions, is what finally accounts for failed transactions.
+
+**Translation of Vedānta Deśika's commentary**
+
+Of the two positions just described, the author declares the second to be the position received through the lineage, beginning with “by the masters.” A “disputed cognition” is the awareness of silver in nacre and the like. In the *Nyāya-tattva*, in its treatment of erroneous cognition, the masters determine by such expressions as
+
+> षष्ठी चेयं ख्यातिर्यथार्थख्यातिः ।
+>
+> “And this sixth theory of appearance is the theory of true apprehension,”
+
+that such awareness is to be understood as true in the sense specified. The author of the *Bhāṣya* likewise reports this view:
+
+> अथवा यथार्थं सर्वविज्ञानमिति वेदविदां मतम् ।
+>
+> “Alternatively, those who know the Veda hold that every cognition is true.”
+
+How, on this account, are the distinctions between valid and invalid cognitions to be maintained? The reply is “practical dealings.” A cognition causing conduct that is subsequently frustrated is conventionally termed invalid or delusive. In the familiar case of seeing a jewel's radiance and acting as though the jewel were there, a successful transaction may depend on circumstances other than the cognition as such. A cognition giving rise to a transaction that is not defeated is called a valid cognition. Even when one sees an object correctly, practical action may sometimes fail through its removal or another intervening cause, as in examples involving birds or bubbles. The labels therefore follow the success or frustration of the relevant dealings, not the absolute absence or presence of an object.
+
+The *Bhāṣya* also speaks of silver being present in a piece of nacre through similarity, of water being present in a mirage through the doctrine of the fivefold combination of elements (*pañcīkaraṇa*), and of chariots and other dream objects being genuine, specially produced objects. To explain how invalidity may still be spoken of when the object is real, the author repeats these teachings: “silver in nacre, water in the sun's rays, and what appears in a dream.” “Water in the radiance” refers to the water perceived in the shimmering light of the sun; “the dream-object” means a dream chariot and so forth.
+
+In these cases there is no need to say that a cognition of one kind of thing is actually a cognition of a wholly different kind; nor does failure to discriminate something belonging to a different class as such cause the action. But within the very same recognized class, failure to discriminate what is **fit for one's purpose** from what is **unfit** may produce an unsuccessful undertaking. That is why the verse names the non-apprehension of differences such as suitability and unsuitability. Silver present in nacre is not fit for making an ornament; water present in a mirage is not fit for bathing or irrigation. Failure to recognize the distinction between the unsuitable instance and a suitable one makes the action fruitless. Similarly, dream wealth, parents, and other things resembling those seen during waking cannot fulfil the expectations directed at their waking counterparts. “And the like” includes differences between what has been lost and what has not been lost. Such non-apprehension is thus the ultimate explanation of **practical disappointment**, which gives rise to the conventional designation of invalid cognition. Thus ends the explanation of the realistic account of erroneous appearance (verse 10).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 10 — Realistic cognition and failure to apprehend differences**
+
+**Independent Sanskrit root verse (Devanāgarī transcription; source variants uncollated):**
+
+> नाथैरुक्ता यथार्था विमतमतिरपि न्यायतत्त्वे तदेतद्भाष्येऽनूक्तं तदत्र व्यवहृतिरुभयी बाधिताबाधिताख्या । शुक्तौ रूप्यं प्रभाम्भः श्रुतिनयवशतः स्वाप्नमप्यस्तु सत्यं योग्यायोग्यादिभेदाग्रह इह चरमां गाहते संप्रतिष्ठाम् ॥ १० ॥
+
+**English translation of the root verse:** The masters teach that even a disputed cognition concerns something real, a position explained in *Nyāya-tattva* and reiterated in the *Bhāṣya*. What differs is whether the consequent judgment is canceled or remains uncanceled. Silver perceived in nacre, water in a mirage, and dream phenomena can be treated as real in the relevant qualified sense; error finally consists in failing to distinguish suitable from unsuitable conditions and particulars.
+
+**Kannada Subodhinī exposition (earlier working English rendering):**
+
+
+If theories of erroneous appearance resolve themselves into these basic alternatives, what becomes of the teaching accepted in this tradition that **all cognition is, in its own proper aspect, concerned with something real** (*yathārtha-khyāti*)? The commentator explains that the view of Nathamuni in the *Nyāya-tattva* and the teaching of Rāmānuja's *Śrī-bhāṣya* are not opposed to the explanation based upon failure to apprehend a relevant difference.
+
+The teaching is expressed by the formula:
+
+> **यथार्थं सर्वविज्ञानम्।**
+>
+> Every cognition has a real object or basis.
+
+Even so, transactions founded upon cognition remain of two kinds: those later defeated as unsuitable and those not defeated. How can this be, if cognition always has a real basis? The answer is that some of the contents involved in erroneous apprehension need not be sheer nonexistent objects. The commentary appeals to the reality of constituent aspects associated with apparent silver in mother-of-pearl, to phenomena such as reflected or shimmering water, and to dream objects known through scriptural teaching. The existence of a real feature does not guarantee that the practical identification and transaction built upon it are correct.
+
+A shell and a piece of silver suitable for making an ornament differ significantly. Even if an aspect described as silver is present in or associated with the shell under the accepted theory of elements, that shell cannot be worked into an ornament in the manner of silver purchased from a jeweler. Failing to apprehend this relevant distinction, the person treats the shell as the suitable silver and acts accordingly. The resulting transaction is called erroneous because the **practically decisive difference** has not been recognized. Thus the account ultimately involves *agraha*, nonapprehension, and in this sense can be described as a theory in which cognition has a real basis while failure to discern difference leads to error.
+
+The commentator adds that rejecting every real basis of erroneous attribution would make familiar identifications involving body and self difficult to explain. Their close association supplies a basis for the experience “I am the body,” but that experience is corrected when their genuine relation is distinguished. Therefore the accepted theory accounts for erroneous practice through a real presentation combined with an omission of the distinguishing condition, not through the creation of an absolutely unreal object.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.10 — Our tradition accepts the truth of all cognition, yet explains frustrated behavior**
+
+**Sanskrit mūla**
+
+> नाथैरुक्ता यथार्था विमतमतिरपि न्यायतत्त्वे, तदेतत्  
+> भाष्येऽनूक्तं, तदत्र व्यवहृतिरुभयी बाधिताबाधिताख्या ।  
+> शुक्तौ रूप्यं प्रभाम्भः श्रुतिनयवशतः स्वाप्नमप्यस्तु सत्यम्  
+> योग्यायोग्यादिभेदाग्रह इह चरमां गाहते संप्रतिष्ठाम् ॥ १० ॥
+
+**English translation of the verse**
+
+In the *Nyāyatattva*, Nāthamuni declared even the disputed cognition to be veridical, and this was reiterated in the Bhāṣya. Thus what is twofold here is not cognition itself but behavior, called frustrated and unfrustrated. Let the silver in shell, the water in radiance, and even dream-objects be real, in accordance with scripture and reasoning based upon it. In cases called error, the decisive ground is failure to apprehend the difference between what is fit and what is unfit for the intended function and similar distinctions.
+
+**English translation of the commentary**
+
+Of the two positions introduced in the preceding verse, the second is the one accepted in our tradition. Prābhākaras say that all cognition is true; our position too holds that cognition as such is veridical. This verse explains that the Prābhākara tendency is, in this respect, closer to our tradition, while also showing where our doctrine differs from theirs.
+
+**Syntactical explanation.** **नाथैः**, by Śrī Nāthamuni, in the work *Nyāyatattva*, **विमतमतिरपि यथार्था उक्ता**, even the cognition disputed as erroneous was declared to be veridical. **तदेतत् भाष्ये अनूक्तम्**, the same teaching was repeated in the Śrībhāṣya. Therefore what is twofold here is **व्यवहृतिः**, conduct or practical activity, classified as **बाधित** and **अबाधित**, frustrated and unfrustrated. The “silver” in a shell, the “water” in sunlight, and even objects experienced in dream may all be real, on the basis of scripture and reasoning that follows scripture. What ultimately accounts for failed conduct is **योग्यायोग्यादिभेदाग्रहः**, failure to apprehend the distinction between an object capable of performing the intended function and one incapable of it, and related distinctions.
+
+Śrī Nāthamuni taught in the *Nyāyatattva* that even a cognition leading to mistaken action is in itself a cognition of what is real. The Prābhākaras say all cognition is veridical. They explain a silver-seeker's movement toward shell through memory of silver, perception of the object before him, and non-apprehension of the difference between that object and silver.
+
+Our doctrine likewise holds that there is no intrinsically false cognition. In a shell there are, because of the Vedic process of *trivṛtkaraṇa*, components belonging to the fiery element, and hence components corresponding to silver. These components are present only in small measure; the greater part of the presented object consists of the shell's own constituents. Under defective conditions, the shell-components are not apprehended, while the silver-associated components are apprehended, and the usage “this is silver” arises. The presented object cannot be used to make the vessels and other products for which substantial silver is suitable. Because the perceiver has failed to apprehend that it is unfit for the desired function, he reaches for it. Thus a cognition that leads to frustrated conduct is conventionally called “error.” The cognition itself may be veridical, yet it becomes the cause of an unsuccessful or inappropriate practical response.
+
+The *Sarvārthasiddhi* says:
+
+> उक्तपक्षद्वये द्वितीयस्य सांप्रदायिकत्वमाह
+
+“Of the two positions stated, he declares the second to be the position of the tradition.”
+
+That is, the second position, resembling the Prābhākara account in its insistence on the veridicality of cognition, is accepted in our tradition. Yet there remains an important difference. In our view the cognition “this is silver” is one cognition and is veridical. In the Prābhākara view there are two cognitions—the present perception and a memory of silver—which are not discriminated from one another. The commentator notes that this distinction has been explained elsewhere in his work *Yathārthakhyātinirūpaṇam* on the basis of the works of the earlier Ācāryas.
+
+By the Vedic doctrine of *trivṛtkaraṇa*, a shell, which is predominantly earthy, contains some components of fire, and therefore some silver-related constituents. Similarly, sunlight contains water-components. Objects perceived in dreams are entities produced by Bhagavān for that particular person and that particular time, and are therefore real as dream-objects. Thus the cognition of silver in shell, water in a shining appearance, and dream-objects can all be veridical.
+
+Why then do we call the cognition “this is silver” in the shell a *bhrama*, an error? Because, although it is veridical in apprehending genuinely present silver-related constituents, it fails to apprehend the much larger shell-component. The cognition does not become false merely because it selects the fiery or silver-related component. What is later frustrated is the conduct based upon it: the object cannot perform the practical functions expected of substantial silver.
+
+The phrase **योग्यायोग्यादिभेदाग्रहः** therefore means “failure to apprehend the difference between the object that is capable of producing the intended result and the object that is incapable of doing so.” A veridical cognition combined with such failure to discriminate is called *akhyāti-yukta-yathārtha-jñāna*, a veridical cognition accompanied by non-apprehension. This non-apprehension is the principal cause of the defect in practical conduct. The principle known as **प्राप्ताप्राप्तविवेकः**, discrimination between what has actually been obtained and what has not, is also relevant here.
+</details>

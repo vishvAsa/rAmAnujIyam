@@ -1147,3 +1147,140 @@ title = "039 सूक्ष्माण्येकादशाक्षाण�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.39. The subtle, limited nature of the eleven senses**
+
+**Mūla — Devanāgarī**
+
+> सूक्ष्माण्येकादशाक्षाण्यपि न यदि कथं देहतो निष्क्रमादिश्चित्ताणुत्वे तु सर्वेन्द्रियसमुदयने धीक्रमोऽप्यस्तु मानम् ।
+> वृत्त्याऽक्ष्यादेर्दवीयः प्रमितिजनकता वृत्तिराप्यायनार्थैः भूतैर्जातः प्रसर्पः श्रुतिमितमपि चानन्त्यमेषां स्वकार्यैः ॥ ३९ ॥
+
+**Translation of the mūla**
+
+All eleven senses are subtle and spatially limited; otherwise how could they leave the body and perform the other movements ascribed to them? In the case of the mind, let the succession of cognitions, even when all the senses are present, also serve as evidence of its minuteness. Through an operation or extension the eye and other organs bring about awareness of distant things: an operation is an expansion produced by elements that nourish them. Even the infinitude declared of the senses in scripture is to be understood through the extent of their respective functions.
+
+**Translation of the author's commentary**
+
+Some have claimed that the mind, unlike the other senses, is eternal. That position is dismissed by the scriptural declaration that the senses originate. Once it is established that the mind is a transformation of a portion of primordial matter, inferential claims of its all-pervasiveness are also contradicted. Consider the arguments that mind is all-pervasive because it is an ever-touchless substance, because it is the seat of conjunction serving as a non-inherent cause of knowledge, or because, being eternal, it is a substance that does not produce another substance, as the self allegedly is. These arguments are hardly appropriate against those who maintain that the self itself is atomic.
+
+Moreover, neither mind nor self is shown to be the locus of conjunction as a non-inherent cause of knowledge, since we shall establish the eternality of knowledge. In the argument resting on eternity and non-production of another substance, the qualification “eternal” is contradicted by the revealed production of the mind. The other side's “not producing a substance” means not producing a composite whole; in our system that description holds even of atoms. Nor does the argument “because mind is a substance always devoid of specific qualities, like time” apply to the followers of the Upaniṣads: they recognise the mind as a substance belonging to the three-guṇa order and therefore as possessing such specific qualities as *sattva*. If its all-pervasiveness is inferred from recollections of faraway objects, these follow adequately from the proximity of recollective impressions to earlier experience. The remaining arguments are met in a similar way.
+
+Accordingly the author endorses, with the word “subtle,” the non-pervasiveness intended by the aphorism:
+
+> अणवश्च ।
+
+“And they are minute.”
+
+He establishes this by mentioning a consequence that would be impossible on the rival account, in “otherwise, how could ... ?” The rival inferences do not eliminate the alternative explanation, for the functions observable at different locations can be accounted for by the movement of the mind, just as by that of other senses. Scripture and traditional teaching speak of one who “departs” and of “whatever body he acquires”:
+
+> तमुत्क्रामन्तम् ।
+
+“Him, as he departs.”
+
+> शरीरं यदवाप्नोति ।
+
+“Whatever body he acquires.”
+
+The word “and so forth” covers travel, the obtaining of another body, and arrival and departure. We do not, however, establish that all the senses are atomic in exactly the same way as the individual self. If they were, how could hearing and the other organs occupy multiple seats, or touch and taste extend through broad regions? Even if minuteness is accepted, expansion must be admitted, whether through the capacity for growth, a special operation, or accumulation of nourishing material. Otherwise a tactile sense belonging to an ant could not acquire the necessary breadth on entering the body of an elephant; conversely it must contract on passing from an elephant into a tiny insect. In the case of the mind, even atomic minuteness is compatible with contact with objects by suitable intermediary instruments.
+
+The author also accepts, for the purpose of opposing the all-pervading mind, the rival proposition:
+
+> युगपज्ज्ञानानुत्पत्तिर्मनसो लिङ्गम् ।
+
+“The non-arising of cognitions simultaneously is a mark of the mind.”
+
+This is expressed by “when the mind is minute.” Even with all the external senses complete, during engrossed attention their distinct cognitions do not occur simultaneously. In such an example as eating a long fried pastry, their sequence must similarly be inferred from the phenomenon of concentration. This ordered series presupposes an additional causal factor that acts successively. There is no reason to introduce differences of unseen merit and demerit, since observed conditions already perform the needed explanatory work; otherwise any number of gratuitous explanations could be offered. Where nothing obstructs them, observed conditions brought into operation by the unseen causal factor regularly produce their appropriate effects.
+
+If this additional cause were all-pervasive, it would be connected simultaneously with many senses, and knowledge of all five classes of objects would arise at once. The same consequence follows if it is coextensive with the body. No evidence supports assigning it some intermediate size smaller than the body but greater than an atom. Suppose the all-pervasive mind acts only as delimited by a particular bodily member. If it remains motionless, no action should occur elsewhere; if that operative delimitation moves rapidly, it is much better to accept a separate and minute mobile mind than to introduce an entirely superfluous all-pervading one. If every bodily part in turn is its delimiting condition, the same objections return, with additional theoretical burden.
+
+A further question arises: if the senses are situated inside the body, how do sight and hearing apprehend distant things? The answer is “through an operation,” that is, through contact established by their operation or extension. An objector says: if the operation is the organ's own substance, what is confined to the body cannot exist far away; and if it is merely a property, a property cannot extend beyond its possessor. The verse explains “operation” as an extension generated through nourishing elements. Alternatively, “with elements” can be construed as an accompanying agency, like the statement that someone sees “by means of scouts.”
+
+By strained reasoning one might insist that the senses function without coming into contact with their objects. But the natural sense of scriptural expressions such as:
+
+> दिवीव चक्षुराततम् ।
+
+“The eye extended, as it were, into the heavens,”
+
+is not to be violated without a countervailing reason. Hence contact through an operation is accepted. The commentary on the aphorisms also discusses the movement of ocular rays and their obstruction.
+
+But scripture calls the senses *prāṇas* and says:
+
+> सर्व एवानन्ताः ।
+
+“All indeed are infinite.”
+
+Should their pervasiveness not be derived from that saying? The verse replies “infinitude as established by scripture through their functions.” As the commentary on the aphorisms states:
+
+> हृदयस्थानां चेन्द्रियाणां तत्तन्नाडीभेदैस्तत्तत्प्रदेशविशेषप्रसर्पात् तत्रतत्र कार्यकरत्वं चावधातव्यम् ।
+
+“One should understand that the senses, located in the heart, operate at particular places by extending along their corresponding distinct channels.”
+
+Since scripture states that all the *prāṇas* depart, nothing here compels their number to be diminished. Expressions such as “with the mind as the sixth” can simply exclude a smaller enumeration, rather than exclude the organs of action. Those who teach that the organs of action are produced and destroyed afresh in each body and that they have no individual and collective states are thereby refuted. Here ends the determination of the subtle nature of the senses.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 39 — The minute extent of the senses and the capacity to apprehend distant objects (scans 62–63)**
+
+**Translation of the Subodhinī.** Each of the eleven senses is of minute or atomic extent (*aṇu-parimāṇa*). Were it instead of a medium, bodily magnitude, it would perish along with the gross body; were it all-pervasive (*vibhu*), it would be unable to depart from the body by movement when the embodied self leaves at death. The scriptural and reasoned account of departure is therefore consistent with minuteness.
+
+In the particular case of mind, further evidence is supplied by the sequential character of cognition. The five external senses may be in simultaneous contact with their respective objects, yet a person does not apprehend every object through all of them in one undivided cognitive event. Cognitions arise successively. This is intelligible if the mind is minute and relates to one sense faculty and its object at a time, rather than simultaneously establishing operative connection with every sense. Thus succession in cognition confirms the minuteness of mind.
+
+A question arises about the distance of objects. If the eye and other senses are minute, how can they apprehend things situated far away? The answer employs *vṛtti*, a particular outward operation or extension dependent on the elemental factors that sustain the senses. Although the sense faculty itself is minute, its appropriate supporting element mediates an outward reach toward its object, and it produces the relevant accurate cognition through that operation. Where scripture speaks of the senses in terms suggestive of unbounded extension, this is to be understood with reference to the far-reaching scope of their functions, not as an assertion that each faculty possesses literal all-pervasive spatial magnitude. This concludes verse 39.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.39 — The eleven senses are subtle, not all-pervasive**
+
+**Mūla**
+
+> सूक्ष्माण्येकादशाक्षाण्यपि न यदि कथं देहतो निष्क्रमादिः ? चित्ताणुत्वे तु सर्वेन्द्रियसमुदयने धीक्रमोऽप्यस्तु मानम् ।  
+> वृत्त्याक्षादेर्दवीयः प्रमितिजनकता वृत्तिराप्यायनार्थैः भूतैर्जातः प्रसर्पः श्रुतिमितमपि चानन्त्यमेषां स्वकार्यैः ॥ ३९ ॥
+
+**Translation of the verse**
+
+All eleven senses are subtle; otherwise how could their departure from the body and related movements occur? The sequential occurrence of cognitions even when all senses are engaged may be admitted as evidence that mind is atomic. The eye and other senses produce knowledge of distant things through their activity; such activity is the extension brought about with the aid of nourishing elements. The boundlessness attributed to them in scripture is measured by their functions.
+
+**Translation of the commentary**
+
+The preceding verse established that there is a plurality of senses. Here Svāmi explains their subtle nature. Our doctrine recognizes eleven senses, all of which are atomic (*aṇu*) in the relevant sense, that is, too subtle to be seen directly by the eye. They depart from the body when the living self departs. Scripture says:
+
+> तमुत्क्रामन्तं प्राणोऽनूत्क्रामति, प्राणमनूत्क्रामन्तं सर्वे प्राणा अनूत्क्रामन्ति ।
+
+“When he departs, the vital breath follows him; when the vital breath departs, all the vital functions follow it.”
+
+The second occurrence of *prāṇa* in the plural refers here to the senses. Thus the vital breath follows the self, and the senses in turn accompany the vital breath. If the senses were all-pervasive (*vibhu*), departure would be impossible. How could something already present everywhere depart from one region? If instead they were of intermediate or grossly extended measure (*madhyama-parimāṇa*), that would contradict the sūtra:
+
+> अणवश्च ।
+
+“And they are atomic.”
+
+The Nyāya system also establishes the atomic nature of the mind, using the aphorism:
+
+> युगपज्ज्ञानानुत्पत्तिर्मनसो लिङ्गम् ।
+
+“The non-arising of simultaneous cognitions is an inferential sign of the mind.”
+
+Even when more than one sensory organ is in contact with its object, only one corresponding cognition ordinarily arises at a time. The logicians explain this by saying that knowledge is produced by the particular sense with which mind is connected. Because mind is atomic, it cannot be joined simultaneously in the required manner to two senses. Were it not atomic, such a simultaneous connection could occur and two cognitions might arise together. We need not object to this argument for the minuteness of mind.
+
+**Question.** If the senses are atomic, how does the eye know distant objects? The eye remains within the body and does not itself travel bodily to the remote thing.
+
+**Answer.** It does so through the activity or extension (*vṛtti*) of the sense. Even though the senses themselves are subtle, aided by the corresponding elements such as fire, their functioning makes distant objects known. Svāmi defines *vṛtti* as:
+
+> आप्यायनार्थैर्भूतैर्जातः प्रसर्पः ।
+
+“An extension or spreading brought about by elements that serve the purpose of supporting and nourishing [the sense].”
+
+Because the eye is minute, it requires appropriate auxiliary support in its operation. Its corresponding elemental support, fire or radiance, sustains the eye's ability to establish contact with an object. That extension is called its *vṛtti*, so there is no contradiction between atomic sense and remote perception.
+
+**Question.** Scripture says **सर्व एवानन्ताः**, “All indeed are unlimited,” with reference to the senses. How can they then be atomic?
+
+**Answer.** Their scripturally stated infinity is not spatial omnipresence. It refers to the absence of a fixed limit to the range or number of their functions and effects. The sense faculty is not itself universally extended; its operations can concern indefinitely many things. This is the meaning of the attribution of *anantatva*.
+
+In grammatical order: **एकादशाक्षाण्यपि सूक्ष्माणि**, all eleven are subtle; **यदि न**, otherwise; **देहतः निष्क्रमादिः कथम्**, how could departure from the body and entrance into another body occur? **चित्ताणुत्वे ... धीक्रमोऽपि मानम् अस्तु**, let the sequence of cognitions despite the engagement of the senses be accepted as evidence for mind's atomicity. **अक्ष्यादेः दवीयः प्रमितिजनकता वृत्त्या**, the eye and other faculties produce correct cognition of remote things through their *vṛtti*. **आप्यायनार्थैः भूतैः जातः प्रसर्पः वृत्तिः**, the extension arising through auxiliary, nourishing elements is *vṛtti*. **एषाम् आनन्त्यम् स्वकार्यैः**, the unlimitedness spoken of in scripture concerns the functions of the faculties, not an all-pervasive physical nature.
+</details>

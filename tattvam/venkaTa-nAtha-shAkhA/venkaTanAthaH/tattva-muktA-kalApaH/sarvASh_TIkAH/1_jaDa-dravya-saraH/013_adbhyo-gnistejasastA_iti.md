@@ -438,3 +438,153 @@ title = "013 अद्भ्योऽग्निस्तेजसस्ता 
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.13. Apparent disagreement concerning the production of fire and water**
+
+**Mūla — Devanāgarī**
+
+> अद्भ्योऽग्निस्तेजसस्ता इति न हि वचसोर्बाधितुं युक्तमेकं निर्वाहः कल्पभेदाद्यदि न दृढमितात्तत्त्वसृष्ट्यैकरूप्यात् ।  
+> व्यष्टौ ताभ्यः कदाचित्तदुपजनिरतो व्यत्ययस्तत्समष्टौ आदावप्सृष्टिवादश्श्रुतिमितमितरन्न प्रतिक्षेप्तुमीष्टे ॥ १३ ॥
+
+**Translation of the verse**
+
+Of the two statements, “fire arises from water” and “water arises from fire,” it is not proper to reject one. Explaining them as referring to distinct cosmic periods is not sound, because the creation of the principles has been firmly determined as uniform. In the formation of individual things, however, one may sometimes arise from the other; hence the reversal concerns such individual production. Statements that water was created at the beginning cannot overturn what is otherwise established by scripture.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+Having explained the production of subtle and gross elements, the author now resolves the seeming disagreement between authorities concerning the creation of water and fire. He begins with **“अद्भ्योऽग्निः”** (“fire from water”). His intention is that, even when an apparent conflict with śruti occurs, a smṛti that admits an interpretation free from contradiction is not to be discarded either.
+
+With **“निर्वाहः”** (“reconciliation”) he excludes another proposed method of reconciliation and then states his own with **“व्यष्टौ”** (“in particularized creation”). The words should be understood as indicating efficient causality: one element may sometimes occasion the production of the other without being its material cause in the fundamental sequence. The expression **“अतः”** (“therefore/from that”) can mark a reason or an indicated limit.
+
+**Objection:** Statements of śruti and smṛti such as
+
+> आपो वा इदमग्रे ।
+
+“Water, indeed, was this in the beginning,”
+
+and
+
+> अप एव ससर्जादौ ।
+
+“In the beginning he created water itself,”
+
+would seem to establish the creation of everything, including fire, from water. The author answers with **“आदौ”** (“at the beginning”). The priority of fire to water, just like that of *mahat* and the earlier principles, is established by many passages of śruti and smṛti. An interpretation consistent with that testimony must therefore be maintained. Where scripture enumerates fewer items, an additional item not explicitly stated must be supplied from another authority; otherwise one would have to abandon scriptural testimony. Moreover, imagining different and irregular sequences of creation—sometimes shorter and sometimes longer—would involve needless multiplication of assumptions. Thus ends section thirteen: the distinctive production of fire and water in particular creation.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 13 — Reconciling Statements About the Order of Creation**
+
+**Sanskrit mūlam**
+
+> अद्भ्योऽग्निस्तेजसस्ताः इति नहि वचसोर्बाधितुं युक्तमेकं  
+> निर्वाहः कल्पभेदाद्यदि न दृढमितात्तत्त्वसृष्टैकरूप्यात् ।  
+> व्यष्टौ ताभ्यः कदाचित्तदुपजनिरतो व्यत्ययस्तत्समष्टौ  
+> आदावप्सृष्टिवादः श्रुतिमितमितरन्न प्रतिक्षेप्तुमीष्टे ॥१३॥
+
+*[Collated from the Kannada-script print; individual sandhis in the third quarter are uncertain.]*
+
+**Translation of the verse**
+
+When one text says that fire arises from waters and another that waters arise from fire, it is not proper to reject one of the two statements. Nor is it satisfactory simply to say that the order varies from one cosmic age to another, since the fundamental sequence of creation is authoritatively taught as constant. In particular or secondary creations one element may sometimes be produced from another in a different order, whereas the order of the primary creation is fixed. A statement that waters were created first cannot therefore nullify a different sequence established by the Veda.
+
+**Translation of the Subodhinī**
+
+An objection is now considered regarding the order of creation. One text declares:
+
+> अद्भ्योऽग्निः ।
+>
+> From waters comes fire.
+
+Another declares:
+
+> अग्नेरापः ।
+>
+> From fire come waters.
+
+Since both are scriptural statements, it would not be right to dismiss either as without authority. Can they be reconciled by saying that their order concerns different *kalpas*, cosmic periods? That too is not a satisfactory answer by itself. The scriptural teaching is that the succession in the primary creation of fundamental entities remains one and the same. The declaration
+
+> धाता यथापूर्वमकल्पयत् ।
+>
+> The Creator fashioned [the world] as before.
+
+indicates that creation is undertaken in accordance with the earlier order. One cannot therefore simply invent a different basic order for each cosmic age to escape the difficulty.
+
+What is the proper answer? It lies in distinguishing **samaṣṭi-sṛṣṭi**, primary or collective creation, from **vyaṣṭi-sṛṣṭi**, particularized creation. In particular circumstances, as in the appearance of fire from water in lightning and related phenomena, the latter may arise from the former. That does not overthrow the sequence in the primary creation of the cosmic elements. Thus the statement describing fire as emerging from water can be taken in connection with a specific production rather than as replacing the primary Vedic succession.
+
+The **Manusmṛti** and related statements that mention water as created at the beginning are not competent to negate another sequence definitively taught in the revealed texts. Such statements must be understood with the distinction between collective and particular creation in mind. That is the intention.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.13 — Reconciling scriptural sequences of creation**
+
+**Sanskrit mūla**
+
+> अद्भ्योऽग्निस्तेजसः ता इति न हि वचसोः बाधितुं युक्तमेकम्  
+> निर्वाहः कल्पभेदाद्यदि, न, दृढमितात् तत्त्वसृष्ट्यैकरूप्यात् ।  
+> व्यष्टौ ताभ्यः कदाचित् तदुपजनिः, अतो व्यत्ययस्तत्समष्टौ  
+> आदावप्सृष्टिवादः श्रुतिमितमितरन्न प्रतिक्षेप्तुमीष्टे ॥१३॥
+
+**English translation of the verse**
+
+Of the statements “fire arises from water” and “waters arise from fire,” it is not right to set one aside. Nor can one reconcile them simply by supposing different cosmic cycles, for the definite creation of the principles is taught as having one consistent order. In the creation of particular things, fire may sometimes arise from waters; thus a reverse order there does not contradict the original collective creation. A statement that water was created first cannot overturn the remaining creation sequence established by revelation.
+
+**English translation of the commentary**
+
+In the previous verse we found that the *Subālopaniṣad* passage **तन्मात्राणि भूतादौ** cannot be interpreted contrary to the explanatory Smṛtis. An objection now arises along similar lines. Some Smṛtis state that fire arises from water:
+
+> अद्भ्योऽग्निर्ब्रह्मणः क्षत्रमश्मनो लोहमुत्थितम् ।
+
+“Fire arose from waters, the kṣatriya from the brāhmaṇa, and iron from stone.”
+
+> अनावृतमिदं सर्वमद्भ्योऽग्निरुदपद्यत ।
+
+“All this was uncovered; fire arose from waters.”
+
+How then can the revealed passage:
+
+> अग्नेरापः ।
+
+“From fire, waters,”
+
+be interpreted as teaching the opposite sequence, namely water arising from fire?
+
+**Answer.** Neither of the two scriptural statements may simply be discarded as erroneous. **अद्भ्योऽग्निः** is the Smṛti statement “fire arises from water,” while **तेजसः ताः**, concerning waters, is the revealed teaching that waters arise from fire. **वचसोरेकं बाधितुं न हि युक्तम्**: it is not right to invalidate one of the two statements.
+
+If **अग्नेरापः** were interpreted differently, it would cease to conform to the material-cause–effect relation (*upādāna–upādeya-bhāva*) taught throughout the same passage, which includes the sequence:
+
+> आकाशाद्वायुः ... अद्भ्यः पृथिवी ।
+
+“From ether, air ... from waters, earth.”
+
+**Objection.** **यदि कल्पभेदात् निर्वाहः**: Why not reconcile the passages by holding that in one cosmic cycle (*kalpa*) water comes from fire, while in a different cycle the creation proceeds in the reverse fashion?
+
+**Answer.** **न दृढमितात् तत्त्वसृष्ट्यैकरूप्यात्**: examination of the numerous accounts of creation gives us firm knowledge of one consistent order by which the principles are created. It would be improper to posit a different order of creation of the principles in each *kalpa* contrary to this established understanding.
+
+If the Smṛti **अद्भ्योऽग्निः** were taken to mean that water is the material cause (*upādāna*) of fire, one would be hindered from consistently interpreting the next expression **ब्रह्मणः क्षत्रम्**. Surely a brāhmaṇa is not literally the material cause of a kṣatriya.
+
+The meaning of **अद्भ्योऽग्निः** is as follows. **व्यष्टौ ताभ्यः कदाचित् तदुपजनिः**: during particular or individual creation (*vyaṣṭi-sṛṣṭi*), that is, in the world as it now exists, fire can on occasion originate with water as an instrumental cause (*nimittakāraṇa*). By “instrumental cause” is meant that water does not itself transform into fire, but can nonetheless be an auxiliary cause contributing to its production.
+
+**अतो व्यत्ययस्तत्समष्टौ**: since this occurs during individual creation, there is nothing wrong with the contrasting order during original collective creation (*samaṣṭi-sṛṣṭi*), when water arises from fire.
+
+One may still object by citing a passage of revelation:
+
+> आपो वा इदमग्रे ।
+
+“Waters indeed were this in the beginning.”
+
+Since the passage says that water existed before fire and the other elements, should it not be understood as making water the cause of fire?
+
+Svāmi answers with **आदावप्सृष्टिवादः श्रुतिमितमितरन्न प्रतिक्षेप्तुमीष्टे**. A limited number of statements teaching that water was there in the beginning cannot overturn the causal order clearly known from many other revelations. Although these passages speak only of water, they do not refute the causal status of ether and other principles established elsewhere.
+
+Svāmi gives the interpretive rule:
+
+> न्यूननिर्देशेषु अनुक्तमधिकमन्यतो ग्राह्यम् ।
+
+“When a passage mentions fewer things than the complete account requires, the additional matters left unmentioned must be obtained from another text.”
+</details>

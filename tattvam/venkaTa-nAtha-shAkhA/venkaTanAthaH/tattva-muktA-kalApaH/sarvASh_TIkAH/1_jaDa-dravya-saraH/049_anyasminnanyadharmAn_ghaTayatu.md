@@ -450,3 +450,83 @@ title = "049 अन्यस्मिन्नन्यधर्मान् घ
 
 अतो न तस्यासिद्धिर् इति भावः ॥ ४९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.49. Why the capacities of known substances are enough**
+
+**Mūla — Devanāgarī**
+
+> अन्यस्मिन्नन्यधर्मान् घटयतु वियदाद्यत्र नातिप्रसक्तिः सिध्यत्कार्योपयुक्तोपनयननियमोपेततच्छक्तिकॢप्तेः ।
+> एवं ह्येवाधिकायामपि दिशि भवतोऽतिप्रसङ्गो निषेध्यो धर्मी धर्मश्च कल्प्यौ तव तदितरता स्यात्तु काले स्वमानात् ॥ ४९ ॥
+
+**Translation of the mūla**
+
+Let ether and such known things produce, in another object, qualities determined by another relation; there is no unrestricted consequence here, because only the power required to mediate an actually established effect is postulated. You must limit undesirable consequences in the very same way even when you imagine direction as an additional substance. In your theory both a bearer and its attribute must be postulated; in ours only an attribute of a known bearer. Time, however, is different, since its existence is established by its own means of knowledge.
+
+**Translation of the author's commentary**
+
+An opponent raises the following excessive consequence: if ether and other things could produce a quality in a different object, a hibiscus in the Pāṇḍya country could impart its red colour to a crystal in Pāṭaliputra. The whole world would then become one confused mixture of every quality. The author repeats the objection in “in another” and answers through “the effect that is established.” For instance, in attributing to a rice-seed the power to produce a rice-sprout we do not attribute to it the power to produce a millet-sprout; a causal capacity is postulated solely as required by its observed effect. The same applies to the particular capacity of ether and other admitted things to mediate nearness, remoteness, and similar relations.
+
+The verse adds “in just the same way,” pointing out a symmetrical obligation. Even someone who posits direction as an independent substance must similarly limit its causal powers to avoid indiscriminate results. One might reply that the new substance direction is established together with its nature by the very means that establishes it, whereas ether is already independently known. This is precisely the reverse of a successful defence, as the expression “the bearer and the attribute” indicates. It is unnecessary that all causal capacities be established together with a substance by a single means of knowledge. In recognised substances, definite powers are regularly inferred from their particular effects; this is why the unacceptable overextension does not follow, as can also be seen with a magnet. Whatever principle prevents an unrestricted consequence in a newly imagined substance is available for a known substance too. It is better to postulate a single additional property than both a new bearer and a property.
+
+The opponent might say that power cannot be postulated without a bearer, so a power supported by a known bearer and a newly imagined bearer endowed with a power require equally many suppositions. Not so. Even though power and its bearer mutually delimit their identification, one cannot postulate afresh a part of the explanation already established. The hypothesis is restricted to what is not yet established, and that makes the accounts unequal in complexity.
+
+“But if ether could mediate such relational properties,” an objector asks, “could it not likewise mediate the motion of the sun? Would not this abolish the separate principle of time?” The verse says “time is different.” We do not infer something beyond ether from marks such as remoteness and nearness in order to establish time; we accept time on the strength of scriptural testimony proper to it. Therefore time is not removed by the present argument.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 49 — The Vaiśeṣika incurs an extra postulate (scans 74–75)**
+
+The discussion of relative nearness and distance continues. Two objects may be at different distances from one person while another person, differently placed, judges the relation otherwise. The amount of intervening region varies, and on that basis the predicates “near” and “far” are applied to the things being measured. Strictly speaking, the excess or deficiency pertains to the space intervening between observer and object, while ordinary speech attributes nearness or remoteness to the object itself.
+
+**Translation of the Subodhinī.** This ordinary transfer of qualification is intelligible. For example, a piece of glass placed in conjunction with a red hibiscus flower can be called red because of the proximate relation to the flower. In the same way, the quality of the intervening distance may be ascribed, in ordinary usage, to the thing judged near or far. It is not necessary to invent a completely different substance for this ascription.
+
+The Vaiśeṣika answers that such a transfer, especially over a large intervening region, needs a continuous all-pervasive substance linking person, region, and distant object. This, he says, is the distinct substance *dik*. But whatever special power is postulated in *dik* to explain that relation could be assigned to ether, already accepted as a real category. The opponent is required to postulate both an independent supporting entity (*dharmin*) and its explanatory capacity (*dharma*). The established doctrine need only recognize the capacity in an admitted entity, avoiding the superfluous substantial postulate (*gaurava*). Thus the hypothetical direction-substance does not enjoy an explanatory advantage.
+
+Time is not being treated in exactly the same way: the argument for time's distinct reality rests on considerations to be taken up separately. This concludes verse 49.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.49 — Why the Powers of Ether Suffice for Direction but Time Is Distinct**
+
+**Mūla**
+
+> अन्यस्मिन्नन्यधर्मान् घटयतु वियदाद्यत्र नातिप्रसक्तिः सिध्यत्कार्योपयुक्तोपनयननियमोपेत तच्छक्तिकॢप्तेः । एवं ह्येवाधिकायामपि दिशि भवतोऽतिप्रसङ्गो निषेध्यः धर्मोऽधर्मश्च कल्प्यो तव तदितरता स्यात्तु काले स्वमानात् ॥ ४९ ॥
+
+**Translation of the verse**
+
+Let ether and similar things convey the characteristics of one thing to another: this produces no unwanted overextension, because we posit only that power which is governed by the rule of transferring what is needed to account for an actually established effect. Indeed, even if you assume direction as an additional entity, you must ward off the same overextension. But you must posit both the bearer and its attributes, whereas time is established as different from those other things by its own means of knowledge.
+
+**Translation of the commentary**
+
+This verse also maintains that direction is not an independent principle. **Question.** “Although direction is one, how do the divisions into east and west arise?” **Answer.** They arise through limiting adjuncts (*upādhis*), such as sunrise and sunset. To say “The pot is in the east” means that it is in the direction associated with sunrise. But if you substitute ether for direction, why not instead use time? Why not use the Lord Himself? There would appear to be no decisive reason for choosing one explanation over another (*vinigamanāviraha*). We should therefore attribute the divisions to the independently existing direction-substance.
+
+**Reply.** Even if you admit direction as a separate substance, it is not an object of sense perception. Everybody perceives sunrise as occurring in ether. Thus the limiting condition called sunrise is properly related to ether. By conveying the relation of that limiting condition to a pot or other thing, we obtain the usage “The pot is in the east.” The logicians say the independent direction-substance effects this relation. Those who accept the present doctrine say that the perceptible ether itself establishes the requisite relation between sunrise and the pot.
+
+**Objection.** “Ether is the cause of the quality called sound. How can it also be the cause of easternness and other directional usages?” **Reply.** Just as a single lamp performs several functions—giving light, burning things and so on—so a single ether may function as the cause of sound and of directional usages. What fault is there in accepting different powers in ether, whose existence is already admitted and which is perceptible? One may ask: “If it can perform this further function, why could it not perform indefinitely many others?” But that question is answered by the rule that causal powers must be posited in conformity with the effects actually ascertained. We do not ascribe arbitrary powers beyond the evidence.
+
+Ether, in relation to sunrise as its limiting condition, permits us to apprehend the relation of the pot to the region of sunrise and hence to say “The pot is in the east.” It is not claimed that the word *east* simply means *ether*: ether is one and cannot, by itself, be divided into east and west.
+
+Again the principle applies:
+
+> धर्मिकल्पनातो वरं धर्मकल्पना ।
+
+“It is better to posit a characteristic than a new substance possessing it.”
+
+Rather than posit an independent thing called direction, it is reasonable to account for the pot's property of being eastward (*prācyatva*) through ether's relation to the limiting condition of sunrise. Moreover, the logicians who accept direction as a separate substance must themselves face the question: “Why should that direction have precisely these powers, and not other powers?” Their answer can only be that a causal capacity is postulated in the form needed to explain the observed effect. We make exactly the same reply when asked whether ether might possess additional capacities. But they must posit both a direction-substance and the power in it which grounds directional language. We posit only that requisite power in ether, which is already established. Our account is accordingly simpler.
+
+**Question.** “We accept time as the basis for saying ‘This has passed,’ ‘This is present,’ and ‘This will occur.’ Why not recognize the power responsible for these temporal usages in the already established, perceptible ether too? Why accept time separately?”
+
+**Answer.** Time must be admitted as a separate principle. Ether does not exist at the time of the cosmic dissolution; nevertheless, expressions such as **अग्रे** (“before,” “at the beginning”) apply there. Time is eternal. Further, scripture and other means of knowledge establish time independently, as will be explained in verse 65. Thus the reasoning employed against a distinct direction does not apply to time.
+
+Now the verbal explanation: **अन्यस्मिन् अन्यधर्मान् वियदादि घटयतु**—let ether and other already accepted entities produce, in one object such as a pot, the relations associated with something else, such as sunrise. Thus the usage **प्राच्यां घटः** means “A pot is in the eastern region,” the region of sunrise. **अत्र अतिप्रसक्तिः न**—this entails no unwarranted extension of causal powers. The reason is **सिध्यत्कार्योपयुक्तोपनयननियमोपेततच्छक्तिकॢप्तेः**—the power posited is restricted by the rule of communicating the condition relevant to the effect that is actually found in experience.
+
+To illustrate the rule of ‘conveyance’ (*upanayana*): the red hibiscus flower casts its redness upon a nearby clear crystal, producing the cognition “a red crystal.” In the same way the condition of sunrise conveys its association to ether, in relation to which we understand the pot as situated in the sunrise-region. Once the hypothesized causal power is restricted in this way by the rule of conveyance, there is no occasion to attribute arbitrary further powers to ether.
+
+**एवं हि**, precisely likewise, **अधिकायां दिशि**, even if you accept an additional direction-substance, **भवतः अतिप्रसङ्गः निषेध्यः**, you must yourself repel the objection that it might have limitless other powers by appealing to the forms of activity actually experienced. Finally, **तव धर्मोऽधर्मश्च कल्प्यौ**—on your account both the property and its possessor must be additionally postulated; whereas **काले तदितरता स्वमानात् स्यात्**—the distinct existence of time, unlike direction and ether, is established by its appropriate independent means of knowledge.
+</details>

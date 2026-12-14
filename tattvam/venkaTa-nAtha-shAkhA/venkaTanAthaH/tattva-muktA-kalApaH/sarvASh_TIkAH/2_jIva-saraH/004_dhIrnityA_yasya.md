@@ -1172,3 +1172,91 @@ T
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.74. The knower is distinct even from eternal knowledge (verse 4)**
+
+**Mūla — Devanāgarī**
+
+> धीर्नित्या यस्य पक्षे प्रसरति बहुधाऽर्थेपु सैवेन्द्रियाद्यैस्तेनात्माऽजागलस्थस्तन इव किमिह स्वीक्रियेतेति चेन्न ।  
+> कल्प्यं चेदात्मतत्त्वं कथयितुमुचितं लाघवं तत्र युक्त्या  
+> नित्या सा यस्य तद्वानपि निगममितो गौरवं नास्य भारः ॥ ४ ॥
+
+**Translation of the mūla**
+
+“If, in your system, an eternal cognition itself extends into different objects through the senses and other channels, why recognize a self in addition, like the useless teat on a goat's neck?” Not so. If the self must be postulated, economy in postulation is appropriate; but one who admits that knowledge is eternal on scriptural testimony should not find it burdensome to admit its eternal possessor also.
+
+**Translation of the author's commentary**
+
+The objection is this: perhaps unstable cognitions cannot be the self because they cannot account for recognition and recollection. But suppose the self possesses an eternal knowledge as an attribute; that knowledge, spreading in various ways, reveals different objects. What purpose is served by an additional enduring substratum, the self? The author restates and rejects this under “knowledge.” Knowledge and its possessor are indeed not separately observed at first; yet for someone whose scriptures teach the eternity of both, there is no unreasonable multiplication of entities. Compare the declaration:
+
+> न विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते ।
+
+“The knower's knowing does not perish,” and the statement beginning:
+
+> तथा हेयगुणध्वंसात् ।
+
+“Likewise, through the destruction of qualities to be abandoned ...” [Only the opening of the latter passage is cited.] For such a person the charge of excessive explanatory burden does not arise. [End of verse 4: A self distinct from eternal knowledge is established.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 4 — Why a distinct self is admitted even when knowledge is eternal (scan 100; continues)**
+
+An opponent raises an objection specifically against the Viśiṣṭādvaita account. In this system knowledge is held to be eternal and capable of expanding toward many objects through the senses and other instruments. If knowledge itself supplies all acts of knowing, why should a separate self be admitted as its substrate? Would that not be to introduce an idle entity, like the useless hump of an imaginary creature? In other theories, which regard cognition as a newly produced and perishing quality, the lasting self may be necessary to connect cognitions and explain moral life. But if knowledge is itself admitted to be eternal, what need remains for another eternal reality standing behind it?
+
+The objector adds that knowledge could undergo altered relations to its objects without ceasing to exist, and so could carry whatever changes in condition are needed. Merely admitting the changing relation of consciousness to its objects does not involve the destruction of the underlying thing. Could one not therefore call knowledge itself the self and dispense with a second, substantive self?
+
+The reply is that appeals to *lāghava* (economy in the number of entities admitted) and *gaurava* (the supposed burden of admitting an additional entity) have force only where the existence of a proposed thing rests on conjecture. One must first ascertain by appropriate reasoning and evidence whether the self is established. Where revelation establishes both the eternity of consciousness as a property and that of the self in which it inheres, accepting both is not a defect. It would be improper to reject a revealed distinction for the sake of a merely imagined economy. For the person whose position is established through scripture, the alleged additional burden is no burden.
+
+The commentator further notes that if the self itself were made to contract and expand in the changing manner in which knowledge functions, it would fail to remain constant in its own intrinsic character. Such instability would compromise the self's suitability as the lasting subject and final beneficiary of liberation. The remaining explanation of this point passes into the following scanned pages.
+
+**Verse 4, concluded — The enduring self and the conditions of cognition (scan 101)**
+
+A distinction must be preserved between an essential subject and the manifestations of an attribute. When knowledge contracts or expands, there are differing states of the knowing attribute, not successive destructions and fresh productions of its underlying conscious subject. To avoid identifying the self with a changing cognitive condition, the author admits both the self, unchanging in its fundamental identity, and knowledge as its attribute. The self is therefore not an idle, superfluous addition. A self which could be exchanged for its momentary cognitive developments would lack the stable identity required of an enjoyer of the supreme goal. By preserving the two together, the position avoids the defect alleged against it. This concludes verse 4.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.4 — The eternal self cannot be reduced to eternal cognition**
+
+**Sanskrit mūla**
+
+> धीर्नित्या यस्य पक्षे प्रसरति बहुधार्थेषु सैवेन्द्रियाद्यैः  
+> तेनात्माजागलस्थस्तन इव किमिह स्वीक्रियेतेति चेन्न ।  
+> कल्प्यं चेदात्मतत्त्वं कथयितुमुचितं लाघवं तत्र युक्त्या  
+> नित्या सा यस्य तद्वानपि निगममितो गौरवं नास्य भारः ॥ ४ ॥
+
+**English translation of the verse**
+
+One may object: “In your doctrine cognition is eternal and that very cognition, through the senses and other means, extends in many ways toward objects. Why then accept a self in addition, useless like the teat on a goat's neck?” Not so. Were the reality of the self merely something to be postulated, one might properly invoke parsimony through reasoning. But for one to whom scripture reveals both that cognition to be eternal and also a possessor of that cognition, the supposed heaviness of admitting both is no burden.
+
+**English translation of the commentary**
+
+The preceding verse refuted both the doctrine that a succession of momentary cognitions is the self and the doctrine that non-eternal cognitions themselves are the self. The first is Buddhist, the second Cārvāka. This verse rejects a subtler view: since one eternal cognition may itself be the self, why posit an additional substrate called self?
+
+**Syntactical explanation.** In the Vedāntin's doctrine **धीः नित्या**, cognition is eternal, and **सैव इन्द्रियाद्यैः अर्थेषु बहुधा प्रसरति**, that very cognition expands in diverse ways toward objects with the assistance of sense organs, inference, verbal testimony, and so forth. The opponent therefore asks why, in addition, one should accept a self that would be as useless as **अजागलस्थस्तन**, the non-functional teat hanging from a goat's neck.
+
+The answer is: if **आत्मतत्त्वं कल्प्यम्**, the self were merely a postulate invented to explain phenomena, one could properly appeal to **लाघव**, explanatory economy, and reject needless entities. But in our case scripture establishes both **सा नित्या**, the eternity of cognition, and **तद्वान्**, an enduring possessor of that cognition. Therefore **गौरवम्**, the alleged burden of admitting both an eternal cognition and an eternal self that bears it, is no burden at all. A doctrine becomes needlessly heavy when we fabricate entities ourselves, not when we accept what authoritative revelation actually teaches.
+
+**Explanation.** One may agree that non-eternal cognition cannot itself be the self, because then recollection of something known earlier and recognition “I am that very same person” would be impossible. But, the opponent continues, according to Śrībhāṣyakāra himself the self is eternal and its attributive cognition is also eternal, though capable of contraction and expansion. Assisted by the senses, inference, verbal testimony, and other causes, this cognition reaches objects and reveals them. Why then posit an eternal self distinct from that eternal cognition? Since cognition is itself permanent, memory presents no difficulty. Let the state of expansion of cognition, expressed by **जानामि**, “I know,” be one mode of this eternal cognition, and let that eternal cognition itself be the referent of **अहम्**, “I.” Why admit an additional eternal self?
+
+**Reply.** Both cognition and the eternal self that supports it are known through scripture. The Upaniṣadic statement
+
+> न विज्ञातुर्विज्ञातेर्विपरिलोपो विद्यते
+
+“There is no destruction of the knower's knowing,”
+
+teaches that the cognition belonging to the self is eternal and, at the same time, explicitly distinguishes the knower from that cognition. We must accept what scripture declares in the manner in which it declares it. Mīmāṃsakas say:
+
+> न हि वचनविरोधे न्यायः प्रवर्तते
+
+“Reasoning does not operate in contradiction to an explicit statement.”
+
+One cannot argue, purely on grounds of economy, “Let there be cognition alone; why add a separate eternal self as its substrate?” Scripture, like direct perception, reveals what is there. Questions of parsimony and explanatory heaviness cannot override it. Otherwise, on the ground of economy, when perception reveals many pots one might absurdly accept only one pot. Therefore the view that eternal cognition itself is the self and that there is no distinct self possessing it is wrong.
+</details>

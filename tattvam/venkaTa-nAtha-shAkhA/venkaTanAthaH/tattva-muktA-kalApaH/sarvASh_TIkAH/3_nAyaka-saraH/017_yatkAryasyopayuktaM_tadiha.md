@@ -592,3 +592,80 @@ iv) अद्वैतिकळिल् सिलर् - मोक्षम्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.162. Nāyaka-sara, verse 17**
+
+**Mūla — Devanāgarī**
+
+> यत्कार्यस्योपयुक्तं तदिह भवतु नः किं परेणेति चेन्न  
+> ज्ञानादेरुद्भवे तद्विषयनियमनेऽप्यर्थनादिन्द्रियादेः ।  
+> नित्यं ज्ञानं विभोस्तन्न नियतविषयं तेन नान्यार्थनं चेन्नानित्यस्यैव दृष्टेस्तव कथमजसंयोगभङ्गोऽन्यथा स्यात् ॥ १७ ॥
+
+**Translation of the verse**
+
+“If only knowledge and other factors useful for producing an effect are required, why introduce anything else?”—not so. Sense organs and the other conditions are needed both for the arising of cognition and for fixing its object. “The Lord's knowledge is eternal, universally directed, and therefore needs nothing further”—that will not do: you have observed only non-eternal cognition. Otherwise how can you reject the conjunction of eternal, unborn, all-pervading things?
+
+**Translation of Vedānta Deśika's commentary**
+
+An opponent objects that, for an agent to produce an effect, only knowledge, the intention to act, and effort are relevant. A body and similar apparatus are not observed to be invariable concomitants of all effects, and, although their utility is observed for certain particular products, that does not prove their necessity everywhere; extending it would be excessive. This is expressed in the verse by “whatever is useful,” that is, knowledge and the wish to act, and “why the rest,” meaning those elements presumed useless for bringing about an effect. The author answers “not so,” indicating that their alleged uselessness cannot be maintained, and substantiates this with “for the arising of knowledge and the rest.” If the maker of an effect is inferred in the disputed case to resemble makers in the positive examples, his knowledge, wish, and effort must be products of the appropriate sort; one cannot dispense with the body, instruments, karma, and related conditions that cause these states.
+
+Effort has its particular object determined by the wish to accomplish something; that wish is determined by cognition arising from the endeavour to secure what is agreeable and avoid what is disagreeable. Cognition itself is directed to particular objects through the conditions producing it. If the object of knowledge is thus fixed by a set of causal conditions, how can knowledge without such conditions possess a determinate object? Without an object, what could one wish to do? And without such a wish, why would one exert effort?
+
+An opponent replies: “Only a generated thing requires a causal complex; the Lord's knowledge is eternal and intrinsically directed toward every object. Neither its origination nor its object needs to be determined, so what need has it of any complex of conditions?” The author says “eternal” and responds “no,” to establish that this could be said if the eternal knowledge taught by Vedānta had independently been demonstrated, but not as an independent inference intended to prove it. Is causeless cognition perceived, or merely imagined? It is not perceived. Nor may one imagine a kind wholly unlike the cognition actually encountered in experience. The words “only non-eternal” indicate this distinction.
+
+The author points out an inconsistency with the opponent's own doctrine. When conjunction between two all-pervading substances is rejected, the reason is that the known causes of conjunction—motion of one, motion of both, or a preceding conjunction—cannot account for conjunction between two pervasive things. By exactly the same reasoning, knowledge whose accepted causes, such as senses and inferential signs, are absent would have to be rejected. If eternity makes a thing independent of causes, the same could be said of conjunction between eternal, pervasive things. If the opponent says there is no evidence for such conjunction, there is equally no independent evidence for eternal cognition.
+
+The objection that works beyond human ability could not arise without this divine cognition fails, because other causes could suffice to produce them. If the opponent says that other causes have never been observed producing these works without a maker, one could equally say that in this special case they do so notwithstanding the absence of such an observation elsewhere, just as destruction can arise from an efficient cause alone. It is preferable to allow the already established complex of causes sometimes to operate without an independent maker, or to admit eternal conjunction, than to suppose unobserved knowledge and other attributes independent of their causes. If the opponent asks what harm there is in simply admitting either of these possibilities, the answer is that it sacrifices his own established philosophical position. Thus ends verse 17.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 17 — The inference cannot establish the Lord's eternal universal knowledge (scans 198–199)**
+
+The Naiyāyika replies that the inference needs to transfer from the potter only those properties **necessary for producing the effect**. A maker must have knowledge, willingness, and effort; he need not be inferred to share all the potter's accidental conditions, including embodied birth and karmic dependence. Hence, the supreme maker may possess the requisite intellectual and volitional powers without karmic subjection.
+
+The commentator challenges the selective account of necessity. If effort requires knowledge, then in ordinary observed agents knowledge itself depends upon functioning cognitive instruments, a bodily locus, appropriate previous conditions, and particular causal relations. The example has not established **knowledge without any of those conditions**. If these dependencies are discarded on the ground that divine knowledge is eternal, omnipresent, and always directed to every object, the appeal is no longer grounded in the observed class of makers. No potter exemplifies universal cognition without commencement or determination of a particular object.
+
+The proponent thus cannot infer precisely those extraordinary traits by using an example that nowhere displays them. The commentator compares the Naiyāyika reluctance to accept **eternal conjunction** (*nitya-saṃyoga*) between all-pervasive substances. Ordinary experience presents conjunction as contingent and terminable, and Naiyāyikas refuse certain eternal conjunctions. If ordinary experience is decisive in rejecting unusual conjunction, why should an inference from everyday makers be allowed to establish wholly unexperienced eternal and omniscient knowledge? Conversely, once departure from ordinary patterns is permitted without separate proof, the inference loses its power to decide which extraordinary features must be accepted.
+
+Either the opponent confines the inferred maker to what is securely exemplified, in which case dependence and limitation threaten the divine conception, or he permits attributes that the example does not prove. Hence the inference does not establish the knowledge and desire that the Naiyāyika wants in a unique, karma-free Supreme. Verse 17 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.17 — Restricting the inference to “features needed for the effect” still entails body and senses**
+
+**Sanskrit mūla**
+
+> कार्यस्योपयुक्तं तदिह भवतु नः किं परेणेति चेन्न  
+> ज्ञानादेरुद्भवे तद्विषयनियमनेऽप्यर्थनादिन्द्रियादेः ।  
+> नित्यं ज्ञानं विभोस्तन्न नियतविषयं तेन नान्यार्थनं चेत्  
+> नित्यस्यैव दृष्टेस्तव कथमजसंयोगभङ्गोऽन्यथा स्यात् ॥ १७ ॥
+
+**English translation of the verse**
+
+If one says, “Let the inferred Lord possess only what is useful for producing the effect; what need have we of anything further?” - no. Senses and the like are required both for the arising of cognition, desire, and effort and for determining their particular objects. If one replies that the Lord's cognition is eternal and therefore not restricted to particular objects, so that no such additional instruments are needed, that too fails: cognition is observed only as non-eternal on your own principles. Otherwise, how could you consistently reject an eternal conjunction while admitting an unobserved eternal cognition?
+
+**English translation of the commentary**
+
+The previous verse argued that if Īśvara is established by inference from familiar effects, He will be established in the same general manner as familiar makers such as potters and will therefore threaten to possess a body and other such features. The logicians, however, want an Īśvara who is bodiless and omniscient. This verse answers their attempt to restrict the inference so that only those attributes strictly necessary for production are inferred.
+
+**Syntactical explanation.** Suppose the logician says: **यत् कार्यस्य उपयुक्तं तत् इह भवतु**, “Let only that which is useful for producing the effect be established in the inferred Īśvara; **परेण किम्**, what need is there for further attributes such as a body?” The answer is no, because **ज्ञानादेः उद्भवे**, for the arising of cognition, desire, and effort, and **तद्विषयनियमनेऽपि**, for determining their particular objects, **इन्द्रियादेः अर्थनात्**, senses, body, and related conditions are needed. If the opponent replies, “The Lord's cognition is **नित्यम्**, eternal, and therefore **न नियतविषयम्**, not confined by sense organs to limited objects; thus He has no need of a body or senses,” Svāmi responds that, according to the logician's own experience and ontology, cognition is observed as non-eternal. If one is prepared to postulate an unobserved eternal cognition contrary to that pattern, why may one not likewise postulate an eternal conjunction, which the same logicians refuse to admit?
+
+The logician's initial position is that just as a pot has a potter as its maker, the world, being an effect, has Īśvara as its maker. The objection raised in the previous verse was that if the maker of the universe is inferred from the example of the potter, the inferred Lord too should have a body. The logician now replies: “We infer in Īśvara only the properties required for causing the world. We need not transfer irrelevant features of the potter. Why should embodiment or limited cognition be inferred merely because the example happens to possess them?”
+
+Svāmi answers by pressing the requirement of agency itself. The world is an effect. According to the logician's own account, producing an effect requires cognition, desire, and effort. Īśvara is inferred as the conscious substrate of these three. But in ordinary experience the arising and object-directedness of cognition, desire, and effort depend upon a body, senses, and other instruments. A sense organ comes into the relevant relation with a particular object, and cognition of that object then arises. Such instrumental conditions explain why one cognition is of this object rather than another. If the causal features of cognition, desire, and effort are really required in the inferred maker, the instrumental conditions connected with them cannot simply be discarded without argument. The inferred Īśvara therefore begins to resemble an ordinary embodied knower.
+
+**Question.** Īśvara's cognition is eternal and requires no cause. It comprehends all things and is therefore not restricted to a particular object at a particular moment. Sense organs are needed only to impose such restrictions in finite cognition. Since Īśvara's cognition is unrestricted, He needs neither senses nor body. Thus the inferred Lord can still be bodiless and omniscient.
+
+**Answer.** On the logician's own empirical principles, cognition is known as something non-eternal: cognitions arise and cease. The observed pervasion therefore runs from cognition to non-eternality, not to an uncaused eternal cognition. To postulate an eternal cognition in Īśvara is already to go beyond what the proposed inference and its examples establish.
+
+Moreover, if one permits a wholly unobserved eternal relation simply because it is needed for the theory, then why reject an eternal conjunction (*nitya-saṃyoga*)? The Nyāya-Vaiśeṣika system itself does not admit conjunction as eternal. One cannot consistently insist on ordinary observed patterns when rejecting an eternal conjunction, yet abandon those patterns when inventing an eternal cognition for the inferred Lord.
+
+Thus the attempt to infer only the allegedly “necessary” attributes does not rescue the inferential proof. The very causal psychology invoked by the logician pulls body, senses, and finite conditions back into the inferred agent unless one imports special features that the inference itself has not established.
+</details>

@@ -468,3 +468,67 @@ title = "026 कृच्छ्रात्संवर्तकष्टाद�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.96. The desire for liberation (verse 26)**
+
+**Mūla — Devanāgarī**
+
+> कृच्छ्रात्संवर्तकष्टाद्यपगमजनितस्थूलदेहस्य जन्तोर्जाग्रत्स्वप्नस्तुषुप्तिर्भरणमथ भृतेरर्धसंपद्दशास्स्युः ।  
+> सर्वं दुःखान्धकारस्थगितमिह सुखं त्वत्र खद्योतकल्पं  
+> त्यक्त्वा शुद्धाशयास्तन्निरवधिकसुखां निर्विविक्षन्ति मुक्तिम् ॥ २६ ॥
+
+**Translation of the mūla**
+
+A creature that with difficulty receives a gross body after the misery of universal dissolution and other states passes through waking, dreaming, deep sleep, death, and the half-death of fainting. All apparent happiness here lies veiled in darkness of suffering; worldly pleasures are but fireflies. The purified in heart reject such enjoyments and seek entrance into liberation, whose bliss knows no limit.
+
+**Translation of the author's commentary**
+
+To deepen disillusionment with worldly existence, the author explains how the desire for liberation arises. “Half-death” refers to swooning or fainting. Compare the aphorism:
+
+> मुग्धेऽर्धसंपत्तिः परिशेषात् ।
+
+“In one who has fainted there is a halfway condition, because it remains after eliminating the other possibilities.” “All” includes things imagined to be agreeable. But what of abundant pleasure in heaven or sovereign worlds? “Happiness,” the verse replies, is slight and transient, like the light of a firefly. “That” denotes pleasures of sense-objects, alluring like poisoned honey. “Without limit” implies both boundless happiness and the absence of pain. “Seek entrance” means seek actually to enjoy that liberated condition. [End of verse 26: Origin of the desire for liberation.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 26 — Why a discriminating person seeks liberation (scans 124–125)**
+
+The author describes the conditions that awaken the desire for release. After the darkness of a cosmic dissolution, a living being receives through the difficult process of renewed creation a gross body in which its consciousness is again expressed to some extent. Its embodied life is then subject to an unceasing succession of waking, dreaming, deep sleep, death, and states such as fainting which resemble partial death. These conditions succeed one another like waves.
+
+In the ordinary condition of bondage, suffering is pervasive. What people call pleasure is compared to the faint gleam of a firefly against deep night: it is of small extent, mixed with hardship, and unstable. Worldly enjoyment is often no more than the appearance of pleasure, or is itself the cause of further distress. The embodied self observes that much of what is obtained with exertion is brief and repeatedly associated with disappointment.
+
+A person whose intentions have been purified and who recognizes the character of such experience becomes weary of its apparent attractions. Instead of seeking another slight and transient satisfaction, that person longs for liberation, which is characterized by unbounded happiness. Such an aspirant is the *mumukṣu*, one desirous of *mokṣa*. The change is not simple hatred of the world; it arises through discrimination regarding the limited character, mixture, and consequences of worldly enjoyments. With this the description of verse 26 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.26 — Recognition of saṃsāra's misery gives rise to desire for liberation**
+
+**Sanskrit mūla**
+
+> कृच्छात् संवर्तकष्टाद्यपगमजनितस्थूलदेहस्य जन्तोः  
+> जाग्रत् स्वप्नः सुषुप्तिः मरणमथ मृतेरर्धसंपत् दशाः स्युः ।  
+> सर्वं दुःखान्धकारस्थगितमिह, सुखं त्वत्र खद्योतकल्पम्  
+> त्यक्त्वा शुद्धाशयास्तन्निरवधिकसुखां निर्विविक्षन्ति मुक्तिम् ॥ २६ ॥
+
+**English translation of the verse**
+
+“For the embodied creature who, after the hardships of cosmic dissolution and the like have passed, has with difficulty obtained a gross body, the states are waking, dream, deep sleep, death, and the half-attainment of death called swoon. Here everything is covered by the darkness of suffering, while whatever happiness occurs is like the tiny light of a firefly. Abandoning that, those whose inner disposition has become pure desire to enter liberation, which is possessed of limitless bliss.”
+
+**English translation of the commentary**
+
+This verse explains how desire for liberation arises.
+
+From cosmic dissolution onward, through renewed embodiment and the states of waking, dream, deep sleep, death, and swoon, the jīva is surrounded by suffering. Swoon is called “half of death” because it resembles death without being complete death. The expression **दुःखान्धकारस्थगितम्**, “covered by the darkness of suffering,” indicates that throughout these conditions the jīva's existence is enveloped in misery. It may also be taken to suggest ignorance itself, the cause of suffering, as a kind of darkness.
+
+The compound referring to the hardships beginning with cosmic dissolution also includes the torments of hell and other afflictive states. The small pleasures experienced in waking and dream are compared to a firefly's faint flash: momentary and insignificant beside the limitless happiness of liberation.
+
+When a person's inner disposition has been purified and true understanding has arisen, he sees worldly happiness in this way and turns toward liberation. Thus the verse explains the origin of longing for mokṣa; the word **शुद्धाशयाः**, “those of purified intention,” indicates that only those in whom genuine discernment has arisen become true seekers of liberation.
+</details>

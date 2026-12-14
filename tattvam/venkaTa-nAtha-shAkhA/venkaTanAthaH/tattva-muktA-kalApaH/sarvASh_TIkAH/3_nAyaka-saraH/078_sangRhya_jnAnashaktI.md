@@ -787,3 +787,135 @@ title = "078 सङ्गृह्य ज्ञानशक्ती"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.223. Nāyaka-sara, verse 78**
+
+**Mūla — Devanāgarī**
+
+> संगृह्य ज्ञानयत्नौ कतिचन निखिलस्रष्टुरिच्छा तु नैच्छन्  
+> तस्यां द्वेषः क एषामनुमितिशरणानीकनासीरभाजाम् ।  
+> श्रुत्या तद्बोधयत्नावभिदधति यदि क्षम्यतामेवमिच्छा  
+> निर्वाह्यं त्वाप्तकामप्रभृतिवचनमप्यान्यपर्योपरुद्धम् ॥ ७८ ॥
+
+**Translation of the verse**
+
+Some accept knowledge and effort in the creator of the whole universe but refuse to admit **desire**. Why do these advocates of inference, who stand at the forefront of that army, harbor such hostility toward desire? If they accept His knowledge and effort through scripture, let desire likewise be admitted. Statements that He has attained every desire and so forth can be explained without denying the will taught elsewhere.
+
+**Translation of Vedānta Deśika's commentary**
+
+Certain followers of Kaṇāda argue as follows. “Let there be an omniscient and omnipotent Lord. Yet a wish to produce something (*cikīrṣā*) need not be accepted. An agent's causation of an effect is not dependent merely on desire: absent effort, desire alone never produces an effect. Conversely, effects may arise through effort without antecedent desire. Breathing and related activities are produced by effort associated with life, even though no deliberate wish to breathe precedes each occurrence. Therefore from the sign of a product, or from the sign of instruction, we should infer in its maker only **knowledge and effort**. What use is an intention to create, as useless as the supposed udder hanging from a goat's neck?” The verse restates this position. “But” points to the alleged redundancy of desire.
+
+The author replies by a reciprocal argument, indicated by “what hostility is this?” The Naiyāyikas determine the existence of God through inference and revelation; the Vaiśeṣikas treat even revealed testimony as grounded in inference, and so posit a deity whose existence is known through inference alone. But inference is as capable of supporting desire as of supporting knowledge and effort. If effort associated with living bodies is cited to show that deliberate desire is not essential, why not use the same example to argue that **knowledge** is not essential either? Knowledge by itself does not produce an effect without effort; and effort may occur without a conscious determination, as the very example of involuntary action indicates.
+
+The related proposal that desire is needed elsewhere only to **produce effort**, whereas God's effort is eternal and therefore has no need of desire, is likewise weak. By exactly the same reasoning one could say that knowledge is required elsewhere only to **produce desire**, but, since God's effort is eternally existent and requires no desire, why should knowledge be required? The claimed distinction is unproved.
+
+The opponent replies that effort has no intrinsically fixed **object**, so its determination must come from an object already determined through knowledge. This too has been answered. Involuntary effort arising from life is not invariably confined to an object determined in an awareness of its possessor. Nor does the Lord's effort, extending to every possible effect, require a limiting cognition merely to identify some object. If a determinate object must be supplied, it can already be explained through the particular karmic destinies of living beings acting as auxiliary causal powers. To introduce knowledge embracing every object simply to limit the scope of an effort whose actions are already fixed through karmic factors is an immature redundancy.
+
+The fact of “having objects” cannot simply mean that every object of cognition must also be an object of effort. On that account eternal things, being known, would also have to be produced. Or God would be like a child attempting what cannot be accomplished. Suppose effort is determined only by the contents of a particular cognition peculiar to its own substrate. That still fails: just as knowledge can have its object without an additional act of selecting an object, so too can effort. The extra determinant is gratuitous.
+
+If the opponent says that intrinsic possession of an object would make effort a form of **knowledge**, he forgets that on his own account knowledge cannot automatically be a determining cause of effort merely because it has an object. Nor does he hold that every object of the cognition residing in the same self is also an object of that self's effort. Particular defining features distinguish knowledge and effort despite similarities; otherwise unacceptable consequences follow.
+
+Moreover, the proposed universal relation is difficult to establish through created cognitions whose objects are constrained by causal conditions; and God's cognition, which would be the decisive example, has not yet been independently established by the argument. If the opponent freely assigns independence from prior causes to knowledge and effort, contrary to the conditions in which their counterparts are ordinarily observed, let him equally allow effort to take objects independently of knowledge: the cases are parallel and the latter explanation is simpler. The reciprocal dilemma may also be employed to reject **effort** while retaining knowledge alone.
+
+If an opponent attempts the inference “God possesses the absolute absence of desire because He is other than a creature subject to karma, like a pot,” an exactly corresponding counter-inference can be brought against him. The opponent still faces insurmountable alternatives concerning whether the **subject** is established and whether the proposed properties are present in it. His attempt to dispense with desire is therefore unsuccessful.
+
+Perhaps knowledge and effort in God are to be established solely through **the literal testimony of scripture**. If so, the author says “let desire likewise be admitted.” Scripture equally says:
+
+> सोऽकामयत ।
+>
+> “He desired [or willed].”
+
+There is no valid principle permitting one to accept explicit declarations of His knowledge and effort while rejecting equally explicit declarations of His willing. The opponent objects that hundreds of scriptural and remembered declarations call Him one whose every desire has been fulfilled (*āpta-kāma*), entirely full, and otherwise devoid of needs, and that those statements establish an **absence** of desire. The author replies “those declarations must be explained.”
+
+The term *āpta-kāma* itself does not mean that the Lord has **no object worth desiring** or that He possesses **no desire**. Whether *kāma* is understood as the desired thing or as wishing itself, *āpta* speaks of something being attained; that wording does not deny the corresponding desiderative capacity. It conveys rather that **whatever He desires is already attainable or attained by Him**. Alternatively it may speak of the attainment of the noneternal objects of enjoyment as needed. For the same reason *pūrṇa* (“full”) teaches abundance of qualities and excellences, not the denial of scripturally revealed will. The way to reconcile positive and negative scriptural expressions has already been explained.
+
+Therefore the Lord possesses an unrestricted desire capable of extending to every possible task, free from obstruction and not dependent upon another's will. The individual self does not enjoy that unrestricted power. The distress associated with failing to attain something desired belongs to the bound knower; there is no such failure of attainment for eternally free, liberated, or supreme divine beings. Thus ends the demonstration that the Lord possesses will (verse 78).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 78 — The divine will is not dispensable**
+
+Some philosophers of the Vaiśeṣika school accept knowledge and effort or activity in the Lord who creates the world, but refuse to admit *will* (*icchā*) as a distinct attribute. The author asks why leaders of a school that relies upon inference should be hostile to the divine will. Their explanation is that for an accomplished agent, knowledge of what must be done and effort directed toward it suffice to bring about action. The activity of world-creation, they argue, needs no additional factor called desire. Accordingly an inference to the cosmic maker establishes knowledge and agency but not necessarily will.
+
+This argument is inconsistent with the ordinary connection of mental functions. If they were permitted to exclude will merely because effort suffices, they could equally exclude knowledge on the ground that effort alone produces the event. In our familiar experience, however, the sequence is: “he knows,” “he wishes,” and “he strives.” Knowledge of an object and desire directed toward an end are ordinarily conditions of appropriate endeavor. It is therefore arbitrary to retain the one while rejecting the other. The poet's pointed designation of the opponents as champions of inference expresses precisely this irony: they set aside a fact attested by ordinary causal reasoning while proclaiming themselves its defenders.
+
+If they reply that they accept only what scripture attributes to the Lord, and that scripture calls him the source of all things and the all-knowing one, scripture itself explicitly employs the language of willing:
+
+> **सोऽकामयत।**
+>
+> He desired or willed.
+
+That testimony should be received too. But, the opponent says, desire always arises from want: an imperfect person desires what he lacks; the Lord has every desire fulfilled and therefore cannot desire anything. The commentator answers that statements declaring him to have attained all he desires must be understood in a manner compatible with the statements attributing will to him, not made a pretext for rejecting the latter.
+
+Desire directed to the fulfilment of one's own deficiency is indeed a sign of imperfection. A desire wholly directed toward benefiting others is not a symptom of personal want and carries no such defect. Rather it expresses greatness and benevolence. The work explained this distinction at the beginning of this *sara*. Hence the Lord can be complete in himself and nevertheless will the good of individual souls. Will need not signify deprivation.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.78 — Divine will must be admitted along with divine knowledge and effort**
+
+**Sanskrit mūla**
+
+> संगृह्य ज्ञानयत्नौ कतिचन निखिलस्रष्टु रिच्छां तु नैच्छन्  
+> तस्यां द्वेषः क एषा मनुमितिशरणानीकनासीरभाजाम् ।  
+> श्रुत्या तद्बोधयत्नावभिदधति यदि, क्षम्यतामेवमिच्छा  
+> निर्वाह्यं त्वाप्तकामप्रभृतिवचनमप्यान्यपर्योपरुद्धम् ॥ ७८ ॥
+
+**English translation of the verse**
+
+Some accept knowledge and effort in the Creator of all but refuse to accept will. Why this hostility toward will on the part of these leaders of the army that has taken inference as its refuge? If they accept His knowledge and effort because scripture teaches them, let will be accepted in the same way. Statements such as “He whose desires are attained” must then be interpreted according to their distinct purport rather than forced into opposition to divine will.
+
+**English translation of the commentary**
+
+In the previous verse Svāmi established that there is no contradiction in Bhagavān's omnipotence. In this verse he refutes the position that Īśvara may possess knowledge and effort but need not possess the quality of will or desire.
+
+Some logicians hold that knowledge and effort are required in Īśvara but will is unnecessary. Without effort, they say, He could not be an agent; hence effort must be accepted. But why additionally posit desire?
+
+They appeal to a type of effort called *jīvana-yoni-prayatna*, the automatic effort underlying such processes as breathing. The logicians themselves admit that such effort can function without a preceding conscious desire. They therefore suggest that the creative effort of Īśvara might similarly produce the universe without any divine will.
+
+Svāmi rejects this. The very logicians who attempt to establish Īśvara by inference infer Him as a substrate of knowledge, as a substrate of effort, and also as a substrate of desire. If they believe they can establish a Lord possessing knowledge and effort, what special objection do they have to establishing Him as the bearer of desire as well? Produced things ordinarily require not merely knowledge and effort but also the will to produce them.
+
+The analogy with *jīvana-yoni-prayatna* does not help. That particular automatic effort does not require a preceding cognition either. If it is used as the model for divine creation, one could just as well argue that Īśvara need not possess knowledge. Since the logicians do not want that conclusion, the special case of automatic vital effort cannot establish that divine creative effort is independent of will. Other deliberate efforts arise in relation to desire, and the Lord's creative activity is to be understood accordingly.
+
+If the opponent says that knowledge and effort are admitted in Īśvara because the Veda teaches them, the same Veda also says:
+
+> सोऽकामयत ।
+
+“He willed” or “He desired.”
+
+Therefore divine will must likewise be admitted.
+
+A further objection appeals to scriptural descriptions of the Lord as:
+
+> आप्तकामः ।
+
+“One whose desires have been attained,”
+
+and as:
+
+> पूर्णम् ।
+
+“Full” or “complete.”
+
+Do these expressions not imply that He has no desire at all?
+
+The answer is no. *Āptakāmatva* means that when Bhagavān wills something, its accomplishment is immediately available to Him; it does not mean the absence of will. This was expressed in the *Adhikaraṇa-sārāvalī* as:
+
+> अभिमतसमये सिद्धितस्त्वाप्तकामः ।
+
+“He is *āptakāma* because what He intends is accomplished at the desired time.”
+
+The first verse of this very Nāyaka-sāra likewise stated the sense:
+
+> स्वेच्छायां सर्वसिद्धिं वदति भगवतोऽवाप्तकामत्ववादः ।
+
+“The description of Bhagavān as *avāptakāma* teaches that everything is accomplished in accordance with His will.”
+
+Similarly, *pūrṇatva*, fullness, denotes completeness of qualities and excellences. Neither the word *āptakāma* nor the word *pūrṇa* therefore contradicts the divine resolve or will taught by scripture.
+</details>

@@ -787,3 +787,78 @@ title = "043 रूपस्पर्शोज्झितत्वान्न 
 
 इत्य् आकाशस्यास्मद्-आदि-प्रत्यक्षत्वम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.43. Reply to the alleged imperceptibility of ether**
+
+**Mūla — Devanāgarī**
+
+> रूपस्पर्शोज्झितत्वान्न भवति गगनं दर्शनस्पर्शनार्हं घ्राणश्रोत्रे रसज्ञाऽप्यवगमयति न द्रव्यमन्यत्त्वबाह्यम् ।
+> तस्मान्नाध्यक्षवेद्यं वियदिति यदि न प्रत्ययस्यापरोक्ष्यात् पञ्चीकारेण नैल्यं पटमलिनिमवद्भाषितं वोपकुर्यात् ॥ ४३ ॥
+
+**Translation of the mūla**
+
+If it is urged that ether cannot be seen or touched since it lacks colour and touch, while smell, hearing, and taste do not disclose an additional external substance, and that therefore ether is not perceived by the senses, the answer is no: our cognition of it is immediate. The teaching of colour through fivefold combination, as with the dirtiness of a cloth, can also assist the explanation.
+
+**Translation of the author's commentary**
+
+The objection to the perception of ether is now formulated. “Because it lacks colour” supports the inference that ether is not apprehended by sight; “because it lacks touch” supports the corresponding inference concerning touch. The verse's mention of smell, hearing, and taste dismisses the remaining external senses: these do not even independently disclose the substance that bears the qualities proper to them, still less some other substance. The word “other” excludes the mind as a separate source of direct external knowledge. Mind does not, on its own, reach independently beyond the self and the self's attributes. The particle “but” emphasizes the impossibility in this case. The proposed conclusion is “therefore.” It must be understood as referring to perception by ordinary people like ourselves.
+
+Since the objection has already been answered, the author replies “no” and explains his point through “the immediacy of the cognition.” Absence of colour or touch does not entail loss of the visual or otherwise perceptible status actually established by experience. The range of perception must be fixed according to what is seen, just as perception of colour itself is established. A counter-inference may be stated: the disputed external object is apprehensible by an ordinary person's external sense, because, being external, it is the object of an immediate cognition, like any undisputed external perceptible object. The reason is not unestablished, since alternative modes of cognition have been excluded.
+
+The apprehension of sky here cannot be merely scriptural, because those unacquainted with scripture also possess it. Nor is it inferential, because even those who have never learned the supposed inference apprehend the sky. Since it does not arise from inference or the other suggested sources, and is experienced by everyone from children to learned persons, the apprehension of ether is established as immediate.
+
+An opponent asks whether one argues for the perceptibility of ether when ether is not yet established or when it is already established. In the former case it would not be a fit subject of inference; in the latter, the opponent says it has not been established by inference in our system, nor by perception in his. The reply is that its existence is established by scripture admitted on both sides. Indeed, even without scripture we may designate the subject as whatever, distinct from earth and the other elements, is apprehended in the cognition of sky—an object both sides can discuss. Otherwise how could the opponent himself construct an inference denying its perceptibility? His denial also contradicts the direct perception of the whole world. Were that denial accepted, the Sautrāntika, who says that nothing external to cognition is directly perceived, would have the superior position.
+
+Thus it is consistent that ether, though lacking a colour of its own, is seen. The scriptural commentary's alternative assertion that ether has colour through the combining of five elements and may therefore be seen can be understood as an additional explanatory resource. Just as the visible status of colour, the coloured bearer, what inheres in a coloured substance, and what inheres in that in which colour inheres is recognised, something associated with a coloured substance may also be perceptible in certain circumstances. This does not license unlimited perception, for eligibility to be apprehended is subject to definite restrictions: not every coloured object or thing related to it is visible. That is what the verse indicates with “through fivefold combination.” Here ends the establishment of ether's perception by ordinary people.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 43 — Objections to the direct perception of ether (scan 67)**
+
+An objector argues that ether cannot be a perceptible object. Because it has neither color nor tangible contact, it cannot be apprehended by the organs of sight and touch. Smell, taste, and hearing do not, in the opponent's classification, directly apprehend a substance in the requisite way, and mind cannot independently apprehend external things. Therefore no sensory faculty would be capable of immediately presenting ether.
+
+**Translation of the Subodhinī.** The answer is that the immediacy of the common cognition cannot be dismissed merely by relying on a generalization about the kinds of qualities perceived through an organ. A pot's color may make possible visual perception of the pot, but the perception of color itself does not require another color in that same sense. Number and other characteristics are also admitted as objects of perception without each having a color of its own. One must attend to the actual conditions that render a thing fit for apprehension, instead of insisting that every perceptible object must first have each of the qualities characteristic of ordinary colored bodies.
+
+A second explanation is mentioned, based on the doctrine of fivefold combination (*pañcīkaraṇa*). Through that process an extremely subtle admixture of the earth element may be present in ether, furnishing an apparent blueness that assists the visual apprehension of the ether with which it is associated. A cloth covered with dirt may be seen by means of the color of the dirt, even though the original color of the cloth itself is obscured. Analogously ether, although naturally without color, might be apprehended through the color associated with its elemental admixture.
+
+The commentator observes that the Ācārya supports the first explanation in many other places. Accordingly the second is best regarded as a supplementary argumentative concession or *prauḍhi-vāda*, not necessarily the primary established account. This concludes verse 43.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.43 — Objections to the perception of ether, and the explanation of its blueness**
+
+**Mūla**
+
+> रूपस्पर्शोज्ज्ञितत्वात् न भवति गगनं दर्शनस्पर्शनार्हम् घ्राणश्रोत्रे रसज्ञाप्यवगमयति न द्रव्यमन्यत्त्वबाह्यम् ।  
+> तस्मान्नाध्यक्षवेद्यं वियदिति यदि न, प्रत्ययस्यापरोक्ष्यात् पञ्चीकारेण नैल्यं पटमलिनवत् भाषितं वोपकुर्यात् ॥ ४३ ॥
+
+**Translation of the verse**
+
+If it is argued that ether, being devoid of colour and touch, cannot be seen or touched; that the organs of smell, hearing and taste do not apprehend it as a substance; and that the other, internal sense is concerned with what is inward, so ether is not perceptible—the claim is false, because our cognition of it is immediate. Alternatively, its blueness, explained through the fivefold elemental combination like the darkening of a cloth, supports its perceptibility.
+
+**Translation of the commentary**
+
+The preceding verse established that ether is directly perceived. This one specifically refutes the arguments offered for its imperceptibility. The first two quarters state the opponent's position; the latter two give the settled reply.
+
+**Opponent.** Ether is without colour, and a colourless object cannot be apprehended by sight. Ether lacks touch, so the skin cannot apprehend it either. The other external senses—the ear, nose and tongue—do not reveal this substance as an object. The remaining internal sense, mind, apprehends the self and its attributes rather than external ether. Consequently none of the senses perceives ether. The arguments may be stated as “Ether is not visible, because it is a substance devoid of colour” and “Ether is not tangible, because it is a substance devoid of touch.” The five external senses do not reveal it, and the mind cannot do so as an external object: thus, the opponent argues, **अप्रत्यक्षम्**, it is imperceptible.
+
+**Answer.** Ether is different from the self and its attributes, being something external (*bāhya*), yet we directly apprehend it. Therefore an external sense must be involved. Its existence is not known only from scripture, since people unfamiliar with scriptural teaching also know the sky and open space. Nor can it be insisted that ether is known exclusively through inference, since people unacquainted with inference also apprehend it. By elimination (*pariśeṣa*) of those other accounts, and in light of its universally immediate presentation, we conclude that ether is directly perceived.
+
+**Question.** But the *Śrībhāṣyakāra* has stated that ether is perceived because it possesses colour. How can this verse say it is perceived without acknowledging an intrinsic colour?
+
+**Answer.** The *Śrībhāṣya* explains the blue colour associated with ether by the procedure of fivefold elemental combination (*pañcīkaraṇa*), discussed earlier in verse 17. Briefly, one-half of ether combines with one-eighth each of earth, water, fire and air, yielding the ether present in the differentiated world. The same is true, with the relevant principal fraction exchanged, for the other gross elements: each contains portions of all five. This combination takes place before the creation of the cosmic egg (*brahmāṇḍa*). Thus portions of earth occur within what is conventionally called ether, and the blue colouring belonging to that earthy portion may be ascribed to the composite sky. There is no difficulty in its being visible on that explanation.
+
+**Question.** Does that not contradict the present statement that ether is perceptible even without colour?
+
+**Answer.** No. The *Śrībhāṣyakāra* did not intend to establish that colour must belong intrinsically to pure ether. Something without colour can nonetheless be perceptually revealed: we perceive colour as such, though the colour-property is not itself a coloured material substance; we perceive potness (*ghaṭatva*), which does not possess a further colour of its own; we apprehend colourhood (*rūpatva*) without its being a separate coloured object. The *Śrībhāṣya* mentioned the earth-derived colour in the compounded ether to make readily intelligible the perception of the blue sky. It does not follow that the ether-element could never be perceived apart from intrinsic colour.
+
+**Further question.** Not everything associated with a coloured thing is visible. How, then, can association with a blue earthly component explain perception of the sky? **Answer.** We do not assert that every coloured object or every thing connected to a coloured object must be visible. Even certain minute coloured things are not directly seen. Our claim is only that ether *can* be visible in the relevant conditions, not that everything possessing a comparable relation is necessarily perceptible. There is therefore no inconsistency.
+
+The construction is as follows. **गगनम् रूपस्पर्शोज्ज्ञितत्वात् दर्शनस्पर्शनार्हं न भवति**, ether, lacking colour and touch, is allegedly not fit for sight or touch. **घ्राणश्रोत्रे रसज्ञापि द्रव्यं न अवगमयति**, smell, hearing and taste likewise do not reveal the object as such. **अन्यत् तु अबाह्यम्**, the other sense, mind, is internal and pertains to the self and its properties. If, on these grounds, one says **वियत् न अध्यक्षवेद्यम्**, ether is not an object of perception, **न**, that is false, **प्रत्ययस्य अपरोक्ष्यात्**, because the relevant cognition is immediate. Alternatively, **पञ्चीकारेण भाषितं नैल्यं ... उपकुर्यात्**, the dark hue explained in the *Śrībhāṣya* through elemental combination can aid the account of sky-perception, as with the darkening of a cloth. Both explanations are compatible with the conclusion.
+</details>

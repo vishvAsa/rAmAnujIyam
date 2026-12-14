@@ -607,3 +607,92 @@ LI - [[इम्प्रसङ्गम्य|इष्ट-प्रसङ्�
 
 [[खरूप-प्रवाहः|स्व-रूप-प्रवाहः]] तद्-बोधक-[[प्रवाहयानादिरपर्यनुयोज्य|प्रवाहश् चानादिर् अपर्यनुयोज्य]] इति भावः ।
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.197. Nāyaka-sara, verse 52**
+
+**Mūla — Devanāgarī**
+
+> यत्स्यात्तत्सर्वदा स्याद्यदपि च न भवेत्तच्च न स्यात् कदाऽपि  
+> क्वापि व्योमारविन्दादिवदिति यदि न व्याहतेस्साध्यहेत्वोः ।  
+> मध्ये सत्त्वं गृहीत्वा खलु तदुभयतोऽसत्त्वलिङ्गं गृहीतं  
+> सामग्र्या चावधी द्वौ स्फुटतरविदितौ साऽपि तत्तत्प्रवाहात् ॥ ५२ ॥
+
+**Translation of the verse**
+
+“If a thing exists, it must always exist; if it does not exist, it must never exist anywhere, as with a sky-lotus”—such an argument fails, because reason and conclusion contradict each other. After acknowledging existence in the intervening interval, one takes absence on both sides of it as the inferential sign. But the two boundaries of an effect are plainly established through their respective causal conditions, and those conditions themselves through their ongoing series.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author addresses a doubt about unreality based on **temporal limitation**, raised by someone who has not fully understood the criticism of perishability as a sign of unreality. The maxim is introduced: whatever exists at some time should exist at other times too, since no conceivable aggregate of conditions could convert an intrinsically existent thing, such as Brahman, into nonexistence. Conversely, what is intrinsically nonexistent, like a sky-flower, cannot acquire existence through the addition of any particular time. This is offered as reasoning in support of an inference: “Whatever is nonexistent before and after a certain interval is nonexistent in that interval too, as in the acknowledged example. The disputed world is of that kind; therefore it is unreal.”
+
+The author states that both the hypothetical argument and the inference are fallacious. In the supporting hypothetical argument, is the supposedly necessary consequence **existence qualified by a specified time**, or simply existence without specification of time? The first does not work. If an object's own nature is taken not to exist, the time which is defined by its presence cannot then be established as its own time, nor can earlier and later times be established as measured against it. Therefore a conclusion qualified by that time cannot even be presented, and the claimed hypothetical consequence fails. The second likewise fails, because mere existence is a conclusion we welcome; and the consequent cannot simply be one component of the antecedent. If the intended move is from granting a qualified thing to granting its qualifying existent nature, which is supposedly invalidated by other evidence, the answer is again no: no independent contradiction of that nature is observed. An invalidating judgment cannot be recovered by the very hypothetical argument which presupposes it. In the absence of independent evidence for nonexistence, one cannot compel the negation of something established to exist.
+
+The contradiction in the inference is indicated by “reason and conclusion”; the next part of the verse explains it. An **unestablished** absence at certain times cannot serve as an inferential reason; even the opponent would not accept it. If that absence is supposed to be established, is the object's absence at its **own** time included in the inferred mark or excluded from it? If included, the reason is partly unestablished and partly identical with the conclusion: the alleged unreality requires absence at the object's own proper place and time, and that has already been smuggled into the reason. If excluded, the reason survives only by conceding the object's existence at its own time. How could it then deny the very existence on which it depends?
+
+The opponent may maintain that earlier and later times are determined by apprehending a thing as occurring **at a certain time**. That still does not help: even an eternal cognition could apprehend a thing as present at a given time. If earlier and later are instead said to depend on a **noneternal** cognition, the opponent must admit the existence of that cognition at its own time; otherwise no earlier and later times could be defined against it. If he says the cognition itself is only established through another cognition, without actually existing, there is no ground to prevent that second cognition, even one declared eternal, from being merely imagined in the same fashion.
+
+Further, is the first cognition established by itself or by a different cognition? Not by itself, since the opponent does not admit an ephemeral mental modification to be intrinsically self-luminous in the required sense; if it were, he would risk conceding its independent, permanent reality. Not by a different cognition either. For if its nature is established through another, an impermanent cognition would come to be perpetually manifest in an eternal witness, like whatever is presented in the Lord's knowledge. Moreover, if cognition is intrinsically real and its own occurrence at a determinate time is apprehended, the impermanent cognition itself would provide the required temporal qualification. Using that cognition's absence before and after to deny its existence in the interval is then like attempting to swallow the very palace which shelters one.
+
+The verse next dislodges the assumption that transition from being to nonbeing, or from nonbeing to being, is inherently impossible: “through the aggregate of conditions.” The statement concerns the aggregate constituting immediate perception of the event. Alternatively, the two limits, production and cessation, are observed separately or together, each through the relevant causal conditions, exactly as they actually occur. Their manifestation is clear and inescapable even for an ordinary child or animal, much less a scholar. If such direct, unobstructed experience were denied, a parallel verbal argument in the manner of the Vaibhāṣikas could even make Brahman unreal **precisely because** it lacks temporal limitation.
+
+The opponent may ask how the aggregates that produce temporally bounded things and the cognitions of them are themselves established. The answer is “through the streams of each.” The series of causal circumstances, and the series of cognitions which disclose those circumstances, are beginningless: there is no need to demand a first member as a prerequisite to accepting the series. A further verse states:
+
+> किंचानित्यत्वसत्यत्वे नानित्यं सत्यतां त्यजेत् । तदसत्यत्वपक्षे तु नित्यत्वात्सत्यता भवेत् ॥
+>
+> “Furthermore, if impermanence is real, what is impermanent does not thereby lose reality; if impermanence itself is unreal, its denial yields the enduring reality of the thing.”
+
+Thus ends the answer to the claim that what is noneternal must be unreal (verse 52).
+
+
+---
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.52 — Existing only for a limited time does not make the world unreal**
+
+**Sanskrit mūla**
+
+> यत् स्यात् तत् सर्वदा स्याद् यदपि च न भवेत् तच्च न स्यात् कदापि  
+> क्वापि व्योमारविन्दादिवदिति यदि न व्याहतेः साध्यहेत्वोः ।  
+> मध्ये सत्त्वं गृहीत्वा खलु तदुभयतोऽसत्त्वलिङ्गं गृहीतम्  
+> सामग्र्या चावधी द्वौ स्फुटतरविदितौ सापि तत्तत्प्रवाहात् ॥ ५२ ॥
+
+**English translation of the verse**
+
+If one argues, “Whatever truly exists must exist always, while what fails to exist at any time is nowhere ever existent, like a sky-lotus,” the inference fails because the probandum and reason contradict one another. Only after apprehending an object's existence in the intermediate period do we apprehend its non-existence before and after. Its two temporal limits are clearly known through the causal complex that produces it and the causal complex that destroys it; those causal complexes themselves belong to beginningless causal streams.
+
+**English translation of the commentary**
+
+The preceding verse rejected destruction as a reason for inferring the world's unreality. One might now avoid that difficulty by arguing from temporal non-existence rather than destruction itself: an entity absent at some time is supposedly absent in reality altogether.
+
+The opponent's inference may be formulated:
+
+> प्रपञ्चः मध्यकालेऽसन् पूर्वापरकालयोरसत्त्वात् ।  
+> यत् पूर्वापरकालयोरसत् तत् मध्येऽप्यसत् यथा व्योमारविन्दम् ।  
+> यत् मध्यकाले सत् तत् पूर्वापरकालयोरपि सत् यथा ब्रह्म, यथा आकाशं वा ।
+
+“The world is non-existent even in the intermediate period because it is non-existent before and after. Whatever is absent before and after is absent in the middle as well, like a sky-lotus. Whatever truly exists in the middle exists before and after too, like Brahman—or, according to the Naiyāyika view, ether.”
+
+The example of ether reflects the Nyāya doctrine that ether is eternal.
+
+Svāmi replies that the reason and the conclusion conflict. The proposed conclusion is non-existence in the intermediate period; the reason is non-existence before origination and after destruction. But how is that earlier and later non-existence known? Precisely because the object is first known to exist in the intermediate period. Once a pot is perceived as existing now, one can meaningfully identify a prior period before the pot arose and a later period after it is destroyed. Thus the very apprehension of the reason presupposes the object's existence in the middle, whereas the probandum denies that existence.
+
+The non-existence before and after is therefore compatible with, and indeed understood relative to, real existence in the middle. It does not prove unreality.
+
+The opponent may say that if a thing exists in the middle, then because it is absent before and after its existence is not genuine; true existence should persist through all three times. Svāmi answers that the prior and posterior limits of a non-eternal object are directly and clearly established through causal conditions. When the productive causal complex (*utpatti-sāmagrī*) is assembled, the prior limit (*pūrvāvadhi*) of the effect is known. When the destructive causal complex operates, the posterior limit (*uttarāvadhi*) is known. A non-eternal entity therefore genuinely has both limits. Its prior non-existence and posterior non-existence are themselves objects of valid cognition.
+
+As the elders say:
+
+> न हि दृष्टेऽनुपपन्नं नाम ।
+
+“What is directly established by experience cannot simply be rejected as impossible.”
+
+If one refused to admit these directly known temporal absences merely because the thing exists in the intermediate period, then even Brahman could be called false on similarly arbitrary grounds whenever one tried to impose a temporal criterion not supported by cognition.
+
+A further question arises. The effect is non-eternal because of a causal complex, but that causal complex too is non-eternal. Must it not have its own prior and posterior limits, requiring another causal complex, and so on into infinite regress?
+
+The answer is that each causal complex arises from its own causes; those causes from prior causes; and so on in a beginningless causal succession. The śāstras compare this to the beginningless relation of seed and sprout—the *bījāṅkura-nyāya*. A beginningless causal series does not imply that each temporally produced effect is unreal. Thus the world's having temporal beginnings and endings cannot establish that it is nonexistent at all times.
+</details>

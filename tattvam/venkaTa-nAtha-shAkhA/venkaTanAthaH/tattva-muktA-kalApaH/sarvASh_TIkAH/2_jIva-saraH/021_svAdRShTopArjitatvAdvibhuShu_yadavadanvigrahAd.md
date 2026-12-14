@@ -562,3 +562,87 @@ title = "021 स्वादृष्टोपार्जितत्वाद�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.91. Differentiation of karmic fruits (verse 21)**
+
+**Mūla — Devanāgarī**
+
+> स्वादृष्टोपार्जितत्वाद्विभुषु यदवदन्विग्रहादेर्व्यवस्थां  
+> तच्चैवं निर्निमित्तं तत इह न कथं सर्वतस्सर्वभोगः ।  
+> आराध्ये विश्वसाक्षिण्यनुगुणफलदे त्वस्ति राजादिनीतिस्तत्साम्ये भोगसाम्यं न हि भवति यथाकर्म भोगप्रदानात् ॥ २१ ॥
+
+**Translation of the mūla**
+
+If, when selves are all-pervading, you explain the restriction of bodies and experiences by their respective unseen merits, that restriction has no foundation for the reasons just given. Why should not all everywhere enjoy everything? But when the all-knowing witness of the universe, who grants appropriate results, is the one worshiped, an analogy with a king provides the answer: the Lord's equal disposition does not entail identical experiences for all, because he distributes their fruits according to their karma.
+
+**Translation of the author's commentary**
+
+If every individual self were present within every body, every body should become a field of enjoyment for every self. The opponent answers that one's own unseen merit generates one's particular body and experience. “That, too, is groundless” rejects this answer. If merit produced its fruit by generating a body in the region occupied by its own cause, ritual performance intended to secure heaven would produce its reward here, not elsewhere. Nor, for the reasons discussed under effort, could that merit produce a reward in a different spatial region. Hence merit in the opponent's theory cannot yield individually restricted results, and a universal confusion of all enjoyments remains unavoidable.
+
+What prevents the same difficulty in our account of minute souls, since karma belonging to a given person is not a quality of his own substance but is associated with the Lord? “The worshiped Lord” answers that his relations to those who worship and act, like relations observed between a king and the different persons whom he rewards and disciplines, support fitting distribution. “Witness of the universe” shows that he knows the conditions for distributing every fruit. Witnesshood and presiding over karma are scripturally taught together. Is not the Lord's declaration “I am equal toward all beings” inconsistent with unequal rewards? “Equality” replies that equal governance does not mean identical pleasures for different selves: the Lord gives in accordance with each person's actions. [End of verse 21.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 21 — Karmic distinction, bodily restriction, and the impartiality of the Supreme (scans 119–120)**
+
+Another difficulty follows if all individual selves pervade every body. On what basis is this body called the body of one self and that body the body of another? The opponent answers that each body is produced by the particular *adṛṣṭa* belonging to its owner. The bodily distinctions are not spatial but karmic.
+
+Yet the earlier difficulty remains. Before each particular body was produced, where did the all-pervading self's unseen potency operate so as to make *this* body its fruit and not some other one? If *adṛṣṭa* associated with every all-pervading self could give rise to an effect anywhere at all, what would restrict its causal outcome to one owner? All selves would have a causal claim upon every embodied condition; why should all individuals not experience every happiness and suffering occurring anywhere? Mere declaration that the unseen potency is private to one soul does not establish its necessary restriction of effects.
+
+The advocate of the atomic self explains distinctions in experience instead through the Supreme Lord's regulation of each person's actions. Does this compromise the Lord's impartiality? If he is equally related to everyone, why does he grant differing enjoyments and hardships? The author points to the practice of a just king. A capable ruler maintains the welfare of the subjects, assigns obligations, rewards faithful performance, and punishes wrongdoing. When subjects harm one another, the ruler intervenes in accordance with justice. Difference in reward and punishment is not proof of partiality or cruelty on the ruler's part when the difference follows from differences in conduct.
+
+Similarly, the Supreme is witness to the deeds of all and is the proper object of worship for all; he awards the fruits appropriate to each individual's actions. His equal relation to every person does not mean that all persons must receive equal outcomes irrespective of their conduct. Difference in enjoyment therefore agrees with impartial governance. This completes verse 21.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.21 — The assignment of bodies cannot be explained by an all-pervasive self**
+
+**Sanskrit mūla**
+
+> स्वादृष्टोपार्जितत्वात् विभुषु यदवदन् विग्रहादेर्व्यवस्थाम्  
+> तच्चैवं निर्निमित्तं, तत इह न कथं सर्वतः सर्वभोगः ।  
+> आराध्ये विश्वसाक्षिण्यनुगुणफलदे त्वस्ति राजादिनीति:  
+> तत्साम्ये भोगसाम्यं न हि भवति यथाकर्म भोगप्रदानात् ॥ २१ ॥
+
+**English translation of the verse**
+
+“In the doctrine of all-pervasive selves, the rule assigning a particular body and the like to a particular self is said to rest on that self's own adṛṣṭa. But, for the reasons already given, this too lacks a sufficient ground. Why then should every self not experience everything everywhere? In our doctrine there is instead the principle exemplified by a king: the Lord is the one to be worshipped, the witness of all, and the giver of fruits appropriate to action. Although He is equal toward all, equality of experiences does not follow, because He dispenses experience according to each one's karma.”
+
+**English translation of the commentary**
+
+Svāmi again refutes the Naiyāyika position. If every jīva is all-pervasive, every self is spatially connected with every body. How, then, can one establish the rule “This body belongs to this jīva, and that body does not”? The Naiyāyika answers that whichever body is produced by a particular self's own merit and demerit is that self's body. Svāmi rejects this explanation.
+
+On the opponent's assumptions, adṛṣṭa produces its effect where it arises or where the relevant causal connection is present. If a man performs a sacrifice here, then the effort and causal factors occur here. If adṛṣṭa can act only there, the fruit called heaven should arise here as well; but scripture teaches fruits in another world and at another place. Thus the same difficulty described in the preceding verse remains. If effort produces action only in the region connected with that effort, adṛṣṭa too should be restricted in the same way, and it cannot by itself explain the later assignment of distant bodies, senses, and experiences.
+
+**Objection.** Because the jīva is all-pervasive, the self which is the substrate of adṛṣṭa is connected with all places; therefore the fruit of adṛṣṭa can arise anywhere.
+
+**Reply.** By the same argument an effort arising in one place could produce action in an object wholly unconnected with the bodily region where the effort occurs. Since the opponent himself does not allow this, the appeal to universal presence does not solve the problem. If adṛṣṭa functions only where its operative relation is present, then the intended later fruit of sacrifice in heaven cannot be explained by it in the manner proposed.
+
+The opponent may turn the difficulty against the atomic-self doctrine: “You too say that fruits arise from merit and demerit. Those belong to the jīva, while the bodily conditions in which pleasure and pain occur are distinct from the jīva. If a quality existing in one entity can cause an effect in another, why could one jīva's adṛṣṭa not generate another jīva's bodily experiences?”
+
+The Siddhāntin replies that adṛṣṭa is indeed grounded in something distinct from the body, but its ultimate substrate is not the finite jīva. In our system merit and demerit, as causal moral potency, are the Lord's favor and displeasure in relation to the creature's deeds. Bhagavān is their governing substrate.
+
+How then is the individual restriction of results secured? The analogy is that of a king. A king rewards those who serve, honor, or please him according to their particular deeds and punishes those who incur his displeasure according to their own offences. In the same way, the omniscient Lord assigns the appropriate fruit to each jīva. The terms **विश्वसाक्षिणि** and **अनुगुणफलदे** recall the scriptural description:
+
+> कर्माध्यक्षः साक्षी चेताः
+
+“He is the overseer of karma, the witness, the conscious Lord.”
+
+**Objection.** Bhagavān says:
+
+> समोऽहं सर्वभूतेषु
+
+“I am equal toward all beings.”
+
+If He is equal toward all, how can He give different results to different jīvas?
+
+**Reply.** He gives results in accordance with each jīva's previous merit and demerit. The diversity of bodies, senses, and experiences arises from the diversity of their karmas, not from partiality in God. Therefore divine equality is not contradicted. This is established by Bādarāyaṇa in the discussion beginning with **वैषम्यनैर्घृण्ये**, concerning the charges of inequality and cruelty. Hence the doctrine that the jīva is all-pervasive is untenable, while no such defect affects the atomic-self doctrine.
+</details>

@@ -553,3 +553,118 @@ title = "012 मध्यस्थोक्तिर्विरुद्धे 
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.157. Nāyaka-sara, verse 12**
+
+**Mūla — Devanāgarī**
+
+> मध्यस्थोक्तिर्विरुद्धे परमहिमपरे तत्र तत्रैतदुक्तिर्वृत्तान्तास्ते विचित्राः स्वमतमभिहितं देवतातत्त्वविद्भिः ।  
+> वैषम्यं शिल्पशास्त्रप्रभृतिषु विविधं वैदिकस्वीकृतत्वं  
+> प्रज्ञासंस्कारभाजां भवति भगवति स्वप्रधाने प्रमाणम् ॥ १२ ॥
+
+**Translation of the verse**
+
+Where there are conflicting accounts, the testimony of an impartial text, declarations of His superiority appearing even in works otherwise devoted to another deity, the varied accounts [of divine deeds], and the express judgments of knowers of divine reality all favour Him. The gradations stated in architecture and related sciences and the acceptance of this doctrine by authorities on the Veda constitute evidence of Bhagavān's supremacy for those whose discernment has been formed by proper instruction.
+
+**Translation of Vedānta Deśika's commentary**
+
+To what has been said the author adds a corroborating argument, beginning “the statement of an impartial [source].” When one of the *rājasa* and other Purāṇas contradicts a *sāttvika* Purāṇa, the issue can be settled through agreement with another Purāṇa that is impartial between the contending texts. Again, even Purāṇas chiefly devoted to the glory of Brahmā, Rudra, or another god acknowledge Bhagavān's supremacy in numerous passages. People acknowledge that testimony carries conviction when someone impassioned or angered nevertheless states a person's merit or fault. “Accounts” refers to narratives summarized in such descriptions as “having strode over it, swallowed it, and then brought it forth again.”
+
+Those who understand the nature of the deities—Parāśara, the son of Parāśara, and other sages—have expressed their considered positions through passages beginning:
+
+> विष्णोः सकाशादुद्भूतम् ।
+
+‘It arose from Viṣṇu’;
+
+> आलोड्य सर्वशास्त्राणि ।
+
+‘Having examined all the scriptures’;
+
+> सत्यं सत्यं पुनः सत्यम् ।
+
+‘Truth, truth, again truth.’
+
+Gradations of the higher and lower are also found in treatises on temple architecture. In discussing temples of the highest, middle, and inferior types these works say:
+
+> स्यान्नागरद्राविलवेसरं च क्रमेण वै सत्त्वरजस्तमांसि । महीसुरोर्वीपतिवैश्यकास्ते हरिर्विधाता हर आदिदेवः ॥
+
+‘The Nāgara, Drāviḍa, and Vesara [forms] correspond successively to sattva, rajas, and tamas; likewise [in the stated analogy] brahmins, kings, and merchants, and Hari, the Creator, and Hara among the ancient deities.’ The same sources say:
+
+> विष्णोरन्ये राध्यमाना न साक्षाच्छ्रीकराः सुराः । सर्वदेवासदे विष्णौ धिष्ण्यं संपत्सुखावहम् ॥
+
+‘Other gods, when worshipped apart from Viṣṇu, are not directly bestowers of prosperity. A shrine for Viṣṇu, in whom all deities reside, brings wealth and happiness.’
+
+“And related sciences” includes medicine and the like, where one encounters passages beginning “Hari and the *harītakī* [fruit] ...”; astrology also has statements beginning “Blessed indeed is that ascendant ...”. “Acceptance by Vedic authorities” means that leading knowers of the Veda—Bodhāyana, Ṭaṅka, Dramiḍa, Guhadeva, Kapardin, Bhāruci, and others—acknowledged Bhagavān alone as the Supreme. All this evidence supports His supremacy for persons equipped with discernment formed through good teachers; it confirms the Lord primarily taught as “the sovereign of selves” (verse 12).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 12 — How seemingly conflicting Purāṇic claims are reconciled (scans 193–194)**
+
+Other Purāṇas contain passages praising the supreme position of Śiva or another deity. How are these texts to be weighed against the passages cited for Viṣṇu? The commentator invokes several considerations rather than treating every statement of divine praise as a direct exclusive metaphysical proposition. Where narratives or passages appear to conflict, statements of **comparatively independent and authoritative witnesses**—including Manu and other sages—must be considered. Furthermore, even Purāṇas devoted to another deity sometimes include explicit celebrations of Rāma or other manifestations of Viṣṇu. Individual accounts of the Lord's wondrous power must be examined together with the overarching judgment of their compilers and interpreters.
+
+The commentator alludes to Parāśara, traditionally instructed in the true nature of deities, and to teachers familiar with the Vedic tradition. He also appeals to distinctions made in **temple-building and image-making treatises** among higher, middle, and lower temple structures or forms, in which a certain priority is accorded to Viṣṇu's shrines, and to the approval of Viṣṇu worship among authorities such as Bodhāyana. These considerations, he contends, reinforce the scriptural conclusion rather than displace it.
+
+The argument is an assessment of *tātparya*, the sustained teaching-intention of a body of texts. The presence of a praise of an individual deity within a particular narrative does not, by itself, determine the identity of the singular ultimate cause of the universe. Readers with adequate understanding and traditional training should examine **explicit declarations, narrative function, and agreement with stronger testimony**. Such examination, according to the commentary, supports the conclusion that Viṣṇu is the supreme inner Self. This concludes verse 12.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.12 — Secondary corroborations of Nārāyaṇa’s supremacy**
+
+**Sanskrit mūla**
+
+> मध्यस्थोक्तिर्विरुद्धे परमहिमपरे तत्र तत्रैतदुक्तिः  
+> वृत्तान्तास्ते विचित्राः स्वमतमभिहितं देवतातत्त्वविद्भिः ।  
+> वैषम्यं शिल्पशास्त्रप्रभृतिषु विविधं वैदिकस्वीकृतत्वम्  
+> प्रज्ञासंस्कारभाजां भवति भगवति स्वप्रधाने प्रमाणम् ॥ १२ ॥
+
+**English translation of the verse**
+
+When texts conflict, statements occupying a neutral or mediating position serve as evidence; so too do declarations of His supremacy occurring even in works primarily devoted to magnifying other deities, the wondrous accounts of His acts, the conclusions explicitly stated by sages who knew the truth about the gods, the graded distinctions taught in works such as the Śilpaśāstras, and the acceptance of this doctrine by authoritative Vedic teachers. For those who possess refined understanding and proper formation, all these become corroborating means of knowledge concerning Bhagavān, who has no superior ruler above Himself.
+
+**English translation of the commentary**
+
+In the preceding verse Svāmi pointed out the principal scriptural authorities establishing Śrīman Nārāyaṇa as the Supreme Reality. In this verse he indicates subsidiary or corroborative authorities.
+
+**Syntactical explanation.** If the sāttvika Purāṇas appear to conflict with rājasika and tāmasika Purāṇas, **मध्यस्थोक्तिः**, a statement occurring in a mediating position between those bodies of literature, becomes significant. Further, in texts **परमहिमपरे**, whose immediate purpose is to praise the greatness of another deity, one sometimes finds **तत्र तत्र एतदुक्तिः**, statements nevertheless declaring Viṣṇu's supremacy. **ते विचित्राः वृत्तान्ताः**, the wonderful narratives concerning the Lord; **देवतातत्त्वविद्भिः अभिहितं स्वमतम्**, the explicit conclusions of Parāśara, Vyāsa, and other sages who had determined the truth about the deities; **शिल्पशास्त्रप्रभृतिषु विविधं वैषम्यम्**, the various gradations taught in works such as the Śilpaśāstras, where Viṣṇu is placed higher and other deities lower; and **वैदिकस्वीकृतत्वम्**, the acceptance of Viṣṇu's supremacy by eminent Vedic authorities such as Bodhāyana, Ṭaṅka, Dramiḍa, Guhadeva, Kapardi, and Bhāruci - all these become **प्रमाणम्**, corroborating evidence, **प्रज्ञासंस्कारभाजाम्**, for persons who have acquired sound understanding and proper intellectual-spiritual formation from a true teacher, concerning **स्वप्रधाने भगवति**, Bhagavān who has no superior Lord above Himself.
+
+The Śrī Viṣṇupurāṇa teaches Viṣṇu's supremacy. If a conflict appears between it and rājasika or tāmasika Purāṇas, the issue may be clarified by statements found within those latter texts themselves that agree with the sāttvika teaching. For example, the famous declaration of Śiva
+
+> श्रीराम राम रामेति
+
+“Śrī Rāma, Rāma, Rāma...”
+
+occurs in the Skanda Purāṇa. If a statement within the very Purāṇa generally associated with another deity itself teaches Viṣṇu's supremacy, that statement has special force as an independent confirmation. Because it agrees with the Viṣṇupurāṇa and other sāttvika texts, it supports their determination. On matters not conflicting with the sāttvika Purāṇas, rājasika and other Purāṇas may of course retain authority in their proper sphere.
+
+Similarly, texts whose immediate purpose is to glorify Brahmā, Rudra, or another deity often contain passages that nevertheless acknowledge the supremacy of the Supreme Lord. The Purāṇas also narrate extraordinary events and deeds of the Supreme Self that themselves reveal His pre-eminence.
+
+Sages such as Parāśara and Vyāsa explicitly stated their own settled conclusion in passages such as:
+
+> विष्णोः सकाशादुद्भूतम्
+
+“The universe arose from Viṣṇu,”
+
+and
+
+> आलोड्य सर्वशास्त्राणि ... ध्येयो नारायणः सदा
+
+“Having thoroughly examined all the śāstras ... Nārāyaṇa is always to be meditated upon,”
+
+and again:
+
+> सत्यं सत्यं पुनः सत्यं ... न दैवं केशवात् परम्
+
+“True, true, again it is true: there is no deity higher than Keśava.”
+
+Such statements make clear that their own determined doctrine was that Śrīman Nārāyaṇa alone is the Supreme Reality.
+
+The Śilpaśāstras also teach gradations such as superior, middling, and inferior temples or images, and in those classifications Nārāyaṇa is accorded the highest place. Moreover, foremost among Vedic scholars - teachers such as Bodhāyana and Ṭaṅka - accepted Viṣṇu alone as the Supreme Reality.
+
+The expression **आत्मेश्वरम्** points to the Lord who is sovereign in Himself, dependent on no higher ruler. Those who have studied Vedānta under a true teacher according to its principal interpretive disciplines, and who thereby possess special knowledge and the proper *saṃskāra* or intellectual refinement, recognize the foregoing considerations as genuine corroborating evidence for Bhagavān's supremacy.
+</details>

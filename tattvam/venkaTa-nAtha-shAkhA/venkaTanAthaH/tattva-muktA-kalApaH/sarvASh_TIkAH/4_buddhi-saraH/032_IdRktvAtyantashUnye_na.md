@@ -735,3 +735,139 @@ title = "032 ईदृक्त्वात्यन्तशून्ये न
 
 इत्य् अविशिष्ट-विषय-[[निर्विकल्पक|निर्विकल्पकः]] ॥ ३२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.257. Buddhi-sara, verse 32**
+
+**Mūla — Devanāgarī**
+
+> ईदृक्त्वात्यन्तशून्ये न हि मिषति मतिर्नापि युक्तिस्तथात्वे  
+> सामग्रीभेदवेद्ये पृथगवगतिरस्त्वत्र नैषाऽन्यथात्वात् ।  
+> धीत्वादेर्वा विशिष्टं प्रथयति जनिता बुद्धिराद्याक्षयोगैः  
+> तस्मात् संस्कारशून्येन्द्रियजनितमतिर्निर्विकल्पेति वाच्या ॥ ३२ ॥
+
+**Translation of the verse**
+
+No cognition is experienced as wholly devoid of qualifying characteristics; nor is there any reasoning to establish such a cognition. Separate apprehension may occur when the things known require distinct assemblages of causes, but not here, since the conditions are different. Moreover, the cognition arising from the first contact of a sense organ with its object manifests a qualified thing, because it is cognition and for related reasons. Thus “indeterminate perception” should mean cognition produced by a sense organ without the aid of a retained impression.
+
+**Translation of Vedānta Deśika's commentary**
+
+Perception was named and defined first because it is the foremost source of knowledge. Its division into indeterminate (*nirvikalpaka*) and determinate (*savikalpaka*) perception is generally accepted. Taking that division as established, the author now demolishes the rival claim that indeterminate perception has an entirely unqualified object: “Devoid of this character.” The author's intention is as follows.
+
+We shall elsewhere reject the thesis that cognition itself is imperceptible. For those who grant that cognition can be perceived, its nature must be determined from what actually appears, as with blue, yellow, and other things. Yet no one—ordinary or learned, attentive or inattentive—is ever found apprehending or reporting immediately after initial sensory contact, “There has arisen in me a cognition of an object with no qualifications whatever.” Nor do opponents admit that such an indeterminate cognition is known by a second indeterminate cognition. It is not so apprehended by a determinate cognition either, since the latter is held to apprehend the *qualified object* of the former, not the former cognition itself.
+
+Some repeat the statement:
+
+> अस्ति ह्यालोचनाज्ञानं प्रथमं निर्विकल्पकम् ।  
+> बालमूकादिविज्ञानसदृशं शुद्धवस्तुजम् ॥
+
+“There is an initial indeterminate perceptual examination, similar to the knowledge of children and those unable to speak, arising from a pure object.” But this is a deception suitable only for children. Even the proposed example concerns qualified objects. If children, speechless persons, animals, and the like did not apprehend things qualified by a class character or quality, their regular, object-appropriate activities would be inexplicable.
+
+What exactly does “arising from a pure object” mean? Does it mean merely arising from an object, from an unaccompanied object, from an object on which nothing is superimposed, or from an object without qualifications? Not the first, for determinate perception too arises from an object. Not the second, because one indeterminate cognition may concern several individuals and because some thinkers admit cognition of a quality or a universal without denying its connection to its bearer. Not the third, because determinate perception may also arise without superimposition, and the opponent has never established that determinate perception necessarily arises from a falsely superimposed object. Nor the fourth, because it would abandon the opponent's own thesis. You yourselves do not maintain that the thing apprehended by indeterminate perception is absolutely qualificationless: you admit class characters and other determinations that constitute its nature, and you do not adopt the concealed Buddhist theory of an utterly characterless particular. If “pure object” were meant to indicate cognition caused by the bearer alone and not caused by a quality, the claim would be mere dust thrown in people's eyes for those who identify qualities with their bearers. Enough of this.
+
+Perhaps, the opponent says, such cognition cannot be established by experience but can be established by reasoning. The answer “Nor by reasoning” denies this too: there is no argument that the first cognition must apprehend something unqualified, nor any argument that such an apprehension is needed.
+
+The opponent offers an argument: a cognition of a qualified thing is always preceded by cognitions of the qualifier and of what it qualifies. Therefore the first determinate cognition must have these predecessors. If those preceding cognitions were themselves always determinate, the regress would never end. Hence the first conjunction of sense organ and object must give rise to separate, unqualified apprehensions. Against this the author says “Where causal assemblages differ.” Whenever awareness of a qualified object is preceded by a separate cognition of its qualifier and its bearer, this is due to those being apprehended through different causal assemblages. Fragrant sandalwood supplies an example: its fragrance and its character as sandalwood may be apprehended through different senses independently of each other; only subsequently does one judge “fragrant sandalwood” with the assistance of both. Whether this later judgment is visual, mental or inferential may be examined in its proper context.
+
+The opponent notes that even with things apprehended by the same sense, such as Devadatta bearing a staff, the qualified judgment is sometimes preceded by separate apprehensions. Granted. There too the succession of causal conditions makes separate apprehensions occur first, and a qualified apprehension follows. But the separate apprehensions do not thereby become the *causes* of the qualified cognition in every case. Where qualifier, qualified entity and their relation are all fit to be apprehended simultaneously by the same connected sense, a qualified cognition actually occurs without requiring prior separate cognitions.
+
+It might be objected that separate predecessors should be inferred even where they are not observed. No: the restriction to things apprehended by distinct causal assemblages blocks the inference. Furthermore the alleged universal proposition that every qualified cognition is preceded by another separate cognition fails in the case of beginningless qualified cognition. Nor is the Lord's cognition of unqualified things, since such a cognition could not account for his action as creator. The opponent may amend the inference to apply only to cognitions which begin in time. But why? If the reason is that beginningless cognition is independent of a cause, that does not establish the alleged need for separate apprehensions where a temporally produced qualified cognition apprehends things available through a single causal assemblage.
+
+This is why the author says “But not here”: a separate preliminary cognition is not a cause of qualified apprehension when the object is apprehended through one causal assemblage. The reason “because it is otherwise” denies that the subject there has the character of things apprehended through different assemblages.
+
+The verse supplies a counter-inference in “Because it is cognition and so forth.” “And so forth” includes being called cognition and possessing the defining characteristic of cognition. The cognition produced on the first conjunction of a sense with its object has a qualified object, because it is cognition, like a cognition which is admittedly determinate. The opponent too accepts that awareness of the self intrinsically manifests it as qualified by “I”-ness and other characteristics.
+
+What, then, is an instance of indeterminate perception? The cognition arising from the *first* encounter between sense and object. Why call it indeterminate? Because it lacks the particular determinants intended by that designation, just as someone with few possessions may be called poor without having literally none at all. One may object that the absence of different determinations comes in degrees, making the name indeterminate and leaving no fixed definition. The author responds with “Therefore.” Since it has been shown impossible to define indeterminate perception as perception of an unqualified thing, the correct definition is perception produced by a sense organ without depending upon previously acquired impressions. This supplies the required rule and avoids the objection.
+
+It follows that recognition is determinate cognition. Why, then, does the *Śrībhāṣya* divide the first apprehension of an individual belonging to a class as indeterminate, and the apprehension of a second or later individual as determinate? Because it offers examples from which the defining characteristic just given may be discerned.
+
+An opponent may object that establishing qualified objects was intended to exclude unqualified objects, but exclusion of the latter is impossible whether they are established or not. This is not so: every positive proof need not take the form of excluding an alternative. A reason consisting only in positive concomitance is well known, as is its intended conclusion. Even schools that deny such purely affirmative reasons recognize the corresponding positive facts, and they cannot maintain that such things are never established. Here, moreover, cognition of qualified objects is experienced in determinate perception and elsewhere, whereas its absence is found in things such as pots. Establishing it causes no conflict with whether or not other alleged things are established. This also uproots the Cārvāka argument that indeterminate perception is not a valid cognition because it lacks determination: that argument assumes a reason that has not been established. Thus concludes the refutation of a supposedly qualificationless object of indeterminate perception (verse 32).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 32: Indeterminate perception is not objectless or unqualified**
+
+> **ईदृक्त्वात्यन्तशून्ये न हि मिषति मतिर्नापि युक्तिस्तथात्वे**  
+> **सामग्रीभेदवेद्ये पृथगवगतिरस्त्वत्र नैषान्यथात्वात् ।**  
+> **धीत्वादेर्वा विशिष्टं प्रथयति जनिता बुद्धिराद्याक्षयोगैः**  
+> **तस्मात्संस्कारशून्येन्द्रियजनितमतिर्निर्विकल्पेति वाच्या ॥ ३२ ॥**
+>
+> **Translation.** No cognition appears with all qualifications wholly absent, nor does reasoning establish one of that kind. A separate apprehension of a qualification may be needed where different causes disclose its constituents, but not here, where those causes are not distinct. Alternatively, the cognition produced by the first sense-contact reveals something qualified, because it is cognition. Thus the perception arising from a sense organ without the assistance of retained impressions should be called *nirvikalpaka*.
+
+Perception is divided into *nirvikalpaka* and *savikalpaka*. When a sense first comes into contact with an object, knowledge arises regarding such features as its class and qualities. This first knowledge is called *nirvikalpaka*. The commentator therefore rejects the claim that indeterminate perception has absolutely no qualifications or presents no qualified object. Every act of knowing has a form such as “This is such-and-such”; a cognition completely without a qualificandum and qualifications has no basis in experience. Nor is there sound reasoning to establish it.
+
+**Objection.** In order to know “the man with a staff,” the qualification “staff” must first be known. But if the prior cognition of the staff also cognizes a qualified object, another prior knowledge of its qualification will be needed, and this leads to an infinite regress. To reach a foundation one must finally admit a cognition of an unqualified feature alone. Hence indeterminate perception without qualification must be accepted.
+
+**Reply.** A separate prior knowledge of the qualification is needed in cases where the means by which the qualifier and the qualified object are grasped are different, as when a flower is known by sight and its fragrance by smell. It is not required where one and the same set of causes reveals both together. In perception of things as qualified by their class or perceptible qualities, the causes apprehending qualifier and qualificandum do not have to be separated. Consequently the inference to wholly unqualified knowledge fails. Even where different instruments are involved, knowing the prior qualification as itself qualified does not necessarily generate a regress; the further points in this argument were explained earlier in the work.
+
+**Verse 32, conclusion: First and subsequent perception**
+
+The author also proves that the first cognition is of a qualified thing by inference: “The cognition produced through the initial contact of the sense organ has a qualified object, because it is cognition, just like a second cognition.” It is cognition, and therefore does not escape the nature of cognitions generally.
+
+What, then, makes a perception *nirvikalpaka*? It is the cognition produced immediately by a sense organ alone, without the assistance of an earlier retained impression. The terms *nirvikalpa* and *nirvikalpaka* are treated here as equivalent.
+
+As soon as an appropriate relation is formed between a thing and a sense organ, apprehension of that thing arises through the nature of the sense. Since the causes for apprehending the substance and for apprehending its class and qualities are the same in the relevant case, these are also apprehended immediately. What is not yet apprehended, in the first moment, is the common occurrence of that class-characteristic in other instances. In the first moment the apprehension is therefore *nirvikalpaka*, whereas when the common occurrence (*anuvṛtti*) in other instances is apprehended the result is *savikalpaka*.
+
+For example, on seeing a pot, one sees it as marked off from cloth and other kinds of things and therefore as possessing pothood and other qualifications. But at the very first moment, one does not apprehend pothood as the same characteristic recurring in every other pot. That is the indeterminate stage. When other pots are perceived or recollected, the recurrence of the shared characteristic is apprehended; this is determinate perception. Thus a qualification such as pothood presents two aspects: distinction from things such as cloth, and recurrence in all pots. When only the first is manifest the perception is *nirvikalpaka*; when both are manifest it is *savikalpaka*. When the persistence of a thing through different times is apprehended as “This is that,” the event is recognition (*pratyabhijñā*).
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.32 — Nirvikalpaka perception also apprehends a qualified object**
+
+**Sanskrit mūla**
+
+> ईदृक्त्वात्यन्तशून्ये न हि मिषति मतिः नापि युक्तिः तथात्वे  
+> सामग्रीभेदवेद्ये पृथगवगतिरस्त्वत्र नैषाऽन्यथात्वात् ।  
+> धीत्वादेर्वा विशिष्टं प्रथयति जनिता बुद्धिराद्याक्षयोगैः  
+> तस्मात् संस्कारशून्येन्द्रियजनितमतिः निर्विकल्पेति वाच्या ॥ ३२ ॥
+
+**English translation of the verse**
+
+Experience never presents a cognition wholly devoid of apprehension of qualifiedness, nor does reasoning establish such a cognition. Where a qualifier is known through causal conditions different from those by which its substantive is known, let there be a separate prior cognition of that qualifier; here, however, that is not required because the causal conditions are not different. Or, by reasons such as its being cognition, the cognition generated by the first contact of the sense-organ manifests a qualified object. Therefore “nirvikalpaka” should mean cognition generated by a sense-organ without dependence on a prior latent impression.
+
+**English translation of the commentary**
+
+Perception, the first of the means of cognition, is conventionally divided by śāstra-knowers into *nirvikalpaka* and *savikalpaka*. Some philosophers maintain that nirvikalpaka perception does not apprehend a substantive as qualified by a qualifier. In this verse Svāmi rejects that view and establishes that nirvikalpaka perception too apprehends a qualified object.
+
+**Syntactical explanation.** No direct experience occurs of a cognition totally empty of qualifiedness, and no valid inference establishes such a cognition. Where a qualifier is knowable through causal means different from those that disclose the substantive, a separate cognition of the qualifier may indeed precede the qualified cognition. But in the present case, where qualifier and substantive are apprehended through the same perceptual conditions, no such separately produced cognition is necessary. The very first cognition generated by sense-contact apprehends a qualified object, as can be inferred from its being cognition, from its falling under the term “cognition,” or from its satisfying the definition of cognition. Hence *nirvikalpaka* should be understood as perceptual cognition generated by a sense-organ without dependence on a prior latent impression.
+
+Some hold that nirvikalpaka perception first apprehends only a qualifier. Others say that it apprehends both qualifier and substantive, but not the relation between them. Still others say that qualifier, substantive, and their relation are all objects of nirvikalpaka cognition, yet the cognition does not apprehend the substantive *as qualified by* the qualifier. In all these theories, nirvikalpaka perception is not cognition of a genuinely qualified whole.
+
+Śrībhāṣyakāra has explained at length that a cognition which does not apprehend a qualified object is itself unestablished. Svāmi too gives an extensive treatment in his own commentary; the present Tamil exposition intentionally summarizes that discussion.
+
+Neither an ordinary person nor a learned person, after the first contact of a sense-organ with an object, experiences or reports: “I first had a cognition that did not apprehend a qualified object.” Such a cognition is not given in experience.
+
+The opponent says that the cognitions of infants and mute persons are nirvikalpaka and do not apprehend qualified objects. If they did apprehend qualified objects, linguistic behavior should follow. Kumārila Bhaṭṭa is cited:
+
+> अस्ति ह्यालोचनाज्ञानं प्रथमं निर्विकल्पकम् ।  
+> बालमूकादिविज्ञानसदृशं शुद्धवस्तुजम् ॥
+
+“There is indeed an initial, indeterminate cognition called *ālocana*, nirvikalpaka, like the cognition of infants and mute persons, arising from the bare object.”
+
+The reply is that infants and mute persons also initially possess qualified cognition; that is why they are capable of practical activity. Their inability to speak results from immaturity or defects of the relevant organs and capacities, not from absence of qualified cognition. Practical engagement itself presupposes cognition of a qualified object. Thus perception does not establish an unqualified, non-relational cognition.
+
+The opponent then attempts an inference. A qualified cognition, it is said, cannot arise without a prior cognition of its qualifier. Therefore before the cognition “this is a cow” there must be a cognition of the qualifier—cowhood—which does not yet cognize the cow as qualified. The intended inference is:
+
+> गौरिति विशिष्टज्ञानं विशेषणज्ञानजन्यम्, विशिष्टज्ञानत्वात्, दण्डीपुरुष इति विशिष्टज्ञानवत्
+
+“The qualified cognition ‘cow’ is produced by cognition of its qualifier, because it is qualified cognition, like the cognition ‘a man carrying a staff.’”
+
+Svāmi replies that this inference is restricted by the condition **भिन्नसामग्रीवेद्यप्रकारकत्वम्**—the qualifier must be apprehended through causal equipment different from that by which the substantive is apprehended. Where qualifier and substantive require different cognitive instruments, prior cognition of the qualifier is indeed required. Take **सुरभि चन्दनम्**, “fragrant sandalwood.” Fragrance is known through the nose, while the sandalwood as visible object is apprehended by the eye. In such a case a separate cognition of the qualifier enters into the later qualified cognition. But in **अयं गौः**, “this is a cow,” both cowhood and the individual cow are perceptually disclosed through the same causal complex. A separate prior cognition of cowhood is therefore unnecessary. The proposed inference does not establish the opponent's nirvikalpaka cognition.
+
+Can one positively infer that the very first cognition apprehends a qualified object? Yes. Svāmi gives an inference such as:
+
+> प्रथमाक्षसन्निपातजन्या बुद्धिः विशिष्टविषया बुद्धित्वात्, बुद्धिशब्दवाच्यत्वात्, धीलक्षणयुक्तत्वात् वा
+
+“The cognition produced by the first conjunction of sense and object has a qualified object, because it is a cognition; because it is denoted by the word ‘cognition’; or because it possesses the defining characteristic of cognition.”
+
+The opponent asks how the word *nirvikalpaka* can then be appropriate. Literally it seems to mean cognition wholly devoid of *vikalpa*, qualification or determination.
+
+The answer is that there is no cognition wholly devoid of all qualification. *Nirvikalpaka* means cognition in which one particular subsequently relevant determination is absent, just as a person possessing only a little wealth may be called *daridra*, “poor,” although literal absolute poverty would imply possession of nothing whatsoever. The name is relative to a particular intended qualifier.
+
+What is the absent determination? It is the apprehension of recurrence (*anuvṛttitva*) in a characteristic such as cowhood. In a later cognition **अयमपि गौः**, “this too is a cow,” one recognizes that the cowhood previously cognized in another cow recurs here also. This apprehension of recurrence depends upon the latent impression left by the earlier cognition. Such a cognition is *savikalpaka*. The first cognition, produced by present sense-contact without reliance upon such a prior latent impression, is *nirvikalpaka*. It nevertheless apprehends a qualified cow.
+</details>

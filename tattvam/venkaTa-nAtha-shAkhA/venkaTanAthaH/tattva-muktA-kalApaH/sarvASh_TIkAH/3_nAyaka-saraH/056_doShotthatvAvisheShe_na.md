@@ -448,3 +448,88 @@ title = "056 दोषोत्थत्वाविशेषे न"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.201. Nāyaka-sara, verse 56**
+
+**Mūla — Devanāgarī**
+
+> अत्र कैश्चिदनाकलिततर्कतन्त्रगतिभिः प्रपञ्चलुण्टाकैरेवं प्रत्यवस्थितम् - 'दोषमूलत्वाविशेषेऽपि परत्वादद्वैतवाक्यजन्यं ज्ञानं प्रत्यक्षस्य बाधकम्; 'पूर्वावाधेन नोत्पत्तिरुत्तरस्य हि सेत्स्यति' इति न्यायात्; न चाविशेषः परस्य बाधकत्वं प्रतिरुन्ध्यात्, प्रमाणत्वाविशेषेऽप्युद्गातृप्रतिहर्त्रपच्छेदयोर्युगपदुभयसंभवे परस्य नैमित्तिकशास्त्रस्य बाधकत्वस्थापनात्; अपैति च रज्जुसर्पभीतिः कस्यचिदनाप्तवाक्येनापि; अतश्शास्त्रतः प्रत्यक्षबाधः शाक्य इति' । तत्प्रतिक्षिपति - दोषोत्थत्वेति ॥ अयं भावः - न हि सर्पभूदलनभ्रमयोरुपरितनस्य बलीयस्त्वमुत्पादयितुं शक्यम् । अनाप्तवाक्यबाधिते रज्जुसर्पे तदनाप्तत्वपरामर्शिनस्तद्भयं पुनरनुषज्यते । इह त्वादावेव दोषमूलत्वाविशेषश्शिक्षितः प्रतिसंहितश्चेति न परबलीयस्त्वभावनावकाश इति । दोषपरामर्शाभावमन्वारुह्यापि दूषयति - दोषज्ञानमिति । तुः वैपरीत्यद्योतकः । वस्तुतस्त्विति । अत्र तुः विदुषि तद्धीसंभवद्योतनार्थः । दोष एव ह्ययथार्थधीहेतुः; तज्ज्ञानं तु तद्वि(स्रम्भ)भ्रमनिवर्तकम् । दुष्टस्यापि बोधस्य दोषपरामर्शाभावमात्रात् वस्तुस्थितिवैपरीत्यव्यवस्थापकत्वेऽतिप्रसङ्गमाह - निर्दोषत्वेति । सर्वे हि वादिनः स्वसिद्धान्तस्थापकं निर्दोषमभिमन्यन्ते । न च तत्तथ्यम्; न च तथातथा भिद्येत वस्तुगतिः, व्याघातात् । तदिह स्वपक्षस्थापकदोषानाकलनमात्रेण बाह्यसिद्धान्ता विपश्चिद्विदितदोषाः किं न मिथ्या भवन्ति? तद्वदिहापि बाधकदोषस्य सतः परामर्शे अन्ययाऽपि वा बाध्यबाधकभावो दुर्धर्ष(ण) इति भावः । अनन्यगतिकापच्छेदन्यायदर्शनमात्रेण तुल्यस्यापि परस्य प्राबल्ये सर्वबाधकमाध्यमिकविजयतूर्यं जोघुष्येतेत्याह - प्राबल्यमिति । निषेधः पर इत्येतावता तस्य प्राबल्यं चेदित्यन्वयः ॥ ५६ ॥
+
+**Translation of the verse**
+
+When both cognitions alike arise from defects, a later one cannot be competent to invalidate an earlier one merely because it comes later. A person ignorant of the defect may fail to recognize it, but the actual situation is otherwise. If merely imagining one's own position faultless made the opponent's doctrines false, why would every adherent not succeed in proving his doctrine? If later negation alone gives superior force, the fourth Buddhist's drum of triumph sounds loudly.
+
+**Translation of Vedānta Deśika's commentary**
+
+Certain persons, who have not mastered the principles of logical inquiry yet would rob the universe of reality, raise the following objection. “Even if direct perception and the nondual scriptural cognition are equally caused by defects, the latter, being subsequent, can still invalidate the former, according to the maxim that a later cognition could not arise without first cancelling an earlier one. Equal validity or equal defectiveness does not always prevent the later cognition from having greater force. Even in ritual rules concerning mishaps in the singing of an *udgātṛ* and a *pratihartṛ*, when both mishaps occur together the later or special corrective scriptural provision is said to override the other, although both provisions are authoritative. Moreover a person's fear of a supposed snake in a rope may depart simply upon hearing an assertion from someone who is not trustworthy. Therefore scripture may invalidate perception.”
+
+The author rejects this with “when defect-origin is the same.” Merely coming later does not make a later illusion of a snake or of water stronger than the preceding illusion. When a person's imagined snake in a rope has been “corrected” through the assertion of an unreliable speaker, fear may return as soon as that speaker's unreliability is recalled. In the case under discussion, the equal alleged defectiveness of both sources has been taught and deliberately kept in view from the outset; therefore the later scriptural cognition has no opportunity to be treated as stronger merely because it is later.
+
+Even granting that one has failed to **recognize** the defect, the author rejects the argument. “Knowledge of a defect” is different from the defect itself. What causes an erroneous cognition is the defect; recognizing the defect merely removes one's misplaced confidence in the resulting cognition. The particle in “in reality, however” indicates that a knowledgeable person can appreciate this distinction. If an objectively defective cognition became a correct determinant of the nature of things merely because the hearer had not noticed its defect, unacceptable consequences would follow.
+
+The verse's reference to persons who believe their own doctrines faultless brings out the consequence. Every disputant imagines his own doctrine to be free from defect; the doctrines cannot all be true, for they contradict one another. Would the positions of non-Vedic schools, whose defects have been recognized by thoughtful scholars, cease to be false merely because their own supporters do not perceive those defects? Similarly, whether a genuine defect of an alleged correcting cognition is explicitly noticed or not, it cannot serve as a reliable invalidator of another cognition.
+
+Lastly, the example of special ritual prescriptions does not justify a universal rule that anything later is superior to an equally authoritative earlier cognition. The author says that to insist on superiority merely because **the negation comes last** is to trumpet victory for the fourth Buddhist school, which can deploy a later, universal denial to cancel whatever is previously admitted. That consequence reveals the failure of the attempted analogy. Thus ends the demonstration that, when defectiveness is equal, mere posteriority does not make an invalidating cognition authoritative (verse 56).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 56 — A later cognition is not automatically stronger**
+
+The next objection is that although both scripture and perception may belong to the domain of ignorance, scripture still supersedes perception because it arises later. The commentator replies that **when the defect generating two cognitions is the same, the later cognition does not become stronger merely by appearing later**.
+
+An ordinary person who has not obtained knowledge of Brahman may be unaware of the nondualist claim that every ordinary cognition arises from ignorance. But one who has accepted that claim must accept its application to scripturally produced cognition also. Cognition of differences is present from birth, and the supposed cognition of complete absence of difference comes later upon hearing the scriptures. The mere chronology of these cognitions cannot establish that the second cancels the first, when both are admitted to originate from the very same *avidyā*.
+
+A later cognition of one moon correctly displaces the earlier cognition of two moons because the earlier judgment is associated with an identifiable defect and the later is not. It is not a case in which two equally defective cognitions are ordered simply by time. One may reply that a person ignorant of the nondualist teaching does not recognize scriptural knowledge as defective and can consequently allow scripture to cancel difference. Yet such a person is likewise not in a position to make the proposed differentiation of the two cognitions on the basis of their alleged origin. For the person claiming complete knowledge, conversely, the conviction that everything distinct from Brahman is false must apply to both. From neither standpoint does the required superiority follow.
+
+The critic presses the point in a further way. Merely imagining one's own doctrine to be faultless does not alter its actual standing. Each doctrinal advocate may feel convinced that his own position is correct. It is not thereby made correct. If the opponent persists in giving unrestricted authority to the most recent negation, the subsequent declaration of the Mādhyamika that **everything without exception is unreal** would have to supersede the Advaitin's declaration that everything other than Brahman is unreal. Such a consequence is unacceptable to the opponent himself. Therefore the world's reality cannot be canceled merely by calling a scriptural interpretation a later and stronger cognition.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.56 — Later non-dual cognition is not stronger merely because it comes later**
+
+**Sanskrit mūla**
+
+> दोषोत्थत्वाविशेषे न हि भवति परं पूर्वबाधप्रगल्भं  
+> दोषज्ञानं तु माभूदविदुषि पुरुषे वस्तुतस्त्वन्यथा तत् ।  
+> निर्दोषत्वाभिमन्तृस्वसमयिमतिभिः किं न मिथ्या कृतान्ताः?  
+> प्राबल्यं चेन्निषेधः पर इति मुखरं तुर्यबौद्धस्य तूर्यम् ॥ ५६ ॥
+
+**English translation of the verse**
+
+When both cognitions are equally products of defect, the later one does not thereby become competent to sublate the earlier. An ignorant person may fail to recognize the defect in the later cognition, but objectively it remains otherwise than he imagines. Why then should not every doctrine be rendered false by the cognitions of its own adherents who believe those cognitions faultless? If mere posteriority of a negation makes it stronger, the drum of the “fourth Buddhist,” the Madhyamika, will sound loudly indeed.
+
+**English translation of the commentary**
+
+The preceding verse argued that, on Advaita, both perception and scriptural cognition arise within avidyā. The Advaitin may nonetheless say that the cognition of non-duality arises later than the cognition of difference and therefore sublates it.
+
+The argument invokes a Mīmāṃsā principle:
+
+> पूर्वाबाधेन नोत्पत्तिरुत्तरस्य हि सिद्ध्यति ।
+
+“The later cognition cannot arise as valid without overcoming the earlier.”
+
+Thus, although both the ordinary cognition of difference and the later non-dual knowledge are in some sense conditioned by avidyā, the latter is said to possess greater force because it comes afterward and negates the former.
+
+The commentary explains this by reference to the *apaccheda-nyāya* from Pūrva-Mīmāṃsā. During the *bahiṣpavamāna* chant, the priests and sacrificer proceed in a line, each holding the garment of the one before him. The order is described as:
+
+> अध्वर्युं प्रस्तोता, प्रस्तोतारं प्रतिहर्ता, प्रतिहर्तारमुद्गाता, उद्गातारं यजमानः ।
+
+The Prastotṛ follows the Adhvaryu, the Pratihartṛ follows the Prastotṛ, the Udgātṛ follows the Pratihartṛ, and the sacrificer follows the Udgātṛ.
+
+If one of them releases his hold, a particular expiation is prescribed. If the Udgātṛ releases his hold, the sacrifice is stopped and restarted, after which the fee is given. If the Pratihartṛ releases his hold, the sacrifice is continued and all the property is given as the fee. If both faults occur in succession, the two expiations are mutually incompatible. Mīmāṃsā therefore determines that the expiation prescribed for the later fault is the one to be performed; the commentary cites Jaimini-sūtra 6.5.54 in this connection.
+
+The Advaitin applies this model to knowledge: the later cognition of non-difference should override the earlier perception of difference. Even a false snake-cognition and its fear cease when someone later says “this is not a snake,” though the speaker may not be a perfectly authoritative source. So, the argument goes, later non-dual cognition can sublate earlier dualistic perception.
+
+Svāmi replies that mere temporal posteriority does not generate epistemic superiority where both cognitions are alike in being products of defect. An ignorant person may not know that the later cognition is defective, but that subjective ignorance does not make the cognition objectively valid.
+
+If a person's confidence that his own later cognition is defect-free were sufficient, every philosophical school could use the convictions of its own adherents to falsify every rival doctrine. There would be no rational standard left for adjudication.
+
+And if the mere fact that a negating cognition occurs later gives it superior force, the Madhyamika Buddhist gains the strongest position of all: his later universal negations could negate even the Advaitin's Brahman and non-duality. Hence Svāmi says that the drum (*tūrya*) of the “fourth Buddhist” (*turya-bauddha*, the Madhyamika) would then resound loudly.
+</details>

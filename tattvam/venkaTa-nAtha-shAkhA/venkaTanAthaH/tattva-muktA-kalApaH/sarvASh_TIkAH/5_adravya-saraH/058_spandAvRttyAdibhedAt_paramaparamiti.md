@@ -225,3 +225,68 @@ title = "058 स्पन्दावृत्त्यादिभेदात�
 
 इति बुद्धि-जन्य-परत्वापरत्वाख्य-गुणान्तर-[[क्लप्ति|कॢप्ति]]-भङ्गः ॥ ५८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.418. Guṇa-sara, verse 58**
+
+**Mūla — Devanāgarī**
+
+> स्पन्दावृत्त्यादिभेदात् परमपरमिति प्रत्ययौ तत्तदर्थे  
+> कालाधिक्यादिमात्रान्न खलु समधिकं शक्नुयातां विधातुम् ।  
+> दृष्टिर्नान्यस्य कॢप्तिर्भवति गुरुतरातिप्रसङ्गोऽन्यथा स्यात्  
+> किं न स्यातां गुणाद्यैः परतदितरते पूर्वभावादि चान्यत् ॥ ५८ ॥
+
+**Translation of the verse**
+Judgments of remoteness and nearness arise through differing revolutions or motions and through nothing beyond a greater or lesser interval of time or distance. No further quality is perceived, and imagining one imposes needless complexity. Otherwise why not similarly posit distinct properties of superior and inferior rank among qualities, or separate qualities underlying innumerable relations of earlier and later occurrence?
+
+**Translation of Vedānta Deśika's commentary**
+He denies adequate evidence for distinct qualities called *paratva* and *aparatva* (remoteness and nearness, or priority and posteriority). The opposing philosophers do not take these qualities as fixed constituents of the objects' natures, for then the same thing could not be remote relative to one point and near relative to another. They therefore attribute them to a cognition which compares, called *apekṣā-buddhi*. But a cognition cannot be objectless; nor may it concern just any arbitrary object, because then every cognition would qualify as an expectancy-cognition and one could not distinguish near from far. The opponent must admit that the comparative act apprehends particular relevant differences. Once those differences are available, no further qualities need be postulated. In judgments of temporal remoteness or nearness, the relevant differences concern intervals measured through revolutions of the sun and similar events. In judgments of spatial remoteness or nearness, they concern fewer or more connected spatial intervals. These known causes explain the cognitions and words without an additional object called “farness” or “nearness.” Such a further object has not been perceived, and its invention incurs needless theoretical weight and overextension. For example, people call one person “superior” or “prior” with respect to nobility, education, or conduct; no one needs to posit a corresponding independent quality in each case. Innumerable expressions describe what came earlier or later in time or occurs in front or behind in place. These, too, are explicable through different spatial and temporal relations, without multiplying qualities indefinitely. Even the opponent's claim that comparing cognition depends upon direction and time makes matters worse: if those relations already have to be known before comparison, the newly inferred properties are redundant; if they are not known, the relevant comparison cannot begin. This defeats the theory of separately produced qualities of remoteness and nearness.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 58 — Priority and posteriority**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> स्पन्दावृत्त्यादिभेदात् परमपरमिति प्रत्ययौ तत्तदर्थे कालाधिक्यादिमात्रान्न खलु समधिकं शक्नुयातां विधातुम् । दृष्टिर्नान्यस्य कॢप्तिर्भवति गुरुतरातिप्रसङ्गोऽन्यथा स्यात् किं न स्यातां गुणाद्यैः परतदितरते पूर्वभावादि चान्यत् ॥ ५८ ॥
+
+**English translation of the root verse:** Judgments of nearer and farther may arise through differences of motion and other conditions, but distance in time or space by itself does not establish a new independent property. No additional thing is perceived, and imagining one brings uncontrolled multiplication. Why would priority and posteriority not similarly be explained through the established features and relations of things?
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The qualities named *paratva* (priority, remoteness) and *aparatva* (posteriority, nearness) are now examined. The question is whether the judgments 'older' and 'younger', or 'farther' and 'nearer', require qualities over and above the known relations of the relevant things. A person is called the elder brother and another the younger because the time that has passed since the elder's birth is greater. Likewise, the succession of days is reckoned by the courses of the sun. These facts already explain the temporal comparison; they do not establish an independently existing quality called 'priority' or 'posteriority'.
+
+An opponent might say that the distinguishing quality must be added to the duration itself. But no such additional entity is separately perceived. Imagining one would needlessly multiply the categories. Worse, it would invite infinitely many new qualities: one might invent a priority due to knowledge, another due to ignorance, a priority of something first seen, another of something first produced, and so on, wherever one experience is compared with another. There is no principled reason to stop at the pair admitted by the Vaiśeṣikas.
+
+In their ordinary classification these two notions have a spatial and a temporal variety. Of two brothers the elder and the younger illustrate the temporal variety; of two things, one far away and the other close at hand, the former is spatially remote and the latter spatially near. But the text has already rejected direction as a distinct substance (the Kannada commentary refers back to printed page 63). A differentiated spatial relation, therefore, does not prove a new quality. Even though time itself is admitted, differences in temporal relations suffice to ground the corresponding judgments. Neither temporal nor spatial priority and posteriority must be posited as additional qualities.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.58 — Priority and posteriority need not be separate qualities**
+
+**Sanskrit mūla**
+
+> स्यन्दावृत्त्यादिभेदात् परमपरम् इति प्रत्ययौ तत्तदर्थे  
+> कालाधिक्यादिमानात् न खलु समधिकं शक्नुयातां विधातुम् ।  
+> दृष्टि र्नान्यस्य क्लृप्ति भवति गुरुतराऽतिप्रसङ्गोऽन्यथा स्यात्  
+> किं न स्यातां गुणाद्यैः परतदितरते, पूर्व मावादि चान्यत् ॥ ५८ ॥
+
+**English translation of the verse**
+
+The cognitions “prior/older” and “posterior/younger” arise from differences in the succession of temporal motions and from greater or lesser temporal relation; they cannot establish an additional quality beyond that. No such further entity is perceived, and its postulation is unnecessarily burdensome. Otherwise there would be over-extension: why should superiority and inferiority arising from knowledge, power, and other factors not each require new qualities? One could equally invent further properties for being earlier, later, and so on.
+
+**English translation of the commentary**
+
+Vaiśeṣikas posit *paratva* and *aparatva* as two distinct qualities. Temporal priority is attributed to the older person and posteriority to the younger; spatial priority or remoteness is likewise distinguished from nearness. Svāmi argues that no separate qualities are needed.
+
+In temporal cases, the difference is explained by a greater or lesser relation to elapsed time—described traditionally in terms of a greater or lesser number of solar motions. The older person has existed through more such temporal transformations; the younger through fewer. Since this directly accounts for the judgments “older” and “younger,” nothing further called *paratva* or *aparatva* is perceived.
+
+The same economy applies to spatial cases: remoteness and nearness can be explained through spatial relations. To add separate qualities merely duplicates what those relations already accomplish.
+
+If every context in which we call one thing “higher,” “prior,” “greater,” or “nearer” required an independent quality, countless further entities would have to be invented. Superiority in knowledge, power, or excellence would each generate new *paratva*-like qualities; one might even posit special properties for having existed before another or having been cognized earlier. Such proliferation is unwarranted.
+</details>

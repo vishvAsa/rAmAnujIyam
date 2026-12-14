@@ -302,3 +302,70 @@ title = "088 प्रध्वस्तं कर्म"
 
 इति वाच्यापूर्व-पक्षे ऽपि [[उक्तद्-उपणातिदेशः|उक्त-दूषणातिदेशः]] ॥ ८८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.448. Guṇa-sara, verse 88**
+
+**Mūla — Devanāgarī**
+
+> प्रध्वस्तं कर्म कालान्तरभवितृफलासाधकं तल्लिङादेर्वाच्योऽर्थः स्थायि कार्यं न यदि कथमिवान्वेतु कामी नियोज्यः ।  
+> तच्चापूर्वं प्रधानं फलजनकमपि स्यान्नियोज्यप्रसिद्ध्यै  
+> नित्ये नैष्फल्यमस्येत्यभिदधुरपरे तेऽपि निर्धूतकल्पाः ॥ ८८ ॥
+
+**Translation of the verse**
+Others argue that an action long since destroyed cannot produce a future result. Therefore the optative and related verbal forms must express a lasting, newly produced duty called *apūrva*: otherwise the desiring person could not be connected with the injunction. This *apūrva* is primary and gives the fruit for the sake of its own realization, while in obligatory acts it is said to have no fruit. These constructions too are overturned.
+
+**Translation of Vedānta Deśika's commentary**
+Having criticized *apūrva* imagined merely as an intervening causal entity, he turns to the Prābhākara doctrine that *apūrva* is itself what an injunction directly signifies (*vācya-apūrva*). The proponents argue that an action which has long ceased cannot produce a fruit at some future time. Thus an injunction must signify a persistent “to-be-done” entity which survives the physical act and later produces its result. Without such a surviving element, how can the phrase “one who desires heaven” be meaningfully joined to an injunction? A sentence, in their semantics, must express an already related sense rather than disconnected meanings. Their *apūrva* is therefore principal, not merely an instrumental conduit as in the rival Kumārila construction. By analogy with a master or king nourishing servants for the accomplishment of his own purpose, the primary *apūrva* would provide the desired heaven and other rewards to the person enjoined, so that its own realization or significance is secured. The theory is extended to obligatory rites as well: one cannot arbitrarily grant that the optative expresses *apūrva* in rites prompted by desire but not in daily duties, since the grammatical form and its established sense are the same. If one changed the meaning merely because an obligatory rite is said not to confer a separate desired result, the optative would become pointless or equivocal. Deśika replies that the theory's special vocabulary does not remove the problems already established. It too abandons the scripturally taught relation to the pleasure of the deity, and posits an unwarranted independent causal entity. The objections to imagined *apūrva* therefore apply equally to directly signified *apūrva*.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 88 — Against *apūrva* as the primary meaning of the injunction**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> प्रध्वस्तं कर्म कालान्तरभवितृफलासाधकं तल्लिङादेर्वाच्योऽर्थः स्थायि कार्यं न यदि कथमिवान्वेतु कामी नियोज्यः । तच्चापूर्वं प्रधानं फलजनकमपि स्यान्नियोज्यप्रसिद्ध्यै नित्ये नैष्फल्यमस्येत्यभिदधुरपरे तेऽपि निर्धूतकल्पाः ॥ ८८ ॥
+
+**English translation of the root verse:** Others contend that an action already ceased cannot produce a future result. Hence the injunction must denote an enduring something to be produced, the *apūrva*, which becomes the principal result-generating factor and the object through which a person seeking the fruit is enjoined. They add that an obligatory daily rite would otherwise have no purpose. These constructions too are examined and rejected.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The Prābhākara theory is now examined. Since a sacrifice vanishes before heaven is obtained, it cannot be the direct bearer of a distant fruit. A persistent *kārya* or “to-be-done,” distinct from the momentary outward act, is proposed. This *kārya* is said to be expressed by the injunctional verbal form, especially the suffix known as *liṅ*. The person desiring heaven is then enjoined in relation to this enduring effect, and the special *apūrva* mediates the distant reward.
+
+The Prābhākara emphasizes that hearing forms such as “he should do” yields a sense of obligation before the detailed intended action is carried out. That imperative content is termed the primary meaning of the injunction. Even duties described as daily and obligatory are construed through the *to-be-done*, though no separate promised reward is attached to each act.
+
+The commentator rejects the conclusion that a novel permanent *kārya* is the primary object established by the suffix. It adds an entity not given through the acknowledged interpretation of the words, and the divinely mediated efficacy already established removes the need for it. The fact that injunctions communicate what is to be done does not mean their suffixes name a distinct enduring substance.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.88 — Refutation of the Prābhākara apūrva or niyoga**
+
+**Sanskrit mūla**
+
+> प्रध्वस्तं कर्म कालान्तरभवतृफलासाधकं तल्लिङादेः  
+> वाच्योऽर्थः स्थायि कार्यं न यदि कथमिवान्वेतु कामी नियोज्यः ।  
+> तच्चापृर्वं प्रधानं फलजनकमपि स्यान्नियोज्यप्रसिद्धौ  
+> नित्ये नैष्फल्यमस्येत्यभिदधुरपरे तेऽपि निर्द्धूतकल्पाः ॥ ८८ ॥
+
+**English translation of the verse**
+
+Some argue: a ritual action that has perished cannot cause a fruit arising much later; therefore the optative and related verbal endings must denote an enduring “to-be-done” entity. Without such an enduring *kārya*, how could the desiring agent be connected with the injunction? This *apūrva* is taken as the principal object of action and as productive of the future fruit, while in obligatory rites it may be held not to produce such a fruit. This Prābhākara construction too is rejected.
+
+**English translation of the commentary**
+
+Prābhākara Mīmāṃsakas begin from the familiar temporal problem. A sacrifice lasts only a short time and then disappears, while heaven may be obtained much later. Therefore, they posit an enduring entity called *kārya*, *apūrva*, or *niyoga*.
+
+They connect this entity with optative expressions such as **यजेत स्वर्गकामः**, “one who desires heaven should sacrifice.” What is enjoined, they say, must be something realizable through effort (*kṛtisādhya*) and suitable to the desire of the person under injunction (*niyojya*). The momentary sacrifice itself cannot be the lasting heaven-producing object, so the real principal *kārya* is apūrva.
+
+The *Prakaraṇapañcikā* is cited in substance: **कृतिसाध्यं प्रधानं यत् तत् कार्यम् अभिधीयते**, “that principal thing which is to be accomplished by effort is called the kārya.” Another cited verse explains that the *kārya* is principal because it serves the person subject to the injunction and produces heaven and similar results.
+
+In this theory apūrva persists until it generates the fruit. Some versions also treat obligatory rites differently, saying their apūrva does not aim at a separate desired reward. Svāmi rejects the whole construction because injunctions are better understood as expressions of divine command and their remote fruits as arising through the divine order already established by scripture.
+</details>

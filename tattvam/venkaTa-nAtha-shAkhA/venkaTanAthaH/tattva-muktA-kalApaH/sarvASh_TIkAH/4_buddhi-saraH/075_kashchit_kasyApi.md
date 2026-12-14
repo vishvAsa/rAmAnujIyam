@@ -170,3 +170,69 @@ title = "075 कश्चित् कस्यापि"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.300. Buddhi-sara, verse 75**
+
+**Mūla — Devanāgarī**
+
+> कश्चित् कस्यापि पुंसस्सुतजनिमिह तत्प्रीतिकृत्त्वं च जानन्  
+> तज्जन्मोक्तिप्रहृष्टे पितरि सुतजनेर्वेत्ति तद्वाच्यभावम् ।  
+> शक्यं तद्धर्षहेतुस्स इति नियमनं सन्निधानादियुक्तेरासीदत्सु प्रसूत्याद्यनियतिकथनं क्रार्यवाक्येऽपि शक्यम् ॥ ७५ ॥
+
+**Translation of the verse**
+Someone knows that a particular man has had a son and that the birth gives him pleasure. Seeing that father delighted upon hearing the announcement, he understands that the expression denotes the son's birth. Although there can be many causes of joy, the intended cause can be singled out from proximity and other signs. If one claims that the same evidence could leave the meaning uncertain because of the possibility of a comfortable delivery and similar events, an analogous uncertainty can be alleged even when words are learned from commands.
+
+**Translation of Vedānta Deśika's commentary**
+There is another procedure. After a son has been born to Devadatta, someone approaches and says “A son has been born to you.” A child observing this scene sees the father's face light up; recognizing the pleasant mental state displayed there, he learns that the sentence conveys the favorable nearby occurrence of the son's birth. This is the meaning of “Someone.”
+
+The precise construction of the verse is that a learner knows both the fact of a particular man's becoming a father and the fact that this birth is a cause of joy. Observing the father delighted by the sentence announcing that very birth, he understands that the fact of the birth is what the sentence signifies. There can of course be many possible causes of gladness. But it is possible to determine specifically that the birth was the cause through proximity in time, circumstance, and other indicators.
+
+The opponent might point out that several pleasant occurrences may be close together: the delivery may have been easy or free from danger, the mother's health good, and so forth. In that case the expression's specific meaning, the opponent claims, would remain undetermined. The author replies that precisely the same objection can be made to original language-learning through imperatives. Even in a commanded activity many subordinate actions and circumstances occur, leaving numerous possible elements from which the learner could try to determine the utterance's meaning. Thus such uncertainty is not a special objection to learning words from statements of fact. This completes the defense of the first acquisition of verbal meanings in relation to existing things (75).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 75 — Context, ostension, and linguistic explanation**
+
+The different circumstances of an utterance help identify the meaning of the word. A speaker may stand near the object, point towards it, and use an expression whose referent becomes clear through that indication. The hearer may then compare the word with other utterances in which the same object is designated. What matters is that the appropriate word-object relation becomes known, not that the object is brought into existence by the sentence.
+
+**Objection:** “Even if the phrase is ostensibly descriptive, the listener's desire to know and the speaker's response constitute activities; therefore the meaning still depends upon action.”
+
+**Reply:** The acts of asking, speaking, or pointing are occasions through which the meaning is learned. They are not necessarily the meaning conveyed by the word. If one asks which object a word denotes, the answer is an existing object; the performance of the speaker's gesture is not the referent of the name. From the fact that knowledge is acquired while people are acting, one cannot conclude that the sentence's content is itself an action. The distinction between the cause of learning and what is learned must be kept clear.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.75 — The “a son has been born” example**
+
+**Sanskrit mūla**
+
+> कश्चित् कस्यापि पुंसः सुतजनिमिह तत्प्रीतिकृत्वं च जानन्  
+> तज्जन्मोक्तिप्रहृष्टे पितरि सुतजनेर्वेति तद्वाच्यभावम् ।  
+> शक्यं तद्धर्षहेतुः स इति नियमनं सन्निधानादियुक्तेः  
+> आसीदत्सु प्रसूत्यादि अनियतिकथनं कार्यवाक्येऽपि शक्यम् ॥ ७५ ॥
+
+**English translation of the verse**
+
+A person who already knows both that a certain man's son has been born and that such a birth gives him joy, seeing the father rejoice when that birth is verbally announced, comes to know that the son's birth is what the utterance denotes. By considerations such as proximity, it is possible to determine that this birth is the cause of the joy. If one objects that other nearby factors connected with the delivery might also be causes and hence no such determination is possible, the very same objection can be raised even against sentences enjoining an action.
+
+**English translation of the commentary**
+
+This verse presents the third familiar example showing that primary linguistic learning may occur with reference to an already-established fact.
+
+Suppose one person says to another, **पुत्रस्ते जातः — putras te jātaḥ**, “A son has been born to you.” The father becomes joyful. A third observer already knows independently that this man's child has in fact been born and also knows that the birth of a child is a cause of joy to a father. Although this observer had not previously learned the meanings of the words **पुत्रस्ते जातः**, he sees the father become delighted upon hearing them. He therefore comes to know that the sentence denotes the birth of the son.
+
+Nothing to be done is conveyed in this case. The sentence reveals an already-established event. Nevertheless the observer acquires cognition of the words' semantic power. Consequently there is no rule that linguistic competence can arise only with respect to an action or something connected with action.
+
+An objection is then raised: how can one determine that the father's joy was caused specifically by the birth of the son? There might be several nearby causes of joy—for example, that the birth occurred under an auspicious constellation, that the delivery was easy, or that mother and child are safe. If so, how can one infer that **पुत्रस्ते जातः** means specifically “a son has been born”?
+
+Svāmi replies that exactly the same difficulty can be raised against the Prābhākara's own action-sentence example. When one hears an instruction such as “Bring the cow” and then observes the addressee bringing the cow, how is one to know with absolute immediacy which precise component of the subsequent action was produced by the utterance? If contextual discrimination is legitimate there, it is legitimate here as well.
+
+The phrase **सन्निधानादियुक्तेः** refers to reasons such as proximity. Here proximity includes cognitive proximity: the birth of the son is the event most immediately connected in the observer's cognition with the father's joy. Moreover, the association of a son's birth with paternal joy can be established through positive and negative concomitance. Thus the semantic determination is possible.
+
+Accordingly, the Mīmāṃsaka cannot save the restriction to action-sentences by alleging ambiguity in the birth-example, because an analogous possibility of ambiguity exists in the very cases from which he claims action-centered linguistic learning.
+</details>

@@ -123,3 +123,64 @@ title = "070 तत्रेच्छैव द्विधोक्ता"
 बुभुक्षा-[[विपासा|पिपासा]]-[[विजिहीत्यादिकं|विजिहीर्षेत्य्-आदिकं]] सहस्रम् अपि [[कपनीयं|कल्पनीयं]] स्याद् इत्य् [[अर्थ|अर्थः]] ॥  
 इति [[पापीच्छा विशेषतम्|??]] ॥ ७० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.430. Guṇa-sara, verse 70**
+
+**Mūla — Devanāgarī**
+
+> तत्रेच्छा द्विधोक्ता विषयनियमतो रागविद्वेषनाम्ना  
+> पूर्वस्तीव्रस्तु कामः पर इह भजते तादृशः क्रोधसंज्ञाम् ।  
+> एकैवेच्छा सिसृक्षा भगवत उदिता संजिहीर्षेति चान्यैस्तद्वल्लोके न किं स्यादधिकमिह तु चेत्कल्प्यतेऽतिप्रसक्तिः ॥ ७० ॥
+
+**Translation of the verse**
+Desire has two forms according to its object: attraction and aversion. Intense attraction is called passion or craving, and intense aversion is called anger. In discussions of the Lord, one and the same desire is variously named the wish to create or to withdraw the world. Why should ordinary desire not likewise receive different names according to its objects? Inventing extra qualities would yield an uncontrolled proliferation.
+
+**Translation of Vedānta Deśika's commentary**
+He explains attraction and aversion as modes of willing distinguished by what they concern. A wish to obtain or embrace something agreeable is called *rāga* (attraction); a wish to reject or avoid what is disagreeable is *dveṣa* (aversion). Their difference is accordingly established by differences in their objects, without postulating two fundamentally separate qualities. When strong, the former is styled *kāma* (intense desire or passion), and the latter *krodha* (anger). He adds a counterexample from the opponent's own theology. In the Nyāya system the Lord possesses cognition, volition, and effort, and the one divine willing is designated a wish to create (*cikīrṣā*), a wish to withdraw (*saṃjihīrṣā*), a wish to protect, and so forth, merely according to the intended activity. If such varying names do not entail distinct independent qualities in God, the same principle may govern ordinary human willing. Otherwise one would have to invent separate qualities for hunger, thirst, the wish to leave or abandon something, and thousands of other specific expressions of desire. Nothing limits that absurd multiplication. Thus aversion itself is a determinate variation of desire rather than a completely distinct ontological category.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 70 — Attraction and aversion distinguished by their objects**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> तत्रेच्छैव द्विधोक्ता विषयनियमतो रागविद्वेषनाम्ना पूर्वस्तीव्रस्तु कामः पर इह भजते तादृशः क्रोधसंज्ञाम् । एकैवेच्छा सिसृक्षा भगवत उदिता संजिहीर्षेति चान्यैस्तद्वल्लोके न किं स्यादधिकमिह तु चेत्कल्प्यतेऽतिप्रसक्तिः ॥ ७० ॥
+
+**English translation of the root verse:** Desire itself, distinguished by its object, receives the names attachment and aversion; intense attachment is called passion, intense aversion anger. Scripture describes the Lord's will as the desire to create and elsewhere as the desire to withdraw creation. Similarly in ordinary life one underlying mode can bear different descriptions; if every name required a separate entity, the multiplication would be excessive.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Desire is spoken of in two principal ways according to its relation to an object. The positive reaching toward something is *rāga*, attraction; the desire that something should not occur or should be removed is *dveṣa*, aversion. Attraction of special intensity is called *kāma*, passion or craving. Intense aversion is called *krodha*, anger. Their different names indicate differences of object, direction, and degree within volitional consciousness, not four unrelated qualities.
+
+Even systems that oppose this analysis speak of the Lord's one will as the will to create (*sisṛkṣā*) when the universe is produced and as the will to withdraw or destroy (*saṃjihīrṣā*) when it is dissolved. If one divine will can receive different descriptions according to its operation, distinct usages in ordinary experience need not entail endlessly many independently existing faculties. The same economy of explanation should be applied consistently.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.70 — Aversion is a form of desire**
+
+**Sanskrit mūla**
+
+> तत्रेच्छेव द्विधोक्ता विषयनियमतो रागविद्वेषनाम्ना  
+> सूर्वस्तीवस्तु कामः, परइह भजते तादृशः क्रोधसंज्ञाम् ।  
+> एकैवेच्छा सिसृक्षा भगवत उदिता संजिहीर्षेति चान्यैः  
+> तद्वल्लोके न किं स्यात् अधिकमिह तु चेत् कल्प्यतेऽतिप्रसक्तिः ॥ ७० ॥
+
+**English translation of the verse**
+
+Desire itself is twofold according to the determination of its object: attraction and aversion. When the former becomes intense it is called passion or lust; when the latter becomes intense it is called anger. Other schools themselves speak of one divine will as “desire to create” and “desire to withdraw.” Why should ordinary attraction and aversion not likewise be modes of one willing cognition? If aversion is postulated as an additional quality, excessive proliferation follows.
+
+**English translation of the commentary**
+
+The Naiyāyika treats desire (*icchā*) and aversion (*dveṣa*) as distinct qualities. Svāmi instead treats them as two directions of one conative cognition. Desire toward acquisition or enjoyment is attraction (*rāga*); desire directed toward getting rid of or avoiding something is what is called aversion. When attraction becomes intense it receives the name *kāma*; intense aversion is called *krodha*.
+
+The commentary points out that even thinkers who separately enumerate aversion speak of a single will in God under different object-directed descriptions: desire to create (*sisṛkṣā*) and desire to withdraw or dissolve (*saṃjihīrṣā*). If one will can be differently named according to its object and function in the divine case, the same principle can explain attraction and aversion in ordinary selves.
+
+Otherwise there is no stopping point. Hunger, thirst, longing for particular objects, and innumerable other desires would each have to be counted as separate qualities. Treating them as modes of cognition avoids this needless proliferation while preserving all experiential distinctions.
+</details>

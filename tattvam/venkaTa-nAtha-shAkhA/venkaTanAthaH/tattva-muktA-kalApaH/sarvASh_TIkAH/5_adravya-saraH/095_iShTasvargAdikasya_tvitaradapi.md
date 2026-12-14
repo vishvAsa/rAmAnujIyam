@@ -209,3 +209,69 @@ title = "095 इष्टस्वर्गादिकस्य त्वित
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.455. Guṇa-sara, verse 95**
+
+**Mūla — Devanāgarī**
+
+> इष्टस्वर्गादिकस्य त्वितरदपि यदा साध्यमुक्तं तदाऽर्थात्  
+> सिद्धं तत्साधनत्वं सुगममिह तदाऽनर्थकत्वं निषेध्ये ।  
+> नित्यत्वेनोपदिष्टेष्वकरणमपि तत्तुल्यमेवार्थलब्धं  
+> सामान्यात् प्राप्तमेतत् फलनियतिरपि व्यज्यते तत्तदुक्त्या ॥ ९५ ॥
+
+**Translation of the verse**
+When sacrifice or another act is prescribed as something to be accomplished by one desiring heaven or another result, its being the means to that end follows by implication. Likewise the harmful consequence associated with a prohibited act is readily understood. In obligatory acts the harm caused by omission is similarly inferred. These are general principles; the exact fruit of each prescribed act is specified by its particular scriptural statement.
+
+**Translation of Vedānta Deśika's commentary**
+The objector asks how a sacrifice can be known to bring the desired heaven if the optative expressly conveys only that the sacrifice is to be performed, not the relation “is a means to heaven.” Likewise, how can a prohibition reveal that some forbidden deed leads to an undesirable effect? Deśika replies that the relation of means and end is grasped through implication from the full prescription and its context. The act's being to be accomplished is directly conveyed by the injunctive form; its usefulness for the desired end, designated elsewhere in the statement, is understood through their meaningful connection. Correspondingly, in a prohibition the injunction expresses that the prohibited act is not to be done, while its tendency toward an unwanted outcome is inferred from that prohibition and its context. Nor is only the commission of prohibited acts linked to harm. Obligatory daily practices are taught as duties, and one likewise understands that omitting them leads to an undesirable consequence. In that case the command to perform the obligatory act is directly expressed, whereas the harm of failing to do so is grasped by implication. These are general explanations of the relation between expression and inference. Which particular performance yields which result, and which omission has which consequence, is determined by the individual scriptural prescriptions rather than by a blanket assumption. This concludes the detailed examination of the optative and related forms.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 95 — How the result and the prohibitive force are nevertheless understood**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> इष्टस्वर्गादिकस्य त्वितरदपि यदा साध्यमुक्तं तदाऽर्थात् सिद्धं तत्साधनत्वं सुगममिह तदाऽनर्थकत्वं निषेध्ये । नित्यत्वेनोपदिष्टेष्वकरणमपि तत्तुल्यमेवार्थलब्धं सामान्यात् प्राप्तमेतत् फलनियतिरपि व्यज्यते तत्तदुक्त्या ॥ ९५ ॥
+
+**English translation of the root verse:** When heaven or another desired good is explicitly presented as to be accomplished, the relevant action's status as a means is understood through the sentence's sense. In prohibitions the unwanted character of the forbidden act is similarly understood. As regards actions prescribed as obligatory, the consequences of nonperformance and the specification of their results follow from the general instruction as qualified by the respective statements.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+When scripture says, “One who desires heaven should perform such-and-such a rite,” the relation of the rite to heaven is already disclosed by the sentence's construction. In ordinary speech, “One seeking health should take this medicine” indicates the medicine's usefulness without a separate word explicitly saying, “This medicine causes health.” Such understanding of what follows from the speech is compared with *śrutārthāpatti* and is not a new arbitrary invention.
+
+Prohibitions likewise become intelligible without identifying the imperative's basic meaning with desirability. The prohibition excludes undertaking the specified action, and its connection with an undesirable consequence is understood from the scriptural setting. The neglect of a daily duty can similarly have consequences disclosed by instruction even when the imperative's immediate force concerns what is to be done.
+
+The Veda is still necessary for the definite assignments: which act is enjoined for heaven, which rite is specified for a certain worldly result, and which conduct is prohibited. Reason may disclose a general instrumental pattern, but not the full distinctive ordering of supernatural fruits. The preferred account therefore preserves both the linguistic economy of the suffix and the indispensable role of scripture.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.95 — Desired and undesired results are contextually supplied**
+
+**Sanskrit mūla**
+
+> इष्टस्वर्गादिकस्य त्वितरदपि यदा साध्यमुक्तं तदाऽर्थात्  
+> सिद्धं तत्साधनत्वं सुगममिह तदाऽनर्थकृत्त्वं निषेध्ये ।  
+> नित्यत्वेनोपदिष्टेष्वतयमपि तत् तुल्यमेवार्थलब्धं  
+> सामान्यात् प्राप्तमेतत् फलनियतिरपि व्यज्यते तत्तदुत्या ॥ ९५ ॥
+
+**English translation of the verse**
+
+When a person who desires heaven or another good is told that some other act is to be accomplished, the act's status as a means to that desired result follows naturally by implication. Likewise, in a prohibition its character as productive of harm is readily understood. In the case of actions taught as obligatory, omission is similarly understood to be productive of an undesirable result. General result-orientation is obtained in this way, while particular specified fruits are made explicit by the relevant passages.
+
+**English translation of the commentary**
+
+In **स्वर्गकामो यजेत**, the sentence names a person desiring heaven and presents sacrifice as something he is to accomplish. From these two elements together one understands that sacrifice is a means to heaven, even though “heaven-producing” is not the direct lexical meaning of the optative suffix.
+
+Similarly, a prohibition does not need its negative or injunctive morphology to lexically mean “this causes hell.” Once an act such as drinking a prohibited substance or reviling a Brāhmaṇa is forbidden, its harmful or sin-producing character is understood through the normative context and through further scriptural statements.
+
+The same reasoning applies to obligatory rites. A passage prescribing Agnihotra throughout life establishes the obligation. From the obligatory character, together with the system of command and transgression, one understands that omission has an undesirable consequence. Bhāṭṭa Mīmāṃsakas themselves often explain the fruit of nitya-karma in terms of avoiding or destroying sin.
+
+General undesirability can thus be contextually established, while scripture may specify a particular consequence. The commentary gives as an example a stated punishment connected with serious reviling or aggression toward a Brāhmaṇa. Thus direct suffixal meaning, contextual implication, and separately stated result should not be confused.
+</details>

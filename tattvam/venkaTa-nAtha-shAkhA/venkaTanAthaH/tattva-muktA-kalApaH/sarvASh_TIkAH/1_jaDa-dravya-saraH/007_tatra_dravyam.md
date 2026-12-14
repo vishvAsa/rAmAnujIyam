@@ -691,3 +691,147 @@ title = "007 तत्र द्रव्यम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.7. Definitions of substance and its varieties**
+
+**Mūla — Devanāgarī**
+
+> तत्र द्रव्यं दशावत्प्रकृतिरिह गुणैस्सत्त्वपूर्वैरुपेता कालोऽब्दाद्याकृतिस्स्यादणुरवगतिमान् जीव ईशोऽन्य आत्मा ।  
+> संप्रोक्ता नित्यभूतिस्त्रिगुणसमधिका सत्त्वयुक्ता तथैव ज्ञातुर्ज्ञेयावभासो मतिरिति कथितं संग्रहाद् द्रव्यलक्ष्म ॥ ७ ॥
+
+**Translation of the verse**
+
+Among these, substance is that which admits of changing states. Primordial matter possesses the qualities beginning with sattva. Time is that to which designations such as “year” apply. The individual self is atomic and cognizant; the Lord is the other Self. Eternal manifestation is said to be distinct from the three-guṇa substance, while likewise possessed of sattva. Cognition is the manifestation of an object to a knower. These are the characteristics of substance stated in brief.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+The author presents the defining characteristic of substance, the subject currently under discussion, and the characteristics of its subordinate divisions. He begins with **“तत्र”** (“among these”). **“Among these”** means among substance and non-substance.
+
+**“द्रव्यं दशावत्”** (“substance is possessed of states”) means that it is capable of having changing attributes. Even in the case of the Lord and similar beings, connections with material things are adventitious. For when a material entity moves, a connection between it and the all-pervading Lord does indeed occur.
+
+As before, the term **“प्रकृति”** (“primordial matter”) also indicates its transformations; it means the substance designated by the expression **“त्रिगुण”** (“possessed of the three guṇas”). He defines it by reference to its own qualities through the expression beginning **“गुणैः”** (“by the guṇas”). Here **“इह”** (“in this context”) refers to the distinction between the unmanifest and time. Of the three-guṇa substance, rajas and tamas are distinguishing characteristics taken separately, while sattva is specified in its character as a cause of bondage.
+
+**“कालोऽब्दाद्याकृतिः”** (“time has the form of years and the like”) means that time is the subject of linguistic usage such as “year” because of distinctions produced by limiting conditions. Later the position that time itself undergoes the various transformations will also be presented.
+
+The phrase **“अणुरवगतिमान्”** (“atomic and cognizant”) distinguishes the individual self both from the Lord, by atomicity, and from insentient atoms, by cognition. **“ईशोऽन्य आत्मा”** (“the Lord is the other Self”) means a conscious being distinct from the atomic individual self. Statements in the aphorisms and other authoritative texts attributing omnipresence to the individual self or atomicity to the Lord are said to have a different purport.
+
+After **“संप्रोक्ता”** (“is declared”), the understood words are “by the scriptures concerned with this matter.”
+
+**“त्रिगुणसमधिका”** means distinct from the substance constituted of the three guṇas. **“सत्त्वयुक्ता”** means endowed with the special quality called sattva. Time and other things too are distinct from the three-guṇa substance; this added qualification therefore distinguishes eternal manifestation from them.
+
+The word **“तथैव”** (“in the same way”) is used with the intention that the likeness to the three-guṇa substance holds only to this extent: sattva is present. Alternatively, the common feature is expressed in the passage:
+
+> सत्त्वं निर्मलत्वात्प्रकाशकम् ।
+
+“Because of its purity, sattva is illuminating.”
+
+For there too sattva, which in primordial matter shares a locus with rajas and tamas, possesses that luminous character.
+
+**“ज्ञातुर्ज्ञेयावभासो मतिः”** (“cognition is the manifestation of an object to a knower”) means: the object-directed manifestation, established as resting in the referent of “I” in the experience **“I know this”**, is cognition. Even when it is in a state of this kind, one apprehends it as qualified by that state.
+
+Finally, **“द्रव्यलक्ष्म”** (“the characteristic of substance”) is to be understood as meaning the characteristics of substance both generally and in particular. Thus ends the seventh section: the definition of substance and its varieties.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 7 — Definitions of the Six Kinds of Substance**
+
+**Sanskrit mūlam**
+
+> तत्र द्रव्यं दशावत् प्रकृतिरिह गुणैः सत्त्वपूर्वैरुपेता  
+> कालोऽब्दाद्याकृतिः स्यादणुरवगतिमाञ्जीव ईशोऽन्य आत्मा ।  
+> संप्रोक्ता नित्यभूतिस्त्रिगुणसमधिका सत्त्वयुक्ता तथैव  
+> ज्ञातुर्ज्ञेयावभासो मतिरिति कथितं संग्रहार्द्रव्यलक्ष्म ॥७॥
+
+**Translation of the verse**
+
+Substance is that which possesses changing states. In this teaching, *prakṛti* possesses the qualities beginning with *sattva*. Time is designated through years and similar measures. The individual self is atomic and conscious; the Lord is the other conscious self. Eternal manifestation is distinct from the substance possessing the three qualities, while itself possessing *sattva*. Cognition is the manifestation of objects to a knower. Thus the definitions of substances have been given in brief.
+
+**Translation of the Subodhinī**
+
+A reality is what cannot be sublated. When a snake is mistakenly seen in a rope, the subsequent knowledge “This is not a snake but a rope” removes the earlier judgment. Such cognition which is later contradicted cannot establish a reality. What is not subject to such sublation is a reality. Nevertheless the word *tattva* is not merely a synonym of *sat*; its sense here is broader.
+
+We now obtain the definitions of the six kinds of substances in their order. **Tatra dravyaṃ daśāvat**: a substance is that which undergoes states, or modifications. *Avasthāśrayatva*, being the locus of states, is the general definition of substance. An *avasthā* is a feature inseparably dependent upon its substance which may come and go. A lump of clay, when transformed into a pot, loses its condition of lumpness and receives the condition of potness. When the pot is broken, potness is lost and the condition of potsherd comes to be. A substance undergoes many such conditions. Changes of this kind are called **pariṇāma**.
+
+**Sattva-pūrvair guṇair upetā iha prakṛtiḥ**: in this teaching, *prakṛti* is what possesses the three qualities—*sattva*, *rajas*, and *tamas*.
+
+**Abdādyākṛtiḥ kālaḥ syāt**: time is what has the distinctions of year, month, and the like.
+
+**Aṇur avagatimān jīvaḥ**: the individual self is atomic and conscious. Atomicity qualified by consciousness is its definition. If only atomicity were mentioned, the definition would extend wrongly to physical atoms such as the particles of earth. If consciousness alone were mentioned, it would extend too widely to the Lord.
+
+**Anya ātmā īśaḥ**: the Lord is the conscious self different from the individual self. To be a conscious being distinct from the individual self is the definition of the Lord. Mere otherness from the individual self would include unconscious pots; mere consciousness would include individual selves. Both determinations are therefore needed.
+
+**Triguṇa-samadhikā sattva-yuktā nitya-bhūtiḥ**: eternal manifestation is beyond the three-qualified *prakṛti*, possessing pure *sattva*. The specification that it is free from *rajas*, while endowed with *sattva*, excludes other classes: absence of *rajas* alone would extend to time; possession of *sattva* alone would include *prakṛti*.
+
+**Jñātur jñeyāvabhāso matiḥ**: attributive cognition, *dharma-bhūta-jñāna*, is the manifestation of objects to the conscious knower. Being a disclosure having an object is its characteristic. In this way the properties distinguishing the substances have been stated concisely.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.7 — Definitions of substances**
+
+**Sanskrit mūla**
+
+> तत्र द्रव्यं दशावत् प्रकृतिरिह गुणैः सत्त्वपूर्वैरुपेता  
+> कालोऽब्दाद्याकृतिः स्यादणुरवगतिमान् जीव ईशोऽन्य आत्मा ।  
+> संप्रोक्ता नित्यभूतिस्त्रिगुणसमधिका सत्त्वयुक्ता तथैव  
+> ज्ञातुर्ज्ञेयावभासो मतिरिति कथितं संग्रहाद्द्रव्यलक्ष्म ॥७॥
+
+**English translation of the verse**
+
+Among these, substance is that which has states. Prakṛti is endowed with qualities beginning with *sattva*. Time has the forms of years and so forth. The individual self is atomic and conscious. The Lord is the other kind of self. Eternal manifestation is described as beyond the three qualities and endowed with *sattva*. Cognition is the manifestation of an object to a knower. Thus the defining marks of substances have been stated briefly.
+
+**English translation of the commentary**
+
+The preceding verse divided realities into categories. This verse explains how substances are divided and what the definitions of their subdivisions are.
+
+**Substance.** A substance (*dravya*) is that which possesses modification (*vikāra*). Modification means transformation (*pariṇāma*), also called a state (*avasthā*). An *avasthā* is a property newly arising in a substantive possessor of properties (*dharmin*) and incapable of existing apart from that possessor. Svāmi Deśika's own words are:
+
+> आगन्तुकापृथक्सिद्धधर्मोऽवस्थेति गीयते ।
+
+“A state is said to be an adventitious property that cannot be independently established apart from its possessor.”
+
+Whatever entity acquires a property that cannot be separated from itself (**पृथग् ज्ञान स्थिति व्यवहारानर्हम्**, incapable of being independently known, subsisting, or treated as separate) is called a substance. This definition also applies to the Lord because he too has properties of this kind. The Lord is all-pervading (*vibhu*) and exists everywhere. When moving (*mūrta*) entities change their locations, new conjunctions (*saṃyoga*) arise in relation to the Lord. Because he possesses these adventitious properties called conjunctions, the definition of substance is applicable to him without deficiency.
+
+**Prakṛti.** Prakṛti and its modifications are endowed with the three qualities *sattva*, *rajas*, and *tamas*. Things constituted by these are *prākṛta*, products of prakṛti.
+
+**Time.** Time is that to which expressions such as day, month, and year refer. Although time is one, words such as day and month arise with reference to aggregates of moments (*kṣaṇas*). Moments are the modifications of time. One position holds that time has no modifications apart from moments. On the alternative position, according to which months and similar divisions are themselves transformations of time, time is to be understood as possessing modifications called day, month, and so on. The *Sarvārthasiddhi* says:
+
+> तत्तत्परिणामवान् काल इति पक्षोऽपि वक्ष्यते ।
+
+“The position that time possesses these several transformations will also be discussed.”
+
+**The individual self.** The individual self (*jīva*) is of atomic extent and possessed of consciousness. Some insentient entities are also atomic, but they are not possessed of consciousness. The Lord is not atomic. Periya Pirāṭṭiyār has the status of Lord and not the condition of an individual self, and thus the present definition does not apply to her. The passages of revelation that describe the individual self as all-pervading refer to the natural all-pervasiveness of its attributive consciousness (*dharmabhūtajñāna*).
+
+**The Lord.** The Lord (*Īśvara*) is a conscious self who is not atomic. It is the individual self and the Lord alone whose nature is consciousness. Among these, the individual self is atomic, whereas the Lord is all-pervading (*vibhu*).
+
+**Eternal manifestation.** Eternal manifestation (*nityavibhūti*) is an entity distinct from prakṛti yet endowed with the quality *sattva*. It does not possess the *sattva* that gives rise to transmigratory existence. Neither *rajas* nor *tamas* exists there. Accordingly it may also be defined as endowed with pure *sattva*. The verse provides the definition **त्रिगुणसमधिका सत्त्वयुक्ता**: it means an entity distinguished from prakṛti and possessed of *sattva*.
+
+**Knowledge.** Knowledge, called *buddhi*, is a substance according to the Vedāntins' established doctrine. This will be examined later in the *Tattvamuktākalāpa*. Knowledge means the disclosure of an object to the one who knows it. Svāmi's own words are:
+
+> ज्ञातुर्ज्ञेयावभासो मतिः ।
+
+“Cognition is the appearing of an object of knowledge to a knower.”
+
+Explaining this, he states:
+
+> अहमिदं जानामीत्यहमर्थाश्रयतया सिद्ध्यन् सकर्मकः प्रकाशो मतिः ।
+
+“Cognition is an illumination directed toward an object, established as resting in the referent of ‘I’ through the experience ‘I know this.’”
+
+Here **सकर्मकः प्रकाशः**, “illumination directed to an object,” is the defining expression. The knowledge that takes as its object something other than itself is called *buddhi*. The characteristic of apprehending another object belongs to attributive consciousness (*dharmabhūtajñāna*) but not to the consciousness which constitutes the essential nature of the substantive self.
+
+In the expression **अहमर्थाश्रयतया सिद्ध्यन्**, the referent of the word **अहम्**, “I,” is the individual self concerned. The knowledge called *buddhi* resides in that self. Everyone experiences “I know this,” **अहम् इदं जानामि**. In this experience, the knowledge expressed by “know” (**जानामि**) appears as residing in the entity designated by “I” (**अहमर्थः**). Certain thinkers do not accept that, besides the self, whose essential nature is consciousness, there is a further consciousness present in it as a property. To show that such doctrines must not be accepted, Svāmi uses the expression:
+
+> अहमिदं जानामीत्यहमर्थाश्रयतया सिद्ध्यन् ।
+
+“[Knowledge is] established as having the referent of ‘I’ as its substrate in ‘I know this.’”
+
+Svāmi's intention is that the existence of a cognition that is a property (*dharma*), distinct from the self that is its possessor (*dharmin*), is established not only by revelation but also by immediate experience.
+
+Thus Svāmi has stated the subdivisions of substances together with their defining characteristics. Since each of these matters will be explained in detail in the ensuing portions of the work, extended treatment is omitted here.
+</details>

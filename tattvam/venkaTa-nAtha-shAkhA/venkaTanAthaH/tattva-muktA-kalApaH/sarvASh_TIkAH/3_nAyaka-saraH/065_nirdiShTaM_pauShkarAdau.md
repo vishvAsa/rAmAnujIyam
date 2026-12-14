@@ -498,3 +498,153 @@ title = "065 निर्दिष्टं पौष्करादौ"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.210. Nāyaka-sara, verse 65**
+
+**Mūla — Devanāgarī**
+
+> निर्दिष्टं पौष्करादौ स्वयमखिलकृता स्वं वपुर्नित्यसिद्धं  
+> नित्याऽलिङ्गेति चैकायननिगमविदो वाक्यभाष्यादि चैवम् ।  
+> नित्यत्वं वासुदेवाह्वयवपुषि जगौ मोक्षधर्मे मुनीन्द्रो  
+> नित्येच्छातस्तथा तत्तदिह विहतिमान् सांशजन्मादितर्कः ॥ ६५ ॥
+
+**Translation of the verse**
+
+In the *Pauṣkara* and other scriptures, the creator of all Himself declares His own body eternally established. Those versed in the *Ekāyana* Veda describe it as eternally free from material marks, and scriptural statements and commentaries agree. The great sage teaches the eternity of the form called Vāsudeva in the *Mokṣadharma*. Even where it is assumed by will, that form proceeds from an eternal will; arguments from having parts, birth, and the like are contradicted by the evidence.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now establishes through evidence that the Supreme's divine embodiment is eternal. The revered *Pauṣkara-saṃhitā* says:
+
+> नित्यसिद्धे तदाकारे तत्परत्वे च पौष्कर ।
+>
+> “O Pauṣkara, in that form eternally established, and in its supreme character ...”
+
+The revered *Sāttvata* likewise says:
+
+> नित्यं नित्याकृतिधरम् ।
+>
+> “[The Lord] eternal, bearing an eternal form.”
+
+After introducing the form of the Blessed Lord, the esoteric Veda describes it as
+
+> नित्या अलिङ्गा स्वभावसंसिद्धिः ।
+>
+> “Eternal, without material signs, perfected by its own nature.”
+
+By “statements and commentaries” the author refers to the traditions handed down by Brahmā, Nandin, and others. He then invokes an exceptionally trustworthy explanatory authority, the *Mokṣadharma*:
+
+> नित्यं हि नास्ति जगति भूतं स्थावरजङ्गमम् । ऋते तमेकं पुरुषं वासुदेवं सनातनम् ॥
+>
+> “No produced moving or unmoving being in the universe is eternal, except that one eternal Person, Vāsudeva.”
+
+The *Viṣṇu-purāṇa* also says:
+
+> सदैकरूपरूपाय ।
+>
+> “To Him whose form is always of one enduring nature.”
+
+The objection is that another traditional statement describes Him as
+
+> इच्छागृहीताभिमतोरुदेहः ।
+>
+> “He who assumes, through His will, the desired and mighty body.”
+
+How can a body **assumed at will** be eternal, or an eternal body be assumed? The answer is “through eternal will.” Embodiments involved in particular incarnations can plainly be assumed by will. Even for the eternal divine form, the expression can appropriately designate its continuing existence as dependent upon His **eternal will**; if that will were absent its continued existence need not be assumed. Because the eternity of the body is established through trustworthy evidence, speculative arguments that it must be made of parts and therefore undergo birth, or that avoiding birth makes it devoid of parts, cannot overturn the evidence.
+
+Some persons propose that Brahman is eternal, partless, and immutable, and that statements of bodilessness mean that the diverse divine form is **Brahman's very nature**, not a body distinct from it. Thus they say the body's eternity is secured with no duality between substance and embodiment and no need for a doctrine of difference-and-nondifference. Such an account should not be entertained. By similar reasoning one could admit the very nonduality of the world which has already been rejected. Thus ends the demonstration of the eternal nature of the Supreme's divine embodiment (verse 65).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 65, opening portion — The eternity of the Lord's divine and auspicious body**
+
+The commentary next establishes that the Lord's own divine body is eternal. The *Pauṣkara Āgama* is cited as explicitly representing the Supreme, the maker of the whole universe, as declaring his own body eternally established. The teachers of the *Ekāyana* tradition are said to speak of a divine form that is eternal and intrinsic to his nature:
+
+> **नित्यालिङ्गा स्वभावसंसिद्धिः।** [Provisional form of the quotation; check the source reading.]
+>
+> Eternally marked, established by its own intrinsic nature.
+
+The tradition of scriptural exposition also affirms such a real and divinely manifest form. A statement attributed to Brahmanandin, a teacher connected with the *Chāndogya* tradition, is cited to the effect that the Lord's form is apprehended in a manner appropriate to the inner faculties. The Dramiḍa commentator is also cited as affirming the direct reality of the form of the creator of the universe. These remarks are intended to show that the divine form is not an object temporarily manufactured out of perishable ordinary elements.
+
+Finally the text invokes Vyāsa's teaching in the *Mokṣadharma*, concerning the eternal nature of Vāsudeva. The cited words distinguish him, the everlasting Person, from the moving and unmoving beings subject to the conditions of worldly birth:
+
+> **… पुरुषं वासुदेवं सनातनम्।** [Only the recoverable end of the cited verse is given here; the beginning requires collation.]
+>
+> … the eternal Person, Vāsudeva.
+
+The *Mokṣadharma* citation is used to emphasize that the Lord's body is not a temporary product obtained because of karma, but an eternal divine form of the everlasting Lord. The argument continues with the explanation that even a statement about the Lord's freely assuming a form does not entail that the form first comes into existence at that moment.
+
+The expression
+
+> **इच्छागृहीताभिमतोरुदेहः।** [The quotation's surrounding words are not securely recoverable.]
+>
+> He whose excellent and desired form is assumed at will.
+
+is explained as follows. The Lord's will is itself eternal, and a body that is eternally the object of that will is likewise eternal. Hence reasoning that starts with the ordinary rule “a body must have parts; whatever has parts must be produced and destroyed, like a pot” cannot overturn direct authoritative teaching concerning the divine body. Such reasoning takes a rule obtained from perishable material bodies and wrongly extends it to a reality of a different nature.
+
+**Question:** If he assumes the body for the sake of devotees rather than in order to undergo karmic pleasure and pain, must not his assumption of a form occur only when devotees come into existence? **Answer:** The eternally free devotees, the *nitya-sūris*, always exist. The Lord eternally possesses the form that gives them joy, although he may also reveal particular forms at particular times for the sake of other devotees.
+
+**Question:** If the divine body is eternal, does its existence escape the Lord's control? And if every eternal thing is independent, how could the eternal individual selves remain dependent on him? Would we have to limit the doctrine that all things depend on the Lord, or abandon the eternity of the selves and of other realities? **Answer:** Non-eternal things may depend upon his volition as it issues in their particular productions and changes; eternally existing realities depend from beginningless time upon his eternal volition. Neither kind of dependence is excluded. Thus nothing, whether eternal or not, is ever outside the Lord's governance. This completes the explanation of verse 65.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.65 — Bhagavān's divine body is eternal**
+
+**Sanskrit mūla**
+
+> निर्दिष्टं पौष्करादौ स्वयमखिलकृता स्वं वपुर्नित्यसिद्धम्  
+> नित्याऽलिङ्गेति चैकायननिगमविदो वाक्यभाष्यादि चैवम् ।  
+> नित्यत्वं वासुदेवाह्वयवपुषि जगौ मोक्षधर्मे मुनीन्द्रः  
+> नित्येच्छातस्तथा तत् तदिह विहतिमान् सांशजन्मादितर्कः ॥ ६५ ॥
+
+**English translation of the verse**
+
+In the Pauṣkara and similar texts, the Maker of all Himself declares His own body to be eternally established. The knowers of the Ekāyana revelation likewise speak of it as eternal and beyond inferential marks; scriptural statements and their commentaries teach the same. In the Mokṣadharma, the great sage declares the body called Vāsudeva eternal. It is so through the Lord's eternal will; therefore reasoning that infers birth and destruction merely from the presence of parts is here defeated by revelation.
+
+**English translation of the commentary**
+
+The preceding verse established the eternality of the entities in nityavibhūti. This verse answers the objection that Bhagavān's own form or divine body must be non-eternal.
+
+The Pauṣkara-saṃhitā says:
+
+> नित्यसिद्धे तदाकारे ।
+
+—“In that form which is eternally established.”
+
+Pāñcarātra is regarded as a high authority because it proceeds as divine instruction from Bhagavān Himself.
+
+The Ekāyana tradition says:
+
+> नित्या अलिङ्गा स्वभावसंसिद्धिः ।
+
+The commentary explains this as teaching that His body is eternal, beyond inferential derivation from ordinary marks, and beginningless by nature.
+
+A Chāndogya-related statement raises the question:
+
+> स्यात् रूपं कृतकमनुग्रहार्थम् ।
+
+“Could His form be something made for the sake of showing grace?”
+
+and answers with language such as:
+
+> रूपं वा अतीन्द्रियम् ।
+
+—“That form is beyond the senses,”
+
+indicating that the divine body is natural and intrinsic, not a newly produced material body. The Dramiḍa-bhāṣya is likewise cited as teaching, through expressions such as:
+
+> अञ्जसैव विश्वसृजो रूपम् ।
+
+that the form of the Creator of the universe is real and eternal in the direct sense.
+
+Vyāsa too, in the *Mokṣadharma* section of the Mahābhārata, teaches the eternality of Bhagavān's form called Vāsudeva.
+
+The divine auspicious body and its associated features are eternal through Bhagavān's eternal will or resolve. An opponent may reason: Bhagavān's body has limbs or parts; whatever has parts is non-eternal, as a pot and other composite things are non-eternal; therefore the divine body must be non-eternal. But such reasoning cannot override revelation. Scripture itself teaches both the presence of limbs and the eternality of His body. An inference opposed to such authoritative revelation is defeated and cannot establish the body's non-eternity.
+</details>

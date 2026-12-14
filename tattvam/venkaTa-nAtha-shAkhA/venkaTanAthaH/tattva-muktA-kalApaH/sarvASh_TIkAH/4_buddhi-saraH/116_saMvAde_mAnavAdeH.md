@@ -228,3 +228,78 @@ title = "116 संवादे मानवादेः"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.341. Buddhi-sara, verse 116**
+
+**Mūla — Devanāgarī**
+
+> संवादे मानवादेः श्रुतिभिरविरले संग्रहे तत्समाने  
+> ताभिश्चाप्तत्वसिद्धौ स्वकथित उचितस्तस्य तन्मूलभावः ।  
+> नाक्षं लिङ्गं नरोक्तिर्भ्रम इह घटते विप्रलिप्साऽपि मूलं  
+> नाज्ञाते भावनाऽपि श्रुतिविषयतया भाति योगे तु धर्मः ॥ ११६ ॥
+
+**Translation of the verse**
+When texts such as Manu's agree extensively with revelation and are received on a footing comparable with it, and revelation itself attests the reliability of their teachers, it is appropriate to accept their own statement that they rest on the Veda. Perception, inference, ordinary human testimony, mistake, and a desire to deceive cannot be their source. Nor can mental cultivation independently establish an object never known. The exceptional religious insight attained in yoga likewise discovers dharma as an object established by revelation.
+
+**Translation of Vedānta Deśika's commentary**
+Having argued for the Veda's authority, Deśika establishes that of remembered tradition (*smṛti*), epic history, and related texts by showing their basis in the Veda. “Such as Manu's” refers to works attributed to Manu and other ancient authorities. They exhibit extensive and broadly prevailing agreement with Vedic passages; they are accepted in a manner comparable to the Veda; and scripture itself affirms the trustworthiness of their transmitters, as in “यद्वै किंच मनुरवदत्” (“Whatever Manu has said”). These works also expressly declare their own origin in revelation. Once those factors are acknowledged, it is appropriate to accept their claimed Vedic basis.
+
+Other proposed sources do not suffice. Ordinary sense perception cannot be the original means for learning the suprasensory religious duties dealt with in these texts. Inference is likewise inadequate, since establishing positive and negative concomitance for such matters depends on sensory observation, and without the required observation the inference cannot be made. Ordinary human assertions are no independent alternative, since their reliability in such matters in turn depends upon perception or inference. Nor could these works be grounded merely in mistaken imagination: that would not explain their acceptance by discerning persons. The same argument rules out conscious deception as their basis.
+
+Perhaps sustained meditation or imaginative contemplation (*bhāvanā*) directly generates knowledge of previously unencountered dharma. “Not concerning something unknown” denies it. Meditation ordinarily proceeds from something already known. To say that prior knowledge comes from meditation, meditation from remembered tradition, and remembered tradition from that knowledge would involve circular dependence. If prior knowledge comes from the Veda, however, that is precisely the position being defended; if from sense perception or inference, those possibilities have already been rejected.
+
+What, then, of sages who directly perceive dharma through extraordinary yogic insight? Having learned dharma from the Veda and performed it themselves, great seers may through the resulting exceptional capacities subsequently apprehend those duties directly. But even in such yogic realization they apprehend dharma in its character as something whose determination rests upon Vedic injunction, as indicated by the definition “चोदनालक्षणोऽर्थो धर्मः” (“Dharma is that object characterized by scriptural injunction”). Their subsequent perception does not annul the fact that the original knowledge behind remembered tradition is Vedic. Thus concludes the demonstration that *smṛti* and *itihāsa* have the Veda as their source (116).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 116 — The grounds of Manu's Smṛti**
+
+**Sanskrit mūlam (independent Devanāgarī witness; confirm difficult readings against the printing):**
+
+> संवादे मानवादेः श्रुतिभिरविरले संग्रहे तत्समाने ताभिश्चाप्तत्वसिद्धौ स्वकथित उचितस्तस्य तन्मूलभावः । नाक्षं लिङ्गं नरोक्तिर्भ्रम इह घटते विप्रलिप्साऽपि मूलं नाज्ञाते भावनाऽपि श्रुतिविषयतया भाति योगे तु धर्मः ॥ ११६ ॥
+
+**English translation of the root verse:** Because Manu and the others broadly agree with Śruti, are traditionally accepted and acknowledged by it, their declaration of dependence on the Veda is fitting. Neither ordinary perception, inference, human assertion, error, nor deception furnishes their source. An impression cannot arise from an unknown object, and even yogic insight discloses duties as matters taught by revelation.
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent Kannada transcription):**
+
+The discussion turns from the Veda to the *Smṛtis* deriving their authority from it. The commentator begins with the works of Manu. Their teaching agrees extensively with the Veda, they are accepted by learned persons, and Vedic tradition itself praises Manu's instruction as beneficial. Against this background Manu's own assertion that his teachings rest upon the Veda is reasonable, rather than an unsupported claim to a new source of duty.
+
+Several proposed alternatives for the original source are examined in turn. Ordinary sense-perception (*akṣa*) cannot disclose duties and results lying beyond the senses. Inference (*liṅga*) cannot independently supply the determinate contents of such injunctions. A merely human utterance, error, or the desire to deceive is likewise inadequate to ground the authority being claimed for an accurate traditional recollection. Could mental impressions (*bhāvanā*, *saṃskāra*) provide the required source? No: there can be no impression of a subject that has never been apprehended. If a memory of the duty is genuine, some prior cognition of its content is required; simply positing an impression is to leave its origin unexplained.
+
+A final proposal invokes yogic perception. Even supposing that an accomplished yogin directly grasps a supersensible duty, the duty so grasped is apprehended as something taught in Śruti. Yogic insight does not thereby turn a person's arbitrary preference into an independent source of obligation. In each of these cases, then, the Veda remains the foundational source upon which the relevant Smṛti depends. This is the sense in which the author defends its authority.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.116 — Manu and other smṛtis are authoritative because they are rooted in śruti**
+
+**Sanskrit mūla**
+
+> संवादे मानवादेः श्रुतिभिरविरले, संग्रहे तत्समाने  
+> ताभिश्चाप्तत्वसिद्धौ स्वकथित उचितः तस्य तन्मूलभावः ।  
+> नाक्षं लिङ्गं नरोक्तिर्भ्रम इह घटते विप्रलिप्सापि मूलम्  
+> नाज्ञाते भावनापि श्रुतिविषयतया भाति योगे तु धर्मः ॥ ११६ ॥
+
+**English translation of the verse**
+
+Because the teachings of Manu and others agree continuously with śruti, because the learned receive them in a manner comparable to śruti, because śruti itself establishes their authors as trustworthy, and because those smṛtis themselves declare their Vedic foundation, it is proper to regard śruti as their source. Perception, inference, ordinary human speech, error, or desire to deceive cannot serve as their source; nor can memory-impression arise concerning what was never known. Even yogic cognition of dharma shines only because dharma has first been made an object of śruti.
+
+**English translation of the commentary**
+
+Smṛtis such as the *Manusmṛti* are humanly composed, yet they are not placed on the same footing as Buddhist or other extra-Vedic scriptures. Their authority derives from their dependence on śruti.
+
+The commentary gives four grounds. First, the teachings of Manu and comparable smṛtis agree throughout with the Veda. Second, the learned and disciplined community accepts and follows them in a manner comparable to its acceptance of Vedic teaching. Third, śruti itself praises Manu and other sages as trustworthy, as in **यद् वै किं च मनुरवदत् तद् भेषजम्**, “whatever Manu said is medicine.” Fourth, the smṛtis themselves state that the Veda is their source.
+
+Their subject matter, especially supersensible dharma, cannot have been discovered by ordinary sense perception. Since perception does not range over such dharma, ordinary inference based on perceptually established pervasion cannot be the original source either. Nor can ordinary human testimony serve as the ultimate source, because such testimony itself would have to derive its information from perception, inference, or an earlier authority.
+
+Error and deception are also excluded, since the smṛtis are consistently received and followed by learned, disciplined persons. Nor can mere memory be the original source: memory presupposes a prior cognition, and explaining that prior cognition by another memory would generate circularity or regress.
+
+The correct account is that the sages first learned supersensible dharma from the Veda, retained it, and taught it in smṛti form. Through Vedic practice and accumulated merit they may also attain elevated yogic cognition by which dharma is directly apprehended; but even that yogic access is not independent of śruti, because the dharma became an object of their path through the Veda in the first place.
+
+The transcript repeats much of this explanatory paragraph verbatim; the repetition is omitted here as transcript duplication.
+</details>

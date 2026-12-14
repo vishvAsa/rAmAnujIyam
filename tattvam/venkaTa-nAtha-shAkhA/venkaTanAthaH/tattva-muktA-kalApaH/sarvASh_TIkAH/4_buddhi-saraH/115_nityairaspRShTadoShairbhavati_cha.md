@@ -185,3 +185,74 @@ title = "115 नित्यैरस्पृष्टदोषैर्भव�
 न बाह्य-सिद्धान्तैः वेदागमस्य तुल्यत्व-प्रसङ्ग इत्य् अर्थः ।  
 इति वेदस्य [[बाह्यागमेम्यो|बाह्यागमेभ्यो]] वैषम्यम् ॥ ११५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.340. Buddhi-sara, verse 115**
+
+**Mūla — Devanāgarī**
+
+> नित्यैरस्पृष्टदोषैर्भवति च निगमैः पौरुषेयेषु बाधः  
+> पाषण्डत्वप्रथैषां जगति न च मृषा पक्षपातप्रहाणे ।  
+> अन्योन्यं चैषु बाधः प्रसजति कृतकेष्वाप्तिमोहादिसाम्यात्  
+> संवादोंऽशेषु तुल्यः परमिह कुहनासिद्धयेऽन्यप्रवेशः ॥ ११५ ॥
+
+**Translation of the verse**
+Faultless, eternal Vedic utterances contradict humanly composed doctrines, and their established reputation as heterodox is not without a reason once partisanship is set aside. Moreover, those doctrines contradict one another: if their teachers have comparable claims to reliability or error, they cannot all establish their mutually opposed conclusions. Agreement with the Veda in occasional passages proves no more than agreement in those passages; other borrowed teachings may simply have been introduced to make a deceptive construction plausible.
+
+**Translation of Vedānta Deśika's commentary**
+Having established the Veda's authority, the author offers its opposition to non-Vedic teachings as a reason for judging the latter invalid. “By the eternal Vedas” asserts that a conclusion established by unauthored scripture, regarded as free from the defects affecting human speakers, overrides contradictory humanly authored teachings. Hence their widespread designation as heterodox is, from the author's standpoint, not entirely without basis.
+
+There is also a further reason: the teachings of Buddhist, Cārvāka, Jaina, Sāṅkhya and similar authorities contradict one another. The opponent cannot simply call the founder of one teaching reliable and ignore the comparable competing claims of the others; if one founder is taken as reliable on the evidence being offered, the rival can make the same claim, and if lack of discernment is charged, similar doubts may be brought against the first. Their mutual opposition therefore prevents this line of justification from establishing their joint authority.
+
+An objector says that some passages in these works agree with the Veda and must therefore have a measure of authority. “Agreement in parts is comparable” concedes that a portion agreeing with already accepted evidence may be regarded as correct so far as the agreement extends. But the presence of some true or borrowed elements does not authenticate contradictory additions. The author attributes the introduction of such mixed materials to an intention to establish a deceptive or misleading system. Thus concludes his account of the distinction between the Veda and external religious scriptures (115).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 115 — Alleged contradictions among rival authorities**
+
+**Sanskrit mūlam (independent Devanāgarī witness; confirm difficult readings against the printing):**
+
+> नित्यैरस्पृष्टदोषैर्भवति च निगमैः पौरुषेयेषु बाधः पाषण्डत्वप्रथैषां जगति न च मृषा पक्षपातप्रहाणे । अन्योन्यं चैषु बाधः प्रसजति कृतकेष्वाप्तिमोहादिसाम्यात् संवादोंऽशेषु तुल्यः परमिह कुहनासिद्धयेऽन्यप्रवेशः ॥ ११५ ॥
+
+**English translation of the root verse:** The eternal Veda, without a speaker’s faults, opposes humanly made conflicting doctrines. Those doctrines can oppose each other through the possibility of both ignorance and trust in their authors. Agreement on isolated points does not make their whole authority equal; some borrowings are, in the author’s critique, introduced to mislead.
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent Kannada transcription):**
+
+The Veda is presented as eternal and untouched by the faults that can affect a human speaker; it therefore serves, in the author's account, to defeat humanly composed doctrines which conflict with it. The common polemical designation of those doctrines as *pāṣaṇḍa* is defended in the source as not groundless once partisanship has been set aside. The commentator next supplies a distinct reason: since the rival books are products of persons, the possibilities of trustworthy testimony, ignorance, and delusion have to be weighed in each, and these books contradict one another. Merely citing the supposed reliability of each teacher does not establish that all incompatible accounts are simultaneously valid.
+
+An objection notes that some of their injunctions agree with the Veda, especially certain prohibitions such as non-injury. The reply distinguishes an agreed portion from the claimed authority of the book in which it appears. The agreed injunction can already be known from the Veda. Similarity in a limited number of passages therefore does not independently establish the authority of a whole work when its central claims remain contrary to scripture. Moreover the commentator alleges that some Veda-like portions are deliberately admitted into the rival systems to attract people with poor discrimination. That allegation is part of his argument, not a separate historical finding.
+
+Thus the two points are different: first, reciprocal conflicts among human compositions prevent automatic acceptance on the strength of the teacher's reputation; secondly, an occasional shared proposition is no proof that the competing composition is an autonomous source of knowledge. It does not follow, however, that an understandable sentence must be meaningless merely because the author disputes the work's ultimate religious authority.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.115 — Eternal defectless Veda defeats mutually conflicting human scriptures**
+
+**Sanskrit mūla**
+
+> नित्यैरस्पृष्टदोषैर्भवति च निगमैः पौरुषेयेषु बाधः  
+> पाषण्डत्वप्रथैषां जगति न च मृषा पक्षपातप्रहाणे ।  
+> अन्योन्यं चैषु बाधः प्रसजति कृतकेष्वाप्तिमोहादिसाम्यात्  
+> संवादोऽंशेषु तुल्यः, परमिह कुहनासिद्धयेऽन्यप्रवेशः ॥ ११५ ॥
+
+**English translation of the verse**
+
+The eternal and defectless Vedas sublate humanly produced scriptures. Nor, when partisanship is set aside, is the worldly reputation of such systems as heterodox entirely groundless. Humanly produced scriptures mutually defeat one another, since claims of trustworthy authorship and the possibility of delusion occur on all sides. Agreement with the Veda in some portions is common to several of them; entry into alien systems therefore serves mainly to complete their deception.
+
+**English translation of the commentary**
+
+The Veda is eternal and untouched by the defects that can afflict human speech. Ordinary scriptures composed by persons, by contrast, may be affected by ignorance, mistaken cognition, poor recollection, deception, and other defects. Hence where such human texts conflict with the Veda, the defectless Veda defeats them.
+
+The traditional description of Buddhists, materialists, Jains, and similar schools as *pāṣaṇḍas*, systems rejected by authoritative means of knowledge, is therefore not merely a partisan insult when the question is examined without bias.
+
+These human systems also conflict mutually. If the Buddha is defended as an *āpta*, a trustworthy teacher, the Jain may make the same claim for Mahāvīra, though their teachings contradict one another. If one is said to have been mistaken, the same possibility applies to the other. If both are declared correct, their contradiction remains; if both are declared wrong, their independent authority is lost. Their mutual defeat is compared to the story of Sunda and Upasunda, who destroy one another.
+
+The Veda does not suffer this problem because it is not a human composition subject to a remembered author’s defects. The commentary defines an *āpta* through the Nyāya idea of direct realization followed by truthful communication: one who has directly known a matter and teaches it as it is.
+
+The opponent may point out that Buddhist or Jain texts agree with the Veda on matters such as non-violence and truthfulness. But the same partial agreement occurs across many rival traditions and therefore cannot establish the whole of any one non-Vedic canon. Their shared correct portions can be accepted insofar as they accord with the Veda; entering the alien system as a whole is unnecessary and risks accepting the deceptive or erroneous portions mixed with them.
+</details>

@@ -412,3 +412,76 @@ title = "041 निष्कामं चेन्निवृत्तम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.111. What “action without desire” means (verse 41)**
+
+**Mūla — Devanāgarī**
+
+> निष्कामं चेन्निवृत्तं तदिह न घटते मुक्तिकामाधिकारात्  
+> स्वप्रीतिस्पर्शहीना न च भवति परप्रीतिरिष्टेति चेन्न ।  
+> युक्ता यस्मान्निवृत्तिर्बहुभयशबलात्तन्निवृत्तं निवृत्तं  
+> सूते यत्र प्रवृत्तिस्त्वभिमतमहितं तत्प्रवृत्तं प्रवृत्तम् ॥ ४१ ॥
+
+**Translation of the mūla**
+
+“If action undertaken without desire is called renunciatory, the distinction fails, since even the seeker of liberation desires liberation, while delighting another cannot be wholly separate from one's own satisfaction.” No. Withdrawal is rightly defined as withdrawal from desire mixed with numerous fears and harms. The action that causes a desired but harmful result is fruit-seeking action; the other is renunciatory action.
+
+**Translation of the author's commentary**
+
+Manu and other authorities distinguish *pravṛtta* duty, undertaken with a desire for results here or hereafter, from *nivṛtta* duty, performed with knowledge without selfish desire. The opponent asks how this works if every injunction addresses someone seeking some result. Even one who performs action without wishing for ordinary reward aims at the pleasure of the Supreme Self and therefore desires an end. Moreover, someone choosing the Lord's pleasure as an aim may also regard it as culminating in his own delight. How can anyone entirely avoid desire for satisfaction? The verse answers that *niṣkāma*, “desireless,” does not mean total absence of will or all aspiration. Rather, *nivṛtta* denotes withdrawal from craving for pleasures inseparable from harms; actions not directed to such dangerous pleasures are renunciatory. Actions springing from such craving, by contrast, are classified as *pravṛtta* or desire-driven. [End of verse 41.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 41 — The meaning of action that advances or turns away from saṃsāra (scans 141–142)**
+
+The next distinction is between *pravṛtta* and *nivṛtta* action, or action that moves one toward the continuation of bondage and action that turns one away from it. An opponent suggests that *nivṛtta* must simply mean activity absolutely free of all desire. But an aspirant pursuing Brahma-vidyā still desires liberation. When the obligatory acts assist that pursuit, are they not undertaken with a desired fruit? How can they be called desireless or *nivṛtta*?
+
+It is replied that “without desire” in this context does not require the absence of every favorable intention. The proper distinction depends upon the direction and result of the effort. The one who seeks the Supreme's pleasure may certainly wish for the attainment of the Supreme; that is not the worldly grasping or pursuit of finite pleasures which prolongs saṃsāra. A desire for freedom from bondage differs in kind and object from a desire to multiply the occasions of bondage.
+
+A practice which enables withdrawal from the manifold fears and sufferings of saṃsāra is called *nivṛtta* because it helps turn the aspirant away from that state. A practice aimed at obtaining further finite enjoyments and thus continuing entanglement is *pravṛtta* in the relevant unfavorable sense. The terms are understood by their relation to bondage and release rather than by an impossible requirement that no wish whatever be present in consciousness.
+
+Since liberation is the supreme purpose of embodied life, the wish for Brahman or *mokṣa* should not be equated with the lower desire whose abandonment is prescribed. What is to be relinquished is the kind of craving which sustains repeated worldly involvement. This resolves the difficulty and completes verse 41.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.41 — Pravṛtta and nivṛtta karma**
+
+**Sanskrit mūla**
+
+> निष्कामं चेन्निवृत्तं तदिह न घटते मुक्तिकामाधिकारात्  
+> स्वप्रीतिस्पर्शहीना न च भवति परप्रीतिरिष्टेति चेन्न ।  
+> युक्ता यस्मान्निवृत्तिर्बहुभयशबलात् तन्निवृत्तं निवृत्तम्  
+> सूते यत्र प्रवृत्तिस्तदभिमतमहितं तत्प्रवृत्तं प्रवृत्तम् ॥ ४१ ॥
+
+**English translation of the verse**
+
+“If ‘nivṛtta action’ meant action wholly free from desire, that definition would not fit here, because the person who performs acts as limbs of upāsanā is qualified precisely by desire for liberation. Nor is it correct to say that one can desire the pleasure of another, the Supreme, without any relation to one's own satisfaction. Rather, an action is called nivṛtta when it is performed while turning away from a fruit mixed with many dangers and sufferings; and action is called pravṛtta when one's exertion produces the desired, beneficial fruit toward which one actively turns.”
+
+**English translation of the commentary**
+
+The preceding verses classified karmas as nitya, naimittika, and kāmya. This verse adds another classification: karma may be *pravṛtta* or *nivṛtta*.
+
+One might define nivṛtta-karma as action performed without any desire for a result. But this definition is too simple, because the aspirant who performs karma as an auxiliary to upāsanā is a *mumukṣu*, one who desires liberation. His action therefore does have an intended end.
+
+An alternative suggestion is that the act is “desireless” because it is performed only for the pleasure of the Supreme, not for the agent's own pleasure. The opponent objects that in ordinary life even an act performed for another's pleasure is normally connected with the agent's own satisfaction. A person performs śrāddha for the satisfaction of his ancestors because their satisfaction is itself something he values; if it meant nothing to him, he would not perform the rite. So merely saying “for another's pleasure” does not remove every relation to one's own desired end.
+
+The Siddhānta therefore defines the distinction differently. A *nivṛtta* act is one performed while turning away from lower results that are mixed with many forms of fear and suffering. Heaven and other finite fruits are accompanied by impermanence and eventual loss; a person who does not seek them, but performs the prescribed act for the higher, sorrow-free end of liberation, is engaged in nivṛtta-dharma. Thus *nivṛtti* does not mean inactivity or the mere absence of karma.
+
+Scripture itself says:
+
+> निवृत्तिलक्षणं धर्ममृषिर्नारायणोऽब्रवीत्
+
+“The sage Nārāyaṇa taught the dharma characterized by nivṛtti.”
+
+Since nivṛtti is itself spoken of as a dharma to be practiced, it cannot mean bare knowledge accompanied by total cessation of prescribed action.
+
+By contrast, *pravṛtta* karma is action in which one's active striving is directed toward and produces a desired beneficial result of the relevant worldly or heavenly kind. Thus the distinction depends on the nature of the end toward which one turns or from which one turns away, not merely on whether some desire whatsoever is present.
+</details>

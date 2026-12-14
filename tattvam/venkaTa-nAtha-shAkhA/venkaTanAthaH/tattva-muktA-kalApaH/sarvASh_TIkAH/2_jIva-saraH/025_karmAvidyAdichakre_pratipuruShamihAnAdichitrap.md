@@ -3059,3 +3059,74 @@ title = "025 कर्माविद्यादिचक्रे प्रत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.95. How release becomes possible in beginningless bondage (verse 25)**
+
+**Mūla — Devanāgarī**
+
+> कर्माविद्यादिचक्रे प्रतिपुरुषमिहानादिचित्रप्रवाहे  
+> तत्तत्काले विपक्तिर्भवति हि विविधा सर्वसिद्धान्तसिद्धा ।  
+> तल्लब्धस्वावकाशप्रथमगुरुकृपागृह्यमाणः कदाचित्  
+> मुक्तैश्वर्यान्तसम्पन्निधिरपि भविता कश्चिदित्थं विपश्चित् ॥ २५ ॥
+
+**Translation of the mūla**
+
+Every person belongs to an endlessly flowing, varied wheel of karma, ignorance, and associated factors. At different times these come to fruition in different ways, as accepted by the philosophical systems. At some time a person may be seized by the grace of the primal teacher when a favorable occasion arises, and through insight acquire even the wealth of liberation and divine glory.
+
+**Translation of the author's commentary**
+
+If the Lord awards results according to karma, and karmas are countless and would require limitless time for their fruition, how could knowledge or the means of liberation arise later if they have not arisen earlier? “The wheel of karma” replies: calling the beginningless stream “varied” already points toward the answer. “At different times” refers to differences in the fruition of karma, just as an embodied person's later acquisition of a status such as Brahmā's or Prajāpati's is not disproved by the fact that he has not previously held it. Fruition means either the obtaining of contributory conditions or the particular result that emerges. The Yoga statement reads:
+
+> जात्यायुर्भोगा विपाकाः ।
+
+“The ripenings are birth-class, lifetime, and experience.” Philosophical systems other than Cārvāka admit that changing combinations of conditions may bring the means to liberation to an individual moving through beginningless saṃsāra; thus no upholder of beginningless transmigration should dispute this possibility.
+
+“That” refers to a favorable ripening; “his” refers to the subject of the divine grace. The acquired “wealth” comprises discernment, detachment, and other virtues. “Even” indicates possibility or addition. “Thus” can refer to appropriate contemplation of nature, person, and the remaining realities, or to maturation like that producing exalted stations. Perhaps those exalted stations were never attained by this person but have been attained by others. Exactly so, the wealth of insight and detachment has been attained by others and is observed in succession between teacher and disciple. If someone objects that liberation of the very first liberated person would have had no earlier example, we reject the presupposition that a first liberated person can be designated. If the supposed “first” was already liberated earlier, the answer is given; if he means the earliest among all liberated, how is that known? Through the absence of liberated persons before him? How is that absence known? A beginningless stream of liberated persons is not contradictory. No eternally free person becomes bound and must attain liberation anew. Rather, persons bound from beginningless time attain the means successively and are released. The authority of liberation texts thus remains unobstructed. [End of verse 25: How the means of return to the true state arise.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 25 — How liberation remains possible in the beginningless cycle of karma (scans 123–124)**
+
+The account of the soul's essence and magnitude completed, the author turns to liberation, the highest human aim. A doubt arises: karma, ignorance, attachment, aversion, and further karma form a cycle with no beginning. If one does not exhaust unexperienced karmic consequences even after vast periods, how can a particular individual ever emerge from bondage?
+
+The reply begins by acknowledging that the stream of karma is beginningless and highly diverse for each self. Past action fosters ignorance and tendencies; those tendencies lead to fresh efforts and new actions; the cycle thus continues. Yet karma is not uniformly operative in every respect at every time. The ripening of particular deeds differs, and the various schools allow that the effect of karma manifests according to such differences. A favorable ripening can therefore open a real opportunity for a bound self to become desirous of release.
+
+An individual may, through a special measure of meritorious karma, obtain the company of good people. That contact produces further beneficial dispositions, making the person receptive to the compassion of the Supreme, the first and highest teacher, who is always ready to bestow grace. Through that grace the seeker grows in dedication to *brahma-vidyā*, and ultimately the direct realization of the Supreme leads to the destruction of accumulated karmas and freedom from the acquisition of fresh binding karmas. When the already operative karma responsible for the present embodiment reaches its conclusion, the remaining bondage ceases.
+
+In that condition the released self acquires the splendid fulfillment of liberation, and the source's expression “the attainment of the wealth of freedom” marks both release from karma and positive participation in the supreme happiness. The beginningless character of bondage does not prove that any individual occurrence of release is impossible. The diverse and ripening causal stream, the company of the virtuous, spiritual dedication, and divine grace together provide an intelligible way out of the cycle. This concludes verse 25.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.25 — How a bound jīva eventually becomes fit for liberation**
+
+**Sanskrit mūla**
+
+> कर्माविद्यादिचक्रे प्रतिपुरुषमिहानादिचित्रप्रवाहे  
+> तत्तत्काले विपक्तिर्भवति हि विविधा सर्वसिद्धान्तसिद्धा ।  
+> तल्लब्धस्वावकाशप्रथमगुरुकृपागृह्यमाणः कदाचित्  
+> मुक्तैश्वर्यान्तसंपन्निधिरपि भविता कश्चिदित्थं विपश्चित् ॥ २५ ॥
+
+**English translation of the verse**
+
+“In this wheel of karma, ignorance, and the rest, whose variegated stream is beginningless and distinct for each individual self, different karmas ripen at their respective times - a principle accepted by the systems generally. At some time, when a favorable opening has thereby arisen, some discerning person is embraced by the grace of the First Teacher; and in this way he may at last become the possessor of the sovereign wealth belonging to the liberated.”
+
+**English translation of the commentary**
+
+Up to this point Jīva-sāra has established that the self is distinct from body, senses, mind, prāṇa, and cognition as an attribute; that it is itself of the nature of consciousness; that a distinct self exists in each body; and that the self is atomic and eternal. The discussion now turns to bondage and liberation. This verse explains how a jīva caught in the grip of karma, merit, demerit, ignorance, and associated factors can eventually enter the path to liberation.
+
+The cycle here includes karma, ignorance, latent impressions, tastes or inclinations, and connection with prakṛti. For each jīva this stream is beginningless and has its own particular configuration. At different times different karmas reach *vipāka*, the state in which they are ready to yield their fruit. Except for materialistic systems such as the Cārvāka doctrine, such ripening of karma is broadly accepted.
+
+When, amid this stream, an auspicious karma reaches maturity and creates a suitable opening, the jīva becomes the object of the grace of the “First Teacher,” Bhagavān. The expressions **कदाचित्**, “at some time,” **कश्चित्**, “some person,” and **विपश्चित्**, “one who has discernment,” emphasize how rare the attainment of liberation is.
+
+The point of the verse is to answer two questions: How can a beginninglessly bound jīva ever become inclined toward a means of liberation? And do all jīvas become so inclined at once? Karmas are of many kinds and ripen at different times. Bhagavān dispenses the corresponding fruits when the relevant karma becomes mature. Just as a karma capable of producing heaven eventually ripens and, through the Lord's governance, yields that heavenly fruit, so at some time a favorable condition may arise through which a jīva comes to the path ending in liberation.
+
+The source refers readers who seek a fuller treatment to the *Upodghāta-adhikāra* of the *Śrīmad Rahasyatrayasāra*, together with the traditional commentaries.
+</details>

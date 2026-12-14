@@ -377,3 +377,146 @@ title = "072 व्यापिन्येकाऽपि साङ्ख्य
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.142. The failure to individuate experiences under a single all-pervading nature (verse 72)**
+
+**Mūla — Devanāgarī**
+
+> व्यापिन्येकाऽपि सांख्यैः प्रकृतिरभिहिता सर्वसाधारणी सा  
+> व्याप्ता जीवाश्च सर्वे प्रकृतिपरिणतिर्भोग एषामभीष्टः ।  
+> सर्वे सर्वस्य भोगाः स्युरिह तत इमे संनिधानादिसाम्यात्  
+> बुद्धीच्छाद्यं च सर्वं प्रकृतिगतमतो न व्यवस्था ततोऽपि ॥ ७२ ॥
+
+**Translation of the mūla**
+
+The Sāṅkhyas affirm one nature, all-pervading and shared in common by everyone. All individual souls likewise pervade everything, and enjoyment is the modification of nature. Consequently every soul would have to enjoy everything, because proximity and related conditions are alike in all. Cognition, desire, and all other states belong to nature as well; thus no division of individual experience can be maintained from them either.
+
+**Translation of the author's commentary**
+
+The preceding phrase “why would it not always remain deluded?” established that no definite distinction between bound and liberated souls was possible. The author now argues that the separate differentiation of persons likewise fails—the very differentiation invoked by the Sāṅkhya verse:
+
+> जननमरणकरणानां प्रतिनियमादयुगपत्प्रवृत्तेश्च । पुरुषबहुत्वं सिद्धं त्रैगुण्यविपर्ययाच्चैव ॥
+
+“The plurality of persons is established by the separate allotment of birth, death, and instruments; by their non-simultaneous operation; and by variation in the three *guṇas*.”
+
+The verse says “all-pervading”: nature is one in the sense of being an aggregate of the substances called *sattva*, *rajas*, and *tamas*. The rest of the first half is self-explanatory. What follows? “Everything would be enjoyed by all.” “These” refers to enjoyments which perception, inference, and authoritative testimony jointly establish as belonging specifically to different individual selves, as those selves themselves bear witness. The phrase “because of the equality of proximity” gives the reason why such differentiation could not be maintained. In regard to their natures, every soul is equally proximate to everything, and a differentiating proximity cannot readily be stated.
+
+If someone defines special proximity as proximity of specially qualified entities, this is unacceptable: the distinguishing individuators described by the Vaiśeṣikas have been rejected by the Sāṅkhyas. Even were such individuators accepted, mere possession of them would not explain the causal distribution of experience. A definite assignment of enjoyments requires differences in the unseen consequences produced by prescribed and forbidden deeds. Otherwise the theory would make the arising of enjoyment causeless. Suppose, then, such unseen connections are admitted. Not so: the Sāṅkhya self is actionless, and no knowledge, will, or effort is accepted as its activity. One who does not act cannot be the bearer of the unseen results produced by acts nor the experiencer of their particular fruits.
+
+The reasoning is also expressed in verses cited here:
+
+> अस्वधर्मसमानीतैरन्यनिष्ठैरुपाधिभिः । यदि लिप्येत यः कश्चिन्न लिप्येरन् कथं परे ॥
+
+“If anyone could be affected by adjuncts residing elsewhere, brought by causes that are not that person's own properties, why would other persons not be equally affected?”
+
+> प्रकृत्यंशगतैर्धर्मैर्यदि तादृग्व्यवस्थितिः । अजागलस्तनप्रायः पुमान् किमिति कल्प्यते ॥
+
+“If such differentiation is assigned to properties belonging to a portion of nature, what purpose does the person serve? He becomes like the useless teat on a goat's neck.”
+
+> तप्तायःपिण्डनीत्या नोदाहर्तुमिह क्षमा । तत्र संसर्गिसंसर्गभेदात् सर्वोपपत्तितः ॥
+
+“The illustration of heated iron cannot be appealed to here, for in that example everything is explained by distinctions in the interaction of the things actually brought into contact.”
+
+> न सत् प्रच्यवते यस्य नासदात्मानमृच्छति । तस्य बन्धश्च मोक्षश्च कथं न सह तिष्ठतः ॥
+
+“For one according to whom what exists never ceases and what does not exist never comes into being, why would bondage and liberation not exist together?”
+
+With all these objections in view, the author concludes “cognition and the rest.” By saying “belong to nature” he indicates both that these are external to the person and that they subsist eternally in root nature. Consequently they cannot differentiate the experience and release of particular individuals. Thus the Sāṅkhya explanations of bondage, liberation, and associated matters are refuted. [End of verse 72.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 72 — The Sāṃkhya difficulty of assigning particular experiences to particular selves (scans 176–177)**
+
+**Sanskrit mūlam (parallel Sanskrit verse text; check individual textual variants against the Kannada scan):**
+
+> व्यापिन्येकाऽपि सांख्यैः प्रकृतिरभिहिता सर्वसाधारणी सा व्याप्ता जीवाश्च सर्वे प्रकृतिपरिणतिर्भोग एषामभीष्टः ।  
+> सर्वे सर्वस्य भोगाः स्युरिह तत इमे संनिधानादिसाम्यात् बुद्धीच्छाद्यं च सर्वं प्रकृतिगतमतो न व्यवस्था ततोऽपि ॥ ७२ ॥
+
+
+
+A further problem follows from the Sāṃkhya premises of **one all-pervasive prakṛti** and **many all-pervasive selves**. If pleasure, pain, intelligence, and willing are all transformations or attributes of a single common material principle, and if each puruṣa is equally present wherever that principle operates, what distinguishes the pains of one puruṣa from those of all the others? The causal condition—proximity of puruṣa to prakṛti—does not uniquely distinguish any individual. In that case every experience that occurs as a modification of the common prakṛti would have to belong alike to every puruṣa.
+
+Sāṃkhya philosophers appeal to the plurality of internal organs or intellects to explain differences between persons. But *buddhi*, too, is nothing but a transformation of prakṛti. If the substratum is an undifferentiated and all-pervasive common principle, the philosopher must specify an adequate ground for partitioning the experiences of its modifications among distinct omnipresent puruṣas. Simply naming different intellects does not by itself establish a **personal relation of experiencing** when puruṣa is denied the attributes of thought and enjoyment. The admitted diversity of pleasure and pain is one of the arguments used by Sāṃkhya to support the plurality of souls, yet its own explanation places those experiences exclusively on the side of the one insentient prakṛti. No satisfactory distribution of experience among persons results. Therefore the Sāṃkhya explanation of bondage and liberation suffers a further difficulty. Verse 72 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.72 — A single all-pervading prakṛti cannot explain individualized experience**
+
+**Sanskrit mūla**
+
+> व्यापिन्येकापि सांख्यैः प्रकृतिरभिहिता सर्वसाधारणी सा  
+> व्याप्ता जीवाश्च सर्वे प्रकृतिपरिणतिर्भोग एषामभीष्टः ।  
+> सर्वे सर्वस्य भोगाः स्युरिह तत इमे सन्निधानादिसाम्यात्  
+> बुद्धीच्छाद्यं च सर्वं प्रकृतिगतमतो न व्यवस्था ततोऽपि ॥ ७२ ॥
+
+**English translation of the verse**
+
+“The Sāṃkhyas declare prakṛti to be one and all-pervading, common to all; and all jīvas are pervaded by it. They hold that the experiences of these selves are transformations of prakṛti. Therefore, because proximity and the other relevant relations are alike for all, every experience should belong to every self. Nor can cognition, desire, and the like establish any restriction, since all of these too belong to prakṛti. Thus no determinate allocation of experience is possible.”
+
+**English translation of the commentary**
+
+The preceding verse listed several difficulties in the Sāṃkhya doctrine. Here Svāmi presses one central problem: if prakṛti is single, all-pervading, and common to all puruṣas, how can Sāṃkhya explain why one particular experience belongs to one particular self rather than to every self?
+
+The Sāṃkhya school itself argues for a plurality of puruṣas through the well-known verse:
+
+> जननमरणकरणानां प्रतिनियमादयुगपत्प्रवृत्तेश्च ।  
+> पुरुषबहुत्वं सिद्धं त्रैगुण्यविपर्ययाच्चैव ॥
+
+“The plurality of puruṣas is established from the determinate distribution of birth, death, and the organs; from the non-simultaneity of activities; and from differences in the predominance of the three guṇas.”
+
+The commentator explains the three lines of reasoning.
+
+1. **Definite distribution of birth, death, and organs.** Birth is connection with a body and related apparatus; death is separation from that connection; the instruments include buddhi, ahaṃkāra, and the eleven senses. If there were only one self in all bodies, the determinate distribution of these events would collapse. The same single self would have to be born in one body and die in another at the same time. Hence Sāṃkhya argues that selves are many.
+
+2. **Non-simultaneity of activity.** If there were only one self, activity occurring in one body should imply simultaneous activity in all bodies. Since this is not observed, many selves are posited.
+
+3. **Differences in guṇa-predominance.** Sattva predominates in some beings, such as gods; rajas predominates in many human beings; tamas predominates in animals and other creatures. If there were only one self, Sāṃkhya argues, such differentiated embodiment could not be explained.
+
+Svāmi's reply is that even after plurality of puruṣas has been admitted, the Sāṃkhya still lacks an adequate basis for assigning one particular pleasure or pain to one particular puruṣa. Prakṛti is one, all-pervading, and equally proximate to all puruṣas. Pleasure, pain, cognition, desire, effort, merit, demerit, and the rest are, according to Sāṃkhya, modifications or properties of prakṛti rather than intrinsic properties of puruṣa. Why, then, should an experience occurring in prakṛti be manifested to only one puruṣa and not to all?
+
+Svāmi's point is expressed through several auxiliary verses. First:
+
+> अस्वधर्मसमानीतैरन्यनिष्ठैरुपाधिभिः ।  
+> यदि लिप्येत यः कश्चिन्न लिप्येरन् कथं परे ॥
+
+“If one self could be affected by limiting conditions that are not its own properties but reside elsewhere, why should the other selves not be affected in the same way?”
+
+If the relevant qualities reside in prakṛti rather than in a particular self, all equally related puruṣas should share their results.
+
+Second:
+
+> प्रकृत्यंशगतैर्धर्मैर्यदि तादृग्व्यवस्थितिः ।  
+> अजागलस्तनप्रायः पुमान् किमिति कल्प्यते ॥
+
+“If determinate allocation is explained by qualities residing in different portions of prakṛti, why posit a puruṣa that is as useless as the teats on a goat's neck?”
+
+If different parts of prakṛti alone suffice to explain why this experience occurs here and another there, the attribute-less puruṣa contributes nothing explanatory.
+
+Third:
+
+> तप्तायःपिण्डनीतिश्च नोदाहर्तुमिह क्षमा ।  
+> तत्र संसर्गसंसर्गिभेदात् सर्वोपपत्तितः ॥
+
+“The example of the heated iron ball cannot serve here, because in that case the conjunction and the things conjoined are specifically differentiated, allowing the observed result to be explained.”
+
+The Sāṃkhya cannot answer by comparing the self to iron made hot through conjunction with fire. A particular finite piece of iron is conjoined with a particular fire and therefore that piece alone becomes hot. But the Sāṃkhya puruṣas, as described in the argument, are all alike in their relation to the one all-pervading prakṛti; the required individualized relation has not been established.
+
+Finally:
+
+> न सत् प्रच्यवते यस्य नासदात्मानमृच्छति ।  
+> तस्य बन्धश्च मोक्षश्च कथं न सह तिष्ठतः ॥
+
+“For one whose doctrine holds that the existent does not cease to be and the nonexistent does not come into being, why should bondage and liberation not stand together?”
+
+This presses a difficulty against combining Sāṃkhya's satkāryavāda with its account of bondage and release.
+
+Thus Svāmi argues that the Sāṃkhya grounds offered for a plurality of puruṣas do not solve the more difficult problem of the individualized distribution of experience. Since cognition, desire, pleasure, pain, and the causal apparatus are all assigned to the one common prakṛti, the theory cannot satisfactorily explain why “this is his experience and not another's.”
+</details>

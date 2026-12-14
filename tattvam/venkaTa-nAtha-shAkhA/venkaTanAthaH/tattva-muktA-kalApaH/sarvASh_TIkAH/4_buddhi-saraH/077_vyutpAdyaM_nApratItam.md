@@ -264,3 +264,75 @@ title = "077 व्युत्पाद्यं नाप्रतीतम्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.302. Buddhi-sara, verse 77**
+
+**Mūla — Devanāgarī**
+
+> व्युत्पाद्यं नाप्रतीतं प्रसजति विदिते नैरपेक्ष्यं श्रुतीनामिन्द्राद्यर्थे पदानामिति दुरधिगमा नामतेत्यप्ययुक्तम् ।  
+> अप्रत्यक्षेषु सिंहप्रभृतिषु वचनैः कैश्चिदारण्यकोक्तैः  
+> व्युत्पद्यन्ते हि पौराः स्वयमपि च वदन्त्येवमत्रापि वार्ता ॥ ७७ ॥
+
+**Translation of the verse**
+It is argued that what has never been apprehended cannot be taught by definition, while what is already apprehended makes instruction superfluous; hence it is difficult to learn names referring to such unseen beings as Indra. This too is unsound. Townspeople learn from the speech of forest-dwellers about lions and other things they have never directly perceived; they also speak about them themselves. The same explanation applies here.
+
+**Translation of Vedānta Deśika's commentary**
+The objection is raised: perhaps language can be learned through the methods described when its objects are perceptible, but it cannot be learned for existing entities such as Indra which are not perceptible. This is the force of “What is to be taught.” Is instruction possible when the referent has not yet been apprehended, or when it has already been apprehended? The unapprehended object, the critic claims, is unavailable as something to be taught; the apprehended object needs no further scriptural instruction making it known. It would follow that the status of the word “Indra” and the like as names of definite entities is difficult to establish. The author calls this argument unsound.
+
+He gives the comparison “Concerning unseen lions.” Town-dwellers can learn expressions for lions and similar creatures from the speech of forest-dwellers, even though the animals are not yet directly before them. An opponent might reply that such learning really arises from *upamāna*, knowledge by comparison, rather than testimony. He cites the theory that a word's convention cannot initially be known by words or inference because resemblance itself is not the required determinant and the determinant has not been apprehended:
+
+> सादृश्यस्यानिमित्तत्वान्निमित्तस्याप्रतीतितः । समयो दुर्ग्रहः पूर्वं शब्देनानुमयाऽपि वा ॥
+
+“Because resemblance is not the determining ground and that ground has not been perceived, the convention is difficult to grasp initially, whether through verbal testimony or inference.”
+
+This account, he answers, is badly formulated: there is no need to posit an independent means of knowledge called comparison of the sort proposed. Otherwise the Vedic words denoting Indra and other beings would remain impossible to learn forever, since the kinds of Indra and the others are never directly observed by ordinary human beings. How, then, is the word “gavaya” learned when *gavaya*-hood has not been perceived? And how is “Indra” learned when the general feature signified by it is beyond the prospect of direct perception?
+
+In each case learning proceeds by apprehending the **speaker's intention**. The intention of someone teaching “Indra” is to denote a certain type of being indicated by attributes such as possession of a thousand eyes. In the other case it is a certain animal type indicated by likeness to a cow. Neither requires the hearer to perceive the universal directly at the moment of learning.
+
+Further, if the speaker's intention were excluded, learning would be impossible even for a visible pot. Someone asks, “Which is a pot?” The instructor points out “This is a pot,” indicating one individual. If the learner associated the word only with that individual, he could never subsequently recognize another individual as a pot. The crucial intended meaning is “A thing of this type is called a pot.” Recognizing the teacher's intention, the pupil learns the word for the type, not merely for the particular thing pointed out.
+
+In the same way a person wishing to learn may determine the speaker's intention through appropriate reasoning and learn “gavaya” in relation to an indicated animal type. Why gratuitously postulate an additional independent means of knowledge called *upamāna*? Nor is learning the word the only observed result; people also independently use the words for lions and the like in subsequent communication. This is “They themselves speak.” The facts observed in the comparison apply equally to words denoting unperceived beings mentioned in scripture. Thus concludes the account of acquiring the meanings of words concerning imperceptible objects (77).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 77 — Understanding expressions for things not immediately perceived**
+
+**Objection:** “In demonstrations by pointing, the object was already perceived. How can language establish the meaning of expressions whose referents are not now present to the senses?”
+
+**Reply:** A thing need not be immediately visible to become the topic of an intelligible statement. Word-signification can be learned by descriptions that use the characteristics of classes, known relations, or other expressions whose meanings are familiar. One may describe an unseen animal by its distinguishing features, a distant place by its relations to places already known, or a previously unknown object by means of an intelligible account of its form and function. The descriptive knowledge is not itself a command to produce the described thing.
+
+The opponent's dilemma—what is unknown cannot be explained and what is already known needs no explanation—rests on treating knowledge as all-or-nothing. Some aspects may be known and others unknown. By connecting them, speech can teach what had not previously been understood. Such teaching may be indispensable for what is beyond ordinary perception. Thus sentences concerning an existent but not directly apprehended thing can be meaningful and informative.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.77 — Learning names for imperceptible entities**
+
+**Sanskrit mūla**
+
+> व्युत्पाद्यं प्रतीतं प्रसजति विदिते नैरपेक्ष्यं श्रुतीनाम्  
+> इन्द्राद्यर्थे पदानामिति दुरधिगमा नामतेत्यप्ययुक्तम् ।  
+> अप्रत्यक्षेषु सिंहप्रभृतिषु वचनैः कैश्चिदारण्यकोक्तैः  
+> व्युत्पद्यन्ते हि पौराः, स्वयमपि वदन्त्येवमत्रापि वार्ता ॥ ७७ ॥
+
+**English translation of the verse**
+
+It is not correct to argue: “Only an object already otherwise known can be used in linguistic learning; but if Indra and the like must already be known, scripture would become unnecessary, and therefore the denotative relation of words referring to such entities cannot be learned.” Townspeople learn about imperceptible lions and other forest creatures through descriptions given by forest-dwellers and then themselves use those names. The same account applies here also.
+
+**English translation of the commentary**
+
+The preceding verses explained how the semantic power of words can be learned with respect to already-established objects. An objection now asks how words such as **Indra** can be learned when their denotata are not objects of ordinary perception.
+
+The objection is this: in the examples just given, one acquires the word-meaning relation only after the object has already become known through some other route. If Indra and the other deities likewise had to be independently known before one could learn what their names denote, the Vedic statements revealing them would lose their independence. But if they are not previously known at all, how can the meaning of the Vedic words be fixed? Hence, one may argue, the denotative status of words such as *Indra* is impossible to determine.
+
+Svāmi answers by appealing to ordinary linguistic learning concerning things not directly perceived by the learner. A city-dweller may never have seen a lion, tiger, or other forest animal. A forest-dweller who has seen such animals can describe them: “The lion has such-and-such a form and characteristics.” From those descriptive statements, the city-dweller acquires a cognition of the animal and the relation of the name to it. Later he himself can correctly use the word *lion*, even though he has never directly perceived a lion.
+
+Similarly, Vedic statements can themselves reveal the relevant characteristics of Indra and other super-sensible beings and thereby teach the denotative force of their names. There is no requirement that the denoted entity first be perceived independently of all language. The object can be presented through reliable verbal description and the word-meaning relation learned within that very body of testimony.
+
+Therefore there is no contradiction between the Veda's independence and the possibility of learning the meanings of Vedic names for imperceptible entities.
+</details>

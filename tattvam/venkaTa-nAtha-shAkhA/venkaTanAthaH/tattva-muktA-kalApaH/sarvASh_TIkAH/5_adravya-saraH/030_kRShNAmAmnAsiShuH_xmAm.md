@@ -149,3 +149,66 @@ title = "030 कृष्णामाम्नासिषुः क्ष्म
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.390. Guṇa-sara, verse 30**
+
+**Mūla — Devanāgarī**
+
+> कृष्णामाम्नासिषुः क्ष्मां तदिह न विरहं वक्ति रूपान्तराणां  
+> प्रत्यक्षादेर्विरोधात्पचनविषमितं स्पर्शगन्धादि चास्याः ।  
+> पाथस्तेजोविशेषे स्फुरति वसुमती भागतो वर्णभेदो  
+> न ह्यम्भः क्वापि दृष्टं विपरिणतगुणं पाकसंस्कारतोऽपि ॥ ३० ॥
+
+**Translation of the verse**
+Scripture describes earth as black; that does not mean that other colors are absent from it, for perception and other evidence contradict such exclusion. Earth's touch, smell, and other qualities likewise vary under different kinds of heating. When water or fire displays altered colors, the earthly material mixed with it accounts for those appearances; water itself is nowhere seen to undergo alteration of its qualities merely through cooking.
+
+**Translation of Vedānta Deśika's commentary**
+Someone asks how to understand the scriptural attribution of blackness to earth. He replies with **“Scripture describes it as black.”** The declaration **“What is black belongs to food [earth]”**—*यत्कृष्णं तदन्नस्य*—does not assert the absence of other colors in earth; such an interpretation is contradicted by perception and other established sources of knowledge. Earth is in fact apprehended in other colors too. Similarly, it must be admitted that variations in heating or cooking can produce differences in its touch, smell, and other properties, as observed. In turbid water, or in flame and smoke mixed with chaff and similar earthly material, differences of color are observed because of the special conjunction of earth with them. Those must be admitted according to observation rather than treated as intrinsic transformations of pure water or fire; hence **“When water ...”**. Even when water undergoes cooking, one never observes a genuine transformation of its characteristic qualities in the manner attributed to cooked earth. Accordingly, a constancy of its own characteristic properties may be stated. All these conclusions rest on fidelity to the observed course of things, not on an arbitrary insistence on uniform attributes. Thus the distinction between qualities produced by cooking and those not so produced is stated.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 30 — Effects of heating and changes of color**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> कृष्णामाम्नासिषुः क्ष्मां तदिह न विरहं वक्ति रूपान्तराणां प्रत्यक्षादेर्विरोधात्पचनविषमितं स्पर्शगन्धादि चास्याः ।  
+> पाथस्तेजोविशेषे स्फुरति वसुमती भागतो वर्णभेदो न ह्यम्भः क्वापि दृष्टं विपरिणतगुणं पाकसंस्कारतोऽपि ॥ ३० ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** A description of earth as black does not exclude its other colors, since that would contradict perception and other evidence. Earth exhibits variations in touch, odor, and appearance through processing by heat. Its visible portions may display distinct colors. Water, however, is not observed to acquire a wholly new qualitative nature simply through heating.
+
+
+A text describing earth as black likewise does not deny that earth can exhibit other colors. It selects one description for a purpose. Sensory observation shows transformations of color, touch, smell, and other qualities in earthy substances. The special process known as *pāka*, a distinctive conditioning through fire or heat, can produce such changes in earth.
+
+Water and some instances of fire may appear differently colored because minute earthy constituents are present in or associated with them. These are conditioned (*aupādhika*) appearances rather than proof that water or fire has acquired an entirely new intrinsic distribution of colors.
+
+**Objection.** Why not attribute a change of color in water to heating, just as with earth? **Reply.** The relevant observation does not support the assertion that mere heating of water makes it acquire the differing intrinsic colors found in earthy bodies. Ordinary variations in the visible color of water depend upon substances mixed with it or seen through it. Such conditions suffice; there is no need to create a new inherent color merely to explain the appearance. The distinctive account of color transformation through *pāka* is therefore assigned to the appropriate earthy material.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.30 — Changes of color through cooking belong properly to earthy matter**
+
+**Sanskrit mūla**
+
+> कृष्णामाम्नासिषुः क्ष्मां तदिह न विरहं वक्ति रूपान्तराणाम्  
+> प्रत्यक्षादेर्विरोधात् पचनविषमितं स्पर्शगन्धादि चास्याः ।  
+> पाथस्तेजोविशेषे स्फुरति वसुमतीभागतो वर्णभेदः  
+> न ह्यम्भः क्वापि दृष्टं विपरिणतगुणं पाकसंस्कारतोऽपि ॥ ३० ॥
+
+**English translation of the verse**
+
+Scripture describes earth as black, but this does not deny its possession of other colors, since that would conflict with perception and other pramāṇas. In earth, touch, smell, color, and similar properties can be altered by cooking or contact with fire. Where changes of color appear in particular forms of water or fire, they arise from the earthy component present there; water itself is not observed to acquire transformed intrinsic qualities merely through cooking.
+
+**English translation of the commentary**
+
+The Chāndogya statement **यत् कृष्णं तदन्नस्य** assigns blackness to the earthy principle. This should not be read as excluding all other colors from earth, because perception and inference reveal many colors in earthy objects. Scriptural interpretation must avoid contradicting those valid cognitions.
+
+Earthy qualities such as color, touch, and smell can be altered through *pāka*, the transformative influence of fire. Cooking, burning, and similar processes visibly change the properties of earthy matter.
+
+When color appears to change in water or in a fiery substance, the change is to be attributed to the earthy component associated with or present in the composite. The commentary notes that one does not observe pure water itself acquiring a new intrinsic quality merely through the fact of being heated. Thus *pākaja* transformation of color and related qualities belongs properly to earthy matter, while apparent changes elsewhere are explained through the earthy component.
+</details>

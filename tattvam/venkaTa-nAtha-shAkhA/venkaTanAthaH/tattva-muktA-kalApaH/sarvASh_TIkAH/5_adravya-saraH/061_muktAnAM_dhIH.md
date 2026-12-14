@@ -171,3 +171,66 @@ title = "061 मुक्तानां धीः"
 
 इति [[निषय-विषयिमयोग–चोद्य-परिहारा|विषय-विषयि-संयोग-चोद्य-परिहारः]] ॥ ६१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.421. Guṇa-sara, verse 61**
+
+**Mūla — Devanāgarī**
+
+> मुक्तानां धीः क्रमाच्चेत् प्रसरति न कदाऽप्यन्तमेषाऽधिगच्छेत्  
+> संक्षिप्तायाश्च दूरान्तिकपरिपतने यौगपद्यं न शक्यम् ।  
+> संयोगो भूतभा[वि]व्येष्वपि न हि घटते तद्धि यस्सांप्रतिक्या  
+> इत्याद्यैर्न क्षतिः स्यात् श्रुतिमुखविदिते योग्यतावैभवेऽस्याः ॥ ६१ ॥
+
+**Translation of the verse**
+If the knowledge of liberated souls spreads progressively, it will never reach the limit of boundless space; yet if it was previously contracted, it supposedly cannot reach both near and distant objects simultaneously. Moreover, an actual conjunction with things past and future seems impossible. Such objections cause no difficulty once the extraordinary fitness of this knowledge, established through scripture, is understood.
+
+**Translation of Vedānta Deśika's commentary**
+He reports the apparent dilemma raised against the unlimited expansion of liberated knowledge, in order to expose its conflict with scripture. The objector argues that if a liberated soul's knowledge extends by traversing one place after another, it will never encompass all space, since space has no ultimate boundary. But if knowledge begins contracted, how can it immediately reach both proximate and distant regions simultaneously? This is the first difficulty. A second concerns the knowledge of past and future things: in the present it seems impossible for cognition to be in direct conjunction with what has ceased to exist or does not yet exist, and no alternative relation has been established. Therefore, says the objector, liberated beings cannot be omniscient. Deśika answers that such reasoning does not injure the special capacity of knowledge which scripture declares. Where literal, ordinary conjunction is possible, that relation may be accepted; where it is not, an appropriate form of object–cognition relation is to be understood in its place. Difficulties about successive versus simultaneous expansion have already been met by illustrations such as sunlight streaming from the sun at the summit of the eastern mountain, or the immediately opened eye taking in many things within the visible world. Given the exceptional power conferred by Bhagavān, no contradiction follows from the *simultaneous* apprehension of all things by *dharmabhūta-jñāna*. Ordinary restrictions do not automatically apply to the extraordinary cognitive state attested by scripture. Thus the objections concerning conjunction of liberated cognition with its objects are resolved.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 61 — Does the knowledge of a liberated self expand gradually?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> मुक्तानां धीः क्रमाच्चेत् प्रसरति न कदाऽप्यन्तमेषाऽधिगच्छेत् संक्षिप्तायाश्च दूरान्तिकपरिपतने यौगपद्यं न शक्यम् । संयोगो भूतभा(वि)व्येष्वपि न हि घटते तद्धि यस्सांप्रतिक्या इत्याद्यैर्न क्षतिः स्यात् श्रुतिमुखविदिते योग्यतावैभवेऽस्याः ॥ ६१ ॥
+
+**English translation of the root verse:** If a liberated self's cognition expanded only successively, its expansion could never finish; nor could a previously contracted awareness reach both nearby and remote things at once. One might add that actual conjunction with past and future objects is impossible for a presently existing cognition. Such objections do not defeat the extraordinary fitness of knowledge established primarily by Scripture.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+A further objection concerns the speed and completeness of the liberated self's expansion of knowledge. Suppose previously contracted cognition must extend outward gradually. Since there is no definite end to the totality of knowable things, an expansion that reaches one object after another could never terminate. But an alternative also seems troublesome: if knowledge that had been contracted suddenly extends to things near and far, how could it attain all of them at precisely the same time? The ordinary conception of motion would not allow such a process.
+
+Another objection is temporal. A conjunction of cognition as it exists now with an object that existed in the past, or that will exist in the future, does not seem possible in the ordinary manner of physical contact. Conjunction, according to its common temporal model, belongs to coexisting things. How then can the liberated self know objects in all three times?
+
+The reply is that these difficulties transfer rules governing ordinary bodily processes to an exceptional capacity already established through Scripture and sacred tradition. The extraordinary power or suitability of knowledge (*yogyatā-vaibhava*) need not conform to the successive movement of an extended physical body. The Kannada witness quotes the principle that the powers of entities are inconceivable or not exhaustively determined by common inference: **शक्तयः सर्वभावानामचिन्त्यज्ञानगोचराः** (the precise wording of this quotation is uncertain in the scanned/transcribed witness). The burning power of fire is given as an example of a natural power that must be learned from the thing itself. Thus, at the removal of karmic obstruction, cognition may grasp the knowable domain at once without the imagined impediments. The extraordinary capacity is admitted because it is taught by a valid authority, not because it has been mechanically constructed from rules about moving bodies.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.61 — The liberated self's cognition does not expand by slow succession**
+
+**Sanskrit mūla**
+
+> मुक्तानां धीः क्रमाच्चेत् प्रसरति, न कदाप्यन्तमेषाऽधिगच्छेत्  
+> संक्षिप्रायाश्च दूरान्तिकपरिपतने यौगपद्यं न शक्यम् ।  
+> संयोगो भूतभविष्वापि न हि घटते तद् धियः सांप्रतिक्या:  
+> इत्याद्यै र्न क्षतिः स्यात् श्रुतिमुखविदिते योग्यता वैभवेऽस्याः ॥ ६१ ॥
+
+**English translation of the verse**
+
+If the cognition of liberated selves were to spread to objects only one after another, it could never reach the end of an innumerable universe. Nor could a cognition that had been contracted attain distant and near objects simultaneously; and present cognition could not literally be conjoined with past and future things. Objections of this kind do no harm once the extraordinary fitness and power of cognition taught by scripture are understood.
+
+**English translation of the commentary**
+
+Liberated selves are omniscient, and their dharmabhūta-jñāna is unlimited in range. An objection asks whether this universal relation is reached successively. If knowledge had to travel from one object to the next, there could be no completion, because objects are without count. If it does not proceed successively, how can near and distant things be apprehended simultaneously?
+
+Another objection concerns time. A bound self's cognition is presently contracted. How can that same cognition, after liberation, have relation to past things that no longer exist or future things that do not yet exist?
+
+The answer is that these questions illegitimately measure cognition by the behavior of ordinary material light. Dharmabhūta-jñāna is a distinctive, non-material reality whose powers are known from śāstra. Once scripture establishes its extraordinary fitness (*yogyatā*) and its liberation-time expansion, there is no contradiction in admitting simultaneous manifestation of many objects, including objects related to different times. The limits found in ordinary embodied awareness arise from obstruction, not from the intrinsic nature of cognition.
+</details>

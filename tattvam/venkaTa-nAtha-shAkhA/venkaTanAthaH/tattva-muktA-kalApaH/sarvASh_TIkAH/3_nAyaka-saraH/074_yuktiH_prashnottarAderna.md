@@ -277,3 +277,73 @@ title = "074 युक्तिः प्रश्नोत्तरादेर
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.219. Nāyaka-sara, verse 74**
+
+**Mūla — Devanāgarī**
+
+> युक्तिः प्रश्नोत्तरादेर्न हि पुरुषभिदां बुद्धिभेदं च मुक्त्वा  
+> तस्माद्व्यूहादिभेदे कतिचन पुरुषाः स्युः परेणानुबद्धाः ।  
+> तन्न स्वच्छन्दलीलः स्वयमभिनयति स्वान्यतां सर्ववेदी  
+> तद्वच्छिष्यादिवृत्तिप्रसृतिमिह सतां शिक्षयन् सानुकम्पः ॥ ७४ ॥
+
+**Translation of the verse**
+
+“Questioning and answering cannot be explained without a distinction of persons and of their knowledge; therefore some of the emanations must be persons distinct from the Supreme, yet related to Him.” Not so. The omniscient Lord, whose play is free, enacts the distinction between Himself and another, compassionately teaching good people how teacher and pupil and others should conduct themselves.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author considers another argument for treating the Supreme and the emanations as different persons. The phrase “questioning and answering, and so forth” includes the sorrow, anger, and other reciprocal activities described between Kṛṣṇa and Balabhadra. In the *Sāttvata* and related scriptures, Vāsudeva, Saṅkarṣaṇa, and the other forms appear in a succession of questions and replies, as between teacher and disciple, through which knowledge is obtained. A person would not question and answer **himself**, since the ordinary motives and purposes of such an exchange would be absent; the interlocutors must therefore be two conscious persons.
+
+Could this distinction be asserted without first identifying their differing characteristics? The verse adds “and a difference in knowledge.” An ordinary student asks because he knows less, while the teacher answers because he knows more. This is familiar from worldly conduct and Vedic instruction, and the opponent invokes it to support his proposal.
+
+The author replies that the narrated conduct can be explained even without distinct divine individuals. The omniscient Lord freely engages in play and voluntarily **acts as though He were another**. The emphatic “Himself” signifies His assumption of both roles. The purpose is instruction: through a compassionate sport He teaches religious persons how students, teachers, and other persons should conduct themselves. The apparent interpersonal exchange therefore provides a model for conduct, not a proof that the one omniscient Lord is divided into independently knowledgeable and ignorant persons. Thus ends the explanation of the Lord's enactment of teacher and disciple within His own manifestations (verse 74).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 74 — Why the *vyūha* forms ask and answer questions**
+
+Pāñcarātra texts sometimes depict Vāsudeva, Saṅkarṣaṇa and other manifestations asking one another questions and supplying answers. An opponent argues that genuine question and answer require different individuals and different cognitive states. If there is only one omniscient Supreme in all the forms, how could one divine manifestation lack the knowledge another supplies? It appears necessary, the opponent suggests, that some distinct souls be joined to the Supreme in the manifestations. Their differing understanding could explain the questions, while their association with the Supreme might allow the forms to be called his forms, somewhat as a possessing spirit's presence might account for the attribution of its characteristics to another body. On this account, however, the forms would not be manifestations of the Supreme alone.
+
+The answer rejects this supposition. The all-knowing, independently acting and compassionate Lord **deliberately enacts** the different roles of instructor and disciple for the benefit of good people. He shows through his own divine play the form in which a teacher communicates and a student receives sacred instruction, so that people in the world may learn to follow a proper succession of instruction. His assuming the contrasting roles does not mean that one form is actually ignorant or that another soul has to replace him within that form. Each divine manifestation is the form of the pure Supreme himself. Their dialogue is a purposeful action, not a sign of limitation of knowledge.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.74 — Dialogues among divine forms do not require separate jīvas in them**
+
+**Sanskrit mūla**
+
+> युक्तिः प्रश्नोत्तरादेः न हि पुरुषभिदां बुद्धि भेदं च मुक्त्वा  
+> तस्माद् व्यूहादिभेदे कतिचनपुरुषाः स्युः परेणानुबद्धाः ।  
+> तन्न, स्वच्छन्दलीलः स्वयमभिनयति स्वान्यतां सर्ववेदी  
+> तद्वत् शिष्यादिवृत्ति प्रसृतिमिह सतां शिक्षयन् सानुकम्पः ॥ ७४ ॥
+
+**English translation of the verse**
+
+One might argue that the questions, answers, and similar exchanges among the divine forms cannot be explained without distinct persons and distinct cognitions; hence, in the different Vyūhas and other manifestations, there must be individual selves associated with the Supreme. Not so. The omniscient Lord, whose play proceeds freely by His own will, Himself enacts a distinction from Himself, compassionately teaching the good in this world how the relations of teacher, disciple, and the like are to be propagated.
+
+**English translation of the commentary**
+
+In this verse a further objection is raised. It is claimed that it is also incorrect to say that in Para, Vyūha, and the other manifestations there is only the Supreme Self and no distinct jīva. Svāmi answers by establishing that all these manifestations belong to Bhagavān Himself.
+
+The Pāñcarātra describes questions and answers exchanged among the Vyūha forms. Ordinarily, the status of teacher and the status of one receiving instruction cannot belong simultaneously, in the same respect, to a single person. Questioning and answering also appear to require distinct cognizers. Therefore, the objector concludes, separate jīvas must be admitted in the various Vyūha bodies; otherwise the scriptural descriptions of instruction would make no sense.
+
+The answer is that Īśvara alone is the Self of all those divine forms. Separate jīvas need not be posited in them. Bhagavān can assume two or more forms at the same time, as in manifestations such as Nara and Nārāyaṇa, and through one form take the role of teacher while through another He takes the role of disciple.
+
+He does so out of compassion in order to teach the world how the succession of teachers and disciples is to continue. He Himself enacts the roles of disciple and teacher so that good people may learn and preserve the proper pattern of instruction.
+
+Bhagavān is omniscient and can enjoy the flavor of divine play solely through His own will. He performs this drama for the grace of the world. The commentary notes that a somewhat similar idea may be encountered in Udayanācārya's work in the expression:
+
+> मायावत् समयादयः ।
+
+Yet, the commentator adds, the characterization *svacchanda-līlaḥ*—one whose play proceeds entirely by His own free will—does not fit Udayana's own system in the same way; that is a separate matter.
+
+Thus dialogues and relations of instruction among the Vyūhas do not establish distinct jīvas within those forms. Bhagavān Himself assumes the different roles.
+</details>

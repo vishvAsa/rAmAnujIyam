@@ -689,3 +689,158 @@ title = "005 निस्साधारण्यनारायणपदवि�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.150. Nāyaka-sara, verse 5**
+
+**Mūla — Devanāgarī**
+
+> निस्साधारण्यनारायणपदविषये निश्चयं यान्त्यबाधे  
+> सद्ब्रह्माद्यास्समानप्रकरणपठिताश्शङ्कितान्यार्थशब्दाः ।  
+> अन्तर्गन्ता च नारायण इति कथितः कारणं चान्तरात्मत्यस्मादप्यैककण्ठ्यं भवति निरुपधिस्तत्र शम्भ्वादिशब्दः ॥ ५ ॥
+
+**Translation of the verse**
+
+When nothing contradicts the uniquely applicable term “Nārāyaṇa,” words such as “Being” and “Brahman” appearing in the same context, whose reference to other entities could otherwise be suspected, become definitely referential to Him. Nārāyaṇa is also explicitly taught to be the indwelling ruler and the cause, called the inner self. Thus the texts speak with one voice: in those passages even words such as “Śambhu” designate Him without a limiting condition.
+
+**Translation of Vedānta Deśika's commentary**
+
+Thus it has been established that the Lord can be known through the Upaniṣads and designated by words. The possible doubt remains that He might be Hiraṇyagarbha or another such deity. The author summarizes the determination of His identity already made in such treatises as the *Puruṣa-nirṇaya*, saying “uniquely applicable.” He says “when not contradicted” because a scriptural statement is meaningful where no establishing or refuting evidence independently settles its import. How can such terms as *sat* (“Being”) be suspected of pointing to another referent? The term *sat*, since it is used of every existent thing, cannot by itself identify any particular individual. The word *brahman*, though conventionally associated with one, is used of many things in a manner resembling conventional names, and can therefore raise doubt regarding its object. The word *ātman* is applied both to individual and supreme selves; the same is true, in their different ways, of *puruṣa*, *prāṇa*, *akṣara*, and other words.
+
+The term *Nārāyaṇa*, however, is neither a word for a general class or a contingent qualification nor a conventional designation of many unrelated individuals. Consequently it can determine which particular being the other expressions refer to. The reason is that they occur in the same contextual section; without the rule that expressions in the same context illuminate one another, accepted conclusions in interpretive discussions such as the *Paśu-adhikaraṇa* would collapse. The author then offers another way of determination with “indwelling ruler,” as in the *Subāla Upaniṣad*:
+
+> एष सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः ।
+
+‘This is the inner self of all beings, free from evil, the divine One God Nārāyaṇa.’ This establishes that the *Antaryāmi-brāhmaṇa* concerns Him as well. The following word “cause” brings out the consequence. Passages beginning:
+
+> तत्सृष्ट्वा तदेवानुप्राविशत् ।
+
+‘Having created that, He entered into that very thing,’
+
+teach that the creator of all is also the indweller of all. The result, stated by “hence,” is that the expressions “Being” and the rest agree in identifying Nārāyaṇa.
+
+It may be objected that in the statement:
+
+> कारणं तु ध्येयः । शम्भुराकाशमध्ये ।
+
+‘The cause is to be meditated upon; Śambhu [is] in the midst of space,’
+
+another name is present. What of it? That sentence, recalling the cause already introduced, prescribes meditation upon Him; it does not independently determine another cause. Once He is identified beforehand as Nārāyaṇa, the name applies to Him in its principal sense, through His abundant qualities and scriptural declarations. Indeed the *Nārāyaṇa-anuvāka* itself calls Him *Viśvaśambhu* and “eternal, auspicious” (*śāśvataṃ śivam*). Merely finding another name in a sentence with a different principal purpose therefore cannot change the conclusion (verse 5).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 5 — Nārāyaṇa is the Supreme Brahman taught under several names (scans 186–187)**
+
+In passages explaining the **single cause of the world**, the Upaniṣads employ different general expressions, among them *sat* (“being”), *Brahman*, and *ātman* (“self”). The commentator cites, among others:
+
+> **सदेव सोम्येदमग्र आसीत्।**
+>
+> “In the beginning, dear one, this was Being alone.”
+>
+> **ब्रह्म वा इदमेकमेवाग्र आसीत्।**
+>
+> “In the beginning this was Brahman alone, one only.”
+>
+> **आत्मा वा इदमेक एवाग्र आसीत्।**
+>
+> “In the beginning this was the Self alone, one only.”
+
+These passages, because they belong to the common subject of cosmic causality, do not establish several unrelated supreme causes. They require identification of the single referent designated by their varying expressions. That referent, the commentator argues, is explicitly identified in the creation context by the **proper name Nārāyaṇa**. The unambiguous name determines the referent intended by more general descriptions.
+
+The name Nārāyaṇa is also explained through the components *nara* and *ayana* in the grammatical tradition, and its form is treated as an established proper designation rather than a mere title capable of being freely assigned to any deity. Its **noncommon reference** therefore has special force in identifying the supreme cause of the passages. In the Subāla Upaniṣad the divine indweller is identified as the one Nārāyaṇa:
+
+> **एष सर्वभूतान्तरात्मापहतपाप्मा दिव्यो देव एको नारायणः।**
+>
+> “He is the inner self of all beings, free from evil, the divine, the one God, Nārāyaṇa.”
+
+The texts describing the ruler dwelling within all things establish that the **inner ruler** is also the cause upon which all things depend. Thus the identity of the creator with Nārāyaṇa is taught not by an isolated verse alone but by the agreement of the creation texts and the indweller texts. Words such as *Śambhu* in certain passages do not negate this conclusion, because their inherent sense, “giver of auspiciousness or happiness,” is properly applicable in the highest degree to the Supreme who grants liberation. There is no need to posit another independent final cause from those titles. Verse 5 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.5 — The scriptural names of the supreme cause converge on Nārāyaṇa**
+
+**Sanskrit mūla**
+
+> निःसाधारण्यनारायणपदविषये निश्चयं यान्त्यबाधे  
+> सद्ब्रह्माद्याः समानप्रकरणपठिताः शङ्कितान्यार्थशब्दाः ।  
+> अन्तर्यन्ता च नारायण इति कथितः कारणं चान्तरात्मे-  
+> त्यस्मादप्यैककण्ठ्यं भवति निरुपधिस्तत्र शम्भ्वादिशब्दः ॥ ५ ॥
+
+**English translation of the verse**
+
+Words such as *sat* and *brahman*, occurring in the same context and capable of raising a doubt that they denote something else, become definitively fixed upon the referent of the uniquely specific word “Nārāyaṇa,” there being no contradiction. The indwelling ruler is expressly said to be Nārāyaṇa, while the cause is likewise declared to be the inner Self. Hence from this too the several scriptural expressions speak with one voice; even words such as “Śambhu” apply directly to that same Lord without the need for a limiting adjunct.
+
+**English translation of the commentary**
+
+The preceding verse established that Brahman is known through words. This verse answers the next question: which Brahman is meant?
+
+**Syntactical explanation.** **समानप्रकरणपठिताः**, words occurring in the same context of cosmic creation, such as **सत्**, **ब्रह्म**, and others, are **शङ्कितान्यार्थशब्दाः**, expressions concerning which one might suspect some other deity to be intended. Yet, **अबाधे**, in the absence of any contradiction, they **निश्चयं यान्ति**, become definitively determined, **निःसाधारण्यनारायणपदविषये**, with reference to the Lord who is the unique referent of the word “Nārāyaṇa,” the consort of Śrī. Further, **अन्तर्यन्ता च नारायण इति कथितः**, the indwelling ruler is expressly stated to be Nārāyaṇa; and **कारणं च अन्तरात्मा इति कथितः**, the cause of the universe is taught as the inner Self. **अस्मादपि**, from this consideration also, **ऐककण्ठ्यं भवति**, all these expressions are seen to converge upon a single referent. Therefore, in relation to that Lord, **शम्भ्वादिशब्दः निरुपधिः**, words such as “Śambhu” and “Hiraṇyagarbha” can, in appropriate scriptural contexts, apply to Him directly and without an extraneous limiting condition.
+
+In this verse Svāmi determines the Supreme Reality known from the Vedas. The word **नारायणः** denotes Puruṣottama, the Lord who is the husband of Śrī. The revelation
+
+> एको ह वै नारायण आसीत्
+
+“Nārāyaṇa alone indeed existed,”
+
+occurs in a creation context. In the same general creation context, across different Vedic recensions and texts, words such as **सत्**, **ब्रह्म**, and **आत्मा** are also employed. Those more general words may initially occasion doubt whether some different deity or entity is intended. The word “Nārāyaṇa,” however, is determinate. Therefore, when these doubtful expressions occur in the same kind of context as the unambiguous word “Nārāyaṇa,” their meaning is to be fixed in conformity with that unambiguous designation: they too refer to Nārāyaṇa.
+
+The word **सत्**, “being,” can in ordinary usage apply to anything possessing existence. The word **आत्मा** may denote the individual self or the Supreme Self. The word **ब्रह्म** is used in some contexts for prakṛti or for the jīva as well, and can therefore be open to doubt when taken in isolation. But the word **नारायण** has been established as uniquely denoting Bhagavān. It can accordingly determine the intended referent of the more general expressions found in the same context.
+
+The commentator illustrates this with a Mīmāṃsā example. The injunction
+
+> पशुना यजेत
+
+“One should sacrifice with an animal,”
+
+first prescribes an animal in general as the sacrificial instrument. But a mantra in the same context containing the expression
+
+> छागस्य वपाया मेदसः
+
+“of the omentum and fat of the goat,”
+
+determines that the animal intended is specifically a goat. In the same way, words such as *sat* and *brahman* first give a general cognition of the cause, while the word “Nārāyaṇa” identifies that cause specifically.
+
+The Subāla Upaniṣad states explicitly:
+
+> एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्यो देव एको नारायणः
+
+“This Nārāyaṇa alone is the inner Self of all beings, free from evil, the divine God.”
+
+Creation passages say:
+
+> तत् सृष्ट्वा तदेवानुप्राविशत्
+
+“Having created it, He entered that very creation.”
+
+Thus the cause of the universe is also taught as the indwelling ruler. Since the indwelling ruler is explicitly identified as Nārāyaṇa, it follows that Nārāyaṇa is the cause of all things.
+
+**Question.** The statement
+
+> कारणं तु ध्येयः
+
+“The cause, indeed, is to be meditated upon,”
+
+teaches meditation on the cause of the universe. Yet in that context the phrase **शम्भुराकाशमध्ये**, “Śambhu in the midst of the ether,” appears to describe the cause with the word “Śambhu,” a name commonly associated with another deity. How then can it be established that Nārāyaṇa alone is the cause of the universe?
+
+**Answer.** What the cause is has already been determined by other passages; there Nārāyaṇa has been established as the cause of the universe. The present statement prescribes meditation upon that already determined cause. Its purpose is not to identify a new individual as the Supreme Person. Since Nārāyaṇa's status as the cosmic cause has already been settled, no contradiction arises.
+
+Nor is it proper to ask how the word **शम्भु** can apply to Nārāyaṇa. *Śam* means happiness or auspicious good; because He produces it, Nārāyaṇa is *Śambhu*. The full primary sense of the word can therefore belong to Him without deficiency. Moreover, in the Nārāyaṇa Anuvāka itself, which expressly describes Nārāyaṇa, one finds the expressions
+
+> विश्वशम्भुवम्
+
+“the source of auspiciousness for the universe,”
+
+and
+
+> शाश्वतं शिवमच्युतम्
+
+“the eternal, auspicious, unfailing One.”
+
+Hence there is no contradiction in such words being applied to Nārāyaṇa.
+</details>

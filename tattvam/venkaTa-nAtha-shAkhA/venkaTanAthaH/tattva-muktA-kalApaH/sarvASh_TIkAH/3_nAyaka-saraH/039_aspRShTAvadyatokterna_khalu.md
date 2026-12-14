@@ -527,3 +527,78 @@ title = "039 अस्पृष्टावद्यतोक्तेर्न 
 
 [[रति|इति]] ब्रह्माज्ञानानुमानानां नित्य-निर्दोष-श्रुति-[[वाध्यत्यम्|बाध्यत्वम्]] ॥ ३९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.184. Nāyaka-sara, verse 39**
+
+**Mūla — Devanāgarī**
+
+> अस्पृष्टावद्यतोक्तेर्न खलु विषयतामभ्युपेयादविद्या  
+> न क्षेत्रज्ञोऽपि तापत्रयपरितपनान्नापि तद्ब्रह्म मौग्ध्यात् ।  
+> मिथ्यात्वाद्दोषभावो न भवति यदि किं तन्निरासप्रयासैरुच्छेत्तव्या पुमर्थान्वयत इह परः कोऽभिलप्येत दोषः ॥ ३९ ॥
+
+**Translation of the verse**
+
+Because scripture declares Brahman untouched by defect, ignorance cannot reasonably be attributed to it. Nor can the individual self qualify as wholly faultless, being scorched by the three kinds of suffering; nor can that Brahman, if it is overwhelmed by ignorance. If these are not defects because they are unreal, why labor to remove them? Once a thing is to be eliminated because it obstructs human well-being, what further meaning of “defect” could be demanded?
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now cuts the root of the imagined ignorance in Brahman by showing its contradiction with scripture. The declarations that Brahman is faultless cannot be disregarded; to disregard them would imply disregarding the scriptural testimony as a whole and openly joining the outsiders who reject scripture. Nor are the declarations meaningless like mere vocables without purport, for they have intrinsic validity with respect to the content that they communicate.
+
+Accordingly, one must decide to what the faultlessness affirmed by the text applies. Is it ignorance alone, or the individual self fashioned by ignorance, or Brahman concealed under ignorance? The first is dismissed by “certainly.” Scripture's statement “faultless” qualifies Brahman itself, not ignorance. The apparent remark that, on the opponent's theory, scripture would have to refer to ignorance because there is no additional ignorance within it, is a reproach posed ironically, not an admission that the negation is without a subject. The second alternative is rejected by “not the individual self”: on the opponent's account the individual, conceived as a reflection, is not faultless even in another condition. The third is rejected by “nor that Brahman”: “that” recalls its designation as the substrate of universal superimposition; “through bewilderment” refers to its self-luminosity being concealed by ignorance.
+
+An objection is introduced: perhaps the scriptural declaration of flawlessness can apply to the imagined individual or to Brahman as the substrate of imagination, since ignorance and its effects are unreal and therefore do not count as defects. The verse asks in reply, “why [undertake] efforts to remove them?” If ignorance and its products are neither real, even while they appear, nor defects, what is the point of the strenuous hearing, reflection, and sustained meditation undertaken after attaining the four prescribed qualifications? Those disciplines are undertaken precisely to obtain the realization said to dispel ignorance.
+
+The opponent replies that the defect belonging to an unreal thing is itself unreal; hence even though such a thing has defects, its complete freedom from *real* defect can fulfil the scriptural assertion. The answer is “because what must be removed is connected with human ends.” Either the unreal defect must be removed or it need not be. In the first case, once it obstructs the human good and must be removed, what additional thing could be meant by the word “defect”? In the second, efforts to remove it are futile. What could be gained by removing an indefinable thing whose very nature is eternally absent? Absolute nonexistence cannot be newly accomplished. Its very appearance would likewise be indefinable and, being already eternally absent, would not admit of an accomplished cessation either.
+
+There is a further dilemma if the opponent says that scripture denies a *real* defect. Is that defect supposed to be Brahman's own nature or another thing? If it is Brahman's own nature, why invoke ignorance whose existence depends upon Brahman? If Brahman's self-illumination is itself the culpable source sufficient to explain everything, Brahman too would be unreal because it manifests as a defect. If the defect is something other than Brahman, duality is conceded; nothing can be real while existing nowhere whatsoever. A theorist of the nonduality of positive being might say that a real absence, distinct from Brahman's nature, is a defect denied by scripture. But negating an absence entails establishing the existence of its positive counterpositive, thus obstructing the very nondual doctrine. Nor can one make the text mean merely “there is no reality of any defect”: a statement denying the defect itself contains no separate expression that, after conceding the defect, could deny only its reality, and the forced interpretation is needlessly complex.
+
+Therefore a person who ascribes to Brahman something removable—whether positive or negative, real or unreal—makes scripture's declaration of faultlessness devoid of a possible object. Thus ends the demonstration that the inferences positing ignorance in Brahman are contradicted by the scriptural revelation of its eternal flawlessness (verse 39).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 39 — Positive ignorance conflicts with the scriptural purity of Brahman (scans 226–227)**
+
+The author now uses a direct scriptural difficulty. Scripture describes the Supreme as **without blemish** (*niravadya*), but where is such a predicate to be properly applied if an actual ignorance is associated with Brahman? The opponent could take the predicate to describe **avidyā**, **the individual self**, or **Brahman connected with ignorance**. None is appropriate. Ignorance is not a fit referent for a statement denying the Supreme's defect. The bound individual experiences the **three kinds of suffering**, so cannot be the wholly stainless referent of the declaration. Brahman supposed to be associated with ignorance possesses precisely the connection from which the scripture excludes the Supreme.
+
+An opponent says that ignorance is **unreal**; hence its apparent association does not truly soil Brahman. The reply asks why, if the association is not genuinely undesirable, the whole system demands great exertion to remove it. If ignorance is what must be eradicated in order to attain the highest good, it has been admitted into the class of things **to be rejected as opposed to the highest end**. That very role identifies it as the principal defect whose presence the purity texts exclude. The distinction between “really blemished” and “only apparently blemished” does not explain the urgent salvific importance assigned to the alleged impurity. If ignorance's removal is truly needed for liberation, its presence is a disqualification of the purportedly perfect condition.
+
+Therefore the doctrine cannot coherently accept an ignorance resident in the Supreme while preserving scriptural assertions of the Lord's absolute freedom from faults. The important point is not merely a dispute about words: the system attributes to Brahman the very negative condition which its own revealed goal requires the knower to overcome. This completes verse 39.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.39 — Avidyā conflicts with scriptural declarations that Brahman is faultless**
+
+**Sanskrit mūla**
+
+> अस्पृष्टावद्यतोक्तेर्न खलु विषयतामभ्युपेयादविद्या  
+> न क्षेत्रज्ञोऽपि तापत्रयपरितपनात् नापि तद् ब्रह्म मौग्ध्यात् ।  
+> मिथ्यात्वाद् दोषभावो न भवति यदि, किं तन्निरासप्रयासैः  
+> उच्छेत्तव्यापुरुषार्थान्वयत इह परः कोऽभिलप्येत दोषः ॥ ३९ ॥
+
+**English translation of the verse**
+
+Because scripture declares the Supreme untouched by defect, avidyā cannot be included within what that faultlessness permits. Nor can the suffering individual self be the referent of such declarations, being scorched by the threefold afflictions; nor can Brahman, if Brahman's own manifestation is obscured by delusion. If avidyā's falsity means that its presence is no defect, why labor to remove it? What defect can be named beyond connection with something undesirable that ought to be eliminated?
+
+**English translation of the commentary**
+
+This verse says that the inferences used to place avidyā in Brahman are contradicted by scriptural statements.
+
+It is wrong to admit ignorance in Brahman, because scripture declares Brahman to be free from every fault—*niravadya*. If avidyā is admitted in Brahman, that declaration is contradicted.
+
+The scriptural term *niravadya* cannot refer merely to avidyā itself, for avidyā is not the subject whose faultlessness is being proclaimed. Nor can it refer to the individual self in saṃsāra, because the jīva is afflicted by the three kinds of suffering. And if Brahman is said to have His own light concealed by avidyā, then Brahman too can no longer straightforwardly be described as untouched by defect.
+
+The Advaitin may answer that avidyā and all of its effects are unreal. Since they are false, their association with Brahman is not a real defect, so there is no contradiction with scripture's declaration that Brahman is faultless.
+
+Svāmi asks: if avidyā is unreal and its being present is therefore no defect, why undertake the enormous effort required to remove it? Why acquire the fourfold qualifications for spiritual discipline and then engage in hearing, reflection, meditation, and the other disciplines in order to eliminate something whose presence supposedly does not count as a defect?
+
+If the unreal avidyā must nevertheless be removed, then it is indeed an evil or defect in the relevant sense: its association is undesirable and ought to be eliminated. Once that is admitted, its association with Brahman conflicts with the scriptural declaration of Brahman's faultlessness. If, on the other hand, the unreal defect need not be removed, all the effort directed toward its removal becomes purposeless.
+
+The commentary explains that Advaitins cannot simply turn avidyā into a real defect either. If avidyā were a real entity and identical with Brahman's own nature, then Brahman itself would become the defect and the supposedly false world-producing defect would be real. If avidyā were a real entity distinct from Brahman, Advaita would be lost by admitting a second reality. Thus neither real nor unreal avidyā can coherently be connected with the faultless Brahman.
+</details>

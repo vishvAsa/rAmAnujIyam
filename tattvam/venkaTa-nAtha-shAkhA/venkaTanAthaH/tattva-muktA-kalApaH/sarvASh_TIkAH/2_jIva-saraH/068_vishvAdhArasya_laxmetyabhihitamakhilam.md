@@ -618,3 +618,133 @@ title = "068 विश्वाधारस्य लक्ष्मेत्य
 एतत् सर्वम् अभिप्रेत्य सूत्रम् "अनावृत्तिश् शब्दाद्" इति ॥ ६८ ॥  
 इति पुनर्-आवृत्ति-प्रसङ्ग-परिहारः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.138. Dependence on Brahman and the impossibility of return (verse 68)**
+
+**Mūla — Devanāgarī**
+
+> विश्वाधारस्य लक्ष्मेत्यभिहितमखिलं संभवेन्नापवृत्ते  
+> तन्निष्ठत्वादि सर्वं न हि विलयमियात्तच्छरीरस्य तस्य ।  
+> तन्निघ्नत्वेऽपि मुक्तो न भवति पुनरावृत्तिशङ्काकलङ्की  
+> तादृक्सौहार्ददृष्टेर्वयमिह तदनावृत्तिशास्त्रेण विद्मः ॥ ६८ ॥
+
+**Translation of the mūla**
+
+The marks of the support of the universe already enumerated cannot all belong to one who is released. The liberated being's subsistence in Brahman and other relationships cannot disappear, since that soul remains Brahman's body. Though dependent on Brahman, the released person is not stained by fear of renewed transmigration. We who discern the Lord's unfailing goodwill know this also from scripture declaring nonreturn.
+
+**Translation of the author's commentary**
+
+An objector says: If the liberated person remains dependent, might not the freely acting will of the Supreme bring renewed bondage? The person would then always be disfigured by fear. We should therefore insist that all dependence cease and that complete equality with the Supreme Brahman be attained. Otherwise the word “supreme” in “He, freed from impurity, reaches supreme similarity,” would be superfluous. The answer begins, “The marks of the support of the universe.” Every defining attribute already declared to belong to the Lord would fail to define him if it belonged equally to something other than the thing defined. Scripture further establishes the single Lord as the indwelling Self of all beings. Hence, the dependent status and the other relationships of the liberated being do not end. The qualification “supreme” does not prove sameness in all respects, any more than an equality between a piece of gold and a stone measured by a balance establishes sameness in every attribute.
+
+“Though dependent” rejects the resulting exaggerated fear. “Seeing such goodwill” states the reason: the Lord, though independent, is seen to be naturally and unfailingly benevolent to the liberated. How is a seeker assured that there will be no return? “We” means those instructed in Veda, tradition, and revealed knowledge; thus we too recognize the Lord's benevolence through scripture.
+
+An opponent appeals to passages saying, “One has freedom of movement in all worlds,” “Moving through these worlds, assuming the form one desires,” and “If he desires the world of his fathers, his fathers arise through his intention alone.” Might not such descriptions imply a return to earthly existence? No: they describe the unrestricted activity of one in whom merit and demerit have been destroyed. To understand them as renewed bondage would conflict with the great declarations of nonreturn. Another verse speaks of “those who travel by this route do not return to this human cycle.” Does restricting the negation to this human cycle allow return elsewhere? No: recurrence without its karmic cause is impossible; innumerable scriptural statements exclude recurrence entirely. The added reference to the human cycle emphasizes its dreadful character; it does not imply indifference to other forms of rebirth. Otherwise numerous supplementary scriptural passages would be contradicted. The *Gītā* declares:
+
+> आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन । मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥
+
+“Worlds up to Brahmā's realm involve return, O Arjuna; but having reached me, O son of Kuntī, rebirth does not occur.” And:
+
+> इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः । सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥
+
+“Relying on this knowledge and attaining likeness to me, they are not born even at creation, and they are not distressed at dissolution.” These passages underlie the aphorism:
+
+> अनावृत्तिः शब्दात् ।
+
+“There is no return, because scripture declares it.” This removes the alleged possibility of renewed bondage. [End of verse 68.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 68 — Why liberated beings never return to bondage (scans 172–173)**
+
+Some characteristics of the Supreme Lord are **incommunicably his own**. These include being the cause of the universe, the ultimate giver of liberation, the consort of Lakṣmī, and the unfailing universal support. None of these can become the distinctive characteristic of an individual self, whether bound or free. The self always remains the body and dependent of the Lord in the theological sense discussed earlier. Liberation never abolishes this dependence, and hence perfect similarity in knowledge and bliss does not entail the disappearance of all metaphysical distinctions.
+
+Could dependence mean that the Lord might one day return a liberated person to bondage? The commentator replies that the Lord's relation to the released self is one of unwavering favor. The possibility of return does not arise merely from the fact that the self depends upon the Lord. Revealed statements establish that one who has attained the Supreme does **not return**:
+
+> **मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते।**
+>
+> “Having reached me, O son of Kuntī, there is no rebirth.”
+
+The Brahma-sūtra states the conclusion concisely:
+
+> **अनावृत्तिः शब्दात्।**
+>
+> “There is no return, because scripture says so.”
+
+Thus the permanence of liberation rests both on the disappearance of binding causes and on the positive scriptural teaching that those who reach the Supreme do not return. There is no contradiction between perpetual dependence on the Lord and perpetual enjoyment free from karma. Liberation remains the unsurpassed, eternal end. Verse 68 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.68 — Liberation is irreversible**
+
+**Sanskrit mūla**
+
+> विश्वाधारस्य लक्ष्मेत्यभिहितमखिलं संभवेन्नापवृक्ते  
+> तन्निष्ठत्वादि सर्वं न हि विलयमियात् तच्छरीरस्य तस्य ।  
+> तन्निघ्नत्वेऽपि मुक्तो न भवति पुनरावृत्तिशङ्काकलङ्को  
+> तादृक्सौहार्ददृष्टेर्वयमिह तदनावृत्तिशास्त्रेण विद्मः ॥ ६८ ॥
+
+**English translation of the verse**
+
+“Not everything stated as the defining characteristic of the Support of the universe can belong to the liberated self. Yet, because he is the body of that Lord, his dependence upon Him and the other relevant relations do not disappear. Although the liberated self remains subject to Him, he is unstained by the fear that he might return to saṃsāra, for he directly knows the Lord's supreme friendship; and we, here and now, know that same fact through the scriptures declaring non-return.”
+
+**English translation of the commentary**
+
+The previous verse established that sāyujya is equality in enjoyment, not identity with Brahman. The present verse explains why the liberated jīva, although eternally dependent upon Bhagavān, never returns to bondage.
+
+The qualities uniquely defining the Lord as the support and ruler of the universe cannot all be transferred to the mukta. If every defining property of the universal Lord belonged equally to another, those properties would cease to distinguish the Lord. Thus cosmic sovereignty remains unique to Bhagavān.
+
+At the same time, the liberated self remains Bhagavān's body or mode and therefore continues to exist in Him, depend upon Him, and retain the relation of śeṣa to śeṣin. Liberation does not dissolve these real relations.
+
+An objection follows. If the mukta is still dependent on the completely independent Lord, could the Lord not, by His own will, send the liberated self back into saṃsāra?
+
+The answer is no. The mukta is omniscient and directly knows the Lord's intrinsic and unsurpassed affection toward him. Because he sees that divine *sauhārda*, no fear of renewed bondage can arise.
+
+We, who are not omniscient, know the same truth through śruti and smṛti, which function as our eyes in supersensible matters. They reveal that, although Bhagavān is fully independent, He does not return the liberated self to saṃsāra.
+
+An objection cites:
+
+> सर्वेषु लोकेषु कामचारो भवति ।
+
+“He moves at will in all worlds.”
+
+Does this not imply that the mukta can return to the earthly world and therefore be reborn?
+
+No. The statement teaches freedom of movement after liberation, not renewed karmic embodiment. Having cast off merit and demerit, the liberated self may move where he wills, but he does not re-enter this world through the mechanism of karmic birth.
+
+The commentator cites several passages establishing non-return:
+
+> न च पुनरावर्तते ।
+
+“And he does not return again.”
+
+> मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते ॥
+
+“Having attained Me, O Kaunteya, there is no rebirth.”
+
+> इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः ।  
+> सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च ॥
+
+“Taking refuge in this knowledge and attaining likeness with Me, they are not born even at creation, nor are they afflicted at dissolution.”
+
+And:
+
+> एतेन प्रतिपद्यमाना इमं मानवमावर्तं नावर्तन्ते ।
+
+“Proceeding by this path, they do not return to this human cycle.”
+
+The Brahma-sūtra likewise concludes:
+
+> अनावृत्तिः शब्दात् ।
+
+“Non-return, because scripture says so.”
+
+The word *tādṛk* in **तादृक्सौहार्ददृष्टेः** literally means “such,” but the commentator explains that, since no particular prior affection was explicitly introduced for comparison, it should here convey the Lord's celebrated, exceedingly great affection known from scripture.
+</details>

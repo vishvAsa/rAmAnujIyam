@@ -614,3 +614,103 @@ title = "006 द्रव्याद्रव्यप्रभेदान्�
 **केचिद् जडाम् आहुर्** इति सयूथ्य-मत-भेदोक्तिः ॥ ६ ॥  
 इति द्रव्य-विभागः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.6. The division of substances and non-substances**
+
+**Mūla — Devanāgarī**
+
+> द्रव्याद्रव्यप्रभेदान्मितमुभयविधं तद्विदस्तत्त्वमाहुर्द्रव्यं द्वेधा विभक्तं जडमजडमिति प्राच्यमव्यक्तकालौ ।  
+> अन्त्यं प्रत्यक् पराक् च प्रथममुभयथा तत्र जीवेशभेदान्नित्या भूतिर्मतिश्चेत्यपरमिह जडामादिमां केचिदाहुः ॥ ६ ॥
+
+**Translation of the verse**
+
+Those who know reality say that the knowable falls into two kinds, distinguished as substance and non-substance. Substance is divided into the insentient and the non-insentient. The former comprises primordial matter and time; the latter is divided into that which is inwardly manifest and that which is manifest to another. The inwardly manifest is twofold, as the individual self and the Lord. The other category comprises eternal manifestation and cognition. Some here regard the first of these [eternal manifestation] as insentient.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+The author now describes the whole collection of things to be investigated by gathering them together and distinguishing them through likeness and difference. He begins with **“द्रव्य”** (“substance”). Here the word **“तत्त्व”** (“reality”) simply denotes an object or category (*padārtha*). **“मितम्”** means “known through valid cognition.” This characteristic belongs to all things alike, since the fact of being known is itself known in a general way. There is no infinite regress, because ultimately one item can establish both itself and what is other than itself.
+
+Some maintain that this is merely a statement of a common characteristic, not a proper definition, since nothing remains to be excluded by it. Others say it can also count as a definition: it pervades everything indicated and does not occur outside the indicated domain. **“Those who know it”** refers to persons distinguished from erroneous thinkers outside this tradition.
+
+When the categories are divided by saying that one is other than another, no further alternative is left open, as there might be in a division into blue, yellow, and so forth. The intended **otherness** here is the possession of the absolute absence of substanceness. The definition of substance will be given subsequently.
+
+In this context **“जड”** (“insentient”) is that which is manifested only by a cognition that has it for its object. The term **“अव्यक्त”** (“unmanifest”) also includes what is manifest, in order to teach that the latter is not a distinct substance apart from the former.
+
+**“प्रत्यक्”** (“inwardly manifest”) means manifest to itself. **“पराक्”** (“outwardly manifest”) means manifest only to another. **“भूति”** means *vibhūti*: a substance that is to be governed for the sake of enhancing the excellence of its controller. The expression **“नित्या भूति”** (“eternal manifestation”) indicates pure sattva through its everlasting abundance.
+
+Here **“the first”** means eternal manifestation. The assertion that some hold it to be insentient records a difference of opinion among adherents of the same school. Thus ends the sixth section: the division of substances.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 6 — The Main Divisions of Reality**
+
+**Sanskrit mūlam**
+
+> द्रव्याद्रव्यप्रभेदान्मितमुभयविधं तद्विदस्तत्त्वमाहु-  
+> र्द्रव्यं द्वेधा विभक्तं जडमजडमिति प्राच्यमव्यक्तकालौ ।  
+> अन्त्यं प्रत्यक्पराक्च प्रथममुभयथा तत्र जीवेशभेदान्  
+> नित्या भूतिः मतिश्चेत्यपरमपि जडामादिमां केचिदाहुः ॥६॥
+
+**Translation of the verse**
+
+Those conversant with truth declare reality to be twofold, divided into substance and non-substance. Substance is again divided into insentient and non-insentient. The former comprises *prakṛti* and time; the latter is of two sorts, inwardly manifest (*pratyak*) and outwardly manifest (*parāk*). The inward class is twofold, the individual self and the Lord; the other consists of eternal manifestation and cognition. Some hold the first of these last two to be insentient.
+
+**Translation of the Subodhinī**
+
+The division of realities, on which knowledge of the three truths is based, is now presented. **Tattvaṃ dravyādravya-prabhedād ubhaya-vidhaṃ mitam**: reality is determined to have two divisions, substance (*dravya*) and non-substance (*adravya*). Those who know reality make this division. Substance itself has two classes, **jaḍa** and **ajaḍa**, insentient and non-insentient. The first, insentient class, consists of **prakṛti** and **kāla**, time. The second, non-insentient class, is divided into **pratyak** and **parāk**. The inwardly manifest, *pratyak*, is in turn divided into **jīva** and **īśvara**. The other, *parāk*, comprises **nitya-vibhūti**, eternal manifestation, and **dharma-bhūta-jñāna**, attributive cognition. Certain thinkers who agree with the general system but hold an individual opinion regard the first of these, eternal manifestation, as insentient.
+
+The divisions may therefore be set out as follows:
+
+- **Reality** (*tattva*): substance and non-substance.
+- **Substance** (*dravya*), that which is a locus of states or modifications: insentient (*jaḍa*) and non-insentient (*ajaḍa*).
+- **Insentient substance**: *prakṛti* and *kāla*.
+- **Non-insentient substance**: *pratyak* (the self and the Lord) and *parāk* (eternal manifestation and attributive cognition).
+- **Non-substance**: the qualities and other items classified as non-substances, including *sattva*, *rajas*, *tamas*, sound, touch, color, taste, smell, conjunction, and power, as represented in the source's diagram.
+
+A distinction in expression must be kept in mind. The *jaḍa* class is something that is made manifest to another through knowledge; the self does not depend upon another proof to establish its own existence. The pot, for instance, is known through a cognition of it, whereas the self denoted by “I” is immediately manifest. Accordingly pots and similar objects are *jaḍa*, while selves are *ajaḍa*, or self-manifest. **Manifest to another** (*parataḥ-bhāsamāna*) should not be confused with **manifest for another** (*parasmai-bhāsamāna*); similarly, **manifest of itself** and **manifest to itself** are not identical expressions.
+
+The distinguishing definitions of substance and the other classes will be stated next.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.6 — Classification of realities**
+
+**Sanskrit mūla**
+
+> द्रव्याद्रव्यप्रभेदात् मितम् उभयविधं तद्विदस्तत्त्वमाहुः  
+> द्रव्यं द्वेधा विभक्तं जडम् अजडमिति प्राच्यमव्यक्तकालौ ।  
+> अन्त्यं प्रत्यक् पराक्च प्रथमम् उभयथा तत्र जीवेशभेदात्  
+> नित्याभूतिर्मतिश्चेत्यपरमिह जडाम् आदिमां केचिदाहुः ॥६॥
+
+**English translation of the verse**
+
+Those who know reality say that reality, as the object of valid cognition, is of two sorts, divided into substance and non-substance. Substance is divided into inert and non-inert. The former comprises *prakṛti* (the unmanifest) and time. The latter comprises inward (*pratyak*) and outward (*parāk*). The inward is in turn twofold, as individual self and Lord. The outward is eternal manifestation and knowledge; some regard the first of these, eternal manifestation, as inert.
+
+**English translation of the commentary**
+
+In the preceding verse Svāmi established that knowledge of reality is a means to liberation. In this verse he classifies realities.
+
+**Syntactical explanation (*anvaya*).** **तद्विदः**, those who know reality, **तत्त्वम्**, reality, **द्रव्याद्रव्यप्रभेदात् उभयविधम्**, as twofold because of its division into substance (*dravya*) and non-substance (*adravya*), **मितम्**, as the object of true cognition, **आहुः**, declare. **द्रव्यम्**, the division called substance among them, **जडम् अजडम् इति**, into inert and non-inert, **द्वेधा विभक्तम्**, is divided twofold. **प्राच्यम्**, the first of these, **अव्यक्तकालौ**, is divided into *prakṛti* and time. **अन्त्यम्**, the latter, namely non-inert substance, **प्रत्यक् पराक् च**, is divided into inward and outward. **प्रथमम्**, the former, or inward substance, **जीवेशभेदात्**, because of the distinction between individual self and Lord, **उभयथा**, is divided twofold. **अपरम्**, the other, the outward substance, **नित्याभूतिर्मतिश्च इति**, into eternal manifestation and attributive knowledge, is divided twofold. **इह**, among the outward substances, **केचित्**, some, **आदिमाम्**, the former, eternal manifestation, **जडाम्**, inert, **आहुः**, declare.
+
+**The point.** In this verse Svāmi sets out the classification of realities. Reality is divided into two categories: *dravya* and *adravya*. The first, substance, is further divided into inert and non-inert. The former, inert substance, consists of two kinds, *prakṛti* and time. The second, non-inert substance, is divided into inward (*pratyak*) and outward (*parāk*). Of these, the inward divides into individual self and Lord; the outward non-inert category divides into eternal manifestation (*nityavibhūti*) and attributive consciousness (*dharmabhūtajñāna*). Even some belonging to our established school say that eternal manifestation is inert.
+
+Each division mentioned here is set out with its definition (*lakṣaṇa*) in the next verse. Svāmi has here classified very concisely the topics he intends to discuss later in the *Tattvamuktākalāpa*. In the sciences this is termed a **प्रतिज्ञा** (*pratijñā*), an initial statement: a sentence spoken so that a disciple may learn what is to be explained later. Although the disciple knows that the text will speak about realities, this promissory verse satisfies his desire to know just which realities will be discussed.
+
+This verse can further be called an **उद्देशः** (*uddeśa*). Logicians say:
+
+> नाम्ना पदार्थसङ्कीर्तनम् उद्देशः ।
+
+“An introductory enumeration is the naming of the things to be explained.”
+
+*Uddeśa* means simply naming the entities that will subsequently be discussed. Thus this is also a verse of preliminary enumeration. Since reality has been presented under several divisions, it is also a verse of **विभाग** (*vibhāga*), classification. Classification means displaying entities by taking account of their distinctive qualities under some general characteristic. “Reality” (*tattva*) is a general designation, since all objects can be called *tattva*. Within realities, there are the distinguishing characteristics of substantiality (*dravyatva*), non-substantiality (*adravyatva*), and so forth. Because substance, non-substance, and the other categories are shown here according to those characteristics, this may also be called a classificatory verse.
+
+In the next verse Svāmi explains the subdivisions of substantial reality with their definitions; hence there is no need to expound the divisions further here.
+
+The words *pratyak* and *parāk* have different meanings in the doctrines of the Advaitins. In our established doctrine, *pratyagātmā* denotes the individual self; it is also possible to speak of the Lord as *pratyagātmā*, although the expression is employed particularly of the individual self. In Advaita, *pratyagātmā* denotes Brahman alone, and *parāk* indicates the inert alone. In our system, the term *parāk* can be used in connection with knowledge [editorial note: the transcript appears to say “inert knowledge” here, though its preceding classification expressly calls *dharmabhūtajñāna* non-inert], as well as insentient objects such as pots and garments. Svāmi will explain these distinctions in the *Jīva-sāra*.
+</details>

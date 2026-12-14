@@ -534,3 +534,72 @@ title = "031 विद्याः पञ्चाग्निवैश्वा
 
 इति विद्या-भेद-तद्-विकल्पादिः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.101. Distinct meditations, identical fruits, and the yogas (verse 31)**
+
+**Mūla — Devanāgarī**
+
+> विद्याः पञ्चाग्निवैश्वानरदहरमधुन्याससत्पूर्वसंज्ञाः  
+> नाना शब्दादिभेदात्तुलितफलतया तद्विकल्पश्च शिष्टः ।  
+> कर्मज्ञानाख्ययोगौ त्विह परभजनाधिक्रियार्थौ स्वदृष्ट्या  
+> धर्मैवर्णाश्रमाणां त्रयमिदमवदन् सेतिकर्मव्यताकम् ॥ ३१ ॥
+
+**Translation of the mūla**
+
+The meditations named Five Fires, Vaiśvānara, the Small Space, Honey, Renunciation, Being, and others are distinct because of differences of words and similar indications. As their fruits are equivalent, scripture permits choice among them. The paths called karma-yoga and knowledge-yoga prepare the aspirant for supreme devotion, the latter through insight into the self. All three yogas are described as inseparable from the duties of the various castes and stages of life.
+
+**Translation of the author's commentary**
+
+If devotion is one means of liberation, why do the Upaniṣads distinguish different forms of higher knowledge? “Meditations” answers that these forms really differ from one another, because the set of differentiating factors includes wording, content, and other conditions discussed in the aphorisms. Could several be combined for a larger liberation, as sacrifices sometimes accumulate results? “Equal fruits” rejects this. Limited fruits such as heaven differ in degree and allow combining means to increase them. Liberation does not, since its fruit is identical. The word “liberation” is applied only figuratively to merely seeing one's own self or obtaining residence in the same realm; those who posit grades within true liberation have misunderstood liberation itself. The experience of Brahman, once every limiting karma is gone, admits no gradation due to residual karma; if some karma still remains, the situation is comparable to ordinary heavenly enjoyment. The aphorism expressly permits an alternative because the fruit is the same.
+
+But are not karma-yoga, knowledge-yoga, and the more difficult bhakti-yoga all taught as separate means, allowing degrees of liberation? “Karma- and knowledge-yoga” explains that the first two prepare for fitness for devotion: knowledge-yoga does this by bringing vision of the self. The *Ātma-siddhi* characterizes the Lord as attained through intense exclusive devotion by one whose mind has been prepared by both. If karma-yoga merely gives eligibility, may a person cease duties after gaining eligibility? “By the duties” answers that karma-yoga denotes a particular discipline of action under a rule, but ceasing that special discipline does not terminate the duties of caste and stage. Statements restricting action apply elsewhere; thus all three yogas remain connected with those obligations. A summary verse reads:
+
+> त्रयाणामपि योगानां मात्रयाऽन्योन्यसङ्गमः । नित्यनैमित्तिकानां च पराराधनरूपिणाम् ॥
+
+“All three yogas are in some measure interconnected, and [joined to] the regular and occasional duties performed as worship of the Supreme.” [End of verse 31: Diversity and choice of meditations.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 31 — The several Brahma-vidyās and the preparatory yogas (scans 130–131)**
+
+If Brahman is one and the highest fruit of Brahman-realization is one, why do the Upaniṣads transmit so many separate *vidyās*? The commentator lists such disciplines as the Pañcāgni-, Vaiśvānara-, Dahara-, Madhu-, Nyāsa-, and Sat-vidyās. They are genuinely different in their names, the modes of expression used to teach them, and the particular divine qualities placed in the foreground of each meditation.
+
+The fact that different qualities are contemplated does not entail a different ultimate Lord. Brahman has innumerable auspicious qualities, and no individual meditator is required to grasp that infinitude exhaustively before obtaining the supreme result. A person selects some taught attributes in accordance with ability and disposition, yet the one supreme Brahman is the object of all these disciplines. Because their promised final attainment is equivalent, the disciplines are alternatives (*vikalpa*) rather than cumulative obligations: one need not practice every separate Brahma-vidyā to be released.
+
+Two prior yogas prepare an aspirant for such contemplation. *Karma-yoga* and *jñāna-yoga*, properly practiced, lead to realization of the self and the fitness required to perform the higher Brahman-directed *bhakti-yoga*. Duties associated with the appropriate social and life stages continue to operate as supporting parts of these disciplines. Their function is not erased at the stage of serious devotion. This combination of distinct meditative modes, one ultimate object, and appropriate supporting duties explains why the scripture teaches many *vidyās* without teaching many incompatible liberations. Verse 31 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.31 — The many Brahma-vidyās and the supporting roles of karma- and jñāna-yoga**
+
+**Sanskrit mūla**
+
+> विद्याः पञ्चाग्नि वैश्वानरदहरमधुन्यास सत्पूर्वसंज्ञाः  
+> नाना शब्दादिभेदात् तुलितफलतया तद्विकल्पश्च शिष्टः ।  
+> कर्मज्ञानाख्ययोगौ त्विह परभजनाधिक्रियार्थौ स्वदृष्ट्या  
+> धर्मैः वर्णाश्रमाणां त्रयमिदमवदन् सेतिकर्तव्यताकम् ॥३१॥
+
+**English translation of the verse**
+
+“The vidyās known by names such as Pañcāgni, Vaiśvānara, Dahara, Madhu, Nyāsa, and Sat are distinct because of differences of wording and the like; yet, since their result is equal, scripture permits a choice among them. Karma-yoga and jñāna-yoga, however, serve here to qualify one for worship of the Supreme through realization of the self; they are not the direct means. And the śāstras declare all three - karma-yoga, jñāna-yoga, and bhakti-yoga - together with the duties of varṇa and āśrama as their required auxiliaries.”
+
+**English translation of the commentary**
+
+The preceding verse established that bhakti, not bare intellectual cognition, is the direct means to mokṣa. This verse explains that the different *para-vidyās* taught in the Upaniṣads are alternatives: one may adopt one of them as one's chosen form of liberating upāsanā.
+
+The Pañcāgni-vidyā, Vaiśvānara-vidyā, Dahara-vidyā, Madhu-vidyā, Nyāsa-vidyā, Sat-vidyā, and the other Brahma-vidyās are distinct because scripture gives them different names, formulations, subsidiary details, modes of contemplation, and other distinguishing features. The principles by which distinct Vedic acts are differentiated by wording and related factors are explained in Pūrva-mīmāṃsā and apply analogously here.
+
+Yet all these para-vidyās have the same final fruit. There is no hierarchy in liberation itself. The commentator remarks that anyone who imagines degrees or gradations in the essential state of mokṣa should learn the nature of liberation properly from the elders. Because the fruit is the same, scripture allows *vikalpa*, choice among the distinct Brahma-vidyās; one is not required to perform every one of them.
+
+Karma-yoga and jñāna-yoga, by contrast, are not direct and independent means to liberation. They lead through purification and realization of the individual self to fitness for *para-bhakti*, the upāsanā that directly culminates in mokṣa. Thus self-realization attained through karma-yoga and jñāna-yoga functions as a step toward bhakti-yoga.
+
+All three - karma-yoga, jñāna-yoga, and para-bhakti or bhakti-yoga - stand in relation to the prescribed duties of varṇa and āśrama. Those duties function as auxiliaries. The detailed account is to be studied in works such as the *Tātparyacandrikā*.
+</details>

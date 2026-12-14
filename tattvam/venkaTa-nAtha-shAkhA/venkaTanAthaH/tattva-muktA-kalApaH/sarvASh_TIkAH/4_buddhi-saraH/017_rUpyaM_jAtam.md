@@ -584,3 +584,160 @@ title = "017 रूप्यं जातम्"
 सहकार्य्-अन्तरस्य [च] अन्वय-[[गति-रेकादिमत|व्यतिरेकादिमतः]] कस्यचिद् [[अप्रेरिति|??]] इति [[भाव|भावः]] ॥  
 इति अनिर्वचनीय-रजतोत्पत्ति-[[अङ्गः|भङ्गः]] ॥ १७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.242. Buddhi-sara, verse 17**
+
+**Mūla — Devanāgarī**
+
+> रूप्यं जातं तदा चेन्न रजतमिति धीरप्रमा स्यादमुष्मिन्  
+> कार्यासामर्थ्यमात्रान्न तदिति कथनं कल्पतेऽतिप्रसक्त्यै ।  
+> शुक्तौ चैतत्तदात्वे कथमिव जनयेद् दुर्घटाऽनायविद्या  
+> नाक्षादिस्त्वर्थहेतुर्न च रजतमतिस्सा हि तेनैव जन्या ॥ १७ ॥
+
+**Translation of the verse**
+
+If silver had actually been produced there at that time, the cognition “This is not silver” would be invalid. Merely saying it is not silver because it cannot perform silver's functions is untenable and would lead to excessive consequences. Moreover, how could beginningless ignorance, whose operation is itself impossible to explain, produce that silver in nacre precisely then? Sense organs and the like do not produce external objects; neither does the cognition of silver, for that cognition is itself supposed to be produced by the silver.
+
+**Translation of Vedānta Deśika's commentary**
+
+Some propose that Brahman, qualified by a particular portion of ignorance localized in the place where nacre is perceived, produces at that time an indefinable silver, and that this silver appears as “This is silver.” The author refutes the proposal with “silver.” If the special collection of causes really produced there an entity of the silver kind and it was apprehended as silver, that cognition could no more be false than an apprehension of silver in a shop. Furthermore, the subsequent cognition “This is not silver” would itself be false. There would be no genuine correction; and what is not corrected would be established as real.
+
+If the later cognition attributes nonsilverhood to what really is silver, **that** later cognition constitutes apprehension of a thing as otherwise. Suppose the opponent says the correcting cognition has nacre, not the newly produced silver, as its object. How could it then abolish the silver established earlier? Recognizing a shop or some other place containing silver as “not silver” does not abolish the silver there. Otherwise, when one thinks “This silver is not nacre,” why would that recognition not abolish nacre itself?
+
+Perhaps the opponent takes the substratum of superimposition to be Brahman and says that the cognition “This is not silver,” by apprehending Brahman as distinct from silver, denies silver's identity with Brahman in each such situation. If the non-silver substratum was earlier apprehended as silver itself, however, then the earlier experience is just the appearance of something as otherwise (*anyathākhyāti*), whose rejection was the very purpose of introducing this theory. Moreover knowledge that the substratum and silver differ could at most cancel their supposed **identity**, not the existence of silver as such.
+
+Perhaps one maintains that the negative cognition grasps the substratum as the locus of the absolute absence of silver and thereby contradicts silverhood there. Even conceding that some silverhood is denied of the substratum, why should this affect the silverhood of the **silver actually produced there**, which has not been negated? The ascertainment that silverhood is absent from some other locus does not render silverhood unreal everywhere.
+
+Does the supposed correction arise because silverhood is denied of the place **previously apprehended as its locus**, or because absolute absence is known in some locus whatsoever? On the first option the theory of apprehension as otherwise is unavoidable: the earlier cognition had apprehended a place as the locus of a property that did not belong there. On the second option there is no feature distinguishing the contested case, since every object lacks presence in the loci of other objects. The author expresses this also in two verses:
+
+> जाते च सदसद्बाह्ये सदसद्धीः क्रमात्सती ।  
+> स्वच्छायामिव दुर्लङ्घ्यामन्यथाख्यातिमावहेत् ॥
+>
+> “If an external entity, real or unreal, has been produced, successive cognitions affirming and denying its reality would bring with them an inescapable apprehension of something as otherwise, like their own shadow.”
+
+> अन्यथाख्यातिरस्तीति परबुद्धिं निषेधता ।  
+> इष्टा तदन्यथाख्यातिरन्यथा किं निषिध्यते ॥
+>
+> “Whoever denies another's belief that erroneous apprehension exists thereby accepts an erroneous apprehension in that belief; otherwise what is it that he denies?”
+
+Another defence says: the silver produced there is denied by the cognition “This is not silver” because, unlike ordinary silver, it cannot perform the functions of silver. The analogy is the description of an unprotective king as “no king.” The author replies with “merely because of inability to perform functions.” Something belonging to a kind does not become a member of another kind or become unreal merely because, through some defect, it cannot perform the usual functions of its kind. If that were so, absurd consequences would follow everywhere. “This is not silver” would therefore be only a **figurative** denial of its silverhood, not a genuine cognition abolishing the supposed silver.
+
+The opponent suggests that figurative usage too depends on correction. It does, but the correction affects only the *primary applicability of the expression being figuratively employed*, not the actual nature of the referent. Here the primary meaning of “non-silver” is excluded, and silver remains. One may similarly read the verse's words as saying that even incapacity to perform the work does not make a statement asserting identity of kind objectionable.
+
+It may be objected that capable and incapable things cannot belong to one kind. But their differing subordinate characteristics do not abolish their common class-membership. How else can the opponent himself speak of “silver” here? If he does so because of a mistaken apprehension of kind, he has embraced the very theory of erroneous appearance as otherwise that he opposes. If he says it is based on resemblance, one does not desire to pick up a thing merely by the cognition “this resembles silver,” or by a cognition that ignores the resemblance and says only “this is something.” If resemblance motivates action by producing the cognition of silver, the previously stated objections return. Therefore what is supposedly produced must genuinely be silver of the silver kind despite its subordinate differences, and its later correction is difficult to explain.
+
+Why does it not continue to appear afterward if it has not been contradicted? Because it **perishes**, as the opponent himself admits. If he equates destruction with correction, we answer that destruction is not a cognition denying an object as present in the very locus and circumstances in which it was apprehended. If he holds that without correction the produced silver could not perish, the ordinary rule that a produced thing may perish answers him. Scripture and ordinary reasoning teach:
+
+> जातस्य हि ध्रुवो मृत्युः ।
+>
+> “For one that has been born, death is certain.”
+
+He himself insists that the indefinable silver was **produced**; accordingly its destruction is not surprising.
+
+The author further rejects the supposed creation of such silver because its **cause** cannot be coherently identified: “In nacre.” “How could it?” means that there is no possible account. If silver arises without a cause, the opponent has arrived at the Cārvāka position. Its own nature cannot cause its production; that is contradictory. Nor can bare prior nonexistence cause it, for prior nonexistence is beginningless and would have brought the silver into being earlier. The same objection applies to beginningless ignorance as such, whether taken alone or along with the proposed prior absence.
+
+If instead a **stream of successive ignorances** is alleged, does the opponent accept a particular member of that stream as cause of silver because its causal efficacy has been observed, or merely through speculation? Not because of observation: no such efficacy is established. Nor through speculation: the production of silver is inferred because the cause is thought possible, while that cause is inferred only because the production is supposed to occur. The reasoning is circular. Neither has it been observed that silver was produced there; the cognition “silver” has a different sufficient explanation and thus cannot establish production.
+
+The general scriptural declaration
+
+> इदं सर्वमसृजत ।
+>
+> “He created all this,”
+
+cannot be pressed into proving the creation of imagined silver in nacre. Expressions such as “whatever this is” in that context refer back to entities established by valid means of knowledge. The objection cites the adjacent words
+
+> सत्यं चानृतं च ।
+>
+> “The real and the untrue,”
+
+as though the text directly included unestablished objects. But in this context “untrue” refers to other, changing things. Otherwise the connected declaration
+
+> सत्यमभवत् ।
+>
+> “It became the real,”
+
+and the overall teaching would lose coherence.
+
+The expression “impossible to account for” refers to the indefensibility of ignorance's very nature and alleged operation. If ignorance, though itself impossible to explain, could nonetheless produce some inexplicable *object*, why should it not simply produce a similarly inexplicable **appearance** instead? Even on grounds of simplicity, producing a generally acknowledged erroneous appearance alone is preferable to inventing both such an appearance and an externally produced object of that appearance.
+
+The opponent says that beginningless ignorance may produce silver at that particular time owing to certain auxiliary conditions. The author considers those conditions: “Not the senses and so on.” The phrase includes the defects of the sense organs. Sense organs have never been observed to **produce external objects**; their defects already account for variations in the cognitions generated by them. They should not additionally be postulated as causes of novel material things.
+
+Perhaps the cognition of silver itself assists the production. Which cognition? The recollection of silver previously experienced, a cognition superimposed along with its object, or an ordinary perception caused by its object as in the case of shop silver? The first is rejected by “nor the cognition”: no cognition has been observed to generate a material object of the same kind as its own object. On the other hand, its role in prompting a mistaken apprehension is familiar through ordinary concomitance.
+
+The second is rejected by “for it is produced by that.” Here “by that” is understood as accompanying its object. If the cognition allegedly arises along with its object and yet produces that object, why should the causal order not equally be reversed? The third alternative is refuted by the same words with “by that” expressing the agent or cause: an awareness produced **by** its silver object cannot also produce that object, on pain of mutual dependence.
+
+Another final proposal identifies a universal witnessing consciousness that transforms in appearance into silver cognition; ignorance associated with it then produces the time-bound silver. The same words answer this as well: separate “by that” into “by you” and “not.” The cognition admitted by the opponent as witness-consciousness is beginningless, and therefore cannot itself have been newly produced; it cannot, without an independently established and varying auxiliary cause, account for silver arising at just that moment. No such other cause supported by observed concomitance is available. Thus ends the rejection of the alleged production of indescribable silver (verse 17).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 17, conclusion: Examination of proposed causes**
+
+**Sanskrit root verse (independent Rāmānujīyam Devanāgarī recension; readings require collation with the Kannada print):**
+
+> रूप्यं जातं तदा चेन्न रजतमिति धीरप्रमा स्यादमुष्मिन् कार्यासामर्थ्यमात्रान्न तदिति कथनं कल्पतेऽतिप्रसक्त्यै । शुक्तौ चैतत्तदात्वे कथमिव जनयेद् दुर्घटाऽनाद्यविद्या नाक्षादिस्त्वर्थहेतुर्न च रजतमतिस्सा हि तेनैव जन्या ॥ १७ ॥
+
+**English translation of the root verse:** If real silver had arisen at the place of nacre, the cognition 'This is not silver' would itself be erroneous. Denying its existence solely because it cannot produce silver's ordinary effects proves too much. Nor is an indefinable beginningless ignorance an intelligible cause of a present silver-cognition in nacre while the actual sense conditions are dismissed. The proposed account of illusion is causally incoherent.
+
+
+
+According to certain advocates of non-qualified nondualism, just as the world is posited in connection with its appearance, so the silver in a shell is posited through its presentation in awareness. This is described as *dṛṣṭi-sṛṣṭi-vāda*, the doctrine correlating seeing and creation. Since the appearance of the world belongs to common practical experience, they call the world's reality *vyāvahārika-sattā*, conventional or transactional reality. Since the silver appearing in a shell is presented only to the particular observer, they call it *prātibhāsika-sattā*, merely apparent reality. The existence of the supreme Brahman alone is said to be *pāramārthika-sattā*, ultimate reality. On the strictest version of this position, all that is encountered is mere presentation: the world is created along with awareness of it and is not present where there is no cognition of it.
+
+But this theory conflicts with ordinary experience. It would also require the silver seen in a shell and silver in a shop to have the same status. Just as a word and the thing it denotes are not identical, cognition and the thing cognized are not identical. It is also unreasonable to claim that the distinction between apparent and transactional reality collapses simply because, from the standpoint of the enlightened person, both are appearances. Even a great knower must engage in ordinary dealings; otherwise teaching, the communication of doctrine, and other everyday activities could not be accounted for.
+
+Furthermore every produced thing must have a cause. What cause is supposed to produce silver in the shell? Is it the beginningless ignorance said to produce the world, the senses, or the very experience of shell-silver? If beginningless *avidyā*, notwithstanding its supposed extraordinary powers, causes this silver, why did it not do so before, and why should the production take place precisely now? The verse uses the epithet “difficult to reconcile” (*durghaṭā*) ironically, pointing to the lack of an established reality corresponding to the alleged ignorance.
+
+The sense organs are instruments for knowing things, not instruments that bring external things into existence. Nor can the cognition of shell-silver itself produce the silver, since on the opponent's own account the cognition must arise from the silver that is its object. To make each cause the other would establish mutual dependence (*anyonya-āśraya*). The theory that indefinable silver is newly produced in the shell is therefore unacceptable.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.17 — Advaita cannot explain the production of an indefinable silver in the shell**
+
+**Sanskrit mūla**
+
+> रूप्यं जातं तदा चेत्, न रजतमितिधीः अप्रमास्यादमुष्मिन्  
+> कार्यासामर्थ्यमात्रात् न तदिति कथनं कल्पतेऽतिप्रसक्तयै ।  
+> शुक्तौ चैतत् तदात्वे कथमिव जनयेत् दुर्घटानाद्यविद्या  
+> नाक्षादिस्त्वर्थहेतुः न च रजतमतिः साहि तेनैव जन्या ॥ १७ ॥
+
+**English translation of the verse**
+
+If silver is actually produced there at the time of the illusion, the later cognition “this is not silver” would itself be false. One cannot say that it is “not silver” merely because it is incapable of performing silver's ordinary functions, for that would lead to excessive consequences. And how could beginningless avidyā, however wondrous its capacity, produce this silver in the shell at that particular moment? The senses and the like do not produce objects, and the cognition of silver cannot produce it either, for that cognition itself is produced by that very object.
+
+**English translation of the commentary**
+
+The preceding verse showed that the alleged “indefinability” of the illusory object cannot be established. The present verse asks how the Advaitin can explain the production of the supposedly indefinable silver that is said actually to arise in the shell at the moment of illusion.
+
+The Advaitin may say: immediately before the cognition **इदं रजतम्**, “this is silver,” an indefinable silver is produced in the shell; the cognition then apprehends that newly produced silver. Thus there is no problem.
+
+Svāmi replies that, if silver has really been produced there, the later correcting cognition **अमुष्मिन् न रजतम्**, “there is no silver here,” would become false. How can a cognition denying silver be veridical when silver has in fact arisen there?
+
+The opponent says: silver has arisen, but it is incapable of performing the practical functions of ordinary silver, such as being made into a vessel. Therefore the later cognition “this is not silver” means “this is not functionally competent silver,” and can still be true.
+
+The reply is that this criterion over-extends. Mount Meru, even if made of gold, may not be available for being fashioned into ornaments. Would one therefore say that Meru is not gold? Functional incompetence for a particular practical use does not deprive something of its identity as silver or gold. If an entity called silver has really arisen in the shell, then it remains silver even if unusable for ordinary purposes. The later cognition “there is no silver here” would therefore still be false.
+
+The Advaitin then appeals to avidyā: avidyā has an inconceivable power to accomplish what ordinary reasoning cannot explain; it can therefore produce this indefinable silver immediately before the illusion.
+
+Svāmi asks how even such a “wonder-working” beginningless avidyā could produce the silver without auxiliary causes. The word **दुर्घटा** can signify possessing a strange or extraordinary power, or being beyond ordinary rational explanation; but merely invoking this expression does not supply the missing causal structure.
+
+The opponent proposes the senses and their defects as auxiliaries of avidyā.
+
+But the senses are nowhere observed to produce their objects. Defects of the senses may contribute to an aberrant cognition; they do not manufacture the external object. Hence the senses and their defects cannot serve as productive auxiliaries for avidyā's creation of an indefinable silver.
+
+Could the cognition of silver itself produce the silver? Here several possibilities must be distinguished. Is the cause a memory of previously experienced silver? Or is it a cognition that, together with its object, is itself projected by avidyā? Or is it an ordinary object-generated cognition comparable to the cognition produced by real silver in a marketplace?
+
+If the first is intended, a memory of silver cannot produce an indefinable silver. Nowhere is a cognition observed to create a new object similar to its own remembered object. A memory of marketplace silver does not manufacture another silver resembling the silver remembered.
+
+If the cognition projected together with its object is said to produce that object, the explanation is circular: both the cognition and the object are themselves projected by avidyā. If cognition can produce the object, why may one not equally say the object produces the cognition? The same difficulty affects the third alternative. If the object produces the cognition and the cognition produces the object, there is mutual dependence (*anyonyāśraya*).
+
+The Advaitin may refine the account: witness-consciousness (*sākṣi-caitanya*) undergoes an apparent transformation as the silver-cognition, and avidyā qualified by that cognition produces the indefinable silver at that particular moment.
+
+The same difficulty remains: how does a cognition of silver become the cause of silver? Further complications arise from the Advaita account of the witness as consciousness conditioned by an adjunct (*upahita-caitanya*). The word **अनादि**, “beginningless,” in the verse also presses a temporal objection: if avidyā is beginningless, why does it produce this silver only at one particular time? Why did it not produce it earlier?
+
+Hence the position that an indefinable silver is actually produced in the shell and becomes the object of the cognition “this is silver” is untenable.
+</details>

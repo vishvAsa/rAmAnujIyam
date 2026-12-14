@@ -205,3 +205,70 @@ title = "054 नैरन्तर्यं विभूनामपि"
 [[बाधकाभावाच|बाधकाभावाच् च]] युक्त एवायम् अज-संयोगः इति ॥  
 इति अज-संयोग-निरूपणम् ॥ ५४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.414. Guṇa-sara, verse 54**
+
+**Mūla — Devanāgarī**
+
+> नैरन्तर्यं विभूनामपि भवति ततोऽन्योन्ययोगोऽपि योग्यः  
+> केचित्तं हेत्वभावाञ्जहति विहतिकृन्नित्यधीकल्पने तत् ।  
+> स्याद्वा तत्सिद्ध्यसिद्ध्योरनुमितिरपटुर्बाधहानेर्विपक्षे  
+> शास्त्रैरन्यद्विभुः स्यात् परधृतमपृथक्सिद्धिरेवं ततोऽस्य ॥ ५४ ॥
+
+**Translation of the verse**
+Even all-pervasive entities may have no interval between them, and therefore their conjunction is possible. Some deny their conjunction for want of a producing cause; but this reasoning conflicts with their own acceptance of eternal cognition. Even if an inference for beginningless conjunction were inconclusive, its contrary is not established. Scripture establishes the supreme all-pervasive reality as the support of other things, and their inseparable dependence on it is thereby known.
+
+**Translation of Vedānta Deśika's commentary**
+Kaṇāda and his followers admit conjunction in general but deny conjunction between all-pervasive entities. The author challenges this exclusion. When things are without an interval, their mutual conjunction is intelligible; all-pervasive entities likewise have no intervening gap and are therefore fit for conjunction. The opponents deny it because, they say, no causal source exists: conjunction is normally produced by movement of one relatum, movement of both, or another conjunction, none of which is available for two all-pervasive things. Deśika answers through the parallel of the opponents' own theory of eternal divine cognition. When rival thinkers object that the Lord's cognition cannot exist without a producing cause, they reply that only a *produced* cognition needs a cause; eternal cognition does not. The same answer is available for a beginningless conjunction. Absence of the causes of generated conjunction can exclude a generated conjunction, not an eternal conjunction which requires no originating event. Supposing someone asks what independently proves such a conjunction, the author permits for argument's sake that the proposed inference from uninterrupted adjacency may or may not be conclusive: without a compelling proof to the contrary, impossibility has not been established. More importantly scripture speaks of the all-supporting supreme abode known as Viṣṇu, as in **“सर्वाधारं धाम विष्णुसंज्ञम्”**—“the abode called Viṣṇu, the support of all.” Being the support of the entire universe signifies the world's existence inseparably dependent upon the Supreme. Thus scriptural testimony establishes a genuine relation even among what is all-pervasive. A beginningless connection of this kind is not contradicted by the absence of a separate produced cause.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 54 — Conjunction between two all-pervading entities**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> नैरन्तर्यं विभूनामपि भवति ततोऽन्योन्ययोगोऽपि योग्यः केचित्तं हेत्वभावाज्जहति विहतिकृन्नित्यधीकल्पने तत् । स्याद्वा तत्सिद्ध्यसिद्ध्योरनुमितिरपटुर्बाधहानेर्विपक्षे शास्त्रैरन्यद्विभुः स्यात् परधृतमपृथक्सिद्धिरेवं ततोऽस्य ॥ ५४ ॥
+
+**English translation of the root verse:** Even all-pervasive entities can lack an intervening separation, so mutual conjunction is possible. Some deny it for lack of a cause, but the argument becomes inconsistent when they construct an eternal cognition. In any case, inference here is inconclusive, whether conjunction is asserted or denied; Scripture and the relation of an inseparably dependent entity must determine the relevant claim.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The issue becomes whether two all-pervasive entities can be conjoined. They cannot have a region of space separating them if both are genuinely pervasive: in that sense they must be without an intervening interval. From this the commentator argues that their mutual conjunction is possible.
+
+The Vaiśeṣika rejects such conjunction because it supposes that conjunction is always produced by motion, while an all-pervasive entity cannot move from one place to another. The reply points out the unwarranted universality of the assumption. An opponent who admits the Lord's eternal knowledge without senses producing it must already concede that not every case of knowledge requires the ordinary temporal production found in our experience. In the same way, a conjunction that is eternal need not arise through newly produced motion.
+
+**Further objection:** Should the conjunction of two pervasive entities be established by inference: 'These two are conjoined, because there is no interval between them'? **Reply:** Here inference alone is not decisive. One must address both the existence of the purported reason and the possibility of defeating it in the counterinstance, and the necessary supporting reasoning is wanting. The argument is inconclusive whether the particular conjunction is affirmed or denied on that basis alone.
+
+In this tradition Scripture supplies the relevant determination: even time, which is pervasive, has the Lord as its ground and support. Therefore an eternal relationship of time to the Supreme must be recognized. This also explains why time is spoken of as inseparably established with respect to the Supreme (*apṛthak-siddha*). The point of the discussion is not that every apparent contact of pervasives is obvious by perception, but that the opponent's motion-based prohibition is not universal and that the particular relationship is established by scriptural testimony.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.54 — Conjunction among all-pervading entities**
+
+**Sanskrit mūla**
+
+> नैरन्तर्यं विभूनामपि भवति ततोऽन्योन्यगोऽपि योग्यः  
+> केचित् तं हेत्वभावाज्जहति विहतिकृन्नित्यधीकल्पने तत् ।  
+> स्याद्वा तत्सिद्ध्यसिद्ध्यो: अनुमितिरपटुः बाधहाने र्विपक्षे  
+> शास्त्रैरन्यत् विभु स्यात् परधृतमपृथक् सिद्धिरेवं ततोऽस्य ॥ ५४ ॥
+
+**English translation of the verse**
+
+Even all-pervading entities are without interval from one another; hence mutual conjunction is appropriate for them. Some reject such conjunction because no producing cause such as motion exists, but that very reasoning would obstruct their admission of eternal cognition in God. Nor can an inference against the conjunction be made decisive when no defeating consideration establishes its absence. Scripture, moreover, teaches all-pervading entities other than the Supreme as sustained by Him; thus their inseparability from Him is established, and with it the required relation.
+
+**English translation of the commentary**
+
+The Naiyāyikas do not admit conjunction between two all-pervading (*vibhu*) entities. Their reason is that conjunction is ordinarily produced by motion, while an all-pervading thing cannot move from one place to another. Svāmi answers that absence of interval, which makes conjunction intelligible, is fully present between all-pervading entities. There is therefore no contradiction in admitting mutual conjunction.
+
+The claim that a produced conjunction requires a prior motion cannot simply be universalized. If one insisted that whatever lacks the familiar productive cause must be absent, the same style of reasoning would create a difficulty for the Naiyāyika's eternal cognition of Īśvara: the ordinary causes of cognition, such as conjunction with mind and senses, do not produce God's eternal knowledge.
+
+Nor does a negative inference settle the issue. If conjunction is already established, an inference cannot remove it merely by appealing to absence of a familiar cause; if it is not otherwise established, such an inference still lacks a decisive defeater of the opposing possibility.
+
+Most importantly, scripture and smṛti teach that all entities are sustained by the Supreme. The commentary cites the sense of statements such as **वासुदेवस्य वीर्येण विधृतानि**, “they are sustained by the power of Vāsudeva,” and the Bṛhadāraṇyaka teaching that under the governance of the Imperishable the sun and moon are held in their courses. Scripture thus establishes all-pervading realities other than the Supreme that are borne and governed by Him. Their absence of separation from Him supports the relevant relation. In this system, besides the Supreme, Śrī, time, and dharmabhūta-jñāna are among the realities spoken of as all-pervading in the appropriate sense.
+</details>

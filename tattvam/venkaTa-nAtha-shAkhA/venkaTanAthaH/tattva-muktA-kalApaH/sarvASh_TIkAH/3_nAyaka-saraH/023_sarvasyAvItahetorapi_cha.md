@@ -967,3 +967,137 @@ iv) मेलुम् मोक्षत्तिल्, शरीरमे क
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.168. Nāyaka-sara, verse 23**
+
+**Mūla — Devanāgarī**
+
+> सर्वस्यावीतहेतोरपि च निरसनं द्रक्ष्यसि स्वप्रसङ्गे  
+> श्रुत्याऽत्र व्याप्तिसिद्धावलमनुमितिभिर्निष्फलस्संप्लवोऽपि ।  
+> तस्मादुल्लोकभूमा स कथमनुमया विश्वकर्ता प्रसिध्येच्छास्त्रानुक्तत्वबाधद्वयपरिहृतये शास्त्रयोनित्वसूत्रम् ॥ २३ ॥
+
+**Translation of the verse**
+
+You will see, in the proper discussion, that purely negative reasons also fail in all their forms. If the relevant invariable concomitance is established from scripture, there is no need for inferences; even the convergence of distinct means of knowledge would be fruitless here. How, then, can that Lord, whose excellences transcend the world, be established as its maker by inference? The aphorism declaring scripture His source is intended to remove both the defect of alleging that scripture tells us nothing new and the defect of contradiction.
+
+**Translation of Vedānta Deśika's commentary**
+
+The opponent may now say: “An inference through positive examples always risks being qualified by a condition present in those examples. In an exclusively negative inference there are no positive examples, so no such condition can arise.” The author responds “every negative reason”; “in its proper discussion” means in the examination of inferential reasons. The intention is to reveal two defects common to such arguments: superfluous qualifications and establishing something other than the intended result.
+
+Take the inference “every product is preceded by an omniscient maker, because it occurs occasionally.” Its negative concomitance might be secured simply by the disappearance of occasional production whenever the presence of any maker is absent. What purpose is served by specifying an omniscient maker? The opponent may say the qualifier prevents an argument from establishing only the already conceded fact that works have makers. But this exposes the same reply which he refused to allow when we used a qualification to avoid a defect in the reason “not produced through a body.” The allegation that removing one defect merely brings a second upon the proponent therefore applies to his own inference. If he deletes “maker” and says “every product is preceded by an omniscient being,” he still need not specify *all*-knowing, for a negative concomitance can be established through the absence of any knowing subject. The same difficulty occurs if he specifies eternal knowledge or similar attributes.
+
+Nor does the qualification successfully avoid the charge of proving something already admitted. Every conscious being knows the meanings of all the words he uses, including the word “all”; otherwise even proving the existence of an all-knower would become difficult by the proposed formulation. If it is said that ordinary persons know “all” only in a general way and not in every particular, the expression “all” includes those particulars too. If the thesis is that a product must have been preceded by someone who directly intuits every object, the result is different from the intended Supreme Lord, since yogins have already been considered possible witnesses of such cognition. If the thesis specifies an *eternally* omniscient person, that added adjective again plays no necessary role in the claimed concomitance. Were its utility grounded independently, the very same principle would vindicate a restrictive condition such as bodily production.
+
+The inference “the Vedas were composed by an omniscient being, because they are Vedas” suffers comparable defects. The negative relationship can be framed by absence of authorship in general or absence of omniscient authorship; in either case the qualifier is not independently established. Moreover the opponent admits that an exclusively negative inference becomes fallacious when appropriate positive examples exist. There are innumerable statements outside the Veda, belonging to the *Mahābhārata*, other remembered traditions, and doctrinal systems, which the opponent attributes to an omniscient author. Such statements also serve, at the beginnings of cosmic cycles, to establish the practices of worldly life and the Veda. But they are not themselves Vedic statements. Calling them Vedic would contradict ordinary usage and the express classification given by great seers. Nor can the opponent formulate some wider class grouping these statements together without circularity, since neither “not composed by an individual self” nor “uttered by God” is independently established. Thus, whether these statements are included among the subjects under dispute or excluded from them, the reason “being Vedic” is inapplicable to these admitted relevant cases and remains a fallacious reason.
+
+Further, the later arguments establishing the eternity of the Veda would themselves contradict the claim that it has been authored. The same objections apply to narrower inferences such as “a pot was made by an omniscient being because it is a pot” or “the Yajurveda was authored by an omniscient being because it is the Yajurveda.”
+
+An opponent may say that the Veda itself establishes the universal concomitance between products and an omniscient agent. People ignorant of the Vedic account—like residents of some remote island who have never learned the name of fire or of Maheśvara—may fail to form the inference, but those acquainted with the Veda can do so. The verse responds “by scripture.” When the very statement employed to establish the concomitance also establishes the Maker, what remains to be learned by inference? If it is replied that different instruments of knowledge may converge on the same reality, the author says “fruitless even as convergence.” Such convergence is meaningful when the second instrument discloses a new aspect of something already known. Otherwise the additional proof merely demonstrates what was established, or else the objection of proving something already established would have to be abolished for every inference.
+
+The author's words “therefore ... how by inference?” sum up the defeat, by representative examples, of all the proposed reasons collected by the Nyāya teacher in the verse:
+
+> कार्यायोजनधृत्यादेः पदात्प्रत्ययतः श्रुतेः । वाक्यात्संख्याविशेषाच्च साध्यो विश्वविदव्ययः ॥
+
+‘The omniscient, imperishable maker is to be inferred from effects, arrangement, sustenance, words, cognition, the Veda, sentences, and special numbers.’
+
+One might object that, even if the cosmological maker could be inferred, the *Śārīraka* would still be authoritative and unassailable concerning the highest reality, supreme good, and final human goal. Why labour to reject the inference? The author answers with “scripture as source.” If inference to a world-maker were admitted, someone convinced of the authority of rival schools might treat scriptural statements such as:
+
+> इदं सर्वमसृजत् । यतो वा इमानि भूतानि जायन्ते ।
+
+‘He created all this’; ‘From which these beings are born,’
+
+as merely repeating what inference had already established. Thinking that such statements need not be investigated if they convey an inferentially known fact—and that any further teaching about a maker that contradicts his inference should be rejected at its foundation—he might neglect the scriptural passages concerning the cause altogether. The refutation is undertaken for the benefit of such a person.
+
+Moreover someone supposing the Maker inferable would, through the different reasons imagined by disputants, confront two kinds of contradiction: abandoning the scripturally established nature of Brahman described in passages concerning His bliss and similar attributes, and imagining an unscriptural maker whose nature is unlike what the Veda reveals. Alternatively the two contradictions are those caused by a contrary instrument of knowledge and by a contrary logical argument, as described earlier. Or they are the defects of the inference itself, since its reason is qualified by an adjunct, and the contrary inference directly denying a maker. Or, yet again, the inferred universal maker would be endowed with an eternal effort and, by the same sort of reasoning, would be conceived as lacking an eternal body and other conditions; this projected being would displace the real scriptural object. The author therefore adds:
+
+> तस्मादेवंविधानेकबाधशङ्कापनुत्तये । नित्यनिर्दोषशास्त्रैकवेद्यत्वमिह सूचितम् ॥
+
+‘Thus, to dispel suspicion of these many kinds of contradiction, it is indicated that He is known uniquely through the eternal, faultless scripture.’
+
+> शब्दप्रमाणके तस्मिन् यथाशब्दं व्यवस्थितिः । सर्वैरनतिलङ्घ्येति न शङ्कातङ्कसंभवः ॥
+
+‘When He is established by verbal revelation, the determinations made in accordance with that revelation cannot be overstepped by anyone; thus no fear of doubt arises.’
+
+Another objection cites a remembered warning:
+
+> विद्याचोरो गुरुद्रोही वेदेश्वरविदूषकः । त एते बहुपाप्मानः सद्यो दण्ड्या इति श्रुतिः ॥
+
+‘A thief of learning, a betrayer of the teacher, and an offender against the Veda and the Lord—these great sinners are said to deserve immediate punishment.’ Does rejecting an inference to God amount to offending against God? No, because He is still established through scripture. Otherwise, since the opponent himself denies that God is available to ordinary perception, his position would likewise make him an offender.
+
+Finally how should we understand the authoritative saying:
+
+> आगमेनानुमानेन ध्यानाभ्यासरसेन च । त्रिधा प्रकल्पयन् प्रज्ञां लभते योगमुत्तमम् ॥
+
+‘By revelation, inference, and the savour of repeated meditation, one who cultivates understanding in three ways attains supreme yoga’? It means that listening, reflection, and meditation are constituents of that attainment. Here reflection (*manana*) means stabilizing what has been learned through auxiliary rational considerations. In that sense it is appropriately called inference because it follows listening. Alternatively “inference” refers to those supporting reasons themselves, as recalled in:
+
+> यस्तर्केणानुसन्धत्ते ।
+
+‘He who investigates by reasoning.’ Reasoning and inference are sufficiently close that their names are sometimes exchanged. Thus ends the refutation of inference as an independent means of establishing God (verse 23).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 23 — Exclusively negative inference and reliance on scripture (scans 207–208)**
+
+Perhaps the proponent will avoid the problematic positive examples by employing a **purely negative inference** (*kevala-vyatirekin*): wherever there is no maker, there is no effect; the universe is an effect; therefore it must have a maker. The commentator replies that the general difficulties of such purely negative reasons are treated elsewhere in the work, and invoking this form does not cure the defects already identified in the supposed maker–effect connection.
+
+Another proposal takes the **scriptural declaration of the creator** as the basis for the invariable relation required by inference. For example, scripture teaches that beings arise from the ultimate principle:
+
+> **यतो वा इमानि भूतानि जायन्ते।**
+>
+> “From which, indeed, these beings are born.”
+
+But if the Veda has already established the Supreme as creator, it has itself performed the relevant work of establishing him. An argument which uses the scriptural assertion of cosmic origin as its indispensable premise cannot reasonably claim to be a **self-sufficient proof independent of revelation**. It does not follow from this that one and the same reality can never be known by more than one means of knowledge. The philosopher recognizes the difference between views according to which knowledge-sources overlap (*pramāṇa-saṃplava*) and those assigning them sharply separate domains (*pramāṇa-vyavasthā*). A person may gain confidence in a known object through multiple mutually compatible considerations. The specific point here is that a cosmological inference **cannot establish a distinctly divine maker where scripture has been excluded from its premises**. The discussion continues into the next verse.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.23 — A merely negative inference does not rescue the proof of Īśvara**
+
+**Sanskrit mūla**
+
+> सर्वस्यावीतहेतोरपि च निरसनं द्रक्ष्यामि स्वप्रसङ्गे  
+> श्रुत्यात्र व्याप्तिसिद्धावलं अनुमितिभिः, निष्फलः संप्लवोऽपि ।  
+> तस्मादुल्लोकभूमा स कथमनुमया विश्वकर्ता प्रसिद्ध्येत्  
+> शास्त्रानूक्तत्वबाधद्वयपरिहृतये शास्त्रयोनित्वसूत्रम् ॥ २३ ॥
+
+**English translation of the verse**
+
+The rejection of every merely negative reason will be shown in its proper place. If the required pervasion here is established from revelation, then inference is superfluous; even the convergence of several means of knowledge would add nothing unless a new feature were disclosed. How, then, can the creator of the universe, whose greatness exceeds that of worldly selves, be established by inference? The sūtra “because scripture is the source” serves precisely to avoid both the fault of making scripture a mere repetition and the opposing faults that would arise if Brahman were treated as independently inferable.
+
+**English translation of the commentary**
+
+The previous verse criticized an affirmative inference by pointing out that the characteristics of the positive example threaten to be transferred to the inferential subject. A logician may reply that this problem does not affect a *kevala-vyatirekin* inference, an inference based only on negative concomitance - the relation between the absence of the probandum and the absence of the reason - because such an inference has no positive example from which unwanted characteristics can be transferred. This verse answers that defense.
+
+**Syntactical explanation.** Svāmi says that the rejection of **सर्वस्य अवीतहेतोः**, every merely negative inferential reason, will be shown **स्वप्रसङ्गे**, in the proper discussion of inferential reasons in the Buddhi-sāra. If **श्रुत्या व्याप्तिसिद्धिः**, the requisite pervasion for the present proof of Īśvara is established through the Veda, then **अनुमितिभिः अलम्**, there is no need for inference. Even **प्रमाणसंप्लव**, the application of more than one means of knowledge to the same object, is **निष्फलः**, fruitless here if the second means reveals nothing new. Therefore, how could **उल्लोकभूमा विश्वकर्ता**, the creator of the universe whose greatness transcends worldly jīvas, be independently established by inference?
+
+The Brahmasūtra **शास्त्रयोनित्वात्**, “because scripture is the source [for knowledge of Brahman],” is intended to avoid two defects: first, that scripture would become a mere reiteration (*anuvāda*) of something already known through inference; and second, the opposing difficulties that follow from treating Brahman as either independently inferable or inferentially refutable.
+
+A *kevala-vyatirekin* inference is one in which the relevant negative relation alone is available, without a *sapakṣa*, a familiar positive example in which both reason and probandum are jointly observed. In the smoke-fire inference, for example, a kitchen is a positive example. A purely negative inference lacks such an example. The logician therefore says: “Your previous objection depended on importing the features of the positive example into the subject. That cannot happen here, because there is no positive example.”
+
+Svāmi's broader response is that there is no ultimately acceptable *kevala-vyatirekin* reason of the required sort; the issue will be treated in detail in the Buddhi-sāra. Even before that full discussion, the proposed proof of Īśvara remains defective.
+
+Consider an inference such as: “Every effect is preceded by an omniscient maker because it is non-eternal.” To use only negative concomitance, one would have to know the relation between the absence of “being preceded by an omniscient maker” and the absence of non-eternality. But the qualification “omniscient” itself creates difficulty. In the expression **सर्ववित्कर्तृपूर्वकत्वम्**, being preceded by an omniscient maker, the word “omniscient” is not independently established from the inferential examples. One can even frame absurd parallel inferences such as **घटः सर्वज्ञकर्तृकः घटत्वात्**, “a pot has an omniscient maker because it is a pot.” Thus the negative form does not magically supply the missing content.
+
+More fundamentally, an omniscient creator is known only from scripture. If the opponent says, “The Veda first establishes the omniscient Īśvara, and therefore the *sādhya* is familiar enough for us to grasp the required pervasion,” then the inference becomes pointless. The Lord has already been established by the Veda.
+
+**Question.** An object already known through one means of knowledge can still become the object of another means of knowledge. This is called **प्रमाणसंप्लव**, convergence of means of knowledge. Bhagavān Himself says **कथयन्तश्च मां नित्यम्**, “continually speaking of Me.” Why may Īśvara not be known both through scripture and inference?
+
+**Answer.** A second means of knowledge is useful only if it reveals some feature not already known through the first. Otherwise the inferential attempt suffers the defect of **सिद्धसाधन**, proving what is already established. In the case of Īśvara, no attribute that is unavailable from scripture can legitimately be added through the proposed inference. Thus the inference is epistemically idle.
+
+The detailed criticisms applied here to the reason “being an effect” can likewise be extended to the other reasons listed by Udayanācārya in the *Nyāyakusumāñjali* verse:
+
+> कार्यायोजनधृत्यादेः पदात् प्रत्ययतः श्रुतेः ।  
+> वाक्यात् संख्याविशेषाच्च साध्यो विश्वविदव्ययः ॥
+
+Svāmi examines one representative portion and lets it stand for the rest, according to the **स्थालीपुलाकन्याय**, the maxim that one tests a small sample of rice from the pot to determine whether the whole is cooked.
+
+The expression **उल्लोकभूमा** in the verse indicates Bhagavān's qualities, such as omniscience, which exceed the capacities of worldly selves; **विश्वकर्ता** emphasizes that what is being sought is the creator of the entire universe. Such a Lord is not reached by the proposed inference.
+
+Finally, the sūtra **शास्त्रयोनित्वात्** is not redundant. If Brahman were first independently known through inference and scripture merely repeated that already-known fact, scripture would incur the defect of being an unnecessary *anuvāda*. The Mīmāṃsā principle is **अप्राप्ते हि शास्त्रमर्थवत्** - scripture has genuine purpose when it communicates what is not otherwise obtained. Hence the sūtra teaches that scripture itself is the distinctive means of knowledge for Brahman.
+</details>

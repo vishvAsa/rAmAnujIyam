@@ -175,3 +175,85 @@ title = "007 बाह्येऽर्थे बौद्धतोकाः"
 (न्या. कु. १) इति चाहुः ॥  
 इति अद्रव्य-वर्गस्य सर्वश्वतम्[[??]] ॥ ७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.367. Guṇa-sara, verse 7**
+
+**Mūla — Devanāgarī**
+
+> बाह्येऽर्थे बौद्धतोकाः किल जननजराभङ्गरूपान् विकारानाद्यन्तौ चित्तचैत्तेष्वपि जगदुरमी तत्स्वरूपं न वा स्युः ।  
+> पूर्वस्मिन्नक्रमः स्यादुपरि तु न कथं तस्य धर्मास्त एते  
+> तन्मिथ्यात्वे तु नित्यं निखिलमपि भवेत्तुच्छमेवान्यदा स्यात् ॥ ७ ॥
+
+**Translation of the verse**
+Some Buddhist authors assign to external things the three modifications of arising, decay and dissolution, while assigning only the first and last to minds and their associated states. Are these modifications the things' very natures or properties of them? In the first case they could not occur in succession; in the second they are attributes of a bearer, precisely what was denied. If all those modifications are declared unreal, everything would be eternally fixed—or else nothing would ever exist.
+
+**Translation of Vedānta Deśika's commentary**
+Some authors resembling Buddhists assert that external things undergo three modifications—**birth, aging and destruction**—whereas mental cognition and its associated psychological states are subject to just two—**birth and destruction**. We must ask whether these various changes are the thing's **own intrinsic essence** or instead attributes pertaining to it.
+
+On the first alternative birth, aging and destruction could not occur successively. Something's essence does not first exist as one essential act of birth, then as a second essential act of aging, then as a third essential act of destruction. To turn intrinsic nature into a temporal series in this way conflicts with its being the single intrinsic nature of the thing. On the second alternative the opponent himself accepts the **relation of attribute and bearer** (*dharma–dharmin-bhāva*) which was supposed to be rejected. This is the force of “In the latter case.”
+
+If, to escape both alternatives, the opponent claims that birth and similar changes are **unreal**, Deśika responds that an object without birth, alteration or cessation must either be eternally present or never present at all. He cites the argument:
+
+> नित्यं सत्त्वमसत्त्वं वाऽहेतोरन्यानपेक्षणात् । अपेक्षातो हि भावानां कादाचित्कत्वसंभवः ॥
+>
+> “A thing must either always exist or never exist if it depends on no cause or other condition. For it is dependence that makes the occasional existence of things possible.”
+
+Here the absence of a cause is mentioned as including **absence of generation**; a cause functions precisely in connection with a coming-to-be. If every account of origination and cessation is only illusory, there is no intelligible distinction between always being and never being. There can no longer be an occasion when the thing exists rather than another when it does not. Thus, without admitting real conditions or properties, the opponent cannot explain temporally occurring entities. This concludes the argument that all schools must acknowledge a genuine category of non-substantial modifications (7).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 7: The Buddhist account of birth, aging, and cessation**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> बाह्येऽर्थे बौद्धतोकाः किल जननजराभङ्गरूपान् विकारानाद्यन्तौ चित्तचैत्तेष्वपि जगदुरमी तत्स्वरूपं न वा स्युः ।  
+> पूर्वस्मिन्नक्रमः स्यादुपरि तु न कथं तस्य धर्मास्त एते तन्मिथ्यात्वे तु नित्यं निखिलमपि भवेत्तुच्छमेवान्यदा स्यात् ॥ ७ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Buddhists speak of the transformations of external objects as birth, aging, and destruction, and similarly speak of beginnings and endings in mind and mental factors. Are these identical with the things themselves, or not? Identity destroys the required temporal order; distinctness makes them properties of those things. If the transformations are false, everything would perpetually collapse into nothingness.
+
+
+Buddhist accounts of external things speak of birth, aging, and destruction; of inner cognition and associated mental factors they speak of origination and cessation. Are these processes identical with the momentary entities or distinct from them?
+
+If birth, aging, and destruction are each identical with a thing's very essence, then the distinct stages ought not to occur successively: the allegedly identical processes would be present together. The recognizable sequence of arising, development, and cessation would be inexplicable. If, alternatively, the processes are different from the entities to which they pertain, what prevents them from being accepted as attributes or determinations of those entities? The latter view grants precisely the kind of distinction being rejected.
+
+**Objection.** These changes are unreal appearances and cannot therefore qualify things in the ordinary sense. **Reply.** If origination and destruction are simply false, an apparent transient entity would become eternal in the relevant sense: nothing real would come into being or perish. If one also denies the reality of eternality and every other possible property, the supposed thing is left no more existent than the horn of a hare. A doctrine that continues to speak of real entities cannot consistently deprive them of every determinant. The distinction of substance and non-substance is required.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.7 — Buddhist transformations imply a property-bearer distinction**
+
+**Sanskrit mūla**
+
+> बाह्यार्थे बौद्धतोकाः किल जननजराभङ्गरूपान् विकारान्  
+> आद्यन्तौ चित्तचैत्तेष्वपि जगदुरमी तत्स्वरूपं न वा स्युः ।  
+> पूर्वस्मिन् न क्रमः स्यादुपरि तु न कथं तस्य धर्मास्त एते  
+> तन्मिथ्यात्वे तु नित्यं निखिलमपि भवेत् तुच्छमेवान्यदा स्यात् ॥ ७ ॥
+
+**English translation of the verse**
+
+The immature Buddhists speak of transformations such as origination, aging, and destruction in external objects, and of beginning and end even in mind and mental factors. Are these transformations identical with the thing's own nature or different from it? If identical, no ordered succession could obtain; if different, why are they not properties of that thing? If these transformations are unreal, everything would become eternal - or otherwise everything would be sheer nonentity.
+
+**English translation of the commentary**
+
+Svāmi argues that Buddhists too are forced to accept a distinction between a bearer and its states. Buddhists classify external objects into the four elements and into compounded products such as pots. They then speak of origination, alteration or aging, and destruction in such external things. In the internal series of *citta* and *caitta*, mind and mental factors, they at least speak of arising and cessation.
+
+The question is whether origination, aging, and destruction are simply identical with the entity's own nature or distinct from it. If they are identical with its essence, there is no reason for a temporal order such as origination first and destruction later. Since the “nature” would be one and the same, destruction might as well precede origination. The very notion of sequential transformation would lose its basis.
+
+If, on the other hand, these transformations are distinct from the object's essence, then they are precisely properties or states of that object, and the distinction between *dharma* and *dharmin* has been admitted.
+
+A Buddhist might instead say that the transformations are merely false constructions. But then actual origination and destruction would not occur, and objects would in effect be eternal. If one also refuses to grant enduring objects, the remaining alternative is sheer nonbeing. Thus the denial of real property-bearer structure leaves the Buddhist with either unwanted permanence or nihilism.
+
+The expression **बौद्धतोकाः** literally means “Buddhist children,” i.e. immature Buddhists; *toka* is given by the lexicons as “child.” The commentator notes a textual point: **अथवा** may be preferable in one place to the transcript's **अन्यदा**. The general dilemma resembles the Nyāyakusumāñjali formulation:
+
+> स्यादेव न स्यादेव न तु कदाचित् स्यात्
+
+“It must either be, or not be; it cannot be merely indeterminate at will.”
+
+The *Sarvārthasiddhi* explains the alternative in terms of one time at which the object exists and another at which it does not. In every formulation the conclusion is the same: real change presupposes real qualifying states.
+</details>

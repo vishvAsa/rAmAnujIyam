@@ -580,3 +580,138 @@ title = "031 प्रत्यक्षादित्रयं च"
 किं ते न विभज्यन्त [[इत्यलाह|इत्य् आह]] "येषाम्" इति ।  
 अयं [[भाव|भावः]] --
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.256. Buddhi-sara, verse 31**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्षादित्रयं च स्मृतिरिति च मतिः श्रुत्यभीष्टा चतुर्धा  
+> प्रत्यक्षं त्वत्र साक्षात् प्रतिपदनुमितिर्व्याप्यतो व्यापके धीः ।  
+> शाब्दी वाचाऽर्थबुद्धिः स्मृतिरपि कथिता संस्क्रियामात्रजा सा  
+> येषामिष्टाऽन्यथाधीः पृथगभिदधिरे तैरिहान्येऽपि भेदाः ॥ ३१ ॥
+
+**Translation of the verse**
+
+Cognition is accepted in scripture as fourfold: the three beginning with perception, together with memory. Here perception is immediate apprehension; inference is knowledge of the pervader through what is pervaded; verbal cognition is understanding meaning from an utterance; and memory is cognition generated solely from a retained impression. Those who accept erroneous apprehension of something otherwise have also distinguished further varieties of cognition.
+
+**Translation of Vedānta Deśika's commentary**
+
+In connection with dividing valid from invalid means of knowledge, the alternatives maintained by different authors concerning erroneous cognition have now been answered. The author proceeds to present the fourfold classification of cognition accepted by scripture and other authorities: “The three beginning with perception.” Scripture declares:
+
+> स्मृतिः प्रत्यक्षमैतिह्यमनुमानं चतुष्टयम् ।
+
+“Memory, perception, received testimony, and inference constitute a fourfold group.” Here *aitihya* means cognition arising from words, as required by the context. The blessed Manu likewise says:
+
+> प्रत्यक्षमनुमानं च शास्त्रं च विविधागमम् ।  
+> त्रयं सुविदितं कार्यं धर्मसिद्धिमभीप्सता ॥
+
+“One desiring to establish dharma must properly understand the three: perception, inference, and scripture in its various transmitted forms.” Memory produced by these is not separately mentioned there because it follows them and establishes no additional object beyond what they make available. The verse defines the four in its last two quarters, in their stated order.
+
+“Here” means among these four. Perception is the apprehension of something immediately. “Immediacy” is the condition of being cognition that does not have the nature of inference, verbal cognition, or memory. The definition therefore also extends to the attribute-knowledge of liberated selves and others, and to knowledge of the substantive self. Defining immediacy merely as clarity would both exclude what should be included and include what should be excluded: in deep sleep and similar conditions the self manifests indistinctly, while even indirect knowledge has a lucid aspect insofar as it manifests something. To define immediacy as a special degree of clarity is no improvement, since the degree cannot be reliably determined.
+
+An opponent asks whether cognitions produced through inference and similar means are immediate with respect to themselves. If yes, how can they be “immediate” when produced by a sign or by speech, given that the definition of immediacy denies such production? One cannot say that such cognitions have no cause; that would make them beginningless. Nor is it credible to say that one and the same partless cognition is produced newly in respect of its object but is beginningless in respect of another portion of itself. If, on the other hand, these cognitions are not immediate even with respect to themselves, then perceptual cognition too should fail to be perceptual with respect to itself. There is no observable intrinsic difference between a cognition produced by a sense organ and one produced by a sign or utterance in this regard.
+
+We answer as follows. Such a question would be appropriate against those who state:
+
+> सर्वविज्ञानहेतूत्था मितौ मातरि च प्रमा ।  
+> साक्षात्कर्तृत्वसामान्यात् प्रत्यक्षत्वेन संमता ॥
+
+“Because of a common capacity to make things immediately manifest, cognitions arising from causes of knowledge, whether concerning what is measured or the measurer, are reckoned as perception.” It does not, however, apply to those who classify inferential and related cognition as indirect simply because they arise from a known instrument of cognition or from an impression, without first dividing their nature into an apprehension of self and an apprehension of object.
+
+Other thinkers maintain that, just as in illusion a single cognition can be true in one respect and false in another, immediacy and indirectness may belong to different aspects of the same cognition. Yet anyone who has failed to define immediacy cannot plausibly insist that directness within a single cognition is compatible with indirectness. This is expressed in verses:
+
+> अन्ये तु भ्रमसंवित्तौ सत्यासत्यार्थते यथा ।  
+> प्रत्यक्षत्वपरोक्षत्वे तथैकत्राहुरंशतः ॥  
+> अनिर्धारितसाक्षात्त्वैरत्र वक्तुं न शक्यते ।  
+> बुद्धावेकत्र साक्षात्त्वं परोक्षत्वाविरोधतः ॥  
+> परोक्षेतरबोधत्वं साक्षात्त्वमिति चेन्मतम् ।  
+> स्वस्य स्वान्यत्ववैघट्यात् साक्षात्त्वाभाव इष्यताम् ॥
+
+“Others say that as cognition in an illusion concerns something true in one respect and false in another, so perception and indirect cognition can coexist in one cognition by aspects. But those who have not determined the meaning of immediacy cannot declare that immediacy within one cognition does not conflict with indirectness. If immediacy is defined as cognition not indirect, let the supposed self-immediacy be abandoned, since a thing's being itself and being other than itself are incompatible.”
+
+Another question is how beginningless cognition can be established as immediate. The answer is that it does not depend upon a producing cause, and scripture is the means of establishing it. Scripture says:
+
+> कर्माध्यक्षस्सर्वभूताधिवासस्साक्षी चेता केवलो निर्गुणश्च ।
+
+“He is the overseer of action, the indwelling abode of all beings, the witness, the conscious one, the solitary one, free from the material qualities.”
+
+Smṛti also states:
+
+> नैव किंचित् परोक्षं ते ।
+
+“Nothing whatever is indirect to you.” Such passages as “He sees without eyes” also establish that he sees all things.
+
+In the verse, “inference” names the item to be defined; “knowledge of the pervader from what is pervaded” is the definition. An inference is a particularized apprehension of an entity generally known as pervading something, brought about through recognition of the pervaded property in the subject. In “verbal,” supply “cognition.” “Through speech” means through a sentence; “understanding an object” means understanding a qualified meaning. “Memory” names the defined category.
+
+One may object that being generated by “an impression alone” is impossible as a definition of memory, because nothing whatsoever is generated by only one cause. If the phrase were taken literally, memory would need neither an occasion that activates the impression nor auxiliary conditions. That cannot be accepted: it would make all kinds of occurrences follow indiscriminately, make the continuing impression generate an uninterrupted stream of memories without intervening cognitions, and exclude deep sleep and similar states. The answer is that “alone” does not exclude universal causes and cooperating conditions. It excludes other *special* causes capable in their own right of producing a separate cognition. Since the mind too is a common cause in the production of cognition, the definition is not defective. The word “alone” also excludes recognition from the class of memory.
+
+One may ask why doubt and other kinds of cognition have not been separately divided here. The reply is given in “Those who accept.” The present fourfold classification proceeds on the thesis that every cognition is, as cognition, directed toward something real. Under the account of apprehending something otherwise, additional varieties such as doubt must also be distinguished; and in order to exclude these from the definitions of perception and the others, the word “valid cognition” should be introduced into the appropriate definitions. Thus ends the division and definition of perception and the other means of cognition (verse 31).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 31: Four kinds of cognition and the means by which they arise**
+
+> **प्रत्यक्षादित्रयं च स्मृतिरिति च मतिः श्रुत्यभीष्टा चतुर्धा**  
+> **प्रत्यक्षं तत्र साक्षात्प्रतिपदनुमितिर्व्याप्यतो व्यापके धीः ।**  
+> **शाब्दी वाचार्थबुद्धिः स्मृतिरपि कथिता संस्क्रियामात्रजा सा**  
+> **येषामिष्टान्यथाधीः पृथगभिदधिरे तैरिहान्येऽपि भेदाः ॥ ३१ ॥**
+>
+> **Translation.** Cognition is fourfold as accepted in scripture: the three beginning with perception, and memory. Perception manifests its object directly; inference is awareness of the pervading term on the basis of what is pervaded; verbal cognition is knowledge of meaning through words; memory is said to arise from a retained impression alone. Those who accept cognition of something otherwise than it is have made additional classifications.
+
+Having completed the consideration of theories of error, the author explains the division and characteristics of knowledge. The four kinds are perception (*pratyakṣa*), inference (*anumāna*), verbal cognition (*śābda*), and memory (*smṛti*). The commentary appeals to a traditional scriptural enumeration which includes perception, received report and inference, in order to support the relevant fourfold treatment.
+
+Perception is cognition which directly presents an object through the senses. Inference is knowledge of the pervading property (*vyāpaka*, the property to be proved) obtained through knowledge of something pervaded (*vyāpya*, the sign or inferential reason) together with the relation between them. For example, when one reasons, “The hill has fire, because there is smoke,” smoke is the pervaded term, and fire the pervading property known from it.
+
+Verbal cognition is knowledge of a meaning arising through speech, in accordance with learned word meanings and their connections. Memory is cognition arising solely from a retained impression left by an earlier experience.
+
+**Question.** Where are doubt, error, and similar cognitive states included?
+
+**Reply.** Those logicians who accept *anyathā-khyāti* distinguish three varieties of cognition that are not veridical: doubt, error, and hypothetical reasoning (*tarka*). In the present doctrine of *akhyāti*, doubt and related occurrences do not constitute one independently qualified cognition. They are therefore analyzed within the four principal kinds already described. There is no need to multiply the basic classes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.31 — The four principal kinds of cognition**
+
+**Sanskrit mūla**
+
+> प्रत्यक्षादित्रयं च स्मृतिरिति च मतिः श्रुत्यभीष्टा चतुर्धा  
+> प्रत्यक्षं त्वत्र साक्षात् प्रतिपत् अनुमितिः व्याप्यतो व्यापके धीः ।  
+> शाब्दी वाचाऽर्थबुद्धिः स्मृतिरपि कथिता संस्क्रियामात्रजा सा  
+> येषामिष्टान्यथाधीः पृथगभिदधिरे तैरिहान्येऽपि भेदाः ॥ ३१ ॥
+
+**English translation of the verse**
+
+Cognition is accepted by scripture as fourfold: perception, inference, verbal cognition, and memory. Of these, perception is immediate apprehension; inference is cognition of the pervader through the pervaded; verbal cognition is cognition of a meaning through words; and memory is cognition produced by a latent impression alone. Those who accept a distinct erroneous cognition such as *anyathā-dhī* have separately stated still other divisions here.
+
+**English translation of the commentary**
+
+From verse nine through verse thirty of this sāra, Svāmi treated erroneous cognition in detail. He now turns to the number of recognized kinds of cognition and their definitions.
+
+**Syntactical explanation.** Cognition is fourfold: the three beginning with perception—perception, inference, and verbal cognition—together with memory. This fourfold division is approved by scripture. Among them, perception is direct or immediate apprehension. Inference is cognition of a pervader (*vyāpaka*) from its pervaded sign (*vyāpya*). Verbal cognition is cognition of a meaning produced by a word or sentence. Memory is cognition produced solely by a latent impression (*saṃskāra*). Those who accept *anyathā-khyāti* as a separate erroneous cognition enumerate still further varieties, but such varieties are ultimately included under the principal categories already stated.
+
+The commentator cites the scriptural statement:
+
+> स्मृतिः प्रत्यक्षमैतिह्यम् । अनुमानश्चतुष्टयम्
+
+“Memory, perception, traditional/verbal testimony, and inference—these are the four.”
+
+Thus four kinds of cognition are spoken of. Perception is cognition obtained directly through the relation of the sense-organs with their objects. Inference is cognition of a pervader such as fire from a pervaded sign such as smoke. A *vyāpya* is that which does not occur without the other; the latter is the *vyāpaka*. Smoke is the pervaded sign and fire the pervader.
+
+Cognition of meaning arising from words is *śābdabodha*, verbal cognition. Memory is cognition produced solely from a latent impression generated by a previous experience, without requiring a fresh operation of the external sense-organs.
+
+Our tradition does not admit *anyathā-khyāti* as a separate kind of cognition. Those who do accept it additionally speak of doubt, hypothetical reasoning (*tarka*), and other varieties. In our system these are included within the four broad kinds just stated. Even in rival systems they are subvarieties rather than wholly independent epistemic genera.
+
+Memory does not have an independent status as a *pramāṇa*, a means of fresh valid knowledge. The Manusmṛti therefore speaks only of three principal pramāṇas:
+
+> प्रत्यक्षमनुमानं च शास्त्रं च विविधागमम्
+
+“Perception, inference, and scripture consisting of the various transmitted teachings.”
+
+The fourfold division here is a division of cognitions, not a claim that all four are independent sources of previously unacquired valid cognition.
+</details>

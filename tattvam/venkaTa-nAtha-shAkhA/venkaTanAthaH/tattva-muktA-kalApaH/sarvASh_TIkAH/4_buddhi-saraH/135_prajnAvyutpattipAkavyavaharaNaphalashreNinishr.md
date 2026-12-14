@@ -180,3 +180,92 @@ title = "135 प्रज्ञाव्युत्पत्तिपाकव�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.360. Buddhi-sara, verse 135**
+
+**Mūla — Devanāgarī**
+
+> प्रज्ञाव्युत्पत्तिपाकव्यवहरणफलश्रेणिनिश्रेणिकायामारूढा निष्प्रकम्पा प्रमितिगुणकरालम्बनात्सत्परीक्षा ।  
+> मिथ्यालीकादिशापैरपि न न भवति प्राप्तविस्रम्भसौधा  
+> तत्साह्याद्बाह्यपाटच्चरमुषितमिदं सद्धनं प्रत्यनैष्म ॥ १३५ ॥
+
+**Translation of the verse**
+Sound investigation, climbing the ladder made of the stages of intelligence, instruction, maturity and practical realization, stands unshaken because it rests on the strong supports of valid cognition and its attributes. Having ascended the secure mansion of confidence in its result, it is not destroyed by the curses “illusory,” “unreal,” and the like. With its help we have recovered the genuine treasure of true knowledge, stolen away by thieves standing outside the Vedic teaching.
+
+**Translation of Vedānta Deśika's commentary**
+Having investigated the objects under consideration through the accepted means of cognition, the author now draws the argument to a close with “Intelligence.” The successive developments of intelligence, sound instruction, maturity in understanding and effective practice are likened to **the steps of a ladder**. Investigation climbs that ladder and becomes steady because it rests upon knowledge correctly established, together with the distinguishing excellences that support its reliability.
+
+What is achieved by this investigation? It reaches the secure mansion of trust in the attainment of its intended result. Once there, it cannot simply be destroyed by the formulas “This is unreal,” “This is illusory,” and similar expressions uttered by advocates of illusion and other opponents. Their words are likened to mere curses, because, according to Deśika, they lack an adequate foundation in reasoning. Empty utterances do not overthrow an inquiry established in a secure position.
+
+With the aid of this safeguarded inquiry, we have retrieved the **real wealth of knowledge of truth**, which the author's metaphor says had been stolen by robbers outside the Vedic path. That is the particular fruit of critical examination. Thus concludes verse 135 and the **fourth sara, the Buddhi-sara**, of *Tattva-muktā-kalāpa* together with *Sarvārtha-siddhi*.
+
+> ॥ इति श्रीसर्वार्थसिद्धिसमेते तत्त्वमुक्ताकलापे बुद्धिसरः चतुर्थः ॥ ४ ॥
+>
+> “Thus ends the fourth sara, the Buddhi-sara, of the Tattva-muktā-kalāpa accompanied by the Sarvārtha-siddhi.”
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 135: Conclusion of *Buddhi-sara***
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> प्रज्ञाव्युत्पत्तिपाकव्यवहरणफलश्रेणिनिश्रेणिकायामारूढा निष्प्रकम्पा प्रमितिगुणकरालम्बनात्सत्परीक्षा ।  
+> मिथ्यालीकादिशापैरपि न न भवति प्राप्तविस्रम्भसौधा तत्साह्याद्बाह्यपाटच्चरमुषितमिदं सद्धनं प्रत्यनैष्म ॥ १३५ ॥
+
+
+Right understanding of reality and a grasp of how words convey meaning bring about sound discourse. This dependable practice of understanding is compared to a staircase or ladder, each step resting upon a succession of properly obtained results, leading to the mansion of confidence. The recognized *pramāṇas* are like the supporting handrail for a person ascending that staircase. A serious examination of knowledge should not be shaken by the cries of those who insist, without adequate demonstration, that everything is false or is sheer nothingness.
+
+With the assistance of this inquiry, says the commentator, “we have recovered the excellent treasure” of true understanding that had been taken away by doctrines hostile to the possibility of knowledge. The ascertainment of a knowable object depends upon a means of knowledge: **मानाधीना मेयसिद्धिः** — “Establishment of what is knowable depends upon the means of knowing.” One cannot preserve the object while wholly repudiating valid cognition of it. For this reason the examination of the means of knowledge has achieved an indispensable purpose.
+
+**Here the *Buddhi-sara* concludes.**
+
+---
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.135 — Fruit and summary of Buddhi-sāra**
+
+**Sanskrit mūla**
+
+> प्रज्ञा व्युत्पत्तिपाकव्यवहरणफलश्रेणिनिःश्रेणिकायाम्  
+> आरूढा निष्प्रकम्पा प्रमितिगुणकरालम्बनात् सत्परीक्षा ।  
+> मिथ्यालीकादिशापैरपि न न भवति प्राप्तविस्रम्भसौधा  
+> तत्साह्यात् बाह्यपाटच्चरमुषितमिदं सद्धनं प्रत्यनैष्म ॥ १३५ ॥
+
+**English translation of the verse**
+
+Sound inquiry, having mounted the ladder whose successive steps are true cognition, acquisition of word-meaning, mature reflection, conduct, and fruit, stands unshaken by grasping the hand-like support of valid cognition. Having reached the stronghold of confidence, it is not destroyed even by curses such as “false,” “unreal,” and the like. With its aid we have recovered this true treasure that had been stolen by the robbers of external and rival doctrines.
+
+**English translation of the commentary**
+
+In this concluding verse Svāmi states the essence and fruit of Buddhi-sāra. He says that the treasure of knowledge of reality, which rival doctrines had carried away through false theories of cognition and pramāṇa, has been recovered through sound examination.
+
+The sequence is pictured as a ladder. **Prajñā** is true cognition. **Vyutpatti** is the acquisition of the relation between a word and its meaning. **Pāka** is the ripening of understanding through reflection and careful determination. **Vyavaharaṇa** is the practical conduct and performance of the appropriate means that follow from that settled knowledge. **Phala** is the result, ultimately including the destruction of ignorance. These form successive steps by which inquiry rises.
+
+Sound examination becomes firm because it grasps the “hand” constituted by the quality of true cognition. Once it has reached the fortress or stronghold of confidence, hostile declarations that reality is “false,” “unreal,” or otherwise unknowable can no longer overthrow it.
+
+With the aid of this disciplined examination, Svāmi says, the genuine wealth of *tattva-jñāna* has been recovered from the thieves represented by rival philosophical systems that had obscured it.
+
+The commentator concludes: the meaning of the verse is clear; **with this, Buddhi-sāra is concluded.**
+
+
+---
+
+**Fifth Sāra — Adravya-sāra (Non-substantial Attributes)**
+
+**Tamil exposition by Kāṇiyampākkam Śrī U. Ve. Devanāthācārya, Tirupati**
+
+**Translator's note**
+
+This translation follows the supplied Tamil transcript. The Sanskrit mūla of each verse is retained in Devanāgarī, followed by an English translation and then a complete English rendering of the Tamil commentary. Sanskrit quotations occurring in the commentary are likewise retained in Devanāgarī and translated. Transcript noise such as duplicated verse blocks is omitted. Minor spacing and sandhi normalization in the Devanāgarī is not individually marked when it does not change the reading. Where the transcript explicitly gives no text, that absence is preserved rather than filled from an outside edition.
+
+**Adravya-sāra**
+</details>

@@ -177,3 +177,69 @@ title = "044 अद्रव्येऽप्यस्ति सङ्ख्य
 [[काणादकऌप्तिम्|काणाद-कॢप्तिम्]] अङ्गीकुर्वाणस्य प्राभाकरस्य सङ्ख्यायाम् अपि [[तत्-कूलप्तिर्|तत्-कॢप्तिर्]] [[अङ्गी कार्येत्यर्थः|अङ्गीकार्येत्य् अर्थः]] ॥  
 इति प्राभाकरोक्त-सङ्ख्या-निरासः ॥ ४४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.404. Guṇa-sara, verse 44**
+
+**Mūla — Devanāgarī**
+
+> अद्रव्येऽप्यस्ति संख्याव्यवहृतिबलतस्सा ततोऽन्या गुणादेर्मैवं संख्यासु संख्याव्यवहृतिवदियं स्यात्त्विहोपाधिसाम्यात् ।  
+> नो चेत्प्राप्ताऽनवस्थाव्यवहृतिनियतिस्थापनं तुल्यचर्चं  
+> तस्मात् काणादकॢप्तिर्गुरुमतकथकैर्युक्तमत्रापि सोढुम् ॥ ४४ ॥
+
+**Translation of the verse**
+One may argue that numerical usage applies even to non-substances, so their numbers must be qualities distinct from qualities and the other non-substances themselves. Not so. Numerical usage about numbers themselves arises through the same kind of limiting conditions; otherwise an infinite regress follows. Any proposed restriction of figurative usage can be discussed in exactly the same way. Consequently those who uphold the Kaṇāda theory must accept the parallel objection here as well.
+
+**Translation of Vedānta Deśika's commentary**
+He applies a counter-analogy against a Prābhākara thinker who would add a number-quality beyond what the Vaiśeṣikas themselves accept. The Prābhākara argues that we numerically enumerate qualities and other non-substances, and therefore a number distinct from those qualities must truly belong to them. He replies **“Not so.”** Numbers themselves belong, on the opponent's reckoning, to the class of non-substances. Yet the opponent must also admit numerical language *about numbers*, as in enumerating numbers. This numerical usage cannot require the inherence of one further number-quality in each number, for that would demand another number in the new number, and so without end. As one treats the numerical description of numbers as secondary or conditioned by an adjunct, one can treat the numerical description of other non-substances in precisely that manner. The similarity of the conditions is the ground of the analogy. If the objector insists that literal number belongs to qualities but its application to numbers is secondary, the challenge recurs: why should that special restriction be made in this case rather than the other? The explanation would require the very distinction in dispute. Thus any Prābhākara who relies on the Kaṇāda construction of numerical properties must face the same problem when applying that construction to number itself. The attempt to establish an additional number-quality in non-substances fails.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 44 — The Prābhākara thesis that number is an independent category**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> अद्रव्येऽप्यस्ति संख्याव्यवहृतिबलतस्सा ततोऽन्या गुणादेर्मैवं संख्यासु संख्याव्यवहृतिवदियं स्यात्त्विहोपाधिसाम्यात् । नो चेत्प्राप्ताऽनवस्थाव्यवहृतिनियतिस्थापनं तुल्यचर्चं तस्मात् काणादकॢप्तिर्गुरुमतकथकैर्युक्तमत्रापि सोढुम् ॥ ४४ ॥
+
+**English translation of the root verse:** It is argued that, since numerical expressions apply even to non-substances, number must be something other than qualities. Not so: that usage can be explained by a determining condition, just as numbers themselves can be counted. Otherwise an infinite regress follows; the rival's effort to regulate such usage faces the very same difficulty. Thus followers of the Prābhākara master should consistently tolerate here the sort of construction used by the Vaiśeṣika.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+Having examined the Vaiśeṣika claim that number is an additional quality, the author considers the Prābhākara contention that number must instead be an independent category beyond the class of qualities. Its principal argument is drawn from expressions such as 'one quality' and 'two qualities'. These numerical expressions apply to qualities themselves; yet the opponent holds that a quality cannot be the bearer of another quality. If number exists where qualities cannot bear qualities, number must, it is said, be a separate kind of entity.
+
+The response is to apply the same reasoning to numbers themselves. People say 'one number', and numerical usage therefore applies to number. Does number itself possess yet another numerical entity, and does that higher entity require another in its turn? If the Prābhākara admits that in such cases numerical language rests upon a particular conceptual determination (*upādhi*) rather than a new numerical substance, that same type of explanation is available for speaking of 'one quality' and 'two qualities'. The objection would then establish no new category.
+
+Otherwise an infinite regress (*anavasthā*) follows, for the number of numbers would demand still more numbers. If one attempts to regulate this by stipulating that some numerical usages are literal while others depend on thought, the burden of explaining those restrictions is no different from the one faced in the rival system.
+
+The verse ends with deliberate irony. Prābhākara thinkers elsewhere tolerate constructions associated with Kaṇāda's school, such as special doctrines about relations. They should not insist upon an entirely different ontology of number here without an adequate argument. The commentary states that the closing words are pointed or ironic (*vyaṅgya*), not merely a neutral terminological observation.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.44 — Number need not be a separate category apart from quality**
+
+**Sanskrit mūla**
+
+> अद्रव्येऽप्यस्ति संख्या व्यवहृतिवलतः सा ततोऽन्या गुणादेः  
+> मैवं संख्यासु संख्याव्यवहृतिवदियं स्यात्त्विहोपाधिसाम्यात् ।  
+> नो चेत् प्राप्ताऽनवस्था व्यवहृतिनियतिस्थापनं तुल्यचर्चम्  
+> तस्मात् काणादकॢप्तिर्गुरुमतकथकैर्युक्तमत्रापि सोढुम् ॥ ४४ ॥
+
+**English translation of the verse**
+
+It is argued that since number-usage occurs even with non-substances, number must be a category distinct from qualities. Not so. Just as we speak of number in relation to numbers themselves without positing a further number-quality in each number, the usage concerning non-substances can be explained through an appropriate condition. Otherwise infinite regress follows. Whatever device is used to regulate numerical usage in the case of numbers can equally be used here. Hence the Prābhākara critics may as well tolerate the Vaiśeṣika classification of number as a quality.
+
+**English translation of the commentary**
+
+Prābhākara Mīmāṃsakas object to the Vaiśeṣika doctrine that number is a quality. A quality, they say, must reside in a substance. But we speak of “one color,” “two qualities,” and so forth, where the counted things are themselves non-substances. Therefore number cannot be a quality and must constitute an independent category.
+
+Svāmi rejects the inference. Even the Prābhākara speaks of “one number,” “two numbers,” and so on. Yet he cannot posit a new number inhering in each number, for then that new number would itself have to be countable, producing endless regress.
+
+Accordingly, the Prābhākara must already explain some numerical usages without a separate number-entity residing in the counted item. The commentary gives the explanation in terms of being the object of a particular cognition: the relevant cognition organizes the items as one, two, or many. That is sufficient to ground usage.
+
+The same account can be applied when qualities are counted. Thus the fact that “one” and “two” are predicated of non-substances does not force number to become a separate ontological category. Vaiśeṣika may continue to classify number as a quality where appropriate, while numerical usage concerning qualities is explained through cognition rather than through a further quality inhering in a quality.
+</details>

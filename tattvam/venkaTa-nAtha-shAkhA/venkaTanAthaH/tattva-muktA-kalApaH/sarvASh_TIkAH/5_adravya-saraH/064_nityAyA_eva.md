@@ -180,3 +180,66 @@ title = "064 नित्याया एव"
 तद्-आश्रयत्वात् विज्ञानानन्दयोर् द्रव्यत्वम् एव स्याद् इति भावः ॥  
 इति अद्रव्य-पक्षे नित्य-धी-विषयत्वस्य कार्यत्वानुपपत्तिः ॥ ६४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.424. Guṇa-sara, verse 64**
+
+**Mūla — Devanāgarī**
+
+> नित्याया एव बुद्धेस्स्वयमभिदधतः केचिदद्रव्यभावं  
+> संबन्धं धर्मतोऽस्याः कृतकमकथयन् भूषणन्यायसक्ताः ।  
+> स्वाभीष्टद्रव्यलक्ष्यस्मृतिविरहकृतं नूनमेषां तदेतत्  
+> सौत्रं तल्लक्षणं तैरनुमतमिह च स्याद्धि कार्याश्रयत्वम् ॥ ६४ ॥
+
+**Translation of the verse**
+Some followers of the Bhūṣaṇa position call cognition non-substantial even while declaring it eternal; they then say that its relation to an object is newly produced. Surely they have forgotten their own definition of substance, which admits that being the substrate of a produced effect marks a substance.
+
+**Translation of Vedānta Deśika's commentary**
+The followers of a position associated with the *Bhūṣaṇa* describe knowledge as beginningless or eternal while also insisting that knowledge is not a substance. Yet they assert that its relation to an object is produced, since they teach the manifestation of eternal bliss in liberation. “Manifestation” means that the preexistent knowledge comes at that time into a particular relation with its own eternal bliss. Such a relation was not present before and exists afterward, so it must count as an effect or product. The opponents have thus forgotten the definition of substance which they themselves prefer. On their accepted account, a substance is the inhering or material substrate (*samavāyi-kāraṇa*) of an effect; they also acknowledge that to be such a cause is to be the substrate of something produced. But if the cognition–object relation is a produced reality resting in knowledge and bliss, those very things would qualify as substances under the opponent's own definition. Their simultaneous insistence that cognition is non-substantial is therefore incoherent. Thus the proposal of a newly produced relation as a feature of eternal yet non-substantial knowledge fails.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 64 — Can eternal cognition be merely a quality?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> नित्याया एव बुद्धेस्स्वयमभिदधतः केचिदद्रव्यभावं संबन्धं धर्मतोऽस्याः कृतकमकथयन् भूषणन्यायसक्ताः । स्वाभीष्टद्रव्यलक्ष्मस्मृतिविरहकृतं नूनमेषां तदेतत् सौत्रं तल्लक्षणं तैरनुमतमिह च स्याद्धि कार्याश्रयत्वम् ॥ ६४ ॥
+
+**English translation of the root verse:** Some philosophers who themselves admit that knowledge is eternal nevertheless call it a non-substance, while treating its relation to its objects as produced and assigning it the status of an attribute. This results from forgetting their own accepted definition of substance; the definition found in the sūtra, and accepted even by them, includes being the locus of an effect.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+Some followers of the philosopher called Bhūṣaṇa accept that cognition is eternal, yet still call it a quality rather than a substance. They describe its relation to an object as a newly produced condition arising through an unseen special cause. The author says this classification forgets the very definition of a substance that those thinkers approve.
+
+The relevant definition, associated with Kaṇāda, is **समवायिकारणं द्रव्यम्**—'a substance is an inhering or material cause'. Here the connection between cognition and object, insofar as it is newly established in a given case, is something produced and therefore counts as an effect. That relation inheres in, or is supported by, cognition. Accordingly cognition supplies the substratum or inhering cause of the produced relation. By the rival's own accepted criterion it must therefore be a substance. It cannot remain a mere quality while functioning as the inhering cause of an effect in that system.
+
+The Kannada exposition uses threads and cloth to make the logic accessible: insofar as a cloth arises in threads, the threads are considered its inhering cause. The new cognitive relationship similarly arises with knowledge as its locus. The argument is an internal critique: using the opponent's definition of substance, the opponent cannot consistently make cognition a mere quality. The preceding doctrinal establishment that cognition is a substance is thereby reinforced.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.64 — Cognition is a substance, not merely a quality**
+
+**Sanskrit mūla**
+
+> नित्याया एव बुद्धेः स्वयम् अभिदधतः केचिद् अद्रव्यभावम्  
+> सम्बन्धं धर्मतोऽस्याः कृतकमकथयन् भूषण न्यायसक्ताः ।  
+> स्वाभीष्ट द्रव्यलक्ष्मस्मृतिविरहकृतं नूनमेषां तदेतत्  
+> सौत्रं तल्लक्षणं तैः अनुमतमिह च स्याद्धि कार्याश्रयत्वम् ॥ ६४ ॥
+
+**English translation of the verse**
+
+Some adherents of the reasoning of the *Nyāyabhūṣaṇa*, while themselves admitting cognition to be eternal, nevertheless call it a non-substance and say that its relation to objects is produced through merit. Surely this results from forgetting the very definition of substance they accept, for the sūtra-definition admitted by them applies here: cognition is the substratum of produced states or effects and therefore satisfies their own criterion of substancehood.
+
+**English translation of the commentary**
+
+Certain thinkers within the broader tradition, influenced by an old Nyāya work called the *Nyāyabhūṣaṇa*, say that cognition is eternal in its own nature but is not a substance. Its varying relation to objects, they say, is produced by merit and other conditions.
+
+Svāmi argues that this conflicts with their own adopted definition. The Vaiśeṣika sūtra defines substance through features including being the substratum of qualities, actions, or produced effects: **क्रियावत् गुणवत् समवायिकारणं द्रव्यम्**. Cognition possesses changing states and relations, including the produced relation of being connected with this or that object. It therefore functions as a substratum of effects.
+
+Accordingly, by the very criteria these thinkers accept, cognition should be counted as a substance. Its being called a “quality” of the self in some contexts does not cancel this ontological point. It is eternally dependent upon and belongs to the self, and so it may be spoken of as the self's attribute; but in the technical classification established here it is a substance because it is capable of states and transformations.
+</details>

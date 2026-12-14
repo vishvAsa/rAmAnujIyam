@@ -371,3 +371,84 @@ title = "127 तुल्यात्तुल्यान्तरे धीः
 तत्-तद्-अनुबन्धे (द्वे!) [[व्यर्थान्तरेष्व्|अर्थान्तरेष्व्]] अपि व्युत्पत्तिर् इति सर्वम् अवदातम् ॥  
 इति शब्दे उपमानान्तर्भावः ॥ १२७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.352. Buddhi-sara, verse 127**
+
+**Mūla — Devanāgarī**
+
+> तुल्यात्तुल्यान्तरे धीः स्मृतिरियमिव गौस्सेति बोधोऽनुमानं  
+> यत्तुल्यो यस्य चैतत्सम इति निजयोर्हस्तयोर्व्याप्तिसिद्धेः ।  
+> चिह्नोन्नीते निमित्ते पदमपि विदितं शक्तमाप्तातिदेशे  
+> व्युत्पत्तिर्लक्षणैः स्वैः क्वचिदपि न भवेदन्यथाऽतीन्द्रियेषु ॥ १२७ ॥
+
+**Translation of the verse**
+Cognition of a similar thing through seeing its counterpart is either memory, if its own form is recalled, or inference, if one judges “My cow is like this.” The pervasion follows from such an established relation as that between one's two hands: something resembling another is resembled by the other. Where the referent is inferred from a mark, an expression learned through an authoritative comparison is already capable of denoting it. Otherwise verbal understanding could never be gained for imperceptible things through their descriptions.
+
+**Translation of Vedānta Deśika's commentary**
+Having established the authority of memory, the author explains that the procedures others call *upamāna* (comparison) do not constitute a means of knowledge distinct from memory, inference or testimony.
+
+Some define comparison as knowledge of a thing situated elsewhere after seeing something similar to it. We must distinguish two possibilities: is that cognition awareness of the other thing's **own form**, or awareness of a relation of **similarity**? In the first case it is memory: the thing once observed is simply recalled when its likeness is encountered. In the second it is inference. “My cow resembles this” means that my cow is similar to this particular *gavaya* (wild ox) which I am now seeing. The recognition of reciprocal similarity is inferential.
+
+How is the universal concomitance grasped for such an inference? The reasoning is: “A cow resembles a gavaya, because a cow is the correlate of the similarity found in a gavaya.” The universal rule is that whenever one thing is the correlate of a likeness borne by another, it itself resembles that other. The illustration is the relation between the **left hand and the right hand**. Thus this form of comparison is subsumed under inference.
+
+A different account might be proposed: comparison occurs when, after hearing an authoritative description, one visually recognizes the named object and apprehends the relation between the name and its bearer. Such comparative teaching is classified in three forms. A similarity-based description says, “गोसदृशो गवयः” (“A gavaya is similar to a cow”). A contrast-based one says, “गवादिवद्द्विशफो न भवत्यश्वः” (“A horse is not cloven-hoofed like cattle”). A description limited to distinguishing attributes says, “दीर्घग्रीवः प्रलम्बोष्ठः कठोरः कण्टकाशी पशुः क्रमेलकः” (“The camel is an animal with a long neck, hanging lips, a rough constitution, and a diet of thorny plants”). But knowledge resulting from such an authoritative description is not a separate means: it is included within the knowledge conveyed by competent speech.
+
+Consider how a child learns the word “cow” from someone pointing out “This is a cow.” Through attention to the speaker's intention and through reasoning, the child comes to understand the word as applying **generally**, not solely to the individual pointed at. Intelligent people do not restrict a word's meaning to the individual instance used in the instruction. In precisely the same way, someone who hears a sentence of comparison determines the relevant characteristics—such as *gavaya*-nature, inferred through likeness to a cow—even though that nature is not yet directly perceived at the moment of hearing the description.
+
+If someone rejects this acquisition of meaning from words and insists that an independent comparative perception must first be supplied, how can that person learn words for **supersensory** beings such as Indra or Upendra, whose identifying characteristics are described but who are not objects of ordinary perception? Without such learning, the meaning of Vedic sentences about them could not be understood. Without understanding, the corresponding rites could not be performed, and without performance the desired human end would not be gained. The proposed restriction would make all these steps inexplicable.
+
+Accordingly, verbal instruction through appropriate descriptions establishes understanding of Prajāpati, Paśupati, Surapati, and others, including their proper qualities and relevant associations. All is explained without recognizing comparison as an additional independent means of knowledge. Thus concludes the inclusion of *upamāna* within accepted means (127).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 127: Comparison (*upamāna*) does not constitute a separate instrument of knowledge**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> तुल्यात्तुल्यान्तरे धीः स्मृतिरियमिव गौस्सेति बोधोऽनुमानं यत्तुल्यो यस्य चैतत्सम इति निजयोर्हस्तयोर्व्याप्तिसिद्धेः ।  
+> चिह्नोन्नीते निमित्ते पदमपि विदितं शक्तमाप्तातिदेशे व्युत्पत्तिर्लक्षणैः स्वैः क्वचिदपि न भवेदन्यथाऽतीन्द्रियेषु ॥ १२७ ॥
+
+
+The Mīmāṃsaka is said to understand comparison as arising when a person familiar with a cow encounters an unfamiliar wild animal resembling it and thereupon remembers the resemblance of the familiar cow to this new animal. But what exactly is apprehended? If the sight of one resembling thing calls another to mind, the cognition is remembrance. If it establishes the proposition “That cow resembles this animal,” the reasoning is an inference based on the reciprocity of resemblance. When we know that one of two hands resembles the other, we also know that the other resembles the first. Likewise, from the resemblance of a *gavaya* to a cow one infers the reciprocal resemblance of the cow to the *gavaya*. No additional independent means of knowledge has been shown.
+
+The Naiyāyika proposes another account: a person hears the previously unknown word *gavaya*, asks its meaning, and is told, “A *gavaya* is an animal resembling a cow.” Later, seeing the animal in the forest, he understands that this creature is the referent of the word. This understanding of the relation between word and thing, it is argued, is a distinct result of comparison.
+
+**Reply.** The trusted speaker's definition or characteristic description already conveys how the word is to be applied. The hearer acquires from that sentence the mark identifying the thing named. When he subsequently perceives the animal possessing that mark, he recognizes its application. The linguistic information has come through testimony (*śabda*); the later recognition does not require a new *pramāṇa*. Otherwise, descriptions of things beyond the senses could never teach their referents through specified characteristics. The word's signifying relation is learned from an authoritative statement, and comparison is accordingly included within already recognized means of knowledge.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.127 — Upamāna is reducible to memory, inference, and verbal cognition**
+
+**Sanskrit mūla**
+
+> तुल्यात् तुल्यान्तरे धीः स्मृतिरियामिव गौः सेति बोधोऽनुमानम्  
+> यत्तुल्यो यः स चैतत्सम इति निजयोर्हस्तयोर्व्याप्तिसिद्धेः ।  
+> चिह्नोन्नीते निमित्ते पदमपि विहितं शक्तमाप्तोपदेशे  
+> व्युत्पत्तिर्लक्षणैः स्वैः क्वचिदपि न भवेदन्यथा अतीन्द्रियेषु ॥ १२७ ॥
+
+**English translation of the verse**
+
+Cognition of one similar thing on seeing another similar thing is memory. The cognition “that cow is like this animal” is inference, because from the pervasion “whatever is similar to one is similar to the other” - as established in the case of one’s own two hands - reciprocal similarity follows. When an authoritative statement fixes a word by means of an indicatory mark, the word is already known to possess denotative power with respect to the object whose defining property is inferred from that mark. Otherwise linguistic acquisition concerning supersensible entities through their own defining characteristics would be impossible.
+
+**English translation of the commentary**
+
+Mīmāṃsakas and Naiyāyikas admit *upamāna*, comparison, as a separate pramāṇa. Svāmi argues that the phenomena assigned to it can be explained through already accepted forms of cognition.
+
+On one Mīmāṃsaka account, a person who has previously known his own cow later sees a wild bovine, a *gavaya*, and cognizes, “my cow is like this.” But seeing a similar object awakens the saṃskāra of the previously experienced cow, so the cognition of the cow itself is memory.
+
+If the distinctive result of upamāna is said to be cognition of mutual similarity, that can be obtained by inference. From “A is similar to B,” one can infer “B is similar to A,” because similarity is reciprocal. The commentary uses one’s own two hands as an obvious instance: once the right hand is known to be like the left, the left is thereby known to be like the right. Thus the required pervasion is available.
+
+Nyāya gives a different account. A person first hears from a reliable speaker, **गोसदृशो गवयः**, “a gavaya is like a cow.” Later, on seeing a cow-like wild animal, he learns that the word *gavaya* denotes that animal. Nyāya treats this word-object relation as the special result of upamāna.
+
+Svāmi replies that the verbal statement has already supplied the relevant linguistic information. The expression “cow-like” serves as an indicatory mark from which the hearer can infer the distinctive property belonging to the intended animal. The word *gavaya* is therefore understood, through authoritative testimony assisted by inference, as denoting the entity characterized in that way.
+
+There is no requirement that the distinguishing property itself first be directly perceived before a word can be learned. We learn the meanings of words referring to supersensible entities such as heaven or Indra through defining descriptions even though those entities are not directly perceived. Hence the relation between *gavaya* and its referent can likewise be learned without positing a new independent pramāṇa.
+
+Upamāna therefore reduces, depending on the precise case, to memory, inference, and verbal testimony.
+</details>

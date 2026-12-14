@@ -208,3 +208,75 @@ title = "113 भेदो मन्वन्तरादौ"
 नेश्वरः शिथिलयेद् इति ॥  
 इति वेद-नित्यत्वम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.338. Buddhi-sara, verse 113**
+
+**Mūla — Devanāgarī**
+
+> भेदो मन्वन्तरादौ भवति च नियतोऽनादिसिद्धे तदंशे  
+> पुंसूक्तादौ श्रुतीनां जनिवचनमपि प्राग्वदाविष्कृतौ स्यात् ।  
+> आज्ञारूपत्वमासां न च गलति विभो[रेकरूपा]रैक्यरूप्याभिसन्धेयोऽसौ देवः प्रमाणं स च न शिथिलयेच्छक्तिमन्तं क्रमं तम् ॥ ११३ ॥
+
+**Translation of the verse**
+A fixed variation may occur at the beginning of each Manvantara among portions of scripture that are beginningless. Statements of the birth of hymns and chants, such as those in the Puruṣa-sūkta, refer, as before, to their manifestation. Their character as commands is not lost, since the Lord intends a fixed arrangement in every cycle. He is a source of knowledge, and does not loosen the efficacious order that scripture has established.
+
+**Translation of Vedānta Deśika's commentary**
+“But scripture says that a different revelation is set forth in each Manvantara.” The reply “There is variation” means that the body of Vedic passages is beginningless and boundless, while some particular portion is propagated in a particular Manvantara. The variation therefore concerns the portion manifested or put into use, not a fresh creation of scripture's essential form.
+
+And what of such expressions in the Puruṣa-sūkta as “ऋचः सामानि जज्ञिरे” (“The Ṛg verses and Sāman chants came into being”)? “In the Puruṣa-sūkta” explains that their “birth” refers to becoming manifest, just as explained previously. Otherwise those words would conflict with many statements such as “यो वै वेदांश्च प्रहिणोति तस्मै” (“He who indeed imparts the Vedas to him”).
+
+If the Veda is eternal, how can it be an injunction issued by the Lord? Would not a command permit the speaker to change its content from one occasion to the next? “Its command-character is not lost” answers the objection. In each cosmic cycle the Lord possesses the intention to convey the same fixed order and accordingly voices the same commands. This repetition of the same structure in all cycles is what is meant by the Veda's eternality. The words still have the character of commands because they express the Lord's intention regarding action.
+
+“But since the Lord is independent, why not make the Vedas differently in each cycle?” Because there is no evidence for that supposed alteration, whereas there is evidence for the repeated formation of the world as before in the statement “यथापूर्वमकल्पयत्” (“He ordered it as before”). Accordingly the Lord does not unsettle that particular ordered body of mantras, explanatory passages, and injunctions whose connected meanings are effective in producing their appropriate results. Thus concludes the discussion of the Veda's eternality (113).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 113 — Manifestation of the Veda in successive cosmic ages**
+
+**Sanskrit mūlam (independent Devanāgarī witness; confirm difficult readings against the printing):**
+
+> भेदो मन्वन्तरादौ भवति च नियतोऽनादिसिद्धे तदंशे पुंसूक्तादौ श्रुतीनां जनिवचनमपि प्राग्वदाविष्कृतौ स्यात् । आज्ञारूपत्वमासां न च गलति विभो(रेकरूपा)रैक्यरूप्याभिसन्धेर्योऽसौ देवः प्रमाणं स च न शिथिलयेच्छक्तिमन्तं क्रमं तम् ॥ ११३ ॥
+
+**English translation of the root verse:** The ordered difference of Vedic passages in successive manvantaras concerns portions of what is beginningless. Accounts such as that in the Puruṣa hymn describing the birth of metres signify their manifestation. Their character as the Lord’s command remains, given the constancy of His intention; the supreme authority does not disturb that efficacious order.
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent Kannada transcription):**
+
+Someone cites the statement **प्रति मन्वन्तरं चैषा श्रुतिरन्या विधीयते**, “At every *manvantara*, a different Śruti is arranged,” and asks how an eternal Veda can vary with an age. The reply is that from the beginningless stock of revelation a particular section appears, and is brought into use, in each cosmic period. Difference with respect to time and manifestation is not difference in the sense of new composition. The collection and its succession are taken as beginningless even when a given portion is not taught in every age.
+
+The statement of the *Puruṣa-sūkta*, **छन्दांसि जज्ञिरे तस्मात्**, “from Him the metres were born,” receives the same interpretation. As explained in the preceding discussion, birth-language here denotes manifestation or disclosure of that which already exists, not the bringing into existence of unheard-of metres. Thus a mention of the “birth” of Śruti does not by itself overthrow its beginninglessness.
+
+A second question concerns the widespread description of Śruti and Smṛti as the Lord's commands. If the Veda was not originally composed by Him, how can its instructions constitute His command? The commentator replies that the Lord's intention is of one unvarying kind. Because He manifests, teaches, and enforces the same authoritative order, it is properly called His command. The Supreme, Himself the authority in this matter, does not change an established and efficacious arrangement merely at whim. Rather He communicates the powerful sequence in its fixed order, age after age. Hence the scriptural status of the Veda as divine instruction and its status as uncreated by any human author are held together. The claim is about manifestation and governance, not arbitrary innovation.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.113 — Statements of Vedic “birth” mean manifestation, not creation**
+
+**Sanskrit mūla**
+
+> भेदो मन्वन्तरादौ भवति च नियतोऽनादिसिद्धे तदंशे  
+> पुंसूक्तादौ श्रुतीनां जनिवचनमपि प्राग्वदाविष्कृतौ स्यात् ।  
+> आज्ञारूपत्वमासां न च गलति विभोरैकरूप्याभिसन्धेः  
+> योऽसौ देवः प्रमाणं स च न शिथिलयेत् शक्तिमन्तं क्रमं तम् ॥ ११३ ॥
+
+**English translation of the verse**
+
+At the beginning of each Manvantara there is a determinate differentiation or manifestation of a portion of the beginningless Veda. Hence even statements in the Puruṣasūkta and elsewhere that speak of the Vedas as “born” are to be understood, as before, in the sense of manifestation. Their status as the Lord’s command is not thereby lost, because His intention remains uniform. The Lord who is Himself authoritative does not loosen or alter that efficaciously established order.
+
+**English translation of the commentary**
+
+The Veda is beginningless. Statements such as **प्रतिमन्वन्तरं चैषा श्रुतिरन्या विधीयते** therefore need not mean that an entirely new Veda is created in each Manvantara. Rather, a particular portion or arrangement of the eternal Veda becomes manifest in a determinate way at the beginning of each cycle.
+
+Likewise, the Puruṣasūkta expression **ऋचः सामानि जज्ञिरे**, “the ṛks and sāmans were born,” need not denote origination from non-existence. Here *jajñire* is taken in the sense of manifestation or appearance. Thus the language of birth does not contradict Vedic eternality.
+
+Another objection says that if the Veda is beginningless it cannot properly be called Bhagavān’s command, whereas smṛti says, **श्रुतिः स्मृतिः ममैवाज्ञा**, “śruti and smṛti are My command.” The reply is that the Veda may be beginningless while still perfectly expressing the Lord’s eternal intention. There is no difference of purpose between the eternal Lord and the eternal Veda.
+
+The phrase concerning sameness of intention can also be understood to mean that Bhagavān eternally wills that the Veda retain the same sequence of sounds and the same determinate teaching concerning dharma and adharma. Because His cognition and will are stable, He does not arbitrarily alter that order. A new command would be needed only if the old one had ceased to function.
+
+The Lord is Himself called *pramāṇa* in the Sahasranāma. The commentator recalls Udayanācārya’s explanation of divine authority as the possession of unfailing, all-embracing true cognition. The eternal Lord therefore sustains, without weakening, the powerful Vedic order that directs its appropriate results.
+</details>

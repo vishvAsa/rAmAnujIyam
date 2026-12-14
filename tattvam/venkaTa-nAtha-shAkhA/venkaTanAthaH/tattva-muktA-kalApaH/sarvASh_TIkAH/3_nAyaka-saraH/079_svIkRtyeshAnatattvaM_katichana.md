@@ -366,3 +366,118 @@ title = "079 स्वीकृत्येशानतत्त्वं कत
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.224. Nāyaka-sara, verse 79**
+
+**Mūla — Devanāgarī**
+
+> स्वीकृत्येशानतत्त्वं कतिचन जहतस्तत्प्रसादादिसाध्यं  
+> गङ्गाम्भःपञ्चगव्यप्रभृतिवदवदन् पावनत्वादि तस्य ।  
+> तच्छ्रुत्यादिप्रतीपं यदपि च फलदं दर्शितं निष्प्रसादं  
+> तच्चैतस्य प्रसादादिति हि निजगदुर्धर्ममर्मज्ञचित्ताः ॥ ७९ ॥
+
+**Translation of the verse**
+
+Some acknowledge a supreme Lord yet deny that His grace and displeasure are personally relevant to what worshippers obtain. They ascribe His purification and similar powers to ritual observance, as with water from the Gaṅgā or a mixture of five cow-products. This contradicts scripture and tradition. Even the fruits said to be produced independently of grace were explained by those who understand the heart of dharma as arising through His grace.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now exposes an opinion voiced by persons who think themselves learned. The suggestion is this: deities who are subordinate to karma can be pleased and angered as kings and others are, but the supreme Person cannot, because He is independent of needs and is the friend of every being. Descriptions of His satisfaction and anger must therefore be figurative. Favorable and unfavorable results arise solely through the power of actions that constitute His worship or offense against Him. His power to purify and bestow liberation, as suggested by texts such as
+
+> यस्य देवे परा भक्तिः ।
+>
+> “One who has supreme devotion to the Deity ...,”
+
+would arise, like the purifying power ascribed to Gaṅgā water and the five products of the cow, through the efficacy of acts correctly performed concerning the object appointed by scripture.
+
+The author rejects this suggestion with “contrary to those scriptures.” He recalls revelations such as
+
+> धातुः प्रसादात् । — “Through the Creator's grace,”
+>
+> मत्प्रसादात् । — “Through My grace.”
+
+Where the primary meaning of **grace** is available, it is improper to substitute a figurative interpretation without need. The words “that which is represented as granting a result without grace” answer the view that the power of a properly performed act concerning a worthy object by itself produces the result. “Without grace” means without depending on the satisfaction of the person worshipped. Alternatively it points to actions themselves as unconscious entities devoid of such favor, though their results are attributed to them. The same argument applies to absence of anger and punishment, not only to positive grace.
+
+“Through His grace” refers to the all-creator who is the friend of every being. The wise describe God's favor as the **vital point** (*marman*) of dharma because divine regard functions as a cause and a fruit of religious conduct. The expression also plays on the image of injury to a vital spot when dharma is harmed. Correspondingly, divine displeasure is linked to the operation of wrongdoing. Scripture teaches that the Lord causes persons to engage in good or bad deeds under the relevant conditions, and the same is frequently affirmed by remembered tradition. Thus ends the proof that the Lord truly possesses satisfaction, grace, and the corresponding responses (verse 79).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 79 — Divine favor and displeasure as causes of results**
+
+Another opinion admits the Supreme but rejects the role of his favor and displeasure in the production of auspicious and inauspicious results. Its proponents compare the Lord to water of the Gaṅgā, *pañcagavya*, or a magnet. Gaṅgā-water is naturally purifying; a magnet naturally attracts iron without consciously deciding to attract. Similarly, they say, the Supreme might automatically produce liberation and other results by his nature or mere proximity, without the different attitudes of grace or restraint. They suppose that admitting favor and displeasure would compromise his impartiality.
+
+The commentator objects that this interpretation runs contrary to scripture and remembered teaching. Scripture expressly speaks of a result attained **through the favor of the Creator**:
+
+> **धातुः प्रसादात्।**
+>
+> Through the grace of the Ordainer.
+
+The *Bhagavad Gītā* also declares:
+
+> **मत्प्रसादादवाप्नोति शाश्वतं पदमव्ययम्।**
+>
+> Through my grace he attains the eternal, imperishable abode.
+
+The text adds that the purifying power of the Gaṅgā and similar entities, even where described as an intrinsic capacity of those things, exists because the Supreme granted them that power. Those who understand the inner meaning of dharma thus refer their efficacy to his favor. This is illustrated by the Gītā's teaching:
+
+> **यद्यद्विभूतिमत्सत्त्वं श्रीमदूर्जितमेव वा ।
+> तत्तदेवावगच्छ त्वं मम तेजोंऽशसम्भवम् ॥**
+>
+> Whatever being possesses greatness, splendor or power, understand it as arising from a portion of my radiance.
+
+A deity functioning just like an unconscious magnet, merely through spatial proximity, would be made insentient, or would have to act upon everyone in the very same manner. Actual differences in results are correlated with the different conditions and dispositions of individual persons. If the opponent accepts those variations to explain why the Lord's mere presence yields differing fruits, he has already admitted the sort of basis on which the same impartial Lord may dispense differentiated favor and restraint. Grace does not entail arbitrary partiality. The issue of divine impartiality was taken up earlier in the section. The conclusion is that the Lord's *prasāda*, or favor, is essential to the attainment of the highest benefit.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.79 — Karma gives its fruits through the Lord's favor and displeasure**
+
+**Sanskrit mūla**
+
+> स्वीकृत्येशानतत्त्वं कतिचन जहतस्तत्प्रसादादिसाध्यम्  
+> गङ्गाम्भः पञ्चगव्यप्रभृतिवत् अवदन् पावनत्वादितस्य ।  
+> तच्छुत्यादिप्रतीपम्, यदपि च फलदं दर्शितं निष्प्रसादं  
+> तच्चैतस्य प्रसादादिति हि निजगदु र्धर्ममर्मज्ञचित्ताः ॥ ७९ ॥
+
+**English translation of the verse**
+
+Some accept the reality of the Lord but reject the doctrine that results arise through His favor and the like. They say that actions possess powers such as purification just as the water of the Gaṅgā, pañcagavya, and similar things do. This is contrary to scripture and the other authorities. Even what has been presented as yielding fruit without divine favor does so through His favor, as those whose minds know the inner principle of dharma have declared.
+
+**English translation of the commentary**
+
+The previous verse established that Īśvara possesses will. In this verse Svāmi teaches that good and bad actions yield their respective results through Īśvara's grace and displeasure.
+
+Some thinkers admit Īśvara but deny that His pleasure or anger is the mediating cause by which actions give results. Their reasoning is that Īśvara is the friend of all and lacks nothing. Why should He become pleased or displeased because of our actions?
+
+They compare ritual action to such things as Gaṅgā water and *pañcagavya*. Just as these, it is argued, purify a person directly, without requiring some additional conscious agent to make them efficacious, so sacrifices and other Vedic acts, when performed as prescribed, may themselves automatically produce their fruits. Īśvara need not operate like a worldly king who becomes pleased or angry in response to subjects, for worldly rulers are themselves subject to karma.
+
+The Siddhānta replies that karmas give their fruits through Bhagavān's pleasure and displeasure. Scriptural expressions such as:
+
+> धातुः प्रसादात् ।
+
+“By the favor of the Creator,”
+
+> मत्प्रसादात् ।
+
+“By My grace,”
+
+> अन्नादो वसुदानः ।
+
+and
+
+> तृप्त एवैनमिन्द्रः ।
+
+are cited as evidence that the favor of the deity is the means through which the fruit is bestowed. Smṛti passages, including those of the Bhagavad Gītā, also support this teaching.
+
+An objection then asks: if you allow an insentient state such as “favor” or “displeasure” to function in the production of fruit, why not allow the insentient sacrifice itself to produce the result directly? Why introduce the pleasure of the worshiped Lord as an intermediary?
+
+The answer is that even Gaṅgā water, *pañcagavya*, and the other examples cited by the opponent produce purification and their other effects through Bhagavān's favor. They do not operate independently of Him. This, the commentator says, is the Siddhānta of the great sages who know the subtle truth of dharma.
+
+The verse thereby alludes to the conclusion of the *Phalādhikaraṇa*. Because that discussion expressly invokes Bādarāyaṇa's authority in establishing the doctrine, the phrase “those whose minds know the secret of dharma” is understood here as referring to Bādarāyaṇa, Vyāsa, and other such sages.
+</details>

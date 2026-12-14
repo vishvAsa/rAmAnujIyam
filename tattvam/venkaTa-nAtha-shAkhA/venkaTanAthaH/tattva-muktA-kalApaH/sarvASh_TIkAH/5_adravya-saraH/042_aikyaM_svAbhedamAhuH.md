@@ -170,3 +170,56 @@ title = "042 ऐक्यं स्वाभेदमाहुः"
 अन्यथा [[द्वित्वा दिव्यामोहा-योगाद्|द्वित्वादि-व्यामोहायोगाद्]] इति ॥  
 इति एकत्व-विषय-मत-भेदः ॥ ४२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.402. Guṇa-sara, verse 42**
+
+**Mūla — Devanāgarī**
+
+> ऐक्यं स्वाभेदमाहुः कतिचन न भिदाऽस्त्येकमेवेति दृष्टेर्भेदादृष्ट्यैक्यमोहस्तदिति च वचनं तत्रतत्राभ्युपेतम् ।  
+> अन्ये त्वेतत्स्वसत्त्वं विदुरितरसमुच्चित्यवस्थानुवृत्तं  
+> तत्पक्षेऽपि स्वरूपादधिकमिदमिह द्वित्वमोहादिसिद्धेः ॥ ४२ ॥
+
+**Translation of the verse**
+Some identify unity with a thing's nondifference from itself, citing judgments such as “there is no difference; it is just one,” and the familiar statement that an illusion of unity arises from failure to notice difference. Others understand it as the continued existence of the thing itself, even alongside other things. On this latter view too unity must be distinct from bare essence, because the erroneous apprehension of two or more things where there is one can occur.
+
+**Translation of Vedānta Deśika's commentary**
+Having established a legitimate sense of unity, he sets out divergent accounts of its precise constitution. Certain teachers define unity as a thing's own absence of difference from itself. Their reason is that people explaining unity commonly say that it amounts to there being no difference: “There is no difference; it is one alone.” Other customary expressions favor this account. When a person is mistakenly thought to be one with another, it is commonly said that the illusion of unity arose through failure to notice difference. This locution is familiar and must be acknowledged by everyone, according to those teachers. Thus they conclude that unity consists in the absence of difference. Other teachers take unity to be the particular thing's own positive existence, which persists whether or not other things are present along with it. Yet that positive existence, too, must be differentiated from the thing's essence taken simply by itself. Otherwise erroneous cognition of two where only one exists would be impossible. In the familiar mistake “There are two moons,” the moon's actual nature still appears; what is not correctly apprehended is its unity. The same distinction must therefore be maintained even if unity is described as positive self-existence. Hence, whether the preferred explanation is nondifference or continued self-existence, some distinction between unity as cognized and the bare essential character of the object must be admitted to explain errors about number. This is the disagreement among teachers concerning the nature of unity.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 42 — Is one-ness identity, or merely a thing's existence?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> ऐक्यं स्वाभेदमाहुः कतिचन न भिदाऽस्त्येकमेवेति दृष्टेर्भेदादृष्ट्यैक्यमोहस्तदिति च वचनं तत्रतत्राभ्युपेतम् । अन्ये त्वेतत्स्वसत्त्वं विदुरितरसमुच्चित्यवस्थानुवृत्तं तत्पक्षेऽपि स्वरूपादधिकमिदमिह द्वित्वमोहादिसिद्धेः ॥ ४२ ॥
+
+**English translation of the root verse:** Some identify oneness with a thing's non-difference from itself, appealing to the experience, 'There is no difference; there is only one,' and to cases in which the failure to notice difference produces a mistaken conviction of unity. Others identify it with the thing's own existence, which endures even when it is grouped with others. Even on that latter account, oneness must be distinguished from mere existence, as shown by errors and uncertainties concerning whether there are two.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The question now is whether numerical unity is itself an additional characteristic or can be identified with something already admitted. Some philosophers take oneness to be the absence of difference within a thing: the experience 'There is just one; there is no difference' would, they say, explain it. The common statement that a false impression of unity results from failure to apprehend a difference is cited in favor of this explanation. Such cases do exist; it does not follow, however, that numerical one is nothing but the absence of an apprehended difference.
+
+Another position identifies one-ness with an individual thing's own existence. When objects occur in a collection, each individual continues to exist, and one can speak separately of each. If unity means the absence of every other thing, it seems impossible to say 'one' of any object within a collection. Hence, on this second account, it is the individual existence of each member that explains the numerical word.
+
+The author replies that existence and numerical unity cannot simply be identified. Once one knows that a thing exists, uncertainty may still arise whether what has been encountered is one thing or two. One may positively mistake two things for one, or one thing for two. If knowing the existence of a thing were already to know its numerical one-ness, neither the subsequent uncertainty nor the mistaken judgment could arise. This shows that the determination expressed by 'one' is not identical with bare existence.
+
+The commentary refers to the *Nyāya-siddhāñjana*, where numerical unity is explained as the object of a distinctive kind of cognition. It concludes that neither of the two reductive accounts just described is the author's accepted view. The argument is not a rejection of existence or non-difference themselves, but a warning against treating either of them, without qualification, as the complete explanation of numerical one-ness.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.42 — Source missing in the supplied transcript**
+
+**Sanskrit mūla**
+
+> **[Source missing: the supplied transcript gives only “5.402 — NA.”]**
+
+**English translation of the commentary**
+
+No Sanskrit mūla or Tamil commentary is supplied for source marker **5.402**. In accordance with the instruction not to invent missing matter, nothing has been reconstructed from an outside edition.
+</details>

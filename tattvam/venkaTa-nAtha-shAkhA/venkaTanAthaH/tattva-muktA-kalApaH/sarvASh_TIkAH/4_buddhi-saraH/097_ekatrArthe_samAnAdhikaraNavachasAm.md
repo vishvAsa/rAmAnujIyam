@@ -221,3 +221,86 @@ title = "097 एकत्रार्थे समानाधिकरणवच
 
 क्वापि खण्डो मुण्ड इत्यादौ ॥ ९७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.322. Buddhi-sara, verse 97**
+
+**Mūla — Devanāgarī**
+
+> एकत्रार्थे समानाधिकरणवचसां वृत्तिरुक्ता ततोऽत्र  
+> स्थाप्ये तत्तन्निमित्ते प्रसजति हि भिदा धर्मिणोऽपीति चेन्न ।  
+> नेतव्यं लक्ष्मवाक्यं प्रतिपदनुगुणं साऽत्र सिद्धा विशिष्टे  
+> व्युत्पत्तेस्तादृशत्वाद्भवति तु विहतेः क्वापि भिन्नं विशेष्यम् ॥ ९७ ॥
+
+**Translation of the verse**
+Words standing in common reference have been said to apply to one thing. But, it is objected, when the grounds of applying those words are distinct, their bearer must also be distinct, as in cases where different bodily marks characterize different individuals. Not so. A defining sentence must be interpreted according to each word and to what is actually apprehended. The qualifications are established together in one bearer where usage supports that; different bearers are admitted only when incompatible qualifications require them.
+
+**Translation of Vedānta Deśika's commentary**
+The opponent objects that if words in common reference denote one thing, their different qualifications should necessitate different qualified bearers. Distinctions among qualities would imply distinctions among substances, as distinctive features sometimes distinguish separate individuals such as a hornless beast from a horned one. The words “One thing” state the objection. The author rejects it with “Not so,” adding “One must understand the defining statement” as the explanation.
+
+Every sentence is interpreted in accordance with its observed and learned import. A defining statement also gives cognition of a qualified object; if it did not, it would not function as a definition at all. Linguistic training supports this. As explained in the doctrine of common-reference terms, words with distinct grounds of application can convey one qualified object. The listener's apprehension must follow the previously established relation of words and their meanings. Actual experience displays numerous distinct attributes in one entity.
+
+Thus where expressions such as “The lotus is blue” reveal different qualifications as belonging to one thing, their single bearer is accepted. Where incompatible properties are encountered as characterizing different things, as with two animals distinguished by the names “Khaṇḍa” and “Muṇḍa,” distinct bearers are accepted. There is no rule deriving diversity of substances from every diversity of qualifying descriptions. The verse's “somewhere” points to the second sort of case. Thus concludes verse 97.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 97 — Defining statements are not empty affirmations of mere existence**
+
+The argument proceeds to statements that give defining characteristics, such as a sentence saying what makes an object distinguishable or explaining its nature through recognized marks. The opponent may assert that such a sentence merely reveals an existent thing, and that its descriptive words ultimately lose their import, leaving only simple existence. But a defining statement functions precisely by indicating what distinguishes the subject; eliminating its descriptive content would undermine its purpose.
+
+The author distinguishes a meaningful statement of a characteristic from a meaningless combination of words. The sentence becomes informative because the predicate is genuinely connected with the subject and because the hearer can ascertain the intended relation. If the predicate were wholly unrelated, there would be contradiction or falsehood; if every predicate were annulled by interpretation, no distinction between true and false descriptions would remain.
+
+Traditional examples involving the moon's light, brilliance, and other known descriptive properties are intelligible through the characteristics they state. They cannot be turned into proofs that language has an underlying, wholly attribute-free referent. Nor can an interrogative utterance seeking a definition be answered meaningfully by asserting only that the thing “is,” without supplying what was sought. The author regards the claim that all such discourse is ultimately free of differentiation as incompatible with the very practice of explanation.
+
+---
+
+**Buddhi-sara: The meaning of scriptural statements and the validity of knowledge (source scans 381–405)**
+
+*Editorial note: The Kannada source continues through verses 97–120. Its Sanskrit verses are printed in Kannada characters. The following is a working translation of the explanatory prose, with secure quotations restored in Devanagari. Verse-text transcription requires separate collation; no unintelligible Sanskrit quarter has been supplied as though verified.*
+
+**Verse 97 — Different expressions, one qualified referent**
+
+The preceding discussion ended by explaining how a question such as “Which is the moon?” is answered. The questioner already knows that there is a luminous heavenly body visible at night; otherwise he would not ask the question in the circumstances described. He is looking at the shining object but does not know the relation between the name “moon” and the thing bearing that name. What he seeks is the relation of designation and designated object (*saṃjñā-saṃjñi-sambandha*). When someone identifies the moon by indicating its characteristic features, the answer supplies what the questioner lacked. It does not purport to disclose a featureless object. Thus there is no objection that a question about a thing has been improperly answered by telling its attributes.
+
+An opponent argues: Common reference (*sāmānādhikaraṇya*) means the application of words with different grounds of employment to one thing. If the qualifications brought by those words remain distinct, must not their bearers also be distinct? If so, the account fails to communicate one referent. Therefore, the opponent concludes, common-reference sentences must set aside the distinguishing properties and signify only an unqualified object.
+
+This is not correct. The definition of common reference must be understood in accordance with ordinary, established linguistic usage. In the recognized definition, the expression “words having different grounds for their employment” requires the differences of qualification, while “converging on one object” requires a shared, qualified bearer. To eliminate the former would discard part of the definition itself.
+
+**Verse 97, continuation — Blue lotus and incompatible properties**
+
+Consider the expressions **नीलम् उत्पलम्** — “a blue lotus” — and “a red lotus.” “Blue” signifies what possesses blueness; “lotus” signifies what belongs to the class of lotuses. Both words convey the same individual as possessing distinct determinations. The opponent would argue that blueness and lotushood are not identical and so both must be discarded to get a single object. But common usage does not require the attributes to be identical; it requires only that the substance or individual qualified by them be one.
+
+Where qualifiers are mutually contradictory — “blue” and “red” when applied to one object at the same time and in the same respect, for example — different qualified things may be intended. That does not prove that any two qualifiers necessarily force distinct bearers. The relevant question is whether the predicates are mutually incompatible. Where they are not, a single object with many qualities is perfectly intelligible. Consequently common reference cannot be recruited as evidence for a featureless reality.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.97 — “One substratum” does not mean “without attributes”**
+
+**Sanskrit mūla**
+
+> एकात्रार्थे समानाधिकरणवचसां वृत्तिरुक्ता, ततोऽत्र  
+> स्थाप्ये तत्तन्निमित्ते प्रसजति हि भिदा धर्मिणोऽपीति चेन्न ।  
+> नेतव्यं लक्ष्मवाक्यं प्रतिपदनुगुणं, साऽत्र सिद्धा विशिष्टे  
+> व्युत्पत्तेः तादृशत्वात्, भवति तु विहतेः क्वापि भिन्नं विशेष्यम् ॥ ९७ ॥
+
+**English translation of the verse**
+
+It has been said that co-referential words function with regard to one and the same object. If it is objected that, when their different grounds of application are retained, difference must then arise even in the bearer of those attributes, this does not follow. A definitional sentence is to be understood in conformity with the force of each of its words; and here that force is already established as referring to a qualified entity, since linguistic acquisition itself is of that kind. Only where the qualifications are mutually incompatible is a different qualified subject admitted.
+
+**English translation of the commentary**
+
+The objection appeals to the terms *samānādhikaraṇya* and *ekādhikaraṇya*. Since “same” and “one” occur in those expressions, it is argued that a sentence such as **नीलम् उत्पलम्**, “blue lotus,” must ultimately communicate only one bare object. If the different predicates really retained their own distinct qualifying contents, would they not divide the underlying thing into different bearers? Likewise, in an expression such as “the broken-horned, hornless, and fully horned cow,” retaining the several qualifying contents would appear to force us to posit several cows. Hence, the opponent says, the attributes must not be intended and sentences such as **सत्यं ज्ञानमनन्तम्** must refer to one unqualified reality.
+
+Svāmi replies that linguistic understanding is governed by the way word-meaning relations are actually acquired and used. A definitional sentence produces cognition of a thing as qualified by its defining feature. If it conveyed only an undifferentiated substratum it would cease to function as a definition at all.
+
+Grammar itself defines co-reference as the functioning, with respect to one object, of words having different grounds of application: **भिन्नप्रवृत्तिनिमित्तानां शब्दानाम् एकस्मिन्नर्थे वृत्तिः सामानाधिकरण्यम्**. Thus the difference of the predicates is retained while they converge upon one qualified referent.
+
+The initial acquisition of word meaning likewise concerns qualified objects, not bare essences. Once words have been learned in that way, there is no warrant for claiming that in a later sentence they suddenly discard their normal qualified signification.
+
+Where predicates are known to be mutually incompatible in a single subject, as in the example of a broken-horned, hornless, and fully horned cow, distinct qualified subjects are admitted despite the common case ending. That exceptional result follows from prior knowledge of incompatibility. It gives no support to the view that ordinary co-referential statements convey a qualificationless entity. Therefore a single referent may perfectly well be understood as qualified by many compatible attributes.
+</details>

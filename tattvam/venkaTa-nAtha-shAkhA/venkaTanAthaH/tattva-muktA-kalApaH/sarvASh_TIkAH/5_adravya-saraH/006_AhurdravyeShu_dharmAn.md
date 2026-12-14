@@ -116,3 +116,72 @@ title = "006 आहुर्द्रव्येषु धर्मान्"
 सगुणत्वम् एव न्याय्यम् इति  
 द्रव्याद्रव्य-विभागो ऽनतिलङ्घनीय इत्य् अर्थः ॥ ६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.366. Guṇa-sara, verse 6**
+
+**Mūla — Devanāgarī**
+
+> आहुर्द्रव्येषु धर्मान् कतिचन गुणपर्यायवैषम्यभिन्नान्  
+> पर्यायाणां गुणत्वे स्थितवति सहजागन्तुतामात्रमेतत् ।  
+> मिथ्याभूतान् विकारानभिदधति परे सत्यरूपान् स्वभावान्  
+> तानेकद्व्यादिरूपानभिदधतु कथं निर्गुणानां क्षणानाम् ॥ ६ ॥
+
+**Translation of the verse**
+Some distinguish qualities and modes among the attributes of substances. Once both have the character of properties, the difference amounts only to being innate or adventitious. Others declare modifications illusory, yet take real natures as one, two, or several. How can such accounts of qualities and multiple natures be maintained for supposedly qualityless momentary realities?
+
+**Translation of Vedānta Deśika's commentary**
+Here Deśika examines the Jaina (*kṣapaṇaka*) classification of attributes into **qualities** (*guṇa*) and **modes** (*paryāya*). Although the two are distinguished by name, the resulting scheme still divides what are in both cases properties. In that usage, qualities are described as **innate**, while modes are **adventitious**. Since both are admitted to have the character of attributes, what substantive gain is there in stressing this further nominal distinction? The classification is not enough to undermine the broader division between substance and what qualifies it.
+
+Some Buddhists take all differences of condition, called qualities in this context, to be illusory. Others within the Buddhist traditions assert the reality of certain *svabhāvas* or natures and enumerate them according to the different sensible features: earth is characterized by form, taste, smell and touch; water by form, taste and touch; fire by form and touch; air by touch alone. Thus they describe one object through a plurality of characteristics while officially declining to recognize a distinct substantive bearer of qualities.
+
+The author challenges their account with “Let them speak of those natures”: how can the alleged qualities or plurality of natures be sustained by a succession of momentary realities that are **without qualities**? A superimposed property requires a qualifying distinction between what is presented and the underlying reality; superimposition itself depends upon what is concealed and what is disclosed. Without any admitted attributes, that structure is unexplained.
+
+If form, taste and the rest are said to be **nothing but the thing's essential nature**, there remains the evident difficulty that they are apprehended through **different sense faculties**. One and the same undifferentiated nature could not account for these distinct modes of sensory disclosure in the proposed way. Nor does it help simply to declare that the many distinct natures apprehended by different senses are numerically one substance while rejecting any distinct properties: that would combine multiple mutually opposed accounts of a thing without the needed distinction of bearer and attribute. The tenable account is to accept a substance possessing several qualities. Hence the distinction between substance and non-substance cannot be avoided. Thus concludes verse 6.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 6: The Jain distinction between *guṇa* and *paryāya*, and the Buddhist objection**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> आहुर्द्रव्येषु धर्मान् कतिचन गुणपर्यायवैषम्यभिन्नान् पर्यायाणां गुणत्वे स्थितवति सहजागन्तुतामात्रमेतत् ।  
+> मिथ्याभूतान् विकारानभिदधति परे सत्यरूपान् स्वभावान् तानेकद्व्यादिरूपानभिदधतु कथं निर्गुणानां क्षणानाम् ॥ ६ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Some distinguish properties of substances into qualities and modes. If modes are also qualities, their special distinction comes down to what is innate and what is acquired. Others call transformations unreal while treating underlying natures as real; but how could featureless momentary entities bear the various characters now attributed to them?
+
+
+The Jain distinguishes two kinds of attributes belonging to a substance, *guṇa* (quality) and *paryāya* (mode). The former is treated as natural or enduring, the latter as acquired or incidental. But the quality of depending on a substance is common to both. Under the accepted analysis, one may speak of inherent and acquired varieties of qualities without introducing an ontologically different species of thing called mode. The distinction in origin or duration does not set aside their dependence upon the bearer.
+
+Some Buddhist thinkers describe the apparent attributes as changes and declare them false. Others treat what appears as a quality as the very nature of a real, momentary thing. If a momentary particular has no attributes apart from itself, how is one to explain the ordered combinations of qualities conventionally attributed to the elements: contact or touch for air, visibility and touch for fire, and the further taste and smell belonging respectively to water and earth? To identify all such characters simply with one absolutely qualityless momentary entity fails to account for the differentiated forms of recognition that we experience. We say, for example, “I am touching what I saw,” recognizing one object through distinct sensory presentations. Without distinction of substance and its characteristics, the explanation of this continuity breaks down. The category of non-substance, therefore, cannot be avoided.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.6 — Jain and Buddhist theories still require properties**
+
+**Sanskrit mūla**
+
+> आहुः द्रव्येषु धर्मान् कतिचन गुणपर्यायवैषम्यभिन्नान्  
+> पर्यायाणां गुणत्वे स्थितवति सहजागन्तुता मात्रमेतत् ।  
+> मिथ्याभूतान् विकारानभिदधति परे सत्यरूपान् स्वभावान्  
+> तानेकद्व्यादिरूपानभिदधतु कथं निर्गुणानां क्षणानाम् ॥ ६ ॥
+
+**English translation of the verse**
+
+Some speak of properties in substances as divided into qualities and modes. But if the modes themselves are qualities, the difference is merely that some are innate and others adventitious. Others describe transformations as unreal, while still others speak of real natures possessed in sets of one, two, three, or more. How can such natures be predicated of momentary entities that are supposedly devoid of qualities?
+
+**English translation of the commentary**
+
+Svāmi here brings Jain and Buddhist positions together and shows that neither can consistently dispense with the relation of property and bearer.
+
+Jains distinguish two kinds of features in substances: *guṇa*, qualities, and *paryāya*, modes. A mode is a condition that comes and goes in a substance, whereas a quality belongs to it by nature. Svāmi points out that once both are admitted as ways in which a thing is qualified, the difference is simply one between the innate and the adventitious; both still function as properties of a bearer.
+
+Some Buddhists speak of transformations belonging to an object while regarding those transformations as in some sense constructed or unreal. Other Buddhists, particularly the Vaibhāṣika line described by the commentator, characterize the elements through real “own-natures”: earth through color, taste, smell, and touch; water through three such natures; fire through fewer; and air through touch, and so forth. Yet if the underlying momentary entity is genuinely without attributes, how can these onefold, twofold, threefold, or fourfold natures be predicated of it?
+
+Thus the terms **परे**, “others,” in the verse covers the Jains who accept difference-and-non-difference, Buddhists who treat transformations as unreal, and those Vaibhāṣikas who define earth and the other elements through several real natures. All of them, Svāmi argues, must in practice accept something equivalent to the relation between a property and that which possesses it. Without such a relation their own doctrines cannot even be formulated coherently.
+</details>

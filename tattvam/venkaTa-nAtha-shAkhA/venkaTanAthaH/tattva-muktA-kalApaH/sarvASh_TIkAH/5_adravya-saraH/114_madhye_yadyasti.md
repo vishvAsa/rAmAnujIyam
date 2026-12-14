@@ -183,3 +183,70 @@ title = "114 मध्ये यद्यस्ति"
 "न याति न च तत्रासीत्" इत्याद्य्-उक्तिः प्रत्यक्ष-विरुद्धत्वाद् अदूषणम् इति भावः ॥  
 इति सौगतोक्त-जाति-खण्डन-परिहारः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.474. Guṇa-sara, verse 114**
+
+**Mūla — Devanāgarī**
+
+> मध्ये यद्यस्ति जातिर्मतिविहतमथो नास्ति भिन्ना भवेत् सा  
+> तस्मादन्यत्र वृत्तिर्न च सकलमतिः क्वापि कृत्स्नांशवृत्त्योः ।  
+> धर्मिध्वंसे तु धर्मस्थितिरपि न भवेन्नात्र गत्यादि च स्यादित्याद्यैर्बाह्यजल्पैरनितरगतिका संविदक्षोभणीया ॥ ११४ ॥
+
+**Translation of the verse**
+If a universal exists in the interval between individuals, that is contrary to perception; if it does not, it seems separated. If it is wholly in each, it cannot be elsewhere, and if it exists only part by part, no one perceives the whole. It cannot survive the destruction of its bearer or travel to another. Such external objections must not overturn an otherwise unrefuted awareness of universals.
+
+**Translation of Vedānta Deśika's commentary**
+Deśika next recounts the Buddhist attack on universals and denies its conclusiveness. Is the universal present between two individual cows? If so, that contradicts experience, for no cowhood is perceived in the empty interval. If it is not present there, how does the one universal belong to the separated individuals? Does the universal inhere wholly in each or through one part in each? If wholly in one, its simultaneous occurrence in another seems impossible on the opponent's spatial model. If only partly in each, one should never apprehend the complete universal in a particular individual, whereas that is exactly how it is apprehended. A further objection says that when the individual bearing the universal perishes the universal cannot persist; and since a universal is itself a non-substance, it cannot be said to move from a deceased individual to a later one. Its new production is equally disallowed by the admission that universals are eternal. Deśika's response is to reject the presupposition that such spatial alternatives exhaust the possibilities of a universal. Ordinary cognition of the common nature remains spontaneous and uncontradicted; what is directly established should not be discarded because an opponent demands that its relation to individuals behave like the movement or division of an ordinary body. Hence slogans such as “It did not go there and was not there before” do not disprove the evidence on which knowledge of the universal rests.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 114 — The Buddhist challenge to a universal existing in many places**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> मध्ये यद्यस्ति जातिर्मतिविहतमथो नास्ति भिन्ना भवेत् सा तस्मादन्यत्र वृत्तिर्न च सकलमतिः क्वापि कृत्स्नांशवृत्त्योः । धर्मिध्वंसे तु धर्मस्थितिरपि न भवेन्नात्र गत्यादि च स्यादित्याद्यैर्बाह्यजल्पैरनितरगतिका संविदक्षोभणीया ॥ ११४ ॥
+
+**English translation of the root verse:** If a universal exists within each individual, cognition does not support making it a numerically separate thing; if it exists outside the instances, its inherence in them is unexplained. Neither its presence wholly nor by parts is coherent on that view. When an instance perishes, the universal's supposed continued status and other difficulties follow. Such external dialectical assertions cannot unsettle the actual deliverances of cognition.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+A Buddhist objection asks where the one universal exists. If potness resides fully in one pot, how can numerically the same whole potness exist in another? If it resides by parts in different pots, it would itself have parts and lose the indivisible generality ascribed to it. If potness exists between two pots, it is located where there may be no pot; if it exists only within pots, why is it one rather than many? When a pot is destroyed, the universal cannot remain within that destroyed pot, and universals are not supposed to travel physically to another.
+
+The commentator regards these questions as insufficient to overthrow the common apprehension they are meant to explain. Some distinctions in how properties belong to multiple bearers must be made in conformity with experience, rather than forcing a material model of a divisible object upon every kind of recurrence. The objector has not provided a more adequate account merely by showing that a universal should not be treated like a moving, extended physical aggregate. The next verses refine the accepted account and reject unnecessary postulates on either side.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.114 — Buddhist objections do not overthrow the experienced common feature**
+
+**Sanskrit mūla**
+
+> मध्ये यद्यस्ति जातिर्मतिविहतिरथो नास्ति भिन्ना भवेत् सा  
+> तस्मादन्यत्र वृत्तिर्न च सकलमतिः क्वापि कृत्स्नांशवृत्त्योः ।  
+> धर्मिध्वंसे तु धर्मस्थितिरपि न भवेन्नाऽत्र गत्यादि च स्या-  
+> दित्याद्यैर्बाह्यजल्पैरनितरगतिका संविदक्षोभणीया ॥ ११४ ॥
+
+**English translation of the verse**
+
+The outsiders object: if a universal exists between its individuals, it should be perceived there; if it is not there, then what exists in each individual must be distinct. Nor can one and the same whole universal reside wholly or partly in many places; when a substrate perishes, how could its property remain, and how could the universal move from place to place? Yet such external disputation cannot shake the unavoidable cognition actually experienced.
+
+**English translation of the commentary**
+
+After presenting the Vaiśeṣika case for a universal, Svāmi records objections raised especially by Buddhists against a separately existing universal.
+
+If one universal is said to be present in many individuals, where exactly is it? If it exists in the space between them, it ought to be perceptible there. If it does not exist there but only in each individual, then what is present in one individual and what is present in another appear to be numerically distinct rather than a single universal.
+
+Further, does the universal reside wholly in each of its instances or only by parts? If the whole cowhood is wholly present in every cow, one whole would occupy many distinct loci. If only a part is present in each, the supposed universal would itself have parts and would no longer be the indivisible entity postulated by the theory.
+
+When an individual substrate is destroyed, what happens to the universal present in it? If the property remains, where does it remain? If it departs, motion would have to be attributed to a universal, which the theory does not accept.
+
+These and related objections are collected as the disputation of the *bāhyas*. Svāmi's point is that the experienced cognition of commonality cannot simply be dismissed because rival theories find it difficult to model. The cognition is unavoidable and must receive an explanation.
+
+The commentator notes that the present siddhānta will not ultimately accept the Naiyāyika conception of a single eternal universal existing apart from the concrete configurations. Naiyāyikas themselves answer many of the above objections by appealing to *samavāya* (inherence), while Mīmāṃsakas such as Pārthasārathi Miśra offer other explanations. Those debates are mentioned only to show that the immediate datum—the common cognition—cannot be denied.
+</details>

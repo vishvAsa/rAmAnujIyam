@@ -167,3 +167,75 @@ title = "118 शाखोच्छेदस्त्विदानीमिह 
 
 इति शिष्टाचारादेर् अत्यन्तोच्छिन्न-[[शाखामूलस्व-मङ्गः|शाखा-मूलत्व-भङ्गः]] ॥ ११८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.343. Buddhi-sara, verse 118**
+
+**Mūla — Devanāgarī**
+
+> शाखोच्छेदस्त्विदानीमिह यदि स मतस्सर्वतश्चेदसिद्धिर्व्यासागस्त्यप्रधानैर्भवति च मुनिभिर्भूषिताऽद्यापि भूमिः ।  
+> उच्छिन्ना सा यथैवाचरितुरविदिता तत्तदाचारमूलं  
+> तद्वत्सा विप्रकीर्णा क्रमसमधिगमः कालवद्देशतोऽपि ॥ ११८ ॥
+
+**Translation of the verse**
+If you claim that a Vedic branch has now become extinct, is it extinct everywhere? That is not established: even now the earth is adorned by sages such as Vyāsa and Agastya. Just as the scripture unknown to a present practitioner may nevertheless have been the source of an earlier practitioner's observance, so it may remain preserved elsewhere. Its transmission can extend through places as well as times.
+
+**Translation of Vedānta Deśika's commentary**
+The logicians may abandon the notion of a Veda perpetually inferable but never heard and instead propose that remembered tradition was based on a branch of scripture that has since been utterly lost. The verse answers with “Extinction of a branch.”
+
+How is such extinction to be established? Certainly not by perception, which cannot perceive the absence of a recitation in all places. “But poems and other compositions have disappeared, so Vedic branches can also disappear.” The extinction of one work does not by itself establish the extinction of another. Even if disappearance elsewhere makes the loss of a Vedic branch possible, some definite reason must still establish its disappearance here.
+
+Does the claim concern its loss **in this region at the present time**, or its loss in every region? If only in the present region, one is establishing what is conceded, namely that such a branch is not now being recited locally. If loss everywhere is asserted, the claim is contradicted by the continuing existence, in other places, of great sages such as Vyāsa and Agastya, who are held to preserve such knowledge. Thus the universal claim is defeated.
+
+One might object that a scriptural passage dispersed among people living elsewhere cannot be the basis of the custom practiced by those living here. But the opponent faces the identical problem when the passage is said to have been entirely lost. How could a wholly extinct text ground a present practice? “Even if the practitioner does not know it, an earlier practitioner knew it and transmitted the observance.” Precisely the same answer is available when a passage is unknown locally but known among teachers elsewhere, from whom it has been transmitted by successive instruction.
+
+This is the meaning of “Transmission in sequence.” Knowledge can pass through a sequence of teachers distributed **over space** just as it can pass through a sequence of teachers distributed **over time**. Thus there is no reason to suppose that the source of proper custom must be a completely extinct Vedic branch (118).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 118 — A branch inaccessible here may survive elsewhere**
+
+**Sanskrit mūlam (independent Devanāgarī witness; confirm difficult readings against the printing):**
+
+> शाखोच्छेदस्त्विदानीमिह यदि स मतस्सर्वतश्चेदसिद्धिर्व्यासागस्त्यप्रधानैर्भवति च मुनिभिर्भूषिताऽद्यापि भूमिः । उच्छिन्ना सा यथैवाचरितुरविदिता तत्तदाचारमूलं तद्वत्सा विप्रकीर्णा क्रमसमधिगमः कालवद्देशतोऽपि ॥ ११८ ॥
+
+**English translation of the root verse:** If the branch is lost today, that is possible; if it was always lost everywhere, the claim is not established. Sages such as Vyāsa and Agastya are understood still to inhabit the earth. A text may be inaccessible to one practitioner yet preserved elsewhere; the continuity of recital can be understood geographically as well as temporally.
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent Kannada transcription):**
+
+The defender of the lost-text theory is then asked to specify the proposed loss. Does it mean that a particular Vedic branch cannot be found now, or that it was never accessible anywhere and at any time? The first is conceded as a possible fact. The second has not been proved and in any event makes calling the branch “lost” misleading: what was never present cannot subsequently disappear. One cannot infer total nonexistence simply because a given student lacks the relevant recital.
+
+A narrower objection says that the branch can no longer be found in the country or circle known to us. The commentator observes that the earth is held to be adorned even now by sages such as Vyāsa and Agastya; the reach of their schools and the entirety of the recitational tradition are not limited to what one present observer has heard. A passage unknown to the practitioners of one observance may be retained in a different place. If a branch was once studied by some prior generation and from that source a rite was transmitted, that suffices to explain why a practitioner can now inherit the rite even without personally knowing its original verse.
+
+The same reasoning works spatially as it does temporally. When a person suggests that an observance is derived from a recension recited in the past but now forgotten locally, one may also allow that a scattered recension is still studied in another region. There can be continuity of ritual teaching through time or through movement between regions. Accordingly the author rejects the inference from present local nonavailability to the universal loss of every underlying Vedic witness. The text is not thereby located or recovered: the point is only that its existence cannot be dismissed on the stated grounds. That distinction is relevant to the editorial state of this scanned edition, whose own missing leaves must still be acknowledged.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.118 — Loss of a branch here and now does not prove total loss everywhere**
+
+**Sanskrit mūla**
+
+> शाखोच्छेदस्त्विदानीमिह यदि स मतः सर्वतश्चेत् असिद्धिः  
+> व्यासागस्त्यप्रधानैर्भवति च मुनिभिर्भूषिताद्यापि भूमिः ।  
+> अच्छिन्ना सा यथैवाचरितुरविदिता तत्तदाचारमूलम्  
+> तद्वत् सा विप्रकीर्णा क्रमसमाधिगमः कालवद्देशतोऽपि ॥ ११८ ॥
+
+**English translation of the verse**
+
+If the claim is merely that a Vedic branch has disappeared here and now, that is acceptable; but if it is said to have disappeared everywhere and at all times, that cannot be established. Even today the earth is adorned by sages such as Vyāsa and Agastya. Just because the practitioner does not know the unbroken branch that is the source of a particular practice, it need not be extinct; it may be dispersed, and its transmission may be recovered by succession across regions just as across time.
+
+**English translation of the commentary**
+
+Another position says that the smārta rite did once rest on an actually recited Vedic branch, but that the branch has now been lost. Svāmi allows a limited claim of loss: a branch may indeed have disappeared from a particular place or from the awareness of a particular group at a particular time.
+
+What cannot be established is universal extinction across all regions and all lines of transmission. The world is still populated, the commentary says, by great sages such as Vyāsa and Agastya and by many lines of transmission not known to every individual practitioner.
+
+A person’s ignorance of the Vedic source of his practice does not prove that the source has ceased to exist. The branch may survive elsewhere, distributed among different regions and teacher-lineages. Just as transmission can continue through succession in time, it can continue through spatially separated communities.
+
+Accordingly, absence from one’s own immediate access does not justify the sweeping conclusion that the relevant Vedic branch has vanished absolutely.
+</details>

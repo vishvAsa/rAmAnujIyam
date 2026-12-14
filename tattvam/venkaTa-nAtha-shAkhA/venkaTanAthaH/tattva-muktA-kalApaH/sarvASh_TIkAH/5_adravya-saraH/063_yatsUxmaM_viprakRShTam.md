@@ -109,3 +109,66 @@ title = "063 यत्सूक्ष्मं विप्रकृष्टम
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.423. Guṇa-sara, verse 63**
+
+**Mūla — Devanāgarī**
+
+> यत्सूक्ष्मं विप्रकृष्टं व्यवहितमपि तद् गृह्णती योगिबुद्धिर्भूयिष्ठादृष्टलब्धातिशयकरणवृत्त्यागुण्येन सिद्धा ।  
+> नष्टादिष्वक्षतो धीः कथमिति यदि न प्रत्यभिज्ञादिनीतेश्चित्रास्संबन्धभेदाः करणविषययोस्तत्रतत्राभ्युपेताः ॥ ६३ ॥
+
+**Translation of the verse**
+Yogic knowledge may apprehend subtle, remote, or concealed things through the exceptional operation of its instruments, empowered by the great accumulation of unseen merit. If one asks how cognition arising through a sense faculty can concern vanished things, there is no impossibility: recognition itself provides the precedent, and the relations between cognition's instrument and its object vary in different cases.
+
+**Translation of Vedānta Deśika's commentary**
+He takes up the claim that yogic knowledge cannot apprehend past and no-longer-existing objects. An opponent concedes that a yogin might apprehend objects too small, remote, or concealed for ordinary perception, because these objects presently exist and exceptionally powerful sense operations, assisted by great *adṛṣṭa* (unseen merit), may become capable of perceiving them. In such cases one may conceive some relation between the cognitive instrument and the object. But, asks the opponent, how could a cognition arising through a sense apprehend an object that has already been destroyed? Deśika replies **“No, because of the case of recognition.”** Recognition genuinely apprehends a former state of a thing, even though that particular previous state has ceased; thus an unqualified ban on cognition of what belongs to the past cannot stand. Someone might explain recognition through *saṃskāra*, the residual impression which links cognition to the former state. In the same way, the extraordinary unseen causal power of yogins may provide the appropriate relation for their apprehension of past or other exceptional objects. The operative relation between means of cognition and its object need not have just one ordinary form. Even the opponent accepts distinct forms of relation in distinct cognitive circumstances, and the same allowance must be made here. Thus the possibility of yogic knowledge of past and other unusual objects is defended.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 63 — Yogic perception of minute, remote, hidden, and past things**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> यत्सूक्ष्मं विप्रकृष्टं व्यवहितमपि तद् गृह्णती योगिबुद्धिर्भूयिष्ठादृष्टलब्धातिशयकरणवृत्त्यानुगुण्येन सिद्धा । नष्टादिष्वक्षतो धीः कथमिति यदि न प्रत्यभिज्ञादिनीतेश्चित्रास्संबन्धभेदाः करणविषययोस्तत्रतत्राभ्युपेताः ॥ ६३ ॥
+
+**English translation of the root verse:** A yogin's cognition may apprehend things that are minute, distant, or concealed because extraordinary capacities arise in the operation of the means of cognition through accumulated unseen merit. If it is asked how cognition reaches destroyed and other unavailable things, appeal is made to the various recognized modes of relation between instrument and object, as in the analysis of recognition.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The special case of yogic knowledge is presented next. A yogin may apprehend things that are minute, distant, or concealed by intervening obstacles. The opponent can grant these observations, for they may result from the unusual powers of the senses and instruments of knowledge obtained through abundant merit (*adṛṣṭa*). Ordinary perceptual capacities can thus be augmented by exceptional causes. In these cases the extraordinary cognition still has a suitable instrumental explanation.
+
+The sharper difficulty is knowledge of what is no longer present and what has not yet arisen. If the current organ and its current object must stand in the ordinary relation, how could the organ be related to past and future objects? The commentator replies by reference to recognitional knowledge (*pratyabhijñā*) and related cases. The relations between the cognitive instrument and the object are already various, and they cannot all be reduced to one crude model. In recognizing 'this is the very thing seen earlier', cognition relates its present recognition to a previously experienced state. The relevant relation has its own form.
+
+Similarly, the distinctive powers of yogic perception can allow diverse modes of object-presentation; a departure from common present-tense sensory contact does not establish logical impossibility. The accepted explanation must conform to the kind of knowing in question. Thus the objection based merely on temporal absence does not disprove the capacities attributed to such exceptionally accomplished knowers.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.63 — Yogic cognition and extraordinary sense-capacity**
+
+**Sanskrit mūla**
+
+> यत् सूक्ष्मं विप्रकृष्टं व्यवहितमपि, तद्गृह्णती योगिबुद्धिः  
+> भूयिष्ठादृष्टलब्धातिशय करण वृत्ति आनुगुण्येन सिद्धा ।  
+> नष्टादिष्वक्षतो धीः कथम् सति यदि, न प्रत्यभिज्ञादिनीतेः  
+> चित्राः सम्बन्धभेदाः कयणविषययोः तत्र तत्राभ्युपेताः ॥ ६३ ॥
+
+**English translation of the verse**
+
+Yogic cognition is established as apprehending things that are minute, very distant, or even obstructed, through an extraordinary operation of the senses obtained from abundant unseen merit. If one asks how sense-born cognition can concern things that have perished or are otherwise temporally removed, the objection fails in light of recognition and similar cognitions. Diverse modes of relation between cognitive instruments and their objects are admitted in different cases.
+
+**English translation of the commentary**
+
+The cognition of yogins gives a nearer example of capacities exceeding ordinary perception. A yogin may know an object that is extremely small, very far away, or hidden behind an obstruction. Śāstra explains this through an extraordinary power of the cognitive instruments produced by exceptional merit (*adṛṣṭa*).
+
+One may object that even such heightened senses cannot apprehend past or future objects, since those are not presently available for contact. The answer appeals to familiar cases showing that the relation between a cognition and its object cannot be reduced to one crude model of present physical contact.
+
+Recognition (*pratyabhijñā*) such as “this is that very person” is sense-generated and yet takes into account a past relation belonging to the object. Inference too can concern past states and events. Thus cognition can bear upon temporally remote aspects through modes of relation appropriate to the relevant pramāṇa.
+
+The śāstras therefore acknowledge diverse relations between an instrument of cognition and its object. Yogic apprehension is one such extraordinary case. It should not be denied merely because its relation to its object differs from ordinary visual contact.
+</details>

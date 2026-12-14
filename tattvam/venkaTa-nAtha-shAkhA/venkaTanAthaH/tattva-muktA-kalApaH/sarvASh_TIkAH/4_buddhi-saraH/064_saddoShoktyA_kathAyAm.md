@@ -188,3 +188,68 @@ title = "064 सद्दोषोक्त्या कथायाम्"
 
 अकाल-ग्रहः अप्राप्त-काले ग्रहणम् इति निग्रह-स्थान-लक्षण-विभागादि ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.289. Buddhi-sara, verse 64**
+
+**Mūla — Devanāgarī**
+
+> सद्दोषोक्त्या कथायां परपरिभवनं स्वोक्तहान्यादिनाम्ना  
+> तत्त्वाबोधस्य लिङ्गं विविधमकथयन्निग्रहस्थानमाप्ताः ।  
+> तत्राचोद्यानुयोगं द्विविधमशकनासिद्धिभेदादवोचन्  
+> पूर्वो जातिः परस्तु च्छलमनृतवचः स्यादकालग्रहश्च ॥ ६४ ॥
+
+**Translation of the verse**
+Through stating genuine defects in debate, one brings about the opponent's defeat; authorities have taught numerous grounds of defeat, beginning with abandoning one's own thesis, as indications of failure to comprehend the truth. Among them, pressing a groundless objection is classed in two ways, according as the attempted objection is powerless or unestablished: the former is a futile rejoinder, the latter a quibble. False allegation and premature censure are also included.
+
+**Translation of Vedānta Deśika's commentary**
+Having said that even the mere critic must follow rules distinguishing faults from what is not faulty, the author explains the definition and divisions of grounds of defeat, beginning with “Through genuine defects.” Defeat in debate is brought about by stating something the proponent and opponent have accepted as a real defect. Such grounds are named “abandonment of the thesis” and so forth, as expressed by “What one has stated.”
+
+The definition is given by “Failure to comprehend truth.” The traditional sūtra defines a ground of defeat as non-apprehension or wrong apprehension (*apratipatti* and *vipratipatti*). Its intention is that a ground of defeat signifies failure to apprehend the truth, for both failure to understand and mistaken understanding are signs of that failure.
+
+The author then distinguishes types of the groundless application of an objection (*niranuyojyānuyoga*), something especially inadmissible even where a discussion is being brought to an end. Four forms are indicated: a futile rejoinder (*jāti*), a quibble (*chala*), a seeming abandonment or other apparent fault, and censuring an alleged fault before the proper stage of the exchange. The general form is twofold: a *jāti* and what is not a *jāti*; the latter is either *chala* or not *chala*; what is not *chala* divides further into an apparent loss of thesis and similar cases, and other improper objections.
+
+The difference between a futile rejoinder and a quibble is explained by “two sorts, according to incapacity or non-establishment.” A *jāti* can be formally put forward, but is incapable of establishing a genuine defect. A *chala* might, if its content were established, bear against the argument, but its proposed interpretation or factual foundation has not been established. This is “The first is a futile rejoinder, the other a quibble.” “Speaking what is untrue” means falsely asserting an abandonment or another fault that has not actually occurred. “Premature censure” means raising a charge before the procedural point at which it becomes applicable. Thus concludes the divisions of the grounds of defeat (64).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 64 — Inquiry, wrangling, and destructive disputation**
+
+The commentary distinguishes three types of *kathā*, regulated philosophical exchange. *Vāda* is a disciplined inquiry whose aim is determining truth by appropriate knowledge and reasoning; its participants employ accepted proof and examine objections seriously. *Jalpa* is dispute directed towards victory; it may be accompanied by verbal maneuvers, objections, and techniques of defeating an adversary. *Vitaṇḍā* is destructive disputation in which a speaker attacks another's position without offering a positive thesis of his own. A participant may formulate his own claim and supporting reason, or may concentrate solely upon attempted refutation; the differences in aim affect the procedure.
+
+Even *vitaṇḍā* cannot be wholly without rules. In any regulated practice, participants must follow the conditions accepted for that practice: they may not freely do what has been prohibited or refuse every required act. Such orderly conventions operate in ordinary custom, contests, military conduct, games, and other organized pursuits. A party who has agreed to rules cannot evade them merely by declaring that his purpose is to criticize rather than construct. Consequently even a destructive critic must comply with the minimum standards by which his words count as objections and his failures count as defeats.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.64 — Grounds of defeat and improper accusation**
+
+**Sanskrit mūla**
+
+> सद्दोषोक्त्या कथायां परपरिभवनं स्वोक्तहान्यादिनाम्ना  
+> तत्त्वाबोधस्य लिङ्गं विविधमकथयन्निग्रहस्थानमाप्ताः ।  
+> तत्राचोद्यानुयोगं द्विविधमशकनासिद्धिभेदादवोचन्  
+> पूर्वो जातिः परस्तु च्छलमनृतवचः स्यादकालग्रहश्च ॥ ६४ ॥
+
+**English translation of the verse**
+
+In debate one defeats the opponent by correctly pointing out a genuine defect. Authoritative teachers have described many “grounds of defeat” (*nigrahasthāna*)—such as abandoning one's own statement—as signs of failure to understand the matter. Among them, the improper raising of an objection has been said to be twofold, according as it arises from inability or from alleging what is not established. The former includes *jāti*; the latter includes *chala*, false accusation, and taking up a defect at an improper time.
+
+**English translation of the commentary**
+
+A *nigrahasthāna* is a ground or sign of defeat in formal debate. Before discussion begins, the parties ordinarily establish procedural conditions before a moderator. Violation of those rules or manifestation of a recognized epistemic failure may lead the moderator to declare defeat. Gautama treats these extensively in the fifth chapter of the Nyāya-sūtra, and Svāmi also analyzes them in the Nyāyapariśuddhi.
+
+Examples include *pratijñā-hāni*, abandonment of one's thesis, and *pratijñā-sannyāsa*, disowning the thesis. Such conduct is a sign either of misapprehension of the truth (*vipratipatti*) or failure to apprehend it (*apratipatti*). Gautama therefore states that these two are the basis of grounds of defeat.
+
+Svāmi calls one important category **अचोद्यानुयोग**, the raising of an objection that should not be raised. It may arise because the objector lacks the ability to identify the opponent's real defect, or because he alleges a defect that is not in fact present.
+
+The traditional category *nir-anuyojya-anuyoga*, improper accusation, includes several forms: *jāti*, *chala*, the mere semblance of such defects as abandonment of a thesis, and *aprāptakāla-grahaṇa*, raising an objection at the wrong stage.
+
+A *jāti* is a specious rejoinder whose very form exposes weakness in the person raising it. *Chala* consists in deliberately construing the opponent's words in a sense other than the intended one and then attacking that invented meaning. A false claim that the opponent has committed thesis-abandonment or some other fault when he has not is an untrue accusation. A genuine defect may also be improperly raised when its proper stage has passed or not yet arrived.
+
+The expression **स्वोक्तहानि** in the verse includes abandoning or changing the reason, probandum, or other element one originally undertook to defend because one cannot answer the opponent. Such behavior naturally functions as a sign of defeat.
+</details>

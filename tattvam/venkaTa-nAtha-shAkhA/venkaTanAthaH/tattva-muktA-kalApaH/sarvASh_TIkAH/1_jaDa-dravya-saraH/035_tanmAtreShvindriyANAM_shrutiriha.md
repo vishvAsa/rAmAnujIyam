@@ -520,3 +520,154 @@ title = "035 तन्मात्रेष्विन्द्रियाण�
 
 इतीन्द्रियाणाम् अभौतिकत्वाहङ्कारिकत्वे ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.35. Scriptural references to elemental entry into the senses**
+
+**Mūla — Devanāgarī**
+
+> तन्मात्रेष्विन्द्रियाणां श्रुतिरिह न लयं वक्ति किंतु प्रवेशं
+> नो चेत्पृथ्व्यादिवाक्येष्विव हि लयपदं व्योम्नि चाक्षेषु च स्यात् ।
+> भूतैराप्यायितत्वात्क्वचिदुपचरिता भौतिकत्वोक्तिरेषाम्
+> अन्नाप्तेजोमयत्वं श्रुतिरपि हि मनःप्राणवाचामुवाच ॥ ३५ ॥
+
+**Translation of the mūla**
+
+Here scripture does not say that the senses dissolve into the subtle elements (*tanmātras*), but that they enter them. Otherwise the word “dissolution” would be supplied for ether and the senses, just as in statements about earth and the others. Statements sometimes attributing an elemental nature to the senses are figurative, because the senses are nourished or sustained by the elements. Scripture similarly calls mind, breath and speech respectively constituted by food, water and fire.
+
+**Translation of the author's commentary**
+
+It might be argued that the scriptural words “the senses [enter] the subtle elements” show that the senses themselves are elemental products. The author answers with “into the subtle elements.” Unlike other members of the succession before and afterward, the dissolution of ether and the senses is not actually stated. One cannot simply carry forward the verb “dissolves” into this portion of the text, since a grammatical carry-forward, no less than an interpolation, is inadmissible when a different construction is available. Otherwise the same verb would have to be carried forward into all subsequent members of the succession, since there would be no reason for treating them differently.
+
+The proposed theory that all the senses derive materially from ether also conflicts with the explanations given throughout the scriptural tradition. In the same Upaniṣad creation is taught in the sequence “from *bhūtādi* came ether, from ether came air,” and so on. Such an interpretation would also fail to accord with the scriptural statement concerning “the sixteen modifications.” It is therefore better to follow the language which specifies entry into a containing locus: first ether enters into the senses, and then the senses enter the subtle elements that serve as the basis of ether. This is the force of “rather, entry.”
+
+The explanation is as follows. Ether was already connected with the senses, but the elemental portions that sustain each separate sense are successively dissolved into their own causes and eventually assume the condition of ether. At that time ether alone is connected with the senses in that particular relation. Subsequently ether itself assumes the condition of the subtle element of sound, and the senses come into association with that subtle element. Since the other subtle elements also reach that condition, the plural “subtle elements” is appropriate when one intends the differences among their constituent portions. Hence the plural in “the subtle elements dissolve into *bhūtādi*” is equally intelligible.
+
+Another explanation of the transmitted passage is this: since all elemental portions which sustain the senses have become ether, ether alone is in association with them; and since the five elements have all entered the state of the subtle element of sound, the senses were associated with its distinct portions. The words “otherwise” show that rejecting such an interpretation produces inconsistency between the sentences.
+
+One may cite statements such as:
+
+> श्रोत्रं नभो घ्राणमुक्तं पृथिव्या ।
+
+“The ear is [connected with] ether, and smell is described in relation to earth.”
+
+Or:
+
+> वाय्वात्मकं स्पर्शनमामनन्ति ।
+
+“They declare the tactile organ to be of the nature of air.”
+
+And:
+
+> नभः श्रोत्रं च तन्मयम् ।
+
+“Ether and the ear are spoken of as constituted by it.”
+
+Such texts might be taken to require that the unambiguous statements about derivation from *ahaṃkāra* be interpreted only indirectly. The author responds with “by the elements”: statements of elemental constitution refer instead to nourishment and support by elemental matter. The *Vedārthasaṃgraha* accordingly explains: “In the *Mahābhārata* the elements are spoken of as nourishing them.”
+
+To apply the same interpretive principle elsewhere, the verse refers to the scriptural teaching that mind, breath and speech consist of food, water and fire:
+
+> अन्नमयं हि सोम्य मन आपोमयः प्राणस्तेजोमयी वाक् ।
+
+“For, dear one, the mind is sustained by food, breath by water, and speech by fire.”
+
+Even philosophical reasoners do not suppose that the mind is a material transformation of earth simply because it is nourished by food, or that breath, whose elemental association is with air, is literally a product of water. Consequently these statements must concern sustenance, and the same explanation is appropriate elsewhere.
+
+The statements “Fire became speech and entered the mouth” and “the sun became sight and entered the eyes” refer to the presiding deities of the various functions:
+
+> अग्निर्वाग्भूत्वा मुखं प्राविशत् ।
+>
+> आदित्यश्चक्षुर्भूत्वाऽक्षिणी प्राविशत् ।
+
+“Fire became speech and entered the mouth; the sun became vision and entered the eyes.”
+
+Likewise the teaching “speech returns to fire” concerns the departure of the portion corresponding to its presiding deity. This has been explained by the commentators, since speech is listed together with hair and other things which do not in fact depart upon dying, as in “plants [became] hairs.” Thus ends section 35: the senses are not simply elemental products; their derivation from *ahaṃkāra* is maintained.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 35 — How to understand scriptural statements that the senses merge into the elements (scans 59–60)**
+
+An apparent scriptural difficulty remains. The *Subāla Upaniṣad* contains the statement:
+
+> इन्द्रियाणि तन्मात्रेषु लीयन्ते ।
+
+**Translation:** “The senses merge into the subtle elements (*tanmātras*).”
+
+One might reason that what merges into a principle at dissolution must have originated from that principle at creation. The senses must therefore arise from the *tanmātras*; how, then, can their origin from *ahaṃkāra* be maintained?
+
+**Further cited expressions:**
+
+> पृथिव्यप्सु प्रलीयते ।
+
+**Translation:** “Earth dissolves into water.”
+
+> आकाशमिन्द्रियेषु लीयते ।
+
+**Translation:** “Ether merges into the senses.”
+
+**Translation of the Subodhinī.** The scriptural expression in the first citation need not denote the destruction of the senses through reabsorption into their precise material cause. It may mean entry, association, or conjunction (*praveśa*). If *līyate* always had to mean literal reabsorption into the source of origination, the same interpretation would have to be applied indiscriminately to the many scriptural dissolution statements, including those concerning ether and the senses. But nobody maintains that the senses are the material source from which ether originally arose. In such passages, therefore, *laya* may signify joining or entering, rather than a statement about the immediate material cause. The same contextual reading is appropriate for the senses' connection with the subtle elements.
+
+Where certain texts call the senses *bhautika*, “elemental,” the designation may be explained by their receiving assistance, nourishment, or support from the elements. It does not necessarily assert that those elements are their specific originating material causes.
+
+The śruti itself provides an analogy:
+
+> अन्नमयं हि सोम्य मन आपोमयः प्राणस्तेजोमयी वाक् ।
+
+**Translation:** “For mind, dear one, is made of food; vital breath is made of water; and speech is made of fire.”
+
+The mind actually arises from *ahaṃkāra* in the explanatory scheme defended here; *prāṇa* is treated as a particular mode of air, associated with its elemental source; and the organ of speech belongs to the senses produced from *ahaṃkāra*. Therefore the quoted expressions cannot all be taken to assert literal derivation from food, water, and fire in the same manner. They indicate nourishment and support as appropriate to each case: food sustains the mind, and so forth. The statements concerning the material elements and the senses should likewise be interpreted in accord with the proper type of relation intended. This concludes verse 35.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.35 — Statements connecting senses with elements concern association or nourishment**
+
+**Mūla**
+
+> तन्मात्रेष्विन्द्रियाणां श्रुतिरिह न लयं वक्ति किन्तु प्रवेशम् नो चेत्, पृथ्व्यादिवाक्येष्विव हि लयपदं व्योम्नि चाक्षेषु च स्यात् ।  
+> भूतैराप्यायितत्वात् क्वचिदुपचरिता भौतिकत्वोक्तिरेषाम् अन्नाप्तेजोमयत्वं श्रुतिरपि हि मनःप्राणवाचामुवाच ॥ ३५ ॥
+
+**Translation of the verse**
+
+Here scripture does not teach that the senses dissolve into the subtle elements (*tanmātras*), but rather that they enter into association with them. Otherwise one would have to read the statement concerning ether and the senses as actual dissolution, just as in passages describing earth and other elements. When some texts speak of the senses as elemental, that expression is secondary, based on their being nourished by the elements; scripture likewise calls mind, vital breath and speech products of food, water and fire.
+
+**Translation of the commentary**
+
+The preceding verse rejected the logicians' inferences that the eye and other sense faculties arise from the gross elements, and established their origin in sāttvika *ahaṃkāra*. Here Svāmi explains passages of authoritative texts that seem to say the senses are elemental.
+
+A scriptural statement is cited in the form:
+
+> इन्द्रियाणि तन्मात्रेषु लीयन्ते ।
+
+“The senses dissolve into the subtle elements.”
+
+**Objection.** This teaches the dissolution (*laya*) of the senses into the subtle elements. Since a thing returns at dissolution to that from which it arose, does it not follow that the senses arise from those elements?
+
+**Answer.** The passage is not teaching dissolution in the sense of returning to a material cause. Its purport is association or entry (*praveśa*) into the subtle elements. Otherwise the same *Subālopaniṣad* also says:
+
+> आकाशमिन्द्रियेषु । इन्द्रियाणि तन्मात्रेषु ।
+
+“Ether [into] the senses; the senses [into] the subtle elements.”
+
+If the second relation were literal dissolution into a material cause, the first would require accepting that ether dissolves into the senses and therefore arises materially from them. That contradicts scripture, for the senses are not ether's material cause. Passages such as **पृथिव्यप्सु लीयते**, “Earth dissolves into water,” may describe a genuine material reabsorption, but the same interpretation cannot be imposed indiscriminately on every occurrence in this sequence. The connection of senses with *tanmātras* here means association, not material origination from them.
+
+**Further objection.** An Āyurvedic statement says:
+
+> घ्राणमुक्तं पृथिव्याः ।
+
+“The organ of smell is declared to be from earth.”
+
+Does this not show that earth is the material cause of the nose or olfactory faculty? **Answer.** Each sense receives nourishment or reinforcement (*āpyāyana*) from a corresponding element, and texts may therefore describe it through that element without intending a literal account of its material origin. Consider the scriptural statement:
+
+> अन्नमयं हि सोम्य मनः, आपोमयः प्राणः, तेजोमयी वाक् ।
+
+“Dear one, mind is indeed made of food; the vital breath is made of water; speech is made of fire.”
+
+The mind is described as food-derived or earthy, the vital breath as watery, and speech as fiery. The *Śrībhāṣyakāra* himself explains these sayings on the basis of their nourishment by the respective elements. We should interpret parallel statements about the other sense faculties in the same way. Svāmi also mentions in the *Nyāyapariśuddhi* another position according to which Gautama's sūtras on the subject need not conflict with Vedānta.
+
+The verse can be construed thus. **इह श्रुतिः**, here the *Subālopaniṣad*; **तन्मात्रेषु इन्द्रियाणां लयं न वक्ति किन्तु प्रवेशं वक्ति**, it teaches not dissolution into the subtle elements but entry or connection. **नो चेत्**, otherwise; just as literal dissolution may be spoken of in **पृथिव्यप्सु लीयते**, one must also ascribe material dissolution to **आकाशमिन्द्रियेषु**, ether into the senses, which is inadmissible. **क्वचित् एषां भौतिकत्वोक्तिः ... उपचरिता**, occasional descriptions of the senses as elemental are figurative or secondary, **भूतैराप्यायितत्वात्**, because they are nourished by the elements. Scripture similarly states **अन्न-अप्-तेजोमयत्वम्** of **मनः-प्राण-वाचाम्**, mind, breath, and speech.
+</details>

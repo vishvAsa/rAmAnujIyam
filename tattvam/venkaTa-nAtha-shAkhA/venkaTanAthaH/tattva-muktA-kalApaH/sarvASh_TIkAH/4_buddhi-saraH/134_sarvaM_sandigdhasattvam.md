@@ -160,3 +160,69 @@ title = "134 सर्वं सन्दिग्धसत्त्वम्"
 इत्याद्य्-[[उद्धे सप्त-भयादिनान् आज-रूपान्|??]] अपहसितुम् असौ [[प्रमाणमेदो|प्रमाण-भेदो]] वर्णितः ॥  
 इति प्रमाण-विवेक-प्रयोजनम् ॥ १३४
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.359. Buddhi-sara, verse 134**
+
+**Mūla — Devanāgarī**
+
+> सर्वं संदिग्धसत्त्वं क्षणिकमगुणकं नित्यमाकस्मिकं वा  
+> बुद्धिः कृत्स्ना न मानं निखिलमपि ततः स्यान्मृषा धीतरद्वा ।  
+> प्रख्योपाख्यादवीयः किमपि नियतिभन्नामरूपं च नेत्याद्युद्वेलापार्थजल्पानपहसितुमसौ वर्णितो मानभेदः ॥ १३४ ॥
+
+**Translation of the verse**
+“Everything has doubtful existence”; “everything is momentary”; “things are without qualities”; “everything is eternal”; “things arise without cause”; “all cognition is invalid”; “everything is false”; “consciousness alone exists”; “there is something beyond every appearance and description”; “fixed names and forms do not apply”—the distinction among means of knowledge has been set forth to expose the emptiness of such excessive and mutually conflicting pronouncements.
+
+**Translation of Vedānta Deśika's commentary**
+The preceding investigation is not aimed solely at uprooting the theory that the perceived world is false. It is also intended to reject the numerous erroneous views affiliated with such denials. The verse enumerates them briefly and the commentary identifies their proponents.
+
+“Everything has doubtful existence” is assigned to the universal skeptic who attempts to break down all established things. “Everything is momentary” refers to the Vaibhāṣika, Sautrāntika and Yogācāra Buddhists. “Everything lacks qualities” can also be attributed to these schools, or in another sense to an illusionist rejecting real attributes. “Everything is eternal” refers to the Sāṅkhya account, insofar as it takes even the states of things not to be genuinely new arrivals. “Things are without cause” refers to the Cārvāka.
+
+“All cognition is invalid” is assigned to the skeptical destroyer of every thesis. “Everything therefore is false” is linked to his teacher, the Mādhyamika. “Only consciousness exists” is attributed to the advocate of a consciousness-only doctrine. The statement about something beyond all **appearance and designation** is referred again to the Mādhyamika: *prakhyā* denotes cognitive appearance or awareness; *upākhyā* denotes linguistic or practical designation. Other students within those lines of transmission can be understood as included in the allusion.
+
+The assertion that there can be no unqualified fixed description by name and form is attributed to the advocates of *anekānta*, who use an unrestricted pattern of multiple, sometimes sevenfold, qualifications. The author calls such claims extravagant and unrestrained formulations. His examination of perception, inference, testimony and other proposed means is intended to expose their logical defects. Thus concludes his account of the purpose of distinguishing the means of knowledge (134).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 134: A survey of mutually incompatible theories of cognition**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> सर्वं संदिग्धसत्त्वं क्षणिकमगुणकं नित्यमाकस्मिकं वा बुद्धिः कृत्स्ना न मानं निखिलमपि ततः स्यान्मृषा धीतरद्वा ।  
+> प्रख्योपाख्यादवीयः किमपि नियतिमन्नामरूपं च नेत्याद्युद्वेलापार्थजल्पानपहसितुमसौ वर्णितो मानभेदः ॥ १३४ ॥
+
+
+The commentator reviews opposed claims concerning cognition and reality. One critic maintains that every supposed entity's existence is doubtful, and thereby makes even the existence of cognition uncertain. The Yogācāra Buddhists maintain the momentariness of cognition. Some proponents of an unqualified absolute, and others, deny real attributes in the sense relevant to this discussion. Sāṃkhya maintains an eternality that the author disputes. Materialists who reject determinate causal connections make cognition an accidental occurrence. Radical skeptics and Madhyamaka advocates of emptiness treat every claim to knowledge as invalid or declare all things unreal. Others maintain that cognition alone has reality while the objects purportedly distinct from it are false or unsupported. Still others describe reality as wholly beyond determination and ordinary discourse; the Jain doctrine is also mentioned for its treatment of things as lacking a fixed, unambiguous identity through determinate name and form.
+
+These doctrines do not merely differ in vocabulary. Each brings consequences for the very possibility of knowing and establishing something. The author has investigated types of cognition and the tests of their validity so that unreasonable doctrines cannot gain acceptance simply by making sweeping assertions about everything's uncertainty, unreality, or indefinability.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.134 — The doctrine of pramāṇas refutes many forms of radical skepticism and error**
+
+**Sanskrit mūla**
+
+> सर्वं सन्दिग्धसत्त्वं क्षणिकमगुणकं नित्यमाकस्मिकं वा  
+> बुद्धिः कृत्स्ना न मानं निखिलमपि ततः स्यान्मृषा धीतरद्वा ।  
+> प्रख्योपाख्यादवीयः किमपि नियतिमन्नामरूपं च नेत्या-  
+> द्युद्वेलापार्थजल्पानपहसितुमसौ वर्णितो मानभेदः ॥ १३४ ॥
+
+**English translation of the verse**
+
+“All existence is doubtful”; “everything is momentary”; “there are no real qualities”; “everything is eternal”; “things arise without cause”; “no cognition is a pramāṇa”; “therefore everything is false,” or alternatively “everything other than cognition is false”; “reality lies beyond cognition and speech”; “there is no determinate order of name and form” - in order to expose and ridicule such overflowing, meaningless assertions, this distinction of the pramāṇas has been set forth.
+
+**English translation of the commentary**
+
+The account of perception, inference, and testimony is not directed only against Advaita. Svāmi says that a correct theory of pramāṇas is needed to answer a wide range of rival doctrines.
+
+Some skeptics, represented by the *Khaṇḍanakāra*, treat the reality of all objects as doubtful. Vaibhāṣika, Sautrāntika, and Yogācāra Buddhists defend various doctrines of universal momentariness. Advaitins deny real qualities in the final analysis. Materialists may claim that things arise without an adequate cause. Śrīharṣa and related skeptical dialecticians undermine the validity of cognition. Other idealists treat everything external to cognition as unreal. Jains, in the commentator’s characterization, deny a single fixed determination of things and multiply standpoints to the point that no one name or form appears absolutely fixed.
+
+These and similar claims can sound persuasive only when the operation and hierarchy of pramāṇas are left confused. Once perception, inference, and testimony are carefully distinguished, the unsupported excesses of such systems can be tested and rejected.
+
+The verse therefore summarizes the polemical value of Buddhi-sāra: epistemological discrimination is required in order to prevent unbounded speculation from displacing established knowledge.
+</details>

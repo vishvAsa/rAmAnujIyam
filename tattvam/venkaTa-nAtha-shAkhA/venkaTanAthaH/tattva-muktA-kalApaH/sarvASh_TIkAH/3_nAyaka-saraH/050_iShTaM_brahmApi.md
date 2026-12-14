@@ -1147,3 +1147,188 @@ title = "050 इष्टं ब्रह्मापि"
 
 [[५|५० ॥]]
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.195. Nāyaka-sara, verse 50**
+
+**Mūla — Devanāgarī**
+
+> इष्टं ब्रह्मापि दृश्यं तव च कथयतस्तस्य जिज्ञास्यतादीन्  
+> मिथ्या चेद् दृश्यताऽस्मिन्ननुविमतिपदेऽप्येवमेषा त्वयेष्टा ।  
+> लिङ्गं जाड्यादिकं चेत्तदपि मम मते ह्यंशतः स्यादसिद्धं  
+> मिथ्यालिङ्गैश्च सिध्येत् किमपि यदि भवेद् बाष्पधूमोऽग्निलिङ्गम् ॥ ५० ॥
+
+**Translation of the verse**
+
+Brahman too is admitted to be cognizable, as you yourself teach that it is to be investigated and the like. If cognizability in Brahman is said to be unreal, that same unreal cognizability is accepted by you in the disputed world. If the reason is instead inertness or some similar property, that reason is partly unestablished on our account. And if unreal signs can establish anything, then smoke imagined in a cloud of steam could establish the presence of fire.
+
+**Translation of Vedānta Deśika's commentary**
+
+Having shown that the proposed *pervader*—unreality—is incapable of coherent definition, the author now shows, over four verses, that the supposedly *pervaded* characteristic used as the reason is also indefensible. Here the reason under examination is “being visible” or “being an object of awareness” (*dṛśyatva*). Does it belong to Brahman or not? The first alternative to be rejected is that Brahman is **not** an object of knowledge. The opponent himself brings forward hundreds of passages, including:
+
+> अथातो ब्रह्मजिज्ञासा । — “Now, therefore, inquiry into Brahman.”
+>
+> तद्विजिज्ञासस्व तद्ब्रह्म । — “Seek to know that; that is Brahman.”
+>
+> आत्मा वा अरे द्रष्टव्यः । — “The Self, dear one, is to be seen.”
+>
+> आत्मन्येवात्मानं पश्येत् । — “One should behold the self in the Self itself.”
+
+Through them he establishes that Brahman is to be heard about, reflected upon, and so forth. He therefore cannot consistently deny its cognizability. If he admits that Brahman is cognizable, the reason “being an object of cognition” occurs in the negative instance, Brahman itself, and the inference overextends.
+
+The opponent replies: “Brahman's cognizability is only apparent, not real; it therefore does not constitute a counterexample.” This is answered by “then in the disputed subject also.” The opponent seeks to prove the world's unreality using cognizability which, by his theory, is itself unreal. It cannot be maintained that the cognized object is unreal but its property of being cognized is real; if that property were held to be real, the original overextension would occur and a second real entity would stand alongside the one Reality.
+
+The opponent objects that we cannot ascribe the property of being perceived to the property *perceptibility* itself, without falling into self-dependence and related defects. Even if perceptibility were real, the reason would not then apply to itself, so there would be no overextension. Not so. Does the phrase “because of perceptibility” present the reason itself to cognition or not? If it does, the opponent has conceded precisely the relevant instance of cognitive presentation. If it does not, the reason-term does not disclose the property supposed to pervade the conclusion and cannot function in the inference. There is no self-dependence here: the opponent is himself required to accept that the word “perceived” includes both the property of perceptibility and the things possessing it, since a concept can be used to determine both its own nature and other things. Otherwise he contradicts his own assertion by saying that perceptibility is not perceptible.
+
+Furthermore, if one employs the word “perceptibility” without its becoming the object of the cognition produced by that very word, the words “inconclusive reason” and other expressions denoting defects could be used without any awareness of the defects being identified. The whole system of determining logical faults would collapse. If it is said that a defective description becomes meaningful because a genuine defect exists, the same answer applies: how would calling something “perceptible” be meaningful if perceptibility were wholly absent?
+
+Is this perceptibility which is supposed to be devoid of perceptibility itself utterly unknown, or self-luminous? It cannot be utterly unknown, since that would conflict with the opponent's own use of the expression. It cannot be self-luminous either, since by hypothesis it is not Brahman. How, then, would it escape being an object of cognition?
+
+The opponent next retreats from general “perceptibility” and proposes two narrower reasons: (1) the **absolute absence of manifestation independently of an awareness directed toward the thing**, or (2) **being the substrate of a result produced by cognition**. Neither, he claims, belongs to intrinsically luminous Brahman; hence there is no overextension there. The verse recounts this shift by “if the reason is inertness and the like,” and rejects it with “that too.” According to our doctrine, individual selves and their attributive consciousness (*dharma-bhūta-jñāna*) are distinct from Brahman, yet themselves self-luminous: they are manifested without requiring a separate act of perception directed to them. Consequently the first reason is unestablished for part of the disputed subject.
+
+As for the alleged “result of cognition,” what exactly is meant? Is it the manifestation (*prākaṭya*) proposed by one theory, or the appearance of the cognition as residing in the object apprehended, postulated by the opponent? We do not grant either as an attribute of any disputed object. Accordingly the second reason is unestablished in its very form throughout the intended subject. The opponent might claim that awareness produces the result of a thing's being expressible in words, and that this applies to the world. Then it applies to Brahman too. Otherwise why would someone who cannot do anything but remain silent about Brahman embark on an elaborate verbal interpretation of Brahman?
+
+In any case, whatever additional inferential marks are put forward must be either real or unreal. If real, opposition to the nondualist's doctrine and the earlier faults follow. If unreal, the author asks “if unreal signs [could prove anything].” In that case “smoke” falsely imagined in vapor would be a reliable sign of fire. One might reply that illusory smoke cannot lead to a knowledge of fire because the supposed connection is observed to fail, not simply because the smoke is unreal. But precisely from those observed failures one can also establish the rule that what is illusory cannot genuinely establish another thing. Hence the opponent's preferred illusory inferential marks cannot establish his conclusion. If nevertheless they can, the same sorts of signs can be imagined to belong to Brahman and would then establish its alleged unreality. This also shows how any claimed blocking argument on the opponent's side can be met by an opposite hypothetical reason.
+
+Suppose the opponent's supporting argument is that, if the world is **real**, the relation between consciousness and its object is impossible. Would that impossibility also exist if the world were unreal, or would it not? If it exists on both sides, a constituent needed to make the argument relevant to the inference is absent: it fails the recognized five-part structure of a reductio and provides no basis for taking perceptibility as a sign of unreality. If it does not exist on the side of unreality, then even a sky-flower—a completely nonexistent thing—would have no problem entering into a relation with awareness. The opponent might gladly allow that, but it would undermine his explanation of error through contradiction and the necessity of accounting for mistaken appearances.
+
+Perhaps a sky-flower is “perceptible” only by being presented in a verbal cognition or an imagined concept without a real object, and can thus serve as a positive instance of being something other than real. Then the same feature is available for something absolutely null, and nothing confines the conclusion to the favored category “indescribable as real or unreal.” Moreover, superimposition of a sky-flower and similar nonexistent objects has already been shown to arise even independently of a verbal cognition. If the opponent reserves sheer nullity for objects merely accompanying verbal concepts and indescribability for the remainder, he still faces the difficulty that many other things presented in verbal arguments—such as theories endorsed only by an opponent—would be classified in the same way. If he makes all these nullities too, the distinction between what is entirely null and what is allegedly indescribable becomes unjustifiable even in the case of objects presented by erroneous perception and other semblances of means of knowledge: their being presented by a semblance of evidence is the same.
+
+A further proposal is that a relation to perception cannot exist for a real object, since an entity which is not self-luminous, lacking independent establishment, could not be real. Nor can it exist for sheer nothingness, which has no nature to support the relation. Only the indescribable, through the force of ignorance, can sustain a superimposed relation between perceiver and perceived. This is unacceptable. A thing whose existence is established by another, if never invalidated, may indeed be real. Further, even for Brahman the opponent admits a superimposed relation to cognition. The author puts the problem in verse:
+
+> दृक्सम्बन्धश्च दृश्यानामसत्यत्वे विवक्षितः । सत्यत्वादिविकल्पेन सीदत्यनुपपत्तिमान् ॥
+>
+> “The relation to perception alleged for perceived things is invoked to prove their unreality; subjected to alternatives concerning its own reality, the alleged impossibility of the relation collapses.”
+
+More precisely, the consciousness–object relation that is said to be impossible for a real thing must itself be real, unreal, both, or neither. It cannot simply be real, the opponent says, for then the relation to awareness possessed by a real world would still have to be recognized as real. If he replies, “No: the relation is unreal, and the inference derives its conclusion from the impossibility of such a real relation,” the dilemma remains. The opponent could reason that an object must have a relation to cognition because it is real, yet the relation is impossible because the preceding alternatives are untenable, and therefore the thing cannot be real. This supposed absurdity is one we **welcome** when accurately distinguished. Just as the opponent recognizes that true consciousness can stand in an unreal relation to what is perceived, he must allow—by his own standard—the possibility that a real object has an unreal relation to consciousness. If the relation is unreal, how can something whose existence depends upon it be real? The opponent himself repeatedly boasts that a true thing may be established from an unreal appearance; according to our theory there is not even a need for this move, because we do not accept the alleged exhaustive and defective classification of relations.
+
+Other supporting verses express the same point:
+
+> सम्बन्धफलसिद्धौ च स्वरूपे दुरपह्नवे । अन्तर्भावबहिर्भावविवादस्त्विह निष्फलः ॥
+>
+> “When the result of a relation is established and the nature of what is related cannot be denied, discussion whether it falls within or without some predetermined class is fruitless.”
+>
+> ये च दृग्दृश्यसम्बन्धे संयोगादिविकल्पतः । दोषाः प्रलपितास्तेऽत्र दृश्यासत्यत्वभीरवः ॥
+>
+> “The defects alleged through alternatives such as conjunction for the relation between knower and known are merely verbal fears inspired by the prospect of admitting the reality of objects.”
+>
+> सम्बन्धमात्रदौर्घट्यात्तद्विशेषोऽपि दुर्घटः । इति चान्धस्य जात्यन्धयष्टिदानोपमं विदुः ॥
+>
+> “To say that, because relation in general is difficult to explain, every particular relation is impossible, is like handing a blind man's staff to one blind from birth.”
+
+The second alternative—that the relation is unreal—does not succeed as a distinct way of eliminating the difficulty, for it had been alleged that an unreal relation cannot exist where its object is real; the same allegation overextends to Brahman, and in any case is an undesired consequence for us. Its contrary implication is still unestablished. For the same reasons, “both” and “neither” do not help; they are also internally contradictory.
+
+An opponent might now ask, without animosity, “What precisely is this relation between knowing and known?” We too ask, with equal good will: what is the exact force of that question? Is the question seeking its **name**, its **nature**, whether it is one of the familiar types such as conjunction, whether it lies inside or outside that enumeration, or whether it is real or unreal? If it seeks a special name, there are indefinitely many names not yet known; the general term is already familiar from the question itself. If it demands only the bare nature, an exchange of questions and answers directed toward sheer natures could never begin anywhere. If it asks which of the kinds such as conjunction it is, there is no necessity that all relations belong to some previously fixed list; otherwise every subject of inquiry would provoke a further question about its place in some enumerated collection. If the question asks whether it lies within or outside the enumeration, both possibilities leave the relation's nature unchanged, and settling its classification serves no purpose: even without an answer one or the other must obtain. The final question, whether it is real or unreal, requires simply selecting whichever of the two incompatible alternatives survives sound examination. The alleged impossibility of the relation has already been refuted, and the difficulty that follows from denying the relation has been demonstrated.
+
+If such purported *tarka* nevertheless counted as a sound auxiliary to inference, it would equally support various inferences seeking to establish the **unreality of cognition itself**: “what appears is unreal, as the perceiver and perceived are; cognition too appears,” and similar constructions. For the opponent's speculative difficulties about relating truth, self-luminosity, and other qualities to consciousness would then be as unrestricted as his present objections concerning objects.
+
+The author concludes with a further observation:
+
+> मिथ्यात्वेन च दृश्यत्वं स्वतःसम्बन्धि साधयन् । अप्रामाण्यस्वतःसिद्धिमुद्गिरत्यनया गिरा ॥
+>
+> “By making perceptibility an intrinsic sign of unreality, he pronounces with his own words the intrinsic establishment of the invalidity of his proof.”
+
+Thus ends the rejection of the inference from perceptibility to unreality (verse 50).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 50 — Does 'perceptibility' also apply to Brahman? (scan 237; continues)**
+
+The commentary begins a new criticism focused on the **reason (*hetu*)** rather than the proposed conclusion. The expression *dṛśyatva* in 'the world is false because it is perceived' may be understood as **the capacity to be the object of knowledge (*jñāna-viṣayatva*)** or as a condition connected with **insentience (*jaḍatva*)**. On the first interpretation, it is difficult to exclude Brahman itself. The opponent speaks of the supreme reality as an object to be investigated and known, and the opening of the Brahma-sūtras expressly enjoins or commences the inquiry:
+
+> **अथातो ब्रह्मजिज्ञासा।**
+>
+> “Now, therefore, inquiry into Brahman.”
+
+If the fact of **being an object of cognition** is sufficient for unreality, why would the same condition not disqualify Brahman insofar as Brahman is truly described as something to be inquired into and understood? The second possible understanding, related to insentience, is introduced but the full rebuttal continues beyond this scan.
+
+
+---
+
+**Source and collation limitations**
+
+This installment covers all available textual scans in the specified range but does **not** replace missing printed pages or pretend to translate repeated scans twice. The scan contains a duplicate in place of printed page 54 and a later gap around printed page 170, followed by an out-of-order repetition. The translation of quotations where the Kannada-script Sanskrit is corrupted must be checked against a critical Sanskrit source; reconstructed or abbreviated quotations are marked in the relevant entries. This file is therefore a **working English translation for continued philological review**, not a fully collated definitive publication.
+
+---
+
+**Nāyaka-sara — Continuation**
+
+**Textual status.** This installment translates the surviving Kannada explanatory text beginning where the earlier installments end. Sanskrit citations have been placed in Devanagari **where the reading can be identified with reasonable confidence**. A bracketed indication of an uncertain or unavailable metrical reading is not a translation of missing text. This document is **not** the full remaining portion of the book. The source itself jumps from printed page 229 directly to printed page 232; the intervening Kannada commentary has not been supplied and is not silently reconstructed here. Verse numbering is retained because it identifies the author's arguments; original running page numbers and OCR debris are omitted.
+
+---
+
+**Nāyaka-sara, verse 50, concluding portion — The defects in the proposed inference from perceptibility**
+
+The opponent wishes to infer that the world is false from its being an object of knowledge. But Brahman too is conceded to be an object of knowledge. If the property of being cognizable is found in Brahman, where the proposed property of falsehood is absent, the inferential reason deviates from what it is supposed to establish. The defect of *vyabhicāra*, irregular or inconclusive concomitance, is therefore apparent.
+
+**Objection:** “In Brahman, the property of being an object of knowledge is itself unreal. It is not a genuine property. Hence Brahman is not an instance in which a real inferential reason exists without the property to be proved.”
+
+**Reply:** But the very same account applies to the world, which you made the subject of the inference. There also you cannot accept perceptibility as ultimately real: to do so would be to admit a real attribute distinct from Brahman, contradicting your own nondual position. Therefore the perceptibility posited in the world must, on your principles, be false in just the same way as the perceptibility posited in Brahman. What difference remains between the two cases? The defect of deviation cannot be removed by declaring the reason unreal in the counterexample.
+
+**Objection:** “By *perceptibility* we mean insentience, or some attribute associated with insentience. Since Brahman is not insentient, there is no deviation in that example.”
+
+**Reply:** If insentience is the reason, your inference suffers from the defect called *bhāgāsiddhi*, non-establishment of the reason in part of its subject. According to our doctrine the world includes individual selves, and the selves are not insentient. Since the reason is absent in these constituents of the world itself, it cannot prove the asserted conclusion of the entire subject.
+
+There is a further objection. You admit that the characteristic serving as your inferential sign is itself unreal. If a false sign can establish something, then vapour or dust mistakenly taken to be smoke ought to establish the presence of fire. Yet mistaking vapour or dust for smoke does not prove fire. A sign that exists only through error cannot establish the object inferred from it. This is the force of the concluding expression of the verse:
+
+> **मिथ्यालिङ्गैश्च सिद्ध्येत् … बाष्पधूमोऽग्निलिङ्गम्।** [Metrical wording partly uncertain in the scan.]
+>
+> If proof were possible through false signs, vapour mistaken for smoke would also count as a sign of fire.
+
+Thus an inference offered to establish the universal falsehood of the world fails whether *dṛśyatva* is interpreted as cognizability or as insentience.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.50 — The proposed inferential reasons such as dṛśyatva and jaḍatva also fail**
+
+**Sanskrit mūla**
+
+> इष्टं ब्रह्मापि दृश्यं तव च कथयतस्तस्य जिज्ञास्यतादीन्  
+> मिथ्या चेत् दृश्यताऽस्मिन् ननु विमतिपदेऽप्येवमेषा त्वयेष्टा ।  
+> लिङ्गं जाड्यादिकं चेत् तदपि मम मते ह्यंशतः स्यादसिद्धं  
+> मिथ्यालिङ्गैश्च सिद्ध्येत् किमपि यदि भवेद् बाष्पधूमोऽग्निलिङ्गम् ॥ ५० ॥
+
+**English translation of the verse**
+
+You too must admit Brahman to be an object of cognition, since you speak of Brahman as something to be inquired into and known. If Brahman's cognizability is said to be false, then the cognizability you invoke in the disputed world is likewise false on your own view. If insentience and similar properties are used as inferential signs, they are absent from part of the subject on my doctrine. And if false inferential signs can establish anything, then steam mistaken for smoke could serve as a sign of fire.
+
+**English translation of the commentary**
+
+After examining the probandum *mithyātva* in the preceding verses, Svāmi now examines the Advaitin's proposed inferential reason (*hetu*), especially *dṛśyatva*, being an object of cognition.
+
+Advaitins seek to establish the world's falsity through such reasons as *dṛśyatva*, *jaḍatva* (insentience), *aṃśatva* (having parts or being a component), and *paricchinnatva* (limitation). The first part of this verse addresses *dṛśyatva*. The *Śatadūṣaṇī* and the *Sarvārthasiddhi* analyze the definition of this reason at greater length; here its substance is given.
+
+Does Brahman possess *dṛśyatva* or not? Advaitins wish to deny it, because otherwise Brahman, which they hold not to be false, would possess the very reason they use to prove falsity, and the inference would suffer *vyabhicāra*.
+
+But scripture and Vedānta inquiry treat Brahman as something to be known and investigated. The Brahmasūtra begins:
+
+> अथातो ब्रह्मजिज्ञासा ।
+
+“Therefore, now, the inquiry into Brahman.”
+
+And the Upaniṣad says:
+
+> आत्मा वा अरे द्रष्टव्यः ।
+
+“The Self, dear one, is to be seen [known].”
+
+How, then, can the Advaitin simply deny that Brahman is an object of cognition?
+
+If Brahman is indeed cognized, then the reason *dṛśyatva* is present where the probandum *mithyātva* is absent, producing *vyabhicāra*. If the Advaitin says that Brahman's *dṛśyatva* is only unreal, this does not solve the problem, because on the same doctrine the *dṛśyatva* of the world—the very reason invoked in the inference—is also ultimately unreal. Then the reason is not genuinely present in the subject and the inference suffers *svarūpāsiddhi*.
+
+An Advaitin may refine *dṛśyatva* into a form equivalent to insentience: “not shining independently of a cognition that has it as its object” (*svagocara-dṛśi-nirapekṣa-prakāśātyantābhāva*). Brahman, being self-luminous, shines without depending on another cognition that reveals it; thus this property would be absent in Brahman.
+
+But on our doctrine individual selves and *dharmabhūta-jñāna* are likewise self-revealing in the relevant sense and do not require another cognition to illuminate them. They are included within the broad subject “world.” Hence the reason is absent in part of the subject, producing *bhāgāsiddhi*.
+
+The same difficulty affects *jaḍatva*, limitation, and similar proposed reasons. In our account the world contains conscious selves and cognition itself; one cannot attach such reasons indiscriminately to the whole subject.
+
+There is an additional dilemma. If the reasons *dṛśyatva*, *jaḍatva*, and so forth are real, then the Advaitin has admitted real entities or properties other than Brahman, contradicting his own doctrine and incurring *apasiddhānta*. If they are unreal, an unreal inferential sign is being asked to establish a conclusion. In that case, steam or water-vapor falsely taken to be smoke could equally serve as a sign proving fire. Only real smoke establishes fire; similarly, an unreal *dṛśyatva* cannot carry the inferential burden assigned to it.
+
+Thus the inference from *dṛśyatva* to the world's falsity fails. The fuller treatment is said to be available in the *Sarvārthasiddhi*.
+</details>

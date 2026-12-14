@@ -268,3 +268,106 @@ title = "009 सर्वं ज्ञानम्"
 पक्ष-द्वयोपन्यास-प्रपञ्चस् तु न्याय-कुलिशे [अस्मद्-आचार्य-विरचिते] निपुणम् अवधारणीयः ॥  
 इति प्रमाणाप्रमाण-व्यवस्था ॥ ९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.234. Buddhi-sara, verse 9**
+
+**Mūla — Devanāgarī**
+
+> सर्वं ज्ञानं न मानं परमतविजयान्नाप्रमाणं स्वबाधान्मानामानव्यवस्था तदियमनुमता लौकिकैर्यौक्तिकैश्च ।  
+> तत्रामाने त्ववर्ज्यं स्वरसमिति वदन्त्यन्यथाभानमेके  
+> तत्सामग्र्यैव तादृग्व्यवहृतिमपरे लाघवादाश्रयन्ति ॥ ९ ॥
+
+**Translation of the verse**
+
+Not every cognition is valid knowledge, for that would concede victory to opposing doctrines; nor is every cognition invalid, for that would contradict itself. The distinction between valid and invalid cognition is consequently admitted by ordinary people and by investigators employing reason. Among invalid cognitions, some maintain that appearance of a thing as otherwise than it is must be accepted as the natural reading of experience. Others, seeking simplicity, hold that the causes of the experience themselves account for the corresponding practical conduct.
+
+**Translation of Vedānta Deśika's commentary**
+
+In order to examine the means of valid knowledge that establish all the objects investigated throughout the preceding and subsequent *saras*, the author first distinguishes valid from invalid cognition in general: “Not every cognition.” The meaning is that every cognition cannot be a true ascertainment: that would require conceding the victory of one's opponents. If one answers that an opponent's cognition involves no actual awareness, there is the immediate counterevidence of one's own conscious disagreement. If opponents' words did not give rise to cognitions contrary to one's own assertions, disputation would disappear. Otherwise even reciting an opponent's statement or reading its syllables in order would count as disagreement.
+
+Nor may one say that a cognition arising in the opponent is valid merely on that account. Were its object nothing but what we ourselves assert, nothing but what we leave unasserted, or merely the aggregate of both, there would be no point of disagreement. If the objects apprehended contradict one another, the invalidity of at least one cognition is unavoidable.
+
+The author also denies that **all cognitions are invalid**: “Nor is every cognition invalid.” “Because of self-contradiction” refers to conflict with the opponent's own assertions, with his established teachings, and with the cognitions accepted throughout ordinary life. “The distinction between valid and invalid cognition” states the position acknowledged both by ordinary persons and by philosophical investigators.
+
+After describing the division as understood by defenders of the theory that error consists in apprehending something otherwise than it is (*anyathākhyāti*), he introduces the alternative position also reported in the *Bhāṣya*. Some members of the tradition, intent on preserving the natural sense of experience, themselves accept the first view. This is the meaning of “among invalid cognitions” and “the natural reading.” Even when one tries to retreat from such interpretation, the consciousness “I apprehended this piece of shell as silver” is difficult to set aside. There is also the plain import of authoritative statements such as:
+
+> योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते ।
+>
+> “He who apprehends the self otherwise than it really exists ...”
+
+> अयथावत् प्रजानाति बुद्धिः सा पार्थ राजसी ।
+>
+> “That understanding which apprehends things incorrectly, O Pārtha, is rājasic.”
+
+> अनात्मन्यात्मबुद्धिर्या अस्वे स्वमिति या मतिः ।
+>
+> “The notion of a self in what is not the self, and the notion ‘mine’ in what is not one's own ...”
+
+These statements are readily understood as speaking of an erroneous appearance. For this reason some affirm that the account of error first offered by the author of the *Bhāṣya* is intended as the final position.
+
+The author then reports, with its reason, the adoption of another view: “By those very causal conditions.” The distinctive practical response to a mistaken cognition is adduced as the ground for positing an erroneous appearance; but, say these thinkers, the distinctive conduct may be accounted for by precisely the complex of causes supposed to produce that erroneous appearance. Introducing an unprecedented additional cognition of something as otherwise is unnecessary and makes the explanation heavier. Thus they adopt the more economical account. The detailed presentation of these two interpretations should be studied carefully in the *Nyāya-kuliśa*. Thus ends the distinction between valid and invalid knowledge (verse 9).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 9 — Distinguishing valid cognition from error**
+
+**Independent Sanskrit root verse (Devanāgarī transcription; source variants uncollated):**
+
+> सर्वं ज्ञानं न मानं परमतविजयान्नाप्रमाणं स्वबाधान्मानामानव्यवस्था तदियमनुमता लौकिकैर्योक्तिकैश्च । तत्रामाने त्ववर्ज्यं स्वरसमिति वदन्त्यन्यथाभानमेके तत्सामग्र्यैव तादृग्व्यवहृतिमपरे लाघवादाश्रयन्ति ॥ ९ ॥
+
+**English translation of the root verse:** Not every cognition is valid, since this would vindicate rival doctrines; nor is every cognition invalid, for that would refute itself. Ordinary people and reasoners accept a distinction between knowledge and error. Regarding error, some insist it intrinsically presents a thing otherwise than it is; others explain the same practical behavior through the conditions producing that cognition, without needlessly multiplying forms of knowledge.
+
+**Kannada Subodhinī exposition (earlier working English rendering):**
+
+
+The examination proceeds to the philosophical problem of cognition and error. It cannot be that **every cognition is valid**, for then even the arguments and beliefs of opposing schools would have to be acknowledged as valid without distinction, and mutually incompatible positions would all prevail. Nor can it be that **every cognition is invalid**, for then one's own philosophical knowledge and supporting arguments would be invalid as well. Ordinary people and philosophers alike must therefore distinguish *pramā*, valid cognition, from *bhrama*, erroneous cognition.
+
+Once such a distinction is admitted, the question arises: what actually happens in illusion? Some philosophers regard *anyathā-khyāti*, appearance of one thing as another, as the unavoidable meaning of error. Others emphasize *akhyāti*, a failure to apprehend a difference, and seek to explain the entire erroneous transaction through that deficiency; they prefer this explanation as more economical.
+
+The problem is illustrated by a rope mistaken for a snake. One not only thinks “snake” but has a perceptual-seeming awareness and acts upon it. Yet perception ordinarily requires an appropriate relation between sense organ and object. If there is no snake before the eye, how could snake-perception arise through that relation? Philosophers have argued at length to explain this. The different theories are collected under the name *khyāti-vāda*. They include *anyathā-khyāti*, *akhyāti*, *ātma-khyāti*, *anirvacanīya-khyāti* and *asat-khyāti*.
+
+Despite these many theories, the commentator says that the fundamental alternatives can be reduced to two. Either something that is present fails to be apprehended in its proper character, or one thing is apprehended under the character of another. The former is the explanation through nonapprehension, the latter through misapprehension. Everyone recognizes the experience “I took the rope to be a snake,” which favors a description in terms of one thing appearing as another. But the failure to see the rope as a rope is also the condition that allows the error to arise. The problem of *akhyāti* must therefore be examined rather than simply dismissed.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.9 — True and erroneous cognition: two rival accounts introduced**
+
+**Sanskrit mūla**
+
+> सर्वं ज्ञानं न मानं परमतविजयात्, नाप्रमाणं स्वबाधात्  
+> मानामानव्यवस्था तदियमनुमता लौकिकैर्यौक्तिकैश्च ।  
+> तत्रामाने त्ववर्ज्यं स्वरसमिति वदन्त्यन्यथा भानमेके  
+> तत्सामग्र्यैव तादृग्व्यवहृतिमपरे लाघवादाश्रयन्ति ॥ ९ ॥
+
+**English translation of the verse**
+
+Not every cognition can be valid, for that would grant victory to opposing doctrines; nor can every cognition be invalid, for that would sublate one's own position. Thus the distinction between valid and invalid cognition is accepted both by ordinary people and by reasoners. Concerning invalid cognition, some say that appearing otherwise than the thing really is cannot be avoided and is the natural reading of experience. Others, for the sake of economy, hold that the very causal complex invoked for such error directly accounts for the corresponding behavior, without positing an additional erroneous cognition.
+
+**English translation of the commentary**
+
+The preceding verses established that cognition is self-manifesting, eternal, and a substance. This verse introduces a new topic: cognitions are ordinarily divided into true cognition and false or erroneous cognition, and Svāmi prepares to explain both our doctrine and rival doctrines concerning error.
+
+**Syntactical explanation.** **सर्वं ज्ञानं मानं न**, not every cognition is valid, because **परमतविजयात्**, that would entail the success of the opponent's position as well. Nor is every cognition **अप्रमाणम्**, invalid, because that would produce **स्वबाधात्**, contradiction of one's own position. Therefore **मानामानव्यवस्था**, the distinction between valid and invalid cognition, is accepted **लौकिकैः**, by ordinary people, and **यौक्तिकैश्च**, by learned reasoners. Among those who discuss invalid cognition, **एके**, some, say that **अन्यथा भानम्**, the appearance of one thing as another, is **अवर्ज्यम्**, unavoidable, and **स्वरसम्**, the most natural interpretation of experience. **अपरे**, others, accept, for the sake of **लाघवात्**, theoretical economy, that the same causal complex itself gives rise directly to the corresponding behavior, without positing an additional erroneous cognition in between.
+
+In ordinary life we distinguish: “this cognition is true” and “this cognition is false.” One cannot say that every cognition is true, because then the cognitions supporting an opponent's doctrine would also have to be accepted as true. Nor can one say that every cognition is false, because then one's own cognition and one's own thesis would also be false. Some distinction between valid and invalid cognition must therefore be accepted. This distinction is recognized naturally by ordinary people and also by learned thinkers who employ reasoning.
+
+Among those who accept such a distinction, some explain false cognition through *anyathākhyāti*: one thing appears with the property of another thing. They say this cannot be avoided if erroneous cognition is admitted, because a cognition is false precisely when it apprehends its object as qualified by a property that is not actually there. Moreover, after an illusion one experiences a correcting cognition such as:
+
+> शुक्तिशकलमेव मया रजतत्वेन गृहीतम्
+
+“It was the shell-fragment itself that I apprehended as silver.”
+
+This later cognition appears to testify that the earlier illusion involved *anyathākhyāti*. Hence the natural force of experience seems to support this theory. This is the position of the logicians, who admit a distinct false cognition (*bhrama*, *ayathārtha-jñāna*). Śrībhāṣyakāra says that no theorist can altogether escape some account of “otherwise-apprehension”; Svāmi's word **अवर्ज्यम्**, “unavoidable,” alludes to this. **स्वरसम्**, “natural,” refers to the apparent naturalness of the post-error experience just cited.
+
+The Prābhākara Mīmāṃsakas do not admit *anyathākhyāti*. In their view there is, strictly speaking, no division of cognitions themselves into true and false; every cognition is true. How then does a person who sees a shell move toward it as though it were silver? The Naiyāyika explains that an erroneous cognition “this is silver” arises from causes such as memory of silver, contact of the senses with the shell, and failure to apprehend the difference between the presented object and silver; action then arises from that erroneous cognition.
+
+The Prābhākara replies that those very factors—memory of silver, failure to apprehend the difference between the present object and silver, and so on—can directly produce the behavior. Why introduce an additional erroneous cognition in between? Thus, for the sake of economy, the Prābhākara dispenses with a distinct false cognition.
+
+The verse's initial language about true and false cognition is framed from the standpoint of the logicians' ordinary distinction. In the Prābhākara view all cognitions are true; what is called “error” is instead a complex in which, for example, a memory of silver contributes to an action that is subsequently frustrated. Some explain the relevant causal complex as consisting of a memory of silver and a perception of the object before one, together with non-apprehension of their difference.
+</details>

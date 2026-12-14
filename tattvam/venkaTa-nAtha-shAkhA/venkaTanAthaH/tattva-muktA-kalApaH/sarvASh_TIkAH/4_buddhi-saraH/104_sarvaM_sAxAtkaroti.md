@@ -287,3 +287,80 @@ title = "104 सर्वं साक्षात्करोति"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.329. Buddhi-sara, verse 104**
+
+**Mūla — Devanāgarī**
+
+> सर्वं साक्षात्करोति स्वत उपधिगणैरुज्झितस्संप्रसादः  
+> प्रामाण्यं तत्र नोपाध्युपनतमिति तत्तुल्यताऽन्यत्र युक्ता ।  
+> आत्मस्वात्मांशयोश्च क्वचिदपि न भवेद् भ्रान्तिरंशान्तरेऽपि  
+> स्यादेषा न स्वरूपे क्वचन परमसौ द्विप्रकारे प्रकारे ॥ १०४ ॥
+
+**Translation of the verse**
+The liberated self, freed from restricting conditions, directly knows everything; no additional condition confers validity on that knowledge. By analogy intrinsic validity belongs to other cognition as well. Error does not concern the self's own essence or the bare essence of its object. Where it does arise, it concerns a qualification in one of two forms: a property constituting the object's identity or a property further distinguishing an identity already determined.
+
+**Translation of Vedānta Deśika's commentary**
+The author adds that anyone who follows the meaning of scripture cannot readily abandon the doctrine of intrinsic validity. Scripture says, for example:
+
+> सर्वं ह पश्यः पश्यति ।
+
+“The seer sees everything.”
+
+The liberated individual self, here called *saṃprasāda*, being free of limiting conditions, directly apprehends everything. No special external condition confers validity upon that self's knowledge; its correctness belongs to its natural condition. Therefore it is reasonable to understand validity in other cognitions also as natural, rather than generated from another source.
+
+The absence of a universal division of cognition into error and non-error concerning the self's own nature supports this. In cognition of the cognizing self as such, error does not arise. Even regarding the object's mere existence, cognition does not go astray in its fundamental presentation of some substratum; what is in error is a further determination. The verse accordingly says that cognition does not err concerning the essence of a thing even in the part that concerns an external object. Since the common presentation of an entity is correct throughout cognition, natural validity remains the suitable general explanation.
+
+Where, then, does error occur? It concerns two types of qualification. The first is a property constituting the object's identity (*svarūpa-nirūpaka-dharma*). In “This is silver,” when the encountered object is nacre, error concerns the constitutive characterization identifying what the object is. The second is a further property distinguishing an entity whose identity has already been grasped (*nirūpita-svarūpa-viśeṣaka-dharma*). In “This conch is yellow,” the conch itself is recognized, but an accessory characteristic is misattributed. That distinction gives the two forms of error intended by the verse. Thus concludes the intrinsic validity of cognitions (104).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 104 — Liberated cognition and the location of error**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; compare uncertain variants with the scan):**
+
+> सर्वं साक्षात्करोति स्वत उपधिगणैरुज्झितस्संप्रसादः प्रामाण्यं तत्र नोपाध्युपनतमिति तत्तुल्यताऽन्यत्र युक्ता । आत्मस्वात्मांशयोश्च क्वचिदपि न भवेद् भ्रान्तिरंशान्तरेऽपि स्यादेषा न स्वरूपे क्वचन परमसौ द्विप्रकारे प्रकारे ॥ १०४ ॥
+
+**English translation of the root verse:** Freed from its limiting conditions, the serene liberated self directly knows everything by its own nature. Validity here is not introduced by a further condition, so it is reasonable to apply the same principle elsewhere. Error does not occur in the awareness of the self or awareness's own occurrence, nor with regard to the sheer existence of the object; it concerns qualifying features, of two kinds.
+
+**Expanded translation of the Kannada *Subodhinī* explanation:**
+
+He illustrates the general principle by knowledge in liberation. A liberated self, freed from all obstructing karmic conditions, directly apprehends everything. The scriptural assertion **सर्वं ह पश्यः पश्यति** (“the seer beholds everything”) is invoked. No additional factor has to supply validity to that liberated knowledge; it knows without the special defects that restrict embodied cognition. Accordingly it is unreasonable to deny in ordinary cases the general principle that awareness is naturally trustworthy.
+
+The analysis next identifies where a mistake can arise. One does not doubt that there is a self who is aware, that awareness has occurred, or that something appears as its object. It is not ordinary experience to be uncertain whether one exists, whether any cognition has arisen at all, or whether any object whatsoever appears in a present act of cognition. Yet people do err in attributing determinate characteristics to what has appeared. The author divides such qualifying features (*prakāras*) into the properties which establish the very identity of a thing (*svarūpa-nirūpaka-dharmas*) and those which qualify the thing after its identity is already fixed (*nirūpita-svarūpa-viśeṣaṇas*).
+
+Thus the features by which a rope is recognized as a rope illustrate the first kind. The whiteness of a conch shell is an example of an attribute of something whose identity may already be known. Misapprehension can affect either type of qualifier, but it presupposes the awareness and its support in something present. There is therefore a distinction between the undoubted occurrence of awareness and an erroneous manner in which its object is represented. In the source's reasoning this distinction upholds the general rule of intrinsic validity rather than demonstrating that knowledge is essentially false.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.104 — Liberation shows that validity need not be externally produced**
+
+**Sanskrit mūla**
+
+> सर्वं साक्षात्करोति स्वत उपाधिगणैः उज्झितः संप्रसादः  
+> प्रामाण्यं तत्र नोपाध्युपनतम् इति तत्तुल्यतान्यत्र युक्ता ।  
+> आत्मस्वात्मांशयोश्च क्वचिदपि न भवेत् भ्रान्तिरंशान्तरेऽपि  
+> स्यादेषा न स्वरूपे क्वचन, परमसौ द्विप्रकारे प्रकारे ॥ १०४ ॥
+
+**English translation of the verse**
+
+The liberated self, freed from every adventitious limitation, directly apprehends all things of itself. The validity of that cognition is not brought about by some added condition; hence it is reasonable to accept the same basic principle elsewhere. Error does not arise with regard to the cognition itself or the self that is its substratum, nor even with regard to the bare existence of the external object. It arises only in the qualifying mode, and that mode is of two kinds.
+
+**English translation of the commentary**
+
+Śruti teaches that the liberated self, free from merit, demerit, and the other non-essential limitations of bondage, directly apprehends all things. Its cognition does not become true because some external quality is added to it. Its veridicality belongs to the cognition naturally once obstructing defects have disappeared.
+
+If this is admitted for the liberated self, the same general account should be accepted for cognition in bondage: cognition is naturally true, though in saṃsāra defects can distort some aspect of what is presented.
+
+The ordinary awareness **अहं घटं जानामि**, “I know the pot,” illustrates the structure involved. Error is not normally located in the bare fact of cognition, nor in the bare self expressed by “I,” nor in the sheer existence of the object. The error occurs in the qualifying determination under which the object is presented.
+
+The commentary distinguishes two sorts of qualifying feature: a defining feature constitutive of the object’s identity (*svarūpa-nirūpaka-dharma*) and a further qualifying feature of an already established object (*nirūpita-svarūpa-viśeṣaṇa*). Error may arise with respect to such qualifying modes when a defect interferes.
+
+Thus in the illusion **इदं रजतम्**, “this is silver,” the defining feature shell-hood is not apprehended; in **पीतः शङ्खः**, “the conch is yellow,” the qualifying feature whiteness is not apprehended as it should be. These cases show that error lies in the mode of qualification, not in the mere occurrence of cognition or the mere existence of its substratum and object.
+</details>

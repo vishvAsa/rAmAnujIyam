@@ -185,3 +185,67 @@ title = "059 द्रव्यं प्राग्"
 सहकारि-योग्यतादि-नियमाद् एकम् एव गृह्यते,  
 इति विषय-विषयि-भाव-निरूपणम् ॥ ५९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.419. Guṇa-sara, verse 59**
+
+**Mūla — Devanāgarī**
+
+> द्रव्यं प्राग् बुद्धिरुक्ता परमिह विषयैस्सङ्गमादिर्निरूप्यसंयोगं भाष्यकाराः प्रथममकथयन्न्यायतत्त्वानुसारात् ।  
+> तत्संयोगे समेऽपि स्फुरति न निखिलं तेन योग्यत्वमन्यत्  
+> ग्राह्यं संबन्धसाम्ये नियतविषयता दृश्यते हीन्द्रियेषु ॥ ५९ ॥
+
+**Translation of the verse**
+Knowledge has already been established as a substance; here we investigate its relation to objects. Following the true account of reason, the commentators call that relation conjunction. Yet even when conjunction is equally present, not everything shines forth in cognition: a further suitability must be admitted, since sense organs are observed to apprehend only their appropriate objects even amid similar relations.
+
+**Translation of Vedānta Deśika's commentary**
+The text turns to the relation between the knower's cognition and its objects. Addressing philosophers who treat knowledge as a quality, he recalls that the *Buddhi-sara* has already established knowledge as a substance; what is now examined is how it stands related to what it knows. The authors of the traditional commentary, proceeding by sound reasoning, have described the connection of knowledge with objects as *saṃyoga*, conjunction. This need not mean that whenever something is in contact with cognition it is necessarily known. Actual cognition is selective even where the fact of conjunction is the same. An additional requirement of fitness or appropriateness (*yogyatva*) is therefore admitted: cognition apprehends an object with which it is connected when the relevant object is fit to be apprehended. He illustrates with the sense organs. Even where an object is equally available to the senses through the requisite contact, sight apprehends color rather than touch, and the tactile faculty apprehends touch rather than color. The distinction depends on a determinate suitability. In the same way, it is not incoherent that cognition is connected with many things yet actually apprehends only some of them, because the causal accessories and conditions of fitness determine what becomes its object. This establishes the relation of object and apprehending cognition.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 59 — How cognition relates to its object**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> द्रव्यं प्राग् बुद्धिरुक्ता परमिह विषयैस्सङ्गमादिर्निरूप्यस्संयोगं भाष्यकाराः प्रथममकथयन्न्यायतत्त्वानुसारात् । तत्संयोगे समेऽपि स्फुरति न निखिलं तेन योग्यत्वमन्यत् ग्राह्यं संबन्धसाम्ये नियतविषयता दृश्यते हीन्द्रियेषु ॥ ५९ ॥
+
+**English translation of the root verse:** Knowledge was previously established as a substance; what remains is to consider how it is related to objects. Following the relevant philosophical explanation, the commentators first discuss conjunction. Yet not everything is manifest even when the relationship is the same; one must admit further eligibility or fitness, just as the senses apprehend only their respective objects despite comparable relations.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The account now returns to cognition and its relation to an object. The preceding discussion has already established that cognition (*buddhi*, or *dharma-bhūta-jñāna*) is a substance; there is no intention here to prove its substantiality afresh. What has to be explained is the relation through which a particular object becomes an object of that cognition. Following Nāthamuni's *Nyāya-tattva*, the author of the *Śrī-bhāṣya* identifies this as a kind of direct conjunction (*saṃyoga*).
+
+An objection immediately arises. A cognitive subject may stand in the relevant relation to several things, and yet does not know all of them. The very fine atom or another imperceptible thing can be present without becoming manifest to an ordinary observer. Therefore conjunction by itself cannot account for the restriction of each act of cognition to certain objects. An additional condition must be recognized: the object's suitability to be known (*yogyatva*). It is not necessary here to posit another mysterious relation; rather, one must acknowledge that the condition determining whether an object can be presented is not reducible to bare proximity or conjunction.
+
+The commentators point to a case admitted even by the rival schools. The skin may be related to a pot and, through it, to the pot's touch and color. Yet the tactile sense apprehends the contact-character, not the visible color. A defect in the relevant instrument, or the lack of eligibility of a specific quality for perception through it, explains this restriction. Weight too is usually classed as not directly perceived in the fashion of color. The restriction of the senses to determinate fields is undeniable even where the broadly described relation to a substance is the same. Analogously, for cognition and its objects, conjunction must be joined with the suitable capacity of the object to be cognized. This concludes the explanation of verse 59.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.59 — Cognition's relation to its object and the need for fitness**
+
+**Sanskrit mūla**
+
+> द्रव्यं प्राक् बुद्धिरुक्ता परम् इह विषयैः संगयादिः निरूप्यः  
+> संयोगं भाष्यकाराः प्रथममकथयन् न्यायसत्त्वानुसारात् ।  
+> तत्सम्योगे सर्मेपि स्फुरतिन निखिलं तेन योग्यत्वमन्यत्  
+> ग्राह्यम् सम्बन्धसाम्ये नियतविषयता दृश्यते हीन्द्रियेषु ॥ ५९ ॥
+
+**English translation of the verse**
+
+Cognition was earlier established as a substance; here its relation and related conditions with respect to objects must be explained. Following the *Nyāyatattva*, the Bhāṣyakāra first described that relation as conjunction. Yet even when conjunction is equally present, not everything becomes manifest; therefore an additional fitness (*yogyatva*) must be admitted. For even where a relation is common, the senses are observed to be restricted to their appropriate objects.
+
+**English translation of the commentary**
+
+The *Nyāyatattva*, attributed in the tradition to Śrī Nāthamuni, is described as a systematic śāstric work divided into chapters, sections, and topics. Following its reasoning, Śrī Rāmānuja states in the Śrībhāṣya, while refuting the Yogācāra, in substance: **सम्बन्धश्च संयोगलक्षणः । ज्ञानमपि हि द्रव्यमेव**, “the relation has the character of conjunction, for cognition too is indeed a substance.”
+
+Buddhi or dharmabhūta-jñāna has already been shown to be a substance because it is the substratum of changing states. Hence there is no difficulty in speaking of its conjunction with an object.
+
+A question arises. Cognition has a relation not only with pots and other perceptible things but, in its underlying capacity, with realities such as the Supreme that ordinary senses do not reveal. Why then is everything not immediately perceptible?
+
+The answer is that mere relation is not sufficient. The object must possess the appropriate *yogyatva*, fitness for manifestation under the given conditions. The senses themselves illustrate this. The eye may be related through the same pot to both its color and its taste, but only color is visually manifested, because taste lacks fitness for visual apprehension. Thus cognition's manifestation of an object depends upon both relation and the appropriate fitness.
+</details>

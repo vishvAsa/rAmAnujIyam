@@ -135,3 +135,63 @@ title = "074 कस्मैचिज्ज्ञापयैतत्त्व�
 
 इति सिद्धे [[आधव्युत्पत्ति-प्रकार-द्वयम्|आद्य-व्युत्पत्ति-प्रकार-द्वयम्]] ॥ ७४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.299. Buddhi-sara, verse 74**
+
+**Mūla — Devanāgarī**
+
+> कस्भैचिज्ज्ञापयैतत्त्वमिति परकृतां वीक्ष्य चेष्टां तदन्यस्तस्मै ब्रूते ततस्तद्गमकमिह वचो वेत्ति चेष्टाविदन्यः ।  
+> तत्तद्वाच्येषु शब्दैर्हितविदभिहितैरङ्गुलीयोगपूर्वं  
+> जानन्नन्यत्र तत्तत्स्वहितजनकृति शिक्षणार्थामवैति ॥ ७४ ॥
+
+**Translation of the verse**
+One person, seeing by signs that another has been instructed, “Inform such-and-such a person of this,” conveys that information. Someone else who understands the actions observes the communication and thereby learns what the sentence conveys. Again, an instructor who knows what benefits another points to particular things while naming them; the learner, comprehending this, recognizes the instructor's further acts as intended to teach the associated word meanings.
+
+**Translation of Vedānta Deśika's commentary**
+The author now begins to show three ways in which someone can originally acquire word-meaning relations with reference to already established facts. One procedure is as follows. A person gestures to another, directing him to tell Devadatta, “A son has been born to you.” The messenger goes and informs Devadatta. A third person who wishes to learn the expression accompanies the messenger. Although unable to understand the words beforehand, he is familiar with the meaning of the gestures and observes the subsequent utterance. Hearing it in this setting, he learns that this sentence communicates the fact of a son's birth. This is explained by “Then.” No injunction to create the birth is being taught; the sentence communicates a pre-existing fact.
+
+A different procedure explains acquisition of individual words, also referring to established objects. Mothers, fathers, maternal uncles and other caring persons point with their fingers to children, animals, birds and wild creatures while saying words such as “moon,” names of animals, and similar expressions. A child who grasps the pointing comes to understand the word in relation to the object indicated, and later recognizes such actions of beneficent adults as efforts to teach him. The text describes the process: at first the instructor repeatedly utters the relevant words about particular objects while pointing to them; after a while he speaks without pointing. The person wishing to learn hears the expressions. Because he understands the gestures, he recognizes that the instructor's behavior is meant to teach. When he then notices that mere words, even without accompanying gestures, generate the corresponding understanding, he recognizes that words possess the power to communicate.
+
+He reasons: “This word brings this particular object to my awareness. No additional relation between the word and the object is apparent, and no separate inventor of a convention has been observed. By elimination, the word informs me through the very relation of that which conveys to that which is conveyed.” In this way learning can begin from speech about objects already existent. Thus concludes verse 74.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Buddhi-sara, verse 74 — How words for existing objects are learned**
+
+The author now shows that a word's meaning can be learned without the word's sentence directing an action. One person wishes to know the name of an object. He observes another person who already knows that object and its name and asks a knowledgeable speaker what it is called. The speaker points to the thing and utters its name. The questioner understands from the gesture and the circumstances that the sound denotes that already existing object. The object has not been produced by the utterance, nor was a ritual or practical obligation introduced. Nonetheless a genuine relation between word and meaning has been learned.
+
+The commentator describes another means of acquiring the same knowledge: a learner observes how instructed persons employ words to communicate with one another. A person who knows the relevant vocabulary hears an utterance and understands what it refers to; another observer, attending to pointing, indication, and the subsequent understanding, recognizes that the named object is the referent. The purpose may be explanation or teaching rather than commanding someone to act. Speech and gesture together identify a previously existent thing. Thus the notion that *vyutpatti*, the acquisition of linguistic knowledge, is possible only through commands is not established.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.74 — First linguistic learning can occur with already-established facts**
+
+**Sanskrit mūla**
+
+> कस्मैचित् ज्ञापयैतत् त्वामिति परकृतां वीक्ष्यचेष्टां तदन्यः  
+> तस्मै ब्रूते, ततः तत् गमकामिह वचो वेत्ति चेष्टाविदन्यः ।  
+> तत्तद्वाच्येषु शब्दैः हितविदभिहितैः अङ्गुलीयोगपूर्वम्  
+> जानन्नन्यत्र तत्तत्स्वहितजनकृति शिक्षणार्थामवैति ॥ ७४ ॥
+
+**English translation of the verse**
+
+Seeing a gesture made by one person with the intention, “Tell this to such-and-such a man,” another follows the messenger; when the messenger speaks to that man, the observer who understood the gesture recognizes that utterance as conveying precisely that matter. Again, when a child first learns the objects denoted by words uttered by well-wishers together with pointing by the finger, he later understands the same words even elsewhere, and thereby knows that the action of those well-wishers was performed for the sake of instruction.
+
+**English translation of the commentary**
+
+Svāmi gives three examples to establish that even the first acquisition of the word-meaning relation may take place with reference to an already-established object rather than an action to be performed. This verse gives two of those examples.
+
+First, imagine that a person wishes to have a fact communicated to Devadatta. Instead of verbally saying to a messenger, “Tell Devadatta, ‘A son has been born to you,’” he conveys this intention by gesture. A third person who understands the gesture follows the messenger. When the messenger later reaches Devadatta and says **पुत्रस्ते जातः — putras te jātaḥ**, “A son has been born to you,” the observer hears the sentence and recognizes that the meaning of that sentence is precisely the already-known fact that had earlier been communicated through gesture. No action to be performed is learned from the sentence **पुत्रस्ते जातः**; an already-established fact alone is understood. Yet the observer acquires the word-meaning relation.
+
+The second example concerns the teaching of children. Elders point with the finger and say such things as “This is your mother,” “This is your father,” and “That is the moon.” At first the child's cognition is assisted by the pointing gesture. Later, however, the same words communicate their respective objects even when the pointing gesture is absent, and even when the objects themselves are not immediately present. From this the child can understand that the elder's pointing had merely served the purpose of instruction and was not itself part of the meaning of the word.
+
+Two points are to be noted. First, once the child comes to understand an object from the word alone, without the accompanying gesture, he knows that the word has that object as its meaning. Second, since elders use pointing gestures generally when teaching children the meanings of words, yet later omit the gestures while continuing to use the same words, one can determine that the word itself denotes the object whereas the gesture was an instructional aid.
+
+These two examples are explained in detail in the *Śrībhāṣya* and *Śrutaprakāśikā*. They show that there is no rule restricting the first acquisition of linguistic competence to an action or injunction. In the verse, **अङ्गुलीयोगपूर्वम्** may be connected either with **तत्तद्वाच्येषु** or with **जानन्**.
+</details>

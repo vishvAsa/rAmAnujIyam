@@ -221,3 +221,90 @@
 
 इत्य् अनुमान-प्रामाण्य-सिद्धिः ॥ ४० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.265. Buddhi-sara, verse 40**
+
+**Mūla — Devanāgarī**
+
+> नायोग्यस्याक्षबाधः स्वविषयविहतिं न क्षमेतानुमानं  
+> स्वस्यैवापेक्षितत्वादनुमितिमखिलां बाधते नागमोऽपि ।  
+> निस्सन्देहप्रवृत्तेरिह निपुणधियां नाप्यसौ संशयात्मा  
+> वैशिष्ट्यान्न स्मृतिश्चेत्यनुमितिरुदिताऽध्यक्षवन्मानमन्यत् ॥ ४० ॥
+
+**Translation of the verse**
+
+Perception does not disprove what lies outside its competence. Inference cannot tolerate the invalidation of its own subject-matter, and testimony cannot overturn inference altogether, because testimony itself depends on it. Inference is not doubt, since discerning people act upon it without hesitation, nor is it memory, because it apprehends a new qualification. Inference is therefore recognized, like perception, as an additional means of knowledge.
+
+**Translation of Vedānta Deśika's commentary**
+
+An objector says that inference is not a means of knowledge at all. Only if it were valid could there be any dispute whether it belongs within perception or is distinct from it. The author answers beginning with “What is unsuitable for perception.” The alternatives are these: Is inference invalid despite being uncorrected, or because it is corrected? If corrected, is the correction supplied by perception, inference, or scripture? Or, if there is no definite defeater, is inference invalid because it is doubt, or merely memory?
+
+To say that inference is invalid while remaining entirely uncorrected is self-contradictory. If correction is claimed, perception can disprove only something fit to be apprehended by perception. No such perceptual defeat occurs in ordinary inferences such as that from smoke to fire. The absence of perception of a thing which cannot suitably be seen has no power to disprove it. Hence inference in general cannot be invalidated by perceptual correction. Where a particular inference really is contradicted by perception, we too admit its invalidity. But invalidity of one such inference does not abolish inference as a kind.
+
+Nor can inference as a whole be invalidated by another inference. That would be contradictory, since the very defeating inference would be included within the class of inferences pronounced invalid. This is expressed in “Violation of its own sphere.” Scripture also cannot invalidate inference as a whole, since even establishing the capacity of scriptural utterances to signify their meanings involves reliance on inference. This is indicated by “Because it is itself required.”
+
+Inference is not doubt, since people who reason correctly are observed to engage in action and ordinary conduct with settled conviction, not mere uncertainty. This is indicated by “Acting without doubt.” The remaining possibility is that inference is a form of memory. But the earlier discussion already demonstrated that recognition of the probandum as a property of a *new subject* cannot be reduced to recollection. The verse recalls this with “Because of its special determination.” Thus, the author concludes with “Like perception,” inference is an independent means of knowledge in its own right. The appeal to memory as though memory were not a means of knowledge is to be understood only as an argument granted for the sake of an opponent. Thus ends the demonstration of inferential validity (verse 40).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 40 — Against the denial of inference as a means of knowledge**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> नायोग्यस्याक्षबाधः स्वविषयविहतिं न क्षमेतानुमानं स्वस्यैवापेक्षितत्वादनुमितिमखिलां बाधते नागमोऽपि । निस्सन्देहप्रवृत्तेरिह निपुणधियां नाप्यसौ संशयात्मा वैशिष्ट्यान्न स्मृतिश्चेत्यनुमितिरुदिताऽध्यक्षवन्मानमन्यत् ॥ ४० ॥
+
+**English translation of the root verse:** Sense perception cannot refute what is not suited to its own range, and inference cannot rightly overturn an established fact within perception's field. Revelation also does not reject inference in general, since it presupposes such reasoning in understanding its own application. Inference is not mere doubt, as the assured conduct of competent thinkers shows; nor is it memory, because its object is ascertained in a distinctive way. It is therefore another valid means of knowledge alongside perception.
+
+
+
+The Cārvāka objection denies inference independent authority. In what respect is it invalid? Is its content subsequently contradicted, as when a shell mistaken for silver is corrected? Is it invalid even though not contradicted? Is it merely doubt? Or is it memory mistaken for new knowledge?
+
+If it is rejected simply despite the absence of any defeating reason, an identical arbitrary rejection could be directed against perception. If a contrary perception is said to defeat the inferred fire, the relevant fire in the present case is not accessible to perception under the conditions stated. Nonappearance of something that is not perceptible does not amount to an actual perceptual demonstration of its absence.
+
+If a contrary inference defeats inference generally, that contrary inference would itself need to be accepted as valid for the rejection to succeed. The position would undermine its own proof. Nor can an appeal to words universally refute inference, for the establishment of meanings and inferential relations is itself involved in making many verbal assertions intelligible. If all inference were invalidated, the opponent would lose part of what is needed to establish the claimed authority of the refuting statement.
+
+The conduct of skilled thinkers also differs from mere wavering doubt: they undertake definite action upon sound inference, without treating the conclusion as a mere unresolved alternative. Inference is not simple memory, because it discloses a new fact concerning the subject. One has not previously seen the fire upon the remote mountain in question, and yet its presence is ascertained from smoke. The objections therefore do not destroy the distinctive status of inference as a means of knowledge.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.40 — Inference is a valid means of knowledge distinct from perception**
+
+**Sanskrit mūla**
+
+> नायोग्यस्याक्षबाधः स्वविषयविहतिं न क्षमेतानुमानम्  
+> स्वस्यैवापेक्षितत्वात् अनुमितिमखिलां बाधते नागमोऽपि ।  
+> निस्सन्देह प्रवृत्तेरिह निपुणधियां नाप्यसौ संशयात्मा  
+> वैशिष्ट्यान्न स्मृतिश्चेत्यनुमितिरुदिताऽध्यक्षवन्मानमन्यत् ॥ ४० ॥
+
+**English translation of the verse**
+
+Perception cannot sublate what is not eligible to be perceptually apprehended. Inference cannot invalidate inference as a whole without invalidating itself. Scripture too cannot invalidate all inference, since it itself depends upon inference. Nor is inferential cognition merely doubt, for discerning persons act upon it without hesitation; nor is it memory, because of its distinctive character. Thus inference is declared to be another valid cognition, like perception.
+
+**English translation of the commentary**
+
+One may ask whether there is any need to determine whether inference belongs under perception if inference is not a valid means of cognition at all. The present verse answers that objection and establishes inference as a *pramāṇa*.
+
+The opponent claims that inferential cognition is ultimately invalid.
+
+Svāmi asks what could sublate it: perception, another inference, or verbal testimony?
+
+Perception cannot in general sublate inference regarding something not presently eligible for perception. Fire on a distant mountain, for example, is not in the required sensory relation with the observer. Mere non-perception of that fire cannot generate the cognition “there is no fire on the mountain.” Non-apprehension establishes absence only where the object would be perceptible if present. We do, of course, accept that an inference such as “fire is cold” is defeated when fire's heat is directly perceived. The point is that perception cannot defeat a sound inference concerning an object beyond its present range simply because that object is not seen.
+
+Nor can inference as such be defeated by another inference asserting “all inference is false.” If that defeating inference is itself false, it defeats nothing. If it is true, then at least one inference is true and the universal thesis “all inference is false” is refuted by its own instance. The argument is self-destructive.
+
+Verbal testimony cannot establish the invalidity of all inference either. Knowledge of the relation between a word and its meaning itself often depends upon inference from the behavior of competent speakers. A child, for instance, observes how elders use a word in a situation and infers what it denotes. Thus ordinary acquisition of linguistic convention depends upon inferential cognition. A verbal means of knowledge that itself relies upon inference cannot consistently establish that all inference is invalid.
+
+Perhaps inference is not knowledge but only doubt. This also fails. Discerning people, after a well-formed inference, engage in firm practical activity without hesitation. Such unwavering action presupposes determination rather than oscillating doubt. Inferential cognition is therefore not essentially doubtful.
+
+Nor is inference merely memory. As shown in the previous verse, the concluding cognition has a form not supplied by the previous experience responsible for a latent impression. It is therefore distinct from memory. The commentator notes that our own tradition grants a valid role to memory, although the present objection follows rival systems that call memory non-pramāṇic.
+
+Thus inference is a genuine, distinct valid cognition like perception.
+
+The verse's opening also invokes the principle of *yogyānupalabdhi*, non-apprehension of something that would be perceptible if present. If a pot were present on an illuminated floor before one's eyes, it would be perceptible; its non-apprehension can therefore establish its absence. But distant fire on a mountain is not presently eligible for such perception. Its non-apprehension cannot establish that it is absent. This is the force of **नायोग्यस्याक्षबाधः**.
+</details>

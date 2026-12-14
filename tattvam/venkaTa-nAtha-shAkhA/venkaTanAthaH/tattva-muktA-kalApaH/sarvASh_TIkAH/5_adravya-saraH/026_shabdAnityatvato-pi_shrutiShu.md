@@ -272,3 +272,73 @@ title = "026 शब्दानित्यत्वतोऽपि श्रु
 न तान् अप्य् [[अधिक्षिपाम|अधिक्षिपामः]] ॥  
 इति वर्णानित्यत्वे ऽपि वेद-नित्यत्व-प्रकारः ॥ २६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.386. Guṇa-sara, verse 26**
+
+**Mūla — Devanāgarī**
+
+> शब्दानित्यत्वतोऽपि श्रुतिषु न विलयः स्यात् क्रमव्यक्तिनीत्या  
+> तन्नित्यत्वे च काव्यादिकमपि न कथं नित्यमित्यभ्युपैषि ।  
+> तस्मान्नित्यैकरूपक्रमनियमवशान्नित्यभावः श्रुतीनामीशोऽप्यध्यापको नः पर[मि]मतिचकितैर्वर्णनित्यत्वमुक्तम् ॥ २६ ॥
+
+**Translation of the verse**
+Even if sounds are non-eternal, the Vedas do not perish, because of the rule governing their successive manifestations. If the eternality of phonemes sufficed, why would you not accept the eternality of poetry and other compositions as well? Consequently, the eternality of the Vedas consists in their being recited in an eternally uniform, fixed succession. Even the Lord is our instructor; those alarmed by the contrary view have asserted the eternality of phonemes.
+
+**Translation of Vedānta Deśika's commentary**
+He answers the objection, prompted by excessive anxiety in the name of orthodoxy, that if phonemes are impermanent the Vedas cannot be eternal: **“Even if sounds are non-eternal.”** The Vedas do not perish even though sounds themselves are non-eternal. Consider the opposite theory. Although its phonemes are held to be eternal and all-pervasive, there is no order among them, either in space or in time, simply by virtue of that eternality. Yet a word or a sentence is recognized precisely as sound qualified by a particular order. When one examines what that order consists in, the only possible reply on that theory is that it lies in the manifestation of sounds. Manifestation itself is either the proximity of the complex of conditions enabling their apprehension, or the apprehension dependent on those conditions. The sequence of manifestations is merely the occurrence of successive moments, all of which are non-eternal. Thus, just as you accept the Veda's eternality on the basis of a constant rule governing successive manifestations, we establish it through a fixed rule governing the successive *production* of sounds in a particular order. Such a regulated succession of utterances is precisely the unbroken succession of Vedic teaching. Eternal phonemes are not needed: individual phonemes, as such, do not constitute the Veda. The Veda is a particular combination of sentences; a sentence is a particular combination of words; and a word is a particular combination of phonemes. These individual combinations are not everlasting. What persists is their uniformity of type in the fixed transmission, and that constitutes the eternality intended here.
+
+He presses the consequence of the other view with **“If their eternality ...”**: if everlasting phonemes alone made a composition eternal, why would you not likewise admit the eternality of poems and other human works assembled from those very phonemes? Next, with **“Consequently”**, he states what actually establishes the Veda's eternality: its constant recital in a fixed, eternally uniform order, which, when examined carefully, resides in the order of utterance. Each human teacher follows the sequence learned from his own predecessor. Likewise, the Lord, in each cosmic period, follows through his own resolve the sequence of earlier cosmic periods, and in teaching the Veda he preserves its established order of recitation. This secures Vedic eternality. Those who maintain eternal phonemes have adopted their assertion because they mistakenly fear that the impermanence of sounds implies the non-eternality of the Veda, or fear the implications of that mistaken inference. We therefore do not reproach them. Thus the manner in which Vedic eternality is compatible with non-eternal phonemes is established.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 26 — The Veda can be called eternal although its audible words arise and cease**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> शब्दानित्यत्वतोऽपि श्रुतिषु न विलयः स्यात् क्रमव्यक्तिनीत्या तन्नित्यत्वे च काव्यादिकमपि न कथं नित्यमित्यभ्युपैषि ।  
+> तस्मान्नित्यैकरूपक्रमनियमवशान्नित्यभावः श्रुतीनामीशोऽप्यध्यापको नः पर(मि)मतिचकितैर्वर्णनित्यत्वमुक्तम् ॥ २६ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Even if sounds are non-eternal, the Vedic revelation need not perish, for the ordered manifestation of its expressions can account for its continuity. If sound itself is eternally existent, why not also regard poems and other sequences as eternal? Rather, the eternality of the Veda concerns its fixed, invariant order; even the Lord may be called our teacher, without demanding an eternity of each uttered phoneme.
+
+
+**Objection.** If the letters composing the Veda are impermanent, the Veda itself will become impermanent, and the accepted eternity of the Veda will be endangered.
+
+**Reply.** To assert that the individual letters are eternal would not by itself save the desired doctrine. The Veda consists of letters in a particular, unvarying sequence. In actual recitation the letters necessarily occur in succession; they cannot all be pronounced at once. Their manifest ordered arrangement, therefore, involves successive utterances even if one supposes the letter-types themselves to be everlasting. A permanent inventory of letters does not make every newly arranged composition eternal.
+
+If the ordered sequence were also held to be eternally established in every work, why would one not say that Kālidāsa's poems are eternal? The distinction is that the Vedic sequence has an unbroken and authoritative constancy: when the Veda is taught and recited, the same proper order is maintained, whereas a poet's arrangement arises through a composition that did not previously belong to the received Vedic order. Therefore the Veda's eternality, on this account, is grounded in the perpetual uniformity of its transmission or sequence, not in the everlasting numerical identity of each audible letter.
+
+**Objection.** Does not the Lord newly reveal or teach the Veda at the start of creation? **Reply.** In the accepted account the Lord is its instructor, not an arbitrary maker altering its wording. He teaches it with the same sequence as before. Thus the difference between a poem newly arranged by Kālidāsa and the consistently transmitted Vedic wording remains. The commentator mildly ridicules the excessive anxiety that drove some disputants to insist on the uncreated existence of each sound as if there were no other way to defend the Veda.
+
+Two explanations are acknowledged within the tradition. According to one, after being taught at the beginning of creation the Veda continues in a subtle condition until dissolution, becoming manifest whenever recited. Another emphasizes that what is preserved across the cosmic succession is the fixed, authoritative pattern of arrangement, while its actual voiced forms are produced afresh. To accept the first in an unrestricted sense would permit the same reasoning about pots, colors, and all material objects: they might all be called eternally existent in a subtle condition with periodic manifestation. But ordinary usage nevertheless treats such conditioned things as produced and destroyed. Hence the author favors the distinction between numerical material perpetuity and the Veda's continuity by the uniformity of its traditional succession. The Veda is called eternal *in the stream or continuity* (*pravāhataḥ*), not because an audible utterance persists unchanged forever.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.26 — Vedic eternality does not require eternal phonemes**
+
+**Sanskrit mūla**
+
+> शब्दानित्यत्वतोऽपि श्रुतिषु न विलयः स्यात् क्रमव्यक्तिनीत्या  
+> तन्नित्यत्वे च काव्यादिकमपि न कथं नित्यमित्यभ्युपैषि ।  
+> तस्मान्नित्यैकरूपक्रमनियमवशान्नित्यभावः श्रुतीनाम्  
+> ईशोऽप्यध्यापको नः परमति चकितैर्वर्णनित्यत्वमुक्तम् ॥ २६ ॥
+
+**English translation of the verse**
+
+Even if individual sounds are non-eternal, the Veda does not perish, because its expression is governed by a fixed sequence. If the eternality of sounds themselves made a text eternal, why would poetry and other compositions not also become eternal? The Veda's eternality therefore consists in the eternally fixed and uniform order of its words. In our view Īśvara is its first teacher, not its composer; phoneme-eternity was asserted only by those overly anxious to protect Vedic authority.
+
+**English translation of the commentary**
+
+The objection is that if phonemes and uttered words are non-eternal, Vedic eternality and authority will collapse. Svāmi denies this. The sounds of a recitation arise and cease, but the fixed sequence (*ānupūrvī*) of the Vedic wording remains invariant. The Veda is transmitted in precisely that ordered form.
+
+If the mere eternality of phonemes were enough to make a text eternal, then poems of Kālidāsa and every other work composed with the same alleged eternal phonemes would also have to be eternal. Clearly the relevant distinction lies elsewhere.
+
+Vedic eternality therefore means that the order constituting the Vedic text is beginningless, fixed, and reproduced without alteration. Bhagavān is not a human-style composer who invents the Veda; in this tradition He is the primordial teacher who manifests and teaches the already established Vedic order at the beginning of a cycle.
+
+Some philosophers, fearing that denial of eternal phonemes would threaten Vedic authority, asserted phoneme-eternity. The commentator emphasizes that this extra hypothesis is unnecessary. The present siddhānta accepts the non-eternality of individual uttered sounds while preserving the eternality and authority of the Veda through the eternally fixed sequence of its words.
+</details>

@@ -144,3 +144,70 @@ title = "087 कृष्यादौ मर्दनादावपि"
 सर्वस्यापि प्रामाणिकत्वेन दृष्टस्यार्थस्य परित्यागः  
 इति कर्मणां स्वयं फल-दत्वौचित्य-भङ्गः ॥ ८७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.447. Guṇa-sara, verse 87**
+
+**Mūla — Devanāgarī**
+
+> कृष्यादौ मर्दनादावपि च न हि परप्रीतिमूला फलाप्तिस्तद्वत् स्याच्छास्त्रसिद्धेष्विति न सदफलं ह्यत्र दृष्टान्तमात्रम् ।  
+> दृष्टौ चाज्ञानुवृत्तिप्रभृतिषु फब्दौ शासितुः प्रीतिकोपौ  
+> शिष्टौ चातस्समीची तदुपगतिरिह त्यक्तिरिष्टेऽपि वांशे ॥ ८७ ॥
+
+**Translation of the verse**
+One may object that farming and grinding produce results without anyone else's favor and that ritual acts should do likewise. This is not sound: a mere analogy cannot overthrow an established truth. Counterexamples are available in ordinary life, where obedience to a ruler's commands brings favor or displeasure and their consequent results. The established explanation is therefore preferable; to reject it would also undermine other accepted knowledge.
+
+**Translation of Vedānta Deśika's commentary**
+An opponent argues that ordinary activities such as cultivation and grinding produce their results through their own intrinsic causal powers, without having first to secure the pleasure of another person. Why should Vedic works not produce their promised effects in the same fashion? Deśika replies that an analogy drawn from selected ordinary cases is never by itself sufficient to cancel what an independent authoritative means of knowledge has established. Otherwise any well-grounded distinction could be attacked with a poorly matched example. The author also offers an analogy on the other side. When subjects obey or disobey a king's commands, they encounter his favor or anger, and those states of the ruler are recognized as determining rewards and penalties. This is evident in ordinary experience. Scripture likewise establishes the Lord's favor and displeasure as mediating the results of prescribed and prohibited conduct. Since both authoritative instruction and the relevant ordinary comparison support the latter explanation, it is reasonable for the opponent to acknowledge it. Rejecting something jointly upheld by an appropriate authority and analogy merely because some other acts operate differently would, by the same reasoning, force the rejection of many other realities that the opponent accepts as established. Thus self-sufficient intrinsic result-production by all ritual acts has not been proved.
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 87 — Farming and massage are inadequate analogies for sacrifice**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> कृष्यादौ मर्दनादावपि च न हि परप्रीतिमूला फलाप्तिस्तद्वत् स्याच्छास्त्रसिद्धेष्विति न सदफलं ह्यत्र दृष्टान्तमात्रम् । दृष्टौ चाज्ञानुवृत्तिप्रभृतिषु फलदौ शासितुः प्रीतिकोपौ शिष्टौ चातस्समीची तदुपगतिरिह त्यक्तिरिष्टेऽपि वांशे ॥ ८७ ॥
+
+**English translation of the root verse:** It is argued that agricultural or crushing activities produce effects without pleasing anyone, so scripturally prescribed actions should likewise work mechanically. The analogy is inconclusive: in transactions involving command and obedience, the ruler's favor or displeasure is observed to determine results. Accordingly Scripture's indications of divine approval and disapproval are to be accepted, without denying ordinary physical causation in its proper domain.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+**Objection:** When one cultivates land or massages a person's body, the crop or bodily ease may result from the action itself. There need be no favor of an intervening deity. Why may sacrifice not produce heaven in the same direct way?
+
+**Reply:** The illustration presupposes that the causal structure of a worldly observed process is the same as that of a distant, suprasensible result. But illustrations alone cannot determine this. Another ordinary analogy points in the contrary direction: subjects who obey a ruler's order receive benefits through the ruler's favor, while disobedient ones incur displeasure and its consequences. Which analogy is apt for prescribed religious action must be settled by the authority relevant to that action. Since scripture declares the divine relation, the ruler analogy expresses it better than the agricultural one.
+
+If the opponent disregards scriptural instruction where it explains the action's efficacy, consistency would require disregarding the very rites whose performance is known only from scripture. Once the ritual duty is accepted on the authority of the Veda, its explanation of the connection to results should not be arbitrarily excluded.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.87 — Vedic acts differ from merely natural causal processes**
+
+**Sanskrit mūla**
+
+> कृष्यादौ मर्द्दनादावपि च न हि परप्रीतिमूला फलाप्तिः  
+> तद्वत् स्याच्छास्त्रसिद्धेष्विति न सदफलं ह्यत्र दृष्टान्तमात्रम् ।  
+> दृष्टौ चाज्ञानुवृत्तिप्रभृतिषु फलदौ शासितुः प्रीतिकोपौ  
+> शिष्टौ चातस्समीची तदुपगतिरिह त्यक्तिरिष्टेऽपि वांशे ॥ ८७ ॥
+
+**English translation of the verse**
+
+In farming, massage, and similar ordinary activities, attainment of the result does not depend upon pleasing another person. One cannot therefore conclude that Vedic acts work in the same way, for a mere analogy does not establish the intended result. In the observed case of obeying or disobeying a ruler's command, the ruler's favor and anger do produce corresponding results; scripture teaches an analogous order. Hence accepting the revealed divine governance is proper. To accept the Vedic act while rejecting the revealed account of its fruit would be arbitrary selection.
+
+**English translation of the commentary**
+
+The pūrvapakṣin says that many actions directly generate their effects. Farming yields grain; massage can relieve bodily discomfort. No pleased external person intervenes. Why not say the same of sacrifice: the act itself directly produces heaven or another result?
+
+Svāmi replies that an analogy cannot erase an important difference. Agriculture is an ordinary natural process learned from perception and repeated experience. Sacrificial efficacy toward supersensible, remote fruits is known from scripture. One must therefore follow what the same scripture says about how that fruit is administered.
+
+Ordinary political life supplies a more relevant analogy. Obedience to a king's command can produce the king's favor and reward; disobedience can produce anger and punishment. The causal sequence includes the will of an intelligent governor. Scripture describes the ritual order in comparable terms, speaking of divine satisfaction and the granting of results.
+
+Thus one cannot accept the Vedic injunction “perform this sacrifice” while rejecting the Vedic and smṛti account that the Lord, through the deities, grants its supersensible fruit. Selectively accepting one revealed component and discarding another without a defeater would be methodologically inconsistent.
+</details>

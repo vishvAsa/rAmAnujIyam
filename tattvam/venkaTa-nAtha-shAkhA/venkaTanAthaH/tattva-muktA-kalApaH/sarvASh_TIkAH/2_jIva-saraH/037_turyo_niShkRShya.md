@@ -341,3 +341,110 @@ title = "037 तुर्यो निष्कृष्य"
 कस्यचिन् मोक्षाश्रमत्वोक्तिः किन्-निमित्तेत्य् अत्राह - भवतीति ॥ ३७ ॥  
 इति सर्वाश्रमिणां ब्रह्म-विद्याधिकारः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.107. Eligibility of members of all four āśramas (verse 37)**
+
+**Mūla — Devanāgarī**
+
+> तुर्यो निष्कृष्य मोक्षाश्रम इति कथितस्तेन नान्येषु विद्या  
+> शान्त्यादिव्याहतेश्चेत्यसदिह गुणिनां सर्वतो मुक्त्यधीतेः ।  
+> यावज्जीवं द्वितीयाश्रमवति पुनरावृत्त्यभावोऽप्यधीतः  
+> स्मृत्याद्यैश्चैवमुक्तं भवति तु चरमे योग्यताधिक्यमात्रम् ॥ ३७ ॥
+
+**Translation of the mūla**
+
+“The fourth stage, renunciation, is distinguished as the liberation-stage; therefore liberating knowledge belongs to none of the other stages, whose duties conflict with quietism.” This is false, since scripture teaches liberation for qualified persons in every stage. It even teaches nonreturn for someone remaining a householder throughout life; tradition confirms this. The final stage may have a greater suitability, but not exclusive eligibility.
+
+**Translation of the author's commentary**
+
+The argument under examination limits liberation and its knowledge to renunciants. An apparent special injunction for the fourth stage is used to exclude the other three. A further objection is that recitation and sacrifice are active duties, whereas tranquillity and restraint involve withdrawal and cannot coexist with them. “Qualified persons” responds by referring to the requisite virtues such as compassion toward all beings and patience. Scripture, when discussing three branches of dharma and the several stages, says that one established in Brahman reaches immortality. Anyone who has completed Vedic study can be established in Brahman, including householders; the Upaniṣads give many examples of householders, such as Uṣasti and Yājñavalkya, who are Brahman-knowers. Activity and withdrawal apply to different objects: one engages in obligatory and occasional duties while withdrawing from forbidden, self-serving, or fruitless activities. Otherwise a renunciant's own stage-duties would contradict his purported inactivity.
+
+At the close of the Chāndogya, scripture first describes someone remaining in a pure place within the household, then states:
+
+> स खल्वेवं वर्तयन् यावदायुषं ब्रह्मलोकमभिसंपद्यते ।
+
+“He who thus lives throughout his lifetime reaches the world of Brahman,” and adds:
+
+> न च पुनरावर्तते ।
+
+“And does not return.” Remembered tradition confirms:
+
+> गृहस्थोऽपि हि मुच्यते ।
+
+“Even a householder is liberated.” Accounts of householders Janaka, Dilīpa, and others likewise describe their liberation. No compulsory step-by-step movement through all stages is therefore imposed. The special description of renunciation as a liberation-stage marks its comparatively greater fitness for a particular aspirant, not a universal restriction. [End of verse 37: Brahman-knowledge is open to all stages.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 37 — Eligibility for Brahma-vidyā is not restricted to formal renunciants (scans 137–138)**
+
+An opponent proposes that because the fourth āśrama, *saṃnyāsa*, receives the title “the āśrama of liberation,” only members of that order are eligible for Brahma-vidyā. Householders, the opponent adds, are burdened by family responsibilities and the distractions that accompany them; they cannot be expected to preserve the same uninterrupted tranquility.
+
+The author replies that scripture recognizes the supreme destination for individuals who possess the qualities required for spiritual realization without restricting every such individual to a single āśrama. An appeal is made to teachings which emphasize qualities of the self over external status. The Chāndogya description of a person engaged in study, righteous household duties, and observance throughout life expressly connects such a life with reaching the Brahman-world and not returning:
+
+> स खल्वेवं वर्तयन्यावदायुषं ब्रह्मलोकमभिसम्पद्यते न च पुनरावर्तते ।
+
+**Translation:** One who conducts himself in this manner throughout life reaches the world of Brahman and does not return.
+
+Smṛti teachings likewise speak of the liberation of the householder. Hence it is incorrect to make formal renunciation the exclusive qualification for the higher knowledge.
+
+The title “āśrama of liberation” can be justified on a different ground. A renunciant has fewer outward household obligations and thus ordinarily enjoys better external conditions for uninterrupted study and contemplation. This provides an advantage in fitness, not an absolute monopoly. Internal disposition, discrimination, and the required qualities of the mind matter more than the external circumstances alone. Anyone properly possessing these qualifications may pursue the relevant discipline in the station appropriate to that person. The superiority of certain favorable conditions does not prove the impossibility of liberation for other eligible aspirants. This concludes verse 37.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.37 — Householders and members of all āśramas are eligible for Brahma-vidyā**
+
+**Sanskrit mūla**
+
+> तुर्यो निष्कृष्य मोक्षाश्रम इति कथितस्तेन नान्येषु विद्या  
+> शान्त्यादिव्याहतेश्च इत्यसदिह गुणिनां सर्वतो मुक्त्यधीतेः ।  
+> यावज्जीवं द्वितीयाश्रमवति पुनरावृत्त्यभावोऽप्यधीतः  
+> स्मृत्याद्यैश्चैवमुक्तं भवति तु चरमे योग्यताधिक्यमात्रम् ॥ ३७ ॥
+
+**English translation of the verse**
+
+“It is false to argue that, because the fourth āśrama is specially called the ‘āśrama of liberation,’ or because activities in the other āśramas seem opposed to tranquility and similar virtues, Brahma-vidyā does not belong to the others. Scripture teaches liberation for qualified persons in every āśrama. It even teaches non-return for one who remains throughout life in the second āśrama, and smṛti and other authorities say the same. The last āśrama possesses only a greater degree of fitness.”
+
+**English translation of the commentary**
+
+Svāmi now considers whether householders and those in āśramas other than sannyāsa are eligible for Brahma-vidyā, and concludes that they are.
+
+The opponent argues that Vedic study, sacrifice, and household ritual require outward activity, whereas virtues such as tranquility involve withdrawal from outward activity. A householder therefore seems unable to combine the two, and because the fourth āśrama alone is called *mokṣāśrama*, the “āśrama of liberation,” only the renunciant should be eligible for Brahma-vidyā.
+
+This is incorrect. Gautama's Dharma-sūtra teaches that one whose external saṃskāras may be incomplete but who fully possesses the eight qualities of the self can attain union with Brahman. Thus eligibility for liberation extends to qualified persons in all āśramas.
+
+Brahma-niṣṭhā, steadfastness in Brahman, is also attributed to householders such as Yājñavalkya. There is no real contradiction between ritual activity and tranquility. Scripture requires activity in prescribed nitya and naimittika duties, while requiring withdrawal from prohibited and desire-driven actions. It does not command simultaneous activity and inactivity toward the very same act. If tranquility meant the complete absence of all prescribed activity, even a sannyāsin's own enjoined practices would conflict with it.
+
+Therefore a householder may perform the acts enjoined for him while maintaining detachment, tranquility, and restraint regarding other objects, and can thereby be qualified for Brahma-vidyā.
+
+The final passage of the Chāndogya Upaniṣad refers to a householder with wording such as:
+
+> कुटुम्बे शुचौ देशे
+
+“In the household, in a pure place,”
+
+and teaches that one who properly performs his prescribed duties and pursues the teaching attains liberation, concluding:
+
+> न च पुनरावर्तते
+
+“He does not return again.”
+
+This directly establishes a householder's eligibility for the liberating vidyā.
+
+The Yājñavalkya-smṛti likewise says:
+
+> श्राद्धकृत् सत्यवादी च गृहस्थोऽपि विमुच्यते
+
+“A householder too, who performs the śrāddha and speaks truth, is liberated.”
+
+Itihāsa also records liberation for royal householders such as Dilīpa and Janaka. Thus it is not necessary for a householder first to enter sannyāsa in order to become eligible for Brahma-vidyā.
+
+Why, then, is the fourth āśrama specially called *mokṣāśrama*? Because the sannyāsin has a higher degree of practical fitness: compared with others, he has more time and fewer external obligations interfering with meditation. The name marks this superiority of opportunity, not an exclusive monopoly on liberating knowledge.
+</details>

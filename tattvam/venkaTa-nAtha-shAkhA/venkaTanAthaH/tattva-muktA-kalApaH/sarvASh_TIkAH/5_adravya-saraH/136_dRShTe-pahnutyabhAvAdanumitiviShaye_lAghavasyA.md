@@ -197,3 +197,64 @@ title = "136 दृष्टेऽपह्नुत्यभावादनु�
 
 इति [[दर्शनस्यास्याखिलतमः कर्शनत्वम्|दर्शनस्यास्याखिल-तमः-कर्शनत्वम्]] ॥ १३६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.496. Guṇa-sara, verse 136**
+
+**Mūla — Devanāgarī**
+
+> दृष्टेऽपह्नुत्यभावादनुमितिविषये लाघवस्यानुरोधाच्छास्त्रेणैवावसेये विहतिविरहिते नास्तिकत्वप्रहाणात् ।  
+> नाथोपज्ञं प्रवृत्तं बहुभिरुपचितं यामुनेयप्रबन्धैस्त्रातं सम्यग्यतीन्द्रैरिदमखिलतमःकर्शनं दर्शनं नः ॥ १३६ ॥
+
+**Translation of the verse**
+Our philosophy denies nothing established by perception, seeks simplicity in matters established through inference, and refuses atheistic errors concerning matters known from scripture alone, where there is no valid contradiction. This teaching, which dispels all darkness, was initiated by Nātha, enriched by the many writings of Yāmuna, and carefully preserved by Yatīndra.
+
+**Translation of Vedānta Deśika's commentary**
+He explains why the teaching transmitted in his own lineage is the one that illumines the entirety of reality. In the realm of things directly seen, it does not deny what perception genuinely establishes, unlike those philosophers who declare perceptible things ultimately unreal. In matters investigated through inference, it respects explanatory economy and refrains from unnecessary constructions of the kind attributed to the Vaiśeṣikas and others. Where a matter is ascertainable only from scripture, and that scriptural determination encounters no valid defeating cognition, it rejects errors such as denying the supreme Lord, as some non-theistic Mīmāṃsakas do. This tradition began with Nāthamuni, designated by **“नाथोपज्ञं प्रवृत्तम्”**—“set in motion by Nātha.” It was enlarged through many compositions of Yāmuna (*Yāmunācārya*), and was then correctly preserved by Yatīndra, Rāmānuja, through the composition of his five principal treatises, including the *Bhāṣya*. Deśika likens the resulting philosophy to the appearance of the sun, because its properly grounded account of perception, inference, and revelation dispels the darkness obscuring every kind of subject. In identifying these successive teachers he simultaneously marks the doctrinal continuity of his own exposition.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 136 — The characteristics and teachers of this philosophy**
+
+**Sanskrit mūlam (independent Devanāgarī witness; spelling variants remain subject to critical collation):**
+
+> दृष्टेऽपह्नुत्यभावादनुमितिविषये लाघवस्यानुरोधाच्छास्त्रेणैवावसेये विहतिविरहिते नास्तिकत्वप्रहाणात् ।  
+> नाथोपज्ञं प्रवृत्तं बहुभिर् उपचितं यामुनेयप्रबन्धैस् त्रातं सम्यग् यतीन्द्रैर् इदम् अखिल-तमः-कर्शनं दर्शनं नः ॥ १३६ ॥
+
+
+The special character of the system is then expressed through its treatment of knowledge and authority. Direct perception has not been neglected. In matters established through reasoning, needless entities have been avoided and a more economical explanation preferred. In matters that transcend ordinary observation and are securely settled by scripture, conflicting speculative inventions have been rejected. No one form of evidence is permitted to abolish another without justification; the system seeks a harmony of valid means of knowledge.
+
+Historically, the teaching is traced to the revered Śrī Nāthamuni, who established or recovered its foundation, and to Śrī Yāmunācārya, who enriched it through works such as the *Siddhitraya*. Śrī Rāmānuja then guarded and expounded it with exceptional fullness. The result is praised as a philosophy capable of dispelling the darkness of ignorance through a coherent account of the object known, the means of knowing, and the Supreme Lord.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.136 — The distinctive strength of the Śrī Vaiṣṇava Vedānta tradition**
+
+**Sanskrit mūla**
+
+> दृष्टेऽपह्नुत्यभावादनुमितिविषये लाघवस्याऽनुरोधात्  
+> शास्त्रेणैवाऽवसेये विहितविरहिते नास्तिकत्वप्रहाणात् ।  
+> नाथोपज्ञं प्रवृत्तं बहुभिरुपचितं यामुनेप्रबन्धै-  
+> स्त्रातं सम्यग्यतीन्द्रैरिदमखिलतमःकर्शणं दर्शनं नः ॥ १३६ ॥
+
+**English translation of the verse**
+
+Our system does not deny what is directly perceived; in matters established by inference it follows explanatory economy; in matters knowable only through scripture and unopposed by stronger means of knowledge it refuses the nihilism of denial. Begun and propagated by Nāthamuni, enriched by the many works of Yāmunācārya, and firmly protected by Yatīndra, this our philosophical tradition dispels every darkness of delusion.
+
+**English translation of the commentary**
+
+Svāmi now celebrates the special excellence of the tradition to which the work belongs.
+
+In its historical propagation, the system was renewed and set in motion by Śrīman Nāthamuni. Ultimately the lineage begins with Nārāyaṇa, the Lord of Śrī, but in the form relevant to the later Vedānta tradition Nāthamuni stands as the great reviver. The teaching was then enlarged and strengthened through the many works of Śrī Yāmunācārya, the great preceptor in the lineage before Bhagavat Rāmānuja. In accordance with Yāmunācārya's intention and by his grace, Bhagavat Rāmānuja firmly established and defended the system.
+
+The tradition is also distinguished by its method. Where a matter is directly perceived, it does not deny perception merely because of an abstract theory. The principle is expressed by the maxim **न हि दृष्टेऽनुपपन्नं नाम**: one should not call what is plainly experienced “impossible” merely because one's theory has difficulty accounting for it.
+
+In matters that are objects of inference, the tradition follows *lāghava*, explanatory economy, and avoids multiplying entities without necessity. In matters concerning the nature of the Lord, His auspicious qualities, liberation, and other realities accessible only through scripture, scripture itself is the decisive means of knowledge so long as no stronger valid cognition contradicts it. The tradition does not adopt a nihilistic refusal to accept what scripture alone can reveal.
+
+Because of both the distinction of its teachers and the soundness of the principles it teaches, this Vedānta system possesses an excellence absent from competing traditions. It removes the various forms of delusion that obscure reality and thus functions as a doctrine that destroys the darkness of ignorance.
+</details>

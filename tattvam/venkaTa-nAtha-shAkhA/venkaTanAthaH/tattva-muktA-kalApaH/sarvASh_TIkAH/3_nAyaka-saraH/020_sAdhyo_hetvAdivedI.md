@@ -890,3 +890,91 @@ title = "020 साध्यो हेत्वादिवेदी"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.165. Nāyaka-sara, verse 20**
+
+**Mūla — Devanāgarī**
+
+> साध्यो हेत्वादिवेदी मत इह कलया सर्वथा वा तवासौ  
+> पूर्वत्रेशो न सिध्येन्न कथमपि भवेद्व्याप्तिसिद्धिः परत्र ।  
+> पक्षस्पर्शाद्विशेषान्न खलु समधिकं पक्षधर्मत्वलभ्यं  
+> कल्प्योऽन्यस्ते विशेषस्सुकृतविषमिता जीवशक्तिस्तु सिद्धा ॥ २० ॥
+
+**Translation of the verse**
+
+Is the maker you infer one who knows causes and other things only to some extent, or one who knows them completely? In the first case the Supreme Lord is not established; in the second, no invariant concomitance can be established. Having the inferential reason present in the subject does not confer properties beyond what was established from the positive examples. Any further distinguishing quality you postulate is gratuitous: differences in karma and the capacities of individual selves are already established.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author again draws an unacceptable consequence by a dilemma beginning “the one to be proved.” Is the intended conclusion merely an agent possessing some knowledge of material and auxiliary causes, or one possessing knowledge of all such things without exception? Against the first he says “in the earlier case.” Individual selves already know earth and other substances used as material causes. Everyone recognizes a potter's agency in making pots even though he does not know the precise atoms, dyads, and other microscopic components relevant to that production. Individual selves also know sacrifices and other activities that serve as instruments in generating the world from dyads of atoms onward. Even without direct perception of the special powers or intervening operations of such acts, people recognize the performance of sacrifices in the same manner that they recognize pot-making. They must also know the recipient of their effort—themselves or their dependants—and the intended end, the attainment of something agreeable or the removal of something disagreeable. It is therefore consistent with the first proposed conclusion that these very individual selves make earth and similar effects.
+
+The words “in no way” refute the second alternative. Potters and other makers certainly do not know the totality of the causal complex involved in the production of pots. If it is claimed that yogins know every condition involved in their own works, what would that prove? The presence of such all-comprehending yogins cannot be established merely through postulation. Their works therefore cannot provide accepted positive instances of the required inference. If their complete knowledge is already established from scripture, God endowed with such knowledge should likewise be established by that same authority and there is nothing further to infer.
+
+The opponent then proposes inferring only an agent in general through invariable concomitance and deducing the specific features of omniscience from the fact that the reason occurs in earth and other disputed subjects. The verse says “through occurrence in the subject.” If a pervaded characteristic is found in the subject, it establishes the previously unknown relation of that subject to the corresponding pervading characteristic; it does not invent a different kind of pervading characteristic merely because the subject differs from the examples. Otherwise, when inferring fire from smoke, one could deny all particular features of the fires previously observed, such as their relation to grass, merely because the new fire is on a different mountain. Even difference from the positive example is not invariably something to be inferred: in inferences establishing a universal from marks pervaded by it, such difference is not admitted. Thus the desired special quality cannot be derived from the reason's presence in the disputed subject.
+
+Perhaps omniscience can be proved by elimination (*pariśeṣa*). But what is the subject of this further inference: the earth and similar effects already known in general, or their maker, supposedly established in general? If the first, what is to be proved—that their makers are not persons of limited knowledge or that they are intrinsically omniscient? Not the former: we have shown that limited knowers may bring them about. Not the latter either. Does it take the totality of products as its subject, with the fact of being a product as its sign, or use a mark peculiar to the disputed earth and other things? If it uses the general product-mark, why was a separate negative inference proposed at all instead of relying on the original positive one? If a special product independently proves omniscience, that argument by itself should suffice, without the positive inference from being a product. And if the maker of earth is taken as the subject, it is extremely difficult to prove a peculiarity that individual selves could not possess, since their possible agency has been shown even in the absence of such a peculiarity. There is likewise no ground to infer a property contradictory to what is already known of individual selves.
+
+The opponent counters that makers of earth must differ from potters. Immediately before an earth-like effect arises, its makers do not possess the cognition and other conditions appropriate to that production. Since both sides must therefore postulate something not directly observed, why be hostile to postulating a special Lord? The words “some other [quality] to be imagined” answer this. One must already admit that breathing can be undertaken by effort not preceded by a fresh cognition. The agency of a person whose intention was formed long before its result is also established in ordinary life and revelation by the case of rites intended to inflict harm. Even with the production of a pot, the potter's immediately exercised action operates upon his own body, wheel, clay, rod, cord, and other implements, rather than directly on every subsequent stage. On the basis of those accepted examples we allow an agent to be responsible for effects mediated by a succession of operations; the opponent, in contrast, insists on imagining the particular immediately preceding condition he wants.
+
+One might argue that among makers of gateways and towers there are degrees of knowledge and skill not found among makers of ordinary pots; insects such as birds and spiders display skills unknown to humans; exceptional humans such as Viśvāmitra, as well as gods, antigods, perfected beings, and Brahmā, display ascending gradations. This scale of excellence, it is said, must terminate in some supreme being, who would be God. The verse replies “differences in merit.” The degrees cited by the opponent themselves depend on differences in karma. Powers acquired through birth, medicinal substances, incantations, asceticism, and meditative absorption all depend on the relevant unseen merits. Consequently the gradations of understanding and potency conditioned by unseen actions can vary at different times among beings who themselves remain subject to karma. There is no need to search for a different, ultimate end of the scale (verse 20).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 20 — The inferred agent is not thereby omniscient (scans 202–204)**
+
+Suppose for argument's sake that an effect could establish a corresponding maker. Does the inferred maker possess **some relevant knowledge**, sufficient for the particular effect, or **knowledge of absolutely everything**? If only knowledge suited to making a given product follows, an omniscient Īśvara has not been established. If absolute omniscience is claimed, the inference's example is defective: an ordinary potter, or any other familiar maker, does not know everything. Hence no invariable correlation between making a product and total omniscience has been observed.
+
+A more technical reply says that the inferentially known relation of the property to the **subject (*pakṣa-dharmatā*)** may establish special features appropriate to the subject. When the subject is the vast universe rather than a pot, perhaps the corresponding maker must have universal knowledge and power. The commentator denies that this additional feature is supplied merely by knowing that the inferential mark belongs to the disputed subject. *Pakṣa-dharmatā* permits application of a previously established **general connection** between reason and probandum. It does not automatically produce unprecedented qualities of the probandum that were never shown in the positive examples.
+
+Ordinary inference may prove that a particular subject has a cause or maker with powers adequate to that subject. It does not by this route prove the completely exceptional attribute of omniscience. Nor has it established that the maker must be a being of a different ontological category from all selves. The narrative cites recognized examples of extraordinary knowledge or power associated with individual beings such as Viśvāmitra or the four-faced Brahmā. If the inference supports any unusual maker, it might at most suggest an **exceptionally capable individual self**, whose powers differ because of extraordinary accumulated merit. The distinction between such a qualified soul and the eternal Supreme could not be secured by the chosen inference alone. Thus neither omniscience nor absolute transcendence has been independently proved. Verse 20 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.20 — The inference cannot establish an omniscient creator**
+
+**Sanskrit mūla**
+
+> साध्यो हेत्वादिवेदी मत इह कलया सर्वथा वा तवासौ,  
+> पूर्वत्रेशो न सिद्ध्येत् न कथमपि भवेत् व्याप्तिसिद्धिः परत्र ।  
+> पक्षस्पर्शात् विशेषान्न खलु समधिकं पक्षधर्मत्वलभ्यम्  
+> कल्प्योऽन्यस्ते विशेषः सुकृतविषमिता जीवशक्तिस्तु सिद्धा ॥ २० ॥
+
+**English translation of the verse**
+
+Is the maker to be proved here one who knows the material cause, instruments, beneficiary, purpose, and the like only in part, or one who knows them completely? In the former case the Lord is not established; in the latter, the required pervasion can never be established. Contact with the inferential subject gives only the relation of the probandum to that subject; it cannot supply some further excellence absent from the pervasion. You would therefore have to invent an additional distinguishing property such as omniscience, whereas gradations in the powers of jīvas arising from differences in merit are already established.
+
+**English translation of the commentary**
+
+The preceding verse argued that the inference to Īśvara either proves only something already established or leads to an uncontrolled multiplication of makers. In this verse Svāmi argues specifically that the inference cannot establish an omniscient Lord.
+
+**Syntactical explanation.** In the proposed inference to Īśvara, is **असौ साध्यः**, the maker to be established, one who is **कलया हेत्वादिवेदी**, acquainted only partially with the relevant causal factors - the material cause, instruments, beneficiary, purpose, and so on - or one who is **सर्वथा हेत्वादिवेदी**, acquainted with all of them in every respect? If the former, **ईशः न सिद्ध्येत्**, a truly omniscient Lord is not established; one merely proves a finite knower. If the latter, **व्याप्तिसिद्धिः कथमपि न भवेत्**, the required pervasion can never be established, because no familiar example presents an effect invariably connected with an omniscient maker.
+
+Nor can one say that omniscience is obtained simply because the maker is related to the vast inferential subject, the earth and the whole world. **पक्षस्पर्शात्**, from contact with the subject, one learns only that the probandum belongs to that subject. One does not acquire in the probandum some **समधिक विशेष**, additional superior qualification that was absent from the pervasion learned in the examples. Thus omniscience would have to be independently invented. By contrast, **सुकृतविषमिता जीवशक्तिः**, differences in the powers of individual selves arising from differences in merit, are already known and need not be invented as wholly new entities.
+
+The issue can be stated concretely. A potter who makes a pot knows the material cause, clay; the instruments, such as the wheel and stick; the person for whom the pot is being made; and the intended use of the pot. When one infers a creator for the universe from the analogy of such production, what degree of knowledge is one entitled to attribute to the inferred maker?
+
+If the inference establishes merely a maker who knows some relevant features of the material, instruments, purpose, and beneficiaries, then it yields only a finite knower comparable to ourselves. What is the use of such an inference if the goal was to establish an omniscient Īśvara?
+
+If, on the other hand, the opponent insists that the inferred maker knows the material cause and every other causal factor in all their properties and relations, then one must produce an observed positive example in which effecthood is invariably associated with an omniscient maker of that sort. No such example exists. In the familiar pot and potter, we do not apprehend an omniscient maker. Without knowledge of the relevant *vyāpti*, the inference cannot proceed.
+
+**Question.** In pots and similar examples we learn a pervasion between an effect and a non-omniscient maker. But when the subject of inference is the entire earth, mountains, oceans, and the cosmos, the maker established in relation to so vast a subject must be omniscient. Surely omniscience follows from the special character of the subject even if the positive examples involve finite makers.
+
+**Answer.** No. Relation to the subject yields only the fact that the probandum belongs to that subject. The qualitative content of the probandum comes from the pervasion learned in the examples. If the pervasion was learned with “maker” in the form of a finite knower, the inference establishes a maker of that general form in the new subject. The sheer greatness of the subject does not generate a previously unobserved property such as omniscience in the inferred predicate.
+
+The detailed Nyāya position and Svāmi's criticism are to be studied further in the *Śrī Nyāyasiddhāñjana* and its commentaries. The source specifically points to the verse beginning **तृणादि...**, where the issue is treated more explicitly. The conclusion is that an omniscient maker cannot be established by the proposed inference.
+
+**Question.** It is not proper to say that jīvas, through sacrificial merit and unseen karmic potency, could become the makers of mountains, oceans, and the like. Their agency in such matters would differ from the familiar potter's direct use of perceptible instruments. Since your own proposal requires a special sort of agency distinct from familiar making, why fault us for positing a special being distinct from ordinary jīvas?
+
+**Answer.** We are not inventing the jīvas themselves; their existence is already established. Nor do we invent the unseen merit generated by sacrifices and other actions; that too is already admitted in the opponent's system. At most we extend or posit a special capacity for agency mediated by that already-established *adṛṣṭa*. You, by contrast, invent an entirely new conscious being distinct from all jīvas.
+
+Moreover, differences in power among jīvas are already observed and admitted. Some beings possess extraordinary capacities. A figure such as Viśvāmitra is traditionally regarded as capable of remarkable creative acts. If economy of hypothesis is invoked and one insists that there should be only one cosmic maker rather than many jīvas cooperating, one could simply posit that a single exceptionally powerful jīva, endowed with extraordinary accumulated merit, produces the world. That is still a lighter hypothesis than inventing a wholly distinct class of conscious being with omniscience and the other unique attributes desired by the logician.
+
+Thus the inference does not establish Īśvara with the attributes the logician intends.
+</details>

@@ -381,3 +381,104 @@ title = "005 उत्पत्त्यादेरभावान्न यद
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.230. Buddhi-sara, verse 5**
+
+**Mūla — Devanāgarī**
+
+> उत्पत्त्यादेरभावान्न यदि दृशि भिदा नो दशाभेददृष्टेः  
+> दृष्टादृष्टव्यवस्था क्वचिदिह पुरुषे बुद्ध्यवस्थाभिरेव ।  
+> अज्ञानाद्यैरनैकान्तिकमपि न च धीरात्मभेदेऽप्यभिन्ना  
+> ज्ञत्वाज्ञत्वादिभेदः कथमिव घटते सर्वथैका मतिश्चेत् ॥ ५ ॥
+
+**Translation of the verse**
+
+If it is claimed that cognition cannot be diverse because it does not arise or perish, we reject this because distinct states are directly experienced. The distinctions between what is seen and unseen within a given person are governed precisely by states of cognition. Moreover the proposed reason is inconclusive, as shown by ignorance and other things. And even if selves differ, how could some be knowing and others ignorant if cognition were wholly and utterly one?
+
+**Translation of Vedānta Deśika's commentary**
+
+An opponent argues: “Consciousness is not multiple, because it lacks origination,” or “because it lacks cessation. Whatever possesses multiplicity does not lack origination or cessation, as a pot.” The verse restates this inference in the words “Because it lacks origination and the like.” Are the opponent's assertions supposed to deny **real diversity** or merely an **unreal or imagined diversity**? Not the former: for then the pot introduced as the negative example would have to possess real diversity, contrary to the opponent's own tenets. Not the latter: for then real diversity would be conceded in the very subject under debate; what harm would that do to us, who do not claim that diversity is imaginary? Moreover denying imaginary diversity would itself contradict the opponent's account. Hence an assertion meant to deny diversity altogether cannot reasonably be maintained.
+
+The author therefore answers “No,” adding “because differing conditions are observed” to show the claim contradicted by experience. Emergence, disappearance, and other conditions belonging to awareness are recognized by everyone, ordinary persons and philosophical investigators alike. Their denial is accordingly defeated by the very experience whose reality disputants are expected to accept.
+
+The author also shows that the inferential reason is unestablished, by pointing to these differing states: “What is seen and unseen.” Were there just **one cognition with all objects at all times**, statements such as “I now see this but not that,” or “I saw that previously but cannot see it now,” could never be justified. Nor could there be inquiry, a desire to understand, questions, responses, and related activities. The verse expressly says “within a certain person,” since cognition's diversity across distinct persons cannot be reduced to a diversity of successive conditions in a single individual.
+
+There is another difficulty. **Prior nonexistence** has no origination. The ignorance regarding pots and other things, which the opponent treats as a positively existing beginningless condition, must still vary according to whether it is removed in Devadatta or in some other person and whether it concerns one object or another. Similarly the **posterior absence** of a pot or cloth is without destruction and yet is manifold. The author's words “because of ignorance and other things” therefore show the proposed inference to be inconclusive. If the opponent combines both reasons into one—lacking both production and destruction—the difficulty remains, because absolute absences are neither produced nor destroyed and nevertheless differ with their respective counterpositives. If they were produced or destroyed, a contrary entity would have to be present in their substrates before or afterward, violating their nature as absolute absences. Nor can there be one single absolute absence with every possible counterpositive; the nonexistence of one thing would then be equivalent to the nonexistence of everything.
+
+The author adds another argument: “even though the selves differ.” We accept a genuine and eternal plurality of selves, and the opponent at least accepts their imagined plurality. On **either** account there could not be the familiar distinctions of ignorant and learned, teacher and student, if the cognition of every self were entirely identical. To deny cognitive distinctions tied to individual persons is therefore opposed to manifest experience. The final line spells this out: how can some individuals know and others not know if awareness is one in every possible respect?
+
+Certain non-Advaitins explain the variety of appearances upon the painted wall of consciousness through divisions imagined by *māyā*. If that variety is real, the contradiction of exclusive unity cannot be avoided; if imagined, the doctrine falls into the same universal instability that has already been shown to beset the theory of absolute nonduality. “Utterly one” means unity without differences of object, substrate, or intrinsic nature. Thus ends the establishment of genuine diversity of cognitions (verse 5).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 5 — Distinct individual selves possess distinct consciousness**
+
+**Sanskrit mūlam (parallel Devanāgarī witness; original source and electronic editions may differ):**
+
+> उत्पत्त्यादेरभावान्न यदि दृशि भिदा नो दशाभेददृष्टेः दृष्टादृष्टव्यवस्था क्वचिदिह पुरुषे बुद्ध्यवस्थाभिरेव ।  
+> अज्ञानाद्यैरनैकान्तिकमपि न च धीरात्मभेदेऽप्यभिन्ना ज्ञत्वाज्ञत्वादिभेदः कथमिव घटते सर्वथैका मतिश्चेत् ॥ ५ ॥
+
+
+
+The author's own doctrine holds that the conscious attribute belonging to one individual self is distinct from that belonging to another. This is opposed to a view which makes consciousness numerically one on the ground that it lacks the origination and destruction seen in pots and other finite products. The opponent's inference is substantially: “Consciousness cannot be many, because it is unproduced, unlike a pot.”
+
+The reply first notes that the relevant variations of arising and ceasing are in fact experienced, though they belong to modes of an enduring conscious attribute rather than to destruction of its substance. Earlier discussions of pots also established that the underlying material persists while particular states originate and perish. Therefore the distinction between eternal substance and varying conditions cannot support the opponent's conclusion of numerical oneness.
+
+Furthermore, the opponent himself accepts a beginningless ignorance (*avidyā*) and, in some formulations, speaks of different ignorances corresponding to the different selves. His supposed reason for numerical identity would then occur without producing the desired conclusion; it is inconclusive. More fundamentally, **the plurality of individual selves cannot be combined with one absolutely undifferentiated cognition serving all of them**. Some persons know a particular subject while others are ignorant of it. If there were numerically one cognition in the same condition for every self, then all would have to be learned together or ignorant together. Yet ordinary experience clearly distinguishes scholars from uninstructed persons and one individual's knowledge from another's.
+
+This diversity requires distinct conscious attributes belonging to distinct selves. One may not explain it away by appealing to the absence of total creation and destruction. Accordingly the author's acceptance of an enduring cognition in each self does not entail one common cognition shared without distinction by everyone.
+
+**Collation from the independently transcribed Kannada page 230.** The argument from a supposed absence of production and destruction also fails against the nondualist's own acceptance of beginningless ignorance. Some opponents even admit differing ignorances corresponding to distinct selves, so the proposed reason is not invariably connected with a numerically single conscious principle (*anaikāntika*, an inconclusive reason). Moreover, seeing and not seeing must be explained by states of consciousness belonging to the particular person who sees or does not see. If all consciousness were one in precisely the same condition, distinctions between knowing and not knowing—between a learned person and an ignorant one—could not be sustained. The opponent must therefore allow a differentiation of consciousness corresponding to the actual plurality of selves.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.5 — Cognition is distinct in distinct selves**
+
+**Sanskrit mūla**
+
+> उत्पत्त्यादेरभावात् यदि न दृशि भिदा, नो दशाभेददृष्टेः  
+> दृष्टादृष्टव्यवस्था क्वचिदिह पुरुषे बुद्ध्यवस्थाभिरेव ।  
+> अज्ञानाद्यैरनैकान्तिकमपि, न च धी रात्मभेदेऽप्यभिन्ना  
+> ज्ञत्वाज्ञत्वादिभेदः कथमिव घटते सर्वथैका मतिश्चेत् ॥ ५ ॥
+
+**English translation of the verse**
+
+If one says that there is no plurality in cognition because it lacks origination and the like, that is not so, for differences of state are directly observed. In any given person the orderly distinction between what is known and what is not known is explained precisely through states of cognition. The proposed reason is also inconclusive because of avidyā and similar cases. Nor can cognition remain numerically one even when selves are distinct; if cognition were absolutely one, how could there be differences such as one person's knowing and another's not knowing?
+
+**English translation of the commentary**
+
+The previous verse established that *dharmabhūta-jñāna* is eternal. This verse establishes that the cognition belonging to each self is numerically distinct from the cognition belonging to another self.
+
+**Syntactical explanation.** If it is argued that, **उत्पत्त्यादेरभावात्**, because cognition lacks origination, destruction, and similar changes, **दृशि भिदा न**, there can be no plurality in cognition, the answer is **नो**, this is false, because **दशाभेददृष्टेः**, differences in its states are experienced. In **क्वचिदिह पुरुषे**, one and the same self, the orderly distinction **दृष्टादृष्टव्यवस्था**, “this has been known; this has not been known,” must be explained **बुद्ध्यवस्थाभिरेव**, precisely by varying states of cognition. The proposed inferential reason is **अज्ञानाद्यैरनैकान्तिकम्**, inconclusive because it deviates in such cases as avidyā. Moreover, even though the selves are distinct, cognition cannot be one and the same in all of them. If **सर्वथा एका मतिः**, cognition were absolutely one, how could there be **ज्ञत्वाज्ञत्वादिभेदः**, differences such as one person's knowing a thing while another does not know it?
+
+It was previously established that *dharmabhūta-jñāna* is eternal and that each self has one enduring *dharmabhūta-jñāna*. An objection is now raised: why not say that there is one single cognition common to all selves?
+
+The objector argues as follows. Scripture and Smṛti establish that *dharmabhūta-jñāna* is eternal. Whatever lacks modifications such as origination and destruction also lacks plurality. Origination and similar features pervade plurality; since those pervading features are absent from cognition, the pervaded property, plurality, must also be absent. The formal inference is:
+
+> यत् नाना भवति, तत् उत्पत्तिमत् नाशवच्च भवति, यथा घटः ।  
+> उत्पत्तिमत्वादेरभावात् नानात्वाभावः बुद्धौ ।
+
+“Whatever is many is produced and destructible, like a pot. Since production and the like are absent in cognition, plurality is absent in cognition.”
+
+Thus, the objector says, cognition is one for all knowers.
+
+The commentator notes that the questioner is an Advaitin. On that view nothing other than consciousness (*caitanya*) is ultimately real. Consciousness is admitted to be eternal and no second consciousness is admitted. The consciousness taken by the Advaitin as the meaning of the verbal root in **जानामि**, “I know,” is Brahman. We, by contrast, take the cognition expressed by that root to be *dharmabhūta-jñāna*. Even so, the Advaitin argues that the cognition expressed by the verbal root cannot be numerically many.
+
+The answer is that cognition is not one for all selves. We experience states such as origination and cessation in cognition: “a cognition arose,” “that cognition ceased.” Since the characteristics said to pervade plurality are thus experienced in cognition, there is no obstacle to admitting plurality. The inference sought to prove that cognition is not many employs the absence of origination and the like as its reason, but that reason is not present in cognition as experienced. Therefore the absence of plurality cannot be proved in *dharmabhūta-jñāna* by this inference.
+
+An objection follows: cognition has just been said to be eternal, yet now origination and destruction are attributed to it. Is this not contradictory?
+
+The answer is that cognition itself is eternal, but origination and destruction may be predicated of its changing states. In one and the same person a particular object is known at one time and not known at another. Although the person's cognition is eternal, this orderly variation is explained by admitting different states—conventionally spoken of as origination and cessation. In our system, the eternality of cognition is established by scripture and other means of knowledge, while these state-changes were already explained in the previous verse.
+
+The Advaitin inference **ज्ञानं न नाना नानात्वव्यापकोत्पत्त्यादिरहितत्वात्**, “cognition is not many, because it lacks origination and the like, which pervade plurality,” is therefore defective. Since the reason is absent in the subject, it suffers from *svarūpāsiddhi*, non-establishment of the reason in the subject. The conclusion “cognition is not many” is also contradicted by direct experience of a plurality of cognitions, so the inference suffers from *bādha*, contradiction by a stronger cognition.
+
+Further, Advaitins themselves accept an entity called *avidyā*. In the many-jīva version of their doctrine, this avidyā is said to be multiple. Yet it too is beginningless and thus lacks the origination invoked in the proposed reason. Here the reason is present while the probandum “absence of plurality” is absent. Hence the inference also suffers from *vyabhicāra*, deviation.
+
+Finally, selves themselves are distinct, and their cognitions must therefore be distinct in a corresponding manner. If all selves shared a single cognition, how could there be the orderly distinction, “this person knows this object, that person does not know it”? Thus a distinct cognition must be accepted for each individual self.
+</details>

@@ -508,3 +508,90 @@ title = "091 आचष्टे प्रत्ययश्च"
 विशेषणानां नानात्वे ऽपि सर्वेषाम् अपि पदानां [[विशिष्टार्थेक्य-परत्वेन|विशिष्टार्थैक्य-परत्वेन]] वाक्य-भेद-प्रसङ्गो ऽपि नास्ति ॥  
 इति अन्विताभिधानम् ॥ ९१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.316. Buddhi-sara, verse 91**
+
+**Mūla — Devanāgarī**
+
+> आचष्टे प्रत्ययश्च प्रकृतिरपि मिथः श्लिष्टमित्यभ्युपेतं  
+> स्पष्टं दण्ड्यादिशब्देष्वपि तदितरथा धीविरोधप्रसङ्गात् ।  
+> अन्योन्यस्मारितार्थान्वितमभिदधति स्वार्थमेवं पदानि  
+> स्यान्नातश्चक्रकादिर्न च पुनरभिधा नापि वाक्यस्य भेदः ॥ ९१ ॥
+
+**Translation of the verse**
+A suffix and its stem are admittedly joined in expressing one connected meaning; the same is plainly seen in terms such as “staff-bearing,” and otherwise ordinary apprehension would be contradicted. In just this fashion the individual words of a sentence express their respective meanings as connected with what the other words recall. There is therefore no circular dependence, no second act of denotation, and no division of the sentence into unrelated statements.
+
+**Translation of Vedānta Deśika's commentary**
+Having established that sentences communicate meaning, the author supports the thesis that words signify connected meanings by drawing an analogy with their well-known functioning inside grammatical words. Two modes of sentence understanding are advanced in different systems: *anvitābhidhāna*, direct denotation of what is related, and *abhihitānvaya*, subsequent connection of separately denoted meanings. In the second, word-meanings which have been individually expressed subsequently make the connected sentence-meaning known. The first account may be described as follows:
+
+> पदजातं श्रुतं सर्वं स्मारितानन्वितार्थकम् । न्यायसंपादितव्यक्ति पश्चाद्वाक्यार्थबोधकम् ॥
+
+“The group of words, when heard, first recalls meanings not yet connected; once their determinate relation is made manifest by proper reasoning, it subsequently communicates the sentence-meaning.”
+
+The process proposed is this. The words are heard and, in accordance with earlier learning, awaken recollection of the separate identities of their meanings. Those recollections are followed by consideration of mutual expectancy (*ākāṅkṣā*) and the other requirements of syntactic connection. Reasoning about these relations operates and determines the intended particular construction. Thereupon the words, aided by that examination, communicate one principal entity qualified by the varied meanings of the other expressions.
+
+Advocates of *abhihitānvaya* give a different explanation. Words separately express their respective things; without an established particular syntactic connection, such expression does not go beyond reminding us of those things. As their dictum says:
+
+> पदमभ्यधिकाभावात् स्मारकान्न विशिष्यते ।
+
+“A word does not differ from a reminder when nothing further is supplied.”
+
+The meanings thus denoted are subsequently considered together under the requirement of compatibility and themselves illuminate their special mutual connection as a sentence-meaning. Words do no further work at that stage, because the connected entity is grasped from the previously apprehended things. Poets, for example, can contemplate a collection of things, apprehend their interconnected meaning, and only afterwards select expressions suited to convey what they have already formed. That seems to show the possibility of a connected meaning arising through meanings themselves.
+
+In reply, a proponent of *anvitābhidhāna* says that, just as a grammatical stem and suffix cooperate to express a single qualified meaning, the words of a sentence similarly cooperate to express a qualified meaning. This is what “A suffix and stem signify” states. The phenomenon is clear even in expressions such as “possessed of a staff,” where the stem and possessive suffix jointly designate the qualified bearer. Otherwise, says the verse, one would contradict observed linguistic cognition; such conflict with experience is the strongest form of objection to an artificial construction.
+
+Just as stem and suffix, though distinguishable, jointly denote one qualified object, so sentence words designate one thing qualified through the meanings recalled by the others. If the sentence concerns an action, its grouped words denote an activity qualified by agents, objects, instruments and other roles. If it states an existing fact, a sentence whose terms are in the same case—as “The lotus is blue”—expresses an existing bearer qualified by several attributes. Even in a sentence involving terms in different cases, a principal existent thing or event is understood as qualified by constituents with distinct case relations: “He cooks rice in a pot with firewood,” or “Rice has been cooked in the pot with firewood.”
+
+The central principle is that every word signifies its own meaning **as suitably connected with what the other words express**. Terms for participants in an action express their respective referents in relation to the action; a verb expresses the action in relation to those participants. In a factual sentence the term for the principal bearer expresses it in connection with its qualifications, and a qualifying term expresses the qualification in connection with its bearer. None of these constructions escapes the direct expression of related meanings. The fact that the constituents stand as principal and subordinate also preserves the unity of a sentence.
+
+The author now says “There would not be circularity,” because this account avoids the defects charged against it. A supposed circle would be that words first express meanings, then expectancy and the like are considered, then words express the connected meaning, and that generates another understanding of meaning. Mutual dependence would arise if considering the connections required prior full expression while full expression itself required prior consideration of those connections. Neither occurs: the initial, separate impressions are only **recollections**, not a first full act of denotation. Nor do the words act as denoters while the syntactic requirements are merely considered; they act as denoters of the qualified meaning. Consequently there is no second denotation. Although several qualifications are conveyed, all the words converge upon a single principal qualified content, so no multiplication of separate sentences follows. Thus concludes the account of direct denotation of connected meanings (91).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 91 — Against an indivisible sentence-awareness as the only object of speech**
+
+Some positions attempt to avoid the difficulties surrounding separate word meanings by claiming that a sentence directly produces one indivisible apprehension of the whole, or that the sentence and its meaning are a single undifferentiated unit. According to the view considered here, the separate meanings of words are not primary contents; rather, the entire sentential apprehension appears all at once. The author argues that this does not correspond to how a hearer learns and understands sentences.
+
+A listener recognizes components, their order, their grammatical forms, and their relation. If the components conveyed nothing until the whole sentence arose, it would be difficult to explain why replacing one word changes the overall meaning in a predictable way. The intelligibility of sentence-meaning depends upon determinable contributions from the parts and their connection, even if understanding is finally experienced as a unified result.
+
+The argument does not deny that sentence-comprehension is integrated. It denies that integration requires the separate meaningful elements to be treated as unreal or irrelevant. The accepted linguistic explanation must preserve both words and the relations through which they jointly communicate a determinate meaning.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.91 — The anvita-abhidhāna account of sentence meaning**
+
+**Sanskrit mūla**
+
+> आचष्टे प्रत्ययश्च प्रकृतिरपि मिथः श्लिष्टमित्यभ्युपेतम्  
+> स्पष्टं दण्ड्यादिशब्देष्वपि तत्, इतरथा धीविरोधप्रसङ्गात् ।  
+> अन्योन्यस्मारितार्थान्वितमभिदधति स्वार्थमेवं पदानि  
+> स्यान्नातश्चक्रकादिः, न च पुनरभिधा, नापि वाक्यस्य भेदः ॥ ९१ ॥
+
+**English translation of the verse**
+
+It is admitted that both base and suffix convey meanings mutually connected with one another; this is clear also in words such as “staff-bearer,” since otherwise linguistic cognition would be contradicted. In the same way, the words of a sentence convey their own meanings as connected with the meanings mutually recalled by the other words. Hence no vicious circle or mutual dependence follows, nor needless repeated denotation, nor fragmentation of the sentence.
+
+**English translation of the commentary**
+
+Svāmi now explains *anvitābhidhāna*, the theory that words communicate their own meanings as already connected with the meanings of the other words in the sentence.
+
+Two principal accounts of sentence cognition are discussed in Mīmāṃsā: **anvitābhidhāna** and **abhihitānvaya**. The Bhāṭṭa Mīmāṃsakas generally support the second. According to *abhihitānvaya*, words first separately denote their individual meanings; those already denoted meanings then combine and generate cognition of their syntactic relation, the sentence-meaning.
+
+The *anvitābhidhāna* account proceeds differently. Upon hearing the sentence, the individual words first occasion recollection of their familiar meanings in accordance with previously learned usage. At this preliminary stage the meanings are not yet taken as the fully asserted sentence-meaning. After the hearer considers conditions such as mutual expectancy (*ākāṅkṣā*), semantic fitness (*yogyatā*), and proximity, the words themselves communicate their respective meanings as mutually connected. The result is one qualified sentence-meaning.
+
+An analogy is supplied by morphology. A nominal base (*prakṛti*) and its suffix (*pratyaya*) have distinguishable contributions, yet together they convey one connected, qualified meaning. The traditional statement says that base and suffix jointly convey the meaning, with the suffix having a principal role in the grammatical relation. Likewise, in a word such as **दण्डी**, “staff-bearer,” the stem and possessive formation are not understood as two unrelated objects but as a connected qualified entity.
+
+So too sentence words convey their own meanings as connected with the meanings recalled by the other words. In **गामानय**, “bring the cow,” one understands an action of bringing qualified by its relevant participant. In **काश्यां राजा आस्ते**, “the king resides in Kāśī,” one understands one state of affairs qualified by several mutually connected factors.
+
+The theory is sometimes accused of a vicious circle: words would have to convey meanings before *ākāṅkṣā* and the other conditions could be assessed, yet those conditions would have to be assessed before the words could convey connected meanings. Svāmi replies that the first stage is mere recollection of the familiar lexical meanings. Full *anvitābhidhāna* is not being posited already at that stage. Thus neither mutual dependence nor a circular sequence results.
+
+Nor is there needless repetition. Preliminary recollection and subsequent assertion of a connected sentence-meaning are different cognitive functions. And although there are many qualifying elements, all the words converge on one qualified object or state of affairs, so no defect of splitting one sentence into many independent sentences arises.
+
+The fuller exposition is found in Prābhākara works and in Svāmi Deśika's *Nyāyapariśuddhi*.
+</details>

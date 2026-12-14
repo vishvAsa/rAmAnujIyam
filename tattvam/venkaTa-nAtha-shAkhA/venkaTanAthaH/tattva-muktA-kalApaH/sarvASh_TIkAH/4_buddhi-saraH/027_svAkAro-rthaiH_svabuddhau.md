@@ -471,3 +471,133 @@ title = "027 स्वाकारोऽर्थैः स्वबुद्ध
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.252. Buddhi-sara, verse 27**
+
+**Mūla — Devanāgarī**
+
+> स्वाकारोऽर्थैः स्वबुद्धौ निहित इति च नाधारहानाद्ययोगात्  
+> स्वच्छे च्छाया परस्मिन्न च भवति न च स्यादसौ रूपशून्ये ।  
+> साम्यासत्त्याद्ययोगाद्विषयविषयिणोर्नापि भेदाग्रहः स्या-  
+> न्नैकाका[रेण रक्तं]रोपरक्तं द्वयमपि स च ते ग्राह्यतो नातिरिक्तः ॥ २७ ॥
+
+*Textual note:* The manuscript transcription in the fourth quarter is damaged around `नैकाका[रेण रक्तं]रोपरक्तं`. The reading is retained with brackets rather than silently normalized.
+
+**Translation of the verse**
+
+It cannot be maintained that objects deposit their own form in the cognition they cause, for this would require the loss of a substratum and encounter other impossibilities. Nor does an image of another thing appear in something transparent in this way; in any case, such an image cannot arise in what is without visible form. Nor can one account for the failure to apprehend the difference between object and cognizer, since resemblance, proximity and other such conditions are inapplicable. One and the same form cannot colour both alike; moreover, on your theory that form is not distinct from what is apprehended.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now refutes accounts devised by those Buddhists who admit external objects. The Sautrāntikas first maintain the following. Cognition, being self-manifest, is established by perception, and it is momentary, since it does not manifest as existing at earlier or later moments. Yet it cannot be wholly without an object; otherwise a series of cognitions of blue could not be distinguished causally from a series of cognitions of yellow. Nevertheless the object itself is not perceived: by the time the cognition which it conditions occurs, the causally predominant and connected instant of the object has ceased. If a later instant, unconnected with that cognition, were to be perceived, unacceptable overextension would follow. Thus a moment of the object which produces cognition is figuratively termed its “object” solely insofar as it serves as a cause that communicates its own form. This has been expressed as follows:
+
+> भिन्नकालं कथं ग्राह्यमिति चेद् ग्राह्यतां विदुः ।  
+> हेतुत्वमेव युक्तिज्ञा ज्ञानाकारार्पणक्षमम् ॥
+
+“If one asks how something belonging to another time can be apprehended, those acquainted with reasoning say that being an object means only being a cause capable of conferring a form on cognition.”
+
+Thus, they say, what is actually perceived is just cognition itself bearing the form bestowed by the external object which caused it. The author restates and replies to this with “Its own form.” The reason for rejecting the proposed alternatives is “because the abandonment of a substratum, and the other impossibilities, cannot be accounted for.” Is this form deposited by the object into cognition the very nature of the object, a quality belonging to it, or something different from both? It cannot be the nature of the object: something extinguished in its own instant cannot pass into another instant. Otherwise the permanence of a thing across instants would have to be conceded, and the object itself would become immediately perceptible, leaving nothing to be established by inference. Nor can it be the object's quality, since the opponent rejects the distinction of quality and substance; even those who accept that distinction do not observe a quality departing its bearer and entering another thing without its bearer. The same dilemma of momentariness versus persistence applies here. For the same reasons it cannot be something distinct from both object and quality: it would have no relation to the object and, being unrelated, could not be transported to another locus, or anything might be transported anywhere. Under all three possibilities it must also be shown that neither perception nor inference as accepted by the opponent could operate.
+
+The author then considers an alternative that might strike an inattentive mind as plausible: “An image in something transparent.” Just as a nearby face may be reflected in a mirror and an image presented there is apprehended, even when the face itself is not being directly apprehended, so the object's form might be apprehended as an image reflected in transparent cognition. This also fails. We never see something that has already perished give rise to a reflection, or even something presently existing reflect itself in a thing which does not yet exist. A further conflict with observation is indicated by “Nor.” Reflection occurs in something with visible form and concerns things having visible form. Cognition is not itself a visible, coloured substance. Nor may every object be assumed to possess colour: apprehension of touch, smell and similar qualities involves no such visible form. The opponent does not even admit an independent visible substratum for blue and the like; even if one were conjectured, its alleged imperceptibility would exclude the proposed reflection.
+
+It might be said that even invisible space appears reflected in water. This fails. Where space is held to be perceived, that example does not establish the reflection of an imperceptible thing. According to the other view, what people see is the visible appearance, with an imposed characteristic of darkness or dimness, which is what is reflected in the water. No theory of the reflection of objects in cognition has therefore been established.
+
+Suppose the opponent says that he means not a literal optical reflection but merely superimposition: cognition is experienced with the object's imagined form superimposed upon it. This has already been answered. If neither the object nor its form has been apprehended, how could that form be superimposed upon cognition? If they have been apprehended, why say that the object is not perceived? It might be claimed that the form is superimposed by latent impressions, even though the object is not perceived. But the latent impression itself lacks a foundation for someone who insists the object is inherently imperceptible. How could it generate a superimposition? If a varied succession of impressions can occur without regard to external objects, why does the Sautrāntika not simply join the Yogācāras? Moreover, in inference and other kinds of cognition where the object does not directly produce the cognition, the alleged definition of an object as a cause capable of depositing its form would fail; the inferred entity could not be an object at all.
+
+Another suggestion compares cognition and external objects to visually similar items. A fly in a pile of black beans, or a bird among blue lotuses, may be taken as indistinguishable from what surrounds it, and ordinary people may treat the one as part of the other because the difference is not discerned. Perhaps the same occurs with cognition standing near its object. But the reply already given applies. In the bean-pile illustration, both items are perceived, and their likeness and conjunction explain the confusion. Here the external object is declared imperceptible, and neither likeness nor conjunction between cognition and it is tenable; failure to perceive a difference cannot be explained on that basis either. Accordingly even the Vaibhāṣika cannot employ this argument.
+
+The opponent may now say: At any rate some form such as blue exists, since what is experienced cannot be denied. Although that form belongs to the external object, it is not apprehended there, just as existence inhering in an atom is not separately apprehended. But it is apprehended as belonging to cognition, as existence inhering in a gross thing is apprehended. The form being one and the same yet qualifying both, the object's form is apprehended in cognition. This is rejected by “Not one.” The supposed form has already been refuted by the alternatives previously considered—whether it is the object's nature, a property, or a separate thing. Furthermore, is this single form existing in multiple loci real or unreal? If real, the opponent must abandon his intended rejection of universals and similar entities. If something belonging to successive moments is one, continuity and permanence are conceded. If unreal, how can something whose existence depends upon its being apprehended remain in the object when it is not apprehended? If it is apprehended there, the object which serves as the substratum of the supposed form must also, however unwillingly, be admitted to be perceived.
+
+Finally, to admit a form like blue distinct from the external object contradicts the opponent's own doctrine; if it is not distinct, it cannot reside in cognition. And should the object itself somehow reside in cognition, it would become exceedingly difficult to avoid admitting that an external object which enters cognition is itself directly perceived. This is conveyed by “And it is not separate from the object you admit.” Thus concludes the critique of depositing an object's form in cognition and similar theories (verse 27).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 27: Refutation of the claim that objects deposit their forms in cognition**
+
+> **स्वाकारोऽर्थैः स्वबुद्धौ निहित इति च नाधारहानाद्ययोगात्**  
+> **स्वच्छे छाया परस्मिन्न च भवति न च स्यादसौ रूपशून्ये ।**  
+> **साम्यासत्त्याद्ययोगाद्विषयविषयिणोर्नापि भेदाग्रहः स्यात्**  
+> **नैकाकारोपरक्तं द्वयमपि स च ते ग्राह्यतो नातिरिक्तः ॥ २७ ॥**
+>
+> **Translation.** Nor is it reasonable to say that external objects deposit their own forms in cognitions, since the form cannot abandon its substratum and for other reasons. A reflected image cannot appear in a different transparent thing merely as such, nor in something devoid of form. Nor can the distinction between the object and its apprehender go unnoticed because of resemblance or proximity. They are not both suffused with one and the same form; moreover the form in your account is not separate from the object apprehended.
+
+The author next rejects the Sautrāntika account of indirect perception of external things. On this view the object, although external, is not itself perceived. It presents or deposits its form in cognition, and it is that form which is immediately apprehended. But the object's form cannot leave the very thing in which it exists. Hence the explanation that an external thing is known through transferring its own form into consciousness is inadmissible.
+
+**Objection.** We do not ordinarily see our face directly; yet, when its image appears in a mirror, the face becomes known. The presentation of the object's form in cognition is to be understood in a similar manner.
+
+**Reply.** A reflection does not arise in any transparent medium whatsoever, and the suggested analogy does not apply to cognition. Even a clear mirror will not yield the intended reflected image unless it has the requisite polished surface. Cognition has no corresponding condition or structure. Furthermore, both the external thing and cognition are held by the opponent to be momentary; the former would perish before the latter could receive the form supposedly presented to it. They would fail to remain together at the relevant moment. And a reflection cannot be said to arise in what is itself without a form in the sense required by the model.
+
+Nor can the difference between object and awareness escape apprehension because of likeness or proximity. The attempted comparison is with a small black ball of lampblack placed among black gram, where similar appearance and nearness may conceal a difference. But inner cognition and an outer object do not share the necessary resemblance and nearness. Hence that comparison is inapplicable.
+
+**Further objection.** Even distinct things may appear alike, as a transparent piece of glass placed near a red hibiscus looks red; why not say that cognition and object are both tinged by the same form?
+
+**Reply.** There is no single form common to both in the way required. Cognition is not originally a colored or shaped entity; the sensible form belongs to the object. The alleged identity of presentation therefore cannot be explained by both being covered by one form. Nor is the form itself, on the opponent's account, established as something distinct from the known object. The proposal that the object becomes known by imposing its form upon cognition accordingly fails.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.27 — An external object's “form” cannot be transferred into a later cognition**
+
+**Sanskrit mūla**
+
+> स्वाकारोऽर्थै: स्वबुद्धौ निहित इति च नाधारहानाद्ययोगात्  
+> स्वच्छे छाया परस्मिन् न च भवति, न च स्यादसौ रूपशून्ये ।  
+> साम्यासत्त्याद्ययोगात् विषयविषयिणोः नापि भेदाग्रहः स्यात्  
+> नैकाकारोपरक्तं द्वयमपि, स च ते ग्राह्यतो नातिरिक्तः ॥ २७ ॥
+
+**English translation of the verse**
+
+Nor can it be said that external things deposit their own form in the cognition that apprehends them, for this involves such impossibilities as abandonment of the substrate and the rest. A reflection does not arise in something merely because it is clear when the original is absent; nor can such a reflection exist in what is devoid of color. Nor can there be mere non-apprehension of difference between object and cognition, since similarity, proximity, and other causes of such non-discrimination are absent. Nor are both object and cognition tinged by one common form; in your doctrine that form is not something distinct from the apprehended object itself.
+
+**English translation of the commentary**
+
+Beginning with the verse containing **ज्ञानाकाराधिकं हि**, Svāmi has refuted the Yogācāra doctrine through seven verses. Although latent impressions had already been refuted in the Jaḍa-dravya-sāra, verse 29 there, they were treated again here in greater detail. In the present verse he refutes the Sautrāntika Buddhist position.
+
+**Syntactical explanation.** The thesis that external objects place their own form in the cognition that apprehends them is untenable because it entails impossibilities such as a form leaving its own substrate and because the proposed inference of the external object cannot be made coherent. A reflection of an object does not arise in a later clear entity after the object has ceased to exist; moreover a reflection of color cannot arise in cognition, which itself is colorless. Nor can the relation between object and cognition be explained merely as non-apprehension of their difference, because the usual causes of such non-discrimination—similarity, proximity, and so forth—are absent. Nor can one say that both cognition and object are colored by one and the same third form, for in your doctrine no such form distinct from the apprehended object and its nature is admitted.
+
+The Sautrāntika Buddhists, unlike the Yogācāras, admit external objects. Cognition is self-manifest and momentary, and it is connected with an object. Yet, on their theory, the external object itself is not directly perceived. In the moment in which the object is connected with the sense-organ, cognition has not yet arisen. Cognition arises only in the next moment, by which time the original sense-object contact has ceased. If sense-contact were unnecessary at the time perception occurs, objects that had no such relation at all might equally be perceived. The Sautrāntikas therefore say that external things are established by inference.
+
+They define an object's being the object of cognition as its causal capacity to deposit its form in cognition. A Buddhist verse cited here states:
+
+> भिन्नकालं कथं ग्राह्यम् इति चेत्, ग्राह्यतां विदुः ।  
+> हेतुत्वमेव तद्युक्तम्, ज्ञानाकारार्पणक्षमम् ॥
+
+“If the question is asked, ‘How can something existing at a different time be apprehended?’, they understand apprehendability precisely as causal efficacy—the capacity to impart a form to cognition.”
+
+Both object and cognition are momentary. The question therefore arises: how can an object existing in the preceding moment be the object of a cognition that arises only in the succeeding moment? Their answer is that objecthood is nothing more than the causal capacity by which the preceding object communicates its form to the later cognition.
+
+Svāmi asks: what exactly is this “form” deposited by the object in cognition? Is it the very nature of the object itself?
+
+That cannot be so. An object existing for only one moment cannot itself persist into the next moment. If the object continued to exist in the next moment as the form of the cognition, then object and cognition would coexist, and there would be no need to deny direct perception of the object in the first place.
+
+The opponent says that perhaps a property of the object, rather than the object itself, is communicated to cognition.
+
+But Buddhists do not admit a property as a reality distinct from the object that possesses it. Hence this alternative is unavailable.
+
+The opponent then suggests that neither the object itself nor a distinct property migrates into cognition; rather, the object produces in cognition some third thing that represents it.
+
+Svāmi replies that the object has no established relation with such a third entity. How could the object deposit in cognition something with which it has no relation?
+
+The opponent offers the analogy of a face and a mirror. Although the face is not located in the mirror, proximity to the mirror causes its image or reflection to appear there. In the same way, an external object may be reflected in cognition and thus be apprehended as though located there.
+
+The answer is that the face exists at the same time that its reflection is apprehended in the mirror. You, however, say that the object has already perished when its form is apprehended in the subsequent cognition. The analogy therefore fails. Further, how could a colored reflection arise in cognition, which is itself colorless? A mirror is a physical, colored entity capable of receiving such an appearance. And how would the analogy work at all for qualities or objects that themselves lack visible color? Thus even if cognition is described metaphorically as clear like a mirror, the production in it of a reflected external object is not established.
+
+The opponent then says that the difference between external object and cognition is simply not apprehended. Their object-cognition relation consists in this non-apprehension of difference (*bhedāgraha*), just as ink mixed into a heap of black gram may not be discriminated from it.
+
+Svāmi replies that non-apprehension of difference occurs under identifiable conditions. Between shell and silver, for example, similarity such as shining appearance can occasion non-discrimination. Extreme proximity may do so in other cases; other particular causes can also be found. But between cognition and an external object no such similarity, proximity, or comparable cause has been established. Hence mere non-apprehension of difference cannot explain their relation.
+
+The opponent next says that if a hibiscus flower is placed between two crystals, both crystals can appear red through the same intervening form. Similarly, perhaps cognition and its object are both tinged by one and the same form supplied by a third factor.
+
+But in your system no third real entity apart from cognition and object is admitted that could impose one common form on both.
+
+The opponent says that such a common form can simply be admitted.
+
+If a single real form is admitted as genuinely recurring in both, then one may equally admit the universal *potness* (*ghaṭatva*) as genuinely recurring in many pots. Why then do Buddhists reject universals? If, on the other hand, this common form is unreal, it must be imagined only after the object has already been cognized. How can an unreal imagined form be admitted in the object before the object itself has been apprehended? Imagined entities do not exist independently prior to the cognition that projects them. No one admits silver in a shell before the shell is cognized as silver. Therefore the Sautrāntika theory that objects impart their forms to cognition cannot be sustained.
+
+The commentator adds that Buddhists reject the universals (*sāmānya*) admitted by the logicians, whereas the form of universality admitted in the Vedānta tradition is free from the defects alleged against the Nyāya conception; the details may be studied in works such as the Śrutaprakāśikā.
+</details>

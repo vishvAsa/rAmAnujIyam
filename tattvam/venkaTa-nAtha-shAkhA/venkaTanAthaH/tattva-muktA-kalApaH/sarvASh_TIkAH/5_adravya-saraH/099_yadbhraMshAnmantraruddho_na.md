@@ -213,3 +213,69 @@ title = "099 यद्भ्रंशान्मन्त्ररुद्ध�
 इत्यादि-घोष इति ॥  
 इति शक्ति-दूषण-परिहारः ॥ ९९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.459. Guṇa-sara, verse 99**
+
+**Mūla — Devanāgarī**
+
+> यद्भ्रंशान्मन्त्ररुद्धो न दहति दहनश्शक्तिरेषाऽस्तु सोऽयं  
+> हेतुर्मन्त्राद्यभावस्स च गत इति तद्धेत्वभावाददाहः ।  
+> शक्तेर्नाशे किमस्याः पुनरिह जनकं वृत्तिरोधस्तु युक्तो  
+> वह्नेरित्यादिघोषो विरमति विदिते शब्दतश्शक्तितत्त्वे ॥ ९९ ॥
+
+**Translation of the verse**
+Let the power supposedly lost when fire fails to burn under the restraint of a mantra be nothing but the absence of an obstruction. That absence is a causal condition; when it disappears, burning does not occur because the necessary condition is absent. If a distinct power were destroyed, what would produce it again? It is simpler to say that fire's activity was blocked. Such objections cease to be decisive when the reality of power is learned from authoritative revelation.
+
+**Translation of Vedānta Deśika's commentary**
+The Naiyāyikas raise a set of criticisms of power when it is imagined as something additional to the nature of a cause and its assisting conditions. Those criticisms may legitimately be pressed against a power established only by speculative inference; they do not, Deśika says, overturn a power taught by revelation, as in the scriptural reference **“शक्तयस्सर्वभावानाम्”**—“the powers of all things.” Their reasoning runs thus. A fire prevented from burning by a jewel, mantra, or similar counteracting factor fails to produce its effect because the absence of an obstruction, which is required for burning, is no longer present. The absence of a counteracting factor is itself a necessary causal condition: fire together with this absence burns. Where the counteracting condition exists, the causal assemblage is incomplete and there is no effect. There is consequently no need to add a separate power whose action is suspended, since that would make the explanation unnecessarily complex. Moreover, if the opposing factor is said actually to destroy this additional power, one must explain what reproduces the power when the obstruction is removed. If an agent removing the obstruction is made the producer, the alleged power would have varying and irregular causes; if it is not reproduced, subsequent burning would never occur. If one retreats to saying that the power is merely restrained and not destroyed, there is no reason not to say directly that the activity of the fire is restrained. Deśika's point is not to ignore this argument but to restrict its force: it is an objection to an unwarranted, separately inferred entity, whereas an account of *śakti* grounded in authoritative testimony must be interpreted according to what that testimony establishes.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 99 — Power is not the mere absence of an impediment**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> यद्भ्रंशान्मन्त्ररुद्धो न दहति दहनश्शक्तिरेषाऽस्तु सोऽयं हेतुर्मन्त्राद्यभावस्स च गत इति तद्धेत्वभावाददाहः । शक्तेर्नाशे किमस्याः पुनरिह जनकं वृत्तिरोधस्तु युक्तो वह्नेरित्यादिघोषो विरमति विदिते शब्दतश्शक्तितत्त्वे ॥ ९९ ॥
+
+**English translation of the root verse:** When fire prevented by a mantra does not burn, some postulate that a burning power has departed. But it is enough to say that a requisite causal condition is blocked: with that impediment, the effect does not occur. If a special power were destroyed, what would bring its replacement into existence? The familiar expression 'the fire's power was checked' is intelligible without treating this power as an extra independent thing.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The Naiyāyika challenges the distinct existence of power by citing the familiar case in which fire does not burn because a jewel, mantra, or other extraordinary condition impedes it. When the impediment is removed, the fire burns. Why not identify the required “power” simply with the absence of the obstructing jewel or mantra? If the impediment is present, its absence is not present, and burning does not occur. On this account no positive unseen *śakti* need be admitted.
+
+A further dilemma is posed. If the fire's power was actually destroyed by the impediment, what new cause recreates that power when the impediment is withdrawn? If its power survived but only its exercise was obstructed, why not say directly that the fire's burning was impeded rather than adding a second entity whose operation was obstructed? The Naiyāyika regards this as an economy in causal description.
+
+The commentator's answer invokes the scriptural testimony to the extraordinary and manifold powers of the Lord, together with the acknowledged causal aptitudes of things. The existence of positive capacity need not be erased simply because an external obstacle prevents it from operating. The absence of an obstruction is one condition for the manifestation of a power, not an exhaustive description of that power's real nature. The commentator accordingly declines to treat the analysis of mantras and barriers as a proof that no distinct capacities exist.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.99 — Mantra-inhibited fire and the reality of power**
+
+**Sanskrit mūla**
+
+> यद्भ्रंशान्मन्त्रतुद्धो न दहति दहनशक्तिरेषास्तु सोयं  
+> हेतुर्मन्त्राद्यभावस्स च गत इति तद्धेत्वभावाददाहः ।  
+> शक्तेर्नाशे किमस्याः पुनरिह जनकं वृत्तिरोधस्तु युक्तो  
+> वह्नेरिद्यादिघोषो विरमति विदिते शब्दतशक्तितत्वे ॥ ९९ ॥
+
+**English translation of the verse**
+
+When fire, restrained by a mantra, does not burn, one may infer that the relevant burning-power has been inhibited or removed. The Naiyāyika instead says that absence of the inhibiting mantra is itself a causal condition of burning, and when that condition is absent the fire fails to burn. He then asks what recreates the power if it has been destroyed, or proposes that only the fire's operation is temporarily blocked. Such argumentative noise ceases once the reality of power is known from scripture.
+
+**English translation of the commentary**
+
+Normally fire alters the color and other states of what it contacts; this is what is called burning. Traditional accounts also speak of cases in which a mantra inhibits fire so that it does not burn. The siddhāntin takes such cases to illustrate an efficacy or power whose operation can be obstructed.
+
+Nyāya offers another explanation. Burning, it says, requires not only fire but the absence of an inhibiting mantra. When the mantra is uttered, the “absence of mantra” causal condition is lost; therefore no burning occurs. No independent power need be admitted.
+
+Nyāya also presses the power-theorist: if the mantra literally destroys the power, how does the same fire later regain the ability to burn? What new cause recreates the power? One might reply that the power itself was never destroyed, only its activity was blocked—but then, the opponent says, why not say more simply that the fire's operation itself was blocked without positing a distinct power?
+
+Svāmi's final point is methodological. These logical alternatives do not defeat a category that is independently established by śāstra. Scriptural texts speak positively of *śakti*. Once its reality is admitted on that authority, reasoning should clarify its operation rather than use speculative alternatives to eliminate it. The commentary notes that the inferential dispute is treated at greater length in Nyāya literature such as the *Nyāyakusumāñjali*.
+</details>

@@ -180,3 +180,64 @@ title = "063 कर्तव्यत्वेन यत्तु"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.288. Buddhi-sara, verse 63**
+
+**Mūla — Devanāgarī**
+
+> कर्तव्यत्वेन यत्तु प्रमितिपरवशैः कल्पितं स्वेच्छया वा  
+> यच्चाकर्तव्यमेवं परिभवनपदं तत्प्रहाणग्रहौ स्तः ।  
+> स्वाचारद्यूतसंयत्प्रभृतिषु च तथा स्वीकृतेयं व्यवस्था  
+> नैनामीषद्वितण्डाऽप्यलमतिपतितुं साधनांशोज्झिताऽपि ॥ ६३ ॥
+
+**Translation of the verse**
+One must adopt what the participants have recognized as obligatory, whether on the authority of cognition or by agreed convention, and avoid what they have recognized as forbidden; otherwise one is liable to defeat. Such rules are accepted in family customs, gaming, combat and similar activities. Not even *vitaṇḍā*, although it omits proof of one's own position, can overstep these rules in the slightest.
+
+**Translation of Vedānta Deśika's commentary**
+The author explains that even in *vitaṇḍā*, established rules governing proponent and opponent must be observed. Obligatory elements determined by legitimate means of knowledge include presenting one's own proof and the like, where required. Forbidden elements include quibbling (*chala*), futile rejoinders (*jāti*), and grounds of defeat (*nigrahasthāna*). Other requirements may be imposed merely by agreement: to speak without labial sounds, without dental sounds, never to repeat a previously used word, to use the grammatical forms of *luṅ*, *caṅ*, *yaṅ* or *yak*, and other restrictions on speech.
+
+There can also be agreed restrictions about the kind of evidence to employ: to prove a thesis only by inference, only by testimony, only by some unusual pattern of inference, or only by Vedic scripture. Other stipulated procedures intended to demonstrate the skill of the disputants should be understood similarly. Abandoning such accepted conditions constitutes defeat, and this is what “liable to defeat” indicates.
+
+Even outside disputation, violation of accepted rules incurs defeat, as in inherited family practice, gambling, contests and the like. But perhaps these regulations concern only *vāda* and *jalpa*, with no rules binding the mere critic engaged in *vitaṇḍā*. The verse answers “Not even it.” Although *vitaṇḍā* lacks the component of proving one's own thesis, the critic still has to establish the soundness of his refutations. Therefore he too must accept the rules of the discussion. Thus concludes the obligation to follow the agreed framework even in *vitaṇḍā* (63).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 63 — The person who rejects all standards has no standing in a debate**
+
+The author asks what can be established for a disputant who grants nothing at all. If he refuses every means of knowledge, every prior agreed meaning, and the elementary requirements of argument, a question addressed to him has no determinate object and an answer cannot be evaluated. A debate requires a relation between assertion, reason, and what is accepted by the other participant.
+
+The participation of an impartial judge or audience also presupposes the possibility of recognizing valid and invalid argument. If the neutral observer does not accept this, there is no forum capable of assessing the exchange. If he does accept it, the person refusing the basic conditions must be instructed to comply or must be regarded as unqualified for that dispute. A refusal to participate under coherent rules does not itself establish the refuser's philosophical conclusion.
+
+Therefore the mere ability to ask contrary questions is not a sign of inferential power. The questions must be relevant to a recognizable claim and guided by means of knowledge. This is the basis for the ensuing distinctions among kinds of formal discussion.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.63 — Even vitaṇḍā remains subject to rules**
+
+**Sanskrit mūla**
+
+> कर्तव्यत्वेन यत्तु प्रमितिपरवशैः कल्पितं स्वेच्छया वा  
+> यच्चाकर्तव्यमेवं परिभवनपदं तत्पहाणग्रहौ स्तः ।  
+> स्वाचारद्यूतसंयत्प्रभृतिषु च तथा स्वीकृतेयं व्यवस्था  
+> नैनामीषत् वितण्डाऽप्यलमतिपतितुं साधनांशोज्झिताऽपि ॥ ६३ ॥
+
+**English translation of the verse**
+
+Whatever competent seekers of valid cognition prescribe as required, or whatever disputants themselves agree to require, and whatever is correspondingly prohibited—failure to observe those acceptances and rejections becomes a ground of defeat. Such rule-governed order is accepted even in one's inherited customs, gambling, warfare, and the like. Vitaṇḍā too, though it omits the establishment of one's own thesis, is not entitled to transgress these rules in the slightest.
+
+**English translation of the commentary**
+
+In vitaṇḍā the disputant does not establish a thesis of his own but only attacks the opponent. Since such a mode is not especially praised by serious seekers of truth, one might think that it is free from procedural restrictions. Svāmi denies this.
+
+Authoritative theorists of debate prescribe acts that must be performed and devices that must be avoided. Rules may also be established by mutual agreement before the debate. For example, there may be restrictions on repetition, on which pramāṇas may be used, on the form and timing of objections, and on recognized devices such as *jāti* and *nigrahasthāna*. Even a vaitaṇḍika must observe the agreed rules.
+
+Violation becomes a ground of defeat. This is not peculiar to philosophy. Family customs, games of chance, warfare, and other rule-governed practices all lose their intelligible order if participants may violate the governing convention at will. Likewise, abandoning one's own positive thesis does not grant permission to ignore the rules of disputation.
+
+The rules may be inherited from authoritative predecessors or specifically agreed by the present disputants. In either case, vitaṇḍā is still a regulated *kathā*.
+</details>

@@ -461,3 +461,73 @@ title = "042 निर्दोषश्रुत्यबाधप्रणय�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.187. Nāyaka-sara, verse 42**
+
+**Mūla — Devanāgarī**
+
+> निर्दोषश्रुत्यबाधप्रणयिभिरुदितो ब्रह्मजीवानुबन्धी  
+> मायाविद्याविभागोऽप्यफल इह परोन्मोहनार्था हि माया ।  
+> मिथ्यार्थान् दर्शयित्वा विहरणमपि तैस्तादृशं भावयन्ती  
+> मायैव स्यादविद्या न कथमितरथा स्यादनुच्छेदनीया ॥ ४२ ॥
+
+**Translation of the verse**
+
+The distinction between *māyā* and *avidyā* proposed by those who wish to avoid contradicting scripture's declaration of faultlessness, and who associate them respectively with Brahman and the individual, is likewise fruitless. The purpose of *māyā* is to delude another. If it makes unreal things appear true and makes the enjoyment of them seem real, how does it differ from ignorance? Otherwise, why should it be incapable of cessation?
+
+**Translation of Vedānta Deśika's commentary**
+
+Some persons, wishing to preserve the declaration that Brahman is free from defects, devise the following distinction. *Avidyā*, they say, conceals reality from the individual selves which it itself imagines, presents the unreal as real, and produces suffering and other evils. *Māyā*, by contrast, reveals both reality and unreality correctly to Brahman, does not produce suffering, and gives rise to the enjoyment of divine play within the activities of the universe. The author repeats this distinction and then rejects it with “the distinction ... is fruitless.”
+
+The reason is given in “for *māyā* [is intended] to bewilder others.” Those who perform tricks through *māyā* are not themselves deluded by it; they delude other persons. But, on the opponent's theory, there are no genuinely existing **others** to be deluded. If the omniscient supreme Lord, possessing *māyā*, sees the imagined individual selves and the imagined instruments of their bewilderment as merely imaginary, how could He intend to bewilder them? How could He play with them? Such a distinction between alleged conditioning factors therefore cannot establish that the individual is defective whereas the Lord is faultless.
+
+Suppose the opponent instead maintains that Brahman, through its own *māyā*, perceives those individuals and instruments posited through ignorance as if they were real. This is met by “having displayed unreal objects.” The missing implication is “as real”; “such” means “itself unreal.” If *māyā*, itself unreal, makes objects and instruments of enjoyment—whether produced by itself or by ignorance—and even the enjoyment achieved by them appear real, and thereby initiates transactions with selves that are like reflected images, as a child plays with imagined objects, how is that very *māyā* not ignorance?
+
+The opponent may answer: “Because it produces pleasure.” But ignorance too is allowed to produce pleasure. The reply might be refined to “because it produces pleasure unmixed with suffering.” The verse then asks why *māyā* should not be indestructible, if this absence of painful consequence makes it other than ignorance. If the opponent allows that *māyā*, like something beginningless, may also be incapable of cessation, three difficulties arise. First, it conflicts with the opponent's admission that everything unreal is impermanent. Second, there is no coherent basis for declaring unreal something positive, eternal, and never contradicted, just like Brahman's own nature. Alternatively, the account contradicts the verse about “the cessation of all worldly *māyā*” which the opponent has already interpreted to support his position, and renders empty the distinction between eternal and noneternal things. Thus the separation of *māyā* from *avidyā* fails (verse 42).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 42 — Separating the Lord's māyā from the individual's avidyā does not solve the difficulty (scans 229–230)**
+
+Some nondualists distinguish **māyā located in Brahman**, which displays the world through divine power without itself causing the Lord pain, from **avidyā located in the individual**, which generates delusion and suffering. They intend the distinction to avoid attributing a positive blemish to the Lord while retaining a cause for worldly appearances and finite bondage.
+
+The commentator argues that this separation fails when the opponent also denies that the **individual is a distinct real conscious self**. The ignorance of the supposed individual must then in some form belong to the one Brahman, for no independently real experiencer exists to bear it. If māyā presents nonexistent entities as existing and enables the one purported consciousness to **conduct itself among these imagined entities**, māyā is functioning as ignorance. A power which knowingly or unknowingly takes the false as real in the explanation of worldly experience does not become metaphysically different from avidyā merely by changing its name and the apparent location assigned to it.
+
+The opponent might restrict māyā to a **harmless display**, like a magician's performance, and assign all distress to the other principle called avidyā. But if divine māyā is wholly harmless and not a condition from which one needs to be freed, why is scripture read as enjoining the transcendence of **māyā**? If it is part of the objectionable state that the aspirant must overcome, it falls again within the class of obstructing ignorance. The proposed partition thus either becomes arbitrary or makes the scriptural language about overcoming māyā inapplicable. The commentator concludes that the division into a faultless māyā in Brahman and a distinct fault-producing avidyā in an unreal individual does not resolve the original objection. Verse 42 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.42 — Distinguishing māyā from avidyā does not save the theory**
+
+**Sanskrit mūla**
+
+> निर्दोषश्रुत्यबाधप्रणयिभिरुदितो ब्रह्मजीवानुबन्धी  
+> मायाविद्याविभागोऽप्यफल इह; परोन्मोहनार्था हि माया ।  
+> मिथ्यार्थान् दर्शयित्वा विहरणमपि तैस्तादृशं भावयन्ती  
+> मायैव स्यादविद्या न कथमितरथा स्यादनुच्छेदनीया ॥ ४२ ॥
+
+**English translation of the verse**
+
+The distinction some propose between māyā belonging to Brahman and avidyā belonging to the jīva, in order to preserve the scriptural declaration that Brahman is faultless, is of no help. Māyā is said to exist for deluding others; if it presents unreal objects and produces an unreal mode of interaction through them, then that very māyā functions as avidyā. If it does not constitute such a defect, why should it ever have to be removed?
+
+**English translation of the commentary**
+
+Some Advaitins distinguish *māyā* from *avidyā*. Avidyā, they say, resides in the individual self, whereas māyā resides in Brahman. Through māyā Brahman deludes the jīvas, but Brahman Himself is not deluded. Just as a magician produces illusions in others without himself falling under the illusion, Brahman creates delusive appearances but remains free from error. Thus, they argue, scripture may still call Brahman faultless even though He possesses māyā.
+
+Svāmi says that this position too is untenable.
+
+Māyā is defined as that through which others are deluded. In ordinary life a magician displays unreal appearances to other people and thereby confuses them, while he himself does not see those appearances as real. But in the Advaitin's cosmology Brahman is also said to cognize the unreal world in some fashion and to engage with it. If māyā produces the presentation of unreal objects and an apparent play involving those objects, then functionally it is no different from avidyā. The distinction in name does not remove the difficulty.
+
+The opponent may refine the claim. The jīva is genuinely mistaken, whereas Brahman is not. Even while one knows that there is only one moon, pressure on or obstruction of the eye may produce the appearance of two moons; because the observer retains correct knowledge, fear or other consequences need not arise. Likewise Brahman may cognize the world while knowing it to be unreal, whereas the jīva takes it to be real. Thus Brahman has māyā but not avidyā.
+
+The answer is that if the māyā responsible for such cognition is not a defect, then why must it ever be removed? Why should its cessation be treated as a human goal? If it is not undesirable, there is no reason for effort to eliminate it. If it is something whose removal is a goal, then it is a defect in the relevant sense. Even in the two-moon example, the obstruction of the eye is a defect despite the observer's retaining some correct knowledge.
+
+Therefore the attempt to make māyā and avidyā fundamentally different does not succeed.
+</details>

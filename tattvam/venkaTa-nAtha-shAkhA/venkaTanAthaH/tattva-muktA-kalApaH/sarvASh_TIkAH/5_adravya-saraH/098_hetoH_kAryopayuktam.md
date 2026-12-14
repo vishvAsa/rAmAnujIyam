@@ -185,3 +185,83 @@ title = "098 हेतोः कार्योपयुक्तम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.458. Guṇa-sara, verse 98**
+
+**Mūla — Devanāgarī**
+
+> हेतोः कार्योपयुक्तं यदिह भवति तच्छक्तिशब्दाभिलप्यं  
+> तच्चामुष्य स्वधर्मस्तदितरदपि वाऽपेक्षितत्वाविशेषात् ।  
+> विश्वं तद्विष्णुशक्तिर्मुनिभिरभिदधे तत्रतत्रोपयोगादन्या सर्वाद्भुतैकोदधिरगणि न सा तत्स्वरूपादिमात्रम् ॥ ९८ ॥
+
+**Translation of the verse**
+Whatever contributes to the effect of a cause is denoted here by the term *power* (*śakti*). It may be a property of that cause or something else, since the criterion is simply its necessity for the effect. Hence sages call the whole universe a power of Viṣṇu because of its many functions in relation to him. The other form described as the single ocean of all wonders is likewise not merely his unqualified essence.
+
+**Translation of Vedānta Deśika's commentary**
+After enumerating attributes, Deśika examines precisely what the word *śakti* means. The collection of assisting conditions that makes a cause capable of bringing about its effect is called its power. An assisting factor may be the cause's own property or something distinct from that cause. Both can equally be spoken of as *śakti*, since both are required in the causal complex. Having established this ordinary and general meaning, he interprets the sages' declarations about Viṣṇu's power in its light, including **“विष्णुशक्तिः परा प्रोक्ता”**—“Viṣṇu's supreme power is proclaimed.” The universe can be called the Lord's power because its manifold constituents serve particular purposes in his governance and manifestation. He then cites: **“समस्ताः शक्तयश्चैता नृप यत्र प्रतिष्ठिताः । तद्विश्वरूपवैरूप्यं रूपमन्यद्धरेर्महत्”**—“O king, the great and extraordinary form of Hari, whose configuration is the form of the universe, is that in which all these powers are established.” That wondrous manifestation is also properly designated a power because it qualifies his being; it is not merely the Lord's undifferentiated essential nature. The powers associated with weapons, ornaments, and the like are established within that divine form, and Bhagavān, as qualified by that form, is the support of them all. Such is the determination of the word *śakti*.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 98 — The meaning and extent of divine power**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> हेतोः कार्योपयुक्तं यदिह भवति तच्छक्तिशब्दाभिलप्यं तच्चामुष्य स्वधर्मस्तदितरदपि वाऽपेक्षितत्वाविशेषात् । विश्वं तद्विष्णुशक्तिर्मुनिभिरभिदधे तत्रतत्रोपयोगादन्या सर्वाद्भुतैकोदधिरगणि न सा तत्स्वरूपादिमात्रम् ॥ ९८ ॥
+
+**English translation of the root verse:** What is useful in a cause for producing an effect is called its *śakti*, or power. Since many conditions are required, this may designate its own property or another relevant factor. The sages call the whole universe the power of Viṣṇu because of its use in his purposes; his wondrous power is not therefore reducible solely to the Lord's bare essence or to one fixed attribute.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Power is a cause's suitability or capacity for the relevant effect. In a particular causal explanation, what is called *śakti* can be a defining property of its bearer, or an entity other than the principal subject that is required as an instrument. The word consequently does not always name one isolated quality in the same technical sense.
+
+Sages therefore speak of the entire world as the Lord's power, because its various realities serve as the media of His freely ordered activity. In a different context a quality inherent in the Lord may also be called His power. These uses should be understood from their explanatory roles. To insist that every instance of the word refers either only to the Lord's essential form or only to one independently existing intermediary would violate the contexts in which the term is employed. The following verse resumes this examination of capacity and its relation to the divine attributes.
+
+---
+
+**Adravya-sara — power, impressions, motion, and universals (source scans 516–535)**
+
+**Verse 98 (continued) — The three powers of Viṣṇu**
+
+The commentator recalls the authoritative classification of Viṣṇu's powers:
+
+> विष्णुशक्तिः परा प्रोक्ता क्षेत्रज्ञाख्या तथा परा ।  
+> अविद्याकर्मसंज्ञान्या तृतीया शक्तिरिष्यते ॥
+
+“The supreme power of Viṣṇu is declared; another, known as the knower of the field, is also supreme in its kind; a third power is acknowledged under the designation of ignorance and karma.”
+
+The citation distinguishes the Lord's natural divine power, the conscious individual selves, and the insentient order associated with ignorance and karmic conditions. All three are called powers because they have a role in the Lord's creation and government. Their ontological classification nevertheless differs: the Lord's intrinsic excellence is treated as a non-substantial determination, whereas the conscious and insentient powers are substances. Hence “power” cannot be assumed to stand for only one of the ordinary categories. The Lord's natural marvelous power is real and not merely another name for His bare existence.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.98 — What “power” means**
+
+**Sanskrit mūla**
+
+> हेतो: कार्योपयुक्तं यदिह भवति तच्छक्तिशब्दाभिलप्यं  
+> ताच्चामुष्य स्वधर्मस्तदितरदपि वाऽपेक्षितत्वा विशेषात् ।  
+> विश्वन्तद्विष्णुशक्तिर्मुनिभिरभिदधे तत्र तत्रोपयोगादन्या  
+> सर्वाद्भुतैकोदधिरगणि न सा तत्स्वरूपादि मात्रम् ॥ ९८ ॥
+
+**English translation of the verse**
+
+Whatever in a cause is useful for producing its effect is called its power. That may be a distinctive property of the cause itself, or in a secondary sense something else required for the effect. Thus sages call the universe itself “the power of Viṣṇu” because it serves Him in the relevant cosmic functions. Scripture also teaches another, extraordinary power—the single ocean of all wonders—which is not merely identical with His bare essence but qualifies Him.
+
+**English translation of the commentary**
+
+The primary meaning of *śakti* is a distinctive feature of a cause by which it is fit to produce its effect. Fire's capacity to burn is the standard sort of example. Such a capacity can therefore be treated as a non-substantial attribute of the causal entity.
+
+The word is also used secondarily for external or dependent factors that assist a cause. The conscious and non-conscious universe is called the Lord's power because, being inseparably dependent upon Him, it serves as the field and instrument through which creation, sustenance, governance, and other cosmic acts are manifested.
+
+The Viṣṇu Purāṇa is cited: **विष्णुशक्तिः परा प्रोक्ता, क्षेत्रज्ञाख्या तथाऽपरा**, distinguishing divine power and the power called the conscious knower; and **अविद्या कर्मसंज्ञाऽन्या तृतीया शक्तिरिष्यते**, speaking of a third power associated with ignorance and karma. In such passages “power” can denote dependent realities because of their functional relation to the Lord.
+
+Weapons, ornaments, and other divine auxiliaries may likewise be called powers insofar as they are useful in particular functions. Yet scripture also speaks of a special divine power as a positive qualification of Bhagavān Himself, an “ocean of all marvels.” The commentary cites the sense of **समस्ताः शक्तयश्चैताः ... रूपमन्यत् हरेर्महत्**, which presents a great divine form or power distinct from the ordinary cosmic manifestation.
+
+Thus *śakti* is real. In its primary sense it is the cause's distinctive efficacy; in broader scriptural usage it can denote dependent instruments or manifestations serving the cause.
+</details>

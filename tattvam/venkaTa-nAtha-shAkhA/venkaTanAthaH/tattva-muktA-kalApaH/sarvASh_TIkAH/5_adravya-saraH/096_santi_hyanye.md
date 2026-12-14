@@ -339,3 +339,68 @@ title = "096 सन्ति ह्यन्ये"
 इति [[वक्तृ-नियोगम्य|वक्तृ-नियोगस्य]] [[लिडादि-वाच्यत्व-पक्षः|लिङ्-आदि-वाच्यत्व-पक्षः]] ॥  
 इति [[लिविचार-समाप्तिः|लिङ्-विचार-समाप्तिः]] ॥ ९६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.456. Guṇa-sara, verse 96**
+
+**Mūla — Devanāgarī**
+
+> सन्ति ह्यन्ये लिङर्थाः कथयितृपुरुषाकूतभेदास्तथाऽत्राप्याप्तस्याहुर्नियोगं हितमभिलषितं केऽपि भाष्याशयस्थम् ।  
+> शास्त्राज्ञाचोदनात्वं श्रुतिषु विधिपदैरन्वितत्वं नञोऽपि  
+> स्वादेशे चावधूते भवति समुचितः प्रत्यवायः स्वतन्त्रात् ॥ ९६ ॥
+
+**Translation of the verse**
+Other meanings of the optative exist, expressing differences in the intention of the person speaking. Accordingly, some say that in the present context the intention of the trustworthy, benevolent speaker is an injunction, and that this accords with the purport of the *Bhāṣya*. Since Vedic prescriptions are divine commands, their linkage with words of injunction is appropriate; and when a prohibition is disregarded, the appropriate adverse consequence comes from the sovereign Lord.
+
+**Translation of Vedānta Deśika's commentary**
+Having set out his own view that the optative expresses the dependence of an intended end's realization upon performance of an action, he now separately presents an interpretation of injunction as the command of the Lord that is maintained by certain adherents of his own tradition. Grammatical discussions beginning with **“विधिनिमन्त्रणे”** enumerate such senses of the optative as injunction and invitation; an injunction understood as direction or urging is differentiated according to the intention of the speaking person. In the same manner, some understand the author of the *Bhāṣya* to mean that a Vedic injunction is specifically the command issued by an authoritative, benevolent speaker who wishes the hearer's good. Deśika does not reject this explanation. Statements such as **“श्रुतिस्मृती ममैवाज्ञा”**—“Śruti and smṛti are my own commands”—and **“शास्ता विष्णुरशेषस्य”**—“Viṣṇu is the ruler of everything”—establish the propriety of identifying Vedic directives with the Lord's commands. On this understanding the association of optative expressions with injunctions in revealed passages signifies the character of those sentences as the commands of the one who governs. The verse also includes negative prescriptions: when a prohibition marked by the negative particle is flouted, a corresponding harmful consequence follows from the independent sovereign, Bhagavān. This explains the interpretation according to which optatives and related forms convey the speaker's command.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 96 — Other explanations of the injunction**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> सन्ति ह्यन्ये लिङर्थाः कथयितृपुरुषाकूतभेदास्तथाऽत्राप्याप्तस्याहुर्नियोगं हितमभिलषितं केऽपि भाष्याशयस्थम् । शास्त्राज्ञाचोदनात्वं श्रुतिषु विधिपदैरन्वितत्वं नञोऽपि स्वादेशे चावधूते भवति समुचितः प्रत्यवायः स्वतन्त्रात् ॥ ९६ ॥
+
+**English translation of the root verse:** Injunctive expressions have further uses varying with the intentions of speakers. Some interpreters, following a particular understanding of the Bhāṣya, take their force to be the command of a trustworthy speaker concerning what is beneficial. In Vedic usage their prescriptive force likewise depends on scriptural authority; negative particles enter into such injunctions, and a person who independently disregards a binding command incurs an appropriate adverse consequence.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The differing intentions of a human speaker can give imperatives the contextual functions of strict command, invitation, request, and permission. Certain followers of the tradition consequently explain the Vedic injunction as the direction of a trustworthy benefactor who seeks the hearer's good, or as the Lord's command. Under that approach, the prohibition expresses the Lord's contrary will, and deliberate disobedience deserves the punishment naturally attached to violation of His governing instruction.
+
+This interpretation is not dismissed as wholly alien to scripture, for scripture is the Lord's command in the relevant sense. The commentator nevertheless prefers a more narrowly grammatical account of the imperative suffix. Its immediate meaning concerns the act's being producible through agency; the source and authority of the command and its relation to divine favor belong to a further level of interpretation. The passage separates these questions rather than turning every pertinent theological truth into a lexical meaning.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.96 — A command-intention theory is possible but secondary to the grammatical account**
+
+**Sanskrit mūla**
+
+> सन्ति ह्यन्ये लिङर्थाः कथयितृपुरुषाकूतभेदास्तथात्रा-  
+> प्यापतसयाहुर्नियोगं हितमभिलषतः केऽपि भाष्याशयसथम् ।  
+> शासत्राज्ञाचोदनातवं श्रुतिषु विधिपदैरन्वितत्वं ऩञोऽपि  
+> स्वादेशे चावधूते भवति समुचितः प्रत्यवाय: स्वतनत्रात ॥ ९६ ॥
+
+**English translation of the verse**
+
+Other uses of *liṅ* correspond to different intentions of a speaker. Therefore some have said that here too its meaning is the command of a trustworthy person who desires the hearer's good, and have taken this to accord with the Bhāṣyakāra's intent. On such an account the Veda's character as śāstra, command, and prompting becomes especially clear; the negative particle naturally combines with the injunctive expression, and transgression of the autonomous Lord's command appropriately generates a fault.
+
+**English translation of the commentary**
+
+Although the Śrībhāṣya's grammatical analysis takes *kṛtisādhyatva* as the direct semantic value, some respected teachers interpret injunctive forms through the intention of a trustworthy speaker. The various uses listed by grammar—injunction, invitation, respectful request, permission, inquiry, prayer, blessing—can all be correlated with different speaker-intentions.
+
+Udayanācārya is quoted in substance as analyzing these modes through the hearer's relation to the speaker's intention: an injunction is an intention whose non-compliance is feared to bring displeasure; a respectful request manifests honor; permission removes prohibition; an inquiry aims at an answer; prayer manifests desire for attainment; blessing expresses a wish for good.
+
+The *Nītimālā* is cited as saying that some regard the injunction as the command (*niyoga*) of a trustworthy well-wisher and even understand the Bhāṣyakāra in this way. The commentary does not present this as hostile to the tradition.
+
+Three considerations support the command-language. The Veda is called *śāstra* because it governs or instructs; it is the Lord's command (*ājñā*); and it is *codanā* because it prompts action. In prohibitions, the negative particle combines naturally with the injunctive form to express a command not to act. Further, if an autonomous Lord issues the command, deliberate transgression can intelligibly result in *pratyavāya*, sin or adverse consequence.
+
+The commentator notes that the interpretation followed here is influenced by a note of Uttamur Abhinava Deśika Svāmi. The grammatical *kṛtisādhyatva* account and the theological command account need not be treated as mutually destructive: one concerns direct linguistic analysis, while the other explains the authoritative speaker and normative force.
+</details>

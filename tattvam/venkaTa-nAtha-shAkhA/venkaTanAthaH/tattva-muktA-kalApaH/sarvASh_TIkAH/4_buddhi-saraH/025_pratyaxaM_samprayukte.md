@@ -475,3 +475,157 @@ title = "025 प्रत्यक्षं सम्प्रयुक्ते
 
 इति [[असह्राह्य-रूपाति-हेतु-दर्शनादि-भङ्गः|असद्-ग्राह्य-रूपादि-हेतु-दर्शनादि-भङ्गः]] ॥ २५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.250. Buddhi-sara, verse 25**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्षं संप्रयुक्ते स्मृतिरपि विदिते व्याप्तिसिद्धेऽनुमा स्यात्  
+> शाब्दी धीरन्वितादौ भवति तदनुगा भ्रान्तिधीः क्वाप्यसिद्धेः ।  
+> व्योमाम्भोजादिशब्दोऽप्यनियतमतिकृत् स्यात् पदार्थं त्यजेच्चेत्  
+> नो चेत्स्यादन्यथाधीर्ध्रुवमिह यदि वाऽनन्वितत्वाप्रतीतिः ॥ २५ ॥
+
+**Translation of the verse**
+
+Perception concerns what is placed in the proper relation with the sense organ; memory concerns what has been known; inference arises where pervasion has been established; verbal cognition concerns connected meanings and the like. Erroneous cognition follows upon these, owing to the absence somewhere of the required relation. Even a word such as “sky-lotus” produces some cognition, though not a determinate cognition of the supposed object. If the meanings of its component words are abandoned, no object can be assigned; if they are retained, there must be misapprehension, or else a failure to apprehend their lack of connection.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author elaborates the absence of an apprehension of what is absolutely and unqualifiedly nonexistent by pointing to the absence of any cause for such apprehension: “Perception.” Direct cognition arises concerning an object specified by a particular connection with the sense faculty, whose causal role has been established through positive and negative concomitance.
+
+Some say that memory is not concerned with an external object, since memories are experienced even after the object has perished. Against them he says “Memory too.” Memory occurs concerning something that was an object of experience, through the proximity established by a latent impression. The fact that its object is past or future at the time of remembering does not mean that the object was nonexistent even at its own time. Nor does it mean that the object is not external. Memory apprehends precisely the appropriate object, not some opposed form within itself nor an empty form. Our experience itself rules out the latter suggestions.
+
+If it is suggested that, simply because memory's object belongs to a different time, its apparent concern with an external object is impossible, the response is no. That would make it impossible to admit inferred cognitions belonging to past or future times as other than one's present cognition, or even to admit them as objects of cognition. In the former case the doctrine of a series of cognitions would collapse. In the latter, the cognition inferred would have to be eternal, since memory can represent objects situated in all three times. Thus it is not contradictory for memory to concern an external object at another time.
+
+The opponent may object that on the Buddhist account inference is not ultimately a source of valid cognition. It is counted as valid only from a comparatively uncritical standpoint; on precise analysis it rests on an imagined universal form and must be regarded as invalid. Why, then, use inference as an illustration to deny that memory can have a nonexistent object? The author answers “Where pervasion is established.” Inference has as its object the pervading property made known in general through a concomitance established on the basis of perception and the like, and made known in particular as related to the subject through a recognized mark. Since there is no defect in its causes and no correcting cognition, it is valid cognition. Its object actually exists at the times appropriate to it.
+
+Otherwise, if every cognition illuminated only itself, no inference could establish another cognition making up the series, or a cognition belonging to somebody else. Because cognitions would be mutually unknown, nothing could be established—or else all would be one. One cognition certainly does not announce itself to another merely by asserting “I exist.” Further, if the authority of inference is set aside, the Buddhist's own scripture, which he treats as a variety of inference, would also be discredited.
+
+The opponent may concede, for argument's sake, that verbal testimony also lacks ultimate validity. It is only the relation between a word and its meaning that is to be sought; a supposed relation between a sentence and its sentence-meaning, through the former relation, is even further removed. The cognitions of a sentence and its meaning would then manifest only themselves, imparting to an imagined unreal object a form of their own. The sentence and the sentence-meaning are thereby wrongly considered a means of knowledge and its object.
+
+The author replies “Verbal cognition.” The expression “and the like” accommodates, according to differing schools, varieties in the account of apprehending connected meaning. The point is this: Words, whose existence is established by perception and which are grammatically articulated with terminations, cannot be denied; neither can their meanings. Even when their relation to one another is not physical conjunction, the conventional relation of signifier and signified is established. Without that relation philosophical debates and ordinary conversations would amount to nothing more than noises. Thus, when both ordinary and scriptural sentences meet the requisite conditions such as mutual expectancy, a cognition of things connected, or of their connection, actually arises. In the absence of correction it is determinate with respect to its object, and therefore does not become unreal either as cognition, by reason of its cause, or in respect of its object.
+
+But, someone says, a defective sensory condition or the like might nevertheless cause the apprehension of a nonexistent element. The author answers “Erroneous cognition following upon these”: that is, following on perception, inference and verbal cognition. In illusion too, where unrelated items are presented as related, or where a relation or identity that exists in general is falsely superimposed upon a locus in which it is absent, what remains is simply apprehension of one thing as another (*anyathākhyāti*). Even the terms *unreal*, *empty* and *nonexistent* concern something that exists somewhere else. Similarly, saying “eternally nonexistent” or “unqualifiedly nonexistent” means the absence, in a specified locus, of something that possesses existence at its proper place, time or under its proper circumstances.
+
+An objection asks about the expression “a hundred herds of elephants on the tip of a finger.” Is the relation there real or unreal? If real, everything would become possible everywhere; if unreal, apprehension of what does not exist, and a cause for it, would be established. The reply is no: even where words are combined in an unsuitable sequence, the particular items apprehended are things established somewhere, now presented as occurring in a locus from which they are absent. This is expressed in the following verses:
+
+> इह त्वारोप्यसंसर्गिसंसर्गासत्त्ववर्णनम् ।  
+> नासद्ग्रहणकॢप्त्यै स्यात् प्रमाविषयसाभ्यतः ॥  
+> अदुष्टबुद्धौ तत्रैव संसर्गस्सन् विशेषकः ।  
+> अन्यत्र सिद्ध एवासौ दुष्टायां दोषवैभवात् ॥
+
+“To describe the nonexistence, here, of the relation among items falsely connected does not establish apprehension of absolute nonbeing, because the related items resemble the objects of valid cognition. In an undefective cognition the relevant connection truly qualifies the objects in that very place; in defective cognition, owing to the force of the defect, a connection established elsewhere is presented there.”
+
+The opponent then says: Words such as “sky-flower” and “son of a barren woman” certainly generate cognitions; one cannot deny this while admitting a sentence such as “Here comes the son of a barren woman.” Those cognitions cannot be without objects, since you reject objectless cognition. Nor can they concern only the separate meanings of the component words, for that conflicts with the appearance of a complex object and makes correction unintelligible. Consequently words such as “sky-flower” must disclose a certain nonexistent composite object distinct from what their separate elements mean.
+
+The author answers “Even a word such as sky-lotus.” Here no illusion of a qualified whole arises without first presenting its two constituents. To suppose otherwise would let anything be presented by any expression. Nor can the alleged object of “sky-flower” or “son of a barren woman” be a bare, indeterminate nonexistent thing, since expressions such as “the horn of a hare” introduce determinate differences among the supposed qualifications of such terms.
+
+He rejects the second alternative with “If not.” If the meanings of the component words are retained, only misapprehension can result: a cognition of things as connected when they are not. Do not merely ask how an appearance of conjunction can arise when lack of conjunction has also been recognized, for the fault alleged is itself empirically familiar. Do you not observe that someone knowing there is only one moon can nevertheless, by pressing the eye with a finger, perceive two moons, or that one who recognizes that the mirror has no face on its surface nevertheless sees a face in it?
+
+Finally, with “Or else,” the author states an explanation on the non-apprehension theory of error (*akhyāti*). The actual absence of connection is not apprehended; due to the special causal conjunction that includes this failure to apprehend nonconnection, the corresponding use of a qualified expression comes about. This concludes the refutation of alleged perception of absolutely nonexistent external things through their supposed causes (verse 25).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 25: Every kind of knowledge depends upon something cognizable**
+
+> **प्रत्यक्षं संप्रयुक्ते स्मृतिरपि विदिते व्याप्तिसिद्धेऽनुमा स्यात्**  
+> **शाब्दी धीरन्वितादौ भवति तदनुगा भ्रान्तिधीः क्वाप्यसिद्धेः ।**  
+> **व्योमाम्भोजादिशब्दोऽप्यनियतमतिकृत्स्यात्पदार्थं त्यजेच्चेत्**  
+> **नो चेत्स्यादन्यथाधीर्ध्रुवमिह यदि वानन्वितत्वाप्रतीतिः ॥ २५ ॥**
+>
+> **Translation.** Perception arises in contact with something; memory concerns what was previously known; inference depends upon an established relation of pervasion; verbal knowledge concerns connected meanings. Erroneous cognition follows these and cannot arise wholly without a foundation. Even expressions such as “sky-lotus” would generate no determinate cognition if the meanings of their constituent words were discarded. If those meanings are retained, the result would be a cognition of something otherwise than it is—or else a failure to apprehend their incompatibility.
+
+The author now establishes more generally that what exists nowhere cannot be presented as an object of cognition. Perception requires appropriate contact with something existent. Memory concerns an object that was previously known. Inference arises only where the relation of invariable concomitance (*vyāpti*) between its terms has been established. Verbal cognition likewise arises through knowledge of word-meaning relations and other appropriate conditions. If there were no object or word meaning at all, by what process could the power of a word to convey meaning be learned?
+
+Even erroneous cognition is dependent upon prior experience through such means of knowledge. It does not arise independently and without a support, but follows the earlier perceptual, memorial and other conditions. An illusion of a snake cannot arise without something such as a rope serving as its basis. Thus every form of cognition has some dependence upon a knowable thing; a wholly objectless cognition does not occur.
+
+Consider expressions such as “lotus in the sky.” If their constituent words had no meanings, no relatively determinate understanding would arise from their utterance. Yet people do form a recognizable conception when hearing them. That cognition, on the present explanation, concerns a construct assembled in thought from familiar concepts.
+
+**Objection.** The compound “sky-lotus” has no single corresponding object beyond the separately known meanings of “sky” and “lotus.” Why should we acknowledge a distinct object of cognition here?
+
+**Reply.** If the listener nonetheless apprehends the lotus as connected with the sky, although such a relation is not established in reality, the situation would amount to *anyathā-khyāti*, the presentation of what is otherwise. It would parallel an alleged perception of shell and silver as actually related when they are not. Such an account continues to require the distinct meanings of the words, and it does not establish a cognition lacking all objects.
+
+**Verse 25, conclusion, and Verse 26: The difficulties of grounding all diversity in impressions alone**
+
+Alternatively, according to the doctrine defended here, the case is an instance of *akhyāti*: the cognition arises because the absence of a real connection between a sky and a lotus is not apprehended. In any event no cognition occurs utterly devoid of meaningful content. Thus *ātma-khyāti* is not substantiated.
+
+> **नेष्टः स्वान्यग्रहश्चेत्क्वचिदपि न हि धीर्धर्मिणी वः कृतान्ते**  
+> **बुद्ध्यात्मा वासनातो न च किमपि तया पेक्षणीयं बहिष्ठम् ।**  
+> **धीःसन्ताने त्वनादौ भवति च निखिला वासनैकः क्षणस्त-**  
+> **न्निःशेषध्वंसिनी सा युगपदखिलमप्युद्भवेत्कल्पनौघम् ॥ २६ ॥**
+>
+> **Translation.** If apprehension of anything other than cognition itself is rejected, cognition in your system will never disclose any subject possessing properties. An impression (*vāsanā*) is itself of the nature of cognition and is not held to require anything external. If the beginningless series of cognitions is reduced to a single continuum, the entire store of impressions would fall within one moment; with that moment's complete destruction, the whole multitude of imagined appearances would have to arise together. [The Kannada discussion of these consequences continues in the following scan.]
+
+Having established the necessity of external objects, the author shows another inconsistency in the position that refuses to admit them. If nothing outside cognition is apprehended, knowledge could never establish a qualified subject (*dharmin*), a thing in which properties are present. To say “I know this” involves both an owner or support of cognition (“I”) and an object known (“this”). Without accepting realities distinct from the particular act of knowing, the ordinary structure of these experiences cannot be made intelligible.
+
+**Objection.** All the apparent diversity of subjects and objects is generated by beginningless latent impressions (*vāsanā*).
+
+**Reply.** Since you allow nothing other than cognition, an impression itself must be of the nature of cognition. No external object is supposed to be required by it. But a mere appeal to impressions cannot explain the evident distinctions in what different persons experience or the differing regularities of experience.
+
+**Further objection.** Even without impressions distinct from cognition, different beginningless streams of knowledge may account for the order and diversity of experience.
+
+**Reply.** The series of cognitions which you regard as beginningless must, by the considerations already given in the earlier discussion of momentariness, collapse into one cognition on this account. Consequently the entire collection of impressions would also become one. The Buddhist speaks of a “moment” as an existent entity in the relevant analysis. **[The exposition continues on the following source page.]**
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.25 — Every means of cognition requires an appropriate basis; sheer unreality cannot appear by itself**
+
+**Sanskrit mūla**
+
+> प्रत्यक्षं संप्रयुक्ते, स्मृतिरपि विदिते व्याप्तिसिद्धेऽनुमा स्यात्  
+> शाब्दी धीरन्वितादौ भवति, तदनुगा भ्रान्तिधीः काप्यसिद्धे ।  
+> व्योमाम्भोजादिशब्दोऽप्यनियतमतिकृत् स्यात् पदार्थं त्यजेच्चेत्  
+> नो चेत्, स्यादन्यथाधीः ध्रुवमिह, यदि वाऽनन्वितत्वाप्रतीतिः ॥ २५ ॥
+
+**English translation of the verse**
+
+Perception arises with regard to what is connected with the sense-organ; memory concerns what was previously known; inference arises where a pervasion has been established. Verbal cognition arises concerning meanings in syntactic or semantic connection, and error follows upon such cognitions, being false only in some particular unestablished aspect. Even an expression such as “sky-lotus” would produce wholly indeterminate cognition if it abandoned the meanings of its component words. If it does not abandon them, then the resulting cognition is necessarily an “otherwise-cognition” in the relevant respect—or, alternatively, it is simply non-apprehension of the lack of connection between the component meanings.
+
+**English translation of the commentary**
+
+The preceding verse stated that an unreal element is cognized only in association with something real and under a qualification; sheer unconditioned non-being does not appear by itself. The present verse explains why: no recognized means or process of cognition can produce cognition of absolute nothingness by itself.
+
+Perception arises through a relation between a sense-organ and an object. Since there can be no sensory relation with what is absolutely nonexistent, perception cannot apprehend sheer non-being as a positive object.
+
+Memory arises through a latent impression produced by previous cognition of its object. Since absolute non-being has never been cognized, there can be no appropriate latent impression generating a memory of it.
+
+Inference arises from cognition of an invariable concomitance (*vyāpti*) between the reason and what is to be proved. What is known as pervaded is linked to what was known as pervader. Therefore inferential cognition too cannot independently present an absolutely unreal object having no established relation whatsoever.
+
+The Grammarians are quoted as saying:
+
+> अत्यन्तासत्यपि ह्यर्थज्ञानं शब्दः करोति
+
+“Even concerning an utterly unreal thing, a word can produce cognition.”
+
+Could verbal cognition therefore apprehend absolute unreality?
+
+Svāmi asks how words could produce cognition of something unreal. The opponent replies that scholars differ regarding the exact relation between word and meaning; perhaps there need be no real relation at all.
+
+The answer is that words themselves are established by perception and their meanings are established by valid cognition. Even if there is no physical conjunction between word and object, one must admit a denoter-denoted relation (*vācya-vācaka-bhāva*). Otherwise, why does hearing the word “pot” produce cognition of a pot? Likewise, once the meanings of words are understood, hearing **घटोऽस्ति**, “the pot exists,” produces cognition of a sentence-meaning. This is a fact of experience.
+
+The opponent asks how one can know that the sentence-cognition has a real object.
+
+The answer is that once the cognition has arisen through a valid linguistic process, its object is to be accepted as real unless a specific defect is established.
+
+But sometimes verbal cognition is erroneous. Why not therefore say that all verbal cognition has unreal objects?
+
+Svāmi answers that even if, for argument's sake, a distinct erroneous cognition is admitted, error follows upon and depends upon ordinary cognitions established by perception and the other pramāṇas. In our own doctrine all cognition is veridical. But even on the opponent's *anyathākhyāti* theory, the false cognition concerns something that exists elsewhere but is presented here in an inappropriate relation. The phrase **क्वाप्यसिद्धे** in the verse means that only some particular aspect is unestablished—for example, in **इदं रजतम्**, silverhood is not established as qualifying the object immediately before one. Error does not cognize pure unreality alone.
+
+The opponent cites the compound **खपुष्पम्**, “sky-flower.” A sky-flower is unreal, yet hearing the word seems to produce a cognition of a single qualified object “a flower in the sky.” One cannot say merely that the hearer separately cognizes “sky” and “flower,” because the experience is of a syntactically connected whole. Moreover, if the compound produced only two separately real meanings, why would the resulting cognition be corrected by the later cognition **खपुष्पं नास्ति**, “a sky-flower does not exist”? Sky and flower themselves are real. Hence, the opponent says, the compound produces cognition of something wholly unreal.
+
+Svāmi replies that one cannot say the hearer directly apprehends a wholly unreal entity without first apprehending the meanings of the components. That contradicts linguistic experience. In a compound such as **राजपुरुषः**, “king's man,” the compound-meaning is understood only by someone who already understands the meanings of **राजन्**, “king,” and **पुरुष**, “man.” If the components could be bypassed, unacceptable over-extension would result.
+
+The opponent says that the compound “sky-flower,” while relying on the known component meanings, produces a new connected meaning that is unreal.
+
+Then, Svāmi says, one has admitted a form of *anyathākhyāti*: real component meanings are cognized in a relation that does not obtain. As explained earlier, even an erroneous cognition does not apprehend sheer non-being without any real basis.
+
+Alternatively, following the Prābhākara mode of explanation, one may say there is **अनन्वितत्वाग्रहः**, failure to apprehend the absence of connection. Sky and flower are each understood, but the hearer fails at that moment to apprehend that the relevant relation between them does not obtain. That failure of discrimination supports the linguistic usage “sky-flower” without requiring a wholly unreal object to present itself directly.
+
+The phrase **धीरन्वितादौ भवति** uses a locative construction. The word **आदि** may be interpreted, following Svāmi's own explanatory remarks, so as to accommodate differences among theories concerning what precisely verbal cognition apprehends. In some systems, a sentence produces cognition of connected word-meanings directly; in a Vaiśeṣika-type account one may instead speak of an inferential cognition involving the connected meanings. Thus **आदि** allows the formulation to cover such doctrinal variations. Other commentaries are said to explain the phrase differently.
+</details>

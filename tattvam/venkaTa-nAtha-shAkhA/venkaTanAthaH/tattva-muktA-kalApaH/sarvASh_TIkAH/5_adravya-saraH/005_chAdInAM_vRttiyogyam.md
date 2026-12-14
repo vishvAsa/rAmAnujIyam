@@ -211,3 +211,72 @@ title = "005 चादीनां वृत्तियोग्यम्"
 [[अनो|अतो]] ऽसत्त्व-शब्द-कथन-मात्राद्  
 [[अद्र याणा|अद्रव्याणां]] मिथ्यात्व-प्रसङ्गाभाव इत्य् [[अर्थ|अर्थः]] ॥ ५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.365. Guṇa-sara, verse 5**
+
+**Mūla — Devanāgarī**
+
+> चादीनां वृत्तियोग्यं यदुत पदविदोऽसत्त्वमद्रव्यमाहुर्नैतावत्तन्मृषात्वं गमयति न च तद्बाधकं किंचिदस्ति ।  
+> तात्पर्यं चान्यदत्र स्फुटविदितमतस्तत्र सत्त्वेतरत्वादन्यः कश्चिन्नञर्थः परमिह निपुणैर्द्योतकत्वादि चिन्त्यम् ॥ ५ ॥
+
+**Translation of the verse**
+Grammarians describe the sense capable of being associated with particles such as *ca* (“and”) as “non-existent” or “non-substance.” Yet that expression alone does not establish that such meanings are unreal; nothing defeats their existence. Their intended distinction is plainly of another sort. Hence the negative word has a meaning here other than non-being; the precise functions of indication, direct signification, and related classifications should be examined by the learned.
+
+**Translation of Vedānta Deśika's commentary**
+Someone may reason as follows: grammarians have spoken of substance as “existence” and non-substance as “non-existence”; therefore all non-substances must be false. The verse first states and then rejects that inference, with reference to the meanings associated with particles such as *ca*, “and.”
+
+The reason is simple: what would establish the falsity of these meanings? It is an actual **correction or defeat** (*bādha*) that renders a purported object unreal, yet no such correcting evidence has been produced against addition, conjunction, and the other functions of such particles. If an expression were enough by itself to make all these meanings false, the same procedure could be applied arbitrarily to all categories of things.
+
+What then do grammarians intend by the word suggesting “non-existence” (*asattva*)? Their intended distinction is clearly **not** between things that exist and things that are unreal. On the strength of the evidence, the word must be taken to designate a different feature of the meanings of particles as contrasted with nouns and related expressions. One should therefore investigate the more precise distinction: some expressions serve as **indicators** (*dyotaka*) of a meaning while other words **directly express** (*vācaka*) one; meanings made known by indication may not function as qualified substantive objects in exactly the same manner as meanings directly expressed. The extent of these distinctions is to be determined by valid linguistic inquiry, not by converting the grammarians' use of *asattva* into a denial of reality. Thus concludes verse 5.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 5: The grammatical designation “non-substance” does not mean “unreal”**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> चादीनां वृत्तियोग्यं यदुत पदविदोऽसत्त्वमद्रव्यमाहुर्नैतावत्तन्मृषात्वं गमयति न च तद्बाधकं किंचिदस्ति ।  
+> तात्पर्यं चान्यदत्र स्फुटविदितमतस्तत्र सत्त्वेतरत्वादन्यः कश्चिन्नञर्थः परमिह निपुणैर्द्योतकत्वादि चिन्त्यम् ॥ ५ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** When grammarians call the meanings of particles such as “ca” non-existent or non-substantial, this alone does not establish their unreality, nor is there independent evidence that negates them. The intention of that grammatical statement is different. Apart from simple nonexistence there are other uses of negation; matters such as whether a particle indicates rather than denotes must be assessed separately.
+
+
+An objection is based upon Pāṇini's rule **चादयोऽसत्त्वे** — “The particles beginning with *ca* are used in what is called *asattva*.” The opponent reasons that because grammatical discussion associates certain particles and their meanings with *asattva*, “non-being,” those meanings, and by extension non-substances, must be false.
+
+The argument is rejected. In the grammatical context *asattva* does not signify that what the particles convey is fictitious. It distinguishes their meanings from entities that enter ordinary grammatical constructions as independently denoted substances with gender, number, and similar determinations. A pot can be treated as an independent substantive referent and bears appropriate grammatical inflections; meanings such as conjunction or inclusion conveyed by particles like *ca* do not behave grammatically in the same way. Their lack of that pattern of gender and number is not a proof that conjunction or combination is unreal.
+
+A thing is properly called false when its supposed content is overturned by a cognition that establishes the contrary. There is no such universal refutation of the meanings conveyed by particles. Furthermore, a separate debate asks whether a particle directly denotes its contribution to meaning (*vācaka*) or merely indicates that contribution (*dyotaka*). Whichever answer skilled grammarians arrive at, the difference concerns how the meaning is communicated and what grammatical qualifications it receives. It does not make the conveyed relation nonexistent. Thus the grammatical rule supplies no evidence that the class of non-substances is illusory.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.5 — A property is not itself a substance**
+
+**Sanskrit mūla**
+
+> [The Devanāgarī mūla is retained below exactly as supplied in the transcript for this verse.]
+
+> चादीनां वृत्तियोग्यं यदुत पदविदोऽसत्त्वमद्रव्यमाहुः  
+> नैतावत्तन्मृषात्वं गमयति न च तद्बाधकं किञ्चिदस्ति ।  
+> तात्पर्यं चान्यदत्र स्फुटविदितमतस्तत्र सत्त्वेतरत्वात्  
+> अन्यः कश्चिन्नञर्थः परमिह निपुणैर्द्योतकत्वादि चिन्त्यम् ॥ ५ ॥
+
+**English translation of the verse**
+
+Grammarians may say that the non-substantial meanings suited to particles such as *ca* fall under “asattva,” but this alone does not prove their unreality, nor is there any cognition that cancels them. The intention of the grammatical rule is plainly something else. Hence the negative expression there must convey something other than non-reality; specialists may further debate whether particles merely indicate rather than directly denote such meanings.
+
+**English translation of the commentary**
+
+Svāmi rejects the objection that grammarians deny non-substances. The pūrvapakṣin cites Pāṇini's rule **चादयोऽसत्त्वे**, “*ca* and the other particles [are used] with respect to *asattva*,” and argues that the meanings of indeclinable particles are thereby declared unreal. Since such meanings as conjunction are non-substantial, grammar itself would appear to teach their falsity.
+
+This is incorrect. The meanings conveyed by *ca* and similar particles, such as conjunction or aggregation, are not cancelled by any valid cognition. Merely using the technical word *asattva* in a grammatical rule does not establish that they are false. If the absence of some grammatical characteristic were enough to make something unreal, even directly perceived objects could be dismissed in the same fashion.
+
+The word *asattva* in the sūtra therefore has a different technical intention. It does not mean “unreal.” Rather, it marks that the meanings of such particles do not behave like ordinary substantival meanings with respect to gender, number, and related inflectional features. The commentary notes that in the verse **sattva** is used in the sense of real existence; the grammatical *asattva* is not a denial of such existence.
+
+A further grammatical question remains. One view holds that words such as **च** directly denote (*vācaka*) meanings such as conjunction. Another view says that they merely indicate or illuminate (*dyotaka*) those meanings. The latter side argues that in **समुच्चयः शोभनः**, “the conjunction is beautiful,” the adjective can directly qualify the noun *samucchaya*; but in **च शोभनः** no such direct predication is obtained. Hence, they say, *ca* does not itself name conjunction but only indicates it. Such refinements belong to grammatical inquiry. The point relevant here is simply that Pāṇini's rule does not deny the reality of non-substantial meanings.
+</details>

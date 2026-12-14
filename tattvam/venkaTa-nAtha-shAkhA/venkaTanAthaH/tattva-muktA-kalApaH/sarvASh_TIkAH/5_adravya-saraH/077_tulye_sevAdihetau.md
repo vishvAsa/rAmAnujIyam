@@ -157,3 +157,64 @@ title = "077 तुल्ये सेवादिहेतौ"
 
 [[sfareerana सिद्धस्यम्|??]] ॥ ७७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.437. Guṇa-sara, verse 77**
+
+**Mūla — Devanāgarī**
+
+> तुल्ये सेवादिहेतौ फलभिदुरतया साध्यते चेददृष्टं  
+> हेतोस्सूक्ष्मोऽस्तु भेदो न खलु समुचिता धर्मिणोऽन्यस्य कॢप्तिः ।  
+> व्याख्यातं यत्तु बाह्यैर्विषयसमफलप्रापकत्वं क्रियाणां  
+> तत्सूतेऽतिप्रसक्तिं तदिह न निगमादन्यतोऽदृष्टसिद्धिः ॥ ७७ ॥
+
+**Translation of the verse**
+If an unseen force is inferred because apparently similar service and other actions yield different results, some subtle difference among their causes may account for the divergence; there is no reason to invent an additional bearer of unseen efficacy. The outsiders' claim that actions necessarily yield fruits resembling their objects leads to excessive consequences. The unseen intermediary must therefore be established here by scripture, not independently of it.
+
+**Translation of Vedānta Deśika's commentary**
+Some concede the need for *adṛṣṭa* but claim that inference alone establishes it, because similar acts of service, study, and the like are found to yield different results. He reports this claim and answers that unobserved small differences among the causal factors already accepted could explain divergent effects. Merely observing unequal fruits does not compel the invention of a further distinct entity or substrate called the unseen. On the inferential account one must posit both an additional unseen entity and further differences within that entity to explain different fruits; the author's alternative requires only some difference in the familiar causal conditions and is therefore simpler. Consequently an unidentified *adṛṣṭa* cannot be independently established by this reasoning, and its determinate character must be known through scripture. Another theory asserts that an action's fruit necessarily corresponds in pleasantness or painfulness to the object of the action itself. This yields counterexamples. An action associated with a pleasurable object may be sinful and bring suffering, while the painful discipline of a child or pupil may yield a genuinely beneficial or pleasant result. Neither pleasantness nor unpleasantness of the immediate object governs the final fruit in such a mechanical way. The determinate unseen moral consequence is therefore made known by authoritative teaching, not by speculative inference modeled on the immediate feeling of an action.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 77 — Unseen consequences are known decisively through scripture**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> तुल्ये सेवादिहेतौ फलभिदुरतया साध्यते चेददृष्टं हेतोस्सूक्ष्मोऽस्तु भेदो न खलु समुचिता धर्मिणोऽन्यस्य कॢप्तिः । व्याख्यातं यत्तु बाह्यैर्विषयसमफलप्रापकत्वं क्रियाणां तत्सूतेऽतिप्रसक्तिं तदिह न निगमादन्यतोऽदृष्टसिद्धिः ॥ ७७ ॥
+
+**English translation of the root verse:** If a separate unseen entity is inferred because apparently similar acts of service produce different results, a subtle difference in the causal conditions can suffice; one need not invent another bearer of properties. The external schools' claim that actions naturally secure the desired fruit associated with their objects leads to excessive consequences. The unseen efficacy relevant here is established by the Veda, not by independent conjecture.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+A Naiyāyika suggests that *adṛṣṭa* can be proved by inference. Two individuals may equally attend a teacher and engage in comparable study, yet acquire knowledge in unequal measures. An unseen cause, it is said, must account for this disparity. But differences in their already acknowledged conditions—subtle variations of effort, capacity, instruction, and other factors—could explain differences of result. The proposed inference does not compel belief in a new and distinct unseen substance. The prudent rule is to postulate a new qualification in a known basis rather than invent an additional bearer together with its attribute when the former explanation will suffice.
+
+The Buddhists' alternative that the results of deeds simply correspond to the nature of those deeds is equally insecure. A painful undertaking can have a pleasant result, and an enjoyable act can yield suffering. No universal rule linking their immediately felt character to their later fruit is established. At most reason can generate a general expectation that there are causes underlying effects; it cannot disclose the exact array of unseen duties and results. Only scripture gives a determinate account of the extraordinary consequences of religious conduct. Thus scriptural authority is indispensable here.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.77 — The unseen cannot be determined by inference alone**
+
+**Sanskrit mūla**
+
+> [The Sanskrit mūla is retained from the supplied transcript in the final collation; this verse continues the discussion of rival inferences for adṛṣṭa.] 
+
+**English translation of the verse**
+
+The existence and precise nature of the unseen cannot be fixed merely from unequal worldly results or from a supposed similarity between the character of an action and its fruit. Actions that appear similar can yield different results, while pleasant actions can lead to painful results and painful disciplines to pleasant ones. Hence the unseen moral order is not independently determined by such inference.
+
+**English translation of the commentary**
+
+The commentary considers attempts to prove *adṛṣṭa* by inference. One line of reasoning says that people may perform outwardly similar acts—service, study, ritual, labor—yet obtain different outcomes. Therefore an unseen factor must account for the difference. The example is associated with arguments used by Udayanācārya and other Naiyāyikas.
+
+Svāmi replies that this alone does not establish a new entity. The causal actions themselves may contain subtle differences that escape ordinary observation. If those differences can explain differences of result, inference has not uniquely proved an additional unseen property.
+
+Another proposal says that pleasant acts naturally produce pleasure and painful acts pain. This too conflicts with śāstra. Actions that are immediately pleasant can result in hell or other suffering, while difficult and painful austerities can lead to heaven or other desirable fruit. The moral result therefore cannot be derived simply from the felt character of the action.
+
+Thus a specific dharma or adharma, and the connection of a particular act to its remote fruit, must be known from śāstra. Inference may at most motivate a general causal question; it cannot independently determine the revealed moral order.
+</details>

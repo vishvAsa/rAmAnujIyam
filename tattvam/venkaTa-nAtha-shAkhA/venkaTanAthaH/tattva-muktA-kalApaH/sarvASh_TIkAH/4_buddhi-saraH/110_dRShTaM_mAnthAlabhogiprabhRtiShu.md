@@ -253,3 +253,70 @@ title = "110 दृष्टं मान्थालभोगिप्रभृ
 
 इति [[वेदेष्वद्ध तोक्कियाथार्थ्यम्|वेदेष्व् अद्भुतोक्ति-याथार्थ्यम्]] ॥ ११० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.335. Buddhi-sara, verse 110**
+
+**Mūla — Devanāgarī**
+
+> दृष्टं मान्यालभोगिप्रभृतिषु करणस्थानभेदादिचित्रं  
+> तादृग्द्वीपान्तरादौ श्रुतमपि न मृषा वेदसिद्धे तथा नः ।  
+> यत्रानाप्तोक्तताधीर्न भवति विहतिर्नापि संभावनायाः  
+> किं व्याप्त्याऽत्रोपचारो विहतिमति भवेन्नैव तद्व्याप्तिदौःस्थ्ये ॥ ११० ॥
+
+**Translation of the verse**
+Extraordinary variations of the senses, their locations, and related conditions are observed among creatures such as the mānyāla and the serpent. What is heard of comparable phenomena in distant islands need not therefore be false, and the same applies all the more to what the Veda establishes. Where there is no reason to suspect an unreliable speaker and no contradiction or impossibility, why demand an established concomitance? Figurative interpretation belongs where there is contradiction, not merely where familiar parallels are difficult to find.
+
+**Translation of Vedānta Deśika's commentary**
+An objection is raised: even if the validity of a means of knowledge is intrinsic, surely the Veda's statements about extraordinary things do not describe realities as they are. The answer begins “They are observed.” Extraordinary things are encountered not only in the Veda but in ordinary experience too. Something is called extraordinary when a phenomenon not observed elsewhere is found in some particular place or being.
+
+For example, mānyāla creatures and certain serpents are said to perceive forms even in darkness; the mānyāla has organs of eating and excretion at one location; serpents are described as hearing through the eyes. Some birds are said to live on burning embers. Fish, tortoises, and birds nourish their offspring through looking, concentration or contemplation, and bodily contact respectively. Inhabitants of a coconut island are said to sustain their bodies on uncooked food alone. The verse alludes to such accounts with “In other islands.”
+
+“The Veda establishes” transfers the lesson of such observed illustrations to the matter illustrated. Extraordinary occurrences in the world are accepted on the authority of the evidence establishing them; how much more readily may an extraordinary matter be accepted when the Veda establishes it?
+
+Does that mean absolutely everything incoherent must be accepted just because it is presented as Vedic? No; the verse qualifies the conclusion with “Where there is no suspicion of an unreliable speaker.” The rule is that one may accept what is established by an authoritative statement even without a familiar parallel, **provided** one has no ground for judging its source unreliable and the content contradicts neither an established cognition nor possibility. Thus “Why demand concomitance?” means “Why insist upon an observed example?”
+
+If so, where is figurative interpretation appropriate? “Where there is contradiction” supplies the answer. Mere difficulty in finding a parallel is not sufficient ground for converting literal teaching into figurative speech. A genuinely unprecedented object, when established by a means of knowledge, is not invalidated by its difference from what was observed before. In this sense accounts such as the Lord dwelling in Devakī's womb while showing the universe within his own belly are appropriate to the Lord possessing a universal form. Thus concludes the defense of the truth of extraordinary statements in the Veda (110).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 110 — Unfamiliar Vedic assertions**
+
+Someone objects that Vedic language sometimes recounts marvels seemingly incredible by everyday standards: fire weeping and its tears becoming silver are given as an example. If such statements occur, how can validity be presumed? The reply points to the striking variety of animal bodies and senses, including the unfamiliar situations of bats and snakes. Mere unfamiliarity does not establish impossibility. Nor can the experience of a small geographical region provide a universal disproof of what might occur in other regions or under exceptional conditions.
+
+This principle is not unrestricted credulity. Ordinary evidence remains relevant where a clear contradiction really arises; idiomatic or figurative readings may then be required. Thus a statement such as **आदित्यो यूपः** (“the sun is the sacrificial post”) should not automatically be forced into crude literal identification when context and evidence favor transferred usage, just as “a settlement on the Ganges” ordinarily means a settlement on the riverbank. When the asserted matter lies beyond ordinary observation, however, everyday analogies alone are insufficient grounds for declaring scripture false.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.110 — Extraordinary scriptural facts are not false merely because ordinary experience differs**
+
+**Sanskrit mūla**
+
+> दृष्टं मान्थालभोगिप्रभृतिषु करणस्थानभेदादि चित्रम्  
+> तादृक् द्वीपान्तरादौ श्रुतमपि न मृषा, वेदसिद्धं तथा नः ।  
+> यत्रानाप्तोक्तताधीर्न भवति, विहतिर्नापि संभावनायाः  
+> किं व्याप्त्यात्रोपचारो विहतिमति भवेत्, नैव तद्व्याप्तिदौस्थ्ये ॥ ११० ॥
+
+**English translation of the verse**
+
+We directly observe remarkable differences in the locations and arrangements of organs in bats, serpents, and other creatures. Likewise, extraordinary things reported of other islands and regions are not false merely for being unusual; so too with what is established for us by the Veda. Where there is no cognition that the statement comes from an untrustworthy speaker and no contradiction of what is genuinely possible, what can an ordinary empirical pervasion prove against it? Figurative interpretation may be adopted where there is actual contradiction, but not merely where no ordinary empirical parallel is available.
+
+**English translation of the commentary**
+
+The objection is that even if cognition is naturally valid, not every Vedic statement can be accepted literally because the Veda sometimes describes things very different from familiar worldly experience. Examples include expressions such as **आदित्यो यूपः**, “the sacrificial post is the sun,” or narratives explaining divine names and acts in unusual ways.
+
+Svāmi answers by pointing first to the diversity already present within ordinary experience. Different creatures possess strikingly different bodily arrangements: the commentary mentions bats and serpents as cases where sensory and bodily functions do not conform to an imagined universal human pattern. Reports concerning distant islands and lands may likewise describe unfamiliar structures without thereby becoming false.
+
+Accordingly, when śāstra alone reveals an extraordinary divine fact, its unfamiliarity is no reason to reject it. For example, the Lord’s dwelling in Devakī’s womb and His showing the entire universe within His own body are not to be tested by ordinary physical proportions. These are extraordinary realities known through scripture, not cases that fall under an empirically established rule derived from common bodies.
+
+A verbal statement is discredited when there is reason to think it comes from an untrustworthy source or when its content is genuinely contradicted. Neither condition automatically applies to Vedic revelation.
+
+There are cases where figurative interpretation is appropriate because a literal identity conflicts with what is otherwise firmly established. **आदित्यो यूपः**, for instance, may be taken figuratively to express similarity between the post and the sun. But this principle cannot be generalized to every unfamiliar scriptural statement. Where there is no prior empirical pervasion governing the case, the absence of an ordinary analogue does not license figurative reinterpretation.
+
+Thus extraordinary Vedic descriptions remain authoritative unless a genuine contradiction is established; novelty by itself is not a defeater.
+</details>

@@ -1079,3 +1079,107 @@ title = "041 शब्दं गृह्णाति"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.41. Two accounts of hearing and the propagation of sound**
+
+**Mūla — Devanāgarī**
+
+> शब्दं गृह्णाति दूराभ्युदितमपि बहिस्सन्तता श्रोत्रवृत्तिर्दिग्भेदासन्नतादिग्रहणमपि तदा तत्र तत्सन्निधानात् ।
+> इत्येकेऽन्ये तु दूरान्तिकगतजनताशब्दधीकालभेदात् श्रोत्रायातस्य तस्य ग्रहमनुमितिमप्याहुरस्मिन्दिगादेः ॥ ४१ ॥
+
+**Translation of the mūla**
+
+Some say that the operation of hearing extends outward and apprehends sounds originating even far away; at the same time, differences of direction, nearness and the like are apprehended because that operation is present at those locations. Others, observing the difference between the times at which distant and nearby people hear a sound, hold that what reaches the ear is apprehended there, while its direction and similar features are inferred.
+
+**Translation of the author's commentary**
+
+One might concede an operation of sight by analogy with the radiance of a jewel, since sight is nourished by the element of fire, but ask how hearing, which is nourished by ether, could have such an operation. The author answers with “sound.” A mutable substance can operate in different locations either directly or by way of materials that nourish it. No contradiction is established by the fact that this operation is unperceived, since it is not ordinarily perceptible. Otherwise the opponent's own theory would suffer. Does he see or merely postulate the movement of a succession of cognitions into another body, or the passage of light and similar things? He does not see these, and indeed does not accept that they can be seen. If he postulates them, the corresponding postulate is available here. If he denies literal motion and explains only successive production at different locations, the same option remains for us.
+
+Nor can it be claimed that material particles consisting of sound are seen arriving at the place of hearing. Sound, like colour, can be a quality and not a material particle. It is equally unacceptable for sound itself, considered an insubstantial quality known by one external sense, to undergo movement, contrary also to scriptural statements. Imagining the movement of successive waves either of sound or of what manifests it is excessively cumbersome. Hearing cannot be all-pervasive, since that would entail hearing all sounds everywhere simultaneously. Nor may particular regions of an all-pervasive ear alone be active without a determining principle. The suggestion that sound inheres in the auditory organ has already been rejected by demonstrating the material constitution of the senses. Thus, on this first account, the ear extends by its operation to the place in question and apprehends sound there, to the extent required by actual experience.
+
+The author indicates the difficulty that follows if this is denied with “differences of direction.” If the operation of hearing were not present at the sound's location, how would the sound be apprehended as qualified by its direction? There is here no separately observed inferential sign invariably connected with its occurrence in the east or elsewhere, nor with its remoteness or nearness. Accordingly the capacity of the auditory operation to grasp the place of a sound's production must be inferred from its effect, just as its power to grasp the sound itself is. Variations in clarity according to distance may be explained as in the case of sight.
+
+With “some say” the verse identifies this first theory, which accords with the Sāṅkhya account, before recording another theory compatible with a different analysis of cognition. A person far from a struck drum hears it noticeably after the beat, while the drummer and persons nearby hear it without appreciable delay. How could this be explained except by the spreading of a substance bearing sound, in the manner of a substance carrying fragrance? For the same reason sound can be heard farther downwind than upwind, and those indoors and outdoors hear a faraway noise with different degrees of clarity. Thus sound is grasped as a property of an element that has arrived at the organ of hearing; its arrival is effected by the arrival of the bearer. In the words of the *Ātmasiddhi*:
+
+> शब्दगन्धसूर्यालोकरत्नप्रभादयो धर्म्यतिवर्तिनो गतिमन्तश्च ।
+
+“Sound, fragrance, sunlight, the radiance of a gem, and the like pass beyond their bearers and are capable of movement.”
+
+Here “sound,” like “fragrance,” stands by indication for the bearer of the quality. The supplementary verse says:
+
+> गुहासौधादिसंक्षोभः प्रतिशब्दश्च जृम्भते ।
+> निस्साणादिप्रणादेन तदेतत्पक्षसङ्गतम् ॥
+
+“The reverberation of caves and mansions, and echoes, spread when drums and similar instruments sound; these phenomena agree with this view.”
+
+How then are location and direction apprehended on the second account? The author says “and inference.” “And so forth” includes estimation of proximity and remoteness and the introduction of supporting examples. As another verse states:
+
+> यथा मयूरवीणादेः शब्दोऽयमिति गृह्यते ।
+> तथा प्राच्यादिजातोऽयमिति लिङ्गात्तथाविधात् ॥
+
+“Just as one apprehends ‘this is the sound of a peacock or a lute,’ so, through an appropriate sign, one apprehends ‘this sound arose in the east,’ and so on.”
+
+And:
+
+> तत्र यद्यपि शब्दस्य विशेषः कोऽपि दुर्वचः ।
+> तथाऽपि विदितस्तैस्तैर्लिङ्गं स्यात्सम्मतेष्विव ॥
+
+“Although it may be difficult to articulate the exact peculiarity of the sound, when that peculiarity is recognised by particular persons it can function as a sign, as in accepted examples.”
+
+One may protest that both accounts are arbitrary: the first burdens hearing with distinct capacities regarding direction, and the second imagines a scarcely describable discriminating mark in the sound. But does this protest mean that nobody apprehends direction when hearing? Or that such apprehension is uncaused? Or that it has some other cause? The first alternative contradicts everyone's experience, though occasionally, when conditions are incomplete, a sound is heard without direction. The second makes a contingent cognition arise causelessly. The third cannot appeal here to scripture or other unavailable means of knowledge. If the cognition of direction is called erroneous, its supposed error would require a determinate feature that produces in each person a corresponding superimposition of direction; if such a feature is perceived, it already affords the proposed inference. Likewise direction may be apprehended directly. An unrefuted aspect of cognition should not arbitrarily be declared erroneous. Thus either direct apprehension or inference must be accepted. The view that sound, being eternal and all-pervasive, or inhering in something eternal and all-pervasive, is constantly related to hearing will be rejected in the section on non-substances. Here end the two explanations: an operation of hearing reaching the place of sound, and the arrival of the bearer of sound.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 41 — How hearing apprehends sound from far away (scan 65)**
+
+The author takes up a special problem concerning hearing (*śrotra*). How does the hearing faculty, which is located in relation to the ear, apprehend a sound arising at a considerable distance? Two explanations are set out.
+
+**Translation of the Subodhinī.** According to one account, the operation (*vṛtti*) of hearing extends outward through its associated supporting element, ether (*ākāśa*). The faculty does not have to abandon the ear as its seat; through the outward extension supported by ether it comes into operative relation with the sound at the distant place where the sound arises. Because its operation reaches that place, it can also apprehend the quarter or direction and the approximate distance from which the sound proceeds. This is the explanation maintained by some authorities.
+
+Others propose that the distant sound is not heard by a hearing operation already extending to its original place. The sound itself progresses toward the ear and is apprehended upon arriving. There is an observable difference in time between a nearby impact and hearing the impact from far away. For example, when wood is struck or split at a distance, one may see the blow and hear the sound a short time afterward. Such experience supports the view that the sound travels from its originating location to the hearing faculty. In that account, the direction and distance are established by inference from the character and circumstances of the auditory experience rather than directly from a faculty stretched out to the place of origin.
+
+The second explanation is further supported by the diminishing loudness of a sound as it propagates outward. If the ear's operation apprehended the sound precisely at the point of origin, the sound would have to be heard with the strength that it possesses there. In common experience sounds become fainter with distance, as their propagation proceeds in successive waves. This is more readily accounted for by the sound's progressing toward the listener and being heard after weakening. For this reason the proponents of the second interpretation regard it as the more appropriate one. Both accounts are reported in the source. This concludes verse 41.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.41 — Rival accounts of how sound is heard**
+
+**Mūla**
+
+> शब्दं गृह्णाति दूराभ्युदितमपि बहिः सन्तता श्रोत्रवृत्तिः दिग्भेदासन्नतादिग्रहणमपि तदा तत्र तत्सन्निधानात् ।  
+> इत्येकेऽन्ये तु दूरान्तिकगतजनताशब्दधीकालभेदात् श्रोत्रायातस्य तस्य ग्रहमनुमितिमप्याहुरस्मिन्दिगादेः ॥ ४१ ॥
+
+**Translation of the verse**
+
+Some say that the auditory faculty's activity extends outward and apprehends even sound arising far away; it also enables awareness of direction, nearness and the like because the sound is then present at its distant location. Others, noting the difference between the times at which distant and near listeners hear a sound, say that what is apprehended is sound reaching the ear, while distance, direction and the like are inferred.
+
+**Translation of the commentary**
+
+The preceding verse established that sight knows its object through the appropriate connection, not without contact. Here Svāmi discusses how the auditory sense apprehends sound. The Sāṃkhyas say that hearing is extremely minute and, supported by its corresponding elemental factors, goes out to the location of the sound and there contacts its object. The logicians, by contrast, say that sound somehow comes to the ear and becomes its object. Both accounts are examined, and Svāmi presents a modification of the second.
+
+On the first account the ear apprehends a distant sound just as it does a nearby sound by extending its function or *vṛtti* outside the body to the object's location. We have cognitions such as **अस्यां दिशि शब्दः**, “There is sound in this direction,” “This sound is nearby,” and “This sound is far away.” Their explanation, according to this school, is that the sound is actually present in the distant or near region when the auditory faculty reaches it. If all sounds simply traveled to the ear, it might seem difficult to explain how they are differentiated as distant or near once they have all arrived at the same organ. After describing this Sāṃkhya view, Svāmi introduces the logicians' account with **अन्ये तु**, “others, however.”
+
+On the second account a sound is apprehended only after reaching the auditory faculty. **Objection.** How then do the cognitions **दूरे शब्दः**, “There is a sound far away,” and **समीपे शब्दः**, “There is a sound nearby,” present different spatial regions when those distant regions are not themselves in contact with the ear? **Answer.** Hearing directly apprehends the sound alone; the qualification of distance or direction is supplied through inference. Hence sound reaching the ear can indeed be what is directly heard.
+
+People located near a source hear its sound sooner; those farther away hear it only after some interval. The difference follows from the differing time required for sound to reach the respective listeners. Here there is an important qualification. Sound is a quality (*guṇa*), without an independent power of locomotion; a quality cannot detach itself from the substance in which it resides and travel alone. How, then, can sound arising elsewhere reach the ear?
+
+The logicians give two accounts, known as **वीचीतरङ्गन्यायः** and **कदम्बमुकुलन्यायः**. In the first, sound arises at a source and successively generates further sounds like waves spreading out. The sound produced in the vicinity of the ear is then heard. In the second, one initial sound gives rise simultaneously to many further sounds in different directions, like the opening of the buds of a kadamba flower; a sound produced near the ear is then perceived. Svāmi does not adopt either formulation unmodified. His word **श्रोत्रायातस्य**, “of what has reached the ear,” shows the intended correction.
+
+For example, we experience **वीणायां शब्दः**, “There is sound in the vīṇā.” That cognition concerns the sound arising in the instrument. If what we hear were instead another sound newly generated near the ear, the qualification “in the vīṇā” would be difficult to explain as direct apprehension of the audible thing. Svāmi's refinement is that the sound reaches the ear *together with the material support or portion of the instrument-related substance in which that sound inheres*. What reaches the ear is not a bare quality detached from any substance. On this account it remains intelligible to say **वीणायां शब्दः**, “The sound is in the vīṇā,” without positing wholly new distinct sound-qualities at every stage of a wave-like series.
+
+**Objection.** In the *Ātmasiddhi* it is said:
+
+> शब्दगन्धसूर्यालोकरत्नप्रभादयः धर्म्यतिवर्तिनः गतिमन्तश्च ।
+
+“Sound, odour, sunlight, jewel-radiance and similar things extend beyond their bearers and move.”
+
+Does that not mean a quality travels away from its underlying substance, contrary to reason? **Answer.** The word **गन्ध**, “smell,” can designate the smelling substance along with the quality of smell, rather than a detached property alone. So too **शब्द**, “sound,” can designate the material bearer characterized by sound. Thus the statement from the *Ātmasiddhi* is not objectionable. This refined second view is the one preferred by Svāmi.
+
+The syntactical explanation is as follows. **बहिः सन्तता श्रोत्रवृत्तिः ... दूराभ्युदितमपि शब्दं गृह्णाति**, the auditory activity extending outward grasps even distant sound. **तदा तत्र तत्सन्निधानात् दिग्भेदासन्नतादिग्रहणमपि**, because the sound is there at that time it is also apprehended as occurring in a particular direction or at a particular distance: so **इत्येके**, some say. **अन्ये तु**, others say that **दूरान्तिकगतजनताशब्दधीकालभेदात्**, because people far and near differ in the time of hearing the same event, **श्रोत्रायातस्य तस्य ग्रहम्**, the sound reaching the ear is apprehended, and **अस्मिन् दिगादेः अनुमितिमपि आहुः**, the spatial qualifications such as distance and direction are inferred. Thus on the preferred account “There is sound far away” incorporates direct awareness of sound and inferential awareness of its remoteness.
+</details>

@@ -484,3 +484,79 @@ NA
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.202. Nāyaka-sara, verse 57**
+
+**Mūla — Devanāgarī**
+
+> असंभावितदोषादौपनिषदवाक्यादद्वैतज्ञानं सिध्यतीति परोक्ते प्रतिबन्दिं प्रस्तुवान इव स्वपक्षमपि स्यापयति - निर्दोषमिति ॥ बहुविधं भेदम् - आधाराधेयभावादिभिरीशेशितव्यभेदं, भोक्तृभोग्यनियन्तृभावैस्तत्त्वत्रयभेदम्, अणुत्वविभुत्वादिभिर्जीवेश्वरभेदं, बद्धमुक्तनित्यतदवान्तरविभागैर्जीवभेदम्, एतेषु(एषु) च कालभेदेन तत्तदवस्थाभेदं चेत्यर्थः । प्रतिषेधगन्धिना त्वयाऽपि प्रतिषेध्यधीर्दुरपलपेत्येवकाराभिप्रायः । प्रस्तुतभेदवाक्यानि अन्यपरत्वान्न भेदं विदधतीत्यत्राह - वाक्य इति । नहि सद्विद्यादिषु कर्मविधयः उपासनविधयो वा संनिदधतीति त्वयाऽपि संप्रधार्यते । सन्ति च तत्रापि, 'अहमिमास्तिस्रो देवता अनेन जीवेनाऽऽत्मनाऽनुप्रविश्य नामरूपे व्याकरवाणि' इत्यादीनि तत्तद्द्रव्यस्वरूपव्यापारादिविविधभेदविषयाणि वाक्यानि । अतोऽनन्यपरनिर्दोषवाक्यसिद्धत्वादद्वैतवत् द्वैतमपि दुर्निषेधमित्यभिप्रायः । ननु प्रतिषेधस्य प्रसक्तिसापेक्षत्वात् भेदप्रसञ्जकवाक्यं पूर्वं, तन्निषेघकं तु परत्वेनापच्छेदनयात्तद्बाधकं स्यादित्यत्राह - नात्रेति । अत्रेत्यनेनाभिप्रेतं हेतुमाह - नियतिमतीति । अयं भावः - अनियतपौर्वापर्ये ह्यपच्छेदनयः, नियमे तूपक्रमनयात् परानुत्पत्तिरेवेति नीतिविदः । इह च त्वयैव प्रसञ्जकप्रतिषेधकयोः पौर्वापर्यनियमः स्थापितः; अतः परस्यैव दौर्बल्यं प्रत्येतव्यमिति । अनुष्ठाने त्वस्य न्यायस्यान(?)न्यथाभावमभिप्रेत्य सदाशब्दः । ननु लोकसिद्धान् भेदांस्तावत् प्रसिद्धत्वादनुवदति, अलौकिकानपि प्रतिषेधार्थमेवोपदिश्य प्रतिषेधतीति परप्राबल्यं दुर्वारम्, तत्राह - स्वप्रख्याप्येति । अप्रख्यातस्य प्रख्यापनाद्वरं तत्र तूष्णींभावः । न हि भ्रमनिवर्तनाय प्रवृत्तं शास्त्रं भ्रमान्तरमुत्पादयतीति त्वदन्यः प्रतिपद्येत । तदिह श्रुतिः प्रत्यक्षाद्यनवगतान् भेदान् स्वयं विधत्ते प्रतिषेधति चेति वृषलविवाहमन्त्रवत् व्याघात एव परिशिष्यते इति भावः । एतेन सगुणनिर्गुणश्रुत्योरपि परप्राबल्यवर्णनं निरस्तम् ॥ ५७ ॥
+
+**Translation of the verse**
+
+The very scripture which is faultless itself teaches numerous real differences. In sentences belonging to the instruction about reality, we do not find those teachings subordinate to some other purpose. The rule of supersession by a later provision cannot apply, because here a fixed order exists and the principle of an introductory provision governs. If scripture were to negate something which it had first made known, its utterance would become like a wedding formula addressed to a person ineligible for the rite.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author adopts, as though reciprocating the opponent's argument, the claim that faultless scriptural instruction establishes real difference. “Numerous differences” here embraces the distinction between Lord and what He governs through relations such as substrate and dependent; the threefold division of the conscious enjoyer, the material object enjoyed, and the supreme controller; the distinction between the individual and the Lord through atomicity and all-pervasiveness respectively; distinctions among bound, liberated, and eternally free selves and within those classes; and the various conditions of these entities at different times. The emphatic particle *eva* indicates that even the proponent of universal negation cannot deny the cognition of difference which his negation presupposes.
+
+Perhaps the scriptural sentences introducing such differences merely serve some unrelated injunction and do not independently prescribe the distinctions. The author answers “in a sentence.” Even the opponent acknowledges that passages such as the *Sat-vidyā* do not necessarily contain an instruction to perform a ritual or an injunction to meditate which would reduce all surrounding statements to subordinate descriptions. Passages of this kind include:
+
+> अहमिमास्तिस्रो देवता अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणि ।
+>
+> “I shall enter these three deities through this individual self as their inner Self, and differentiate names and forms.”
+
+They teach real diversity in the natures of substances and in their activities. Because they are conveyed by impeccable statements having no other principal subject matter, difference—just as much as the opponent's nonduality—cannot simply be denied.
+
+The opponent says that negation depends on something earlier to negate. Scripture must first introduce difference, and only afterward negate it; the negating passage therefore has greater force, just as a later rule governing a special ritual mishap overrides an earlier one. The author replies “there is no application of that rule here.” The principle of supersession by a later provision operates when the relative order of two provisions is **not fixed**. When their order is predetermined, authoritative interpreters apply the principle of the first undertaking (*upakrama*), and the later contradictory provision is prevented from generating an independent result.
+
+Here the opponent himself insists on an obligatory temporal order: a cognition of difference must precede its negation. His own arrangement therefore makes the later negation weaker rather than stronger. Moreover, the author has in mind the difference between interpreting a series of ritual injunctions and understanding scripture's own assertion of reality, where the analogy is still less appropriate.
+
+Suppose the opponent adds that ordinary differences are simply repeated from common knowledge, and unfamiliar differences are introduced solely so that they may be negated. The verse's phrase “negating what it itself reveals” rejects this. Rather than teach unknown distinctions only to retract them, scripture could more appropriately remain silent about them. Except for the opponent, who would believe that a scripture undertaken to correct error first **creates a further error** to be corrected? To teach distinctions inaccessible to perception and then deny them would leave scripture in overt self-contradiction, like reciting a prescribed wedding formula in a situation to which the rite does not apply—traditionally exemplified by a wedding of an ineligible person. The same reasoning refutes the proposal that the later statements of qualityless Brahman invariably override earlier descriptions of Brahman qualified by auspicious attributes. Thus ends the demonstration that affirming and negating scriptural sentences cannot be arranged by the alleged rule of supersession (verse 57).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 57 — The Veda teaches real difference as well as unity**
+
+**Objection:** “Any scripture that is truly faultless may teach only that which is not already given by experience. Difference is already observed everywhere, so passages apparently speaking of difference do not express the Veda's intended final teaching. The sentences declaring non-difference alone have final authority.”
+
+The commentator replies first that even a single genuinely faultless Veda plainly teaches differences of many kinds. It cannot be held that the same Veda is authoritative only when taken to negate differences. In passages expressly giving instruction about reality it describes the Lord as the inner ruler of the self:
+
+> **एष त आत्मान्तर्याम्यमृतः।** [Reading normalized from the cited *antaryāmin* formula; verify exact recension.]
+>
+> This is your Self, the inner ruler, the immortal.
+
+By identifying one as the ruler and another as that which is ruled, the teaching asserts a genuine distinction. Since these statements occur precisely in an instructional context, it is unwarranted to force them into some entirely different meaning merely to protect the proposed doctrine of non-difference. When apparently different statements can be reconciled without discarding either, there is no justification for calling the affirmations of difference merely subordinate or meaningless.
+
+The opponent may claim that an injunctional or affirmative text is weaker than a prohibition or negation. That argument invokes the *apaccheda-nyāya*, a rule derived from ritual procedure. In a sacrifice the patron and priests must circumambulate the fire while maintaining a prescribed connection with one another. If that connection breaks, an expiation is required. When the connection involving the *udgātṛ* is broken, the sacrifice must, under the particular prescription, be recommenced; for the *pratihartṛ* a different expiation involving the gift of possessions is prescribed. When both faults occur, the rule determines that the expiation for the later fault is performed. The general point urged by the opponent is that a later injunction prevails when the prescriptions collide; therefore a later negation of difference supposedly prevails over previous affirmations.
+
+But in the ritual example the order of the two breaks cannot be laid down in advance: either may occur first. The rule resolves a collision for which no fixed prior order exists. By contrast, in the scriptural arrangement under discussion, affirmative and negative sentences have a determined relation in the instruction. There the relevant rule is the *upakrama-nyāya*, the principle that the introductory statement guides the interpretation of what follows. The negating sentences must therefore be understood compatibly with the antecedent affirmative teaching rather than made to annihilate it.
+
+Moreover, in the ritual domain, where a later injunction excludes performance of an earlier prescription in a particular situation, the earlier injunction does not thereby become an invalid or false statement. It merely ceases to direct that particular act under those conditions. Transferring such a procedure to statements about the true nature of things would wrongly make an earlier Vedic statement itself false. No follower of the Veda may casually discard Vedic sentences in that manner. Hence neither the falsehood of the world nor the complete absence of qualities in Brahman is established.
+
+A final observation is made by way of ridicule. If scripture first declares something and then itself repudiates the declaration, it would become like the proverbial words of a rustic wedding priest who deliberately recites an error only to impose an expiation and collect a fee. The Veda is not to be interpreted as if it first taught a deliberate falsehood in order to overturn it afterward.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.57 — Source text missing**
+
+**Sanskrit mūla**
+
+> **[Source missing: the supplied transcript contains only “3.202 / NA” for this verse.]**
+
+**English translation of the verse**
+
+**[Not supplied in the source.]**
+
+**English translation of the commentary**
+
+**[Not supplied in the source.]**
+
+The supplied transcript explicitly marks this position as “57th Sloka and meaning missing 3.202” and then gives “NA.” No Sanskrit mūla or commentary has therefore been supplied here, and none has been reconstructed from outside the source.
+</details>

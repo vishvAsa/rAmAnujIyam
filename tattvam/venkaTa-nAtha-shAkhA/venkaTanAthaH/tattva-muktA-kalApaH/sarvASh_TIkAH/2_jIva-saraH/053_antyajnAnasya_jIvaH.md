@@ -401,3 +401,84 @@ title = "053 अन्त्यज्ञानस्य जीवः"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.123. Where would the cancelling cognition reside? (verse 53)**
+
+**Mūla — Devanāgarī**
+
+> अन्त्यज्ञानस्य जीवः स्थितिपदमथवा केवलं ब्रह्म ते स्यादाद्ये तेनैव बाध्यो न तदुपजनयेद्धीस्थितौ किं ततोऽस्य ।  
+> अन्त्ये सत्याऽनृता वा तदधिकरणता नाद्य इष्टः परस्मिंस्तत्कॢप्त्यादेरयोगस्तदिह विमृशतां किं न दुष्टं त्वदिष्टम् ॥ ५३ ॥
+
+**Translation of the mūla**
+
+Would your final cognition occur in the individual self or in unqualified Brahman? If in the individual, it would cancel that very self; if it did not, what would the cognition achieve while the individual remained? If in unqualified Brahman, the cognition's real location there is unacceptable; but if the location is unreal, there can be no coherent explanation of its production. Anyone who examines this position can see its defects.
+
+**Translation of the author's commentary**
+
+The final alleged world-cancelling cognition must have a substratum. The opponent does not regard the body, senses, or mind as independently knowing, any more than other external objects. Earlier arguments likewise excluded the inner organ or ego as a genuine knower in its own right. Hence one possibility is the individual self limited by the ego; the other is pure Brahman free from adjuncts.
+
+If the cognition belongs to the embodied self, does that self disappear through the cognition? If yes, nobody would labor at removing impressions of difference to obtain a cognition annihilating his own being. The destruction of the self is not the highest goal taught by the Upaniṣads. If no, how can the “I”-subject survive after the ego has allegedly been destroyed? The self precisely as “I” has already been established. One might assert that the individual character disappears while a bare knowing essence survives; but someone striving for liberation does not act on the thought “Let me disappear; let another consciousness, lacking me, remain.” A verse used to make this explicit states:
+
+> मयि नष्टेऽपि मत्तोऽन्या काचिज्ज्ञप्तिरवस्थिता । इति तत्प्राप्तये यत्नः कस्यापि न भविष्यति ॥
+
+“No one will strive for the attainment of some awareness other than himself that remains after he himself has perished.”
+
+If pure Brahman is the locus, does the cognition's location in Brahman truly exist or is it unreal? If real, genuine new differentiation has been admitted into pure Brahman, against the theory. If unreal, cognition's occurrence in Brahman must be imagined by ignorance, ego, or other imagined conditions; as long as that cognition and the illusion of its residence persist, ignorance remains to sustain them and cannot be completely abolished by the cognition. A suggested illustration would be two antagonists or mutually counteracting poisons destroying one another simultaneously. Yet no such strict mutual destruction has been observed for the cognitions involved, and there is no principle entitling its invention. If it is alleged to be the only available solution, our coherent account already supplies another course and should be preferred.
+
+“Thus” closes the whole sequence by recalling the many specific contradictions and failures of explanation established across the preceding verses. [End of verse 53: Impossibility of finding a locus for the alleged world-cancelling cognition.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 53 — The missing locus of the cognition that is supposed to remove illusion (scans 156–157)**
+
+The commentator now considers the *āśraya*, the supporting subject, of the liberating cognition in the doctrine of undifferentiated nonduality. There are two possible answers: either the individual self (*jīva*) is the subject that knows, or the entirely undifferentiated Brahman is the subject. Neither answer, he argues, is consistent with the doctrine under examination.
+
+First suppose that the individual self obtains the knowledge that the entire manifest world is unreal. According to the opponent's own account, that individual too is a construction of illusion. To know that **everything other than Brahman is false** is therefore to know, among other things, that this knower called “I” is false. How can such a self remain as the bearer of the very knowledge said to cancel his existence? When a snake is imagined upon a rope and the cognition “the snake is unreal” occurs, the imagined snake no longer retains its former standing. Similarly, when the thought “I myself am unreal” succeeds in its intended action, the imagined “I” cannot remain available as its own knowledge's enduring locus. Nor will an individual normally undertake exertion whose alleged final benefit consists in the extinction of the very one who undertakes it.
+
+The opponent might say that the individual is not utterly false in all respects, but Brahman-consciousness considered together with the limiting adjunct of the inner organ (*antaḥkaraṇa*). Only the adjunct is illusory. Upon its disappearance pure consciousness survives, so there is no destruction of consciousness itself. The response distinguishes survival of bare consciousness from survival of the particular aspirant: **what becomes of the person seeking liberation?** If the “I” who undertakes discipline and expects its fruit is no longer present, what is gained by that individual's undertaking the discipline? The promised benefit is no longer his.
+
+Suppose instead that undifferentiated Brahman is the actual locus of this liberating cognition. Is its being a cognizing subject real or unreal? If it is real, Brahman is qualified by the property of possessing that cognition, whereas the opponent denies all qualifications in Brahman. If it is unreal, neither the foundation nor purpose nor fruit of this imagined cognitive relation can be explained satisfactorily. A merely imaginary subjecthood does not establish the promised result. Accordingly, both alternatives leave the account defective.
+
+The commentator contrasts this with the self that is directly indicated by “I,” the *aham-artha*. It is this individual that engages in actions pertaining to this and the next world, receives their consequences, recognizes bondage, seeks release, performs the means of liberation, and ultimately obtains the fruit. Doctrines that deny the continuing reality of the “I,” whether the Buddhist doctrine of no self or a form of nondualism that abolishes the *aham-artha* at liberation, cannot adequately explain why a person would pursue the alleged destruction of himself. This completes verse 53.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.53 — What is the locus of the final cognition?**
+
+**Sanskrit mūla**
+
+> अन्त्यज्ञानस्य जीवः स्थितिपदमथवा केवलं ब्रह्म ते स्यात्  
+> आद्ये तेनैव बाध्यो न तदुपजनयेत्, धीस्थितौ किं ततोऽस्य ।  
+> अन्त्ये सत्या नृता वा तदधिकरणता, नाद्य इष्टः परस्मिन्  
+> तत्क्लृप्त्यादेरयोगः तदिह विमृशतां किं न दुष्टं त्वदिष्टम् ॥ ५३ ॥
+
+**English translation of the verse**
+
+“In your system, is the locus of the final cognition the jīva, or pure Brahman alone? In the first case, the jīva, being itself sublated by that very cognition, could not bring it about; and if consciousness remains after the jīva is gone, what benefit does that bring to him? In the second case, is Brahman's being the locus of that cognition real or unreal? The first is not acceptable to you; in the second, there is no basis for constructing such a locus-relation. Therefore, to those who examine the matter, what in your position is free from defect?”
+
+**English translation of the commentary**
+
+The previous verse examined the supposed result of the final knowledge. Svāmi now asks where that knowledge inheres.
+
+The Advaitin does not, like the Cārvāka, accept body, senses, or mind as the ultimate substrate of consciousness. Nor can the inner organ or *mahat* by itself serve as the enduring locus, since these are insentient and non-eternal. The likely candidate is therefore the consciousness qualified by the inner organ—that is, the empirical jīva as Advaita conceives it—or else pure Brahman.
+
+If the jīva is the locus of the final tattva-jñāna, a difficulty arises. On the Advaita account the empirical jīva itself is one of the constructions that the final cognition sublates. How can the very entity to be destroyed sustain and generate the cognition whose success consists in its own destruction? It is unreasonable to suppose that the jīva deliberately undertakes śravaṇa and the other disciplines in order to produce a cognition that abolishes him. If the impressions of difference are removed by the final knowledge and the empirical jīva disappears with them, the Upaniṣads have not taught that one's own annihilation is liberation.
+
+It does not help to say that the jīva disappears while pure consciousness remains. When the inner-organ adjunct projected by avidyā disappears, what remains, on the opponent's account, is pure consciousness, not the empirical jīva. Why would anyone strive for knowledge on the thought, “I shall perish, while a consciousness other than this empirical me will remain separately”? Such a person would have no motive to undertake śravaṇa, manana, and the other disciplines.
+
+Suppose, instead, that pure Brahman is the locus of the final cognition. Is the relation of being the locus (*adhikaraṇatā*) real or unreal?
+
+If it is real, two realities are admitted: Brahman and the real property or relation by which Brahman is the locus of the final cognition. This conflicts with strict Advaita.
+
+If that locushood is unreal, it must itself be projected through avidyā. But then, in order to project the cognition's inherence in Brahman, avidyā must still be present. As long as the final cognition, its locushood, and similar projected relations remain manifest, ignorance has not been completely removed and liberation has not been secured.
+
+Svāmi therefore closes with the rhetorical challenge: for one who carefully examines the matter, what part of the opponent's preferred account is not beset with difficulty?
+</details>

@@ -734,3 +734,159 @@ title = "002 अप्रत्यक्षः परात्मा"
 
 इतीश्वरस्य निर्बाधत्वम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.147. Nāyaka-sara, verse 2**
+
+**Mūla — Devanāgarī**
+
+> अप्रत्यक्षः परात्मा तदिह न घटते धातुरध्यक्षबाधो  
+> योग्यादृष्टेरभावान्न खलु न भवता स्वीकृतः स्वेतरात्मा ।  
+> तस्मिन्देहानपेक्षे श्रुतिभिर[धिगते]वसिते देहबाधान्न बाधो  
+> वेदेभ्यो नानुमानं न च पुरुषवचस्तिष्ठते बद्धवैरम् ॥ २ ॥
+
+**Translation of the verse**
+
+The supreme Self is not perceptible; hence there is no contradiction by perception in this matter, because an object fit to be seen has not gone unseen. Indeed you yourself accept selves other than your own. Once the bodiless Supreme is established by scripture, the absence of a body does not negate Him; no inference or human assertion can persist in hostility to the Vedas.
+
+**Translation of Vedānta Deśika's commentary**
+
+The objection is raised: “If some maker causes sprouts and other things to arise, why is he not seen? Consequently, just as the proposition that the sacrificial post is the sun is opposed by perception, scripture cannot teach a creator.” The author answers “the supreme Self is not perceptible.” Since no one perceives the self of another person, and because there is no case of an object properly available to sight being absent in the case of God, there is no contradiction by direct perception here. The word “here” refers to the production of such effects as *dūrvā* grass. He rejects the Cārvāka's question, “How can an unseen maker be established?” with “Indeed, not even you ...”. The point is that even those non-dualists who are partly materialists do not deny distinct selves. Those selves are distinct and not directly perceptible to one another; accordingly God, perceptible to Himself but not to others, cannot be denied on the ground that others do not see Him.
+
+If the opponent acknowledges other selves through inference, he must likewise acknowledge God through scripture, since the two means of knowledge are equally entitled to confidence and because the rejection of what is indirect would then also discredit inference. Among outright materialists, another person conceived as a modification of the elements may indeed be perceptible, yet he is not perceived as qualified by consciousness. If that qualification is established through some other means, why should God not be established similarly? Nothing invalidates such an admission. If it is replied that the other person is perceived as a body, that assumes one has already demonstrated that a self is nothing more than the body; if the self is known to differ from the body, the same difficulty applies to someone else's body.
+
+Suppose the objector tries an inference from absence of what must accompany an agent: every agent has a body, and no such body is perceived when a sprout arises. One cannot then evade the difficulty by supposing an imperceptible body, since we do not accept that sprout-production presupposes a body of that kind. Even if such a body were admitted, how could someone dependent upon bodily instruments be the Supreme Lord? Hence the words “when He does not require a body.” The absence of dependence on the body represents the broader point; revelation says:
+
+> पश्यत्यचक्षुः स शृणोत्यकर्णः । अपाणिपादो जवनो ग्रहीता ।
+
+‘He sees without eyes and hears without ears; without hands or feet He is swift and grasping.’ If instead someone argues that God acts in dependence on bodies, because scripture and tradition establish that every body is His, there is still no inference from an absent necessary condition: scripture establishes Him as embodied in precisely those substances appropriate to each effect.
+
+Another objection might rely on an inference such as “the disputed things are not made by an agent, since they do not arise from someone subject to karma.” The author replies “from the Vedas.” Where an authoritative revelation and an inference conflict, revelation can disprove the inference. Otherwise any super-sensible reality, including heaven and hell, could be eliminated by an ingenious inference; for instance: “The disputed act is not a means to happiness unmixed with pain, because it is a means, like sinful action.” The corresponding reasoning can be applied in other cases. Besides, an inference accepted by Naiyāyikas and others as proving God could equally be used to defeat or counterbalance the proposed negative inference. The question whether an inference has or lacks a condition that rules out the opposite case is the same on each side.
+
+Someone next claims that the tradition of Kapila, a primordial seer who has achieved perfection, cancels the teaching of Brahman as the cause. The words “nor a human statement” reply to this. The rule about contradictory texts has already established that, when a remembered tradition conflicts with the eternal faultless Veda, the tradition is to be rejected. Otherwise what would stop the teachings of Buddhists and others from overriding the entire Veda? If it is said that those latter teachings might originate in error, that doubt applies equally to Kapila's. “The Sāṅkhya teacher is omniscient and perfectly trustworthy,” the opponent asserts. No: even one who has attained a form of comprehensive knowledge through yogic absorption may at times be mistaken owing to differences in karma. Nor is there any valid proof that he is omniscient. It has therefore been said:
+
+> कपिलो यदि सर्वज्ञः कणादो नेति का प्रमा । तावुभौ यदि सर्वज्ञौ मतभेदः कथं भवेत् ॥
+
+‘If Kapila is omniscient, what proof establishes that Kaṇāda is not? And if both are omniscient, how can their doctrines differ?’
+
+One may cite:
+
+> ददृशुः कपिलं तत्र वासुदेवं सनातनम् ।
+
+‘There they beheld Kapila, the eternal Vāsudeva,’
+
+and say that Kapila, being established as an incarnation of the intrinsically omniscient and supremely compassionate Lord, must be trusted. The same reasoning would also favour the Buddha. If the reply is that Buddha was merely entered and employed by the Lord, that can likewise be said of Kapila, without contradiction. Otherwise it becomes unavoidable to attribute a desire to deceive demons and others to the Lord who inspired the Buddha and similar teachers. Moreover He Himself says in a passage beginning:
+
+> मोहयिष्यामि मानवान् ।
+
+‘I shall delude human beings.’ Consequently even a sage's utterance, being a humanly communicated statement, must be interpreted without opposing the Veda. Those Mīmāṃsakas who deny God have likewise no secure foundation and are to be assisted by those acquainted with the Upaniṣads.
+
+The final verse says:
+
+> य एवं स्यादसर्वज्ञः सर्वज्ञं न स बुध्यते । इति ब्रुवाणाः सार्वज्ञ्यं लभन्तां तन्निषेधतः ॥
+
+‘Let those who say “Whoever is not omniscient cannot apprehend an omniscient being” themselves become omniscient through that very denial [if they can].’ Thus concludes the demonstration that nothing valid contradicts God's existence (verse 2).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 2 — Invisibility does not disprove the Supreme (scans 180, 182–183; duplicated source)**
+
+The opponent proposes that if the Supreme existed as maker of the world, he would be visible; since he is not visible, he does not exist. The commentator rejects the inference because **nonperception is proof of absence only where perception would have been appropriate**. An object concealed in darkness is not shown to be nonexistent merely because no one sees it. Similarly, one cannot infer that there is no Supreme Lord from lack of direct sensory apprehension unless it has first been established that the Lord should be an object of ordinary sensory perception.
+
+The experience of self-consciousness itself makes the limitation familiar. Each person knows his own inward awareness, but does not directly perceive another person's inward awareness in precisely the same first-person manner. Even an opponent who equates the individual with a conscious body cannot deny that he fails to apprehend another person's consciousness as he apprehends his own. Thus that opponent already admits subjects whose consciousness is not directly present to his own awareness. The Lord's existence cannot be excluded by a supposed rule that all real consciousness must be visible to everyone.
+
+A further objection alleges that a creator requires a body, tools, and physical effort, and that the Lord's lack of an ordinary body makes creation impossible. Scripture, however, describes the Supreme as accomplishing creation by divine resolve without dependence on a body and tools of the sort required by a finite craftsman. **Inference or human testimony that conflicts with properly understood revealed teaching** cannot independently veto its distinctive account of a transcendent maker. This is not a demonstration that every inference is false; it is the rejection of an inference founded on empirical limitations which have not been shown to characterize the Lord. Verse 2 concludes.
+
+**Source-order note:** One scan of printed page 172 appears before printed page 171, and another scan repeats printed page 172. The text of the duplicated page is rendered once in its correct conceptual position. Repetition in the source is not counted as new translated content.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.2 — Perception, inference, and human testimony cannot refute the scripturally known Lord**
+
+**Sanskrit mūla**
+
+> अप्रत्यक्षः परात्मा तदिह न घटते धातुरध्यक्षबाधः  
+> योग्यादृष्टेरभावात् न खलु न भवता स्वीकृतः स्वेतरात्मा ।  
+> तस्मिन् देहानपेक्षे श्रुतिभिरधिगते देहबाधान्नबाधः  
+> वेदेभ्यो नानुमानं न च पुरुषवचः तिष्ठते बद्धवैरम् ॥ २ ॥
+
+**English translation of the verse**
+
+The Supreme Self is not an object of sense perception; therefore no perceptual sublation of the Creator is possible here, since there is no non-apprehension of something fit to be perceived. Nor is it true that even you do not admit selves other than your own. When scripture has established Him as one who does not depend upon a body, the absence of a body does not refute Him. Neither inference nor human testimony can stand when locked in conflict with the Veda.
+
+**English translation of the commentary**
+
+The previous verse stated that the Lord of all is established by scripture. In this verse Svāmi explains that Īśvara cannot be rejected by reasoning.
+
+**Syntactical explanation.** **परात्मा**, the Supreme Self, a self other than oneself, is **अप्रत्यक्षः**, not an object of the senses. Therefore, **योग्यादृष्टेरभावात्**, because there is no qualifying non-apprehension (*yogyānupalabdhi*), **धातुः अध्यक्षबाधः**, a perceptual sublation of the Creator, **इह न घटते**, cannot occur in this matter of creation. It is not the case that **भवता**, by you, the Cārvāka, **स्वेतरात्मा**, a self other than yourself, is not admitted at all. When **तस्मिन्**, that Lord, has been known **श्रुतिभिः**, through the Vedas, as **देहानपेक्षे**, one who does not depend on a body, **देहबाधात् न बाधः**, the absence of a body cannot refute Him. In opposition to **वेदेभ्यः**, the Vedas, neither **अनुमानम्**, inference, nor **पुरुषवचः**, the statement of a human author, can **तिष्ठते**, stand, when **बद्धवैरम्**, set in direct hostility to them.
+
+**Question.** We admit Īśvara as the agent who produces a sprout from a seed, yet He is not known through the senses. In that case, saying “Īśvara creates sprouts, oceans, mountains, and the like” seems comparable to a statement such as **आदित्यो यूपः**, “the sacrificial post is the sun,” which identifies things that are plainly distinct.
+
+**Answer.** Selves other than one's own are not directly perceived. This is accepted by everyone. We directly apprehend the self present in our own body as “I,” but we do not see the self of another person. Similarly, because Īśvara is other than us, He too is not seen by us. For perception to establish that He does not exist, there would have to be *yogyānupalabdhi*, the non-apprehension of something that is otherwise fit to be perceived.
+
+When an object is the kind of thing that can be perceived, and all the conditions required for its perception other than the object's own presence are available, its non-apprehension can ground a perceptual judgment that the object is absent. Such non-apprehension is called *yogyānupalabdhi*. No perception of the form “Īśvara is absent” can arise, because Īśvara is not an object that is intrinsically available to ordinary sense perception. The conditions needed to see Īśvara with the eye are absent. Hence perception cannot establish His non-existence.
+
+**Question.** In ordinary experience there is no agent who is imperceptible to the senses. How can Īśvara, who is imperceptible, be admitted as an agent?
+
+**Answer.** The Cārvākas who raise this question admit many selves. They themselves must accept that selves other than their own are not directly perceived by them. What contradiction, then, is there in admitting an Īśvara who is likewise not directly perceived by them?
+
+**Question.** But the Cārvākas do not admit a self distinct from the body at all. If the body itself is the self, the selves of others are directly perceived as their bodies. In that case, is not their question reasonable - namely, that an agent such as Īśvara too ought to be perceptible?
+
+**Answer.** At the very beginning of the Jīva-sāra Svāmi established that the body is not the self. Therefore the Cārvāka too must admit a self distinct from the body. Once many selves are admitted, the fact that Īśvara is not directly perceived by others cannot be taken as proof of His non-existence.
+
+**Question.** An agent requires a body. If Īśvara is the maker of effects such as sprouts and oceans, He must have a body. But He has no body. Since the body required for producing oceans and the like is absent, it follows that there is no such creator. If one says instead that Īśvara is the creator and has a body that is imperceptible to others, then, if He depends upon a body in order to create the ocean and the rest, in what sense is He truly Īśvara?
+
+**Answer.** Scripture declares:
+
+> पश्यत्यचक्षुः स शृणोत्यकर्णः अपाणिपादो जवनो ग्रहीता ।
+
+“He sees without eyes; He hears without ears; without hands and feet He swiftly acts and grasps.”
+
+Bhagavān creates all effects without depending upon a material body or sense organs. His sovereignty is therefore not compromised. Indeed, when Īśvara is established by the Veda, He is established precisely as an agent who does not require such a body. There is no contradiction.
+
+**Question.** But the Veda says that all things are Bhagavān's body. Moreover, is it not Bhagavān together with all conscious and insentient entities who is the cause of the universe? How then can one say that Īśvara creates without depending on a body?
+
+**Answer.** Scripture establishes the Lord qualified by subtle conscious and insentient entities as the cause of the world. Since this very mode of existence belongs to Īśvara as He is scripturally established, there is no contradiction. Īśvara does not depend on a fleshly body in the manner of a potter. Hence His lordship is not impaired. He eternally possesses all conscious selves and all insentient entities as His body. It is therefore also incorrect to say that He first has to acquire or depend upon them as external aids in order to create. The question “How can one without a body possess agency?” consequently does not arise in the relevant sense.
+
+**Question.** Could not inference establish the non-existence of Īśvara? One might argue: “Disputed entities such as the ocean and mountains are not produced by an agent, because they are not produced by beings subject to karma.” If karmically bound selves are not their makers, one would have to posit an agent not subject to karma; but one who is not subject to karma is not an agent. Therefore oceans and the like arise without a creator. The inferential form is given as:
+
+> विगीतम् अकर्तृकम् कर्मवश्याजन्यत्वात्
+
+“The disputed object is without an agent, because it is not produced by one subject to karma.”
+
+Would this not prevent Īśvara from being established as creator?
+
+**Answer.** The Veda is the primary authority. An inference that contradicts it cannot stand. The Veda establishes Īśvara both as beyond subjection to merit and demerit and as creator. An inference opposed to this cannot negate His agency. Otherwise, one could similarly attempt to cancel heaven, hell, and other realities known from scripture by constructing some inference against them. For example, one might infer that no means available in the world produces pleasure completely unaccompanied by pain, although scripture teaches heaven as precisely such pleasure. Hence opposition from inference has no force against the Veda.
+
+**Question.** But the doctrine that Brahman is the cause of the world conflicts with Kapila's āgama. In the Sāṃkhya system Kapila does not assign causal status to Brahman; he assigns it to prakṛti. How, then, can Brahman's causality be established from the Veda?
+
+**Answer.** The Veda is intrinsically free from defect. When conflict arises, Kapila's smṛti is what is sublated. It is wrong to say, “Kapila is omniscient, so error cannot be the source of his teaching.” Kapila is not omniscient; error is possible for him. Mīmāṃsā establishes that when Śruti and Smṛti conflict, Śruti is to be followed.
+
+Svāmi cites:
+
+> कपिलो यदि सर्वज्ञः कणादो नेति का प्रमा ।  
+> तावुभौ यदि सर्वज्ञौ मतभेदः कथं भवेत् ॥
+
+“If Kapila is omniscient, what proof is there that Kaṇāda is not? And if both are omniscient, how can their doctrines differ?”
+
+Kaṇāda, founder of the Vaiśeṣika doctrine, is also a sage. On what ground could one declare him non-omniscient while declaring Kapila omniscient? If both were omniscient, their mutually contradictory doctrines could not differ as they do: Kapila makes prakṛti the cause of the universe, while Kaṇāda makes atoms the cause. Hence neither is omniscient. Inference and the statements of sages that conflict with the Veda therefore cannot reject the Īśvara whom the Veda establishes as creator.
+
+Another verse is also given:
+
+> य एवं स्यादसर्वज्ञः सर्वज्ञं न स बुद्ध्यते ।  
+> इति ब्रुवाणाः सार्वज्ञ्यं लभन्तां तन्निषेधतः ॥
+
+“Those who say, ‘One who is non-omniscient cannot know an omniscient being,’ may themselves obtain omniscience by virtue of their very denial of Him!”
+
+The objection is this: if all individual selves are non-omniscient, then an individual self cannot know the omniscient Bhagavān. If he knew the Supreme Self endowed with omniscience, would he not thereby become omniscient? Since he is non-omniscient, how can an omniscient Īśvara ever be established for us?
+
+The reply is that, if one does not know the omniscient Īśvara, how can one deny that such an omniscient Īśvara exists? If one knows Him sufficiently to deny Him, His existence as the object under discussion is already conceded; if one does not know Him, the denial is groundless. Thus there is no obstacle to the establishment of the omniscient Lord.
+
+At the end of the verse the form **तिष्ठते** is used rather than the ordinary **तिष्ठति**. It carries the sense “is able to stand” or “has the strength to remain.” The less common form is used to convey this special nuance.
+</details>

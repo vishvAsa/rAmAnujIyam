@@ -167,3 +167,70 @@ title = "031 आरब्धं रूपभेदैरवयवनियतै
 इति [[सर्वमध्यर्थं|सर्वम् अप्य् अर्थं]] समुच्चित्य निगमितवान् ॥  
 इति अतिरिक्त-चित्र-रूपादि-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.391. Guṇa-sara, verse 31**
+
+**Mūla — Devanāgarī**
+
+> आरब्धं रूपभेदैरवयवनियतैश्चित्ररन्यत्तु रूपं  
+> काणादाः कल्पयन्तः क्व तदिति कथयन्त्वंशतस्तद्विकल्पे ।  
+> नांशेष्वेतत्तदिष्टं न च तदभिहितः कश्चिदंशीति तूक्तं  
+> स्वाधारव्यापकत्वं सुगममिह तथा स्पर्शगन्धादिचैत्र्यम् ॥ ३१ ॥
+
+**Translation of the verse**
+The followers of Kaṇāda imagine a further “variegated color” produced from different colors individually fixed in the parts. Let them say where it resides. If they locate it in the parts, it is neither present there nor acceptable to their own doctrine; nor, as already shown, is there a separate whole to bear it. The pervasion of its own basis by each color is easy to explain; the same applies to variegation in touch, smell, and other qualities.
+
+**Translation of Vedānta Deśika's commentary**
+Some philosophers suppose that, besides the white, black, and other colors already recognized, there is an additional kind of color called “variegated.” He reports their theory with **“Produced from different colors.”** Then he presents a dilemma: **“Where does it exist?”** Does the variegated color supposedly produced by the colors of the component parts exist in those parts themselves or in the possessor of those parts, a separate composite whole? He refutes the options with **“Not in the parts.”** The Kaṇāda school does not itself accept that the variegated color is present in the constituent parts; those parts already possess their own colors, which do not cease to exist. Their account must therefore locate the new variegated color in the supposed whole. But that will not work either, because the supposed whole over and above its parts has already been refuted. If one asks how the different colors grounded in component portions of cloth can extend throughout their bearers, that difficulty is easily resolved on our account: there is no separately existing cloth over and above its portions, and each color pervades the particular portion in which it resides. **“Likewise”** extends the reasoning to touch, taste, and smell. Ordinary statements that something has a variegated touch, taste, or smell refer to the diversity of such qualities in its component portions. There is no justification for inventing an unprecedented additional touch, taste, smell, or color. Thus the extra category of variegated color and similar alleged qualities is rejected.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 31 — Against a separate composite or variegated color**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> आरब्धं रूपभेदैरवयवनियतैश्चित्रमन्यत्तु रूपं काणादाः कल्पयन्तः क्व तदिति कथयन्त्वंशतस्तद्विकल्पे ।  
+> नांशेष्वेतत्तदिष्टं न च तदभिहितः कश्चिदंशीति तूक्तं स्वाधारव्यापकत्वं सुगममिह तथा स्पर्शगन्धादिचैत्र्यम् ॥ ३१ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Vaiśeṣikas who posit one extra variegated color produced from distinct colors in different constituent parts must explain where precisely that new quality exists. It cannot be confined to the parts if they deny it there; nor is a new whole established merely by naming it. A quality’s pervasion of its own substrate, along with diversity of touch and smell, provides an adequate account.
+
+
+The Vaiśeṣika proposes *citra-rūpa*, an additional variegated color produced from differently colored parts of a composite whole. The author asks where this additional color exists. Does it exist separately in each constituent part, or in an independently existing total whole?
+
+It does not exist separately in each part; each part has its own determinate color, and the proposed new variegated quality would not be that part's distinct original color. If it is placed in a whole over and above its parts, the answer depends upon the further Vaiśeṣika thesis that there is a substantive whole entirely distinct from its constituents. That thesis was rejected earlier. On the accepted account the colored parts form the composite; there is no additional independent bearer requiring a further all-over variegated color.
+
+**Objection.** Color is said to pervade its substrate, unlike a conjunction that may occur at a limited place. If a cloth has differently colored parts, no single color pervades the cloth. Must one not admit a separate variegated color in the whole to avoid making the cloth entirely colorless?
+
+**Reply.** This difficulty arises only if an additional whole distinct from its colored parts is first assumed. On the accepted view, each color belongs appropriately to the part that supports it and pervades that support in the relevant sense. The entire cloth is not colorless simply because its components have different colors. Likewise, things composed of parts with different tactile or olfactory qualities do not require new substances called “variegated touch” and “variegated smell.” The Vaiśeṣikas themselves do not consistently posit such compounded qualities, so the demand for an additional *citra-rūpa* is unnecessary. The examinations of sound, touch, visible form, taste, and smell are thereby concluded; no further special question about taste is raised here.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.31 — There is no separate “variegated color” quality**
+
+**Sanskrit mūla**
+
+> आरब्धं रूपभेदैरवयवनियतैश्चित्रमन्यत्तु रूपम्  
+> काणादाः कल्पयन्तः क्व तदिति कथयन्त्वंशतस्तद्विकल्पे ।  
+> नांशेष्वेतत्तदिष्टं न च तदभिहितः कश्चिदंशीति तूक्तम्  
+> स्वाधारव्यापकत्वं सुगममिह तथा स्पर्शगन्धादिचैत्र्यम् ॥ ३१ ॥
+
+**English translation of the verse**
+
+The Vaiśeṣikas imagine a separate “variegated color” produced in a whole from distinct colors fixed in its parts. Let them say where this supposed color resides. They do not admit it in the parts, while the distinct whole in which they place it has already been rejected. On our account each color simply pervades its own support; the same explanation easily accounts for variegation in touch, smell, and other qualities.
+
+**English translation of the commentary**
+
+Vaiśeṣikas enumerate seven kinds of color and include *citra-rūpa*, variegated color, as a separate quality. When parts of different colors combine, they say, a new color called “variegated” arises in the composite whole.
+
+Svāmi rejects the extra quality. Does the supposed variegated color reside in the individual parts or in a whole over and above those parts? The Vaiśeṣika does not place it in the individual differently colored parts. But the separately existing *avayavin*, a whole distinct from the collection of parts, was already rejected in Jaḍa-dravya-sāra. Hence there is no independently established bearer in which the new “variegated color” could arise.
+
+The siddhānta takes “variegated color” simply to mean a collection of more than one color. Each individual color fully pervades its own particular supporting part. This does not violate the doctrine that a quality is *vyāpya-vṛtti*, wholly present throughout its own locus, because the relevant locus is the part in which that particular color resides, not a separately existing whole.
+
+The same analysis applies to variegation of touch, smell, and other sensible qualities. No new independent “variegated” quality needs to be posited over and above the multiple particular qualities present in their respective supports.
+</details>

@@ -278,3 +278,70 @@ title = "062 निर्दिष्टा व्युत्थितोक्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.287. Buddhi-sara, verse 62**
+
+**Mūla — Devanāgarī**
+
+> निर्दिष्टा व्युत्थितोक्तेर्विततिरिह कथा सा त्रिधा तत्र वादः  
+> कर्तव्यो मानतर्कैरभिमतिनियतैस्तत्त्वसिद्ध्यै विरागैः ।  
+> जल्पाख्याऽन्या जयार्था भवति कथकयोस्साधनाक्षेपवत्त्वे  
+> सैव प्रोक्ता वितण्डा त्यजति परमते साधनं तां द्विधैके ॥ ६२ ॥
+
+**Translation of the verse**
+The exchange of opposed statements has been defined here as a debate (*kathā*); it is threefold. *Vāda* seeks establishment of truth through accepted means of knowledge and reasoning and is conducted by those free from passion. *Jalpa* is another kind, pursued for victory when both disputants offer proofs and objections. *Vitaṇḍā* is that same contentious exchange when one participant abandons proof of his own thesis and merely attacks the other; some distinguish two kinds of it.
+
+**Translation of Vedānta Deśika's commentary**
+The author proceeds to describe the discourse which is the arena of a proponent's and opponent's contest, together with its varieties, beginning with “The exchange.” *Kathā* is verbal interaction between those maintaining contrary positions. It is threefold: *vāda*, *jalpa*, and *vitaṇḍā*.
+
+In *vāda*, the means used are authoritative cognition and hypothetical reasoning, embraced as genuinely warranted. Its purpose is establishing reality—knowledge of truth—and its proper participant is one free of personal attachment. The phrase “Another, called jalpa” gives its difference: its participant desires victory and, to that extent, is not dispassionate. When both sides put forward proofs of their own positions, their contest is *jalpa*. When one side supplies proof for its own position but the other takes refuge only in attacking it, the exchange is *vitaṇḍā*. Even the *vaitaṇḍika*, however, must substantiate his objection; without doing so his speech is mere babble. This explains “That same.” *Vitaṇḍā* is of the same contentious form as *jalpa*, except that one party relinquishes the presentation of a proof for his own doctrine.
+
+Some further distinguish dispassionate *vitaṇḍā* and victory-seeking *vitaṇḍā*. The meaning is as follows. A complete disputational undertaking has five aspects: establishing one's own position, attacking the other's, supporting one's proof, supporting one's refutation, and avoiding defects of expression. In a single exchange two speakers have standing as disputants. Two complete contributions by dispassionate disputants form *vāda*. Two complete contributions by victory-seeking disputants form *jalpa*. One half of a victory-seeking *jalpa*, namely the contribution which omits one's own positive proof, is victory-seeking *vitaṇḍā*. Similarly, one half of a dispassionate debate constitutes dispassionate *vitaṇḍā*. The shared feature justifying the latter name is that one participant is engaged in the discussion without offering a separate proof of his own thesis.
+
+Such dispassionate *vitaṇḍā* is actually observed. A teacher first states a position, the student raises a question supported by arguments, and the teacher, likewise employing sound arguments, answers and dispels the student's objection. Thus concludes the three forms of debate and their subdivisions (62).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 62 — The relevance of agreement in debate**
+
+The use of a consequence requires a shared starting point. If the adversary refuses to acknowledge every conceivable premise—including the possibility of meaningful words or valid inference—there is nothing upon which a rational argument addressed to him can operate. The reply must take into account both what has been established through means of knowledge and what the opponent admits. Recognition of an opposing position does not require accepting its whole theory, but the opponent cannot simultaneously invoke and repudiate the same rule whenever convenient.
+
+A neutral observer may mediate a debate if the participants disagree about a procedural rule. However, if even the observer refuses all shared principles, the discussion cannot be treated as a well-formed inquiry. The required agreement is not submission to a doctrine in advance; it is a minimal readiness to distinguish proof, refutation, and contradiction. The logical theory consequently passes from inference itself to the rules of formal debate.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.62 — Debate (*kathā*) is threefold: vāda, jalpa, and vitaṇḍā**
+
+**Sanskrit mūla**
+
+> व्युत्थितोक्तेर्विततिरिह कथा निर्दिष्टा सा त्रिधा स्यात्  
+> तत्र वादोऽभिमतिनियतैर्मानतर्कैर्विरागैस्तत्त्वसिद्ध्यै ।  
+> जल्पाख्यान्या कथकयोः साधनाक्षेपवत्त्वे जयार्था  
+> सैव त्यक्तस्वसाध्या परमते साधनं त्यजति चेत् वितण्डा ॥ ६२ ॥
+
+**English translation of the verse**
+
+A sustained exchange of opposed assertions is called *kathā*, philosophical controversy, and it is threefold. *Vāda* is undertaken by dispassionate parties for ascertainment of truth through pramāṇas and tarka accepted by both sides. *Jalpa* is another form, aimed at victory, in which both disputants establish their own thesis and attack the other's. When that same contest for victory abandons establishment of one's own thesis and is confined to attacking the opponent, it is called *vitaṇḍā*.
+
+**English translation of the commentary**
+
+*Kathā* is regulated philosophical disputation, carried on according to agreed rules. Svāmi here states its three principal forms: *vāda, jalpa,* and *vitaṇḍā*.
+
+*Vāda* is inquiry undertaken for the sake of truth. The participants do not enter with attachment to victory or hatred of the opponent. They reason using pramāṇas and forms of tarka accepted in the discussion, seeking *tattva-siddhi*, ascertainment of reality. Inquiry between a teacher and student can be of this kind.
+
+*Jalpa* is competitive disputation for victory. Each side establishes its own position and refutes the opponent's position, employing proofs and objections within the agreed rules.
+
+*Vitaṇḍā* is also directed toward victory, but the *vaitaṇḍika* does not undertake to establish an independent thesis of his own. He confines himself to attacking the opponent's position. The Nyāya-sūtra defines it as:
+
+> प्रतिपक्षस्थापनाहीनो वितण्डा
+
+“Vitaṇḍā is controversy lacking establishment of a counter-thesis.”
+
+Some distinguish two kinds of vitaṇḍā, one used merely to win and another used instrumentally in the protection of truth. The śāstra-writers compare jalpa and vitaṇḍā, properly employed, to a thorn fence around a growing plant: they can protect an already established truth from hostile attacks even though their immediate form is competitive.
+</details>

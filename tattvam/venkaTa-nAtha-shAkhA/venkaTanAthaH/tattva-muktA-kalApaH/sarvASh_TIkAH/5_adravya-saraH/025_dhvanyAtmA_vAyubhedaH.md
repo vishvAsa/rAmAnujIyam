@@ -121,3 +121,70 @@ title = "025 ध्वन्यात्मा वायुभेदः"
 विस्तरस् त्व् अन्यत्रानुसन्धेयः ॥  
 इति वर्णानित्यत्वम् ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.385. Guṇa-sara, verse 25**
+
+**Mūla — Devanāgarī**
+
+> ध्वन्यात्मा वायुभेदः श्रुतिविषयतयाऽपाठि तौतातिताद्यैः  
+> तद्वत् पञ्चाशदेते समकरणतया वर्णिताः किं न वर्णाः ।  
+> तैव्र्यादिर्वर्णधर्मो नियत इति यथादर्शनं स्थापनीयं  
+> स्पर्शादौ चैवमिष्टं तदिह न सुलभा द्रव्यता नित्यता च ॥ २५ ॥
+
+**Translation of the verse**
+Kumārila and others have taught that audible noise is a particular form of air apprehended through hearing. Why should not phonemes too, apprehended through the same faculty and associated with the same articulatory conditions, be understood in the same way? Differences of loudness and the like should be regarded, as experienced, as properties of phonemes themselves. The same kind of explanation is accepted for tactile properties. Accordingly phonemes are not independently substantial or eternal.
+
+**Translation of Vedānta Deśika's commentary**
+The author offers an additional criticism of those who attribute both substantiality and eternity to articulate sounds. Even **Kumārila and others**, invoked as proponents of those attributes, have explained that **noise** (*dhvani*) is simply a modification or variety of **air** perceived through hearing. If so, why not regard the approximately **fifty phonemes** as modifications of air in the same manner? They are grasped by the **same faculty**, and arise through related operations of the palate and other articulatory organs.
+
+Moreover, the qualities of **intensity, loudness and softness** belong to the actual phonemes, in accordance with the distinctions made by experience. There is no sufficient reason to relegate all such variations to extraneous manifesters and declare the sounds themselves wholly unaffected. Comparable distinctions are acknowledged with respect to **touch**: a minute irritating contact causes pain, whereas the contact of fire produces burning. Their different effects follow from the different properties of the contacts, not merely from an arbitrary transferred quality.
+
+If the sound that is called noise is a **condition of air**, what fundamentally distinguishes the syllabic sound from it so as to force a radically different status? A *state* has previously been defined as an **adventitious and inseparably established property**. The phonemes, being such states of air, are neither independent substances nor eternally unalterable entities in their own right. An account that bestows on them both separate substantiality and eternality is therefore unsupported. The fuller treatment of the controversy is to be consulted elsewhere. Thus concludes the rejection of phonemic eternality (25).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 25 — Articulated sound can be understood as a condition of air**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> ध्वन्यात्मा वायुभेदः श्रुतिविषयतयाऽपाठि तौतातिताद्यैः तद्वत् पञ्चाशदेते समकरणतया वर्णिताः किं न वर्णाः ।  
+> तैव्र्यादिर्वर्णधर्मो नियत इति यथादर्शनं स्थापनीयं स्पर्शादौ चैवमिष्टं तदिह न सुलभा द्रव्यता नित्यता च ॥ २५ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Kumārila and others treat noise as a variety of air because it is heard. On that reasoning why should the fifty phonemes, apprehended by the same organ, not likewise be included? Loudness and other determinations may be associated with a phoneme as perception warrants, just as with tangible qualities. Separate substantiality and eternality are not easily established from these grounds.
+
+
+The teaching associated with Kumārila recognizes *dhvani* as a mode or condition of air that is apprehended by hearing. A polemical epithet formed by replacing certain consonants in the name Kumārila is mentioned in the commentary as a mocking expression used by adversaries; it is not presented as a substantive philosophical argument.
+
+If audible *dhvani* is a modification of air, why should the recognized articulated phonemes not likewise be conditions of the relevant material support? The alphabetic forms are many—traditionally fifty letters are discussed—but that number does not prove their independent substantiality. Their audible presentation depends upon the production and arrangement of the corresponding conditions. A state of a substance is not by itself another substance, and its occurrence does not have to be eternal.
+
+Loudness, softness, and similar distinctions should be admitted where experience places them: they characterize the audible forms presented, not merely an imagined set of externally located signs that leaves every utterance identical. **Objection.** If intensity and mildness are attributes of sounds, do they not make the sounds themselves substances, since a substance is that which supports attributes? **Reply.** The same manner of speech occurs with touch: one says “a sharp touch” or “a gentle touch,” yet no one therefore makes touch a separate substance. A sensory quality can itself be determinately described in different ways without every descriptive aspect demanding a new self-subsistent bearer. The opposing inference from loudness to substantiality is therefore unsound. Sound is neither proved an independent substance nor proved intrinsically eternal.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.25 — Dhvani and phonemes are neither substances nor eternal**
+
+**Sanskrit mūla**
+
+> ध्वन्यात्मा वायुभेदः श्रुतिविषयतयापाठि तौतातिताद्यैः  
+> तद्वत् पञ्चाशदेते समकरणतया वर्णिताः किं न वर्णाः ।  
+> तैव्र्यादिर्वर्णधर्मो नियत इति यथादर्शनं स्थापनीयम्  
+> स्पर्शादौ चैवमिष्टं तदिह न सुलभा द्रव्यता नित्यता च ॥ २५ ॥
+
+**English translation of the verse**
+
+The followers of Kumārila say that *dhvani* is a particular form of air because it is heard. But then why are the fifty phonemes, apprehended by the very same organ, not likewise called forms of air? According to experience, intensity and similar features must be admitted as properties of the phonemes themselves, just as gradations are admitted in touch and other qualities. Hence neither substantiality nor eternity is easy to establish for sound.
+
+**English translation of the commentary**
+
+The Kumārila school distinguishes *dhvani* from the eternal phoneme and treats the audible sound-wave or noise as a particular modification of air. Svāmi asks why the same reasoning should not make the fifty phonemes from *ka* onward modifications of air as well, since they too are apprehended through the ear.
+
+Experience shows gradations such as loudness, softness, intensity, and weakness in sounds. These should be accepted as real properties of the sounds in which they are experienced rather than shifted away to an unrelated bearer merely to protect the hypothesis of eternal phonemes. In the same way, different degrees and varieties are directly admitted in touch and other sensible properties when experience presents them.
+
+Once this is recognized, the Mīmāṃsaka attempt to secure both substantiality and eternity for phonemes loses its basis. Sound is better understood as a non-substantial, changing state or quality of an appropriate substance.
+</details>

@@ -941,3 +941,229 @@ title = "018 सत्त्वासत्त्वद्वयाख्यद�
 
 [[इत्यमत्|इत्य् असत्]]-ख्याति-[[भगः|भङ्गः]] ॥ १८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.243. Buddhi-sara, verse 18**
+
+**Mūla — Devanāgarī**
+
+> सत्त्वासत्त्वद्वयारव्यद्वयविरहचतुष्कोटिमुक्तं च तत्त्वं  
+> व्याघाताद्यैर्विधूतं न यदि तव कथं सप्तभङ्गीनिषेधः ।  
+> तुच्छालीकादिशब्दाः क्वचन सति परं क्वाप्यसत्त्वे प्रवृत्ता  
+> वन्ध्यापुत्रादिशब्दैर्भजति च समतां विध्यलीकादिवादः ॥ १८ ॥
+
+**Translation of the verse**
+
+The proposed reality that is exempt from all four alternatives—existence, nonexistence, both existence and nonexistence, and neither—is overturned by contradictions and the other defects. If it is not, how can you reject the Jain sevenfold predication? Words such as “void” and “unreal” are applied to something that exists somewhere but is absent in another respect, or else to what is absent; the proposal of a positively asserted unreality is on the same footing as expressions such as “the son of a barren woman.”
+
+**Translation of Vedānta Deśika's commentary**
+
+The doctrine that everything other than cognition, though wholly absent, appears as existing has already been rejected. Now the view that even cognition is of that kind is refuted, beginning with “existence and nonexistence.” Its adherents say:
+
+> न सन्नासन्न सदसन्न चाप्यनुभयात्मकम् ।  
+> चतुष्कोटिविनिर्मुक्तं तत्त्वं माध्यमिका विदुः ॥
+>
+> “Reality is neither existent, nor nonexistent, nor both existent and nonexistent, nor of a nature excluding both; the Mādhyamikas know reality as released from the four alternatives.”
+
+Their intention is this. If a thing were genuinely existent it could never be corrected as false. It would exist at all times, in all places, and in every manner, since it cannot forsake its own nature. If it were nonexistent it could not appear; it could never exist at any time or place or in any manner. The conjunction of existence and nonexistence is impossible, since it combines the faults of both alternatives and contradicts itself. Nor can the exclusion of both be maintained, for it is alleged to encounter the same difficulties as the conjunction. Thus everything, freed of all four alternatives, appears without any substratum through the power of conventional manifestation. That alone, they say, is the ultimate truth and the essence of the Omniscient One's teaching. Instructions about momentariness and other doctrines are then offered gradually, by the analogy of a mendicant's foot advancing, to raise hearers of different abilities towards that understanding.
+
+But does the defender of this theory assert the truth of his own position, the cognition apprehending it, his scripture, the reasoning based on that scripture, his philosophical conclusion, and his victory in debate, or not? If he does, the claim that everything is false contradicts his scripture and his own declaration. If he does not, what is gained by objecting to his theory? He might reply that, when our view is not refuted, it will be established. Not so: mere failure to state an objection does not establish a proposition for which no supporting evidence has been given.
+
+If he says that his position, its evidence, and the rest are admitted as **conventionally true**, neither are they more established than the opponents' conventionally asserted positions. If he alleges some specific feature by which his own position, though similar in some respect, corrects all others, we ask what makes one of two opposed claims correct or correcting when there is no difference in their strength. Perhaps, he says, negation is stronger than affirmation, because it presupposes the affirmative proposal and is therefore later. But where both arise equally from conventional illusion, their temporal or logical order proves nothing. Otherwise our later negation “There is no reality exempt from the four alternatives” would uproot his doctrine. Or why not privilege the earlier affirmation as it arises before an opposing thought? If the negating thesis is beginningless, then an affirming thesis can equally be maintained as beginningless; neither is posterior in the required sense.
+
+His assertion that a real thing must exist in **every** mode to avoid abandoning its nature is also false. The nature of a given thing is established precisely as conditioned by certain states, places, times, and circumstances. There is no contradiction in that. If such distinctions were refused, the very apprehension of a thing's nature would become impossible, and the opponent's inference could not get started. The proposed consequence that a nonexistent object must likewise be nonexistent in every conceivable respect is refuted in the same manner. He may say that this rule is established in the example of a hare's horn; but the absence of pots and other things under other spatial and temporal conditions prevents establishing the alleged universal rule. If the opponent confines the argument to the special emptiness of a hare's horn, we do not accept that the world's being absent in some respect places it in that extreme class. Moreover the feature used as the ground and the nonexistence inferred from it would no longer be sufficiently distinguished.
+
+Thus the inferences “Whatever is nonexistent is utterly nonexistent, as a hare's horn; the disputed object is nonexistent,” and “What does not exist before and after does not exist in between, as a sky-flower; the present world is like that” have their foundations destroyed.
+
+Another argument says that such relative properties as shortness and length, smallness and greatness, difference and nondifference, if truly intrinsic, must be independent of anything else; if dependent on another thing, they cannot be intrinsic natures. The emptiness of a sky-flower, they add, would not depend on comparison with something else. We reject this. Observation establishes, among things, different kinds of nature—some relative and some independent—and these cannot simply be denied.
+
+A further verse of the opponent says:
+
+> बुद्ध्या विविच्यमानानां स्वभावो नावधार्यते ।  
+> अतो निरभिलप्यास्ते निःस्वभावाश्च देशिताः ॥
+>
+> “When things are analytically distinguished by thought, their intrinsic nature cannot be determined; consequently they are declared inexpressible and without an intrinsic nature.”
+
+This too fails: if the very *non-ascertainment* of their intrinsic nature cannot itself have an ascertainable intrinsic nature, the reverse conclusion follows and the proposed inference dissolves. With all these stated and unstated objections in view, the author says “destroyed by contradiction and the like.” He adds in another verse:
+
+> सर्वथाऽनुपपत्तेश्चेत्येवं सूत्रयता स्फुटम् ।  
+> सर्वदोषाकरत्वं च पक्षस्यास्य प्रदर्शितम् ॥
+>
+> “In stating that it is wholly impossible to account for, the aphorist clearly exhibited how this doctrine is a mine of every defect.”
+
+And likewise:
+
+> अविद्यां विश्वजननीमर्धपञ्चमरूपिणीम् ।  
+> निवृत्तिपञ्चमाकारां कल्पयन्तोऽप्यधःकृताः ॥
+>
+> “Those who imagine a world-generating ignorance in four-and-a-half forms, and a fifth form in its cessation, are likewise brought low.”
+
+[The supplied reading of the last hemistich is damaged; the translation follows the probable sense without silently repairing the Sanskrit.]
+
+An opponent objects that contradiction and similar faults are themselves unreal, for they also fail under the proposed alternatives of being and nonbeing, and so cannot disprove this doctrine. The author replies, “If not, how can you reject the sevenfold predication?” The Jain theory of sevenfold predication represents other rival positions as well. You yourself reject those positions by contradictions and similar difficulties. If those same considerations do not count as defects in your view, why would they count in a rival's? You cannot consistently dismiss other schools by the very reasoning you refuse to allow against yourself.
+
+The opponent next asks whether words such as “void” have any established meaning. He cannot say they have none. Are they established for the disputed world or in some other setting? If for the world itself, he has assumed the Mādhyamika use he wishes to establish. If elsewhere, he can try to infer the world's emptiness from those other instances. The author responds “Words such as ‘void’.” These words—*tuccha*, *alīka*, *mithyā*, *anṛta*, and the like—are used either of an entity that exists in one locus but is absent from another or, in the proper context, of what does not exist. When applied to an existing object, their usage is conditioned by its being the counterpositive of an absence residing somewhere else, or by a superadded contextual determination; they do **not** invariably convey an unqualified, universal denial. Their ordinary employment therefore leaves no ground for the opponent's radical conclusion.
+
+Some divide unreality into **affirmative unreality** and **negative unreality**. The former, they say, is the world under dispute; the latter is the son of a barren woman and similar impossibilities. “On a footing with terms such as ‘barren woman's son’” rejects this distinction. Even “barren woman's son” is not employed solely to convey a bare denial, as the illustrative sentence shows:
+
+> एष वन्ध्यासुतो याति शशशृङ्गधनुर्द्धरः ।  
+> मृगतृष्णाम्भसि स्नातः खपुष्पकृतशेखरः ॥
+>
+> “Here goes the barren woman's son, carrying a bow of hare's horn, bathed in mirage-water, wearing a garland made of sky-flowers.”
+
+Conversely the world is not spoken of solely through affirmative descriptions: there are negations, many in kind and form, applied to it, and the opponent himself denies it in every way. The proposed distinction cannot therefore be upheld. What does the opponent obtain through this special classification? If he replies that it accounts for diverse linguistic practices, our rejection of the classification is equally capable of accounting for the practice without accepting the invented category.
+
+Alternatively, the expression “affirmatively unreal” (*vidhy-alīka*) is itself incapable of communicating the intended object, because its components are incompatible; the same is true of the proposed parallel expression “negatively unreal.” The affirmative component would indicate **something**; the unreal component would negate anything of that nature. How can their coordinate application convey the required single referent? Even if words can occasion awareness of what is altogether nonexistent, as in the statement
+
+> अत्यन्तासत्यपि ज्ञानमर्थे शब्दः करोति हि ।
+>
+> “A word can indeed produce an awareness of an object that is absolutely nonexistent,”
+
+the object of “affirmatively unreal” is no more established than that of “barren woman's son,” and hence the particular conclusion remains unsupported. “And the like” in the verse also includes the expressions “conventional truth” and “truth for purposes of ordinary dealings.”
+
+What is **conventional truth** (*saṃvṛti-satya*)? Is convention or concealment itself truth, or is there some truth associated with convention? Not the first, if convention means something false: “conventional” and “true” could not be predicated of the same thing in that sense. The point is made in this verse:
+
+> संवृतेर्न तु सत्यत्वं सत्यभेदः कुतो न्वयम् ।  
+> सत्या चेत् संवृतिः केयं मृषा चेत् सत्यता कुतः ॥
+>
+> “Convention cannot simply be truth. How then is this division of truth possible? If convention is real, what does ‘convention’ mean? If false, whence does its truth arise?”
+
+If “convention” itself means something real, the opponent violates his own doctrine and can no longer make it responsible for the world's false appearance. The second interpretation—some genuine thing connected with convention—also fails, because a real entity does not become unreal merely by association with another thing. Something of one kind does not lose its kind simply by being joined to a thing of another kind.
+
+Perhaps the “conventionally true” is actually false, yet appears as real under a concealment of its falsity. But then the proponent has accepted the ordinary kind of appearance of a thing as otherwise, dependent on failure to distinguish; there is no room for the additional theory of appearance he sought to establish. The same refutes the suggestion that convention just means illusion and conventionally real means a false object appearing true because of that illusion.
+
+Suppose instead that “conventionally real” is truth superimposed upon convention, which acts as its substratum, as silver is said to be superimposed upon nacre. Then the opponent abandons the thesis that error arises **without any substratum**. If he says this substratum requirement is abandoned only in the case of convention itself, why invent convention as a four-alternative-defying substratum of the world when one could invoke the same special possibility directly for the world? Besides, convention cannot qualify as the substratum here: no one observes it independently in some determinate form, as nacre is observed.
+
+For the same reason, convention cannot be represented as superimposed on another convention, for no sequence or collection of independently manifested conventions is observed. If they form a temporal series, earlier conventions can at most be **causes** of later conventions; they cannot be their substrates, since they do not exist at the same time. One does not observe present silver superimposed on nacre after the nacre has perished. If the conventions do not form a series and are all beginningless, they are not first invented in awareness and there is no reason to seek an additional substrate for them. No one seeks another substratum for genuine silver in a shop, which has not been imagined as an overlay.
+
+An account comparing conventional reality to the tufts of hair seen by someone with diseased eyes is also empty. There is no evidence establishing a special defect called “convention” comparable to distance, nearness, resemblance, defective eyesight, or cataracts. If the opponent infers it because otherwise unreal objects could not appear, is this convention supposed to reveal those objects **without itself appearing**, or while itself appearing? If without appearing, it is not dependent for its existence upon being apprehended and is therefore in danger of being genuinely real. If it appears, the hypothesis is contradicted by everyone's failure to perceive this separate entity; the opponent himself experiences no such convention directly.
+
+If it is said that the convention inferred to explain false appearances can itself illuminate the world, there is mutual dependence. Its appearance is inferred from the appearance of the unreal world, while the world's appearance is said to depend upon that inferred convention. Moreover how was it established in the first place that the appearance of an unreal thing must require just this defect? If by analogy with accepted cases of error, why does the opponent not also postulate the observed substratum, resemblance, an affected sense-organ, and the other factors of those cases? If he replies that these would themselves have to be imagined, why invent an additional company of conventions and defects at all? He could equally assert the world to be imagined **without dependence** on them. In that event “conventional truth” would remain an empty expression.
+
+Nor can “practical truth” (*vyāvahārika-satya*) establish the intended thesis. Whatever compound-analysis is chosen, there is no demonstration that the reality of something known in practical life must be denied. “Practical” is not a synonym for “false.” If it were, the coordinate predication of “practical” and “true” would be contradictory; if they refer to distinct entities, no conclusion about the thing's falsity would follow. Nacre associated with supposedly illusory silver does not itself become unreal merely through that association.
+
+Alternatively, the opponent may invoke the maxim that verbal conceptualization follows words but has no real object, and call what is imagined by language-guided transactions “practically true.” This fails because the experienced world is known through perception and inference as well as words; it is not a mere verbal fabrication. One may concede in a restricted way that a hare's horn is linguistically imagined, but then the conclusion would perversely place the **hare's horn** among practical truths, rather than the entities perceptually established—opposite to the opponent's intention, since he himself excludes what is absolutely nonexistent or merely apparent from practical reality.
+
+Finally, a reality that is not ultimately real must on this theory appear **as ultimately real** if it is to motivate action; otherwise practical engagement with it is unexplained. But that is once again appearance of a thing as otherwise. If it cannot be avoided, what is gained by introducing a different theory of appearance? Thus ends the refutation of the four-alternative-free view and its doctrine of conventionally real appearance (verse 18).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 18: Rejection of cognition without a supporting object**
+
+> **सत्त्वासत्त्वद्वयाख्यद्वयविरहचतुष्कोटिमुक्तं च तत्त्वं**  
+> **व्याघाताद्यैर्विधूतं न यदि तव कथं सप्तभङ्गीनिषेधः ।**  
+> **तुच्छालीकादिशब्दाः क्वचन सति परं क्वाप्यसत्त्वे प्रवृत्ताः**  
+> **वन्ध्यापुत्रादिशब्दैर्भजति च समतां विध्यलीकादिवादः ॥ १८ ॥**
+>
+> **Translation.** The thesis of a reality free from the four alternatives—existence, nonexistence, both, and neither—is refuted by contradiction and related faults. If it is not, how can you reject the sevenfold predication? Terms such as “empty” or “unreal” have their application to the presence of something in one setting and its absence in another; a proposal such as affirmative unreality stands on a level with the expression “son of a barren woman.”
+
+The author rejects the Madhyamika Buddhist theory presented here as the appearance of what is utterly nonexistent. The claim is that no entity in the world is existent, nonexistent, both, or neither; reality transcends all four positions. If even supposedly real things have that status, what reality could silver appearing in a shell possess? On this theory what never exists anywhere nevertheless appears. The view, designated here as *atyanta-khyāti* or *niradhiṣṭhāna-khyāti*, cognition without a supporting substratum, is dismissed because it is self-contradictory.
+
+The Madhyamika advocates emptiness and declares “Everything is empty.” Emptiness alone is said to be ultimate, yet incapable of description. If it were described as existent, it would be brought within a determinate category and hence would not be indescribable. The same difficulty is said to follow from calling it nonexistent, both, or neither. Therefore it is placed beyond the four alternatives. On this reasoning assertions of existence and nonexistence are not ultimately true, and shell-silver is of the same kind. But the difficulties of contradiction already pointed out in the preceding discussion apply to this account too.
+
+The verse asks: if contradiction is not a defect here, how can the Madhyamika reject the Jain doctrine of sevenfold predication (*saptabhaṅgī*)? The Madhyamika does reject it. That objection shows that contradiction cannot simply be ignored when it arises within the Madhyamika's own assertions.
+
+**Question.** What, then, are words such as “empty,” “unreal,” and “null” supposed to mean?
+
+**Reply.** Such expressions are appropriately employed of a thing that exists at some place or time when its nonexistence at another place or time is being indicated. Their application therefore depends on something whose presence or absence is in question. They do not, by themselves, establish wholly indeterminate entities such as the horn of a hare.
+
+**Verse 18, concluding discussion, and Verse 19, opening objection**
+
+The opposing side argues that expressions such as “there is nothing” can signify absolute negation without identifying any particular thing, place, or time. Against this, the Siddhāntin maintains that the expression “is absent” immediately invites the questions: What is absent? Where? At what time? Negation cannot be understood without reference to a counterpositive and relevant circumstances. Even ordinary expressions such as “There is nothing” or “Nothing is present” state the absence of whatever happens to be in the speaker's field of concern, not the annihilation of every conceivable subject.
+
+If one actually negated everything, what would remain of the speaker and the listener? Consequently universal negation is not a possible act of meaningful discourse. If emptiness alone were reality, even the ordinary opposition between “is” and “is not” could not be sustained.
+
+Another reply offered is that, since everything in the world is false, everything finally falls under negation; but falsity may be distinguished into *vidhy-alīka* (“affirmative unreality”), which appears in affirmative form, and *niṣedhālīka* (“negative unreality”), which appears as a negation. On this explanation, silver displayed in a shop belongs to the first class and silver appearing in a shell to the second. It is alleged that practical speech therefore remains possible.
+
+The author rejects the distinction. The word *alīka* signifies what does not exist. What appears positively as an existing entity cannot be assigned to an intrinsically nonexistent class without contradiction. The term *vidhy-alīka* would then be comparable to “the son of a barren woman.” If falsity simply means nonexistence, the alleged positive existence of such a false object is as impossible as the existence of a barren woman's son. Hence the appeal to emptiness fails.
+
+> **व्याघातातिप्रसङ्गौ प्रमितिपरिभवे मानतोऽमानतो वा**  
+> **मानान्मानस्य सिद्धौ स्वतदितरपरित्राणमेकप्रवृत्त्या ।**  
+> **साधीयानेष पन्थाः समयिभिरखिलैरर्थ्यतां सार्थनीत्या**  
+> **नो चेदुच्छिन्नलोकव्यवहृतिनियमाः कामचाराः कथाः स्युः ॥ १९ ॥**
+>
+> **Translation.** Denial of valid cognition, whether by a valid means of knowledge or by something that is not one, incurs contradiction or excessive consequence. If one valid means is established by another, the same procedure safeguards that and its counterpart. This is the better way; let all disputants accept it on rational grounds. Otherwise, with the rules of ordinary intercourse destroyed, disputes become arbitrary speech.
+
+**Objection.** Is a means of valid cognition (*pramāṇa*) established by another means of valid cognition, or by something which is not one? In the first case a further pramāṇa seems to be required to prove the second, then a third to prove that, and so on without end (*anavasthā*). In the second case, how could an invalid means of cognition establish a valid one? If the distinction between valid and invalid means cannot itself be established, no object can be proved by a pramāṇa at all. The opponent uses this dilemma to argue that emptiness is the ultimate reality.
+
+The reply begins by observing that denial of pramāṇa through a pramāṇa undermines the very means on which the denial depends; denial through what is not a pramāṇa lacks any authority. Thus the attempt to defeat valid knowledge by these alternatives does not establish universal emptiness. **[The Kannada discussion of verse 19 continues in the following scan.]**
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.18 — The Madhyamika four-cornered negation collapses under its own contradictions**
+
+**Sanskrit mūla**
+
+> सत्त्वासत्त्वद्वयाख्यद्वयविरहचतुष्कोटिमुक्तं च तत्त्वं  
+> व्याघाताद्यैर्विधूतं न यदि, तव कथं सप्तभङ्गीनिषेधः ।  
+> तुच्छालीकादिशब्दाः क्वचन सति परं क्वाप्यसत्त्वे प्रवृत्ताः  
+> बन्ध्यापुत्रादिशब्दैर्भजति च समतां विध्यलीकादिवादः ॥ १८ ॥
+
+**English translation of the verse**
+
+If a reality exempt from the four alternatives—being, non-being, both, and the absence of both—is not rejected by contradiction and similar defects, how can you reject the Jaina sevenfold predication? Words such as “void,” “false,” and “unreal” are used of something that exists in one respect or place while being absent in another; they do not establish sheer nothingness. And expressions such as “positively unreal” fare no better than expressions such as “son of a barren woman,” being internally incongruous.
+
+**English translation of the commentary**
+
+The previous verse criticized the Advaita attempt to explain the production of an indefinable illusory silver. The present verse turns to the Madhyamika Buddhists, the nihilists who say that reality is neither existent, nor nonexistent, nor both, nor neither. Svāmi rejects this “freedom from the four alternatives.”
+
+The Buddhist schools are commonly listed as Vaibhāṣika, Sautrāntika, Yogācāra, and Madhyamika. Of these, the Madhyamika is the principal nihilist, and some regard this as the Buddha's ultimate doctrine.
+
+Their position is summarized in the verse:
+
+> न सत् नासत् न सदसत् नचाप्यनुभयात्मकम् ।  
+> चतुष्कोटिविनिर्मुक्तं तत्त्वं माध्यमिका विदुः ॥
+
+“The Madhyamikas understand reality as neither existent, nor nonexistent, nor both existent and nonexistent, nor of the nature of neither; it is free from the four alternatives.”
+
+They argue: if the world were *sat*, real, it would have to exist always, everywhere, and in every respect, and could never be contradicted by a cognition of non-existence. But the world is not like that; therefore it is not *sat*. If it were absolutely *asat*, it could neither arise nor be cognized; but the world is cognized. Therefore it is not *asat*. It cannot be both, because mutually contradictory properties cannot coexist in one thing. Nor can it be neither, because the absence of being and the absence of non-being are themselves opposed. Therefore reality is a “void” beyond all four alternatives, appearing through the force of *saṃvṛti*.
+
+Svāmi answers that the view defeats itself. Is the Madhyamika thesis, the cognition of that thesis, the scripture that teaches it, the reasoning used to defend it, and the resulting determination of reality itself true or false? If these are true, then the thesis “everything is unreal” has already been abandoned. If they are false, why should anyone be affected by a false doctrine and its false refutations? A false position does not refute our own.
+
+The Madhyamika may reply that the doctrine is *saṃvṛti-satya*, conventionally true, and hence not simply false.
+
+But if “conventionally useful” is merely another way of saying that it is not ultimately true, the problem remains. Moreover, according to the Madhyamika, our own doctrine too would be conventionally true. What then is the decisive difference?
+
+The Madhyamika says: if reality is admitted, it must be reality in every respect, otherwise its very nature as reality is impaired.
+
+The reply is that we predicate properties in a regulated way according to place, time, and other conditions. One and the same object is observed to possess different properties in different places and times. Therefore admitting reality does not entail that every property must exist everywhere and always.
+
+Similarly, admitting non-existence does not entail non-existence at every time and place. A pot exists while it is present and becomes nonexistent after its destruction. Thus being and non-being can both be predicated of the same thing under different temporal conditions. The reasons offered for denying both *sat* and *asat* therefore fail.
+
+The Brahmasūtra **सर्वथानुपपत्तेश्च** rejects this Madhyamika doctrine: in every respect the nihilistic position is beset with impossibility. The same defects also apply, says the commentator, to Advaitins who claim that avidyā is not truly real and is removed by knowledge of reality.
+
+Svāmi's own verse is cited:
+
+> अविद्यां विश्वजननीमर्धपञ्चमरूपिणीम् ।  
+> निवृत्तिपञ्चमाकारां कल्पयन्तोऽप्यतः क्षताः ॥
+
+“Those who imagine avidyā, mother of the universe, as possessing a half share of the fifth mode and as having cessation as a fifth characteristic, are struck down by the same defects.”
+
+The intended point is that Advaita describes avidyā as neither real nor unreal. The fourfold negations—absence of reality, absence of unreality, absence of unreality qualified by reality, and absence of reality qualified by unreality—produce a quasi “fifth” status reminiscent of Madhyamika emptiness. Advaitins further assign to avidyā properties such as defectiveness, beginninglessness, concealment of Brahman, production of manifold illusions, and finally cessation through true knowledge. In this respect, they too approximate the nihilistic structure, so the criticisms of Madhyamika apply to them as well.
+
+The Madhyamika replies that the contradictions alleged by the Vedāntin are themselves unreal; only a real defect could damage their system.
+
+Svāmi answers: if so, why do you criticize the Jaina *syādvāda* on the ground that it produces mutual contradiction and contradiction with one's own words? The same alleged impossibilities occur in your position. If every defect can simply be called unreal, your own doctrine is never established either.
+
+Another discussion concerns words such as **तुच्छ**, **अलीक**, **असत्**, “void,” “false,” “nonexistent.” Do these words denote something or nothing? If they denote the world as the Madhyamika understands it, the doctrine has already admitted a describable object. If they denote something else, that other case can be examined as the example for how such language works.
+
+Svāmi's answer is that these words do not denote the Madhyamika's absolute void. They are ordinarily used when something that exists in one place or respect is absent in another. Words such as **अलीक**, **मिथ्या**, and **अनृत** are applied when a real item is superimposed where it is not present; they do not denote a thing utterly absent at all times and in all places. This is explained more fully in works such as the *Adhikaraṇasārāvalī* under the causal discussion.
+
+The Buddhist then distinguishes two kinds of unreality: an unreality that appears positively, such as this world, and an unreality that occurs only as the object of negation, such as a barren woman's son.
+
+Svāmi replies that even “son of a barren woman” is not only the object of a negation. One can utter **एष वन्ध्यासुतो याति**, “this son of a barren woman is going,” as a syntactically affirmative sentence. In actual cognition, entities can become objects of affirmation or negation under different aspects. Thus the Buddhist division is not coherent.
+
+The expression **विध्यलीक**, “affirmatively unreal,” is itself incongruous: **विधि** presents something positively, whereas **अलीक** denies its reality. Combining them is like saying “a wise fool.” The word **आदि** in the verse also includes such expressions as *saṃvṛti-satya* and the Advaitin's *vyāvahārika-satya*. *Saṃvṛti* suggests unreality while *satya* means truth; the compound is therefore unstable if the terms are taken in the radical Madhyamika sense.
+
+Svāmi cites a verse attributed to Kumārila Bhaṭṭa's *Ślokavārttika*:
+
+> संवृतेः न तु सत्यत्वं सत्यभेदः कुतोन्वियम् ।  
+> सत्यं चेत् संवृतिः केयम्, मृषा चेत् सत्यता कुतः ॥
+
+“Convention cannot itself possess truth; how then is this a division of truth? If it is true, in what sense is it mere convention? If it is false, whence comes its truth?”
+</details>

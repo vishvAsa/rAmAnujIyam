@@ -321,3 +321,71 @@ title = "115 अन्यापोहस्तु गोत्वप्रभृ
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.475. Guṇa-sara, verse 115**
+
+**Mūla — Devanāgarī**
+
+> अन्यापोहस्तु गोत्वप्रभृतिरिति तु नेदंतया तत्प्रतीतेरन्योन्यापोहबुद्ध्या नियतिरिति मिथस्संश्रयस्तत्प्रतीतौ ।  
+> विध्याक्षेपक्षमत्वाद्विषभसमतया बुद्धिनैयत्यसिद्धेश्शब्दार्थत्वादपोहो विमतिपदमिति व्याप्तिभङ्गादिदुःस्थम् ॥ ११५ ॥
+
+**Translation of the verse**
+Cowhood and the other universals are not mere exclusions of what is other, because they are apprehended positively as definite natures. If mutual exclusions must first be known to establish each other, there is reciprocal dependence. Positive opposite natures already determine the relevant distinctions without such inventions. The inference that every meaning is exclusion because it is a word-meaning lacks a universal concomitance.
+
+**Translation of Vedānta Deśika's commentary**
+Having stated the realist argument for universals, he rejects the Buddhist theory that the meaning of a generic word is merely exclusion (*apoha*). On that account cowhood amounts to the exclusion of non-cows and horseness to the exclusion of non-horses. But when one cognizes a cow or cowhood, the thing is experienced in a positive, affirmative way, as “this,” not merely as the absence of what is not a cow. Moreover, to know what counts as “non-cow” one must already know what a cow is, while to define cowhood wholly as exclusion of non-cows one would first need the very exclusion whose meaning is under discussion. The two depend on each other. Asked how the cognition “a cow is a cow” acquires its definite scope, Deśika points to the positively given, opposed characters involved. Horseness, as a determinate positive character incompatible with cowhood, helps demarcate cows from horses. In contrast, “non-cowhood” extends to indefinitely many unlike things; its indiscriminate breadth provides no positive account of the specific common nature of cows. There is therefore no need to postulate exclusion as the essence of universals once the real discriminating characters are acknowledged. Nor is the Buddhist inference sound: “Every meaning expressed by a word is an exclusion, because it is a word-meaning, like the meaning of ‘non-pot.’” The supposed universal relation is unestablished. The term *svalakṣaṇa* (“particular characteristic”) itself is not simply an expression for exclusion; this supplies a counterexample from the opponent's own vocabulary. Accordingly the theory of universals as mere exclusion fails.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 115 — The inadequacy of Buddhist exclusion (*apoha*)**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> अन्यापोहस्तु गोत्वप्रभृतिरिति तु नेदंतया तत्प्रतीतेरन्योन्यापोहबुद्ध्या नियतिरिति मिथस्संश्रयस्तत्प्रतीतौ । विध्याक्षेपक्षमत्वाद्विषमसमतया बुद्धिनैयत्यसिद्धेश्शब्दार्थत्वादपोहो विमतिपदमिति व्याप्तिभङ्गादिदुःस्थम् ॥ ११५ ॥
+
+**English translation of the root verse:** The Buddhist proposal that cow-ness and the like consist solely in excluding what is other fails, because such cognitions present a positive determination. Explaining each exclusion by knowledge of a reciprocal exclusion is circular. Negative exclusion presupposes a positive basis for usage, and the regulation of differing and similar cognitions is not thereby established. An inference establishing exclusion as word-meaning suffers from broken pervasion and other defects.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Another Buddhist proposal treats “cowness” as no positive shared character but the exclusion of non-cows, *anyāpoha*. On that view the word “cow” operates by eliminating horses and other things rather than by expressing a positive property.
+
+The reply begins with the character of the experience: cowness is apprehended as something positively predicated, not merely as the absence of horseness. If cowness must be understood through excluding horses, while horseness is understood through excluding cows, recognition risks mutual dependence. Neither exclusion can be definite unless the relevant counter-class has already been understood. The fact that language can also make statements such as “Only a cow is a cow” does not show that a negative exclusion is the primary referent of the positive noun. Restrictive particles in such speech presuppose the positive classifications they contrast.
+
+An inference that every word must signify an exclusion because certain negative expressions do so fails for lack of an invariable connection. Positive nouns and negative constructions have different functions. Consequently the occurrence of exclusionary speech does not displace the real positive features upon which ordinary identification rests.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.115 — Refutation of the Buddhist theory of exclusion (*apoha*)**
+
+**Sanskrit mūla**
+
+> अन्यापोहस्तु गोत्वप्रभृतिरिति तु नेदन्तया तत्प्रतीते-  
+> रन्योन्यापोहबुद्ध्या नियतिरिति मिथस्संश्रयस्तत्प्रतीतौ ।  
+> विध्याक्षेपक्षमत्वाद्विषयसमतया बुद्धिनैयत्यसिद्धे-  
+> श्शब्दार्थत्वादपोहो विमतिपदमिति व्याप्तिभङ्गादिदुःस्थम् ॥ ११५ ॥
+
+**English translation of the verse**
+
+Nor can cowhood and the like be merely the exclusion of what is other, for they are apprehended positively as “this.” If the exclusion of one thing is fixed through cognition of the exclusion of another, mutual dependence follows. Positive cognition is capable of excluding what is opposed, and the regularity of cognition follows from the positive object itself. The inference “word-meaning is exclusion because it is word-meaning” also fails through the breakdown of its alleged universal relation and related defects.
+
+**English translation of the commentary**
+
+Buddhist semantic theory often explains a class-term not by a real universal but by *apoha*, exclusion. “Cow,” on this view, means “not non-cow”; cowhood is nothing over and above the exclusion of everything that is not a cow.
+
+Svāmi rejects this. The cognition of a cow is positive: “this is a cow.” It does not first present a mere absence or exclusion. The positive form of the object is what appears, and that positive cognition is itself sufficient to exclude incompatible objects.
+
+A further difficulty is mutual dependence. If the exclusion of horse is understood only after horseness is understood, and horseness in turn is defined through the exclusion of non-horse, the analysis threatens reciprocal dependence. One cannot secure the determinate exclusion without already having the positive cognition whose content the theory was meant to explain.
+
+The Buddhist may respond with formulations such as “a cow alone is a cow,” but this does not establish that the content is pure negation. A positive property can itself exclude what is opposed to it; there is no need to convert the positive presentation into an independently real absence.
+
+Nor does the formal inference “all word-meanings are exclusions because they are word-meanings” possess a valid universal relation. Consider a term such as *prameya*, “knowable.” There is nothing outside the totality of knowable things that could serve as a positive counter-correlate whose exclusion constitutes its meaning. Thus the purported pervasion fails, along with the inference built upon it.
+
+Hence *apoha* cannot replace the positive basis of recurring cognition and linguistic usage.
+</details>

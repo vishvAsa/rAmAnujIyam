@@ -437,3 +437,149 @@ title = "011 आद्यं रामायणम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.156. Nāyaka-sara, verse 11**
+
+**Mūla — Devanāgarī**
+
+> आद्यं रामायणं तत्स च निगमगणे पञ्चमः पञ्चरात्रं  
+> सत्त्वोपज्ञं पुराणं मनुमुखमुनिभिनिर्मितं धर्मशास्त्रम् ।  
+> त्यक्तान्यो मूलवेदः कठपरिपठिता वल्लिकास्तापनीयं  
+> सौबालब्रह्मबिन्दुप्रभृतिकमपि नस्तत्परं तत्परत्वे ॥ ११ ॥
+
+**Translation of the verse**
+
+The ancient *Rāmāyaṇa*, that [*Mahābhārata*] which is honoured as the fifth among the Vedas, the *Pāñcarātra*, Purāṇas revealed in predominating sattva, codes of dharma composed by sages headed by Manu, the fundamental Veda concerned with no other deity, the *vallīs* recited in the *Kaṭha*, and the *Tāpanīya*, *Subāla*, *Brahmabindu*, and other Upaniṣads—all of these, in their principal purport, are devoted to His supremacy.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now points to the abundance of independent and unambiguous evidence supporting the preceding conclusion, starting with “ancient.” This means that the *Rāmāyaṇa* precedes even the codes of Manu and other authorities. The demonstrative “that” also recalls its widespread acceptance; “that [*Mahābhārata*]” has the same force. The epic's position as fifth within the Vedic corpus is indicated in:
+
+> वेदानध्यापयामास महाभारतपञ्चमान् ।
+
+‘He taught the Vedas with the *Mahābhārata* as their fifth.’ The authority of the *Pāñcarātra* in its entirety is established in the *Mahābhārata* and elsewhere and has also been demonstrated in the *Śārīraka*.
+
+“Sattva-inspired” describes the Vaiṣṇava and similar Purāṇas, originating from a predominance of the quality of sattva. This indicates their greater weight than the *Mātsya* and other texts classified as rājasa or tāmasa. By “sages headed by Manu” the author indicates Manu's superior authority, expressed in:
+
+> मन्वर्थविपरीता तु या स्मृतिः सा न शस्यते ।
+
+‘A remembered tradition that contradicts Manu's teaching is not commended.’
+
+“Rejecting other [deities]” means abandoning other deities and the prescribed duties peculiar to them. The “fundamental Veda” is the scriptural passage that underlies duties directed exclusively to this Lord. In the *Kaṭha-vallīs* we read:
+
+> विज्ञानसारथिर्यस्तु मनःप्रग्रहवान्नरः । सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् ॥
+
+‘The person whose charioteer is discerning knowledge and whose reins are the mind reaches the far end of the journey, the supreme abode of Viṣṇu.’ As this identifies Viṣṇu as the particular final goal, it follows that expressions such as “person” in those sections designate Viṣṇu as the One to be worshipped.
+
+The *Tāpanīya Upaniṣad* is concerned specifically with the Lord's incarnation as Narasiṃha. The *Subāla Upaniṣad* expounds repeatedly the supremacy of Nārāyaṇa. The *Brahmabindu Upaniṣad*, since it teaches contemplation through identifying oneself in thought with Vāsudeva by the declaration:
+
+> अहं वासुदेवः ।
+
+‘I am Vāsudeva,’
+
+also has Vāsudeva as its subject. The word “and so forth” includes the *Nārāyaṇa Upaniṣad* and others. To say that these are “devoted to His supremacy” means that their dominant intention is to establish the supreme status of Bhagavān (verse 11).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 11 — Scriptural witnesses to the supremacy of Nārāyaṇa (scans 192–193)**
+
+The commentator gathers several bodies of revered testimony. He names the **Rāmāyaṇa**, the ancient poem concerning the Lord's incarnation as Rāma; the **Mahābhārata**, traditionally called the fifth Veda; the **Pāñcarātra** scriptures; the *sāttvika Purāṇas* headed by the Viṣṇu Purāṇa; and the Dharmaśāstras attributed to Manu and other sages. These are not placed indiscriminately on the same evidential level as the root Veda; their force is understood in relation to the Vedic teaching whose purport they help unfold.
+
+The Veda itself contains special declarations in favor of Viṣṇu's supreme status, including praise of his highest station:
+
+> **तद्विष्णोः परमं पदम्।**
+>
+> “That highest abode of Viṣṇu.”
+
+The commentator further names Upaniṣadic works such as the *Nṛsiṃha-Tāpanīya*, which describes the supreme Brahman as assuming the Narasiṃha form, the *Subāla*, which speaks of one divine Nārāyaṇa, and the *Brahmabindu*, cited with a confession of identity in relation to Vāsudeva. The numerous passages, considered together with the central scriptural testimony, communicate that **Nārāyaṇa is the most exalted**. Their agreement is the significance of the author's enumeration; isolated extracts must be understood within their respective teaching contexts. This concludes verse 11.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.11 — Scriptural and traditional authorities that establish Nārāyaṇa’s supremacy**
+
+**Sanskrit mūla**
+
+> आद्यं रामायणं तत् स च निगमगणे पञ्चमः पञ्चरात्रम्  
+> सत्वोपज्ञं पुराणं मनुमुखमुनिभिर्निर्मितं धर्मशास्त्रम् ।  
+> त्यक्तान्यो मूलवेदः कठपरिपठिता वल्लिकास्तापनीयम्  
+> सौबालब्रह्मबिन्दुप्रभृतिकमपि नस्तत्परं तत्परत्वे ॥ ११ ॥
+
+**English translation of the verse**
+
+The primordial epic, the Rāmāyaṇa; that work celebrated as the fifth among the Vedas, the Mahābhārata; the Pāñcarātra; the Purāṇa discerned through sattva; the Dharmaśāstras composed by sages headed by Manu; the primordial Veda that excludes other deities; the Vallīs recited by Kaṭha; the Tāpanīya; and the Subāla, Brahmabindu, and other Upaniṣads - all these, for us, have their purport in that Nārāyaṇa and in His supremacy.
+
+**English translation of the commentary**
+
+Having explained in verses 5–10 that Viṣṇu alone is the Supreme Reality, Svāmi now uses four verses to identify the authoritative sources that reveal His supremacy and to show that these authorities are not sublated by contrary sources. In the present verse he lists texts that clearly establish Śrīman Nārāyaṇa as the Supreme Reality.
+
+**Syntactical explanation.** **आद्यं तत् रामायणम्**, that celebrated Rāmāyaṇa, renowned as the first *kāvya*; **स च निगमगणे पञ्चमः**, the Mahābhārata, celebrated as the fifth Veda among the body of Vedic revelation; **पञ्चरात्रम्**, the Śrī Pāñcarātra; **सत्त्वोपज्ञं पुराणम्**, the Śrī Viṣṇupurāṇa and related Purāṇic teaching known through the predominance of sattva; **मनुमुखमुनिभिः निर्मितं धर्मशास्त्रम्**, the Dharmaśāstras composed by Manu and other sages; **त्यक्तान्यो मूलवेदः**, the Ekāyana branch called the primordial Veda, which does not make other deities its principal subject; **कठपरिपठिताः वल्लिकाः**, the Kaṭha Vallīs transmitted by the sage Kaṭha; **तापनीयम्**, the Śrī Nṛsiṃha Tāpanīya Upaniṣad; and **सौबालब्रह्मबिन्दुप्रभृतिकमपि**, the Subāla, Brahmabindu, and other Upaniṣads - all these are **नः तत्परम्**, for us directed toward Him, **तत्परत्वे**, toward establishing the supremacy of that Nārāyaṇa.
+
+Svāmi here points to a wide range of authorities that teach Nārāyaṇa's supremacy. This verse is especially useful for those who wish to determine Viṣṇu as the Supreme Reality.
+
+1. **The Śrīmad Rāmāyaṇa.** It is famous as the first *kāvya*. The pronoun **तत्**, “that,” is used in the sense of something well known and celebrated. The statement
+
+> त्रातुं न शक्ता युधि रामवध्यम्
+
+“They are not capable, in battle, of protecting one who is destined to be slain by Rāma,”
+
+is to be remembered here: neither Brahmā, Rudra, Indra, nor the other gods can protect one whom Rāma has determined to destroy. Many other passages of the Rāmāyaṇa likewise make His supremacy clear.
+
+2. **The Mahābhārata.** Numerous statements establish Viṣṇu's supremacy, including:
+
+> मामेव ये प्रपद्यन्ते मायामेतां तरन्ति ते
+
+“Those who take refuge in Me alone cross over this māyā.”
+
+3. **The Pāñcarātra and the sāttvika Purāṇas.** The Pāñcarātra was taught by the Lord Himself and is well known to proclaim His supremacy. The phrase **सत्त्वोपज्ञम्** means, as Svāmi explains, “that which is known or discerned through sattva.” Purāṇas such as the Viṣṇupurāṇa are apprehended and valued by persons in whom sattva predominates. In the Śrī Viṣṇupurāṇa, hymns such as the praise of Bhūvarāha clearly teach Viṣṇu's supremacy. Moreover, Parāśara Maharṣi, the author of the Viṣṇupurāṇa, was blessed by great sages such as Pulastya and Vasiṣṭha so that he might arrive at a decisive determination of the Supreme Reality.
+
+4. **The Dharmaśāstras.** Manu-smṛti is praised in the statement:
+
+> मन्वर्थविपरीता तु या स्मृतिः सा न शस्यते
+
+“A Smṛti contrary to the teaching of Manu is not commended.”
+
+The Manu-smṛti and other Dharmaśāstra works teach Viṣṇu as the Supreme Reality. Near the beginning of Manu's work appears the declaration
+
+> नारायणः परोऽव्यक्तात्
+
+“Nārāyaṇa is higher than the unmanifest [prakṛti].”
+
+5. **The Ekāyana branch.** Ekāyana is a Vedic branch that forms the basis of the Pāñcarātra and is called the “primordial Veda.” Svāmi's expression is **त्यक्तान्यो मूलवेदः**, “the primordial Veda that leaves aside other [deities].” This branch does not center its teaching on other deities and their dependent religious disciplines; therefore the supremacy of Nārāyaṇa can be known there without ambiguity.
+
+6. **The Kaṭha Upaniṣad.** The Kaṭha Vallī decisively identifies the goal attained in liberation with Viṣṇu's supreme abode:
+
+> सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्
+
+“He reaches the end of the path - that supreme abode of Viṣṇu.”
+
+Thus it establishes His supremacy.
+
+7. **The Śrī Nṛsiṃha Tāpanīya Upaniṣad.** The objection that this Upaniṣad glorifies some other deity is incorrect. Its real subject is Śrī Nṛsiṃha. Although some sentences may superficially resemble passages concerning other deities, the principles of interpretation beginning with the analysis of the opening and concluding purport (*upakrama* and related criteria) show that the Upaniṣad's true purport is the supremacy of Śrī Nṛsiṃha. The commentator refers the reader to the *Pañcamatabhañjana* for this analysis.
+
+8. **The Subāla Upaniṣad.** This text repeatedly identifies the cause of the universe by the word “Nārāyaṇa,” for example:
+
+> एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्यो देव एको नारायणः
+
+“This Nārāyaṇa alone is the inner Self of all beings, free from evil, the divine God.”
+
+It is therefore direct evidence for Nārāyaṇa's supremacy.
+
+9. **The Brahmabindu Upaniṣad.** It contains the declaration
+
+> अहं वासुदेवः
+
+“I am Vāsudeva,”
+
+and thereby teaches Vāsudeva.
+
+10. **Other Upaniṣadic authorities.** The Nārāyaṇa Anuvāka, with its statement **नारायणः परः**, “Nārāyaṇa is supreme,” and the Nārāyaṇa Upaniṣad are likewise to be included among the relevant authorities.
+
+Thus there is abundant scriptural and traditional testimony for the conclusion that Śrīman Nārāyaṇa alone is the Supreme Deity.
+</details>

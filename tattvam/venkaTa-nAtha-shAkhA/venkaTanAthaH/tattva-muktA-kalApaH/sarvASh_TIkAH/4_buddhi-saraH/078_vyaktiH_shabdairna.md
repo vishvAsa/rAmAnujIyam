@@ -208,3 +208,74 @@ title = "078 व्यक्तिः शब्दैर्न"
 जाति-विशिष्ट-व्यक्ति-वाचिन इति ॥  
 इति [[आकविशब्दानां|आकृति-शब्दानां]] विशिष्ट-वाचित्वम् ॥ ७८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.303. Buddhi-sara, verse 78**
+
+**Mūla — Devanāgarī**
+
+> व्यक्तिः शब्दैर्न बोध्या यदि न खलु भवेदन्वितज्ञप्तिसिद्धिस्तच्छक्तिर्व्यक्तिमात्रे न च भवति यतः स्वोपलम्भादिबाधः ।  
+> धर्मो धर्मी च नैकं किमपि न च तयोर्भिन्नयोरप्यभेदस्तस्मात्तां तद्विशिष्टामभिदधति पदान्यन्यथा गत्यभावात् ॥ ७८ ॥
+
+**Translation of the verse**
+If words did not convey individuals, comprehension of qualified relationships could never occur. Yet words cannot have their power directed toward bare individuals alone, since this is defeated by apprehension and established usage. Property and bearer are not simply one, nor, though distinct, are they possessed of a mysterious identity-in-difference. Therefore words signify individuals qualified by the relevant properties: there is no other tenable account.
+
+**Translation of Vedānta Deśika's commentary**
+The opponent asks whether, if a word denotes a universal, it can still communicate a qualified object. The opening words “If the individual” give that objection, and “There would be no” provides the reply. A meaningful relation among things cannot be grasped without apprehension of individuals, since it is individuals that enter into such connections. If words communicated no individuals, comprehension of those relations would be impossible. Yet one cannot place a word's signifying power solely in the individual without its common property. Such a proposal contradicts the observed repeated application of a single expression to numerous individuals, among other facts of linguistic apprehension.
+
+The opponent may propose that property and property-bearer are a single thing, or that they are at once different and nondifferent. The verse separately rejects these options in “Property and bearer are not one” and “Nor is there identity of the two distinct things.” The conclusion is that the object of a word such as “cow” is an individual qualified by the universal of cowhood, because no other position accounts for linguistic practice.
+
+The meaning is that some expressions denote universals considered in isolation, for example “universal” and “generality.” Others designate individuals in abstraction, such as “individual” or “own nature.” A third class, including “cow” and “horse,” expresses individuals qualified by universals. Words of the third class must not be assimilated to the first two: their referents are qualified individuals. Thus concludes the determination that words for natural kinds signify qualified entities (78).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 78 — A word signifies a class-qualified individual**
+
+The author examines the scope of a general word such as “cow.” Does it signify the universal class-character, the individual animal, or the individual possessing the relevant class-character? Neither a wholly abstract universal severed from its instances nor an individual regarded without the distinguishing characteristic adequately accounts for ordinary comprehension.
+
+If the word denoted only an entirely separate universal, the particular cow to be brought, fed, identified, or described would not become known through the word. But if it signified only one individual without the recurring character, the same word could not regularly apply to many cows. A meaningful class-name is used for concrete individuals as qualified by the class-nature under which they are recognized. The class-character is not a detachable object floating independently of those individuals; it is understood in the qualified object.
+
+**Objection:** “The word might have different signifying powers for the class and for each individual.”
+
+**Reply:** Such multiplication is unnecessary and fails to show how the several contents form one intelligible designation. Ordinary use presents the individual under a class-determination. The relation of the distinctively characterized thing to its class is part of what is known. The signification of a class-word therefore must be understood through the individual as qualified rather than through two separate and unconnected meanings.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.78 — Words denote qualified individuals, not bare universals**
+
+**Sanskrit mūla**
+
+> व्यक्तिः शब्दैः न बोध्या यदि, न खलु भवेदन्वितज्ञप्तिसिद्धिः  
+> तच्छक्तिर्व्यक्तिमात्रे न च भवति, यतः स्वोपलम्भादिबाधः ।  
+> धर्मो धर्मी च नैकं किमपि, न च तयोर्भिन्नयोरप्यभेदः  
+> तस्मात् तां तद्विशिष्टामभिदधति पदान्यन्यथागत्यभावात् ॥ ७८ ॥
+
+**English translation of the verse**
+
+If words did not communicate the individual, cognition of a syntactically connected meaning could not arise. Yet their semantic power does not reside in the bare individual alone, because that would contradict direct experience and usage. Property and substratum are not simply one and the same, nor, being distinct, are they also somehow non-distinct. Therefore, there being no other satisfactory account, words denote the individual qualified by the relevant property.
+
+**English translation of the commentary**
+
+Having explained that Vedic names such as *Indra* can have established denotation, Svāmi now considers a Mīmāṃsā issue well known from the *Ākṛtyadhikaraṇa*: if a word such as *cow* primarily denotes the universal *cowhood*, how does verbal cognition present an individual cow qualified by that universal?
+
+If words denoted only universals and did not communicate individuals, a sentence could not generate cognition of a connected sentence-meaning. Syntactic connection (*anvaya*) belongs to the concrete individuals that participate in the relation described by the sentence; a bare universal such as cowhood does not itself perform the action expressed by the verb. If the individual were not included in the word's meaning, cognition of an individual as syntactically connected with the other sentence constituents could not arise.
+
+But it is equally wrong to say that a word denotes the bare individual alone. Our own experience and linguistic behavior contradict that. What we cognize and speak about through words such as “cow” is an individual characterized by cowhood. The universal is not absent from ordinary verbal cognition.
+
+Some schools attempt to solve the difficulty by declaring universal and individual identical, while certain Mīmāṃsakas maintain a relation of difference-and-non-difference between them. Such theories are rejected here. Property (*dharma*) and possessor of the property (*dharmī*) are not one undifferentiated thing, and two things that are genuinely distinct cannot simultaneously be absolutely non-different.
+
+The proper account is therefore that ordinary class-words denote a qualified individual, *jāti-viśiṣṭa-vyakti*: the individual together with its universal. Words may accordingly be classified into three broad kinds. Words such as **गोत्वम्**, “cowhood,” denote the universal abstracted as such. Words such as **स्वरूपम्** or **व्यक्तिः** can denote an individual as individual. Ordinary class-words such as **गौः**, “cow,” and **अश्वः**, “horse,” denote the individual qualified by the relevant universal. If words did not communicate such qualified entities, this threefold distinction in usage would collapse into only two types.
+
+The word **आकृति** in the Mīmāṃsā discussion is used in the sense of universal (*jāti*), as Kumārila says:
+
+> जातिमेवाकृतिं प्राहुः व्यक्तिराक्रियते यया
+
+“They call the universal itself ‘ākṛti,’ that by which the individual is characterized.”
+
+According to our siddhānta, the *Ākṛtyadhikaraṇa* establishes that the meaning of a class-word is the individual qualified by the universal. The fuller explanation is to be learned from discussions such as the *Ānandamayādhikaraṇa* in the *Śrutaprakāśikā*.
+</details>

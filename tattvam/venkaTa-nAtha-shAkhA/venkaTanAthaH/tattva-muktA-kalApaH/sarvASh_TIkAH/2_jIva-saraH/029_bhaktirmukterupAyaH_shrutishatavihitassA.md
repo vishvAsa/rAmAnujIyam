@@ -5732,3 +5732,143 @@ title = "029 भक्तिर्मुक्तेरुपायः श्र
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.99. Devotion as the liberating means (verse 29)**
+
+**Mūla — Devanāgarī**
+
+> भक्तिर्मुक्तेरुपायः श्रुतिशतविहितस्सा च धीः प्रीतिरूपा  
+> तभिष्पत्त्यै फलेच्छाद्युपधिविरहितं कर्म वर्णाश्रमादेः ।  
+> ज्ञानध्यानादिवाचां समफलविषया सैव युक्ता प्रतिष्ठा  
+> सामान्योक्तिस्समानप्रकरणपठिता पर्यवस्येद्विशेषे ॥ २९ ॥
+
+**Translation of the mūla**
+
+Devotion is the means of release enjoined in hundreds of scriptural statements, and it is a form of understanding constituted by love. For its attainment, the duties of caste and stage of life must be performed without limiting motives such as desire for separate fruits. Words denoting knowledge, meditation, and the like, when directed to the same result, rightly culminate in this devotion; a general designation occurring in the same context is determined by the specific designation present there.
+
+**Translation of the author's commentary**
+
+“The truth of dharma lies concealed in a cave”—how much more so the dharma of release! How then can anyone be liberated? “Devotion” determines the character of the means. The syntax is: devotion enjoined by hundreds of revealed statements is the means of liberation. But the accepted teaching says that Brahman-knowledge leads to release; the word “devotion” has other applications, as in statements describing eight kinds of devotion, and the verbal root *bhaj* is taught in the general sense of service. Inventing a special conventional meaning seems costly. “It too is understanding” answers that devotion's being a mode of knowledge does not conflict with its being Brahman-knowledge. “Consisting of love” gives the basis of the familiar word: love directed toward the supremely venerable is devotion, and love is a particular kind of cognition, as will be shown. The means is characterized elsewhere as:
+
+> स्नेहपूर्वमनुध्यानं भक्तिः ।
+
+“Devotion is sustained contemplation preceded by loving attachment.”
+
+Could rituals alone yield liberation, given the saying “Having drunk Soma, we became immortal”? “For its attainment” replies: since purely ritual duties yield perishable fruits, references to immortality in that setting must have another import. When those duties serve as auxiliaries of spiritual knowledge, statements linking them to liberation praise their role. This fits texts such as “Brahmins seek to know this through Vedic recitation,” which teach immediate assistance to the cultivation of knowledge. Here “fruit” in “fruit-desire” means goals such as heaven; without attachment to the results and the false claim of independent agency, appropriate ritual acts become limbs of a means to the result proper to the self. “And the like” includes other limiting conditions and motivations.
+
+But since scripture uses knowing, contemplating, and worshiping, perhaps these are optional alternative paths? “Words of knowledge” rejects arbitrary alternatives when the result is the same. If the several meanings can be reconciled, multiplying incompatible options would incur numerous interpretive faults. A single qualified person cannot reasonably be given alternative heavier and lighter injunctions for the very same identical end. Nor can the result have degrees like the rewards of different sacrifices. “Grounding” means that the single act is conveyed through the aspects denoted by each general word.
+
+The opponent cites:
+
+> यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥
+
+“To the great soul whose devotion to God is supreme, and whose devotion to the teacher is like that to God, these taught meanings shine forth.” This and “By devotion he knows me,” and Sañjaya's declaration “Having attained purity of disposition through devotion, I know Janārdana from scripture,” might suggest that devotion is only a cause of a distinct knowledge that leads to release. “The general statement” answers that devotion can yield knowledge at an earlier stage while also forming, in a matured form, the liberating knowledge itself. Thus scripture describes exclusive devotion as a means of knowing, seeing, and attaining. The cognition that finally reaches God has the distinguishing marks of devotion; general terms such as “knowing,” when placed beside the particular mode, refer to that same special cognition, as happens in ordinary interpretation of terms for ritual offerings and animals. [End of verse 29.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 29 — Loving contemplation (*bhakti*) as the means of liberation (scans 127–128)**
+
+After discussing eligibility for the highest aim, the author names its means. The many scriptural declarations, he argues, appoint *bhakti* as the means of liberation. Bhakti is not here a mere passing emotion; it is knowledge that has assumed the form of intense, steady love for the Supreme. Love of this kind arises through the faithful performance of the duties appropriate to one's station in life, provided those actions are undertaken without desire for rewards such as heaven and are offered for the pleasure of the Lord.
+
+The Upaniṣads sometimes speak of *jñāna* (knowledge), sometimes *dhyāna* (meditation), sometimes *upāsanā* (worshipful contemplation), *smṛti* (remembrance), or *darśana* (seeing). Does this mean that they teach several independent means of reaching the same highest result, or perhaps even different kinds of liberation? If these were unrelated paths producing distinct results, the supreme fruit might itself be subject to the inequality that marks ordinary results of ritual. That would compromise its status as the highest human good.
+
+Some proponents of nondualism distinguish higher liberation, obtained by direct vision, from lower liberation, obtained by various forms of meditation and worship. The present doctrine does not accept that distinction. Even passages teaching the supreme realization, including those concerning *bhūma-vidyā*, prescribe *upāsanā* as the relevant practice. The celebrated announcement in the Taittirīya passage is that a knower of Brahman reaches Brahman; it does not require identifying knowledge exclusively with a separate vision devoid of worship. If a general designation like “knowing” is to be determined by the context, the proper context is the loving and persistent meditation taught elsewhere.
+
+A rule of interpretation familiar from Mīmāṃsā is invoked: a general term used in a context that also teaches a specific mode can be understood through the specific mode. Accordingly “knowledge” and “meditation,” when found in the common discussion of liberation, culminate in the special knowledge that consists in devotion. Scriptural harmony is achieved by recognizing *bhakti* as this determinate form of cognition, cultivated through selfless and God-directed duty. This concludes verse 29.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.29 — Bhakti is the means to liberation**
+
+**Sanskrit mūla**
+
+> भक्तिः मुक्तेरुपायः श्रुतिशतविहितः सा च धीः प्रीतिरूपा  
+> तन्निष्पत्त्यै फलेच्छाद्युपधिविरहितं कर्म वर्णाश्रमादेः ।  
+> ज्ञानध्यानादिवाचां समफलविषया सैव युक्ता प्रतिष्ठा  
+> सामान्योक्तिः समानप्रकरणपठिता पर्यवस्येत् विशेषे ॥ २९ ॥
+
+**English translation of the verse**
+
+“Bhakti is the means to liberation enjoined by hundreds of scriptural statements, and it is a cognition whose form is loving affection. For its production, the duties belonging to varṇa, āśrama, and the like are to be performed free from limiting motives such as desire for their independent fruits. Bhakti itself is the proper culmination of words such as ‘knowledge,’ ‘meditation,’ and the like when they have the same object and the same result; for a general expression occurring in the same context culminates in the relevant specific form.”
+
+**English translation of the commentary**
+
+This and the next verse describe the nature of bhakti and establish it as the means to mokṣa.
+
+Bhakti is a special form of cognition. The traditional definition cited is:
+
+> स्नेहपूर्वमनुध्यानं भक्तिः
+
+“Bhakti is continuous contemplation preceded by loving affection.”
+
+When meditation is joined with love - or takes the form of love - it is the bhakti that serves as the cause of liberation.
+
+**Objection.** The Veda says:
+
+> अपाम सोममृता अभूम
+
+“We drank Soma; we became immortal.”
+
+Does this not show that performance of varṇāśrama duties and Vedic rites themselves produce liberation?
+
+**Reply.** Ritual action that functions as an auxiliary to upāsanā contributes to liberation through that upāsanā; it is not an independent direct means. Scripture elsewhere teaches that ordinary karmas produce perishable results. Therefore statements calling their fruits “immortal” or “lasting” mean only that such fruits endure comparatively longer than lesser results, not that they are absolutely eternal.
+
+In our Siddhānta, duties of varṇa and āśrama, such as Agnihotra, serve as *sannipatyopakāraka* auxiliaries to the upāsanā that is the direct spiritual means.
+
+**Objection.** Vedānta sometimes calls knowledge the means to liberation, sometimes upāsanā, sometimes vision, and elsewhere speaks of divine favor or love, as in:
+
+> यमेवैष वृणुते तेन लभ्यः
+
+“He is attained by the one whom He chooses.”
+
+Should we not therefore accept several independent means to liberation?
+
+**Reply.** All these expressions converge upon one special cognition, namely bhakti. General terms such as “knowledge,” “meditation,” and “vision,” when used in the context of liberation, terminate in this particular kind of knowledge.
+
+The source cites:
+
+> यस्य देवे परा भक्तिः यथा देवे तथा गुरौ ।  
+> तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥
+
+“For the great soul who has supreme devotion to God and, as to God, so also to the guru, the meanings taught here become manifest.”
+
+The Bhagavad-gītā says:
+
+> भक्त्या मामभिजानाति
+
+“By bhakti he truly knows Me.”
+
+And Sañjaya's statement is quoted:
+
+> शुद्धभावं गतो भक्त्या शास्त्राद्वेत्ति जनार्दनम्
+
+“Having attained purity of disposition through devotion, he knows Janārdana from scripture.”
+
+One might infer from these that bhakti merely produces a separate cognition and that this later cognition, rather than bhakti itself, is the means. The reply is that the bhakti mentioned as leading to knowledge is a preparatory form of devotion, while the mature knowledge that directly functions as the means to mokṣa is itself bhakti. Bhagavān therefore says:
+
+> भक्त्या त्वनन्यया
+
+“But by undivided bhakti...”
+
+The hermeneutic principle is illustrated by the Vedic injunction:
+
+> पशुना यजेत
+
+“One should sacrifice with an animal.”
+
+The general word *paśu*, “animal,” is specified in the same ritual context by a statement such as:
+
+> छागस्य वपाया मेदसः
+
+“[with] the omentum-fat of the goat.”
+
+Thus the general term culminates in the specific animal, the goat. Likewise the general expressions “knowledge,” “meditation,” and so forth, within the context of liberation, culminate in the special cognition called bhakti. Therefore bhakti alone, in this precise sense, is the direct spiritual means taught by those passages.
+</details>

@@ -2962,3 +2962,217 @@ title = "032 सत्त्वेऽसत्त्वेऽपि पूर्
 स्वयं वा मान-तर्काभ्यां  
 किं न किञ्चित् परीक्षसे ॥ ३२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.32. Cārvāka objections to cause and effect**
+
+**Mūla — Devanāgarī**
+
+> सत्त्वेऽसत्त्वेऽपि पूर्वं किमपि गगनतत्पुष्पवन्नैव साध्यं
+> हेतुप्राप्तिर्न पश्चाद्भवितुरघटितोत्पादनेऽतिप्रसङ्गः ।
+> जन्यं जन्मान्यथा वा द्वयमसदनवस्थानकार्यक्षतिभ्याम्
+> इत्याद्यैर्हेतुसाध्यं न किमपि यदि न स्वक्रियादेर्विरोधात् ॥ ३२ ॥
+
+**Translation of the mūla**
+
+If something exists already, nothing remains to be produced, as with the sky; if it does not exist, nothing can be produced, as with a sky-flower. A cause cannot have a relation to what will exist only afterward; if production without such a relation is allowed, anything could arise from anything. Birth must either itself be produced or not, and both options fail, through infinite regress or loss of the status of an effect. If arguments such as these establish that nothing can be cause or effect, the answer is no: they contradict the very activities and assertions of the objector himself.
+
+**Translation of the author's commentary**
+
+The four positions discussed so far could be established only if the relation between what is to be accomplished and its means of accomplishment were itself established. The Cārvāka now rises to deny even that relation, with the argument introduced by “whether existent or nonexistent.” If a product already exists before causal activity, nothing can be brought about, just as the already existing sky needs no production. If it is nonexistent then too it cannot be produced, any more than a sky-flower can be produced. An utterly nonexistent thing cannot be made existent: not even a thousand artisans could make something blue white merely by their craftsmanship, the opponent claims.
+
+Further, does an effect arise simultaneously with its cause, earlier than it, or later? In the first case, what could meaningfully be the cause and what the effect? In the second case, how could the earlier thing arise from the later? And an inversion of ordinary causal usage would follow. On the third alternative, does the cause bring about something with which it is connected or something with which it has no connection? If already connected, the supposed effect must have been there before and cannot be something yet to be made. Nor can an earlier cause be related to a later thing, since a relation requires that both terms be established. This is what the verse conveys with “connection with the cause.”
+
+The second possibility is criticized with “the production of what has no connection.” If unconnected things could be produced, anything could arise from anything. By such a theory a lamp could illuminate something without reaching it, and fire could burn something without any relation to it.
+
+Another dilemma is expressed through “birth is produced.” The terms “pot” and “is born” are not synonymous, since they can be combined in one statement. If they were equivalent one could say “it continues to be born until destroyed”; and statements like “cloth is born” would make no sense, since “cloth” and “pot” are different words. Birth is therefore posited as something additional to the produced entity. Is this birth itself produced or unproduced? The author rehearses the claim that both options are unreasonable: if birth is produced it must itself possess another birth, and that too another, without end. If birth is unproduced, it is beginningless, and a pot which necessarily has that very birth would itself become beginningless, destroying its character as an effect. The word “and so forth” includes further dilemmas about identity, difference and other relations. “Cause and effect” may be interpreted as the two together or as what is brought about by a cause.
+
+The author answers “No,” because these arguments discard legitimate constituents of an explanation and suffer similar defects. Their common failing is indicated by “one's own activity and so forth.” One need not pretend that unacceptable horns of dilemmas must be accepted. The right response to the central dilemma is this: the claim that an effect could not exist if it had previously been nonexistent is self-contradictory. The state of being an effect is precisely *existence qualified by previous nonexistence*.
+
+When the opponent objects to this, does he mean that prior nonexistence could not itself be previously nonexistent, that what is qualified by such nonexistence could not exist, or that existence as such could not exist? Not the first: no property is invariably excluded from itself; such a supposed rule would equally support universal emptiness or the doctrine of non-one-sided predication. Not the second: it is precisely because the qualifier holds that the qualified state can be specified, and the presence of a qualifier does not conflict with a thing qualified by it. Not the third: we recognize opposition between nonexistence and existence at the *same time*. If one extended that opposition to existence at different times, it would extend equally to existence in different places and lead back to the extreme Buddhist position.
+
+As for the alleged impossibility of the future effect's contact with its earlier cause, the orderly relation of earlier and later—an invariable succession—is observed and cannot be denied. No physical contact or conjunction need be postulated, because such contact is not required in every causal case. The excess consequence is blocked, since the relevant restriction has been established. With things made visible or burned, too, observation shows that certain causal agents need appropriate conjunctions *with one another*; but they need not have such a relation to the cognition that will be produced or to the ashes that will result.
+
+The dilemma over whether birth is produced does not lead to an objection against our doctrine. We do not define birth as manifestation, inherence in a cause, or some other separately existing entity. Rather it is a particular state of the material cause. This state is spoken of in the same grammatical case as the product because it occurs in the substratum which becomes that product. Destruction and similar occurrences may be explained through appropriately related states in the same manner. When birth thus consists in a change from one condition of the material cause to another, there is only a succession of causes and conditions, which all admit and which is no vicious regress.
+
+It has also been argued that, if cause and product were distinct like cow and horse, the former could not generate the latter; if identical, nothing already established could be made. This too is untenable, because a product distinguishable from the antecedent condition of its cause is directly observed to arise from it.
+
+> अन्यया बुद्धिबोध्यादौ भिन्नत्वादिविकल्पतः । बोध्यत्वादिक्षतेर्न स्यात्स्वमतस्थापनाऽपि वः ॥
+
+“Otherwise, dilemmas about distinction and the like between cognition and what is cognized would destroy knowability and similar relations; and even your ability to establish your own position would be lost.”
+
+Another argument says: is a thing a cause by doing something toward the effect or by doing nothing? In the first case the causes must produce a subsidiary effect; if they do so, one could demand a further subsidiary effect to account for that production, and the regress would be endless. In the second case, the absence of productive action leads to indiscriminate causal attribution. We respond: where the causal character of something is observed through a definite contribution, as wood contributes to a flame, that is how it is to be understood. An infinite succession of causal fulfilments is not a defect; and no independent unexplained object has been established in addition to them. Where a cause operates without such a distinct intermediate condition, observation does not authorize us to invent an additional one merely to create a regress. Nor does indiscriminate causality follow: perception itself apprehends which event consistently precedes which other event. If such perception were dismissed, it could not remain valid for the objector either, and the entire experienced world would be denied.
+
+Another objection asks whether a cause is a cause while producing an effect or while not producing it. If while producing it, the effect must already be present and cannot be newly produced; if while not producing it, there is contradiction or the uncontrolled attribution of causes. This also fails. The cause's “being productive” consists in possessing an operation suited to the effect that will arise. There is no implication that its effect has already arisen. Even a future effect, being a possible object of thought, can serve to determine the description of a presently active cause. Thus the related dilemmas about whether a cause has an operation or lacks one have already been answered.
+
+Suppose causal character and product-character are essential natures. Then, it is argued, they should apply to everything as universally as blue colour or cloth-character might apply to their objects. If they are not natures, neither relation can be established in any case. Both alternatives ignore the fact that causehood and effecthood are determinate relational characteristics, each established relative to its specific counterpart. That a stick is a cause of a pot, or a pot an effect of a stick, does not change according to the person speaking, just as being blue does not change according to the speaker.
+
+It may further be argued that, if the causal relation exists in both relata, the two would each have a double character, introducing sameness, contradiction or difference improperly; if it exists in only one, the same objection applies there. We answer: the property of being an effect belongs to the effect; being a cause belongs to the cause. Because each can be understood only in relation to the other, a genuine relationship can nevertheless be established and spoken of.
+
+A further argument says that neither the stick nor the parts of clay can produce a pot individually, as observation shows; but if they are powerless individually, no combination can make them powerful. Rivers joining together do not produce fire; and heaps of sand do not yield oil. If only already powerful agents produce when joined, their companions add nothing and are rendered idle. If one powerful agent still needs others, every agent would have to be added without restriction. How can things separated by place or other conditions perform production without proximity? Moreover causes cannot be apportioned among fractions of an effect, since that is observed neither when they are separate nor when together, and it is particularly difficult to assert for things without parts, such as qualities.
+
+We answer that the individual capacity of the agents is precisely their capacity to produce the effect *when operating together*. Why suppose that disconnected agents must do what they can do only in cooperation? And how does cooperation make any of them idle, when each is required for its contribution? The further complaint about an unrestricted demand for auxiliary factors is also removed: the demand has a determinate object and continues only until the relevant effect has been produced.
+
+Another argument says that to call a cause “earlier” is tantamount to saying that it has already been destroyed. Yet a pot is observed to arise after the destruction of a lump of clay. How can something which no longer possesses its own identity establish another thing? Otherwise things destroyed long ago would also be causes. And if something utterly nonexistent could be a cause, the effect might likewise be utterly nonexistent or eternal. This too is false. What is causally useful is the cause's existence at the preceding moment, and at that time it is not nonexistent. A cause's absence at the moment when its effect exists does not contradict its causal character. Nor does “earlier” imply “destroyed,” since that is incompatible with the account of enduring substances. The particular shape called a clay lump is not, by itself, the direct material cause of the pot. Neither the lump nor its passing-away is absolutely unreal, since the lump exists at its own time. If what is absent at another time must be called utterly nonexistent, the very object now perceived would also be utterly nonexistent in relation to another time; the result would be the Mādhyamika doctrine.
+
+The opponent then asks whether the earlierness of a cause can itself be explained. Earlierness means occurring at an earlier time; but earlierness in time is determined through limiting conditions. If that very cause is the condition, the earlierness of time depends on the cause while the earlierness of the cause depends on time, creating mutual dependence. If a different condition is introduced there are circles and infinite regresses. Distinguishing a single time through successive connections with conditions also allegedly runs into the dilemma of relating them to the whole or only part of time.
+
+Anyone who advances this argument must answer whether temporal succession is not observed at all, or is observed but contradicted by some other knowledge. It cannot be the first, because everyday practice, which the opponent himself admits, would be impossible. It cannot be the second, because that would force all things either to be eternal or to be utterly unreal. Thus, whether or not an independent entity called time is accepted, the order of earlier and later is undeniable.
+
+> क्रमेणोपाधिभिर्योगस्साकल्येनांशतोऽपि वा । कालस्य न घटेतेति स्थिरवादी कथं वदेत् ॥
+
+“How can a person who maintains enduring entities claim that time cannot enter into successive relations with limiting factors, whether as a whole or by portions?”
+
+> प्रत्यक्षप्रतिरुद्धश्च क्षणभङ्गपरिग्रहः । अपसिद्धान्तमादध्यान्मानमन्यदनिच्छतः ॥
+
+“Accepting instantaneous destruction when it is contradicted by perception would be a violation of one's own position if one refuses to admit any other means of knowledge.”
+
+> अथ लोकायतान्तस्थमनुमानं च मन्यसे । आगमोऽप्यविसंवादी तदन्तःस्थातुमर्हति ॥
+
+“But if you count inference among the resources accepted by the Cārvāka, then trustworthy verbal testimony, too, deserves a place alongside it.”
+
+> यत्र प्रवृत्तिसामर्थ्यं न लोकादुपलभ्यते । अनुमीयेत तत्रापि प्रामाण्यमविशेषतः ॥
+
+“Where the effectiveness of practice cannot be learned from common experience, the reliability of a means of knowledge can equally be inferred.”
+
+Let this be granted, says the objector, but the restriction “this thing arises immediately from this very antecedent” cannot be established. Such a necessary antecedence is not determined with reference to a universal and another universal, since both are present at all three times. Nor can one determine the antecedence of a universal to an individual, since every universal would then precede individuals and no special causal restriction could be identified. If one says that causal character relative to a different universal is not observed, the opponent replies: what previously established that this particular effect belonged to this universal? A rule referring to only one individual is likewise difficult to grasp since a single individual does not recur. Even the relation of the rising of Kṛttikā and Rohiṇī is grasped from repeated risings, not from a single occurrence. In this way the rules involving the antecedence of a particular thing relative either to a universal or another particular are also criticized.
+
+But this is an accusation against a view we have not adopted. The rule is understood among individuals in the form: “Something possessing these characteristics arose from something possessing those characteristics,” with the universals functioning as delimiters of the classes involved. It will later be explained, in the discussion of inference, how invariable concomitance is established through repeated observation free of counterexamples, in the absence of irrelevant limiting conditions and of an established numerical limit to the observations. One need not imagine that everything of a given type could arise indiscriminately, or that no thing of that type could ever arise, because no such pervasion has been apprehended. A wish for that contrary result would simply be fruitless.
+
+Concerning the production of fire from grass, fire-sticks, a crystal and other things, causality can be understood both in its general character and in its particular form. If someone says that no differentiated kind of effect is observed, that is wrong: in medicine and related disciplines differences of power are established even among things whose distinguishing features are not directly observed, and corresponding subordinate distinctions of kind must therefore be accepted.
+
+> सांख्यसौगतचार्वाकैरन्येऽप्येवमुपप्लवाः । प्रयुक्ताः प्रतिवक्तव्याः प्रतिष्ठितनयस्थितैः ॥
+
+“Those who stand upon established principles must answer in the same way the other disturbances introduced by Sāṅkhyas, Buddhists and Cārvākas.”
+
+The Mādhyamikas say:
+
+> पूर्वसम्बन्धनियमे हेतुत्वे तुल्य एव नौ । हेतुतत्त्वबहिर्भूतसत्त्वासत्त्वकथा वृथा ॥
+
+“If causehood is fixed by antecedent connection, our positions are alike; discussion of existence or nonexistence outside the fact of causality is useless.”
+
+The reply is:
+
+> प्राक्कालनियतत्वेन कारणं प्रमितं न वा । आद्ये तदेव तत्सत्त्वमन्यथा नियमोऽपि न ॥
+
+“Is the cause known as something determinately present at an earlier time, or not? In the first case that precisely establishes its existence; otherwise not even the proposed causal regularity is established.”
+
+Another argument says:
+
+> अन्तर्भावितसत्त्वं चेत्कारणं तदसत्ततः । नान्तर्भावितसत्त्वं चेत्कारणं तदसत्ततः ॥
+
+“If the cause includes existence within itself, it is nonexistent on that account; and if it does not include existence within itself, it is nonexistent on that account.”
+
+Here, the author declares, where the text reads “it is nonexistent on that account,” one should instead read **सदिदं ततः** (“therefore this exists”). Something standing in a relation to existence, whether existence qualifies it or merely serves to identify it, cannot coherently be assigned nonexistence.
+
+> सत्त्वं च सदसद्वेति विकल्प्यानिष्टकल्पने । असत्त्वं सदसद्वेति विकल्प्योत्तरमूह्यताम् ॥
+
+“When undesirable consequences are imagined by asking whether existence itself is existent or nonexistent, the corresponding answer may be worked out by asking whether nonexistence is existent or nonexistent.”
+
+> स्वक्रियादिविरोधश्च सूत्रप्रभृतिदुस्तरः । गुरुशिष्यादिवाक्यानां परबोधार्थता यतः ॥
+
+“Contradiction with one's own actions and the like, beginning with the very formulation of propositions, is difficult to escape; the words of teachers and pupils are intended to convey knowledge to another.”
+
+> तेभ्यश्चैतन्यमित्यादि वदता गुरुणा स्वयम् । किण्वादिभ्यः प्रसिध्यन्ती मदशक्तिर्निदर्शिता ॥
+
+“The very teacher who declares that consciousness arises from those [elements] himself adduces the intoxicating power that comes into existence from fermenting agents.”
+
+> प्रत्यक्षाल्लोकशब्दोक्तादधिकं च तदायतम् । अभाष्यत भवत्पूर्वैः प्रत्यक्षं चार्थसाधकम् ॥
+
+“And your predecessors have spoken of a domain extending beyond what ordinary words identify as direct perception, while accepting perception as a means of establishing objects.”
+
+> अर्थकामौ पुमर्थौ च दृष्टोपायैरुदीरितौ । प्रीयसे दूयसे च त्वं बिभेषि च ततस्ततः ॥
+
+“They teach wealth and pleasure as human ends attained by perceptible means. You yourself take delight, feel distress and fear particular things.”
+
+> इष्टं प्राप्तुमनिष्टं च निवर्तयितुमुद्यतः । तत्सिद्धौ चरितार्थत्वं लोकवत्किं न मन्यसे ॥
+
+“As you strive to obtain what you desire and remove what you dislike, why do you not, like other people, acknowledge success when you attain those ends?”
+
+> बुभुक्षुरन्नमादत्से श्वभक्ष्यादि जहासि च । परोक्त्या प्रतिपद्यार्थं प्रतिब्रूषे जिगीषया ॥
+
+“When hungry you eat food and reject such things as what dogs eat; you reply to another's assertion about something to be understood because you desire victory.”
+
+> तत्त्वावधारणार्थं वा वादे किं न प्रवर्तसे । स्वयं वा मानतर्काभ्यां किं न किञ्चित्परीक्षसे ॥
+
+“Or why do you not enter into debate to ascertain the truth? Why do you not yourself examine things through means of knowledge and reasoning?” Thus ends section 32.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 32 — Answering the denial that any causal relation can be established (scans 55–56)**
+
+The denial of universal persistence has been considered in the context of causality. Another opposing view, associated here with materialist or Cārvāka thinkers, calls the very existence of cause and effect into question. The author takes up the arguments used to deny causal production and shows that such denial undermines practical activity itself.
+
+**Recoverable Sanskrit argument phrases:**
+
+> पूर्वं सत्त्वेऽसत्त्वेऽपि ... गगनतत्पुष्पवन्नैव साध्यम् ।  
+> हेतु प्राप्तिर्न ... अघटितोत्पादनेऽतिप्रसङ्गः ।  
+> जन्यं जन्मान्यथा वा ... अनवस्थानकार्यकृतिभ्याम् ।  
+> ... स्वक्रियादेर्निरोधात् ॥३२॥
+
+**Translation of the Subodhinī.** If an effect already existed before it was said to arise, it would be like ether, which is taken as an abiding entity, and there would be no question of producing it. If it were completely nonexistent, it would be like a flower growing in the sky, which is never produced. If what does not exist could arise without a cause, sky-flowers and the horns of a hare would also have to arise. Thus, the opponent says, no effect can be established whether its prior status is described as existent or as nonexistent.
+
+He further argues: does a cause produce an effect with which it is connected, or one with which it is not connected? The cause cannot be connected with a future effect that does not yet exist. But if it produces what is unconnected with it, anything could produce anything else, because no definite relation would distinguish one supposed cause from another. Next, does the production of a thing itself get produced, or not? If a further production is needed to produce production, the process would continue without end. If production is not produced, it appears that the original effect has not been produced at all. Such arguments are offered in support of the thesis that there is no genuine relation of cause and effect.
+
+The reply is that the denial contradicts the disputant's own actions and arguments. In ordinary life everyone makes efforts to secure desired results and carries on purposeful activities. If there were no causal relations, such efforts would have no connection with their results and would be pointless. Even the advocate of the denial endeavors to establish his contention and argues so that its acceptance may follow. This very act recognizes a connection between means employed and result intended. Otherwise the opponent's activity would be no better than purposeless activity. It is thus impossible coherently to deny causation altogether. This concludes verse 32.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.32 — A denial of all causality contradicts the denier's actions**
+
+**Mūla**
+
+> सत्त्वेऽसत्त्वेऽपि पूर्वं किमपि गगनतत्पुष्पवत् नैव साध्यं हेतुप्राप्तिर्न पश्चाद्भवितुः, अघटितोत्पादनेऽतिप्रसङ्गः ।  
+> जन्यं जन्मान्यथा वा, द्वयमसत् अनवस्थानकार्य‍क्षतिभ्याम् इत्याद्यैर्हेतुसाध्यं न किमपि यदि न, स्वक्रियादेर्विरोधात् ॥ ३२ ॥
+
+**Translation of the verse**
+
+If it be argued that nothing can be produced by causes—whether previously existent or nonexistent, as in the cases of ether and its impossible flower; that a cause cannot connect with something that will arise only later; that production without such connection would permit everything to arise from anything; and that production itself either must be produced or not, both possibilities failing through infinite regress or the abolition of effects—this argument is false, because it contradicts the opponent's own activities and conduct.
+
+**Translation of the commentary**
+
+In the preceding verse Svāmi rejected the Buddhist doctrine of destruction without remainder (*niranvaya-vināśa*). On that view an object is annihilated completely whenever it perishes; no underlying matter persists. Our position holds instead that destruction of an effect is the cessation of one state of an underlying substance, followed by its possession of other states. That position has been established through various arguments. Up to that point Buddhist objections were being rejected. The present verse takes up and refutes a further contention: that there is no such thing as cause and effect at all.
+
+One group among Buddhists is the Mādhyamika school, called *śūnyavādins*, because they regard emptiness as ultimate. In the account examined here, they reject causal production as ultimately real, saying that effects do not require causes and that things arise accidentally (*ākasmika*). Cārvākas are also presented as denying an ordered causal relationship. They are called *svabhāvavādins*, advocates of intrinsic nature: fire's heat, water's coldness, and air's relatively even touch are said to occur through their natures rather than through producing causes. Their position is illustrated by the verse:
+
+> अग्निरुष्णः जलं शीतं समस्पर्शस्तथाऽनिलः ।  
+> केनेदं चित्रितं तस्मात् स्वभावात्तद्व्यवस्थितिः ॥
+
+“Fire is hot, water is cold, and air has an even touch. Who has arranged this diverse condition? Therefore it is established through intrinsic nature.”
+
+A third group is those who affirm *anirvacanīyatā*, here the Advaitins. Although in ordinary discussion they acknowledge a causal order, they regard everything except Brahman as ultimately unreal, so in that ultimate sense they deny genuine production and a genuine relation of cause and effect. Their doctrine is represented by the words:
+
+> न विरोधो न चोत्पत्तिः न बद्धो न च साधकः ।
+
+“There is no contradiction, no origination, no bound individual, and no seeker engaged in means.” [**Textual note:** The quotation in the source stops at this point; it is translated exactly to that extent.]
+
+Svāmi argues that all three positions so characterized are contrary to sound reasoning. In the first three quarters of the verse, and the beginning of the fourth through **न किमपि यदि**, the opponent states the objection. The final **न, स्वक्रियादेर्विरोधात्** is our response. Its purport follows.
+
+**Opponent.** It is not valid to say that an effect arises from a cause. Was the effect previously existent? If the pot already existed before we encountered it, it could not be something newly produced. Ether, according to some schools, already exists; no one calls it a produced effect. A preexistent pot likewise would not need to be produced by a cause. Alternatively, if the pot did not exist before, how could a cause produce something nonexistent? Can any cause produce a flower in the sky? Since an utterly nonexistent sky-flower cannot be produced, the allegedly nonexistent pot cannot be produced either.
+
+**Possible reply of the established doctrine.** We do not say that an eternal, wholly preexisting thing is newly produced, or that an utterly impossible nonentity is produced. Pots and similar things not previously present arise through suitable causes.
+
+**Opponent's further argument.** If so, is a cause connected to its later effect before that effect arises? How can an already existing cause stand in a relation to an effect not yet existent? You do not admit both cause and newly produced state as present beforehand. Therefore it is wrong to say that a cause produces an effect by first relating to it. But if a cause can produce an effect without any prior relation to it, excessive consequences follow: clay, without a prior relation to a pot, might equally produce cloth, which is also not so related. This objection is stated in another verse:
+
+> असत्त्वात् नास्ति सम्बन्धः कारणैः सत्त्वसङ्गिभिः ।  
+> असम्बद्धस्य चोत्पत्तिमिच्छतो न व्यवस्थितिः ॥
+
+“Because [the effect] is nonexistent, it has no relation to causes possessing existence; and for one who admits the production of what is unrelated, no restriction [of which effect comes from which cause] remains.”
+
+**Opponent's further argument.** Even “production” itself must be examined. Is origination produced, or is it unproduced? If origination requires a further origination, and that in turn another, an infinite regress (*anavasthā*) follows. If origination is never produced, it must be eternal. In that case effects would be eternally present, and one could no longer speak of their coming into being through causes. Neither alternative explains a causal relation. Thus, say the opponents, causation cannot be established by reason and introduces impossibilities if accepted.
+
+**Our answer: स्वक्रियादेः विरोधात्.** Their denial contradicts their own practical activities. In order to convince the defender of causation that causation does not exist, the opponent puts forward arguments and utters statements. Their utterance of words is the means, and their opponent's acquisition of the intended belief is the expected result. They use language because they recognize that speaking in a certain way will produce understanding in the listener. Their very argument thereby presupposes a causal relationship. Similarly, human beings eat food in order to remove hunger. Eating is the cause and removal of hunger is the expected effect. If causes and effects had no regular connection, there could be no rationale for doing one thing for the sake of a particular result. Causality is therefore indispensable.
+
+The grammatical construction makes the opponent's reasoning explicit. **पूर्वं सत्त्वे**: if the effect already existed, it would not need production, like ether; **असत्त्वेऽपि**, if previously altogether nonexistent, it would be like the sky-flower and equally incapable of production; hence **साध्यं किमपि नैव**, nothing can be produced by causes. **पश्चाद्भवितुः हेतुप्राप्तिः न**, a cause cannot have a prior connection with what will exist only later. **अघटितोत्पादने अतिप्रसङ्गः**, if things are produced without prior connection, unrestricted production follows, so that clay could produce cloth as well as a pot. **जन्म जन्यं अन्यथा वा**, is origination itself produced or not? **द्वयम् असत् अनवस्थानकार्य‍क्षतिभ्याम्**, both alternatives fail through regress or abolition of the status of an effect. **इत्याद्यैः यदि हेतुसाध्यं किमपि न**, if on such grounds it is claimed that nothing is produced by a cause; **न, स्वक्रियादेः विरोधात्**, this is false because it contradicts the opponent's own activity. An argument assembled to produce the result “rejection of causation” would itself be incoherent if nothing could produce anything.
+
+Svāmi makes the related challenge in works including the *Nyāyasiddhāñjana*:
+
+> न हेतुकार्यतेत्येतद्बोधाय भणितं न वा ।
+
+“Was this said in order to produce the cognition that there is no relation of cause and effect, or was it not?”
+</details>

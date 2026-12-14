@@ -202,3 +202,76 @@ title = "009 व्यक्त्या जातेरभेदम्"
 एको दण्डीतिवत् एक-शब्दस्य विशिष्ट-विषयत्वाद् इति ॥  
 इति अनुमेय-[[मेदाभेदम् अङ्गः|भेदाभेद-भङ्गः]] ॥ ९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.369. Guṇa-sara, verse 9**
+
+**Mūla — Devanāgarī**
+
+> व्यक्त्या जातेरभेदं यदि वदसि पृथक्सिद्ध्यभावादिलिङ्गैर्भेदाभावोऽक्षबाध्यस्तव च न हि मतो नान्यथाऽत्रास्य युक्तिः ।  
+> धर्म्यैक्यादेकवाक्स्यान्न तु भवति ततो धर्मधर्म्यैक्यबुद्धिस्तद्बोधश्चाप्युपाधिर्न स इह भवता दृश्य इत्यभ्युपेते ॥ ९ ॥
+
+**Translation of the verse**
+If you infer that a universal is identical with its individual bearer from inseparability and similar marks, the denial of their difference is contradicted by perception, and even your own view does not really admit it. Otherwise those marks would not be able to function. A single expression can apply because of unity of the qualified bearer; it does not follow that attribute and bearer are apprehended as identical. A supposedly qualifying cognition of identity is absent here, although you accept both terms as perceptible.
+
+**Translation of Vedānta Deśika's commentary**
+The author now denies that identity-and-difference can be established by **inference** either. The opponent infers the identity of the universal with its individual instance by appealing to their inability to be established separately, or their constant joint apprehension, and similar marks.
+
+The alleged absence of difference is already contradicted by perceptual cognition, which presents the bearer and its attribute in distinct roles. Consequently the inference is defeated by stronger evidence. The opponent's proposed ground is also unacceptable even on his own account: a relation of **togetherness** or constant joint apprehension can be asserted only where there are distinguishable terms. If the universal and the individual were wholly identical in the relevant respect, the notion of **their being apprehended together** would lack the distinction upon which that argument rests. Jointness is thus consistent with difference, not with the elimination of every trace of difference.
+
+What, then, explains the shared grammatical case of expressions such as “This is a cow,” without an additional possessive ending? The author's answer appeals to the very definition of **co-reference** (*sāmānādhikaraṇya*). The words refer to the **same qualified individual** under different descriptive aspects. Their application to one qualified bearer does not entail a cognition in which the **property itself** is numerically identical with the bearer.
+
+Where a genuine identity is apprehended, the cognition of that identity serves as the required special condition for an identity judgment. Here, however, no such cognition of identity between universal and individual exists. One cannot evade this by saying that things sometimes exist without being cognized: the opponent himself takes the universal and individual as **perceptible**, and his argument concerns the content of the perception he actually cites. If their identity were a perceptible reality of the kind claimed, it would be apprehended; it is not.
+
+The same consideration refutes the argument based on a cognition permeated by a single expression. A statement such as “He is one staff-bearer” uses a unitary expression while nevertheless referring to a subject qualified by a distinguishable staff. A single expression is not evidence of numerical identity between attribute and bearer. Thus ends the refutation of an inferential identity-and-difference (9).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 9: An inference from co-apprehension does not establish non-difference**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> व्यक्त्या जातेरभेदं यदि वदसि पृथक्सिद्ध्यभावादिलिङ्गैर्भेदाभावोऽक्षबाध्यस्तव च न हि मतो नान्यथाऽत्रास्य युक्तिः ।  
+> धर्म्यैक्यादेकवाक्स्यान्न तु भवति ततो धर्मधर्म्यैक्यबुद्धिस्तद्बोधश्चाप्युपाधिर्न स इह भवता दृश्य इत्यभ्युपेते ॥ ९ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** If you infer identity of the universal and the individual from the impossibility of their separate existence, perception contradicts the denial of difference. Numerical unity of the underlying subject does not entail that the subject and its attribute are identical. Even recognizing a qualification does not, by itself, supply a proof of their identity.
+
+
+The opponent may accept that universal and individual appear different yet claim that their identity is established by inference: “Cowhood is not different from the cow, because cowhood is never apprehended apart from the cow.” The intended concomitance is that whatever is different from something should sometimes be apprehended separately from it, as cloth can be seen apart from a pot.
+
+The author rejects the universal inference. The actual perception presents cowhood as a qualifier and the cow as qualified, and therefore already supports their distinction. An inference that contradicts the experienced structure of the object is defective. Moreover, even to formulate the reason “always apprehended together” presupposes that two distinguishable terms are apprehended; where only one thing existed without distinct aspects, talk of *co*-apprehension would have no content.
+
+**Objection.** If universal and individual differ, should not one say “a cow possessed of cowhood” using an explicit possessive formation, rather than the single noun “cow”? **Reply.** The shared underlying bearer accounts for the use of a single qualified expression. Ordinary speech can communicate the individual as characterized by its species through one word. It does not follow that the species and individual are identical. Where speech or cognition presents them as one in a qualified expression, the determination is explained by this unity of reference; it is not an ontological merger of attribute and bearer.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.9 — Inference cannot establish identity of class and individual**
+
+**Sanskrit mūla**
+
+> व्यक्त्या जातेरभेदं यदि वदसि पृथक्सिद्ध्यभावादिलिङ्गैः  
+> भेदाभावोऽक्षबाध्यस्तव च न हि मतो नान्यथात्रास्य युक्तिः ।  
+> धर्म्यैक्यादेकवाक् स्यान्न तु भवति ततो धर्मधर्म्यैक्यबुद्धिः  
+> तद्बोधश्चाप्युपाधिर्न स इह भवता दृश्य इत्यभ्युपेयते ॥ ९ ॥
+
+**English translation of the verse**
+
+If you infer the identity of class with individual from such marks as their never being independently established, the absence of difference is contradicted by perception, and pure identity is not even your own doctrine. Otherwise the alleged reason would not work here. A single word may apply because the substantive bearer is one, but from this no cognition of identity between property and bearer follows. Their being cognized together is itself the condition explaining the usage, and you yourself admit that identity as such is not directly perceived.
+
+**English translation of the commentary**
+
+After rejecting perceptual proof of difference-and-non-difference, Svāmi now rejects attempts to establish identity inferentially.
+
+The opponent says: if property and bearer were only different, they should be cognized separately, just as a cow and a horse are. In fact class and individual are regularly cognized together. If they were absolutely identical, on the other hand, two expressions such as “this” and “cow” would be unnecessary, just as two synonymous words can denote the same pot. Therefore, the opponent concludes, the pair must be both different and non-different.
+
+Svāmi answers first that pure non-difference is directly contradicted by perception, as already established. Moreover, the opponent himself does not accept mere identity; his doctrine is identity qualified by difference. The alleged reason “they are invariably apprehended together” cannot prove identity, for *togetherness* itself presupposes some distinction between the things said to be together.
+
+Why, then, can one word such as **घटः**, “pot,” convey both the individual bearer and its character? Because the substantive bearer is one qualified entity. A word directed primarily to the bearer also presents the relevant property as its qualifier. No identity between the property and bearer follows from the fact that they are expressed together.
+
+Likewise, *sahopalambha*, invariable joint apprehension, explains why one expression can communicate the qualified whole. It does not prove numerical identity of the qualifier and qualificand. The opponent has already admitted that such identity is not independently presented by perception. Hence an inference to identity is defeated by the perceptually established difference. The proper conclusion is real difference with inseparable qualification.
+</details>

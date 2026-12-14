@@ -211,3 +211,133 @@ title = "080 त्रय्यन्तोदन्तचिन्तासह�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.225. Nāyaka-sara, verse 80**
+
+**Mūla — Devanāgarī**
+
+> त्रय्यन्तोदन्तचिन्तासहचरणसहैरेभिरस्मिन् परस्मिन्  
+> भक्तिश्रद्धास्तिकत्वप्रभृतिगुणसिरावेदिभिस्तर्कशस्त्रैः ।  
+> स्वार्थत्वस्वाश्रयत्वस्ववशयतनताद्यूहवर्गोपसर्गश्छिद्येताच्छेद्यपूर्वोत्तरसरयुगलस्यूततत्त्वस्थितीनाम् ॥ ८० ॥
+
+**Translation of the verse**
+
+With these weapons of reason, capable of accompanying investigation of the meaning of the Upaniṣads, which open the channels of devotion, trust, belief in revelation, and related qualities toward the Supreme, let the affliction of imagining independence—being for oneself, resting on oneself, or acting by one's own will—be cut away from the realities established through the preceding two pairs of *saras*.
+
+**Translation of Vedānta Deśika's commentary**
+
+Having now established the Supreme as the giver of every result and also as the very end or reward of those established in *sattva*, the author declares the distinctive benefit that should arise in his hearers. The first two pairs of divisions previously established the existence and nature of conscious and unconscious realities. Persons lacking discrimination imagine, concerning those realities, that they exist **for their own sake**, subsist **by their own support**, act **through their own independent power**, or are subservient to some conscious being other than the universal Lord, according to the particular case.
+
+The present reasoning, which assists rather than contradicts the valid means of knowledge, establishes the Supreme as the one to whom all things belong, the support of all, and the controller of all. These arguments therefore dispel the affliction of treating conscious and unconscious realities as independent. By destroying that misconception they make room for devotion, reverence, confidence in scripture, and the qualities required of those who pursue the ultimate end. Thus ends the statement of the distinctive purpose of the examination of the Lord (verse 80).
+
+**Colophon:** Here ends the third *sara*, the *Nāyaka-sara*, in the *Tattva-muktā-kalāpa* accompanied by the *Sarvārtha-siddhi*.
+
+
+---
+
+**End of the third *sara*: 3.225.**
+
+
+---
+
+**Tattva-muktā-kalāpa with Sarvārtha-siddhi**
+**Fourth *sara* (Buddhi-sara), translated portion: 4.226–4.360**
+
+**Author:** Vedānta Deśika (Veṅkaṭanātha). **Primary source:** user-supplied *Sarvartha Siddhi.txt*. Root verses checked against the transcript; verse 19 is restored from the [online root-verse edition](https://www.transliteral.org/pages/z190124185746/view).
+
+**Scope:** Complete fourth *sara* through verse 135, sections 4.226–4.360. No remainder is represented as translated.
+
+**Textual practice:** Quotations are retained in Devanāgarī when present in the translated commentary. Conjectural readings and one restored root verse are marked. This translation has not received a line-by-line collation against a critical edition.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 80 — The purpose and fruit of the *Nāyaka-sara***
+
+The author now describes the special benefit obtained from studying this section. Its arguments do not proceed independently of scripture. They accompany the reflection taught by the Vedas and Vedānta, and help the reader cultivate *bhakti*, confidence, faith and the recognition of the Supreme as the true Lord. They are described metaphorically as weapons of right reasoning by which mistaken and harmful claims concerning the principles treated in the preceding and following sections are cut away.
+
+What are the errors to be removed? They include the impression that the conscious and insentient entities exist **solely for themselves**, that they are **independent**, and that their preservation or activities are entirely under their own self-government. Knowledge of the Supreme removes these errors because the nature, continued existence and activity of all dependent things are sustained through their relationship to him. The reasoning set forth in the section is sound inasmuch as it conforms to Vedānta and does not work against its testimony. Right knowledge thus nourishes devotion, trust and theistic conviction.
+
+There is also a literary reason for placing the *Nāyaka-sara* in the middle of the treatise. When a priceless jewel is arranged in the center of a necklace, the jewels on either side are strung in relation to it. Similarly, this examination of the Supreme Lord has been set between the examinations of other realities to reveal that they receive their meaning and proper place through him. Everything, conscious and insentient, is dependent upon and belongs to the Supreme. By reflecting upon this arrangement, a reader abandons the delusions “everything is for my sake” and “everything happens through my own independent power.” The practical and spiritual consequence is the overcoming of egoism and the attainment of the highest good.
+
+**Here the Nāyaka-sara ends.**
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.80 — Fruit of studying Nāyaka-sāra**
+
+**Sanskrit mūla**
+
+> त्रय्यन्तोदन्तचिन्ता सहचरणसहै रेभिरस्मिन् परस्मिन्  
+> भक्ति श्रद्धास्तिकत्वप्रभृतिगुणसिरावेधिभिस्तर्कशास्त्रैः ।  
+> स्वार्थत्व स्वाश्रयत्व स्ववशयतनताद्यूहवर्गोपसर्गः  
+> छिद्येताच्छेद्यपूर्वोत्तरसरयुगल स्यूततत्त्वास्थितीनाम् ॥ ८० ॥
+
+**English translation of the verse**
+
+Through these disciplines of reasoning, fit to accompany reflection upon the teaching of the end of the Veda and capable of penetrating to the vital core of qualities such as devotion, trust, and theistic conviction toward this Supreme Lord, may there be cut away the affliction produced by clusters of false suppositions—such as that the self exists for itself, rests upon itself, or acts under its own independent control—from those whose understanding of reality has been woven securely through the unassailable teachings of the two preceding sāras.
+
+**English translation of the commentary**
+
+In this verse Svāmi states the benefit obtained from the Nāyaka-sāra.
+
+Many subtle matters concerning the Lord and His qualities have been taught in this sāra. They have been established through forms of reasoning that assist Vedānta. Reasoning that disregards the Veda and Smṛti is of no benefit here. The arguments used in this chapter are reasonings that follow and serve divine revelation.
+
+The expression *tarka-śāstraiḥ* may mean the disciplines consisting in reasoning itself. It may also be understood as referring to the systematic sciences in which reasoning is employed, such as Nyāya, Vaiśeṣika, and Pūrva-Mīmāṃsā, insofar as they are used in a manner subordinate to Vedānta.
+
+The truths established in the Jaḍa-sāra and Jīva-sāra are not susceptible to being overturned. Nevertheless, many faulty arguments may arise: that the jīva exists for its own sake and is its own master; that it is its own support; that there is no ruler distinct from it; that its activity is wholly under its own independent control; and similar constructions. The disturbance produced by such false reasonings is removed by the sound logical disciplines employed here.
+
+Therefore contemplation and study of the Nāyaka-sāra aid the ascertainment of reality.
+
+The commentator then summarizes the principal matters taught in this sāra:
+
+1. The Veda alone is the authoritative means for establishing Brahman in the relevant sense.
+2. Śrīman Nārāyaṇa alone is the Supreme Reality.
+3. He is not known through inference and similar means as independent sources establishing Him apart from scripture.
+4. The defects in the inferences proposed for establishing Īśvara have been shown.
+5. The Lord Himself is also the material cause of the universe.
+6. The view that Brahman's own essential nature undergoes transformation, the view that Brahman associated with an *upādhi* becomes the jīva, and the view that the universe is a *vivarta* of Brahman are untenable.
+7. The *avidyā* postulated in the Śaṅkara system cannot be established.
+8. The falsity of the world cannot be proved by inference.
+9. The discussion addresses the relation between perception and scripture rather than permitting perception to destroy the authoritative teaching of scripture.
+10. Nityavibhūti exists and is self-luminous; Bhagavān possesses a non-material divine body and its associated realities.
+11. The doctrine of avatāra has been established.
+12. Bhagavān possesses omnipotence and the other supreme qualities.
+
+Among the sāras, this sāra is especially exalted because it explains Bhagavān, the Lord of all.
+
+The source concludes with the following verse:
+
+> सरेषु नायकः श्रीमान् विवृतो यत्र देशिकैः ।  
+> विष्णुपारम्य निष्कर्ष प्रेप्सुविद्वद्धितायते ॥
+
+**Translation of the concluding verse**
+
+That sāra in which Deśika has expounded the glorious Lord, the Leader among all, serves the welfare of learned seekers who desire to attain a decisive understanding of the supremacy of Viṣṇu.
+
+---
+
+**End of the Third Sāra — Nāyaka-sāra.**
+
+
+---
+
+**Fourth Sāra — Buddhi-sāra (Cognition / Dharmabhūta-jñāna)**
+
+**Tamil exposition by Kāṇiyampākkam Śrī U. Ve. Devanāthācārya, Tirupati**
+
+**Translator's note**
+
+This translation follows the supplied Tamil transcript. The Sanskrit mūla of each verse is retained in Devanāgarī, followed by an English translation and then a complete English rendering of the Tamil commentary. Sanskrit quotations occurring in the commentary are likewise retained in Devanāgarī and translated. Transcript noise such as duplicated standalone source markers is omitted. Minor spacing and sandhi normalization in the Devanāgarī is not individually marked when it does not change the reading. Where a reading is evidently damaged and a substantive contextual correction is adopted, it is marked as an editorial note; unsupported missing matter is not supplied from outside the source.
+
+**Buddhi-sāra**
+
+**Introduction**
+
+Having established the nature of insentient substance, the individual self, and Bhagavān, Svāmi now establishes the reality and nature of *buddhi*, cognition. In this sāra, the word *buddhi* primarily denotes the cognition that exists as an attribute of the self, traditionally called *dharmabhūta-jñāna*.
+</details>

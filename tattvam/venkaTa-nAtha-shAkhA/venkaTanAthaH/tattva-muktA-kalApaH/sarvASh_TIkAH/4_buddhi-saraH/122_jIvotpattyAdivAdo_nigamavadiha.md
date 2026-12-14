@@ -147,3 +147,84 @@ title = "122 जीवोत्पत्त्यादिवादो निग
 एतच् चाऽऽगम-प्रामाण्ये [[भाग्यादौ|भाष्यादौ]] च विस्तरेणानुसन्धेयम् ॥  
 इति अबाधात् श्री-पाञ्चरात्र-प्रामाण्यम् ॥ १२२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.347. Buddhi-sara, verse 122**
+
+**Mūla — Devanāgarī**
+
+> जीवोत्पत्त्यादिवादो निगमवदिह तन्नित्यतोक्तेश्च साम्याज्जीवाद्याख्यानिरूढिस्त्वभिमतिभिदया स्याच्च संकर्षणादौ ।  
+> मन्वादेश्चोपजीव्यं हिततममिदमित्यादिकं भारतोक्तं  
+> तत्क्वाप्यैक्यं विकल्पः क्वचिदभिमतवत्तादृशाम्नायभेदात् ॥ १२२ ॥
+
+**Translation of the verse**
+Statements about the production of individual selves in this tradition are compatible with the Veda, since both teach the self's eternity while also speaking of its production. Names such as “individual self” applied to Saṅkarṣaṇa are established through distinct intended associations. The Mahābhārata calls this most beneficial teaching an authority for Manu and others. Where its versions concur, there is agreement; where they seem to differ, alternatives may be permitted, as with accepted Vedic variants, because of differences among recensions.
+
+**Translation of Vedānta Deśika's commentary**
+The objection is that Pāñcarātra says “वासुदेवात् संकर्षणो नाम जीवो जायते” (“From Vāsudeva arises the individual self called Saṅkarṣaṇa”), apparently contradicting the Veda's teaching that individual selves are eternal. “Concerning the production of the self” answers by comparison with the Veda itself, which says “इमानि भूतानि जायन्ते” (“These beings are born”), while also saying “नित्यो नित्यानाम्” (“The eternal among eternals”). A statement of production therefore need not deny the self's essential eternity.
+
+Indeed, Pāñcarātra explicitly calls *prakṛti* eternal, saying “अचेतना परार्था च नित्या सततविक्रिया” (“Unconscious, existing for the sake of another, eternal, and continually undergoing transformations”). If even non-conscious primordial matter can be described as eternal in essence yet subject to transformations, the eternity of the individual self is still less in question. For non-conscious substance, its underlying reality is eternal while changes of name and condition are contingent; for a self, the underlying reality remains eternal while it assumes different bodies and experiences contraction and expansion of its consciousness. “Production” may describe such changes of condition rather than a new origination of the self's substantial existence.
+
+There is also another interpretation. The formulation about a self called Saṅkarṣaṇa arising from Vāsudeva refers to the **manifestation of Saṅkarṣaṇa as the presiding form associated with the individual self**, not to the creation of the essential substance of souls. The names and associations of Saṅkarṣaṇa and the other manifestations are thus understood according to their respective intended functions. No contradiction need arise.
+
+The words “An authority for Manu and others” refer to Mahābhārata passages beginning “इदं श्रेयः” (“This is the supreme good”), declaring that the Pāñcarātra, esteemed by the Ṛg, Yajus and Sāman, is something on which Manu and others rely. Other passages, including one opening “सात्त्वतं विधिमास्थाय” (“Having adopted the Sātvata ordinance”), present the way as available to members of the traditional classes and orders.
+
+Finally, “Agreement or alternative” deals with textual variants. Where different statements are understood as noncontradictory they are accepted together. Where their apparent conflict cannot be removed in that way, practice can proceed by alternative prescriptions, just as recognized alternatives are handled in Vedic ritual.
+
+Should an opponent say this analogy depends on Vedic variants that explicitly prescribe “one takes” and “one does not take,” the Pāñcarātra may likewise have had root Vedic passages underlying its variant injunctions. If not many of those original passages are now studied, that is a consequence of the small number of persons preserving them, just as with some Upaniṣadic branches; their limited present recitation is no decisive objection. The details are to be considered in the *Āgama-prāmāṇya* and related commentaries. Thus concludes the defense of the Pāñcarātra's authority (122).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 122 — The supposed production of the self and differing scriptural formulations**
+
+**Sanskrit mūlam (collated with an independent Devanāgarī witness; Kannada source scans 406–407):**
+
+> जीवोत्पत्त्यादिवादो निगमवदिह तन्नित्यतोक्तेश्च साम्याज्जीवाद्याख्यानिरूढिस्त्वभिमतिभिदया स्याच्च संकर्षणादौ ।  
+> मन्वादेश्चोपजीव्यं हिततममिदमित्यादिकं भारतोक्तं तत्क्वाप्यैक्यं विकल्पः क्वचिदभिमतवत्तादृशाम्नायभेदात् ॥ १२२ ॥
+
+**Translation of the verse.** Descriptions here of the creation of the self and similar matters are to be understood just as in the Veda, because both texts also affirm the self's eternality. The established naming of Saṅkarṣaṇa and the others as *jīva* and so forth may arise through their distinct presiding functions. The *Mahābhārata* declares this teaching supremely beneficial and a source relied on by Manu and others. Thus, as with distinct Vedic recensions, some passages are to be reconciled into a single meaning and others admit an alternative.
+
+**English translation of the accompanying Kannada explanation.**
+
+**Objection.** The Pāñcarātra teaches that the individual self named Saṅkarṣaṇa arises from Vāsudeva. Since the Veda declares the individual self eternal, is the Pāñcarātra not discredited by teaching its production?
+
+**Reply.** The Pāñcarātra itself also says that the self is without beginning and imperishable. Its statement of production must therefore be understood as manifestation (*āvirbhāva*), just as Vedic statements such as Prajāpati's creation of living beings are interpreted without abandoning the self's eternality. Otherwise the same objection would invalidate the Vedas themselves.
+
+Alternatively, the forms beginning with Saṅkarṣaṇa may be called *jīva* and similar names because they preside over or are associated with individual selves; such naming does not require their actual origination as newly created souls.
+
+The *Mahābhārata* calls this teaching the supreme good and declares that Manu expounds dharma on its basis. Hence it is authoritative. Just as Vedic recensions sometimes agree in sense and sometimes prescribe alternatives, there may be reconciliation in some Pāñcarātra passages and an accepted option in others, consistent with their underlying scriptural transmission. For example, Vedic statements both prescribing and withholding the *ṣoḍaśin* vessel are treated as alternative injunctions without invalidating the Veda. The same interpretive fairness is due to the Pāñcarātra.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.122 — Pāñcarātra statements about the “birth” of the jīva are interpreted like similar Vedic statements**
+
+**Sanskrit mūla**
+
+> जीवोपत्त्यादिवादो निगमवदिह, तन्नित्यतोक्तेश्च साम्यात्  
+> जीवाद्याख्या निरूढिस्त्वभिमतिभिदया स्याच्च संकर्षणादौ ।  
+> मन्वादेश्चोपजीव्यं हिततममिदमित्यादिकं भारतोक्तम्  
+> तत् क्वाप्यैक्यं विकल्पः क्वचिदभिमतवत् तादृशाम्नायभेदात् ॥ १२२ ॥
+
+**English translation of the verse**
+
+The Pāñcarātra teaching of the jīva’s origination and similar matters is to be understood just as parallel statements in the Veda, because the same text also teaches the jīva’s eternality. The established use of names such as “jīva” with reference to Saṅkarṣaṇa and the other Vyūhas is explained through their respective presiding functions. The Mahābhārata declares this teaching indispensable and supremely beneficial even for Manu and others. Hence where there is no contradiction there is agreement with the Veda, and where apparently different injunctions occur there may be an accepted alternative, because Pāñcarātra rests on a corresponding Vedic branch.
+
+**English translation of the commentary**
+
+A well-known objection says that Pāñcarātra teaches that Saṅkarṣaṇa, identified with the jīva, arises from Vāsudeva, and that Pradyumna, identified with the mind, arises from Saṅkarṣaṇa. This appears to contradict the Upaniṣadic teaching that the self is eternal and unborn, as well as the standard cosmological account in which mind arises from the sāttvika aspect of ahaṃkāra.
+
+The reply is that Pāñcarātra itself also explicitly teaches the eternality of the jīva. Therefore its language of origination must be interpreted just as apparently similar Vedic language is interpreted. “Birth” in such contexts means manifestation, not production of a previously nonexistent self.
+
+Saṅkarṣaṇa is called “jīva” because he presides over or represents the jīva principle; Pradyumna is associated with mind through a corresponding presiding relation. The established application of such names therefore reflects *abhimāna*, divine presiding function, rather than literal creation of an eternal substance.
+
+The Mahābhārata praises Pāñcarātra as highly beneficial and even as a teaching required by Manu and other sages, and as relevant for the established classes of Vedic practitioners. This supports its place within the Vedic tradition rather than outside it.
+
+Where Pāñcarātra and directly available Vedic teaching agree, there is straightforward harmony. Where an apparent divergence concerns practice and both sources are authoritative, an alternative procedure (*vikalpa*) may be admitted, just as Vedic ritual itself sometimes presents alternatives, for example concerning a particular graha in an Atirātra rite.
+
+The explanation given is that Pāñcarātra rests upon the Ekāyana branch of the Veda. Thus apparent differences in ritual or formulation do not make the system non-Vedic. The commentator again directs the reader to the *Śrībhāṣya* for the extended defense.
+</details>

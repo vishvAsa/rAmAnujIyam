@@ -1215,3 +1215,87 @@ title = "005 ज्ञानत्वं वक्ति"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.75. Why scriptures call the self “knowledge” (verse 5)**
+
+**Mūla — Devanāgarī**
+
+> ज्ञानत्वं वक्ति पुंसः श्रुतिरिह न पुनर्बुद्धिमात्रस्य पुंस्त्वं  
+> प्रत्यक्षादेः प्रकोपादनुगतकथने ज्ञानमर्थप्रकाशः ।  
+> स्वस्यैवात्मा तु सिद्धिं मतिरनुभवति स्वान्ययोस्सिद्धिभावं  
+> ज्ञातुर्जाड्यप्रसङ्गव्युदसनविषया ज्ञानमात्रोक्तयोऽपि ॥ ५ ॥
+
+**Translation of the mūla**
+
+Scripture predicates the nature of knowledge of the person, but does not declare that mere cognition is a person. For otherwise perception and the other means of knowledge would be contradicted. In the common application of the word “knowledge,” what is intended is the manifestation of an object. The self manifests itself, whereas its awareness manifests both itself and another; even declarations of “knowledge alone” aim to exclude insentience from the knower.
+
+**Translation of the author's commentary**
+
+An objector cites scriptural expressions beginning “seer, hearer” and continuing “the person whose self is knowledge,” claiming that the self is essentially knowledge and therefore cannot be different from it. “Scripture predicates the nature of knowledge” replies that it does not declare the identity of substance with an attribute, which would be impossible. Rather, knowledge-nature is another property belonging to the possessor of knowledge. Could the words merely restate knowledge and enjoin that it is the self? “But not conversely”: that would be obstructed by perception and other evidence. “And the other means” includes inference and scripture. If predicating knowledge-nature also contradicted them, “in the common application” provides the answer: the expression *jñāna* applies in both cases by a common meaning, manifestation or illumination of an object, and so predication causes no conflict. “Manifestation” is divided according to the things manifested: the self is disclosed in virtue of its own peculiar essential nature; attributive consciousness has the further distinguishing character of revealing things other than itself. But does not “a mass of knowledge alone” deny a separate knower? The answer is that such formulations remove the mistaken attribution of insentience to the knower. “Alone” does not exclude all other characteristics; by reference to the preceding scriptural context about being a mass of knowledge, it instead excludes the possibility that the self lacks the nature of consciousness in any respect. [End of verse 5: Interpretation of the designation “knowledge alone.”]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 5 — The self has knowledge as its nature but is not knowledge *alone* (scans 101–102)**
+
+Two questions now arise. Why is one obliged to affirm that the self is of the nature of consciousness? And if the self is consciousness in its very nature, how can it also be the substrate or possessor of the attribute of consciousness? Can knowledge itself serve as the locus in which knowledge inheres?
+
+The first proposition is derived from scripture, which speaks of the conscious person as possessing a nature of knowledge:
+
+> एष हि द्रष्टा विज्ञानात्मा पुरुषः ।
+
+**Translation:** This person is indeed the seer, whose self is consciousness.
+
+Yet this statement does not assert that the self is *nothing but* an undifferentiated mass of knowledge without the character of a substantive knower. Such an exclusion would contradict other valid means of knowledge, including perception. The sentence first speaks of the one who sees, a subject admitted in ordinary experience, and then describes that subject as *vijñānātmā*, essentially characterized by knowledge. There is no opposition between having knowledge as one's essence and serving as the substrate of knowledge in its attributive manifestation. Both assertions are therefore admissible, and scripture may consistently teach them together.
+
+What common meaning can the word “knowledge” have when applied to essential consciousness and to the attribute? One may describe knowledge in general as that which makes something manifest. Nevertheless the two have different ranges in their operation. The self, whose essential nature is consciousness, reveals itself by its own presence; it does not, simply through that essential nature, reveal the entire collection of external objects. Attributive consciousness, by contrast, reveals both itself and the pots, cloths, and other objects toward which it extends. Hence an underlying common character does not cancel the distinction between the subject and its attribute.
+
+If a scriptural passage speaks of the self as a solid mass of consciousness (*vijñāna-ghana*), it should not be interpreted as denying the self's status as the possessor of the knowing attribute. The illustration associated with that passage is a lump of salt: no part of the lump lacks the taste of salt. So the conscious self has no wholly inert portion foreign to the nature of consciousness. This establishes the absence of insentient material within the self, not the exclusion of an attribute belonging to the self. The literal aim of the statement is thus upheld without discarding the self's capacity for cognition. Verse 5 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.5 — The self is consciousness in essence but is not identical with every cognition**
+
+**Sanskrit mūla**
+
+> ज्ञानत्वं वक्ति पुंसः श्रुतिरिह न पुनर्बुद्धिमात्रस्य पुंस्त्वम्  
+> प्रत्यक्षादेः प्रकोपादनुगतकथने ज्ञानमर्थप्रकाशः ।  
+> स्वस्यैवात्मा तु सिद्धिर्मतिरनुभवति स्वान्ययोः सिद्धिभावम्  
+> ज्ञातुर्जाड्यप्रसङ्गव्युदसनविषयाः ज्ञानमात्रोक्तयोऽपि ॥ ५ ॥
+
+**English translation of the verse**
+
+Here scripture declares the person to be of the nature of consciousness; it does not declare every cognition as such to be a person, for that would conflict with perception and the other means of knowledge. When the common characteristic is stated, “knowledge” means luminosity or manifestation of an object. The self manifests itself alone, whereas cognition possesses the capacity to manifest both itself and something other than itself. Statements that speak of the self as “consciousness alone” are intended to remove the consequence that the knower might be inert.
+
+**English translation of the commentary**
+
+The preceding verse established from scripture that the self is distinct from cognition. The present verse rejects an objection based on scriptural passages that call the self “knowledge”: since there are revelations identifying the self with consciousness, perhaps those passages distinguishing the two should receive some secondary interpretation.
+
+**Syntactical explanation.** Scriptural statements such as **विज्ञानात्मा पुरुषः**, “the person is a self whose nature is consciousness,” say **पुंसः ज्ञानत्वम्**, that the self is of the nature of consciousness. They do not say **बुद्धिमात्रस्य पुंस्त्वम्**, that every cognition whatsoever is itself a person. Such an interpretation would conflict with perception, inference, and verbal testimony. Just as the expression “the sun is light” does not establish that every ray of sunlight is itself the sun, so the statement “the self is consciousness” does not establish that the cognition which is a property of the self is itself the self. The direct experience **अहं जानामि**, “I know,” itself shows a distinction between “I” and the act or state of knowing.
+
+What, then, is the common characteristic denoted by *jñāna* in both cases? **ज्ञानम् अर्थप्रकाशः**: cognition or consciousness is manifestation, luminosity with respect to an object. The self and its attributive cognition share this general character, just as the sun and its radiance share luminosity.
+
+Yet their modes of manifestation differ. **आत्मा स्वस्यैव सिद्धिः**: the essential self is self-manifest, manifesting itself. **मतिः स्वान्ययोः सिद्धिभावम् अनुभवति**: attributive cognition (*dharmabhūta-jñāna*) possesses the capacity to manifest itself and an object other than itself.
+
+What then of scriptural passages such as:
+
+> विज्ञानघन एव
+
+“[The self] is a mass of consciousness alone”?
+
+Statements of this sort, **ज्ञानमात्रोक्तयः**, are intended to remove the supposition of inertness in the knower - **ज्ञातुर्जाड्यप्रसङ्गव्युदसनविषयाः**. They do not deny that the self is also a knower, a possessor of cognition.
+
+The chief points requiring explanation are already contained in this syntactical account:
+
+1. The defining mark of cognition is: **कस्यचित् अर्थस्य प्रकाशरूपत्वं ज्ञानत्वम्** - to be of the nature of manifestation of some object is cognitionhood.
+2. The self's own consciousness-nature means that, qualified by its own unique intrinsic characteristics, it is self-manifest. The self shines as qualified by such characteristics as inwardness (*pratyaktva*), individuality or unity, and intrinsic agreeableness. These are distinctive features of the self.
+
+The statement **विज्ञानघन एव** therefore means that there is no part or aspect of the self wholly devoid of consciousness-character. The particle **एव** may function as **अयोगव्यवच्छेद**, excluding the absence of a connection with consciousness; that is the force accepted here. The opponent wishes to take it as **अन्ययोगव्यवच्छेद**, excluding everything other than consciousness: “the self is consciousness and nothing else,” from which he would infer that the self cannot be a knower possessing cognition. The siddhānta instead understands the text to deny any inert portion in the self. Thus there is no defect in maintaining that the self is both consciousness in its essential nature and a knower possessing attributive cognition.
+</details>

@@ -226,3 +226,69 @@ title = "100 शब्दादिष्वस्ति शक्तिर्य
 स तु (स प्रस्तुते १) शब्दादाव् अपि तुल्य इत्य् [[अर्थ|अर्थः]] ॥  
 इति अद्रव्याणां स्वरूप-शक्तिमत्त्वम् ॥ १०० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.460. Guṇa-sara, verse 100**
+
+**Mūla — Devanāgarī**
+
+> शब्दादिष्वस्ति शक्तिर्यदि कथमिव न द्रव्यतैषां गुणित्वे  
+> सा चेन्नास्त्येषु कार्यं किमपि कथमितः स्यादितीदं न युक्तम् ।  
+> शक्तिश्शक्ता न वेति स्वयमवमृशतः स्वोक्तदोषप्रसङ्गे  
+> निस्तारश्चेत्स्वभावात् फणिमरणमिह प्रस्तुते किं प्रवृत्तम् ॥ १०० ॥
+
+**Translation of the verse**
+If sound and the other qualities possess power, why are they not substances, since possessing a property would make them bearers of qualities? If they have no power, how could they produce any effect? That dilemma fails. Ask whether power itself possesses another power; whatever answer rescues your account by appeal to intrinsic nature is equally available here, and the alternative reasoning becomes irrelevant.
+
+**Translation of Vedānta Deśika's commentary**
+Here he establishes that non-substances such as sound can be effective through their own nature without having to possess a second attribute called *power*. The opponent argues: if sound and other qualities contain power, then power is a quality belonging to them; they are thereby property-bearers and should count as substances. Conversely, if they do not contain power, how can anything be accomplished by them? Deśika rejects the dilemma by questioning the alleged power in turn. Is power itself productive through a further power or not? If every effective item must possess another distinct productive power, the same demand will arise for that further power and continue endlessly. If power can produce its effect without having another power inhering in it, sound and the other qualities may equally act through their own nature and their assisting conditions without possessing a further separately existing power. Nor can the opponent reject power altogether as a principle applying to substances, since that would undermine the possibility of effects even in their own account. The essential distinction is between recognizing an item's actual causal efficacy and manufacturing an additional inhering quality to explain every instance of efficacy. Since the former is accepted without infinite regress even for power itself, it must be allowed for non-substances too.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 100 — Can a quality have power without becoming a substance?**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> शब्दादिष्वस्ति शक्तिर्यदि कथमिव न द्रव्यतैषां गुणित्वे सा चेन्नास्त्येषु कार्यं किमपि कथमितः स्यादितीदं न युक्तम् । शक्तिश्शक्ता न वेति स्वयमवमृशतः स्वोक्तदोषप्रसङ्गे निस्तारश्चेत्स्वभावात् फणिमरणमिह प्रस्तुते किं प्रवृत्तम् ॥ १०० ॥
+
+**English translation of the root verse:** If sound and other qualities possess powers, does that turn them into substances by making them bear qualities? And if they lack all power, how could they produce effects? Neither inference holds. The person debating whether power itself has power must face the same regress in their own account; an appeal to inherent nature resolves it just as well here, without introducing extraneous suppositions.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+**Objection:** If sound and other qualities have powers to produce effects, then a quality itself possesses the further attribute of power. But the Vaiśeṣika definition assigns qualities to substances and does not allow qualities to bear qualities. Would the distinction between substance and non-substance not collapse? Conversely, if sound has no causal power, how can it produce an effect? If it acts without power, why not say that substances also act without it?
+
+**Reply:** The objection is self-defeating if applied without qualification. One can ask the same thing about power itself: Does power require another power in order to act? If yes, an infinite regress follows; if no, the opponent has acknowledged that something may act in virtue of its own distinctive nature without a second power superadded in an unending hierarchy. The nature of the bearer determines the mode of its efficacy. A quality need not be classified as a substance merely because it is causally effective.
+
+The opponent admits that properties such as color can be apprehended without requiring a further color inhering in the first. Similar restraint is appropriate in analyzing powers. Moreover the commentator does not unreservedly adopt the opponent's definition of substance as simply “whatever bears a quality.” There are several possible ways of classifying power consistently. Hence the argument that causally effective non-substances overturn all categories fails.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.100 — Non-substantial entities can act without possessing another power**
+
+**Sanskrit mūla**
+
+> शब्दादिष्वस्ति शक्तिर्यदि कथमिव न द्रव्यतैषां गुणित्वे  
+> सा चेन्नास्त्येषु कार्यं किमपि कथमितः स्यादितीदं न युक्तम् ।  
+> शक्तिश्शक्ता न वेति स्वयमवमृशतः स्वोक्तदोषप्रसङ्गे  
+> निस्तारश्चेत् स्वभावात् फणिमरणमिह प्रस्तुते किं प्रवृत्तम् ॥ १०० ॥
+
+**English translation of the verse**
+
+If sound and other non-substances possess a further power, why should they not count as substances through bearing a quality? But if they possess no such power, how could any effect arise from them? This dilemma is unsound. Ask instead whether power itself possesses another power. If a further power is required, regress follows; if power functions by its own nature, the same answer is available for sound and other non-substances. One cannot keep one's own serpent of argument alive and expect the same serpent to kill the opponent.
+
+**English translation of the commentary**
+
+The opponent poses a dilemma about sound and other non-substantial attributes. The Gītā says of the conches, for example, **स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्**, “that sound tore the hearts of Dhṛtarāṣṭra's sons.” Sound plainly produces effects. If it produces them through a power residing in it, then sound bears a quality and should itself be a substance. If it has no power, how can it cause anything?
+
+Svāmi turns the question back upon “power” itself. Does a power require another power in order to exercise its efficacy? If yes, the second power needs a third, and so on without end. If no, the opponent already admits that something can produce its appropriate effect through its own nature without possessing another power as a distinct quality.
+
+That same explanation is available for sound and other non-substances. Their causal capacity can follow from their own nature together with the relevant cooperating conditions. They need not contain a second-order power in order to act.
+
+Thus one cannot argue “whatever acts must possess a separate power” while exempting power itself by appeal to intrinsic nature. The verse's image is deliberately sharp: if the argument-serpent survives in one's own case, one cannot use it to kill the identical position in the opponent's case.
+</details>

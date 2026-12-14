@@ -268,3 +268,87 @@ title = "073 कोऽसौ पाञ्चाल"
 
 इति [[विधि-शेषत्त्वम्|विधि-शेषत्वम्]] अन्तरेण शास्त्र[[म् आपे|??]] प्रामाण्यम् ॥७३॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.298. Buddhi-sara, verse 73**
+
+**Mūla — Devanāgarī**
+
+> कोऽसौ पाञ्चाल इत्याद्यनुभवतु वचस्सिद्धतात्पर्ययोगं  
+> शास्त्रं कार्यैकशेषं गमयति निखिलं सिद्धमित्यर्धरम्यम् ।  
+> यत्र ज्ञानं पुमर्थस्तदवधिवचनं तत्र बाधोऽपि नास्मिन्नातो नाट्यादिनीतिर्निधिवचननयादन्यथा स्याद्विरोधः ॥ ७३ ॥
+
+**Translation of the verse**
+Expressions such as “Who is that Pāñcāla?” demonstrate that speech can intend to convey what already exists. The assertion that every scriptural statement must ultimately serve an injunction is only half-pleasing. Where the knowledge itself is a human good, a sentence culminating in such knowledge is not thereby invalid; nor is it subject to the analogy of drama or entertainment. The case resembles being informed of treasure in one's house. Otherwise the validity of language itself would be endangered.
+
+**Translation of Vedānta Deśika's commentary**
+It has just been explained, even on the provisional acceptance that words are first learned in action-oriented expressions, that a sentence can intend an existent entity subordinate to an action. Now the author rejects the stronger Prābhākara restriction and affirms that a sentence can have a **primarily existent object** as its very purpose. Expressions such as “Who is that Pāñcāla?” are familiar examples. He first presents the response of the proponent who is willing to admit such expressions in ordinary language but not in the Veda: “Let an ordinary sentence concern something existent; still every Vedic sentence is concerned with an action, and it mentions existing things only as subordinate to the commanded act.”
+
+The verse calls this “Half-pleasing.” The twofold division into some sentences primarily concerned with facts and others concerned with prescribed acts is already observed, and the proposed wholesale limitation of the Veda is unwarranted. What matters for the validity of a sentence is that its information culminates in a human end. Such culmination can occur simply through cognition of a fact, as when someone hears “There is treasure in your house.” In a passage prescribing the *Jyotiṣṭoma* sacrifice, the human end is grasped through the promised fruit such as heaven. Thus knowledge of Brahman, being itself supremely beneficial, requires no further fruit for its status as meaningful instruction.
+
+Suppose someone compares it with speech offered to pacify a child, which may be pleasing without corresponding to reality. The comparison fails: in the absence of any defeating cognition, the natural validity of knowledge should stand. Accordingly the rule for drama and other forms of representation does not apply. In theater pleasure may arise merely from the imitation of something. The pleasure in the present case does not arise from one's recognition that an imagined representation is being enjoyed. Rather it arises through apprehending the existence of real treasure in one's own home. If sentences conveying true entities and free from defeating evidence were denied validity, the same skepticism would extend to action-oriented Vedic statements. The life of Vedic authority itself would then be in jeopardy. Thus concludes the independent validity of sentences teaching established entities and realities, without making them subsidiaries of injunctions (73).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 73 — Established things and the purport of the Veda**
+
+A further distinction concerns the subject matter of scriptural passages. In the earlier portion of the Veda, ritual actions, injunctions, and prohibitions form a principal topic. There the teaching may appropriately culminate in action. But the Upaniṣadic portion teaches the eternally existing Brahman. Its direct purpose is not to manufacture Brahman through a prescribed action, but to disclose Brahman to the hearer. A rule derived from understanding ritual instructions must not be made to annul the independently intelligible language of that later portion.
+
+When the knowledge conveyed by a passage is itself of ultimate human value, the sentence can appropriately rest in that knowledge. No further command is required to render it meaningful. The commentary compares informative speech about the location of a treasure: learning where something already exists may be of great significance without requiring the statement's object to be newly brought into being by an action. The knowledge can of course motivate subsequent conduct, but the sentence conveys the already existing thing. The purport of a sentence must be judged according to its context and intended object, not forced into one pattern derived from a different class of instruction.
+
+The word-meaning relation is sometimes distinguished as direct signifying power, *śakti* or *abhidhā*, and secondary indication, *lakṣaṇā*. These are different modes through which an expression makes its object known. Their operation may be learned through linguistic practice, but they need not have an action as part of every meaning. Thus the accepted position grants the important role of action in much Vedic instruction while rejecting the assertion that **every** meaningful Vedic sentence must terminate in an action. This is the point at which the present continuous draft reaches its next boundary.
+
+---
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.73 — Sentences can have their purport directly in an established reality**
+
+**Sanskrit mūla**
+
+> कोऽसौ पाञ्चाल इत्याद्यनुभवतु वचः सिद्धतात्पर्ययोगम्  
+> शास्त्रं कार्यैकशेषं गमयति निखिलं सिद्धमित्यर्धरम्यम् ।  
+> यत्र ज्ञानं पुमर्थः तदवधिवचनं तत्र बाधोऽपि नास्मिन्  
+> वातो नाट्यादिनीति र्निधिवचननयात्, अन्यथा स्याद्विरोधः ॥ ७३ ॥
+
+**English translation of the verse**
+
+Let such statements as “Who is he?”—“He is a Pāñcāla” demonstrate that speech can have its purport in an already-established object. The claim that all scripture reveals an established entity only as subordinate to an action is only half attractive. Where knowledge itself is a human end, the sentence terminates in that very cognition; and there is no sublation here. Nor is the case comparable to drama and the like, for it follows the rule of the statement about hidden treasure; otherwise contradiction would result.
+
+**English translation of the commentary**
+
+The preceding verse granted that even if linguistic competence were initially acquired in action-contexts, words can nevertheless have purport in established entities. The present verse goes further: a sentence may have its principal purport precisely in an already-established thing, independently of any action.
+
+Certain commentators on Pūrvamīmāṃsā concede that in ordinary life statements can convey established entities when those entities are subordinate to action, but they maintain that scripture ultimately teaches only engagement in or withdrawal from action. A Vedic sentence that does not conduce to either would, on their theory, lack pramāṇa-status. Svāmi rejects this restriction.
+
+Consider the ordinary exchange:
+
+> कोऽसौ? — पाञ्चालः।
+
+“Who is that?” — “He is a Pāñcāla.”
+
+There is no word expressing an action in this reply. Yet it unquestionably communicates a fact and is a valid utterance. Pārthasārathi Miśra, in the *Śāstradīpikā*, therefore admits that even if the first acquisition of language is assumed to occur in an action-context, sentences that simply reveal an established object may still be pramāṇas.
+
+Kumārila's position is then presented as an objection: perhaps such worldly statements are valid, but Vedic statements would not be authoritative if they merely revealed an already-established reality; accordingly, the Upaniṣads would not independently reveal Brahman.
+
+This objection is unsound. The Upaniṣads are pramāṇas. A sentence must culminate in a human end (*puruṣārtha*) if it is to be significant, but it need not culminate in bodily action. In some contexts, cognition itself is the human end. An injunctive sentence concerning a sacrifice becomes purposive because the performance of the sacrifice ultimately conduces to heaven or another desired result. Upaniṣadic statements, by contrast, culminate directly in cognition of their object, and that cognition of Brahman is itself the supreme human end.
+
+Ordinary experience supplies an analogy. If a trustworthy person says:
+
+> तव गृहे निधिरस्ति
+
+“There is treasure in your house,”
+
+the statement is meaningful and authoritative even before it produces any further action. The cognition itself gives joy. Knowledge of a sacrifice is not by itself the ultimate human end; the sacrifice must be performed for its promised result. Knowledge of Brahman, however, is itself bound up with the highest end.
+
+The Mīmāṃsaka may compare Upaniṣadic declarations to false stories told to a child in order to make him swallow medicine. That comparison fails. The literal content of such a pedagogical falsehood is subsequently sublated; the meaning of the Upaniṣadic sentences is not sublated. They are authoritative in themselves.
+
+Nor may one say that the Upaniṣads give joy merely as drama, music, or other aesthetic performance does, without requiring their represented content to be true. The sentence about hidden treasure gives joy by revealing a real object; Upaniṣadic sentences likewise give bliss by revealing Brahman endowed with auspicious qualities. If mere hearing, without cognition of a true object, were sufficient, the Upaniṣads would be reduced to the status of music. That would contradict their scriptural function.
+
+Thus an Upaniṣadic sentence is not rendered invalid merely because it reveals an already-existent entity. If absence of sublation is enough to preserve the authority of sentences concerning action, the same absence of sublation preserves the authority of sentences concerning Brahman. This verse follows the reasoning of the *Samanvayādhikaraṇa* of the *Śrībhāṣya*. Svāmi proceeds in the following verses to matters connected with the *Jijñāsādhikaraṇa*.
+</details>

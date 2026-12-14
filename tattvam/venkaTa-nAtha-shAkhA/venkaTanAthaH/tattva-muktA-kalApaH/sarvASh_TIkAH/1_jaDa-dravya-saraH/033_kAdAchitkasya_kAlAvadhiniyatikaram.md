@@ -797,3 +797,103 @@ title = "033 कादाचित्कस्य कालावधिनिय
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.33. Occasional effects require determinate antecedent causes**
+
+**Mūla — Devanāgarī**
+
+> कादाचित्कस्य कालावधिनियतिकरं पूर्वसत्कारणं स्यात्
+> भावोपष्टम्भशून्यो न खलु तदवधिं प्रागभावोऽपि कुर्यात् ।
+> कार्यं निर्हेतुकं चेत्कथमिव न भवेन्नित्यता तुच्छता वा
+> कादाचित्कस्वभावाद्यदि न नियमनादन्यथाऽतिप्रसङ्गात् ॥ ३३ ॥
+
+**Translation of the mūla**
+
+For something that exists only at certain times, a previously existent cause must determine its temporal limit. Even antecedent absence cannot delimit that time without the support of a positive thing. If an effect existed without a cause, how could it escape being eternal or utterly nonexistent? If one appeals to its nature as an occasional thing, that is no answer, since occurrence is observed to be regulated by determinate conditions; otherwise anything could occur at any time.
+
+**Translation of the author's commentary**
+
+One may object that in halos around the sun and similar phenomena nothing is observed that exists as their determinate prior cause. Nor can such a cause be inferred by analogy with pots, since the reverse reasoning would be equally possible. Hence even the apparent limitations of certain occurrences could be accidental, like the appearance of particular tastes or colours, rather than caused. The author answers with “what occurs occasionally.”
+
+The point is that if the occasional arising of halos and similar phenomena is observed, an investigator who examines them carefully can discover such relevant causes as sunlight under a particular combination of place, time and unseen conditions. Even where these are not observed, a doubtful example such as a halo cannot prove the *absence* of causes elsewhere. An example whose property to be proved remains unsettled cannot serve as a proper illustration; one where the contrary is established falls instead into the scope of what must be examined. An illustration of a settled case can, however, reasonably support investigation of an unsettled one. Mere disagreement on the part of the opponent cannot cast doubt on the causes of pots, whose existence everyone accepts. This also answers the thesis that things arise without causes because, for example, the sharpness of thorns is observed.
+
+The opponent may next propose that the effect needs no cause, but only its own antecedent nonexistence to delimit the beginning of its existence. Since that antecedent absence is by nature incompatible with the period during which the effect exists, it is restricted to the period before the effect. Why add anything else? This is answered by “without the support of a positive thing.” It will subsequently be established that absence is another positive thing understood under a certain relation. The particle “even” here indicates that the opponent's alternate position is being entertained. The point is that, if prior absence alone had to be considered, that absence would itself have to be beginningless, just as the opponent supposes. It cannot therefore fix a distinct starting boundary merely by itself. Even when it is admitted as a prior delimitation, it can fulfil that role only by being delimited through the particular positive state whose presence marks the subsequent boundary.
+
+Perhaps an occasional nature needs no cause, just as an eternal nature does not. To this the author says, “if an effect is without a cause.” The comparison is unequal. He makes that disparity clear by asking “how could it not be?” If an occasional effect has no boundary set by a cause, there is no alternative to being either eternal or absolutely nonexistent. If its causelessness is asserted of an already existing thing, that leads to eternity; if asserted of something nonexistent, it leads to absolute nonexistence. Just as the earlier limit would have no causal determination, neither would a later limit, and nothing would prevent the thing from existing afterward forever.
+
+The opponent asks: is occasional existence itself the nature of the thing, or not? If it is, it should be independent of causes like an eternal nature. If it is not, no number of causes could make what lacks that nature acquire it. And if a nature itself required a cause, there would be nothing whatever that is causeless. Consequently a thing could have a fixed temporal nature without a cause, like something eternal. This objection is put by the words “because of occasional nature.”
+
+The author replies with “No, because of determination”: even what is by nature occasional depends on its causes, and this is what differentiates it from an eternal thing. Occasional existence does not mean that a thing can arise after *anything whatsoever*. We do not observe such absence of regularity. Rather we observe the particular restriction that this effect arises specifically after this cause. The author makes explicit the objection that, if that restriction were denied, an effect could arise everywhere, always and from everything, with “otherwise the consequence would be excessive.” The occasional arising of smoke does not mean that it may arise at any arbitrary time. If it did, smoke could be observed after a donkey had passed or be absent after the appropriate set of causal conditions was present. Thus ends section 33: the defence of cause-and-effect relations.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 33 — What counts as a cause; why an effect arises at a determinate time (scans 56–57)**
+
+The author further explains why causal relations are indispensable. An effect such as a pot or cloth is not produced at every time. It comes into existence at some determinate time, though before that time it was not present in the later form. There must therefore be something antecedent to the effect that determines the limit before which the effect does not arise.
+
+**Recoverable Sanskrit:**
+
+> कादाचित्कस्य कालावधिनियतिकरं पूर्वसत् कारणं स्यात् ।  
+> भावोपष्टम्भशून्यो न खलु तदवधिं प्रागभावोऽपि कुर्यात् ।  
+> कार्यं निर्हेतुकं चेत् कथमिह न भवेन्नित्यता तुच्छता वा ।  
+> ... नियमनाद् ... अन्यथातिप्रसङ्गात् ॥३३॥
+
+**Translation of the Subodhinī.** A *kāraṇa*, cause, is an antecedently existent reality whose presence fixes the temporal limit for the occurrence of an effect which does not arise at all times. If pots and cloths could come into existence without causes, why did they not arise at some earlier time? Why should they not arise at any later time whatever? Experience shows that determinate causes must come together in a determinate arrangement to produce the corresponding effect. For a lamp, for example, there must be a suitable vessel, oil, wick, flame, and the requisite sequence of operations. Once the relevant causes are properly united, the lamp appears; the completion of the causal combination sets the prior limit to its arising.
+
+Could the prior nonexistence (*prāg-abhāva*) of the effect itself fix that limit, so that no positive causal object would be necessary? No. Mere prior nonexistence, unsupported by existent realities (*bhāva-padārthas*), cannot determine the time of production. Prior nonexistence has no beginning in the sense required to specify a particular moment for the subsequent effect. One must therefore acknowledge positive, antecedently existing conditions that fix the boundary.
+
+If the effect had no cause at all, it ought either to exist eternally, like an abiding entity, or never to exist, like the horn of a hare. In neither alternative would a particular process be needed to bring it into existence at one time rather than another. It does not solve the problem to say that occasional production is simply the nature (*svabhāva*) of the effect. We observe a definite rule: particular causes, when assembled in suitable circumstances, bring forth particular effects. Without this rule there would be nothing to prevent clay and water from producing cloth, or a loom and threads from producing a pot. But this is never how ordinary operations proceed. The invariable association of appropriate causes and appropriate effects therefore establishes their real causal relation. Thus ends verse 33.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.33 — A cause fixes the temporal limit of an intermittent effect**
+
+**Mūla**
+
+> कादाचित्कस्य कालावधिनियतिकरं पूर्वसत्कारणं स्यात् भावोपष्टम्भशून्यो न खलु तदवधिं प्रागभावोऽपि कुर्यात् ।  
+> कार्यं निर्हेतुकं चेत्, कथमिव न भवेत् नित्यता तुच्छता वा कादाचित्कस्वभावाद्यदि, न, नियमनादन्यथाऽतिप्रसङ्गात् ॥ ३३ ॥
+
+**Translation of the verse**
+
+For something that exists only at particular times, a cause is a previously existent entity that determines the temporal boundary of its occurrence. Prior nonexistence, unsupported by positive entities, cannot by itself determine that boundary. If an effect had no cause, why would it not be either eternal or altogether nonexistent? If one says that occasional occurrence is simply its nature, that will not do, because regular restriction is observed; otherwise unacceptable consequences follow.
+
+**Translation of the commentary**
+
+The preceding verse rejected the denial of the relation between cause and effect. Here Svāmi explains the essential nature of a cause. The opponent's question may be put this way: if an effect already exists, it needs no cause. Something truly existent is eternal, like ether according to some schools. [In our own doctrine ether is not eternal, but its supposed eternity is mentioned in deference to the opponent's system.] If, on the other hand, the effect is utterly nonexistent like a hare's horn (**शशविषाणम्**), it again requires no cause, since nothing could make such a nonentity exist. Does causation not fail in both cases?
+
+The answer is that existence (*sattva*) must be distinguished as unconditioned (*nirupādhika*) and qualified or conditioned (*sopādhika*). Unconditioned existence is not restricted to a particular time or place; it is existence without these limitations. The existence of Īśvara is unconditioned. Conditioned existence is presence in a particular place during a particular period. We do not accept that an effect always exists. We say that it is absent at one time and present at another. Such a thing is called **कादाचित्क**, occurring at some particular time. For it a cause is something already present that determines the relevant prior temporal limit (*avadhi*) of its production.
+
+A pot arises occasionally. When clay, water, the potter and the other necessary causes are assembled, the pot arises in the succeeding phase. When they are absent it does not arise. Hence a cause must be a preceding entity whose presence is regularly connected with the occurrence of that pot. Svāmi therefore says **कालावधिनियतिकरं पूर्वसत्**, “something previously existent that determines the temporal limit.” This does not mean that everything whatsoever existing before the pot is a cause of the pot. The effect has an earlier and a later temporal boundary, and we are concerned with the prior boundary. Further, that boundary must be determined according to a regular connection. An irrelevant thing that happened to be present when the potter worked would not on that account become a cause of the pot. Only an antecedent whose presence is regularly required may be so designated. In philosophical usage one may call the prior temporal boundary the cause, or the entity that establishes that prior boundary the cause.
+
+**Question.** Even if an antecedent condition is necessary, why not say that the pot's prior absence (*prāgabhāva*) alone is its cause? That prior absence certainly precedes the pot.
+
+**Answer.** Prior absence is beginningless. If prior absence by itself were sufficient, why was this pot not produced yesterday rather than today? One could not answer “because the clay and the potter were not available yesterday” without surrendering the contention that prior absence alone was the cause. An absence unsupported by appropriate positive causal entities (*bhāva-padārthas*) cannot independently produce an effect.
+
+**Further question.** Why may a pot not come into existence without causes, just as certain eternal things are held to exist without causes? Svāmi replies **कथमिव न भवेत् नित्यता तुच्छता वा**: without dependence on a cause, a thing would be either eternal or altogether nonexistent, rather than arise at a particular time. Recall the line from the *Nyāyakusumāñjali*:
+
+> तदा हि स्यादेव, न स्यादेव वा, न तु कदाचित्स्यात् ।
+
+“Then it would either always be, or never be; it would not exist merely at some particular time.”
+
+Things without productive causes fall into the two categories being invoked: entities considered eternal, such as ether in those schools, and sheer impossibilities such as a hare's horn. **स्यादेव** indicates what always exists; **न स्यादेव** indicates what never exists.
+
+**Further objection.** Pots are neither eternal nor utterly nonexistent. Their nature is simply to occur occasionally (*kādācitka-svabhāva*), independently of causes. Why could that not be their intrinsic nature?
+
+**Answer.** **नियमनात्**, because of the observed regularity. When clay, the potter and the requisite auxiliaries are present in an appropriate configuration, the pot arises. When they are absent it does not. This observed restriction needs an account, and it is accounted for by causal conditions. Admitting a definite connection between antecedent causes and subsequent effects avoids the objection that a pot might arise in the absence of the potter and other necessary conditions.
+
+This follows the reasoning of the *Nyāyakusumāñjali*:
+
+> निरवधित्वे अनियतावधित्वे कादाचित्कत्वव्याघातात् ।
+
+“When there is no [antecedent] limit, or there is no determinate [antecedent] limit, the status of occurring only at particular times is contradicted.”
+
+An intermittent effect would lose its distinguishing temporal character if it had no cause, or if absolutely anything occurring before it could qualify indiscriminately as a causal limit. Some antecedent thing or another could always be found, and there would be no basis for restricting production to this definite time. Hence the conclusion: a cause is the regularly requisite, previously existing condition fixing the temporal boundary of an occasional effect.
+
+Word by word: **कादाचित्कस्य**, for what arises at a particular time; **कालावधिनियतिकरं पूर्वसत् कारणं स्यात्**, its cause is an antecedently existent factor that regularly determines the temporal limit. **प्रागभावोऽपि भावोपष्टम्भशून्यः तदवधिं न कुर्यात्**, even prior absence cannot determine that limit without the support of positive factors such as the potter. **कार्यं निर्हेतुकं चेत्**, if the effect required no cause, **नित्यता तुच्छता वा कथमिव न भवेत्**, why would it not be eternal or nonexistent? **कादाचित्कस्वभावाद्यदि**, if the objector appeals to its supposed intrinsic intermittence, **न, नियमनात्**, this fails because a definite causal regularity is observed; **अन्यथा अतिप्रसङ्गात्**, otherwise unacceptable consequences would follow, since the appropriate causes would no longer be necessary for the production of the effect.
+</details>

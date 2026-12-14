@@ -300,3 +300,86 @@ title = "024 वर्णे स्थैर्यम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.384. Guṇa-sara, verse 24**
+
+**Mūla — Devanāgarī**
+
+> वर्णे स्थैर्यं विरुद्धान्वयविरहवति प्रत्यभिज्ञा नियच्छेत्तैव्र्यादिव्यञ्जकस्थं भ्रमवशघटितं तत्र कल्प्येत दिग्वत् ।  
+> एकाक्षग्राह्यसंवित्प्रतिनियतिरपि ह्यञ्जनादाविव स्याद्वयक्त्या स्यात् कार्यताधीर्यदि न निगदितो नैगमैरस्य नाशः ॥ २४ ॥
+
+**Translation of the verse**
+Recognition establishes the persistence of phonemes, so long as genuinely contradictory attributes are not found in them. Differences of loudness and softness can be assigned to the manifesting conditions, their apparent attribution to the sound itself arising from illusion, as with directional descriptions. A fixed dependence on particular instruments of apprehension is also possible, as with collyrium. If words are said to be effects, that can refer merely to their manifestation; yet scriptural statements of sound's destruction create a further difficulty for this view.
+
+**Translation of Vedānta Deśika's commentary**
+The followers of Kumārila maintain the **eternity of articulate phonemes**. That position is now set out for examination. Previously the substantiality of sound was criticized; the present question is **its eternality**, so there is no needless repetition.
+
+The opponent invokes **recognition** of the same phoneme on separate occasions as the ground for its permanence. But how can one thing be eternal when it appears under conflicting conditions of **loudness and softness**, among other variations? The proposed answer is that loudness and softness belong to the **manifesting agent or instrument**, not to the phoneme itself. What seems like apprehension of a loud or soft phoneme is an **erroneous transfer** of characteristics from the manifester to what is manifested.
+
+The opponent illustrates this with **directional language**. An eternal and all-pervading word could be described as “eastern” or “western,” although direction cannot be an intrinsic property of something everywhere present. Such predicates would be figurative or conditioned by the situation of a listener or an utterer. Even a view holding sound to be non-eternal but non-all-pervading may explain some directional descriptions by the location of a **drum or other supporting source** rather than by an independent internal direction of the sound. The word's occupation of a region of space associated with the source can account for the usage, without making direction an intrinsic phoneme property.
+
+But a further objection is made against treating speech as eternal and merely manifested: does not the regularity by which particular operations of the palate and articulatory organs produce particular sounds show actual **production**, rather than mere manifestation? The defender replies that the fact that a given instrument manifests a given object is no proof that it produces the object. Exceptional **collyrium** or anointing substances are traditionally said to disclose hidden beings, treasures or other things. Their special function in disclosure does not make those objects come into being at the moment of disclosure. Therefore a fixed connection between particular oral operations and the manifestation of corresponding phonemes is not by itself decisive against the eternity theory.
+
+How, then, can one say “The poet **made** a poem” or “The teacher **uttered** the science of Brahman,” expressions that appear to describe words as products? The opponent interprets their “production” as **manifestation**. But Deśika indicates the difficulty remaining for this defense: *śruti*, *smṛti*, epic and Purāṇic statements also speak explicitly of the **destruction of words and sounds**, a point that cannot be disposed of by merely replacing production with manifestation. The word “Vedic” in this discussion includes testimony grounded in the tradition of the Veda. Thus concludes the presentation of the theory of eternal phonemes and the contrary scriptural evidence (24).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 24 — The disputed eternality of articulated sound**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> वर्णे स्थैर्यं विरुद्धान्वयविरहवति प्रत्यभिज्ञा नियच्छेत्तैव्र्यादिव्यञ्जकस्थं भ्रमवशघटितं तत्र कल्प्येत दिग्वत् ।  
+> एकाक्षग्राह्यसंवित्प्रतिनियतिरपि ह्यञ्जनादाविव स्याद्व्यक्त्या स्यात् कार्यताधीर्यदि न निगदितो नैगमैरस्य नाशः ॥ २४ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Recognition supports the persistence of a phoneme where contradictory changes in the phoneme itself are not established. Loudness and the like may belong to factors manifesting it, and mistaken attribution is possible, as with directions. Definite recognition by a particular sense is likewise intelligible, as in other sensory cases. An inference from manifestation to production is not decisive unless actual destruction of the phoneme is established.
+
+
+The exposition distinguishes *varṇa*, articulated sound or phonemic form, from *dhvani*, audible sound as occurring with differences of pitch, duration, loudness, and similar conditions. One argument for the permanence of a phoneme appeals to recognition: several speakers utter the phoneme *ka*, and a listener says, “This is the same *ka*.” It is inferred that the basic letter is enduring and remains unchanged despite varying acts of utterance. Where the sound's manifest variation is merely loudness or softness, the stable phonemic character may be distinguished from its temporary modifications.
+
+The commentator sets out this argument for examination. Recognition can establish a repeatable common characteristic, but whether it proves the numerical identity of every occurrence is a further question. In the remaining pages the relation between articulated sounds, their production, recognition, and the proposed causes of their manifestation is pursued in detail.
+
+**Verse 24, conclusion — Recognition does not establish the eternality of phonemes**
+
+The argument of the Mīmāṃsaka is elaborated. Even where a person utters *ka* loudly and another softly, it is said that the differences of intensity and mildness belong to the air that manifests the phoneme, not to the phoneme as such. A direction offers an analogy: an all-pervasive entity cannot itself be divided into eastern and western portions; “the sound from the east” signifies the location of the revealing conditions, not a local modification in a supposedly eternal phoneme. Similarly, when a person rides a horse quickly, people may say “He went quickly,” although the horse supplies the immediate speed. So the variations among utterances are said to be assigned to the letters from the sound-producing conditions.
+
+**Objection.** If the different phonemes already exist everywhere and air only makes them manifest, would not one current of air manifest them all at once? **Reply proposed by the opponent.** No general rule requires all things disclosed to one sense to be disclosed simultaneously. Collyrium can help reveal particular visible objects without thereby making every possible visible entity apparent. The air employed in the different articulations is not formed alike: even letters produced in the throat depend upon distinguishable positions and efforts. The difference between producing *ka* and producing *ga* is apparent. Hence a distinct revealing condition may be associated with each.
+
+**Further objection.** If the phonemes are eternal, how can one say that Kālidāsa *composed* a verse? **Opposing reply.** He causes a new arrangement or manifestation of what already exists; he does not manufacture the eternal elements.
+
+The author rejects the claim that these considerations prove eternal phonemes. Scripture speaks of the dissolution of the sound-tanmātra and other subtle material conditions at cosmic dissolution. As all constituents of the material world undergo creation and dissolution, a special exemption for articulated material sounds is contrary to that order. The persistence of a common recognized phonemic type does not establish the numerical eternality of every utterance. Thus material phonemes themselves are not eternal substances.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.24 — Refutation of the eternity of phonemes**
+
+**Sanskrit mūla**
+
+> वर्णे स्थैर्यं विरुद्धान्वयनिरहवति प्रत्यभिज्ञा नियच्छेत्  
+> तैव्र्यादि व्यञ्जकस्थं भ्रमवशघटितं तत्र कल्प्येत दिग्वत् ।  
+> एकाक्षग्राह्यसंवित्प्रतिनियतिरपि ह्यञ्जनादाविव स्यात्  
+> व्यक्त्या स्यात् कार्यताधीर्यदि न निगदितो नैगमैरस्य नाशः ॥ २४ ॥
+
+**English translation of the verse**
+
+Recognition might establish permanence in a phoneme if no contrary changing features were connected with it. Intensity and the like might be transferred by error from the manifesting factors to the phoneme, as direction is sometimes attributed to sound. Restriction in what a single sense reveals might be explained through special manifesting conditions, as with magical collyrium; and the cognition that a phoneme is produced might be reinterpreted as mere manifestation - but only if scripture had not explicitly taught its destruction.
+
+**English translation of the commentary**
+
+Svāmi now rejects Kumārila's doctrine that phonemes such as *ka*, *ca*, and so forth are eternal. The Mīmāṃsaka gives several arguments.
+
+First, recognition occurs: **सोऽयं गकारः**, “this is that very letter *ga*.” Such recognition, they say, establishes numerical identity across utterances and therefore eternity.
+
+Second, phonemes appear loud, soft, intense, weak, and so forth. The Mīmāṃsaka explains these not as real changes in the phoneme but as features of the manifesting air or articulatory apparatus. Just as one may say “the sound is in the east” even though direction does not literally inhere in sound, loudness and softness may be superimposed on an unchanging eternal phoneme from the changing manifesting conditions.
+
+Third, if all phonemes are eternal and all are objects of the same auditory sense, why are they not all heard at once? The reply is that special manifesting conditions restrict manifestation. The commentary compares this to the legendary collyrium of accomplished beings that reveals hidden treasure without revealing everything indiscriminately. Likewise particular causal complexes manifest particular phonemes.
+
+Fourth, ordinary speech says that a phoneme “arises” or “ceases.” The Mīmāṃsaka interprets “arising” as manifestation (*abhivyakti*) and “cessation” as the ending of manifestation, not the destruction of the eternal phoneme.
+
+Svāmi's decisive reply is scriptural. Śruti and smṛti establish that everything other than Brahman belongs to the order of effects and is subject to origination and dissolution. In the face of that teaching, phonemes cannot be made absolutely eternal merely to preserve a theory of linguistic manifestation.
+</details>

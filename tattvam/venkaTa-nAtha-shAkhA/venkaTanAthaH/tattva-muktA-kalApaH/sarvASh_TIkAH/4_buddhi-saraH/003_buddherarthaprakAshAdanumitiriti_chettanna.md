@@ -261,3 +261,95 @@ title = "003 बुद्धेरर्थप्रकाशादनुमि�
 उक्तं [[निगमन व्यक्ति|निगमनं व्यनक्ति]] तद् इति ॥  
 इति बुद्धेर् नित्यानुमेयत्व-भङ्गः ॥ ३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.228. Buddhi-sara, verse 3**
+
+**Mūla — Devanāgarī**
+
+> बुद्धेरर्थप्रकाशादनुमितिरिति चेत्तन्न साध्याविशेषात्  
+> साध्याद्भेदेऽपि बुद्धिर्यत उदयति ते स्यात्ततोऽर्थप्रकाशः ।  
+> मध्ये बुद्धिः किमर्था ननु सममुभयोरप्यसाधारणत्वं  
+> तत्सा नित्यानुमेया यदि फलति तदा बुद्धितत्त्वापलापः ॥ ३ ॥
+
+**Translation of the verse**
+
+If cognition is inferred from the manifestation of its object, that will not do, because the proposed probandum is not different from the supposed sign. Even if they differ, the manifestation of the object may proceed immediately from whatever causes your cognition; what need is there to place cognition between them? “But a special connection to an individual person must be explained.” The same special connection is available for the causal conditions themselves. Therefore, if cognition must always be inferred and such inference is to succeed, the separate reality of cognition has been denied.
+
+**Translation of Vedānta Deśika's commentary**
+
+The followers of Kumārila say: cognition is neither self-luminous nor an object of mental perception; rather, it is inferred through its effect, the **manifestation of an object**. This position is recalled in the verse beginning “From the manifestation of the object.” The author rejects it with “That will not do,” because the self-luminosity previously illustrated by the cognition defining cognition and other examples cannot readily be abandoned. “Because the probandum is not different” gives the objection's more immediate form: these philosophers define cognition precisely as the **manifestation of an object**. How could one and the same manifestedness then be both the sign through which cognition is inferred and the cognition which is inferred?
+
+An opponent distinguishes the two: the manifestation residing in the object is the evidential sign, while the manifestation residing in the person is the entity inferred. The verse replies “Even if it differs from the probandum.” The point is that, if ordinary use and action still require an object's own manifestedness over and above the manifestation supposedly located in the self, it is simpler to regard the very same causal complex which the opponent assigns as producer of cognition as the **immediate producer of the object's manifestedness**. Inserting a further entity adds an idle step.
+
+The conclusion “What purpose is served by cognition in between?” expresses this: it has no remaining purpose either in permitting dealings with the object or in producing the object's manifestation, since those results are already explained by the causal complex itself. The opponent presses: without a condition exclusive to one person, how could the manifestation of an object be peculiar to that particular person? The author answers that the same peculiarity belongs to the total conditions producing cognition, as the opponent himself already accepts. Otherwise, those conditions could not give rise to a cognition belonging to just that person. The reasoning is drawn together in the final line: an attempt to maintain that cognition can **only ever be inferred** by introducing the manifestness of its object destroys the rationale for positing a separate cognition at all. Thus ends the refutation of the view that cognition must always be inferred (verse 3).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 3 — Objection to making all cognition inferable from manifestation of objects**
+
+**Sanskrit mūlam (parallel Devanāgarī witness; original source and electronic editions may differ):**
+
+> बुद्धेरर्थप्रकाशादनुमितिरिति चेत्तन्न साध्याविशेषात् साध्याद्भेदेऽपि बुद्धिर्यत उदयति ते स्यात्ततोऽर्थप्रकाशः ।  
+> मध्ये बुद्धिः किमर्था ननु सममुभयोरप्यसाधारणत्वं तत्सा नित्यानुमेया यदि फलति तदा बुद्धितत्त्वापलापः ॥ ३ ॥
+
+
+
+The school of Kumārila Bhaṭṭa is then criticized for treating cognition as something always known by inference rather than directly manifest. Its proposal is that we observe the *manifestness* of the object and infer the cognition that produced it, just as smoke leads us to infer fire. When an object appears clearly before us, we conclude from its appearance that the corresponding knowledge must have arisen.
+
+The commentator replies that the proposal does not distinguish the effect to be proved from the alleged reason. If the manifestation of the object **is the very cognition** in question, then to infer cognition from it merely attempts to prove one and the same fact under two names; the supposed reason is not distinct from the probandum.
+
+The opponent may instead say that the object's appearing is a quality belonging to the object and is different from the cognition, which is a quality of the self. But then why insert cognition as an intermediary? If the special collection of causes could generate the object's manifestness directly, the extra step of postulating an unseen cognition is not supported merely by the appearance. The proposed causal inference needs a distinctive ground for that additional entity.
+
+The opponent suggests that the manifestation is restricted to the particular knowing person, and cognition must therefore be postulated to explain the restriction. Yet the causes of cognition already include the specific contact of a sense faculty with a particular object and the circumstances of a particular subject. Those are distinctive to the individual. The required limitation can be expressed using the specific causal conditions without inserting the separately inferred cognition as a further imperceptible link. An inference from *manifestness* alone does not secure what the theory requires.
+
+If one insists that knowledge is *always and only inferred*, the argument threatens to remove the very necessity for acknowledging knowledge as an additional reality, rather than confirming it. Consequently the opposing account tends toward a denial of the independent fact it is intended to infer. The correct conclusion is that cognition is self-manifesting and is directly apprehended in experience.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.3 — The Mīmāṃsaka inference of cognition from “knownness” fails**
+
+**Sanskrit mūla**
+
+> बुद्धेरर्थप्रकाशादनुमितिरिति चेत्, तन्न साध्याविशेषात्  
+> साध्याद्भेदेऽपि बुद्धिर्यत उदयति ते, स्यात् ततोऽर्थप्रकाशः ।  
+> मध्ये बुद्धिः किमर्था? ननु सममुभयोरप्यसाधारणत्वम्  
+> तत्सा नित्यानुमेया यदि, फलति तदा बुद्धितत्त्वापलापः ॥ ३ ॥
+
+**English translation of the verse**
+
+If it is said that cognition is inferred from the manifestation of its object, that does not work, because the alleged reason is not distinct from what is to be proved. Even if you make it distinct from the probandum, let the manifestation of the object arise directly from the very causal complex from which, according to you, cognition arises. What need is there for cognition in between? The restriction to the relevant individual is equally possible in both cases. If cognition is always merely inferable, the result is the denial of cognition as a real principle.
+
+**English translation of the commentary**
+
+The preceding verse stated that cognition may become the object of another cognition and yet remain self-manifesting. The present verse rejects the Bhāṭṭa Mīmāṃsaka position that cognition is not self-manifesting but is known only by inference, the inferential mark being a property called *jñātatā*—“knownness” or manifestation—produced in the object by cognition.
+
+**Syntactical explanation.** If one says, **अर्थप्रकाशात् बुद्धेरनुमितिः**, that cognition is inferred from the manifestation or “knownness” of the object, **तन्न**, this is not tenable, because **साध्याविशेषात्**, the alleged reason is not genuinely distinct from the thing to be proved. Even if **साध्याद्भेदेऽपि**, one admits that this reason is distinct from the probandum, then, from the very causal complex **यतः बुद्धिरुदयति**, from which according to you cognition arises, **ततः अर्थप्रकाशः स्यात्**, let the manifestation of the object arise directly. **मध्ये बुद्धिः किमर्था?**, what need is there to posit cognition in between? The fact that both the manifestation and the causal complex are restricted to the relevant individual is equally capable of accounting for the observed restriction of behavior. If cognition is **नित्यानुमेया**, always known only by inference, then the consequence is **बुद्धितत्त्वापलापः**, the practical denial of cognition as a real entity.
+
+The followers of Kumārila Bhaṭṭa among the Mīmāṃsakas say that cognition is not perceptible and therefore cannot be self-manifesting. It is known by inference. Cognition produces in its object a manifestation that they call *prakāśa*, *jñātatā*, *atiśaya*, or *prakaṭatā*. This “knownness” is perceived, and cognition is inferred from it. Svāmi rejects this position.
+
+The intended inference is of the form:
+
+> घटः घटत्वप्रकारकज्ञानविशेष्यः घटत्वप्रकारकज्ञाततावत्त्वात्
+
+“The pot is the qualificand of a cognition whose mode is pot-ness, because it possesses the knownness characterized by pot-ness.”
+
+This inference is not sound. The supposed property *jñātatā* or manifestation arising in the object has itself not been established. How can one infer cognition through an unestablished entity? Just as cognition would have to be established, so too would the alleged inferential mark, *knownness* or manifestation, have to be established.
+
+The Mīmāṃsaka may reply: the perception “the pot is known” (**घटो ज्ञातः**) is directly experienced. Therefore manifestation or *jñātatā* is already established and does not itself need to be proved; through it cognition may be inferred.
+
+Svāmi's answer is this: if cognition itself is not directly perceived, why not let the same causal complex that is said to produce cognition directly produce the object's manifestation? Why posit an additional entity called cognition in between? If cognition were perceptible, it would of course be admitted on the basis of perception. But if it must be postulated as an unseen intermediary, one might simply admit manifestation without the intermediate cognition.
+
+An objection is raised. Objects are equally available to everyone, yet worldly conduct is restricted in an orderly way: a person acts with regard to an object only when that object has become known to him. “Being known” is precisely manifestation or *jñātatā*. This property is produced by a particular person's cognition and therefore serves that person alone as the inferential sign for his cognition. To explain this restriction of conduct, cognition must be admitted.
+
+The answer is that the same restriction can be explained if manifestation or *jñātatā* is produced directly by the causal complex ordinarily said to produce cognition. That causal complex consists of the sense-organ, its relation to the object, and so forth, and differs from person to person. Therefore the manifestation in an object will be available only to the person possessing the relevant causal complex, not to others. The other's conduct will accordingly not arise. Thus there is still no need to interpose an additional entity called cognition.
+
+The Mīmāṃsaka may say that cognition must nevertheless be accepted, because everyone speaks in the form “I know” (**अहं जानामि**). If cognition were rejected, cognition itself as a category would disappear.
+
+But if cognition is said always and for everyone to be known only by inference, the result comes perilously close to saying that it is not experienced at all. There is no genuine entity that is absolutely never perceptible to anyone at any time. Therefore the supposed *jñātatā* or manifestation produced by cognition should not be admitted as an entity distinct from both object and cognition. The relation between the object and cognition may instead be taken as a conjunction or relation between them; that itself may be what is meant by “knownness” or manifestation.
+</details>

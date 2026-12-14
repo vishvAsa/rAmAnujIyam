@@ -387,3 +387,87 @@ title = "074 चन्द्रैकत्वादिबुद्ध्या 
 न च राग-द्वेषादिभिर् उज्झितः स्याद् इति ॥ ७४ ॥  
 इति परोक्त-बाधितानुवृत्ति-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.144. The failure of the Advaitin account of a persisting appearance after sublation (verse 74)**
+
+**Mūla — Devanāgarī**
+
+> चन्द्रैकत्वादिबुद्ध्या न हि विलयमियाच्चक्षुरर्थादिदोषः  
+> स्याद्बाधेऽपि द्विचन्द्रप्रभृतिषु हि ततो भ्रान्तिमात्रानुवृत्तिः ।  
+> विस्रम्भाभावतः स्यात् फलमपि न तु ते जाघटीति द्वयं तद्  
+> ब्रह्मान्याशेषबाधादनतिबलतया बाध्यतो बाधकस्य ॥ ७४ ॥
+
+**Translation of the mūla**
+
+Knowing that there is only one moon does not remove defects of vision and the object and its conditions. Thus, even after the false sight of two moons and similar errors has been corrected, their appearance may persist. The result of correction is then merely the disappearance of confidence in the appearance. But, on your theory, neither such persistence nor such a result is coherent: the alleged corrective knowledge cannot decisively sublate all that is other than Brahman, because it lacks the required superiority over what it would sublate.
+
+**Translation of the author's commentary**
+
+The Advaitins say: Even after hearing and reflecting on scriptural sentences have dispelled confidence in the reality of distinctions, knowledge of nonduality capable of destroying ignorance need not yet arise. Through meditation, however, impressions of distinctions are eradicated, and the nondual sentence produces the cognition that removes ignorance. Even after ignorance is destroyed, appearances already invalidated by that cognition may continue for as long as the body lasts, like seeing two moons despite recognizing that there is only one. A knower of Brahman may consequently remain alive and at the same time be liberated, without contradiction.
+
+The author rejects this in the verse beginning “Knowing that there is only one moon.” First, in ordinary experience the persistence of an appearance after correction is intelligible because the correcting cognition has not abolished the defect that occasions the appearance. Defects such as cataract or another impairment in the eye, or distance, similarity, and other conditions relating to an apparent mother-of-pearl and silver, do not disappear because their products are corrected. These defects are real according to the present argument and do not stand in contradiction to the content established by the correcting cognition; hence they need not themselves be sublated. The word “merely” brings out the limited consequence: the correction removes one's confidence that the illusory appearance corresponds to reality.
+
+The author then says, “But neither of these follows in your position.” On Advaita's own account, both the continuing appearance of the invalidated and the effectiveness of the correcting cognition become impossible. The first problem is explained by “All that is other than Brahman.” The purported correction establishes that everything other than Brahman is false. If the vast and powerful root ignorance is wholly destroyed, how could its insignificant fragment, supposedly responsible for a remaining appearance, avoid destruction? If something other than nondual knowledge is assigned the task of removing that residue, the doctrine itself is abandoned and the supposed remaining thing risks being treated as a genuine reality. Conversely, how could some additional cognition eliminate an element that the original cognition, expressly appointed as destroyer of ignorance, had left unsubdued? Cessation without a cause has already been disproved.
+
+“The lack of superior power” excludes even the second alleged result: the original correcting cognition cannot convincingly establish the unreality of the world. The underlying point is that already at the stages of hearing and reflection the Advaitin concludes that knowledge of the world to be rejected and the knowledge rejecting it are both rooted in the same ignorance. Given that common origin in one defect, the fact that a cognition comes later supplies no assurance of greater authority. Otherwise the position would open the way to a Madhyamaka-style argument in which every cognition equally undercuts every other. The aspirant would therefore have no grounded confidence in the later cognition as a corrector, no reason to undertake meditation for its sake, and no assured elimination of attachment or aversion. Thus the example of an appearance persisting after its correction does not establish liberation while living on the Advaitin explanation. [End of verse 74.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 74 — A canceled illusion that continues to appear (scans 178–179)**
+
+**Sanskrit mūlam (parallel Sanskrit verse text; check individual textual variants against the Kannada scan):**
+
+> चन्द्रैकत्वादिबुद्ध्या न हि विलयमियाच्चक्षुरर्थादिदोषः स्याद्बाधेऽपि द्विचन्द्रप्रभृतिषु हि ततो भ्रान्तिमात्रानुवृत्तिः ।  
+> विस्रम्भाभावतः स्यात्फलमपि न तु ते जाघटीति द्वयं तद्ब्रह्मान्याशेषबाधादनतिबलतया बाध्यतो बाधकस्य ॥ ७४ ॥
+
+
+
+The nondualist argues that an appearance can persist after a correct cognition has canceled belief in it. When one presses a finger against an eye, the moon may appear doubled; the observer can nevertheless know that only one moon exists. So, the opponent proposes, realization that the world is false may arise without its appearance immediately ceasing. Such a persistence is called **bādhitānuvṛtti**, continuation of an appearance after its cancellation. This is invoked to explain how a supposedly liberated person can continue to experience the manifest world while living.
+
+The commentator identifies the difference between the example and the doctrine it is meant to support. In the double-moon case a **real physical defect**, such as pressure on the eye, remains after the corrective cognition “there is only one moon.” Accurate knowledge of the moon's number does not mechanically remove the continuing distortion of the sense-organ. Hence the appearance can continue while the person's confidence in it has ceased. The effects of belief, such as fear or astonishment, can disappear even though the optical disturbance remains.
+
+In the doctrine of absolute illusion under criticism, however, everything other than Brahman—including the world and the ignorance said to cause it—is asserted to be false. The proposed final knowledge is supposed to cancel the entire projection. There is then no remaining real defect comparable to the eye-pressure in the double-moon example that could account for persistence of the manifestation. If the opponent retains some **real cause** outside Brahman to support the continued appearance, the doctrine that Brahman alone exists has been abandoned. If no cause remains, the persistence of the universal illusion is not established by the example. The supposed corrective cognition is also presented as weaker than the whole appearance it is to remove. Thus neither the disappearance of the illusion nor its meaningful continuance after purported cancellation is coherently explained. Verse 74 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.74 — The doctrine of “continuance after sublation” cannot establish jīvanmukti**
+
+**Sanskrit mūla**
+
+> चन्द्रैकत्वादिबुद्ध्या न हि विलयमियाच्चक्षुरर्थादिदोषः  
+> स्याद् बाधेऽपि द्विचन्द्रप्रभृतिषु हि ततो भ्रान्तिमात्रानुवृत्तिः ।  
+> विस्रम्भाभावतः स्यात् फलमपि न तु ते जाघटीति द्वयं तत्  
+> ब्रह्मान्याशेषबाधादनतिबलतया बाध्यतो बाधकस्य ॥ ७४ ॥
+
+**English translation of the verse**
+
+“The defect in the eye, object, and the like does not disappear merely through the cognition that the moon is one. Therefore, even after the two-moon appearance has been sublated, the erroneous appearance alone may continue. Yet, because there is no confidence in it, the result of the correcting cognition also remains. But these two cannot coexist in your system: since everything other than Brahman is sublated, the sublating cognition itself has no greater strength than what it sublates.”
+
+**English translation of the commentary**
+
+The preceding verse rejected jīvanmukti. Advaitins answer with the doctrine of *bādhitānuvṛtti*, the continued appearance of something even after its falsity has been recognized. This verse rejects that defense.
+
+The Advaitin says: even when one knows that there is only one moon, pressure on or a defect in the eye may continue to produce the appearance of two moons. The cognition “there are two moons” has been sublated, yet the appearance persists for some time. Likewise, after tattva-jñāna has established that the world is unreal, the world-appearance and embodied life may continue through the residual force of prior causes. A second comparison is the potter's wheel: after the potter stops actively turning it, it continues rotating for a while because of prior momentum. This, they say, explains jīvanmukti.
+
+Svāmi replies that the two-moon case is not analogous.
+
+When a person correctly knows that the moon is one, that knowledge sublates the judgment that two real moons exist. But the physical or perceptual defect that gives rise to the doubled appearance—an ocular defect, interference with the eye, distance, or some other condition—has not been destroyed by the correcting cognition. Since the causal defect remains, the erroneous appearance can continue.
+
+At the same time, because the person has firm confidence in the cognition “the moon is one,” he no longer trusts the doubled appearance. Consequently the practical and affective results associated with taking two moons as real do not arise. The illusion may continue phenomenally, while the fruit of the sublating cognition—freedom from belief in that illusion—also remains. There is no contradiction because the cause of the visual appearance survives while the false judgment has been corrected.
+
+The Advaita case is different. The final cognition is said to sublate everything other than Brahman. The defect that produced the world-appearance—avidyā itself—belongs to the very order that the final knowledge supposedly destroys. Once avidyā and all of its products have been sublated, no remaining independent defect is available to explain the continuation of the world-appearance in the way an ocular defect explains the continuing appearance of two moons.
+
+There is a second problem. The cognition “everything other than Brahman is unreal” includes, by its own content, the final cognition itself insofar as that cognition is a distinct mental event or vṛtti. It also includes avidyā, the alleged cause of all projections. Hence the sublating cognition is not given a reality or strength superior to the entire order that it sublates.
+
+The Advaitin therefore cannot consistently maintain both (1) continued appearance of the supposedly sublated world and (2) the full fruit of the sublating knowledge, namely liberation. In the two-moon example these can coexist because the physical defect remains while confidence in the illusion has been removed. In Advaita, however, the very cause of the appearance is supposed to be destroyed by the same final knowledge.
+
+Thus *bādhitānuvṛtti* cannot, on this analogy, establish that the world may continue after final tattva-jñāna while the knower is already fully liberated.
+</details>

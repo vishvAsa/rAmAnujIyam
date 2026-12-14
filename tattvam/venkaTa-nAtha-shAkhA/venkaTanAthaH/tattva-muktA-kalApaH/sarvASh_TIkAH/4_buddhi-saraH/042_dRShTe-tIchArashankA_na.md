@@ -494,3 +494,120 @@
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.267. Buddhi-sara, verse 42**
+
+**Mūla — Devanāgarī**
+
+> दृष्टेऽतीचारशङ्का न भवति यदि सा क्वापि देशान्तरादौ  
+> सिद्धा तत्रानुमानस्थितिरथ न तदा क्वातिशङ्कावकाशः ।  
+> व्याघातान्ता तु शङ्का न पुनरुदयति स्वप्रवृत्त्यादिभङ्गा-  
+> द्यावच्छङ्कं च तर्कप्रसृतिरिह ततो नानवस्थादिदोषः ॥ ४२ ॥
+
+**Translation of the verse**
+
+Regarding what has been observed, doubt about an exception cannot arise simply in that observed sphere. If such doubt concerns some other place or similar circumstance and there is a reason to establish the possibility, inference itself stands established there; if there is no such reason, what occasion is there for excessive doubt? Doubt ends where it would contradict the conditions of its own exercise, and does not arise again once that contradiction is understood. Hypothetical reasoning operates only so long as doubt lasts; hence there is no endless regress or similar defect.
+
+**Translation of Vedānta Deśika's commentary**
+
+Inference, to begin with, does not establish a general property that is already known, so that it could be accused of proving what has been established. Rather, with the aid of known general concomitance and the apprehension that the reason exists in a particular subject, it establishes a new determination: that the general property occurs *in that subject*. Therefore one must not say that the conclusion requires a universal concomitance known beforehand with the *particular occurrence* now being proved. To require that would impose an improper auxiliary condition upon an inference. If such a special pervasion is made a necessary limb, the objection resembles the futile criticism called “equal to what is already obtained” (*prāptisamā*), since the disputant invents the need to obtain something that is not required. The answer is that only universal pervasion is a component of inference.
+
+The opponent may ask how a pervasion concerning a universal can assist in establishing a particular. This reverses the relation between relevant and irrelevant auxiliaries, because universal concomitance is precisely the appropriate condition for proving the particular occurrence. The opponent first invents a special connection in the individual case as a necessary relation, and then attacks inference for lacking it; this follows the equally mistaken procedure termed *aprāptisamā*. The objection also improperly transfers the universal relation, which concerns the general property, directly onto the particular as though its original scope did not suffice. Properly understood, a reason certified by general concomitance and by occurrence in the subject establishes the specific conclusion concerning that subject. If it could not, the Cārvāka's own counter-inferences and hypothetical refutations would themselves die. Hence objections based on lack of concomitance with a particular have no place.
+
+The claim that one cannot know universal concomitance without inspecting every instance will be answered presently. For now what remains is the objection that repeated observation cannot establish pervasion because suspicion of exceptions is possible everywhere. The author divides this doubt into alternatives. When a relation has been observed repeatedly, does suspicion of an exception concern the very place where it has been observed, or another place and similar unexamined circumstances? It does not concern the observed case merely as such, as indicated by “In what has been observed.”
+
+The author introduces the second alternative with “If” and replies “Inference stands there.” If one suspects an exception in another place, an inference about that other place must be invoked to support the proposed possibility; thereby the legitimacy of inference itself is conceded. If the opponent instead claims that there is no inference concerning that place, the verse responds “Then”: where is the ground for such extravagant suspicion?
+
+What, then, prevents a new doubt about the reasoning which removed the first? How does doubt ever cease? The answer is “Ending in contradiction.” A doubt that has arisen ceases when one perceives that entertaining it would contradict the conditions of inquiry, action, or one's own conduct. Recognizing that contradiction also prevents an endless succession of new doubts. When doubt has ceased, the employment of hypothetical reasoning ceases as well, as stated in “So long as there is doubt.” Hence the allegation that further reasoning must continue without end is misplaced.
+
+The reasoning is expressed by logicians in the verses:
+
+> शङ्का चेदनुमाऽस्त्येव न चेच्छङ्का ततस्तराम् ।  
+> व्याघातावधिराशङ्का तर्कश्शङ्कावधिर्मतः ॥
+
+“If there is a doubt [about an exception elsewhere], inference is already admitted. If no inference can support it, much less is there reason for the doubt. Doubt ends in contradiction, and reasoning is regarded as having doubt for its limit.”
+
+This response also renders nearly ineffectual the contrary formulation:
+
+> व्याघातो यदि शङ्काऽस्ति न चेच्छङ्का ततस्तराम् ।  
+> व्याघातावधिराशङ्का तर्कश्शङ्कावधिः कुतः ॥
+
+“If there is contradiction, doubt remains; and if there is no contradiction, doubt remains still more. How can doubt end in contradiction, and how can reasoning end with doubt?”
+
+As explained, doubt continues only until contradiction has been recognized; upon such recognition it ceases. Suspecting, without a basis, that an established pervasion reached through repeated observation may fail is not reasonable, for that sort of groundless doubt would be equally available everywhere and would contradict the opponent's own engagement in action and argument. When doubt rests on an actually indicated limiting condition or something similar, the manner of excluding that condition will be explained next. Thus concludes the account of how suspicion of exceptional cases is removed (verse 42).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 42 — The role of reasoning in removing doubt about pervasion**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> दृष्टेऽतीचारशङ्का न भवति यदि सा क्वापि देशान्तरादौ सिद्धा तत्रानुमानस्थितिरथ न तदा क्वातिशङ्कावकाशः । व्याघातान्ता तु शङ्का न पुनरुदयति स्वप्रवृत्त्यादिभङ्गाद्यावच्छङ्कं च तर्कप्रसृतिरिह ततो नानवस्थादिदोषः ॥ ४२ ॥
+
+**English translation of the root verse:** If a suspicion of exceptions arises even after examining the available instances, ask whether the supposed exception is established elsewhere. If it is, revise the proposed inference; if not, bare unlimited suspicion supplies no reason to discard it. Doubt ends where it would undermine the possibility of the doubter's own reasoning and activity. Reasoning operates for as long as a reasonable doubt remains; it does not require an endless regress.
+
+
+
+Repeated observation is valuable but is not regarded as mechanically sufficient merely through frequency. Observation supports the apprehension of regularity; reasoning examines whether the regularity can be defeated. If someone doubts, “Perhaps smoke occurs on this mountain without fire,” one may ask whether such smoke, being an effect dependent upon fire, could arise without its appropriate cause. The absence of the cause would involve the absence of the effect. This reasoning, *tarka*, addresses the supposed counterexample.
+
+**Objection:** “May another doubt then be raised about the very reasoning employed, requiring a further reasoning, and so on without end?”
+
+**Reply:** Reasoning is called into use when a genuine doubt arises. It does not follow that every settled experiential ground automatically breeds an endless succession of new doubts. Once an actual causal relation has been apprehended adequately, the mere possibility of uttering another question does not constitute a defeating counterexample. The competent investigator brings doubts forward, evaluates their basis, and answers them through further observation and reasoning as needed. The process need not be an infinite formal chain.
+
+The commentator now turns from the general apprehension of pervasion to the particular error of overlooking a limiting condition. This is the topic of *upādhi*, a condition responsible for the appearance of a regular relation where a proposed reason does not in fact pervade what it is offered to prove.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.42 — Doubt about deviation is terminated by reasoning and practical contradiction**
+
+**Sanskrit mūla**
+
+> दृष्टेऽतीचारशङ्का न भवति, यदि सा क्वापि देशान्तरादौ  
+> सिद्धा तत्रानुमानस्थितिः, अथ न, तदा क्वातिशङ्कावकाशः ।  
+> व्याघातान्ता तु शङ्का न पुनरुदयति स्वप्रवृत्त्यादिभङ्गात्  
+> यावच्छङ्कं च तर्कप्रसृतिरिह ततो नानवस्थादिदोषः ॥ ४२ ॥
+
+**English translation of the verse**
+
+Where repeated conjunction of reason and probandum has been observed, suspicion of deviation does not arise there. If such a suspicion is directed toward some other place or time, then inferential cognition concerning that unobserved place or time has already been admitted. If no such other case is admitted, where is there room for the suspicion? Doubt extends only up to practical contradiction; once it would destroy one's own activity and discourse, it does not arise again. Reasoning continues only as long as doubt remains. Therefore no infinite regress or similar defect follows.
+
+**English translation of the commentary**
+
+The preceding verse answered objections directed against inference. The present verse explains how doubt about deviation (*vyabhicāra-śaṅkā*) is removed so that pervasion can be ascertained.
+
+Repeated cognition of reason and probandum together gives rise to knowledge that the reason does not occur without the probandum. The objector asks: even after repeated observation, could one not still suspect that somewhere the reason occurs without the probandum? If so, how can pervasion ever be certain?
+
+Svāmi replies that in the very places and times where reason and probandum have repeatedly been observed together, there is no basis for the suspicion that this observed case lacks the probandum.
+
+The opponent says that perhaps deviation exists at some other place or time not presently observed.
+
+But if one forms a meaningful doubt about such an unperceived distant place or future/past time, one has already admitted cognition that reaches beyond present perception—that is, some inferential basis for speaking of that other case. Thus the attempt to undermine inference by appeal to an unobserved counter-instance already employs inferential cognition. If there is neither deviation in the observed cases nor any established reason for positing it elsewhere, where precisely is the remaining locus of doubt?
+
+A famous objection of Śrīharṣa is then cited:
+
+> व्याघातो यदि शङ्कास्ति, न चेच्छङ्का ततस्तराम् ।  
+> व्याघातावधिराशङ्का तर्कः शङ्कावधिः कुतः ॥
+
+“If doubt exists, one must point out contradiction; if there is no doubt, still less is there any need. Doubt continues until contradiction is shown—how then can reasoning itself be the terminus of doubt?”
+
+The objection is developed as follows. In the inference from smoke to fire, suppose I raise the doubt: “Perhaps somewhere smoke exists without fire.” You answer by showing that this would contradict the causal or practical relation on which our conduct depends. But if you must supply a contradiction, you seem to admit that the doubt was legitimate until then. And the contradiction itself involves a rule or invariant relation; one may then doubt that rule, producing a regress. Thus, says the objector, inference can never completely escape the possibility of deviation.
+
+Svāmi's reply is expressed through the counter-verse:
+
+> शङ्का चेदनुमास्त्येव न चेच्छङ्का ततस्तराम् ।  
+> व्याघातावधिराशङ्का तर्कः शङ्कावधिर्मतः ॥
+
+“If there is doubt, inference is thereby admitted; if there is no doubt, this is all the more so. Doubt extends up to contradiction, and reasoning is regarded as extending up to the end of doubt.”
+
+If the doubt concerns another place or time inaccessible to present perception, the very cognition of that possibility requires a move beyond perception; inference has thus already been conceded. If no such doubt arises, inferential certainty remains untroubled.
+
+Doubt is not endless. It continues only until further questioning would conflict with the doubter's own activity, speech, or practical commitments. Such self-defeating contradiction is *vyāghāta*. Reasoning (*tarka*) operates as long as a live doubt remains; once doubt would undermine the very conduct by which the doubter raises and pursues it, no further rational doubt is generated. Hence there is no infinite regress in the use of tarka to remove suspected deviation.
+
+The commentator notes that the Sarvārthasiddhi on this verse is highly technical and that only the amount necessary for the present exposition has been summarized here.
+</details>

@@ -1025,3 +1025,152 @@ title = "051 व्यावृत्तं शुक्तिरूप्यम
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.196. Nāyaka-sara, verse 51**
+
+**Mūla — Devanāgarī**
+
+> व्यावृत्तं शुक्तिरूप्यं विदितमिह मृषा विश्वमेवं न किं स्यात्  
+> मैवं हेतोरयुक्तेस्स खलु भिदुरता वाच्यता नाशिता वा ।  
+> आद्येनैकान्त्यमन्ये स्वसमयविहतिर्मध्यमे स्यादसिद्धिर्धीविच्छेदादिकल्पान्तरमपि कथितैश्चूर्णितं दोषबृन्दैः ॥ ५१ ॥
+
+**Translation of the verse**
+
+“The shell-silver is known to disappear; why should not the world be unreal in the same way?” Not so: the proposed reason is unsuitable. Its “disappearing” must mean being distinct, being sublated, or being destroyed. The first is inconclusive; the last conflicts with your doctrine; the middle is unestablished. Further alternatives involving the interruption of cognition and the like are likewise crushed by the defects already described.
+
+**Translation of Vedānta Deśika's commentary**
+
+To teach further defects, the author examines another inference although it suffers from the faults previously established. The proposed reasoning is that the disputed object is unreal because it “disappears” or “ceases” (*vyāvartamānatva*); whatever has that characteristic is unreal, as in the appearance of silver in a shell. Shell-silver ceases to be apprehended while the underlying shell-substance, in which silverhood had seemed to appear, remains. The distinction between a rope and a projected snake, between real earth and imagined water, and so forth is said to be secured in this way. The expression “here” can mean “where the appearance occurs”—elsewhere its absence is not in dispute—or “throughout this whole universe.”
+
+The earlier criticisms of the inference must not be forgotten, and “not so” rejects the proposed conclusion. The objection concerns the reason: “disappearing” can mean (1) being different from something, (2) undergoing contradiction or sublation, or (3) perishing.
+
+In the first sense, is the difference from itself, from something other than itself, or from something unspecified? Difference from itself is impossible; the opponent does not endorse an internally inconsistent amalgamation of difference and nondifference. Difference from another is inconclusive, because the opponent himself accepts that even real Brahman is distinct from what is not Brahman. Hence the unrestricted interpretation is equally untenable.
+
+The third meaning, perishing, is examined next because it exposes an especially clear contradiction with the opponent's own doctrine. If perishing means that a thing exists at its own time and does not exist later, the reason already **concedes existence at its own time** to the very world the opponent is seeking to prove unreal. The words supplying the reason and conclusion thus conflict, and the opponent's doctrine is abandoned. If the opponent will not accept existence at the time of the alleged thing, the reason “perishing” is unestablished: no ordinary or learned person describes a sky-flower or another eternally nonexistent thing as “perishing.” One might instead put it this way in verse:
+
+> तत्रापि नश्वरत्वेन नित्यसत्त्वं निरुध्यताम् । स्वकालेतरकाले च तेन मिथ्यात्वमिष्यताम् ॥
+>
+> “Let perishability be used to exclude eternality; but let any alleged unreality be understood with respect to times other than the thing's own time.”
+
+The second meaning, sublatability, fails because it is not established of the world. Does the world undergo contradiction in its own location and circumstances, or only where it is mistakenly projected? The first is unestablished. The second either proves only the accepted point that an erroneous appearance is invalidated where it occurs, or improperly transfers a contradiction of one object into another place where it does not apply. Otherwise limitless invalidations could be alleged, including sublation of Brahman on the basis of the world's being invalidated. The same opponent would have to allow the argument: “Brahman is unreal because it is sublated as the self of a world; whatever is contradicted in some fashion is contradicted altogether.”
+
+A further objection suggests that other inferential reasons are available, so the preceding three alternatives are incomplete. “Whatever is real shines always and of itself, like Brahman. The disputed world does not, since it is not manifest in deep sleep and similar states, and in waking it becomes manifest only through something else.” Again: “What is real appears whenever anything appears, like consciousness itself; the world does not, since cloth may be apprehended without a pot being apprehended.” And: “True Brahman is free from limitation by place, while the disputed world is spatially limited; hence it must be unreal.” The verse's mention of “interruption of cognition” refers these proposals as well to the previous objections.
+
+If the reason is being unmanifest **at some time**, does that mean unmanifest to persons like us, or unmanifest to absolutely everyone? It cannot mean the former. Where the causal circumstances of cognition have not arisen, nonappearance does not establish unreality of the object. Scholars do not regard God, unseen causes, and other things beyond the awareness of animals or animal-like human beings as unreal. If the opponent proposes to do so, the same reasoning would apply to Brahman. He might claim to know Brahman already as his own self; but why then perform sacrifices and gifts out of a desire to know it, or begin a commentary on the *Brahma-sūtras*? If he does these things to discover some **unknown aspect** of Brahman, that very aspect will be condemned as unreal by his reason. It would be contradictory to treat the meaning conveyed by the scripture of truth as intrinsically unreal. And in an object said to be without any aspects, how could distinct known and unknown aspects even be conceived? If the aspects are merely imagined, commencing scriptural study to know imagined aspects betrays the very end the opponent professes to pursue.
+
+The reason cannot mean unmanifest to **every** knower, either, for the Lord is eternally omniscient. Differences in the duration of manifest objects and the awareness manifesting them also cannot be denied by the Advaitin. Apart from ignorance itself, he does not grant everything illuminated by beginningless witnessing consciousness to be beginningless, nor does he regard those things as intrinsically self-luminous. The preceding alternatives concerning denial of truth have already refuted that approach. Manifestation depending on another nevertheless has established authority when no defect in its cause or contradicting cognition is found.
+
+Consider the claim that real consciousness is present whenever anything is illuminated, whereas the world is not. This fails because we do not accept the numerical identity of all cognitions, and the opponent cannot establish it either. Otherwise everyone would be omniscient. If he holds that his own consciousness is identical with that of his teacher and disputant, why does he not behave consistently with that unity? Individual cognitions are different, and a given cognition need not be present while objects belonging to a different cognition are illuminated. Hence such cognition is no example for the proposed inference. The parallel statement that a truly real existent must appear in every cognition has already been answered: things apprehended by distinct cognitions are genuinely distinguished from one another. The universal characteristic called existence is not itself the opponent's notion of absolute truth; the rest will be considered in the appropriate place.
+
+Finally, the claim that a thing spatially limited must cease to exist even in its proper place has the same defect as the appeal to perishability. If the reason merely means absence from **some** place, it does not establish absence from the thing's own place, since its presence there is entirely compatible with absence elsewhere. If it means absence from **all** places, the desired conclusion is already embedded in the reason and cannot be independently inferred. The Madhyamika is sometimes taught that what is nowhere is not anywhere at all, like a hare's horn; but that very manner of instruction is undermined when it is applied to destroy ordinary affirmative judgments. The section concludes with a further verse:
+
+> यन्न क्वचिन्न क्वचित्तत्स्वरशृङ्गादिरीतितः । इति मध्यमशिक्षा च स्वविधिक्षेपखण्डिता ॥
+>
+> “The Madhyamika's instruction, ‘what is in no place does not exist in any place, as with a hare's horn,’ is defeated by the repudiation of his own affirmative claim.”
+
+Thus ends the refutation of the inference from disappearance or cessation (verse 51).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 51 — Examination of the inference from disappearance or withdrawal**
+
+A further inference is proposed to prove that the world is unreal. Silver appearing in mother-of-pearl is recognized as false when the error is removed. The opponent reasons that the world, too, is something that withdraws or ceases to appear and is therefore false. The intended form of the inference is:
+
+> **विमतं मिथ्या व्यावर्तमानत्वात् यथा शुक्तिरूप्यम्।** [Reconstructed from the inferential formulation explicitly explained in the Kannada text.]
+>
+> The disputed world is false, because it is subject to withdrawal, like silver seen in mother-of-pearl.
+
+The commentator replies that the reason, *vyāvartamānatva*, is not fit to establish this result. In what sense is the world said to withdraw? Three possible meanings must be examined.
+
+First, withdrawal may mean **being different from another thing**. This is inconclusive, for Brahman is also different from the world. In Brahman, by the opponent's own admission, such difference from the world would occur without the falsehood being inferred. The reason thus occurs where the conclusion is absent.
+
+Second, withdrawal may mean **being destroyed**. But this creates an inconsistency within the opponent's own system. Origination and destruction can properly be predicated of real things. To take destructibility as the characteristic that proves absolute unreality conflicts with the distinctions required by the very doctrine proposed. The fact that a produced thing undergoes destruction is not, merely as such, proof that it was never a real thing.
+
+Third, withdrawal may mean **being sublated or canceled by a subsequent valid cognition**. Under this interpretation the reason is unestablished. No one has the universal experience that pots, cloths, and the other ordinary objects of the world are canceled as false in the same way that the silver appearance is canceled when mother-of-pearl is recognized. Thus the supposed sublation is not found in the subject under dispute. The inference incurs the defect of *svarūpāsiddhi*, failure to establish the very presence of the reason.
+
+Another formulation would say that a pot or cloth is false because it appears at one time and is not seen at another, just as a silver illusion appears and subsequently disappears. This suggestion is defeated by the same collection of defects. An object may exist and yet remain unseen; whether it becomes manifest depends upon numerous conditions. If nonappearance were sufficient for unreality, no one could accept the reality of anything beyond the senses. Yet disputants of every school acknowledge things that are not perceptible on a given occasion. Therefore neither occasional nonappearance nor the withdrawal of an appearance proves that the universe is unreal.
+
+**Verses 52–53 — Restored root text; Kannada commentary absent from the scanned printing**
+
+**Textual notice.** The supplied scanned printing passes from printed page 229 to printed page 232. Its missing leaves contain the Subodhinī's exposition on these verses. The two Sanskrit *root verses* below are supplied from the independent Rāmānujīyam Devanāgarī recension of the *Tattva Muktā Kalāpa*, not from the missing Kannada pages. Their translations translate the Sanskrit verses only. **No translation of the missing Kannada exposition is claimed or conjectured.**
+
+**Nāyaka-sara, verse 52 — Existence at different times**
+
+**Sanskrit mūlam (independent witness):**
+
+> यत्स्यात्तत्सर्वदा स्याद्यदपि च न भवेत्तच्च न स्यात् कदाऽपि  
+> क्वापि व्योमारविन्दादिवदिति यदि न व्याहतेस्साध्यहेत्वोः ।  
+> मध्ये सत्त्वं गृहीत्वा खलु तदुभयतोऽसत्त्वलिङ्गं गृहीतं  
+> सामग्र्या चावधी द्वौ स्फुटतरविदितौ साऽपि तत्तत्प्रवाहात् ॥ ५२ ॥
+
+**English translation of the verse:** If it is argued, “Whatever exists must exist at all times, while whatever does not exist must never exist, just like a lotus growing in the sky,” this will not do, because the proposed reason and what it is meant to prove conflict. For one first recognizes that the thing exists in an intervening period, and only then takes its nonexistence on either side of that period as the proposed mark. Both limits are clearly ascertained through the operative conditions, which themselves belong to their respective sequences.
+
+**Nāyaka-sara, verse 53 — Scriptural negation and its presuppositions**
+
+**Sanskrit mūlam (independent witness):**
+
+> आम्नायस्यापि शक्तिर्न खलु गमयितुं स्वोपजीव्यप्रतीपं  
+> यूपादित्यैक्यवाक्यप्रभृतिरितरथा नोपचारं भजेत ।  
+> अक्षाम्नायः स्वपूर्वापरविहतिभयान्नेति नेत्यादिवाक्यं  
+> वैलक्षण्यादिमात्रं प्रथयति भुवनाद्ब्रह्मणो विश्वमूर्तेः ॥ ५३ ॥
+
+**English translation of the verse:** Even revelation does not possess the power to establish something that contradicts the very means of understanding on which it depends; otherwise statements identifying the sacrificial post with the sun, and similar expressions, could never be figurative. Perception and revelation must be read without overturning the teachings that precede and follow. Accordingly, utterances such as “Not this, not this” establish the distinctiveness of Brahman, whose form is the universe, in relation to the world, rather than abolishing the world.
+
+**Unrestored source passage:** The Kannada Subodhinī commentary accompanying these verses, including any quotations, subsidiary objections and replies on the absent printed leaves, remains unavailable in the supplied scan. The foregoing Sanskrit translations do not replace it.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.51 — The inference from “non-continuance” or exclusion likewise cannot establish falsity**
+
+**Sanskrit mūla**
+
+> व्यावृत्तं शुक्तिरूप्यं विदितमिह मृषा विश्वमेवं न किं स्यात्?  
+> मैवं हेतोरयुक्तेः स खलु भिदुरता बाध्यता नाशिता वा ।  
+> आद्येऽनैकान्त्यमन्त्ये स्वसमयविहतिर्मध्यमे स्यादसिद्धिः  
+> धीविच्छेदादिकल्पान्तरमपि कथितैश्चूर्णितं दोषबृन्दैः ॥ ५१ ॥
+
+**English translation of the verse**
+
+Illusory silver is known to be false because it does not persist as the object through succeeding cognitions; why should the world not be false in the same way? Not so, because the proposed reason is unsound. Does “non-continuance” mean difference, susceptibility to sublation, or destruction? In the first case there is deviation; in the last, contradiction of your own doctrine; in the middle, non-establishment. Alternative meanings such as interruption of manifestation are likewise crushed by the clusters of defects already stated.
+
+**English translation of the commentary**
+
+Having refuted the inference from *dṛśyatva*, Svāmi now rejects an inference based on *vyāvartamānatva*, non-continuance or exclusion. The proposed inference is:
+
+> प्रपञ्चः मिथ्या व्यावर्तमानत्वात् रज्जुसर्पवत् ।
+
+“The world is false because it is excluded or fails to continue, like a snake imagined in a rope.”
+
+The Advaitin argues that in a sequence of cognitions a real underlying thing continues, while illusory forms do not. A rope may successively appear as a snake, a stream of water, or a crack in the ground. The rope continues through the cognitions; the snake and other imagined forms do not. Thus the continuing substratum is real, whereas what is excluded in later cognition is unreal. Likewise, shell-silver is false because it fails to persist.
+
+The same pattern is then applied to the world. In cognitions such as “the pot exists” and “the cloth exists,” the common element “exists” is said to be Brahman, which continues through all cognitions. The pot, cloth, and other differentiated objects do not continue as the object in every cognition and are therefore said to be unreal.
+
+Svāmi asks what precisely *vyāvartamānatva* means.
+
+If it means “being different from another thing” (*bhiduratā*), the reason occurs even in Brahman, because Brahman is different from avidyā. Yet Brahman is not false according to the Advaitin. The reason is therefore present where the probandum is absent, producing *anaikāntika* or *vyabhicāra*.
+
+If it means “being destroyed” (*nāśitā*), the Advaitin's own doctrine is undermined. To say that the world is destroyed presupposes that it existed before its destruction. What is genuinely destroyed must first have been real enough to be the subject of destruction. Thus destruction cannot serve as the sign of the world's unreality.
+
+If it means “being sublated” (*bādhyatā*), the notion of sublation itself must be explained. If sublation means being cognized as absent in the very place and time where a thing actually existed, the reason is simply absent from the world. No one cognizes a pot as never having existed in the very place and time in which the pot was genuinely present. The inference therefore suffers *svarūpāsiddhi*.
+
+If sublation means being known as absent in the locus where it was merely superimposed, then shell-silver indeed has this feature, but using it as the example simply proves what is already known: the silver in the shell was illusory. That does not establish a universal rule covering the entire world.
+
+The opponent may offer still other interpretations. Perhaps whatever is real must always shine; Brahman does, while the world sometimes fails to appear, as in deep sleep. Or perhaps the real must be self-luminous, whereas pots and the like shine only through cognition. Or perhaps the real must appear whenever anything appears, whereas a pot need not be manifest when a cloth is manifest. Or perhaps the real must pervade all places and times, whereas worldly objects are spatially and temporally limited.
+
+The fourth quarter of the verse rejects these and similar alternatives.
+
+If the world is called unreal because it sometimes fails to appear, does this mean it fails to appear to us, or to every knower? If it merely fails to appear to us, the absence of manifestation can be due to defects or the absence of appropriate causal conditions and does not prove the object's unreality. If it means it appears to no one, the claim is false, because all things are always manifest to the omniscient Īśvara.
+
+Nor does lack of self-luminosity make an object unreal. A pot and other objects, when there is no defect in the means of cognition and no defeating cognition, are genuinely revealed through cognition and are real.
+
+Nor is it true that one single cognition of consciousness accompanies the manifestation of every object and therefore alone is real. Cognitions associated with different objects are themselves numerically distinct; there is no single empirical cognition that literally appears with every object.
+
+Finally, spatial limitation does not entail non-existence. A pot really exists in its own location. Once one admits that it exists somewhere, its reality is already conceded. Therefore the inference from *vyāvartamānatva* cannot establish the falsity of the world.
+</details>

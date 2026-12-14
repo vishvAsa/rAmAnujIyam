@@ -200,3 +200,68 @@ title = "037 त्वक्संवेद्यं गुरुत्वम्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.397. Guṇa-sara, verse 37**
+
+**Mūla — Devanāgarī**
+
+> त्वक्संवेद्यं गुरुत्वं कतिचिदभिदधुस्तत्तु तेषां गुरुत्वं  
+> नोर्ध्वं स्पृष्ट्वा प्रतीमस्तदिह परधृते नाप्यधस्तात्स्पृशन्तः ।  
+> न ह्यन्यालम्बितोऽर्थो भवति लघुतरः स्पर्शनं नोपरुद्धं  
+> तेनाक्रान्तौ प्रणुत्तिक्रम इति गुरुणा तर्कितस्तोलनाद्यैः ॥ ३७ ॥
+
+**Translation of the verse**
+Some say that gravity is apprehended by touch. But we do not apprehend their gravity when touching the upper side of an object, nor even when touching underneath something held up by another person. An externally supported object does not become lighter, nor is our sense of touch obstructed. What is discerned through holding and weighing is the difference in the pressure exerted when the hand is pressed down by a heavy object.
+
+**Translation of Vedānta Deśika's commentary**
+Having rejected gravity as an inference, he also rejects the assertion that gravity is directly perceptible. With **“Some say gravity is apprehended by touch”** he somewhat ironically refers to *their* supposed gravity. His first reason is **“not on the upper side.”** If the skin apprehended gravity as such, one should experience the heaviness of an ornament or other object by touching its upper surface just as much as by contacting its underside; that does not happen. Moreover, even on the underside one may fail to experience heaviness. When someone else supports an object, another person touching it from below does not thereby perceive its weight. It would be absurd to say that an object becomes objectively lighter simply because another person supports it; otherwise the effort required to support it would disappear. Nor can the opponent claim that touch has somehow become obstructed merely because the thing rests on someone else's support: obstruction of the tactile faculty would entail failure to perceive its other tangible properties as well. How then are degrees of heaviness recognized by one's hand in ordinary practice? **“Through weighing”** answers: when an object bears upon a hand or presses it downward, one experiences and compares patterns and degrees of pressure, resistance, or displacement. Such an experience can be explained either by the agency of a distinct heaviness-property, *if* that property is established on other grounds, or simply by differences in the quantities of the objects alleged to possess it. In neither account does it follow that heaviness itself is directly perceived by the skin. Thus the claim of direct tactile perception of gravity is defeated.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 37 — The sensation of weight is not immediate tactile perception of *gurutva***
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> त्वक्संवेद्यं गुरुत्वं कतिचिदभिदधुस्तत्तु तेषां गुरुत्वं नोर्ध्वं स्पृष्ट्वा प्रतीमस्तदिह परधृते नाप्यधस्तात्स्पृशन्तः ।  
+> न ह्यन्यालम्बितोऽर्थो भवति लघुतरः स्पर्शनं नोपरुद्धं तेनाक्रान्तौ प्रणुत्तिक्रम इति गुरुणा तर्कितस्तोलनाद्यैः ॥ ३७ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Some say heaviness is perceived by touch, but touching the upper or lower side of a weight held by another does not itself disclose a separate quality called heaviness. Nor does holding an object up make it intrinsically lighter. What we infer as weight is connected with pressure, resistance, lifting, and weighing, not with the direct sensory apprehension of an independent tangible attribute.
+
+
+Some assert that heaviness is directly grasped by the organ of touch. The commentator makes a pun on their *gurutva*, suggesting that such a view is itself “heavy” or unwieldy. If one simply touches the upper surface of a supported object, one has tactile contact without directly experiencing its weight. Similarly, when another person holds an object up, touching its underside need not reveal its heaviness to the one touching it.
+
+The supported thing has not suddenly become light merely because someone else bears it. Its support still experiences the load. Nor has the tactile organ of the observer ceased to function. The difference therefore lies in how the body's weight affects a support, not in the simple occurrence of touch-contact. What is called knowledge of heaviness arises by attending to the effort needed to hold up an object, by the movement or displacement of the hand under the load, and by comparative weighing. Through these effects one infers what is popularly called heaviness. There is no independent demonstration that *gurutva* itself is an immediately tactile object.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.37 — Heaviness is not directly perceived by touch**
+
+**Sanskrit mūla**
+
+> त्वक्संवेद्यं गुरुत्वं कतिचिदभिदधुस्तत्तु तेषां गुरुत्वम्  
+> नोर्ध्वं स्पृष्ट्वा प्रतीमस्तदिह परधृते नाप्यधस्तात् स्पृशन्तः ।  
+> न ह्यन्यालम्बितोऽर्थो भवति लघुतरः स्पर्शनं नोपरुद्धम्  
+> तेनाक्रान्तौ प्रणुत्तिक्रम इति गुरुणा तर्कितस्तोलनाद्यैः ॥ ३७ ॥
+
+**English translation of the verse**
+
+Some say heaviness is directly apprehended by touch, but that assertion itself is rather “heavy.” We do not perceive heaviness merely by touching an object from above, nor by touching it from below when another person supports it. An object supported by another has not thereby become light, and the tactile sense is not obstructed, for it still perceives hardness, softness, and the like. What weighing and lifting reveal is rather a gradation in the force or pressure produced when a heavy object bears upon us.
+
+**English translation of the commentary**
+
+A second defense of *gurutva* says that it is directly perceived by the tactile sense. Svāmi rejects this.
+
+If heaviness were an immediately tactile quality, one should perceive it simply by touching the upper or lower surface of a heavy object. Yet when another person bears the object's weight and one merely touches it, the heaviness is not perceived in the same manner. It would be absurd to say that the object literally becomes light merely because someone else supports it.
+
+Nor can one say that the tactile sense is obstructed in such a case, for the same hand still apprehends the object's hardness, softness, temperature, and similar tactile qualities. Hence the absence of perceived heaviness cannot be blamed on failure of tactile contact.
+
+What do lifting, weighing, or bearing an object disclose? They reveal differences in pressure, strain, or the force of contact produced when the object bears upon one's hand or support. This comparative effect can be inferred and measured, but it does not establish a distinct directly perceived quality of heaviness over and above the relevant physical constitution and relations.
+
+Thus *gurutva* is not proved by direct touch.
+</details>

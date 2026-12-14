@@ -1534,3 +1534,111 @@ title = "040 प्राप्यग्राहीन्द्रियत्�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.40. Contact with the object in visual perception**
+
+**Mūla — Devanāgarī**
+
+> प्राप्यग्राहीन्द्रियत्वाद्विमतमितरवत्प्राप्तिरुक्तप्रकारा वृत्तिं दृष्टेर्निरुन्धे विरलपटनयादम्बुकाचादिरच्छः ।
+> नो चेद्गृह्येत योग्यं सममिह निखिलं निष्फले छादकादौ स्थैर्ये तद्योग्यभावो न हि गलति समा सन्ततिस्त्वन्मतेऽपि ॥ ४० ॥
+
+**Translation of the mūla**
+
+The disputed sense organ apprehends through contact, because it is an apprehending sense, like the others. The contact takes the form already explained. Transparent water, glass, and the like permit the operation of sight to pass, as a loosely woven cloth does. Otherwise, with covering and the like serving no purpose, everyone would apprehend equally and simultaneously everything inherently fit to be apprehended. On the theory of enduring things, the object's suitability does not cease merely because it is covered; and even on your theory of a momentary succession the difficulty is the same.
+
+**Translation of the author's commentary**
+
+It was said that the eye and other organs produce awareness of distant objects by an operation. Opponents respond that the proposed spreading of an operation admits neither a satisfactory account of successive movement nor of simultaneous movement, and so cannot establish contact with distant objects. They infer: an organ which grasps colour, or one which grasps sound, must apprehend without reaching its object, like the mind. The author first supplies a counter-inference in “because it is an apprehending sense.”
+
+An opponent objects that, because a sense in the previous instant could not contact an object confined to the present instant, the other sense organs also apprehend without contact; the example therefore lacks the property to be established. Not so: the doctrine that everything perishes in a moment has already been rejected. As further verses explain:
+
+> अतिप्रसङ्गोऽसंबन्धग्रहणे स्यात्समं त्विदम् ।
+> संबन्धग्रहणेऽपीति न सद्योग्यान्वितग्रहात् ॥
+
+“If apprehension without contact resulted in unrestricted apprehension, someone might say the same difficulty arises with contact; but it does not, because apprehension is of what is connected with the proper conditions of suitability.”
+
+> गृहीतस्येष्यते कश्चित्संबन्धो व्यभिचारतः ।
+> न संबन्धस्य सर्वस्य ग्रहणं व्यभिचारतः ॥
+
+“A particular connection is admitted for the apprehended object, since mere connection admits exceptions; it is not maintained that every connection results in apprehension, since that too admits exceptions.”
+
+The organs of action furnish no counterexample, for “apprehending” means coming into operative contact according to the function of each organ, and such operative functions always concern an attained object. Nor is the mind a counterexample, since it reaches external things through external senses. Alternatively, by specifying an “external cognitive organ,” both mind and the organs of action are excluded from the inference.
+
+“But,” one may say, “as soon as the eye is opened it sees the moon. No operation could traverse that distance in a single instant. If it traveled successively, pausing at every atomic interval, perception would be delayed, and apprehension of near and remote things would take noticeably different times.” This is mistaken. When the sun rises its light immediately seems to fill all directions. In the same way the extraordinary velocity of a sensory operation should excite no astonishment. Like the piercing of a hundred lotus leaves, an extremely rapid succession is taken for simultaneity.
+
+“Such an appearance can be alleged only if the motion is already known; here it has not been shown.” But the difficulty is equally present in what the opponent accepts. Is the movement of a succession of cognitions into another body, or the travel of a lamp's light and the like, observed or imagined? It is not observed, as the opponent himself admits; if imagined, why may we not imagine an analogous process here? “What occurs in those examples is not travel or contact, but successive arising at adjoining places and times.” The same account is available to us, since the cases are alike. Nor can one say that contact must be imagined whereas the absence of contact follows simply from non-perception: there is no *qualified non-perception* of the contact of a supersensible organ. Consequently no contradiction has been shown.
+
+“But distance itself excludes contact between organ and object.” The verse replies that contact is effected *in the stated manner*, namely through an intervening operation. This qualification also rejects rival theories of the manner of contact. Another objection appeals to the perception of objects through intervening substances. To this the verse answers that water, glass, and other transparent things permit an operation of sight to pass through them. “Transparent” means constituted in a way that admits light and similar things. Sunlight is seen penetrating clear water, and stones lying in it shine by reflected light. A loosely woven cloth provides an example in which transmission is neither completely unobstructed nor totally prevented: accordingly the object is seen indistinctly through it.
+
+Someone argues that if crystal and the like have pores, water would also leak through them. But the opponent cannot show that everything which admits light must also admit water. Odours of camphor and musk escape even from closed containers without visible perforations. We should therefore admit configurations that allow some particular substances to pass through glass and the like. Even a theory of non-contact perception has to recognise that an object behind a wall is unseen while one behind glass is seen, hence must accept real differences in the natures of intervening things. Another verse records a related view:
+
+> नीरन्ध्रेऽप्यम्बुकाचादौ दृक्प्रभादेः प्रवेशनम् ।
+> वस्तुस्वभाववैचित्र्यादिति केचित्प्रचक्षते ॥
+
+“Some say that visual radiance and the like penetrate water and glass even without pores because of the diversity of the intrinsic natures of things.”
+
+The author next offers a decisive objection to those who explain visibility solely by intrinsic fitness or unfitness and declare the presence or absence of a covering irrelevant. It also blocks the opposite inference proposed by the rival. If covers served no purpose, everyone would apprehend all intrinsically visible things throughout the world simultaneously, without distinction. The word “and so forth” includes great remoteness and distance in time as parallel examples.
+
+An opponent might concede that the *absence* of a covering assists cognition but not because it removes an obstruction to contact. That fails to explain why an umbrella, for example, hinders the arrival of light. The mere absence of a cover somewhere cannot be an adequate condition, since that would generate overextension; the required absence concerns the straight line of sight. It is accordingly reasonable to understand it as the removal of what obstructs contact. Even in the conditions for colour-perception, a covering over a lamp is seen to block its rays. Opening and closing the eyes is analogous to covering a lamp with a vessel: the visual radiation previously extended is destroyed or passes on, and the object is no longer perceived. On the rival position, by contrast, even a previously perceived object subsequently hidden would still have to be perceived. “Equally” means just as it was before.
+
+The author now addresses the opponent who tries to evade this consequence through the momentary destruction and recreation of an object's capacity for being seen. On the theory of stability, does the previously perceived object's intrinsic suitability remain when it is covered, or is it destroyed? If it remains, it ought still to be perceived, since contact is declared irrelevant. If it perishes, there is no observed destroyer. “The cover destroys it” would entail that persons whose view is unobstructed also fail to see it. “It is destroyed only in relation to the observer from whom it is concealed” entails that perception fails even after the cover is removed. If the suitability is recreated on removal of the cover, endless unseen destructions and productions must be imagined, along with countless observer-specific varieties of suitability. It is far better to admit the efficacy of covers as impediments to contact, like covers over a lamp.
+
+The verse says that the problem is *the same* even for a momentary continuum. A suitable instant producing an unsuitable one requires some unseen difference of causal power, distinct from the intrinsic nature of the cause, or a difference in cooperating causes. Both alternatives lead away from the rival's favored position. “The covering is a cooperating cause producing the unsuitable instant” concedes that covers perform a genuine function, contrary to the premise; it also risks excluding objects seen through water and making a covered object unseen by everyone. Most extraordinary of all, a person's eyelashes or palm very near the eye would cause a fresh instant to arise in the remote sun!
+
+The same undesirable consequence confronts the Sāṅkhya account. Suppose the eye and ear, transformations of *ahaṃkāra*, possess from the creation of each body the whole spatial breadth required to apprehend things at any observed distance, while their parts outside their bodily seats are termed “operations.” Then they should apprehend objects even when the eye is closed, since contact persists. Suppose instead the outward operation, despite extending over this vast region, perishes when sight is blocked, like lamplight. That entails infinitely many unobserved alterations of breadth and minuteness in one thing, the destruction of an operational portion conceived as at once identical with and different from its bearer, and the continued persistence of its bearer after that portion's destruction.
+
+A further view holds that a small quantity of ocular fire emerging from the eye combines with the extensive external fire of the moon and sun, generating an extended composite whole: contact through this whole accounts for immediate perception of remote things and simultaneous apprehension of near and remote objects. This too is unacceptable because imagining an emergence from the eye is burdensome. Why could the ocular fire not form such a whole without first emerging, just as entry into the interior may be assumed? Moreover, on this theory the ocular fire combines with fire extending through the spaces of the three worlds. Everything joined to it, including things behind the observer, ought then to appear simultaneously. If straightforward alignment of the visual operation is imposed, our own requirement has in effect been accepted; without accounting for reflection at mirrors and waves, moreover, perception of one's face could not be explained. Finally, a closed eye ought to continue seeing through the external light with which its previously emitted fire remains associated.
+
+Thus contact through the operation described earlier is upheld. Here ends the demonstration that sight and the other cognitive organs operate by reaching their objects.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 40 — Contact between a sense and its object is necessary (scan 63, continuing into a missing source page)**
+
+The author examines the doctrine that a sense must be related to an object in order to apprehend it. The senses whose activity requires such reaching or contact are *prāpya-kārin*. Some Buddhist philosophers, according to the commentary, treat sight and touch as capable of cognizing distant objects without reaching or contacting them, distinguishing them from the other senses. The author objects that the eye and the tactile faculty are no exceptions: since they are senses, they too apprehend through an appropriate relation to their objects, just as the other senses do.
+
+**Translation of the visible commentary.** The proposed relation is explained through the operation described earlier. The relevant supporting element mediates the extension of the faculty's operation, and therefore it is not necessary to imagine the gross physical organ itself leaving the body and traveling outward. The visual organ and the tactile organ can thus be described as *prāpya-grāhin*, cognizing through reaching or contact, in the specified sense.
+
+**Textual lacuna.** In the supplied PDF, scan page 64 reproduces an earlier printed page 41 (a duplicate of the discussion concluding verse 29), instead of the expected printed page 54. The original continuation and conclusion of verse 40 are **absent** here. They have not been invented or supplied from a different commentary. The text resumes at scan page 65 (printed page 55), with verse 41.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.40 — Sight apprehends its object through contact**
+
+**Mūla**
+
+> प्राप्यग्राहीन्द्रियत्वात् विमतमितरवत् प्राप्तिरुक्तप्रकारा वृत्तिं दृष्टेर्न रुन्धे विरलपटनयात् अम्बुकाचादिरच्छः ।  
+> नो चेत् गृह्येत योग्यं सममिह निखिलं निष्फले छादकादौ स्थैर्ये तद्योग्यभावो न हि गलति, समा सन्ततिस्त्वन्मतेऽपि ॥ ४० ॥
+
+**Translation of the verse**
+
+The disputed visual faculty apprehends by reaching its object, because it is a sense, like the other senses. That reaching occurs in the manner already explained. Clear water and glass do not obstruct the eye's activity, as in the case of loosely woven cloth. Otherwise all objects fit to be perceived would be apprehended alike, and screens would be useless. If objects endure, their perceptibility does not disappear; and even on your theory the successive series is alike throughout.
+
+**Translation of the commentary**
+
+Having established the subtlety of the senses, Svāmi now shows that sight is a sense which apprehends after obtaining contact with its object (*prāpya-kārin*). A sense is *prāpya-kārin* when contact with the object precedes and enables direct cognition. It is called *aprāpya-kārin* if it is said to produce knowledge without any such contact. Buddhists contend that the eye and ear apprehend their objects without contacting them. This verse rejects that account. The other senses, such as taste and touch, are admitted to require contact. The eye too is a sense, and therefore should be understood as apprehending through contact.
+
+**Question.** How does the eye reach a distant object? **Answer.** By the extension called *vṛtti*, its activity through the auxiliary elements which sustain it, as described above. **Further question.** If sight requires contact, how does one see something under water or beyond a pane of glass? Does not water or glass obstruct the fire-element which sustains the eye? **Answer.** Experience shows that clear water and transparent glass do not obstruct the relevant extension of visual functioning. Just as rays of the sun pass through the spaces among the threads of loosely woven cloth, visual activity is not impeded by these clear media. Thus the eye can perceive things through them without abandoning the requirement of contact.
+
+**Objection from the Buddhist.** The eye merely apprehends whatever lies before it; contact is unnecessary. **Reply.** If no connection with the object were required, why would everything in front of the eye and otherwise suitable for vision not be apprehended, including things concealed by intervening obstacles such as walls? On the contact theory the eye sees visible things with which its activity establishes the requisite contact. It need not apprehend every atom it contacts, because atomic things may not be fit objects of direct vision. But on the contactless theory there is no adequate account of the exclusion of all suitable objects behind a screen.
+
+**The Buddhist's answer.** An object must be *fit* (*yogya*) for perception. Only eligible things are seen; hence it does not follow that all objects placed before the eye must be apprehended.
+
+Svāmi replies that if things are enduring (*sthira*), an object which is fit to be perceived at one time cannot arbitrarily lose that fitness when it is behind a wall. Its intrinsic perceptual suitability does not cease simply because it is elsewhere. The Buddhist, however, regards objects as momentary and describes an apparently continuing pot as a succession (*santati*) of similar momentary pot-things (*sadṛśa-kṣaṇika-santati*). When a pot is broken, an unlike succession (*visadṛśa-kṣaṇa-santāna*) replaces the former series. The properties which we attribute to one enduring pot they attribute to its successive similar members.
+
+But then, as Svāmi asks, how can some members of an avowedly similar series possess visual fitness while others lack it merely because they are behind an obstacle? The Buddhist might compare seeds within a series, some of which germinate and others do not. Yet the issue can arise simultaneously: one object may be apprehended by one person while another person does not see it at the same time. The same particular entity would then be declared fit and unfit for perception in a manner the opponent cannot explain by successive momentary differences alone. The existence of an intervening obstacle and of appropriate contact supplies the needed distinction.
+
+The inference is:
+
+> विमतं प्राप्यकारि इन्द्रियत्वात् इतरवत् ।
+
+“The faculty under dispute, sight, apprehends on reaching its object, because it is a sense, like the other senses.”
+
+**प्राप्तिः उक्तप्रकारा** refers to contact established by the activity of the sense through the elements which nourish it. **अच्छः अम्बुकाचादिः दृष्टेः वृत्तिं न रुन्धे**, transparent water, glass and the like do not obstruct the eye's activity; **विरलपटनयात्**, as with cloth whose threads leave interstices. **नो चेत्**, if contact is rejected, then where concealing barriers such as walls are made irrelevant (**छादकादौ निष्फले**), **योग्यं निखिलं समं गृह्येत**, all perceptually suitable things would be apprehended indiscriminately. **स्थैर्ये तद्योग्यभावो न हि गलति**: for an enduring object its fitness is not lost merely through a change of location. **त्वन्मतेऽपि सन्ततिः समा**: even according to the Buddhist, members of a continuum that is supposed to be homogeneous cannot be arbitrarily differentiated into those eligible and ineligible for sight. The contactless theory is therefore not secured even by Buddhist momentariness.
+</details>

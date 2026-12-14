@@ -349,3 +349,78 @@ title = "030 अव्यक्तं त्वन्मतेऽपि"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.175. Nāyaka-sara, verse 30**
+
+**Mūla — Devanāgarī**
+
+> अव्यक्तं त्वन्मतेऽपि ह्यनवयवभथाप्येतदंशा विकारास्ते चान्योन्यं विचित्राः पुनरपि विलयं तत्र तत्त्वेन यान्ति ।  
+> इत्थं ब्रह्मापि जीवः परिणमति विहृत्यर्थमित्यप्यसारं  
+> स्वानर्थैकप्रवृत्तेः प्रसजति च तदा सर्वशास्त्रोपघातः ॥ ३० ॥
+
+**Translation of the verse**
+
+Even on your theory the unmanifest is without parts, yet its modifications constitute diverse aspects of it and, although distinct from one another, return into it in reality. The further theory that Brahman similarly transforms into individual selves for His sport has no substance: it makes the Lord act solely to His own detriment and overturns the entire body of scripture.
+
+**Translation of Vedānta Deśika's commentary**
+
+Other upholders of difference-and-non-difference teach that the boundless ocean of consciousness and bliss, delighting in the experience of its own infinite joy, voluntarily assumes varied modifications. It imagines a small portion of itself as insentient, combines this with another conscious portion, causes it to experience endless varieties of pleasure and suffering, and takes delight in watching the spectacle. They express it in a verse beginning:
+
+> त्वं चिन्महोदधिरणुं तव बिन्दुमेकं कृत्वा जडं तमजडेन नियोज्य ...
+
+‘You are the great ocean of consciousness; having made one of Your minute drops inert and combined it with what is not inert ...’ They say that some people in ordinary life deliberately undertake games involving physical suffering, and argue that, otherwise, the Lord's sportive actions during incarnations and His freely chosen experience of the fruits of karma would be inexplicable.
+
+The author states this position with “the unmanifest ...” and condemns it as even more objectionable than a poorly constructed fable, saying “without substance.” Since the appeal to the unmanifest is only a shallow inducement to believe the theory, the author takes the opponent's proposed divine act itself as grounds for criticism, saying “His own detriment.” People do indeed undertake painful disciplines in pursuit of great pleasure, and foolish persons may enjoy blows or other injury through mistaken understanding, as a maxim observes:
+
+> भ्रान्तिज्ञानवतां पुंसां प्रहारोऽपि सुखायते ।
+
+‘For people with deluded understanding even being struck can become pleasant.’ But it is unreasonable that an omniscient and omnipotent being should create in Himself even the smallest pain, much less transform Himself into countless individual selves enduring unbearable suffering. In that account the Lord would act for the sake of a particle of pleasure from play and at the same time produce limitless disaster for Himself. He would thus be a being acting solely against His own good. Scriptural descriptions of divine incarnation are properly understood instead as the performances of an actor, without loss of the actor's own nature.
+
+On our doctrine, defects belonging to qualifiers do not contaminate the qualified subject, because neither literal identity nor an identity-and-difference of the kinds supposed is admitted, and because defects arising from contact cannot affect one who is not subject to karma. Thus ends the refutation of Brahman's becoming individual selves for His own sport (verse 30).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 30 — The difficulty of transformations of a partless original (scan 215; continues)**
+
+Another older proposal makes a simple **undivided root principle** undergo real transformations into the many elements, qualities, and living conditions of the world. The commentator asks how its supporters explain successive products which differ from one another. If the original is genuinely **partless**, the theory cannot readily locate transformation in one limited portion while the rest retains its previous condition. If the whole changes entirely with each new effect, there seems to be no persisting substratum for the plurality of different effects or for their renewed reabsorption.
+
+In a theory positing *prakṛti* as an undivided principle, the problem is especially acute. The world is said to arise through differentiations proceeding from *mahat* and later stages down to gross earth, and those differentiated effects subsequently resolve into their cause. But if no meaningful constituent or condition accounts for these distinct stages, the assertion that one entirely simple principle transforms into mutually distinct and simultaneous realities merely repeats the difficulty. The remaining argument continues in the next scan.
+
+**Verse 30 — A partless cause cannot successively change into all its different products (scan 216)**
+
+The earlier difficulty is completed by considering the transformation of a single **partless prakṛti** into the successive evolutes described in Sāṃkhya. If the whole original substance becomes each successive evolute, the earlier forms should disappear whenever the later ones appear; eventually only the last product, such as gross earth, would remain. That conflicts with the acknowledged coexistence of many stages and conditions. But if only **one portion** of prakṛti is transformed, then prakṛti must be genuinely composed of distinguishable portions, contrary to the proposed denial of parts. Insisting on transformation of 'a portion' of a wholly partless original is not an explanation.
+
+The same problem becomes more severe in the theory that **Brahman itself transforms into bound individual selves** in order to enjoy the taste of divine play. The Supreme would then be voluntarily producing for himself pain, ignorance, and all the distresses of bondage. An eternally perfect being would be acting directly for his own injury, and the scriptures describing Brahman as free from all evil and fault would be contradicted. Creation may be the Lord's play in the sense explained earlier, but play is not a license to make the divine essence suffer the actual limitations of a bound individual. The material modifications belong to the Lord's dependents, not to a corrupting transformation of his own essential nature. Verse 30 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.30 — Brahman does not become the suffering jīva for the sake of play**
+
+**Sanskrit mūla**
+
+> अव्यक्तं त्वन्मतेऽपि ह्यनवयवमथाप्येतदंशा विकाराः  
+> ते चान्योन्यं विचित्राः पुनरपि विलयं तत्र तत्त्वेन यान्ति ।  
+> इत्थं ब्रह्मापि जीवः परिणमति विहृत्यर्थमित्यप्यसारं  
+> स्वानर्थैकप्रवृत्तेः प्रसजति च तदा सर्वशास्त्रोपघातः ॥ ३० ॥
+
+**English translation of the verse**
+
+Even in your doctrine the unmanifest is said to be without ordinary parts, yet its transformations are treated as its derivatives; they are mutually diverse and later truly dissolve back into it. To say that in the same manner Brahman transforms into the jīva merely for the sake of sport is equally without substance, for then Brahman's activity would be directed toward His own misfortune, and every scriptural teaching concerning His freedom from evil would be violated.
+
+**English translation of the commentary**
+
+The previous verse rejected the view that insentient entities are themselves Brahman, with consciousness merely unmanifest in them. This verse establishes again that Brahman's essential nature undergoes no transformation.
+
+The opponent argues: in your own, Śrībhāṣyakāra's, doctrine *prakṛti* may be taken as not composed of ordinary separable parts, yet you nevertheless admit transformations such as *mahat* as its derivatives or modes. Those transformations are mutually distinct and diverse, and at dissolution they truly resolve back into *prakṛti*. In the same way, why may not partless Brahman undergo mutually diverse transformations visible in the world? Brahman becomes the individual self, but not the whole of Brahman is transformed into the jīva, just as the whole of *prakṛti* is not exhausted by any one transformation. The commentary notes that another accepted account treats *prakṛti* as having parts; in either case the whole of *prakṛti* does not disappear into a single transformation, for otherwise the principle of *prakṛti* itself would be left with no remainder. Details are referred to the *Nyāyasiddhāñjana*.
+
+Why should Brahman transform in this way? The opponent answers: for the enjoyment of play. Play is an activity undertaken simply for one's own pleasure.
+
+Svāmi rejects the proposal. If Brahman Himself transforms into the individual self, then the jīva's pain and other sufferings would directly belong to Brahman. Brahman would thus be acting for the production of His own misfortune. Moreover, this would contradict the entire body of scriptural teaching that Brahman is opposed to every defect and evil. Hence the doctrine cannot stand.
+</details>

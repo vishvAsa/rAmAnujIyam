@@ -161,3 +161,68 @@ title = "038 क्षित्यादौ साङ्ख्यदृष्ट
 
 इत्य् आगमिक-गुरुत्व-निर्वाहः ॥ ३८ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.398. Guṇa-sara, verse 38**
+
+**Mūla — Devanāgarī**
+
+> क्षित्यादौ सांख्यदृष्ट्या यदि किमपि तमस्कार्यमिदं गुरुत्वं  
+> तद्वत् कल्प्येत वह्निप्रभृतिषु न कथं सत्त्वकार्यं लघुत्वम् ।  
+> यादृग्भूताद् गुणात्तद्वदसि च पतनं तादृशादस्तु तस्मात्  
+> कॢप्तिस्त्वन्यस्य गुर्वीं भवतु तदधिकं काममाप्तोपदेशात् ॥ ३८ ॥
+
+**Translation of the verse**
+If, following Sāṅkhya, one imagines gravity in earth and the other elements to be an effect of *tamas*, why not equally imagine lightness in fire and the rest as an effect of *sattva*? If falling arises from *tamas* of the kind you invoke, let it arise directly from that very factor. Invention of yet another quality is burdensome; nevertheless one may admit an additional quality on the authority of reliable instruction, if desired.
+
+**Translation of Vedānta Deśika's commentary**
+The preceding sections rejected gravity as established by either inference or immediate perception. Someone objects that this would reject gravity altogether and conflict with authoritative teaching. The Sāṅkhyas describe *tamas* as heavy and obstructive, and explain heaviness as an effect of *tamas*. Not everything said by the Sāṅkhyas is rejected: those faithful to the Veda may accept what is congenial to and does not contradict proper authority. Deśika responds by turning the argument around. If heaviness must be accepted because the Sāṅkhyas associate it with *tamas*, then their equally explicit statement that *sattva* is light and illuminative should lead to the postulation of a separate effect called “lightness” in fire and similar things. Yet the opponent has not established that parallel quality. A second difficulty remains: gravity was proposed to explain the fall of matter, and it is said to arise from the *tamas* present in transformations of primordial matter. Why may that same *tamas* not cause the fall directly? An intermediate heaviness-quality serves no necessary explanatory purpose, and invoking it would require a correspondingly artificial lightness-quality. Such additional postulation is indeed “heavy” or cumbersome. But one also meets references in authoritative disciplines to the greater and lesser weights of mustard seeds, beans, mountains, atoms, and other things. Should reliable scriptural instruction establish a special characteristic called gravity, we have no objection to accepting it on that basis. Its sense and domain can also be distinguished according to the interpretive principles already explained. The essential point is that unaided perception and inference have not proved it to be a separate quality, not that one must reject any possible scripturally warranted use of the concept. Thus heaviness as established, where appropriate, by reliable teaching is accommodated.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 38 — The Sāṃkhya account of heaviness and the economy of explanation**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> क्षित्यादौ सांख्यदृष्ट्या यदि किमपि तम(मः)स्कार्यमिष्टं गुरुत्वं तद्वत् कल्प्येत वह्निप्रभृतिषु न कथं सत्त्वकार्यं लघुत्वम् ।  
+> यादृग्भूताद् गुणात्तद्वदसि च पतनं तादृशादस्तु तस्मात् कॢप्तिस्त्वन्यस्य गुर्वी भवतु तदधिकं काममाप्तोपदेशात् ॥ ३८ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** If Sāṃkhya reasoning makes heaviness in earth an effect of *tamas*, one might just as well propose lightness in fire and the like as an effect of *sattva*. The observed falling of bodies need not establish an additional intrinsic quality beyond the operative conditions. To posit one is a greater theoretical burden, though a trustworthy testimony could warrant what reason alone has not shown.
+
+
+In certain Sāṃkhya descriptions *tamas* is associated with weight and covering or obscuration. The opponent argues that *gurutva* should therefore be acknowledged as a real effect of *tamas*. The author replies that the same type of argument would require an independently enumerated quality of lightness in fiery bodies because *sattva* is described as light. Yet a corresponding *laghutva* as an additional basic quality is not generally admitted in those elements. A statement relating a tendency to a guṇa is insufficient by itself to demonstrate a distinct new ontological category.
+
+If the tamasic condition produces falling, let the relevant condition serve as the cause directly. To posit heaviness as an intervening separate quality requires explanation of why an additional entity is indispensable. The rule of economy applies: where an accepted cause can produce an effect, another unestablished causal term should not be inserted solely as a link.
+
+Nevertheless, if an independently trustworthy instruction were to establish a particular kind of heaviness distinct from the phenomena already considered, one need not deny it merely from stubbornness. The argument here is directed against proving that distinct quality by insufficient inference. Such caution explains the author's willingness to record differences in technical enumeration without giving unrestricted assent to them.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.38 — Scriptural references to heaviness need not establish a new quality**
+
+**Sanskrit mūla**
+
+> क्षित्यादौ सांख्यदृष्ट्या यदि किमपि तमःकार्यमिष्टं गुरुत्वम्  
+> तद्वत् कल्प्येत वह्निप्रभृतिषु न कथं सत्त्वकार्यं लघुत्वम् ।  
+> यादृग्भूताद् गुणात् तद्वदसि च पतनं तादृशादस्तु तस्मात्  
+> कॢप्तिस्त्वन्यस्य गुर्वी भवतु तदधिकं काममाप्तोपदेशात् ॥ ३८ ॥
+
+**English translation of the verse**
+
+If, following Sāṃkhya, one wishes to call some heaviness in earth and the like an effect of tamas, why should a separate lightness, as an effect of sattva, not likewise be posited in fire and similar things? If falling can arise from the underlying guṇa of the appropriate character, let it arise directly from that. The invention of a further quality is itself burdensome. Still, if trustworthy revelation explicitly teaches something further, let it be admitted on that authority.
+
+**English translation of the commentary**
+
+Sāṃkhya says, in effect, that tamas has the nature of heaviness - **गुरुवरणकमेव तमः** - while sattva is light and illuminating - **सत्त्वं लघु प्रकाशकम्**. An opponent argues that, since a respected system connects heaviness with tamas, perhaps a separate *gurutva* quality should be accepted.
+
+Svāmi replies that if the downward effect can be produced directly from tamas, there is no need to insert a further quality between tamas and falling. By the same logic, if upward motion or lightness in fire can arise from sattva without a separate independently posited “lightness” quality, falling can arise from tamas without an independently posited heaviness.
+
+The point is methodological: one should not multiply entities beyond what the pramāṇas require. A distinct *gurutva* is therefore not established by perception or inference merely through Sāṃkhya terminology.
+
+The verse nevertheless leaves room for authoritative scripture. If a trustworthy scriptural passage genuinely establishes a distinct quality under this name, there is no objection to accepting what śāstra teaches. What is rejected is the unnecessary philosophical construction apart from such evidence.
+</details>

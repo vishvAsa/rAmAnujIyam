@@ -465,3 +465,95 @@ title = "003 प्रज्ञासूच्याऽनुविद्धः 
 
 धार्यः - क्वचिद् आभरणतया ऽन्यत्राप्रमोषेण ॥३॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.3. The garland of pearls as a philosophical treatise**
+
+**Mūla — Devanāgarī**
+
+> प्रज्ञासूच्याऽनुविद्धः क्षतिमनधिगतः कर्कशात्तर्कशाणाच्छुद्धो नानापरीक्षास्वशिथिलविहिते मानसूत्रे निबद्धः ।  
+> आतन्वानः प्रकाशं बहुमुखमखिलत्रासवैधुर्यधुर्यो धार्यो हेतुर्जयादेः स्वहृदि सहृदयैस्तत्त्वमुक्ताकलापः ॥ ३ ॥
+
+**Translation of the verse**
+
+The *Tattva-muktā-kalāpa* is threaded by the needle of discerning intelligence, remains uninjured by the harsh whetstone of reasoning, is purified through many examinations, and is strung upon the firmly fashioned thread of valid knowledge. Diffusing a manifold radiance, free from every defect and fear, and a cause of victory and other attainments, this garland of pearls deserves to be worn in their hearts by persons of discernment.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+The author says, beginning with **“प्रज्ञा”** (“discerning intelligence”), that wise people ought to accept the treatise also on account of the excellence of its own nature. *Prajñā* is intelligence that gives a special excellence to what is already known.
+
+The descriptions “pierced through” and the others apply individually to the **garland** and to the **principles of reality**. The latter are “pierced through by discernment” in the sense that they have been correctly determined. Other gems may be damaged by a whetstone, whereas pearls do not suffer that kind of damage.
+
+An **examination** is an investigation of the true nature of a thing through valid means of knowledge and reasoning. The examinations are various because the forms of reasoning, and the other means employed, are various.
+
+In the case of pearls, the “measuring thread” is a thread appropriately proportioned to them. In the other application, the thread is valid cognition itself. Its being firmly fashioned means that it is specially established in the understanding, free from refutation.
+
+**“प्रकाशम्”** (“light”) means both visible radiance and knowledge. **“बहुमुखम्”** (“many-sided”) means both extending in all directions and concerning every subject. **“त्रास”** denotes a defect in a precious stone and also fear of an opponent.
+
+In the expression **“जयादेः”** (“of victory and so forth”), “and so forth” sometimes includes lordship or similar accomplishments and, in the other application, the ascertainment of truth. The word “heart” denotes both the chest and the mind. **“सहृदयैः”** means those whose hearts are capable of discriminating the essential from the inessential. **“धार्यः”** (“to be worn” or “to be held”) means, in one application, to be worn as an ornament and, in the other, to be retained without allowing it to slip from memory. Thus ends the third section.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 3 — The Excellence of the Work and the Appropriateness of Its Title**
+
+**Sanskrit mūlam**
+
+> प्रज्ञासूच्यानुविद्धः क्षतिमनधिगतः कर्कशात्तर्कशाणात्  
+> शुद्धो नानापरीक्षास्वशिथिलविहिते मानसूत्रे निबद्धः ।  
+> आतन्वानः प्रकाशं बहुमुखमखिलत्रासवैधुर्यधुर्यो  
+> धार्यो हेतुर्जयादेः स्वहृदि सहृदयैस्तत्त्वमुक्ताकलापः ॥३॥
+
+**Translation of the verse**
+
+May this *Tattva Muktā Kalāpa*, this necklace of pearls of truth—pierced by the needle of penetrating intelligence, uninjured by the rough touchstone of reasoning, found pure under many tests, securely threaded upon the string of valid means of knowledge, shedding light in many directions, and free from all the defects that cause alarm—be preserved in their hearts by discerning persons, as a means to victory and other desirable attainments.
+
+**Translation of the Subodhinī**
+
+Here the Ācārya displays the special excellence of his work and the appropriateness of its name. **Prajñā-sūcy-anuviddhaḥ**: the pearls have been strung together by the needle of *prajñā*, penetrating intelligence. **Karkaśāt tarka-śāṇāt kṣatim anadhigataḥ**: they have sustained no damage from the hard testing stone of argument. **Śuddho nānā-parīkṣāsu**: they have been found pure in many different examinations of jewels. **Aśithila-vihite māna-sūtre nibaddhaḥ**: they have been securely fastened upon the thread of *māna*, the means of valid knowledge, without loosening.
+
+**Bahu-mukhaṃ prakāśam ātanvānaḥ** means that the work sends forth many kinds of brilliance, or establishes numerous different truths. **Akhila-trāsa-vaidhurya-dhuryaḥ** means that it excels because none of the flaws called *trāsa* in gems are present in it: it is untouched by confusion and by faulty arguments. It is a **hetu**—a means—of victory and other attainments. The knowledgeable, those capable of discriminating between the essential and the worthless, should hold it **in their own hearts**. Just as a necklace is worn close to the breast, this necklace of truths is to be retained securely in the mind. Thus the properties of an excellent string of pearls and of a reliable philosophical composition have been brought together in a single description.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.3 — Excellence of the Tattvamuktākalāpa**
+
+**Sanskrit mūla**
+
+> प्रज्ञासूच्यानुविद्धः क्षतिमनधिगतः कर्कशात् तर्कशाणात्  
+> शुद्धो नानापरीक्षास्वशिथिलविहिते मानसूत्रे निबद्धः ।  
+> आतन्वानः प्रकाशं बहुमुखमखिलत्रासवैधुर्यधुर्यः  
+> धार्यो हेतुर्जयादेः स्वहृदि सहृदयैः तत्त्वमुक्ताकलापः ॥३॥
+
+**English translation of the verse**
+
+The *Tattvamuktākalāpa*, a garland of pearls threaded by the needle of discerning intelligence, unharmed by the harsh whetstone of reasoning, purified through many examinations, securely fastened on the proper thread of valid cognition, spreading brilliance in many directions, pre-eminent in its freedom from every fear, and productive of victory and other benefits, ought to be worn in their hearts by discerning connoisseurs.
+
+**English translation of the commentary**
+
+The greatness of the work called *Tattvamuktākalāpa* is stated here. A pearl necklace has been threaded well on a cord. Its pearls suffer no damage even when thoroughly rubbed on a coarse testing stone. It has emerged excellent from many different tests; gemstones are indeed subjected to examinations, and the pearls that pass those tests are especially valuable. This necklace has been strung on a strong cord of the right dimensions. It spreads its brilliance in many directions and is free from all faults. Wearing such a pearl necklace brings victory to the wearer. Thus the *Tattvamuktākalāpa* should be worn around the neck by discerning persons.
+
+[Parenthetical explanation in the source:] This work was composed to expound the realities (*tattvas*). Those seeking liberation must learn the matters that are of the greatest necessity for attaining liberation.
+
+The *Tattvamuktākalāpa* contains realities firmly ascertained by sound intelligence. The realities explained therein are not overturned by severe opposing arguments. Consequently its opponents cannot refute the work through logic. Examining the true condition of something through the means of valid knowledge (*pramāṇa*) and logical reasoning is called *parīkṣā*, “examination.” Because the positions of this work have been determined from several means of valid knowledge with the assistance of reasoning, they are faultless. The work is joined to the sources of proof required for the respective matters to be established, and those proofs are not contradicted by other valid means of knowing. The *Tattvamuktākalāpa* produces knowledge encompassing all its subjects. It removes fear arising from rival systems. It brings about definite ascertainment of truth. Therefore discriminating people must preserve it firmly within their minds.
+
+**प्रज्ञा** means excellent or sound discernment: knowing in a particular, discriminating way what was previously known only in a general way.
+
+This verse praises at one and the same time both a necklace of pearls and the book called *Tattvamuktākalāpa*.
+
+**मानसूत्रम्** refers to a thread of the proper thickness for passing through and holding the pearls.
+
+Concerning **अशिथिलविहिते मानसूत्रे**, the *Sarvārthasiddhi* says:
+
+> अशिथिलविहितिः — निर्बाधत्वेन विशेषतो धीस्थत्वम् ।
+
+“Firmly established” means distinctly present to the intellect as free from contradiction.
+
+The meaning is that the *Tattvamuktākalāpa* has been bound with the thread that consists of valid means of knowledge. Svāmi qualifies those means of knowledge as **अशिथिलविहिते**. When an author establishes something through sources of proof, his mind must apprehend both that those proofs are not refuted by another proof and that they are fit to disclose that very matter.
+
+For example, in demonstrating the Supreme Self, the author must first bear in mind that the Supreme Self is known through the Veda as the means of valid knowledge and that the authority of the Veda is not overturned by some other source of knowledge. Svāmi's intention is that this treatise has been strung on the cord constituted by such means of proof.
+</details>

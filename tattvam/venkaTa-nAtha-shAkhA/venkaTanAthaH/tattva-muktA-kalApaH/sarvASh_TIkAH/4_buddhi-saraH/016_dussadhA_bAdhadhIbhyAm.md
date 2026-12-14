@@ -639,3 +639,152 @@ title = "016 दुस्सधा बाधधीभ्याम्"
 
 परस्पराभाव-रूपाणां तु न सम्भवतीति भावः ॥ १६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.241. Buddhi-sara, verse 16**
+
+**Mūla — Devanāgarī**
+
+> दुस्सधा बाधधीभ्यां सदसदितरता कुत्रचिद् व्याहतत्वात्  
+> सत्त्वासत्त्वं च ताभ्यां कथमिव न भवेद्व्याहतेश्चेत् समं तत् ।  
+> दृष्टत्वाद्वा विशेषः क्वचिदपि न हि नस्सर्वरूपेण सत्त्वं  
+> नासत्ता चानुपाधिर्न च विमतिरिह ब्रह्मतुच्छातिरेके ॥ १६ ॥
+
+**Translation of the verse**
+
+The claim that something is other than both being and nonbeing is difficult to establish by appealing to the two cognitions of manifestation and correction, because of contradiction. Why should those cognitions not equally establish both being and nonbeing? If you object that these are contradictory, that objection applies equally to your proposal. Or if observation is supposed to establish a difference, we do not assert that anything exists in every manner whatsoever, nor that its nonexistence is unconditional. And we do not dispute the world's distinction from Brahman and absolute nothingness.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author first states:
+
+> सयूथ्यमतभेदौ द्वौ भ्रमे किंचित्प्रदर्शितौ ।  
+> अथ प्रतिमतस्थानां प्रलापः प्रतिरुध्यते ॥
+>
+> “Two differences of opinion among adherents of our own school concerning error have been explained to some extent. Now the assertions of opposing schools are resisted.”
+
+He first attacks the doctrine of *anirvacanīya-khyāti*, the appearance of what supposedly cannot be characterized, a doctrine gathered from an assortment of disconnected speculations. Its defenders say, in effect:
+
+> सत्त्वे न भ्रान्तिबाधौ स्तां नासत्त्वे ख्यातिबाधने ।  
+> सदसद्भ्यामनिर्वाच्य ...
+>
+> “If it existed, illusion and correction could not occur; if it were nonexistent, appearance and correction could not occur. Therefore it cannot be described as either existent or nonexistent ...”
+
+What, however, does “indescribable” mean? Is it different from things that can be named, without the capacity to be named, without any description, different from being and nonbeing, devoid of both existence and nonexistence, different from Brahman and a sheer nonentity, or something else?
+
+Not the first. It contradicts ordinary and Vedic language, including the opponent's own speech. If mere difference from other nameable things is meant, the conclusion proves only what is already admitted, since nameable things differ among themselves. Each nameable thing differs from other nameable things; none is every nameable thing at once. If the proposed entity is to be the bearer of the mutual absences of **all** nameable things, it must bear even its own absence, since “indescribable” itself names the entity in question. That cannot be accepted.
+
+For the same reason it cannot mean “incapable of being named.” The opponent also denies ordinary nameability to Brahman and to a sheer nothing, thereby obliterating his intended distinction between those and the world. Nor can the third meaning, absence of any description, work: if “without description” is interpreted etymologically, the earlier objections stand, and the speaker has himself invoked the category called “indescribable.” If it is merely a conventional term, its stipulation cannot disprove the disputed reality of its referent. If it is intended to establish the same absolute nullity as a hare's horn, it contradicts perception and the opponent's own system.
+
+Having disposed of these, the author refutes the fourth and following senses with “difficult to establish.” Cognition of an appearance and a cognition correcting it cannot prove that the apparent object is *other than both being and nonbeing*, for there are real objects distinct from other real objects and from what is absolutely nonexistent. The claim that it is different from **every** existent thing is untenable for an opponent who concedes only one ultimately real existent. If he says that many things exist conventionally or apparently, then the object whose indescribability is in dispute belongs to that conventional class and cannot be different from itself. If he excludes it from the class of conventionally existing entities, he leaves it in one of the three other classes he recognizes—ultimately real, merely apparent, or absolutely nonexistent—and contradicts his own account.
+
+The fifth meaning, absence of both existence and nonexistence, fails similarly. Denying conventional existence, or existence of any kind, produces a contradiction. If only absolute reality is excluded, Brahman and sheer nothingness are no longer distinguished in the requisite fashion, since the opponent accepts no additional real property called “ultimate existence” inhering in Brahman. Should he say that even this property's presence in Brahman is imagined, it becomes imagined there as it is in the world, eliminating the supposed difference. And if the property is merely imagined, on what ground does he call Brahman ultimately real while refusing that status to the world?
+
+The sixth meaning, difference from both Brahman and sheer nothingness, is equally incapable of establishing the desired theory. If the distinguishing property is real, it cannot inhere in something allegedly unreal. If unreal, the identity of real and unreal, of sheer nothing and what is not sheer nothing, follows by the very distinctions he invokes. Moreover the supposed distinction from Brahman and sheer nothingness could be falsely present in Brahman or in sheer nothingness too, so it would fail to differentiate the proposed object.
+
+If some other characteristic is intended, does it allow the reality of the disputed entity or not? If it does, there is no disagreement. If it does not, is that characteristic itself real or unreal? If real, alternatives about its difference or nondifference from Brahman, the conjunction of both, or the denial of both bring contradiction, establishment of what is already accepted, or violation of the opponent's own doctrine. If unreal, no further refutation is needed: his very proposed conclusion has been pronounced false by its defender.
+
+To turn the opponent's form of argument against him, the author asks, “Why not both being and nonbeing?” The two are considered together in a collective compound. The particle “and” hints that an unrestricted conjunction could incline toward the Jain view. If appearance requires existence and subsequent correction requires nonexistence, why not admit both? One could use the very same evidence that allegedly requires their mutual exclusion from the object.
+
+An opponent responds that being and nonbeing are incompatible, like white and black. The author says “The difficulty is equal.” If existence and nonexistence are mutually contradictory in the intended unrestricted senses, their respective **absences** are no less so. The absence of two merely contrary properties—heat and cold, blue and yellow—may sometimes occur together; that is not in dispute, because it is observed. But “existence” and “nonexistence,” like “being hot” and “not being hot” or “being blue” and “not being blue,” have been formulated as direct contradictories. Neither their joint assertion nor their joint denial is then coherent. Where existence occurs, nonexistence does not, as the opponent says concerning Brahman; where nonexistence occurs, existence does not, as concerning a tortoise's hair. Likewise, where absence of existence is found, absence of nonexistence cannot be present; and where the latter is found, the former is absent.
+
+If the same contradiction applies to both theories, why should we favour the qualified affirmation of being and nonbeing rather than the denial of both? The author answers “because it is observed.” The limited co-occurrence intended by his position is supported by perception and the other means of knowledge. “In any instance” means that wherever an ordinary entity is found, one cannot affirm it **in every mode**, in every location, at every time, and under every condition. Existence is determined by place, time, and nature; otherwise everything would be eternal, omnipresent, or wholly identical. The same is true of nonexistence; otherwise everything would be sheer emptiness. We admit these particular, noncontradictory affirmations and negations, not the absolute contradictory pair imposed by the opponent.
+
+If you allow a restricted conjunction of being and nonbeing in different respects, then accept, where actually observed, a restricted distinction from being and nonbeing as well; do not derive an absolute indescribability from it. If an expression distinguishing an entity from being and nonbeing is found in scripture, expressions affirming the contextual conjunction of being and nonbeing are also found. If you assign those other texts a different subject or intention, the same possibility applies to the ones you adduce.
+
+Finally “there is no disagreement here” deals with “different from Brahman and sheer nothingness.” We **already accept** that the world differs from Brahman and from an altogether nonexistent object. To establish just that is to establish what is conceded, not its unreality.
+
+This rejects the childish assertion:
+
+> सत्त्वे न भ्रान्तिबाधौ स्तां नासत्त्वे ख्यातिबाधने ।  
+> सदसद्भ्यामनिर्वाच्याविद्याविद्यैस्सह भ्रमः ॥
+>
+> “If the object existed, neither illusion nor correction would obtain; if nonexistent, neither appearance nor correction would obtain. So illusion and ignorance are called indescribable as either being or nonbeing.”
+
+The further claim that everything must be indescribable because every proposed description can be refuted can be met by the contrary assertion that **everything must be describable**, because the very account of indescribability can be refuted. If the opponent says that refuting both describability and indescribability likewise proves the world's indescribability, why would refuting those notions in the cases of Brahman and absolute nothingness not establish their indescribability too? If he accepts that result without objection, he moves beyond one Buddhist extreme into another—the fourth or Madhyamaka Buddhist position—undermining the proposed Advaitin distinction.
+
+As another verse puts it:
+
+> किंच निर्वचनीयत्वखण्डनोक्त्यनिरुक्तितः ।  
+> विश्वनिर्वचनीयत्वमखण्डितमपेक्ष्यताम् ॥
+>
+> “Moreover, because the expressed refutation of describability itself fails to be established, the world's describability should be regarded as still unrefuted.”
+
+Since the proposed indescribable entity cannot be established in any of these senses, there is no justification for labouring to prove a special apprehension of it. Thus ends the refutation of *anirvacanīya-khyāti* (verse 16).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 16, conclusion, and Verse 17: The alleged production of unreal silver**
+
+**Sanskrit root verse (independent Rāmānujīyam Devanāgarī recension; readings require collation with the Kannada print):**
+
+> दुस्सधा बाधधीभ्यां सदसदितरता कुत्रचिद् व्याहतत्वात् सत्त्वासत्त्वं च ताभ्यां कथमिव न भवेद्व्याहतेश्चेत् समं तत् । दृष्टत्वाद्वा विशेषः क्वचिदपि न हि नस्सर्वरूपेण सत्त्वं नासत्ता चानुपाधिर्न च विमतिरिह ब्रह्मतुच्छातिरेके ॥ १६ ॥
+
+**English translation of the root verse:** One cannot establish a third status, different from both existence and nonexistence, merely through the facts of appearing and being canceled; the proposed category is contradictory. If one tries to claim both existence and nonexistence, the contradiction is no less serious. Nothing is asserted to exist in every respect, or to be nonexistent without qualification; the relevant distinctions and conditions must be specified.
+
+
+
+If the two explanations are said to face identical objections, another distinction must be drawn. On the evidence of perception and correction, the account of qualified existence and nonexistence is supported by what is actually experienced, whereas the additional hypothesis of an object beyond existence and nonexistence has no comparable warrant. It may be asked: “If both predicates are allowed, should not appearance and correction be equally impossible, as with a hare's horn?”
+
+The answer is that in our doctrine of qualified nondualism, no finite thing is existent in every possible form, nor is it simply nonexistent without any qualification. The opponent himself agrees that the universe differs both from Brahman, which is real without limitation, and from a wholly nonexistent thing, such as a hare's horn. What is always existent everywhere and at every time is unqualified *sat*; what never exists anywhere at any time is unqualified *asat*. The world does not possess either of these characteristics without restriction. Before its production, it does not exist in the present configuration; subsequently it undergoes transformations of that configuration. Existence and nonexistence, as restricted to distinct forms or circumstances, are therefore not flatly contradictory. For this reason it is more appropriate to explain the shell-silver and similar cases through relevant qualifications than by making them beyond existence and nonexistence altogether.
+
+> **रूप्यं जातं तदा चेन्न रजतमिति धीरप्रमा स्यादमुष्मिन्**  
+> **कार्यसामर्थ्यमात्रान्न तदिति कथनं कल्पतेऽतिप्रसक्त्यै ।**  
+> **शुक्तौ चेतत्तदात्वे कथमिव जनयेद्दुर्घटानाद्यविद्या**  
+> **नाक्षादिस्त्वर्थहेतुर्न च रजतमतिः सा हि तेनैव जन्या ॥ १७ ॥**
+>
+> **Translation.** If silver were produced at that very moment, the cognition “This is silver” would not be an error. To call it unreal merely because it cannot perform the functions of silver leads to overextension. And how could beginningless ignorance, said to possess incomprehensible power, produce it in the shell only then? The senses and the like do not cause objects to exist; nor can the cognition of silver be the cause, for that cognition is itself supposed to arise from the silver.
+
+The author now rejects the theory that indescribable silver itself comes into being at the time of the illusion. If actual silver were produced when the error arose, the judgment “This is silver” would be a genuine cognition of something present; it could no longer be called erroneous. If the answer is that this silver is false only because it cannot carry out the practical operations carried out by ordinary silver, then even genuine silver would become unreal on occasions when no ornaments or other products were being made from it. Mere failure to perform an operation cannot establish unreality.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.16 — The “indefinable as either real or unreal” doctrine cannot be established**
+
+**Sanskrit mūla**
+
+> दुःसाधा बाधधीभ्यां सदसदितरता कुत्रचित्, व्याहतत्वात्  
+> सत्त्वासत्वं च ताभ्यां कथमिव न भवेत्, व्याहतेश्चेत्, समं तत् ।  
+> दृष्टत्वाद्वा विशेषः क्वचिदपि न हि नः सर्वरूपेण सत्त्वं  
+> नासत्ता चानुपाधिः, न च विमतिरिह ब्रह्मतुच्छातिरेके ॥ १६ ॥
+
+**English translation of the verse**
+
+It is difficult to establish, merely from a cognition that presents and a cognition that sublates, that something is other than both the real and the unreal; that very claim is internally contradictory. Why, on the same evidence, should reality and unreality themselves not both belong to it? If that too is rejected because of contradiction, the difficulty is equal. Or rather our view has the advantage of being grounded in experience: nowhere do we admit reality in every respect without condition, nor unreality without condition. And if all that is intended is difference from Brahman and from the absolutely nonexistent, there is no dispute between us.
+
+**English translation of the commentary**
+
+The preceding verse explained doubt as veridical and stated that related states such as *ūha* and *anadhyavasāya* may be treated as forms of doubt; if they are not treated as forms of doubt, their veridicality must be established in the same manner as that of other cognitions. The present verse rejects the Advaita theory of *sadasad-anirvacanīya-khyāti*, according to which the object that appears in illusion is neither real nor unreal but “indefinable.”
+
+In the Advaita account, the silver appearing in shell is neither *sat* nor *asat*. If it were real, it should not be sublated by the later cognition **नेदं रजतम्**, “this is not silver.” If it were absolutely unreal, it should never be experienced, like a hare's horn. Therefore it is said to be *anirvacanīya*, indescribable as either real or unreal.
+
+Svāmi asks what “indescribable” means and shows that the proposed definitions fail.
+
+One possibility is **वाच्यादन्यत्वम्**, being different from anything denoted by a word. That contradicts ordinary usage, because the very word “indescribable” is then being used to describe it. A second formulation, **वाच्यत्वाभावः**, absence of being denotable by a word, has the same defect. Moreover, Advaitins deny ordinary denotability even of Brahman, so Brahman too would become “indefinable” in precisely the same sense.
+
+A third proposal is **निरुपाख्यत्वम्**, utter inexpressibility or absolute non-being. That would make the world as unreal as a hare's horn, which Advaita itself does not intend at the empirical level.
+
+A fourth proposal is **सदसदन्यत्वम्**, being other than both real and unreal. But how is the illusory silver, or the world, known to be different from every real thing? Advaita itself distinguishes one absolute reality, Brahman, from many empirically real things (*vyāvahārika*) and many merely apparent things (*prātibhāsika*). Since the world itself is said to be indefinable, the attempt to establish a comprehensive difference from all forms of being cannot be coherently carried out.
+
+A fifth proposal is **सत्त्वासत्त्वरहितत्वम्**, being devoid of both reality and unreality. If “absence of reality” means absence of empirical reality, Brahman too, which is not merely empirical, would fall under the definition. If it means absence of every kind of being whatsoever, then dream-silver, dream-snake, and the empirical world—each of which Advaita itself grants some level of appearance or reality—could no longer be called indefinable.
+
+A sixth proposal is **ब्रह्मतुच्छान्यत्वम्**, being different both from Brahman and from the absolutely nonexistent. This too cannot be established. If the difference from Brahman is a real property, how can such a real property belong to the allegedly indefinable, non-real entity? If the difference from Brahman is unreal, Brahman and the world become non-different. If the difference from utterly unreal things is itself unreal, the world becomes non-different from things such as a hare's horn. Further, Brahman and the hare's horn are themselves mutually different, so the definition would begin to sweep in things the Advaitin does not intend.
+
+Any further alternative definition suffers comparable defects. Hence the status “neither real nor unreal” cannot be established.
+
+Svāmi's own point is that reality and unreality may both be predicated of one thing under different conditions. A thing is real at a certain time, in a certain place, or with a certain character; it may be unreal at another time, place, or under another description. No finite object is “real in every way, at every time, in every place” without qualification. Nor is ordinary unreality wholly without qualification. If temporal qualification were excluded, every object would become eternal. If spatial qualification were excluded, all things would collapse into one. If unreality were asserted without any condition whatsoever, nothing could possess any nature anywhere and everything would become sheer void.
+
+The Upaniṣads themselves can use the word **असत्**, “non-being,” with respect to Brahman when a particular form or manifest state is absent, even though Brahman is certainly real. A pot that now exists is “non-existent” at a time before its production or after its destruction. Likewise, Brahman, real in one respect, may be called *asat* with reference to the absence of another particular manifestation. Thus words such as *asat*, *tuccha*, and the like do not invariably denote absolute nothingness.
+
+This topic is said to be explained more fully in the *Pañcamata-bhañjana*. The following verse is cited:
+
+> किञ्च निर्वचनीयत्वखण्डनोक्त्यनिरुक्तितः ।  
+> विश्वनिर्वचनीयत्वमखण्डितमपेक्ष्यताम् ॥
+
+“Since the very attempt to refute describability by saying ‘it is indescribable’ cannot itself be coherently described, let the describability of the world stand unrefuted.”
+</details>

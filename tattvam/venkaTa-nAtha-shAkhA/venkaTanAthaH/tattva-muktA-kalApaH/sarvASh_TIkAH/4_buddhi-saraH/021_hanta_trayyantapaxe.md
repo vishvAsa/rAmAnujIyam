@@ -317,3 +317,104 @@ title = "021 हन्त त्रय्यन्तपक्षे"
 
 इति [[वाद्याप्रत्यक्षत्व-युक्ति-भङ्ग|बाह्याप्रत्यक्षत्व-युक्ति-भङ्गः]] ॥ २१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.246. Buddhi-sara, verse 21**
+
+**Mūla — Devanāgarī**
+
+> हन्त त्रय्यन्तपक्षे कणभुगभिमतो नावयव्यस्ति कश्चित्  
+> संघातो नांशतोऽन्यस्तदणुषु न भवेद् दृश्यतेत्यन्धचोद्यम् ।  
+> संसर्गैर्विश्वमेतद् घटत् इह यथादृष्टि दृश्याणुपक्षे  
+> नादृष्टं कल्पयामः परिणतिभिरसौ दृश्यतादिः श्रुते स्यात् ॥ २१ ॥
+
+**Translation of the verse**
+
+But, someone says, in the Upaniṣadic position there is no composite whole of the kind accepted by Kaṇāda; an aggregate is not distinct from its constituents, and it cannot occur in the atoms making them up, so claiming that it is visible is blind reasoning. This is indeed a blind objection. If visible atoms are admitted, their conjunctions explain this perceptible world as observed; we, however, do not invent unobserved constituents. Their transformations, as taught by scripture, account for visibility and the like.
+
+**Translation of Vedānta Deśika's commentary**
+
+An objection is raised: the external object whose perceived existence you employ to overthrow *ātmākhyāti* cannot exist at all. Qualities such as colour fail without an established substrate; supposed substances such as earth cannot survive the alternatives concerning composites and aggregates; and if no sensible substance exists, an imperceptible one is still less defensible. This is what the author conveys with “But,” either as an expression of surprise or as an introduction to the new challenge.
+
+Like the Buddhists, the defenders of the Upaniṣads do not accept an additional composite whole (*avayavin*) of the kind proposed by the followers of Kaṇāda. An aggregate, the objection says, is not different from those things aggregated; nor can a special relation binding them be something over and above their nature. Even if such an additional relation were granted, the aggregate could not be visible if its constituents were invisible. On analysis the constituents must end in atoms, and atoms are beyond perception. Hence no perceptible aggregate is established.
+
+The reply is “This is a blind objection.” Blindness is mentioned figuratively for inability to examine the matter as it actually is. The author first indicates an answer even within a different philosophical account: “Through conjunctions.” If one holds that the constituents of *trasareṇus* are already atoms, their various modes of connection can explain the familiar world, with its many visible arrangements—short, long, triangular, square, round, bent, or curved—exactly according to observation.
+
+But our own position does not require positing any unseen constituent or imagined part **beyond the visible minute particles** in the way this objection assumes. “We do not invent the unseen” means just that. Consequently the supposed imperceptibility of conjectured lower-level parts cannot establish the imperceptibility of the world we see.
+
+The opponent asks how a subtle substance mentioned in scripture, though itself not visible, can enter into the very world which is visible, if we grant that such subtle entities exist. The author answers “By transformations.” That perceptibility and similar capacities are actual features of these transformations is not to be denied. “And the like” includes becoming the objects of other sense faculties and becoming causes of distinctive effects. The explanation is set out in the verse:
+
+> रूपस्पर्शादिजननाद् दृश्यत्वस्पृश्यतादयः ।  
+> तन्नाशात्तदभावश्च युज्येत श्रुतिचक्षुषाम् ॥
+>
+> “Because colour, touch, and similar properties arise, visibility, tangibility, and the rest become possible; and when they cease, those capacities cease too. This is intelligible to those whose eye is scripture.”
+
+Thus ends the reply to the supposed impossibility of perceptible external entities (verse 21).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 21, concluding illustration, and Verse 22: Other minds and external objects**
+
+**Sanskrit root verse (independent Rāmānujīyam Devanāgarī recension; readings require collation with the Kannada print):**
+
+> हन्त त्रय्यन्तपक्षे कणभुगभिमतो नावयव्यस्ति कश्चित् संघातो नांशतोऽन्यस्तदणुषु न भवेद् दृश्यतेत्यन्धचोद्यम् । संसर्गैर्विश्वमेतद् घटत इह यथादृष्टि दृश्याणुपक्षे नादृष्टं कल्पयामः परिणतिभिरसौ दृश्यतादिः श्रुते स्यात् ॥ २१ ॥
+
+**English translation of the root verse:** The Vedāntic position does not admit the Vaiśeṣika's wholly separate composite whole, but an aggregate is not thereby a new substance apart from its parts. The objection that an atomic aggregate would then be invisible is misguided. The world is understood through real conjunctions and transformations that make things perceptible, not through an unobserved extra whole invented solely to save an inference.
+
+
+
+There is no inconsistency in a thing being unseen in its subtle condition and visible after its transformation into a gross one. Dung and similar substances undergo transformation and yield sweet fruit; heavy water becomes vapour, rises into the sky and floats in the form of clouds. In just this way, changes of state explain why that which is not perceptible in one condition is perceptible in another. Thus the scripturally grounded account of transformation involves no contradiction.
+
+> **आत्मख्यातौ मतीनां मिथ इतरतया संविदन्या न सिद्ध्येत्**  
+> **अन्योन्यार्थानभिज्ञाः कथमिव च धियो वादजल्पादि कुर्युः ।**  
+> **मानाभासादिसीमा न कथमपि भवेद्ग्राह्यमिथ्यात्वसाम्यात्**  
+> **सर्वं तत्संवृतेश्चेन्न खलु सदितरा सापि तत्तन्नियन्त्री ॥ २२ ॥**
+>
+> **Translation.** Under *ātma-khyāti*, one cognition cannot establish another as something distinct from itself. Without awareness of one another's meanings, how could cognitions carry on argument and disputation? Nor could the division between genuine and spurious means of cognition be maintained, all objects being equally false. If all this is attributed to *saṃvṛti*, that itself, being different from reality, cannot govern all these distinctions.
+
+Having removed the supposed objection to his own doctrine, the author displays the defects in that of the opponent. On the theory that the object of every cognition is identical with the cognition, what happens when one person comes to know the thought of another? If the other's thought is the object of the first person's cognition and object and cognition are identical, the two cognitions become identical. By the same reasoning all cognitions will have to collapse into one. Such a consequence is contrary even to the Buddhist's own doctrine of distinct momentary cognitions.
+
+**Objection.** The cognition of another person never becomes an object of our knowledge; therefore the problem does not arise.
+
+**Reply.** In that case how could debate, argument, or conversation take place at all? Unless a disputant understands the intention and knowledge communicated by the other, he cannot answer it. We learn another's cognition through speech, gestures and other indications and frame our reply accordingly. Thus another's cognition must become the object of our own knowledge in this practical sense. The cognitions referred to here are precisely the consciousness-events admitted by the Buddhist opponent.
+
+There is another difficulty. If external objects are all false, what distinguishes valid cognition of genuine silver from the erroneous cognition of silver in a shell? The difference between *pramā* and *pramābhāsa*, a valid apprehension and an appearance of one, can no longer be grounded in their objects if those are equally unreal. How could any limit between the two be maintained?
+
+**Objection.** All these arrangements are produced through *saṃvṛti*, the power which accounts for the imagined world.
+
+**Reply.** But the alleged *saṃvṛti* too is conceded to be false. A false entity cannot be invoked as a real explanatory cause for the ordering of the world. The claim that a wholly unreal thing can generate a real effect has already been refuted. To replace the *avidyā* of the non-qualified nondualists with Buddhist *saṃvṛti* does not remove that difficulty.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.21 — Vedānta need not accept imperceptible atoms or a whole distinct from its parts**
+
+**Sanskrit mūla**
+
+> हन्त त्रय्यन्तपक्षे कणभुगभिमतो नावयव्यस्ति कश्चित्  
+> संघातो नांशतोऽन्यः तदणुषु न भवेत् दृश्यतेत्यन्धचोद्यम् ।  
+> संसर्गैर्विश्वमेतद् घटत इह यथा दृष्टि दृश्याणुपक्षे  
+> नादृष्टं कल्पयामः परिणतिभिरसौ दृश्यतादिः श्रुते स्यात् ॥ २१ ॥
+
+**English translation of the verse**
+
+“Ah! In the Vedānta view there is no whole, distinct from the parts, of the sort accepted by Kaṇāda; and the aggregate is not different from the parts. Therefore, if the atoms are invisible, the aggregate should not be visible.” This is a blind objection. In our system this universe is constituted by the conjunctions of its parts, and we take as atomic the smallest units actually given in perception; we do not imagine imperceptible atoms. As for Brahman taught by scripture, visibility and similar predicates apply through His transformations or embodied modes.
+
+**English translation of the commentary**
+
+This verse raises and answers an objection concerning external objects. The objector tries to turn the Vedāntin's denial of a separate whole (*avayavin*) against the realist defense of externality.
+
+Vedāntins do not admit, as Vaiśeṣikas do, a whole that is an entity wholly distinct from its parts. A pot is not something entirely different from clay; a cloth is not a separate entity over and above the threads in the Vaiśeṣika sense. This was discussed in Jaḍa-dravya-sāra 20–22. Vaiśeṣikas, by contrast, hold that a whole such as cloth is distinct from its component threads.
+
+The objection is: if the aggregate is not distinct from its parts, and the ultimate component atoms are themselves imperceptible, how can the aggregate become perceptible? An army may be seen though each soldier is small, but if the supposed ultimate atoms are intrinsically beyond the senses, their aggregation should not magically become visible. The Nyāyasūtra **सेनावनवद् ग्रहणम् इति चेत् नातीन्द्रियत्वात् अणूनाम्** is relevant to this issue.
+
+Svāmi replies that this objection was already answered in Jaḍa-dravya-sāra. In our view the object is the connected complex of its parts. We do not accept Kaṇāda's imperceptible atoms as ultimate components. We call “atomic,” in the relevant empirical sense, the smallest units reached by perception. Therefore the complaint “how can an aggregate of imperceptible atoms be visible?” does not arise for us, since our minimal units are not posited as intrinsically imperceptible.
+
+The opponent then asks: in your system Brahman is the cause of the universe, and Brahman is not an object of ordinary perception. How then can a world produced from Brahman be perceptible?
+
+The answer is that Brahman's bare essential nature is not ordinarily perceived. But prakṛti is His body, and pots and other perceptible things are transformations of that body. Through those perceptible transformed modes, one may speak of Brahman qualified by them as perceptible. Strictly speaking, Brahman's essential nature does not become an ordinary sensory object. Even yogins perceive Him together with His divine form, not as an abstract essence stripped of all manifestation. The exclamation **हन्त** marks Svāmi's astonishment at the objection.
+</details>

@@ -728,3 +728,92 @@ iv) मेलुम् मोक्षत्तिल्, शरीरमे क
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.93. Against a soul expanding and contracting with its body (verse 23)**
+
+**Mūla — Devanāgarī**
+
+> नात्मा देहानुरूपं विविधपरिणतिर्निर्विकारोक्तिबाधात्  
+> स्थूलोऽहं मूर्ध्नि जातं सुखमिति च मतिस्तस्य देहात्ममोहात् ।  
+> नानादेहश्च योगी प्रसजति भिदुरः पुंसि देहप्रमाणे  
+> मुक्तौ देहात्ययात्स्यात्परिमितिविरहस्तत्प्रयुक्तेऽस्य माने ॥ २३ ॥
+
+**Translation of the mūla**
+
+The self does not undergo varying enlargement and contraction to fit its body, because scripture calls it unchanging. “I am fat” and “pleasure arose in my head” depend on confusion between body and self. A yogin appearing in many bodies at once would have to split into several selves if soul-size followed body-size; and with no body in liberation, the released self would lose magnitude altogether.
+
+**Translation of the author's commentary**
+
+Jain philosophers hold that all substances have changing modes. Since the self is a substance, they say, it adopts larger or smaller modes fitting the bodies in which it experiences pleasure and pain. “The self does not” rejects this: nowhere is it established that an inhabitant of a body must have the same magnitude as that body, nor can an unfounded restriction be invented. The affirmative reason is scriptural descriptions of the self as unchanging. Growth and diminution are predicated of the body but not of the self; scripture rather teaches the opposite.
+
+Does not one say “I am fat,” “I am thin,” and “there is pleasure in my head,” implying that the subject extends through the body and changes size? “I am fat” replies that similar predication appears in “I am fair-skinned,” which does not prove that skin color is the soul's intrinsic character. Such statements depend on the body as an intermediary or on confusion of self with body. The localization of pleasures in members likewise results from that confusion. Even a person's actual proximity to the body allows mistaken localization through imagined presence everywhere in it.
+
+The Chāndogya passage “the living self leaves one branch” does not assert that the self grows and contracts with branches of a tree; abandoning identification with a region suffices, just as with leaving a field. Such identification is governed by karma. A branch cut and grafted onto another tree may sprout again through identification by another living self at that time. Twitching of a cut-off part of an animal is simply disturbance of remaining vital forces; there is no evidence for a distinct sentient experiencer in it.
+
+“Many bodies” supplies another refutation. A yogin manifesting in several bodies at once would incur conflicting magnitudes and shapes, and so the one self would have to become numerically different selves. “In liberation” adds that, if bodily extent establishes the person's magnitude, loss of body in liberation would mean absence of all magnitude, destroying its status as a substance that possesses attributes. If the opponent allows an entirely immeasurable substance, the self would then be all-pervading, which is also not the intended conclusion. [End of verse 23.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 23 — Against the Jain view that the soul has the dimensions of its body (scans 121–122)**
+
+The Jain account addressed here makes the size of the soul correspond to the size of its current body, so that a soul in a large body is large and one in a small body is small. The commentator objects that scripture teaches the self to be unchanging in its intrinsic identity. A thing repeatedly expanding and contracting in its own dimensions in accordance with successive bodily forms would possess a mutable and therefore unsuitable essential nature.
+
+Ordinary expressions such as “I am stout,” “I have a pleasant sensation in my head,” and “my foot aches” do not show that the self has taken the dimensions or spatial parts of the body. The statements arise because one who has identified himself with the body transfers bodily conditions to his own “I.” The self is neither stout nor thin in the body's sense. Pleasure and pain, which belong to the person, are conventionally assigned to particular bodily regions through this close and mistaken identification.
+
+A further problem arises in the yogic assumption of several bodies at one time. If the individual self must precisely occupy the magnitude of each body, a sage acting through many bodies would be forced to split into many pieces. Such divisibility is incompatible with the character of the individual conscious subject. The theory also makes liberation difficult to explain. When the body is abandoned and no new material embodiment remains, what dimension would the liberated soul possess? If its dimension were dependent entirely on the present body, it would seem to lose all dimension upon release. Yet the self is a substance, and substance cannot simply be said to exist without any magnitude. These consequences rule out body-sized souls. Verse 23 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.23 — Refutation of the Jaina doctrine that the self has the body's size**
+
+**Sanskrit mūla**
+
+> नात्मा देहानुरूपं विविधपरिणतिः निर्विकारोक्तिबाधात्  
+> स्थूलोऽहं मूर्ध्नि जातं सुखमिति च मतिस्तस्य देहात्ममोहात् ।  
+> नानादेहश्च योगी प्रसजति भिदुरः पुंसि देहप्रमाणे  
+> मुक्तौ देहात्ययात् स्यात् परिमितिविरहः तत्प्रयुक्तेऽस्य माने ॥ २३ ॥
+
+**English translation of the verse**
+
+“The self does not undergo diverse modifications in conformity with the size of the body, for that would contradict the texts declaring it free from modification. Cognitions such as ‘I am stout’ and ‘Pleasure has arisen in my head’ arise from confusion of body and self. If the self were of the body's measure, a yogin who possesses many bodies would have to become divided into many selves; and if the self's measure depended on the body, then in liberation, when the body has ceased, it would be left without any measure at all.”
+
+**English translation of the commentary**
+
+The Jainas say that the self has the same extent as the body it occupies: the self of an elephant is elephant-sized, while the self of an ant is correspondingly tiny. Svāmi refutes this view.
+
+According to the Jainas all substances possess changing modes or *paryāyas*. Since the self is a substance, they say it contracts or expands in accordance with the body, becoming small or large. This is not acceptable. The body is merely the locus through which experience is undergone; its dimension cannot therefore be identified with the dimension of the self. Vedāntins, following the Upaniṣads, teach that the essential self is without such modification. To make it expand and contract contradicts scripture.
+
+**Objection.** A person directly knows “I am stout,” which attributes the body's size to the self. Likewise the cognition **मूर्ध्नि मे सुखम्**, “There is pleasure in my head,” shows that the self is related to every bodily part. Thus the self pervades the whole body and is not restricted to a single bodily region as the Vedāntins say.
+
+**Reply.** From the cognition “I am fair-complexioned” no one concludes that color is an intrinsic attribute of the self. In the same way, “I am stout” does not prove that bodily bulk belongs to the self. Pleasure and pain do not inhere in the material limbs themselves. The statement “There is pleasure in my head” arises because the ordinary person has not fully distinguished body from self.
+
+**Objection.** The Chāndogya text says:
+
+> एकां शाखां जहाति
+
+“It abandons one branch.”
+
+Does this not imply expansion and contraction in the jīva, and therefore modification?
+
+**Reply.** The statement concerns contraction of the jīva's *dharmabhūta-jñāna* with respect to the bodily region in question, not a contraction of the self's essential substance.
+
+Moreover, Purāṇic accounts say that the yogin Saubhari simultaneously possessed fifty bodies and experienced pleasure through them. If the self must always equal the size of its body, which of those many bodies - themselves of different dimensions - determines the yogin's size? Mutually incompatible dimensions cannot simultaneously belong to one self. The Jaina would be forced to posit a distinct self corresponding to each body.
+
+A further problem arises in liberation. If the self's measure is determined only by the body, then when the karmic body ceases in liberation the self would have no measure. A substance must have some determinate measure. Although our system does not posit *parimāṇa* as a separate quality in precisely the Nyāya manner, it nevertheless acknowledges determinate extension; the matter will be discussed in the *Adravya-sāra*.
+
+**Objection.** The self could exist without any measure and still remain a substance.
+
+**Reply.** There is no substance wholly devoid of measure.
+
+**Objection.** According to the Jaina doctrine the liberated self becomes unlimited in extent, so there is no difficulty.
+
+**Reply.** Then all-pervasiveness would have to be accepted for the liberated self, producing the further defects addressed in the next verse. The Jaina doctrine is therefore untenable.
+</details>

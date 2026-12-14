@@ -187,3 +187,69 @@ title = "085 अस्त्वेवं कर्मवर्गे"
 
 इति [[देवतान्वर|देवतान्तर]]-प्रीतेर् अपि भगवत्-प्रीत्य्-अर्थत्वम् ॥ ८५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.445. Guṇa-sara, verse 85**
+
+**Mūla — Devanāgarī**
+
+> अस्त्वेवं कर्मवर्गे स्वयमिह फलदो हव्यकव्यैकभोक्ता  
+> तन्निघ्नैस्तैः किमन्तर्गडुभिरिति च न स्वोक्तिबाधप्रसक्तेः ।  
+> कर्माराध्यत्वमेषां दिशति फलमसौ पूर्वमाराधितस्तैः  
+> श्रद्धेयाः श्राद्धभोक्तुरद्विजवदत इमे निर्जरास्तस्य देहाः ॥ ८५ ॥
+
+**Translation of the verse**
+If the one Lord gives every fruit and is the true recipient of offerings to gods and ancestors, why allow other dependent deities to intervene? The objection contradicts the accepted teaching: the Lord grants offices as deities and ancestors to those previously propitiating him and receives worship through them. Just as a ritual guest mediates an ancestral offering, the deities are his embodied modes and need not be discarded.
+
+**Translation of Vedānta Deśika's commentary**
+The objector asks why subordinate gods and ancestors are needed if Bhagavān is the sovereign giver of every result and the true enjoyer of oblations offered to gods and ancestors. Why not dispense with these intermediate agents? Deśika replies that this would contradict the established teaching rather than simplify it. Scriptural language describes the Lord as recipient of sacrificial food (*havya*) when he is worshiped through the gods, and recipient of ancestral offerings (*kavya*) when worshiped through the ancestors. Thus the scriptural designation itself affirms the role of those mediating recipients. The Lord, who was propitiated by particular beings' prior deeds, bestows upon them the status of gods and ancestors in subsequent circumstances, according to those deeds. Their being immediate ritual recipients is therefore compatible with their serving as qualified modes or dependents of the Supreme. In fact worship directed to them, in whom the Lord dwells as inner ruler, is worship of Bhagavān himself. The author illustrates with a memorial offering (*śrāddha*). Feeding the invited Brahmin ritual guest is understood to gratify the ancestors; their satisfaction mediates the prescribed benefit, although the guest and the ancestral recipient play different roles. Analogously a deity may be genuinely honored while the Lord who inwardly rules and sustains that deity is the ultimate giver of its fruit. Scripture thus establishes that the gods are the Lord's bodies or modes, and their propitiation is ordered to his favor rather than competing with it.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 85 — Why worship of subordinate deities is nevertheless prescribed**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> अस्त्वेवं कर्मवर्गे स्वयमिह फलदो हव्यकव्यैकभोक्ता तन्निघ्नैस्तैः किमन्तर्गडुभिरिति च न स्वोक्तिबाधप्रसक्तेः । कर्माराध्यत्वमेषां दिशति फलमसौ पूर्वमाराधितस्तैः श्रद्धेयाः श्राद्धभोक्तृद्विजवदत इमे निर्जरास्तस्य देहाः ॥ ८५ ॥
+
+**English translation of the root verse:** If the Supreme Lord directly bestows the fruits of rites and receives all offerings to gods and ancestors, why acknowledge the subordinate deities? Because that would contradict the scriptural presentation of them as the immediate recipients of particular rites. The Lord grants the result when worshipped through them; like priests receiving offerings in a śrāddha, the devas are valid recipients and are bodies of the indwelling Lord.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+If the Supreme is ultimately the giver of every fruit, one may ask why there should be worship of Indra and other deities at all. Could the Lord not directly receive offerings made to gods and ancestors and directly distribute their rewards? The commentator insists that the scriptural differences among recipients and forms of offering are not empty. The language of offerings to deities (*havya*) and to ancestors (*kavya*) has a purposeful place within the system.
+
+The Supreme has previously granted individual selves their special offices as deities in consequence of past worship or austerities directed to Him. When a being obtains such an office, that being may be worshipped in the appointed ritual and serve as an instrument of the Lord's response. The commentary compares a duly appointed participant receiving food during a *śrāddha*: the recipient has a specific role in the transaction without replacing the ultimate power that makes the offering efficacious. The deity, as a body or dependent mode of the Supreme, is therefore genuinely honored, while the Supreme remains the final worshipped ruler and giver of results. The changing officeholder does not render the action fruitless.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.85 — Why subordinate deities still matter if the Supreme gives the fruit**
+
+**Sanskrit mūla**
+
+> अस्त्वेवं कर्मवर्गे स्वयमिह फलदो हव्यकव्यैकभोक्ता  
+> तन्निघ्नैस्तैः किमन्तर्गडुभिरिति च न स्वोक्तिबाधप्रसक्तेः ।  
+> कर्माराध्यत्वमेषां दिशति फलमसौ पूर्वमाराधितस्तैः  
+> श्रद्धेयाः श्राद्धभोक्तृद्विजवदत इमे निर्जरास्तस्य देहाः ॥ ८५ ॥
+
+**English translation of the verse**
+
+Let the Supreme Himself be the giver of fruits and the single inner enjoyer of offerings to gods and ancestors. Why then retain the subordinate deities at all? This question contradicts the very distinctions already acknowledged. The Supreme has assigned these deities the status of being worshiped through particular rites, having Himself been worshiped by them previously, and He grants results through that arrangement. Therefore these immortals, as His bodies, are to be honored like the invited Brāhmaṇas who receive offerings in a śrāddha.
+
+**English translation of the commentary**
+
+The objector now grants that the Supreme ultimately gives every fruit but asks why Indra, Agni, the Pitṛs, and other subordinate recipients are required at all. If Bhagavān is the true receiver of both *havya*—offerings to gods—and *kavya*—offerings to ancestors—could one not simply bypass every intermediate deity?
+
+The objection contradicts the ritual distinctions it itself uses. To call something *havya* already means an offering directed to a deity; *kavya* means an offering directed to the ancestors. Scripture has established these differentiated ritual recipients.
+
+The Supreme Himself has ordained that particular deities be worshiped through particular rites. Those deities are His bodies and function under His control. Their status and authority arise within His governance, and the fruit ultimately comes from Him through the order He has established.
+
+The analogy is the invited Brāhmaṇa at a śrāddha. The performer honors the invited recipient according to the prescribed procedure; one does not dismiss him on the ground that the ultimate theological recipient is higher. Similarly, **अङ्गान्यन्या देवताः**, “the other deities are limbs,” expresses their dependent status without making their ritual role unreal.
+
+Thus the siddhānta is not “ignore the deities and worship the Supreme however one likes.” One follows the revealed form of the rite, honoring the appointed deity while understanding the Supreme as that deity's inner self and the ultimate bestower of fruit. This is the teaching associated with the Brahmasūtra discussion beginning **फलमत उपपत्तेः**.
+</details>

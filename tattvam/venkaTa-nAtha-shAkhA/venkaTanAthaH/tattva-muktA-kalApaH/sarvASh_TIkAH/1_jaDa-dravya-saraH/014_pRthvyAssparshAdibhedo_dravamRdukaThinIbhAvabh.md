@@ -765,3 +765,99 @@ title = "014 पृथ्व्यास्स्पर्शादिभेद�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.14. Reply to the Jain explanation through a single material continuum**
+
+**Mūla — Devanāgarī**
+
+> पृथ्व्यास्स्पर्शादिभेदो द्रवमृदुकठिनीभावभेदश्च दृष्टस्तद्वत्पृथ्वीजलाग्निश्वसनपरिणतिर्लाघवायेति जैनाः ।  
+> तत्र द्रव्यैक्यमिष्टं क्रमजनिविलयौ त्वागमादप्रकम्प्यौ तर्कैकालम्बिगोष्ठ्यां भजतु बहुमतिं तादृशी लाघवोक्तिः ॥ १४ ॥
+
+**Translation of the verse**
+
+As differences of touch and other properties, and states of liquidity, softness, and hardness, are observed in earth, the Jains say that, by the same reasoning, transformations into earth, water, fire, and air may be accepted for the sake of simplicity. We accept unity of the underlying substance in that account; but the ordered origination and dissolution [of the elements] are firmly established by scripture. Let the claim of economy be admired in a discussion that relies solely on reasoning!
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+**Objection:** How can the creation of water and fire be regulated in this way in particular and collective creation, when the three-guṇa substance is capable of varied transformations at different times without any necessary order?
+
+The Jains say that a single class of substance, called **pudgala**, assumes many varied modes, with both different and nondifferent characters and without a fixed sequence, according to differences in the totality of conditions. Similarly, the schools of Kaṇāda and others posit atoms of the different elements, and the Sāṅkhyas and other thinkers describe transformations of each element. Accordingly, there is no need to imagine eternal distinctions among the elements. Even the fourfold classification into air and the other elements would rest only upon their differences of condition. A fixed order of production among the elements would be defeated by the principle of explanatory economy.
+
+The author restates that view with **“पृथ्व्याः”** (“of earth”). He accepts what is unobjectionable in it in order to make its objectionable feature clearer, using **“तत्र द्रव्यैक्यम्”** (“there, the unity of substance”). The reason is that it is the same three-guṇa substance that assumes the successive conditions of air and the other elements.
+
+But he removes the objection that accepting a fixed sequence requires more complicated assumptions, because the sequence rests upon the authority of scripture. This is expressed by **“क्रम”** (“sequence”). What, then, becomes of the inference to greater simplicity? The author says **“तर्कैकालम्बिगोष्ठ्याम्”** (“in a discussion supported by reasoning alone”). An appeal to economy has force against someone relying on unnecessarily elaborate conjectures; it does not override an ordered account that rests on revelation. Thus ends section fourteen: the refutation of the theory that *pudgala* transforms into earth and the other elements without a determinate order.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 14 — Response to the Jaina Denial of a Fixed Order**
+
+**Sanskrit mūlam**
+
+> पृथ्व्याः स्पर्शादिभेदो द्रवमृदुकठिनीभावभेदश्च दृष्टः  
+> तद्वत्पृथ्वीजलाग्निश्वसनपरिणतिर्लाघवायेति जैनाः ।  
+> तत्र द्रव्यैक्यमिष्टं क्रमजनिनिलयौ त्वागमादप्रकम्प्यौ  
+> तर्कैकालम्बिगोष्ठ्यां भजतु बहुमतिं तादृशी लाघवोक्तिः ॥१४॥
+
+**Translation of the verse**
+
+The Jaina thinkers say that, just as variations of touch and other features, liquidity, softness, and hardness are observed within earth itself, one substance may undergo the forms of earth, water, fire, and air without a fixed sequence; it is simpler to describe matters this way. We too accept an underlying continuity of substance. But the appointed order of origination and dissolution cannot be shaken, since scripture establishes it. Let claims based on such simplicity gain favor in assemblies governed by reasoning alone.
+
+**Translation of the Subodhinī**
+
+The Jaina argument, which denies a definite order in creation, is now answered. In a single earth-substance, differences in touch and other qualities, and conditions such as liquidity, softness, and hardness, are seen. According to the Jainas, the transformations designated earth, water, fire, and air can be treated in the same fashion. This, they say, is a simpler procedure for accounting for things.
+
+For example, soft mud comes from material that also gives rise to hard earthen objects; from the same earth different levels of hardness can arise, including very hard materials. A substance that is solid may become liquid under heating. They argue, consequently, that there is no necessary fixed determination of what qualities must be present and no indispensable sequential order of change. Their account avoids the burden of carefully specifying a single order for every transformation.
+
+The reply distinguishes two claims. **Tatra dravyaikyam iṣṭam**: the fact that an enduring substrate can pass through many forms is admitted by us also. **Kramajaninilayau tv āgamād aprakampyau**: the definite order of production and dissolution in the primary cosmic process, however, is revealed by scripture and cannot be denied. The claim of explanatory simplicity may be praised in gatherings where one depends upon argumentation alone. Mere *tarka*, without the proper testimony concerning supersensible realities, has no authority to overturn the established order. This is the intended answer.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.14 — Rejection of an unordered evolution of the elements**
+
+**Sanskrit mūla**
+
+> पृथ्व्याः स्पर्शादिभेदो द्रवमृदुकठिनीभावभेदश्च दृष्टः  
+> तद्वत् पृथ्वीजलाग्निश्वसनपरिणतिर्लाघवायेति जैनाः ।  
+> तत्र द्रव्यैक्यमिष्टं क्रमजनिविलयौ त्वागमादप्रकम्प्यौ  
+> तर्कैकालम्बिगोष्ठ्यां भजतु बहुमतिं तादृशी लाघवोक्तिः ॥१४॥
+
+**English translation of the verse**
+
+Differences of touch and other qualities, and the conditions of liquidity, softness, and hardness, are observed in earth itself. Therefore, say the Jainas, it is simpler to accept that earth, water, fire, and air are transformations of one underlying stuff. In this, the unity of substance is admitted; yet the sequential origination and dissolution taught in scripture are unshakable. Let such an appeal to simplicity enjoy great esteem among assemblies that depend on reasoning alone.
+
+**English translation of the commentary**
+
+The objection in this verse is that there is no fixed order in the creation of the principles. One kind of aggregate of atoms is called *pudgala*. From that same aggregate called *pudgala* arise the conditions of air, fire, water, and earth. Just as a pot, lamp, and other articles having different forms arise from one kind of earth or clay, different forms such as air arise from an aggregate consisting of a single type of atom.
+
+*Paryāya* is a technical term used by the Jainas. It means a transformation or a state (*avasthā*). An aggregate of one sort of atoms, called *pudgala*, when combined with the auxiliary causes needed for the state of air or another element, gives rise to different *paryāyas* exhibiting the characters of air, fire, and so on. There is, according to that doctrine, no fixed order in which these are produced.
+
+The Vedāntins accept a sequence beginning with air and followed by fire. The Vaiśeṣikas teach that earth-substances—clay, pots, stones, and the like—come from earth-atoms, and that water in such forms as liquid water or ice comes from water-atoms. The Jainas do not accept such separate classes of atoms.
+
+If all elements arise from one kind of atomic aggregate, how does the difference between air and fire arise? The Jaina reply is that although they arise from one kind of cause, the distinction “this is air,” “this is fire,” results from their transformations, called *paryāyas*. The opponent then suggests that the Vedāntin assertion that air and other elements arise from *prakṛti* in a fixed order is unnecessary. Even if one does not accept the Jaina doctrine in full, why not accept, following its suggestion, that *prakṛti* undergoes different transformations into air and the other elements without a fixed order? The Jainas themselves do not admit *prakṛti*, whereas we do; still, why should we not accept an unordered sequence of transformations similar to what they propose?
+
+If that were so, the arrangement offered in the preceding verse would be unnecessary: during collective creation, water follows fire, while during individual creation water may sometimes be an instrumental cause of fire. This verse responds to the suggestion that there is no established order for the creation of air and the other elements.
+
+The opponent contends that the production of different elements from one homogeneous class of atomic aggregate is simpler (*lāghava*), being easier for the intellect to accept. If instead we insist upon a fixed sequence of creation for the elements, we must conceive a distinct causal entity for each different class of element, burdening the understanding with excess assumptions, the fault of complexity (*gauravadoṣa*).
+
+The first two quarters briefly state this argument. **पृथ्व्याः स्पर्शादिभेदः**: within earth, one element, we observe variation in touch, colour, taste, and smell. Clay becomes a pot. If the pot is placed in fire and taken out again, we see that its tactile and visual characters have changed from those it possessed before firing.
+
+Similarly, in the single element earth we observe opposed conditions such as liquidity, hardness, and softness. Ghee near a fire is liquid, but away from heat it becomes solid. Since opposed qualities are thus found in one element, why cannot a single *prakṛti*, at different times and with the help of other causes, produce distinct elements such as air? Why must distinct material causes be posited for air, fire, and the others?
+
+**पृथ्व्याः स्पर्शादिभेदो द्रवमृदुकठिनीभावभेदश्च दृष्टः**: touch and the other qualities, along with softness and the rest, are observed to change in earth at different times. **तद्वत् पृथ्वीजलाग्निश्वसनपरिणतिः**: likewise, transformations into earth, water, fire, and air (*śvasana*) could occur directly from one *prakṛti*. Would this not be simpler? Those who put this objection draw on the Jaina account (**लाघवाय इति जैनाः**). The Jainas are not literally the principal opponents arguing from *prakṛti*, since their theory is one of atomic causation and does not accept *prakṛti*. The intended sense is that other opponents, taking the Jaina theory as a model, ask why *prakṛti* could not directly produce the elements without a fixed order.
+
+**Answer.** The sequence must be accepted as scripture states it: from the subtle element of sound, ether; from ether, the subtle element of touch; from that, air; and so forth. The alternative of producing air and the others in arbitrary order directly from one principle called *prakṛti* is not acceptable.
+
+**तत्र द्रव्यैक्यमिष्टम्**: it is acceptable, including to the Vedāntin opponent, that one substance, *prakṛti*, undergoes multiple transformations.
+
+Yet the creation and dissolution of the principles in an orderly sequence are established unshakably by scripture. **क्रमजनिविलयौ**, “sequential creation and dissolution,” are **आगमादप्रकम्प्यौ**, “unassailable on the authority of scripture.”
+
+**Question.** Did we not claim that direct production from one cause is simpler?
+
+**Answer.** **तादृशी लाघवोक्तिः**: let such an assertion of simplicity **बहुमतिं भजतु**, “receive high honour,” **तर्कैकालम्बिगोष्ठ्याम्**, “in an assembly relying solely on logic,” without due regard for scripture. Since scripture specifies an ordered sequence for the production of elements, that is the account we must follow.
+</details>

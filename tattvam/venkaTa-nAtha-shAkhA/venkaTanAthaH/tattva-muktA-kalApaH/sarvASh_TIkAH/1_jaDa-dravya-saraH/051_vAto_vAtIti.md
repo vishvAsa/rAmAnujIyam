@@ -476,3 +476,69 @@ title = "051 वातो वातीति"
 
 अत्राविगीतम् उदाहरणम् आह - निर्गन्ध इति ॥ ५१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.51. Air is directly perceived through touch**
+
+**Mūla — Devanāgarī**
+
+> वातो वातीति साक्षान्मतिरितरसमा स्पर्शतो नानुमाऽसावन्धेऽन्येषु प्रसङ्गान्न पुनरगमकं स्पर्शनं रूपशून्ये ।
+> अन्याक्षग्राह्यतादृग्विधगुणविरहो ह्यन्यदक्षं न रुन्धे निर्गन्धो नीरसोऽपि स्फुरति यदनलो दर्शनस्पर्शनाभ्याम् ॥ ५१ ॥
+
+**Translation of the mūla**
+
+The judgment “the wind blows” is an immediate cognition, like other such cognitions, and not an inference from touch. Otherwise the same claim would improperly apply to a blind person's apprehension of other elements. Touch is not incapable of revealing something devoid of colour: absence of a quality apprehended by another sense does not prevent apprehension through the present sense. Fire, though without smell and taste, is apprehended through sight and touch.
+
+**Translation of the author's commentary**
+
+Having examined ether and incidentally subsumed direction under already recognised entities, the author proceeds to air, the next element. While its existence is admitted in principle, there is disagreement about the means by which it is known. He rejects that disagreement through “the wind blows.” When wind comes into contact with the skin and one attends to it, the cognition “the wind blows” cannot reasonably be denied. It is immediate, like the apprehension of earth and other material objects.
+
+Some maintain that a substance is here inferred from its quality, touch. The author rejects this with “not by inference from touch”: unlike the experience of a smell detached from direct knowledge of its source, this is not a cognition of a bare quality. He indicates the undesirable extension in “in a blind person and in other things.” For a blind person, apprehensions of the touch of earth and the other elements would likewise be merely perceptions of touch followed by inferences of their supporting substances. The example of a blind person excludes independent visual apprehension of the bearer; it also covers someone in complete darkness or with the eyes closed even in daylight. Such a view contradicts the accepted apprehension of one and the same object by seeing and touching, and ultimately threatens the apprehension of substances altogether.
+
+“But how can something without colour be perceptible?” Consider the self and other cases. “How can it be apprehended by an external sense?” Consider colour and other qualities. “More particularly, how can it be apprehended by touch?” Consider touch itself. Such questions are answered by “nor is touch incapable.” If the objection is formulated more narrowly—how could a colourless *substance* be apprehended by the external tactile sense?—the verse replies “the absence of a quality proper to another sense.” On the opponent's own theory, an organ apprehends a substance through its possession of the distinguishing quality proper to that organ. The absence in air of distinctive qualities apprehended by *other* organs therefore cannot interfere with its apprehension by touch. If air were imperceptible just because it lacks colour, fire should equally be imperceptible for lacking taste or smell. That is absurd. The familiar counterexample is fire, which is without smell and taste yet is known through both sight and touch.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 51 — Air is perceptible through touch, not merely inferred (scans 76–77)**
+
+The treatise proceeds in the creation sequence from ether to air, in accordance with the expression *ākāśād vāyuḥ*. Only the disputed questions concerning air are taken up. The Vaiśeṣikas say that air is inferred from its quality of touch and is not perceived as a substance in itself.
+
+**Translation of the Subodhinī.** Our immediate experience is different. We judge “The wind is blowing,” just as we judge “The lamp is shining.” The wind's presence is presented through direct tactile awareness. It is unnecessary to imagine an inference from an independently perceived property to an unperceived substrate. If every such apprehension had to be called an inference, then touch-based recognition of a pot or other substance, especially for a blind person, would also have to be inference. The account already developed does not permit that indiscriminate conversion of tactile perception into inference.
+
+The opponent objects that air has no visible color and therefore cannot be an object of perception. But an object's lacking a characteristic available to **one** sense does not mean that it cannot be perceived through **another**. Fire lacks ordinary taste and smell, yet is apprehended by sight and touch. The eye cannot see uncolored air; that is no proof that the tactile sense cannot apprehend it.
+
+The Vaiśeṣika may insist that touch perceives only the tactile quality of air, not air itself, and that the substance supporting the perceived touch is inferred. Yet sight and touch are both commonly admitted as capable of apprehending substances. Why should touch be forbidden to apprehend air as a substance? The parallel reasoning would imply that, when one touches fire, one apprehends only warmth and then infers the fire, rather than perceiving the fiery body through touch. This is not a justified restriction. Air is directly perceived through touch. This concludes verse 51.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.51 — Air Is Directly Perceived Through Touch**
+
+**Mūla**
+
+> वातो वातीति साक्षान्मतिरितरसमा स्पर्शतो नानुमाऽसौ अन्धेऽन्येषु प्रसङ्गात् न पुनरगमकं स्पर्शनं रूपशून्ये । अन्याक्षग्राह्य तादृग्विधगुणविरहो ह्यन्यदक्षं न रुन्धे निर्गन्धो नीरसोऽपि स्फुरति यदनलो दर्शनस्पर्शनाभ्याम् ॥ ५१ ॥
+
+**Translation of the verse**
+
+The cognition “The wind is blowing” is direct, like perception of other things; it is not an inference from touch, for then the same consequence would follow for other objects in the case of a blind person. Touch is not incapable of revealing a thing merely because that thing lacks color. The absence of a quality apprehensible by a different sense does not obstruct another sense: fire, though odorless and tasteless, is manifest both to sight and to touch.
+
+**Translation of the commentary**
+
+In this verse Svāmi establishes that air is perceptible. The logicians hold that air is inferred from its distinctive sound, its distinctive touch, the movement of trees, and the flying of cotton and similar objects in the sky. On their view air can only be known by inference, never directly by the senses. Their reason is that air lacks color: only a colored object is perceptible, and a colorless one cannot be perceived either by the eyes or through the skin. Svāmi rejects this position.
+
+Color is necessary to perceive an object *through sight*. But why would color be necessary for apprehension *through the skin* (*tvagindriya*)? For the tactile sense it is enough that there be touch (*sparśa*). Air possesses touch. What prevents its perception? The logicians reply that an object must have color if it is to be apprehended by any of the external senses (*bahirindriyas*); because air is colorless, it cannot be directly perceived.
+
+Svāmi Deśika's position is that the cognition “The wind is blowing” (**वायुः वाति**) directly apprehends the air itself. It is a matter of experience, just as “The pot is seen” (**घटो दृश्यते**) is an ordinary perceptual judgment. To describe the first as inference despite the evidence of experience would make it equally possible to dismiss direct knowledge of a pot or any other object as inference, contradicting experience. Nor is it correct to say that only the *tactile quality* of air is perceived while the air which possesses that quality is inferred.
+
+If the quality of touch alone is perceived and its underlying substance is never apprehended, the same account must apply to a person incapable of seeing color when he feels a pot or another object. Darkness, blindness or voluntarily closing the eyes prevents someone from seeing color; nevertheless, he apprehends the tangible object possessing that color by its touch. Nobody ordinarily says that such a person perceives only the touch but not the object supporting the tactile quality. Thus color is not a necessary condition for apprehending a substance.
+
+**Objection.** “In those examples color exists but cannot be seen. In air there is *no* color at all. Therefore air is not perceptible, and the logicians' position remains sound.”
+
+**Answer.** Color is a property suited to apprehension by the eye. Air does not possess it. But how could its absence prevent the skin, a *different* sense organ, from apprehending air? Water's lack of odor does not prevent its apprehension by sight. Fire lacks the taste grasped by the tongue and the odor grasped by the nose, yet it can be apprehended by sight and touch. Likewise, air's lack of color, which is a quality grasped by sight, cannot prevent its being directly apprehended by the tactile sense. Air is therefore perceptible. Fuller treatments of this issue can be found in logical treatises such as the *Tattvacintāmaṇi*.
+
+The construction is: **वातो वातीति मतिः**, the cognition “The wind blows,” **इतरसमा**, is on the same footing as the perception “A pot is seen,” and therefore **साक्षात्**, is direct. **असौ स्पर्शतः अनुमा न**, it is not inference from a perceived touch. Otherwise **अन्धे अन्येषु प्रसङ्गात्**, in the case of someone unable to discern colors we should likewise call his apprehensions of pots and other objects mere inference. Hence **रूपशून्ये स्पर्शनम् अगमकं न**, it is false that touch cannot reveal a colorless object. **अन्याक्षग्राह्य तादृग्विधगुणविरहः अन्यदक्षं न रुन्धे**, the absence of a quality suited to one sense does not obstruct another sense. **यत्**, for **निर्गन्धः नीरसः अपि अनलः दर्शनस्पर्शनाभ्यां स्फुरति**, even though fire is odorless and tasteless it is perceptible through sight and touch. The universal claim that every substance must possess color for perception through external senses is therefore false.
+</details>

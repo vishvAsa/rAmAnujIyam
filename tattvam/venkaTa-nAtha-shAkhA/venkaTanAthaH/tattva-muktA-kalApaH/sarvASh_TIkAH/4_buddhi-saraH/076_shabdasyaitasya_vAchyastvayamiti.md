@@ -236,3 +236,64 @@ title = "076 शब्दस्यैतस्य वाच्यस्त्व
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.301. Buddhi-sara, verse 76**
+
+**Mūla — Devanāgarī**
+
+> शब्दस्यैतस्य वाच्यस्त्वयमिति च तथा वाचकोऽसावमुष्येत्येवं शिक्ष्येत पश्चात् कतिपयवचसां मूर्वनिर्ज्ञातशक्तिः ।  
+> इत्थं व्युत्पन्नतत्तत्सहपठितिवशाद्वाचकान् वेत्ति कांश्चिद्ये लोके ते हि वेदे समधिकमिह यत्तत्तु तत्रैव वेद्यम् ॥ ७६ ॥
+
+**Translation of the verse**
+After acquiring the powers of a few words, a learner can be instructed: “This is what that word denotes,” or “That is the word denoting this thing.” In this way, from their occurrence alongside words already understood, he learns further expressions. Words used in ordinary life are also employed in the Veda; whatever additional features occur there must be learned from the Vedic domain itself.
+
+**Translation of Vedānta Deśika's commentary**
+After explaining initial acquisition of meanings from existing things, the author describes a second and further methods of learning from such things, beginning with “Of this word.” Instruction in poetry and related subjects proceeds by saying “This thing is the referent of this word,” and “This word is the expression for this thing.” Ordinary usage too supplies such information. The first half of the verse identifies this method.
+
+The latter half then describes another method. A learner hears a sentence such as “A bee drinks nectar in the interior of a blossomed lotus.” Some of the words have been learned already, but the word “bee” (*madhukara*) may not have been learned. From its occurrence with words whose meanings are known, and from considerations of fitness and context, the learner grasps it as denoting a bee. In this way the meanings of previously unknown words are understood from the surrounding known words. The verse's expression “Certain expressions” refers to words denoting bees and similar things.
+
+One may concede such acquisition for ordinary words but deny it for words in the Veda. The author answers “Those in the world”: the same words which occur in ordinary speech also occur in Vedic speech, in accordance with the interpretive principle of the *Lokaveda* discussion. Why then are some Vedic expressions different? The phrase “What is additional” answers: whatever is distinctive about Vedic usages and pronunciations, compared with familiar speech, must be learned through their distinctive grammatical and phonetic disciplines, such as the *Prātiśākhyas*.
+
+Thus not only imperatives but factual descriptions admit numerous means of word-learning: repeated usage, the practice of ordinary communication, instruction involving synonyms, grammatical derivation, the procedures of specific Vedic branches, and their distinguishing rules. The nature of verbal learning is the same whether the reference is to something to be done or something already existing. There is no justification for confining the original acquisition of meaning to injunctions. Thus concludes the second and further ways of learning words concerning existing things (76).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 76 — Learning additional expressions from previously learned meanings**
+
+Once a person knows the signification of several words, it is possible to teach further expressions by using the known ones. An instructor may say, “This word denotes that object,” or explain another unfamiliar expression by combining previously understood words. The learner thereby discovers an additional relation of designation. This process can continue across a wide range of objects and sentences without a command appearing in each example.
+
+Ordinary instruction often begins with shared visible things, but does not end there. Names of persons, places, classes, and conditions may be learned through explanation. The learner's prior awareness of a portion of the discourse supplies what is needed to understand what is new. The acquired capacity rests on the previously established capacities of words and on their mutual relation in the utterance. Hence the domain of meaningful speech is wider than orders to undertake or avoid a task.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.76 — Later linguistic learning also need not concern action**
+
+**Sanskrit mūla**
+
+> शब्दस्यैतस्य वाच्यस्त्वमिति च तथा वाचकोऽसावमुष्ये-  
+> त्येवं शिक्ष्येत पश्चात् कतिपयवचसां पूर्वनिर्ज्ञातशक्तिः ।  
+> इत्थं व्युत्पन्नतत्तत्सहपठितिवशात् वाचकान् वेत्ति कांश्चित्  
+> ये लोके ते हि वेदे, समधिकमिह यत्, तत्तु तत्रैव वेद्यम् ॥ ७६ ॥
+
+**English translation of the verse**
+
+One who has already learned the semantic powers of some words may later be instructed, “This is what this word denotes,” or “That word denotes this object.” Thus, by hearing previously learned words together with new ones, he comes to know certain further words as denotative. The words used in ordinary life are also the words found in the Veda; whatever additional expressions occur there are to be learned from the disciplines belonging specifically to the Veda.
+
+**English translation of the commentary**
+
+The preceding verses showed that even one's first acquisition of a word-meaning relation may concern an already-established object. This verse adds that secondary and subsequent linguistic learning can likewise occur with established objects.
+
+When teaching children who are beginning the study of poetry and other texts, elders regularly explain, “This word means this,” or conversely, “This object is expressed by that word.” The learner already knows the meanings of some words, so only the new word's expressive capacity needs to be taught. This is a later stage of *vyutpatti*, not the initial acquisition of linguistic understanding.
+
+A further familiar method is contextual learning. Suppose a learner already knows the meanings of the words in a sentence such as **विकसितपद्मे मधूनि मधुकरः पिबति**, “In the blossoming lotus the *madhukara* drinks honey,” but does not yet know the meaning of **मधुकर**. Because the unfamiliar word occurs together with already-understood words, and because contextual appropriateness and related considerations indicate the intended object, he comes to know that **मधुकर** denotes a bee. This is again semantic learning concerning an already-established entity.
+
+One should not reply that such learning applies only to ordinary language but not to the Veda. By the principle that the words known in ordinary usage are also Vedic words, the same method applies to Vedic expressions wherever the words are shared. There is therefore no difficulty in understanding Vedic words that denote already-established realities.
+
+Where the Veda employs forms not found in ordinary speech, their meanings are to be learned from disciplines such as the Prātiśākhyas, grammar, and related Vedic sciences. Svāmi's expression is explained as referring either to the special grammatical information arising from the Prātiśākhyas—such as word division and derivational analysis—or to the Prātiśākhyas together with specialized grammatical treatises. Thus Vedic semantic competence too can be acquired without restricting all word-power to action.
+</details>

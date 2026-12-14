@@ -215,3 +215,91 @@ title = "029 भ्रान्तौ रूप्यादिरर्थो"
 
 इति बाह्यार्थ-वादि-[[योगतोक्त|सौगतोक्त]]-निरधिष्ठान-ख्याति-भङ्गः ॥ २ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.254. Buddhi-sara, verse 29**
+
+**Mūla — Devanāgarī**
+
+> भ्रान्तौ रूप्यादिरर्थो विलसति निरधिष्ठान इत्याहुरेके  
+> तन्नाधिष्ठानदृष्टेरनियतिविरहादन्यथाऽतिप्रसङ्गात् ।  
+> निष्ठ्यूतस्वाक्षिदोषप्रभृतिषु च भवेत् केश[गुच्छा]पुञ्जादिबुद्धिः  
+> किं चैषाऽप्यन्यथाधीर्यदनिदमिदमित्यत्र भातं ब्रवीषि ॥ २९ ॥
+
+*Textual note:* The compound referring to illusory clumps of hair is damaged in the transcript; `[गुच्छा]` represents an uncertain reading.
+
+**Translation of the verse**
+
+Some say that in illusion silver and similar objects appear without any substratum. That is impossible, because a substratum is actually seen; without such a substratum there would be no rule determining the illusion, and unacceptable consequences would follow. Even the appearance of masses of hair and the like may arise from defects of the eyes and associated conditions. Moreover this is still apprehending one thing as another, when you declare that what is not immediately “this” appears as “this.”
+
+**Translation of Vedānta Deśika's commentary**
+
+The author next reports the doctrine of illusion without a substratum, proposed by some Buddhists who acknowledge external objects: “In illusion.” They argue that the silver is not superimposed upon an object immediately before the perceiver. Instead, silver introduced through a latent impression, while the indication that it is remembered has been lost, appears because of a defect as “this.” Otherwise, how could one explain the appearances of tufts of hair or small floating objects seen by those with impaired sight? Neither during the illusion nor when it is corrected, they say, does any substratum of such appearances manifest itself. Nor are these experiences mere memories, because they apprehend an immediacy or “this-ness” not previously experienced. It would be unreasonable to claim that a previously experienced “this-ness” appears now, since apprehending that as past would make the cognition a recollection. Otherwise, how could it be an illusion or subject to correction?
+
+The author rejects the account because it conflicts with perception and with the ordering of experience: “That is not so.” He first indicates its incompatibility with ordinary cognition that has not been defeated: “For a substratum is seen.” Someone points a finger toward the thing before him and calls it silver; he goes to pick it up. Someone who hears him also identifies *that same thing* as silver. If the bright whitish piece of nacre lying before the perceiver had not appeared in his cognition, why would a person desiring silver take up precisely that piece? And why, when a correcting cognition arises, would he put aside precisely that piece while judging “This is not silver”?
+
+The author says “For lack of indeterminacy” to indicate that there is a definite rule governing the mistaken cognition and action. Otherwise cognition and pursuit would be entirely indiscriminate, as is indicated by “Otherwise.” A person who remembers silver with closed eyes does not, merely because of the memory, become deluded into thinking “This is silver”; nor does a person seeking a ring pick up whatever he happened to see while remembering silver.
+
+The author then establishes that even the appearances associated with eye disease have substrata, saying “From what is emitted through defects of one's own eyes.” The word “and the like” extends this to the clouds which underlie apparent cities of the Gandharvas and other such delusions. Finally, “Moreover” shows that even those who describe the matter in the opponent's way cannot escape the doctrine of apprehension of one thing as another. What meaningful difference is there between saying that a presently seen thing appears *as silver*, and saying that an absent silver object appears *as this present thing*? The former account, unlike the latter, accounts coherently for what is perceived, for the resulting action, and for the subsequent correction. This ends the refutation of the substratumless-appearance theory among Buddhists accepting external objects (verse 29).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 29: Refutation of an illusion without a substratum**
+
+> **भ्रान्तौ रूप्यादिरर्थो विलसति निरधिष्ठान इत्याहुरेके**  
+> **तन्नाधिष्ठानदृष्टेरनियतिविरहादन्यथातिप्रसङ्गात् ।**  
+> **निष्ठ्यूतस्वाक्षिदोषप्रभृतिषु च भवेत्केशपुञ्जादिबुद्धिः**  
+> **किंचैषाप्यन्यथाधीर्यदनिदमिदमित्यत्र भातं ब्रवीषि ॥ २९ ॥**
+>
+> **Translation.** Some say that in illusion an object such as silver appears without any substratum. This is unacceptable, since a substratum is in fact seen, the occurrence is subject to determinate conditions, and otherwise excessive consequences follow. Cognitions such as a mass of hairs arise through defects associated with the eye. And your own explanation amounts to the cognition of something otherwise than it is, since what is not actually “this” is said to appear here as “this.”
+
+Some Buddhists argue that shell-silver and similar things appear without any actual support. When someone says “This is silver,” according to this view the word “this” does not refer to a shell that is seen. A latent impression of previously experienced silver itself appears in the form of a visible object. Since the present shell is not a support of the error, this is called *niradhiṣṭhāna-bhrānti*, illusion without a substratum.
+
+The reply is that the support is indeed directly visible. The illusion also does not arise in the absence of suitable conditions; the shell or some similar presented thing is required. If a mere latent impression were sufficient to produce it, the same appearance would arise whether or not the shell stood in front of the observer. The visible object therefore functions as the support, and a theory that dispenses with all substrata contradicts experience.
+
+**Objection.** Sometimes, even when there is nothing in front of the eye, a person sees what seems to be a cluster of hairs floating in the sky. Does this not establish an illusion without a substratum?
+
+**Reply.** Such an appearance occurs in connection with a defect of the eye, involving material or visual conditions arising from the organ itself, described by the commentary as a dark ocular substance. The hair-like appearance therefore is not wholly without a supporting condition. Further, you yourself say that an internally retained impression of silver appears in front as the present “this,” although the supposed silver is not the object actually before the observer. That is a presentation of something as something else, amounting to *anyathā-khyāti*, rather than a genuinely substratum-free appearance.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.29 — Refutation of cognition without a substrate (*niradhiṣṭhāna-khyāti*)**
+
+**Sanskrit mūla**
+
+> भ्रान्तौ रूप्यादिरर्थो विलसति निरधिष्ठान इत्याहुरेके  
+> तन्नाधिठानदृष्टेरनियतिविरहात् अन्यथाऽतिप्रसङ्गात् ।  
+> निष्ट्यूतस्वाक्षिदोषप्रभृतिषु च भवेत् केशगुच्छादिबुद्धिः  
+> किञ्चैषाऽप्यन्यथाधीर्यदनिदमिदमित्यत्र भातं ब्रवीषि ॥ २९ ॥
+
+**English translation of the verse**
+
+Some say that in illusion an object such as silver appears without any underlying substrate. That cannot be so, because cognition of the substrate is invariably present; otherwise excessive consequences follow. Even cognition of a tuft of hairs and the like arises when a defect of one's own eye is projected outward as though situated there. Moreover, this too is really an “otherwise-cognition”: for you yourself say that what is not “this”—silver not present before one—appears as “this.”
+
+**English translation of the commentary**
+
+In the preceding two verses Svāmi refuted Sautrāntika theories. Here he rejects the *niradhiṣṭhāna-khyāti* accepted by certain Vaibhāṣika Buddhists. Unlike the Yogācāras, the Vaibhāṣikas admit external objects as directly perceived.
+
+**Syntactical explanation.** Some hold that, in an erroneous cognition, an object such as silver shines forth without any substrate. This is unacceptable because cognition of an underlying object such as the shell is invariably involved; if the substrate were not cognized, illusion could occur even without any sensory relation to it, producing unacceptable over-extension. Cognitions such as the appearance of a tuft of hairs arise when defects of one's own eye are projected outward. And when you say that silver which is not actually present before the observer is nevertheless apprehended as “this,” you have yourself admitted an *anyathā-jñāna*, a cognition of one thing otherwise.
+
+The essence of the *niradhiṣṭhāna-khyāti* account is as follows. When one has the cognition **इदं रजतम्**, “this is silver,” in regard to a shell, the silver is not supposedly imposed upon the object lying before one. First there has previously been a cognition of silver somewhere. A latent impression of that prior cognition then generates recollection of silver. Ordinarily recollection should arise as “that silver,” but because of a defect the “that”-aspect is lost and silver alone is remembered. Upon that remembered silver there then appears the character of *thisness*—being immediately present. The silver is thus known as “this.”
+
+The same account is offered for a person with an ocular defect who sees a tuft of hairs. A previously experienced tuft is remembered, and it appears as though located near the eye. On this account neither the hairs nor the silver are unreal entities; they are things experienced at some previous time and place and now remembered. They are not like a hare's horn. Therefore this is not *asat-khyāti*, in which the object of illusion is said to be wholly nonexistent. It is called *niradhiṣṭhāna-khyāti* because, without a real silver-substrate present before one, the remembered silver acquires the appearance of *idantva*, “thisness” or immediate presence.
+
+But this cognition cannot simply be called memory. The quality of *thisness* was not previously experienced together with that remembered silver. If it too were merely remembered as previously experienced, cognition should arise with a “that” (*tat*) character. Illusions such as a city of Gandharvas in clouds are explained by this school in a similar way.
+
+Svāmi rejects the theory. A person points to the object before him and says **इदं रजतम्**, “this is silver.” He attempts to pick up that very object. Another person hearing him understands that he is calling the thing lying before him silver. If the shell before him did not appear as silver, why would one who desires silver reach toward that shell? And once the sublating cognition “this is not silver” arises, he abandons that very object. Thus experience agrees with the view that the presently perceived substrate is itself cognized as silver.
+
+This is why Svāmi says that there is an invariable cognition of the substrate and that, otherwise, excessive consequences would follow. If the shell and similar underlying objects were not themselves objects of the erroneous cognition, then **इदं रजतम्** might arise even when there were no sensory relation whatsoever to a shell. The observed rule that the deluded person acts toward the shell would become inexplicable. If “thisness” were merely superimposed on remembered silver, why should action be directed toward a shell that, by hypothesis, does not enter that cognition?
+
+Moreover, if illusion consisted only in imposing “thisness” upon remembered silver, a person with closed eyes who remembers silver should equally be liable to the cognition “this is silver.” Yet when silver is merely remembered, one does not seize whatever happens to be present as material for an ornament. This confirms that what occurs is not the imposition of presentness upon remembered silver, but rather the presentation of the object before one—the *idam*-object—as silver.
+
+Likewise, in the cognition of floating hair-like forms, an outwardly projected manifestation connected with the defect of one's eye functions as an apparent basis; in the illusion of a Gandharva-city, clouds and the like serve as the basis. Therefore a wholly substrate-less illusion is not established.
+
+Finally, the difference between this theory and *anyathā-khyāti* collapses. The *anyathā-khyāti* theorist says that the object before one is presented as silver; the present opponent says that silver not before one is presented as though it were before one. In either case one thing is cognized under a condition belonging elsewhere. The *anyathā-khyāti* account, however, can at least coordinate cognition, action, and sublation: **इदं रजतम्** presents the object before one as silver; one acts toward that object; and the later cognition **नेदं रजतम्**, “this is not silver,” corrects the earlier cognition with regard to that same object. The substrate-less theory does not explain these facts as well.
+</details>

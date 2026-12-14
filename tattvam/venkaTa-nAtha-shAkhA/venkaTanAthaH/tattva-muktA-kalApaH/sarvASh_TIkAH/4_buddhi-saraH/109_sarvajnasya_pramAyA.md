@@ -236,3 +236,70 @@ title = "109 सर्वज्ञस्य प्रमाया"
 
 इति [[स्वतः-प्रामाण्यज्ञ-सिप्रकारः|स्वतः-प्रामाण्य-ज्ञप्ति-प्रकारः]] ॥ १०९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.334. Buddhi-sara, verse 109**
+
+**Mūla — Devanāgarī**
+
+> सर्वज्ञस्य प्रमाया न खलु न विषयः स्यात्स्वकीयं प्रमात्वं  
+> निर्बाधा धीः प्रमेति प्रमितिरपि निजं गाहते मानभावम् ।  
+> मानेऽर्थः स्वात्मनैव स्फुरति न च परं भाति शङ्कानिरासे  
+> भ्रान्त्या स्वार्थान्यथात्वं स्वयमनवगतं बाधकैर्वेद्यतेऽतः ॥ १०९ ॥
+
+**Translation of the verse**
+The validity belonging to the knowledge of an omniscient being certainly cannot fail to be an object of that knowledge. Even the cognition, “This unobstructed awareness is valid knowledge,” apprehends its own character as a valid cognition. In valid cognition an object shines forth as it really is; a later cognition dispelling doubt manifests nothing beyond that. But in erroneous cognition the object's being otherwise, unrecognized by the erroneous cognition itself, becomes known through a correcting cognition.
+
+**Translation of Vedānta Deśika's commentary**
+The author explains the apprehension of intrinsic validity by taking an illustration accepted by the two parties: “For an omniscient being.” Previously he asserted that the **validity itself** of cognitions is intrinsic. Now the issue is whether **the apprehension of that validity** is also intrinsic; this is the distinction between the two discussions. “For an omniscient being” shows that knowledge apprehends its own validity through itself. Since the Lord's knowledge encompasses all objects, it also apprehends the validity residing in that knowledge; otherwise it would not encompass all objects.
+
+Nor is the Lord's knowledge alone of this kind: our knowledge can have the same characteristic, as the words “This unobstructed cognition” indicate. *Pramiti* here means knowledge of a definition or defining mark. Such knowledge apprehends even its own character as a valid cognition. Otherwise there would be no apprehension of a defining characteristic applying to all its instances.
+
+But how, even allowing this, is validity apprehended through itself, whereas invalidity is apprehended through something else? The author gives the explanation in order with “In a valid cognition.” When one validly cognizes “There is a pot,” what is perceived is precisely the pot as qualified by actual existence. That conformity of the object to its cognition is what constitutes the pot-cognition's validity. Validity is therefore apprehended through the original cognition itself.
+
+What, then, is accomplished by concordant subsequent cognitions, knowledge of excellence in the cause, or cognition of successful practical activity, all of which seem to remove doubts concerning validity? They merely reaffirm the validity already apprehended. No such later confirmation establishes anything over and above the pot's actual existence. Its existing in the manner first apprehended is simply apprehended once more by those cognitions. Thus the apprehension of validity remains intrinsic: this is the force of “And no further thing.”
+
+With “But in erroneous cognition,” he says that invalidity becomes known through something external. Invalidity is nothing other than an object's not being as the cognition presents it. This is discerned by a separate corrective factor. An erroneous cognition of silver does not itself announce that its own presentation of silver is wrong. Rather a correcting cognition, or knowledge of a defect in its causal conditions, makes known that the object is other than it appeared. Such is the distinction: invalidity is extrinsically ascertained. What remains to be said on this matter should be worked out by students for themselves. Thus concludes the explanation of how intrinsic validity becomes known (109).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 109 — The recognition of validity**
+
+The omniscient Supreme Lord cannot be ignorant of the veracity of His knowledge; otherwise He would not be omniscient. Nor can the knowledge expressed in the statement “an undefeated cognition is valid cognition” fail to include its own standing. In true awareness an object appears as it is. When an initial suspicion is later removed, one does not necessarily discover a new object or a new constituent of the earlier cognition. One instead removes the obstruction to trusting what was presented.
+
+The possibility of later doubts creates no contradiction: a person may doubt even the inference by which an earlier cognition was confirmed. That fact does not show that certainty was entirely absent from the beginning. In mistaken cognition the false presentation does not reveal itself as false at the moment of its occurrence; correction comes through defeating knowledge and the detection of a relevant defect. Thus the author maintains that validity is intrinsic in the general case while invalidity becomes known through an additional condition.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.109 — Validity is apprehended along with the object; invalidity is known through a later defeater**
+
+**Sanskrit mūla**
+
+> सर्वज्ञस्य प्रमाया न खलु न विषयः स्यात् स्वकीयं प्रमात्वम्  
+> निर्वाधा धीः प्रमेति प्रमितिरपि निजं गाहते मानभावम् ।  
+> मानेऽर्थः स्वात्मनैव स्फुरति, न च परं भाति शङ्कानिरासे  
+> भ्रान्त्या स्वार्थान्यथात्वं स्वयमनवगतं बाधकैः वेद्यतेऽतः ॥ १०९ ॥
+
+**English translation of the verse**
+
+The validity of the Omniscient Lord’s own true cognition surely cannot be excluded from the range of that cognition. Likewise, the cognition “an unsublated cognition is true” grasps its own character as valid. In a valid cognition the object shines forth in its actual nature; when doubt is removed nothing further appears beyond this. But in error the object’s being otherwise than it was presented is not apprehended by that erroneous cognition itself; therefore invalidity is known through later sublating cognitions.
+
+**English translation of the commentary**
+
+The question is how cognition can reveal not only an object but also the object’s being just as cognized, which is what constitutes validity.
+
+The opponent admits an omniscient Lord. If His cognition comprehends all things, the validity of His own cognition cannot be something forever outside its range. Divine cognition must include awareness of its own truth.
+
+Similarly, the general cognition “an unsublated cognition is a true cognition” applies its own criterion to itself. It therefore cognizes its own status as valid. This shows that there is no absolute rule forbidding cognition from including its own epistemic character among what is revealed.
+
+In an ordinary valid cognition such as **घटोऽस्ति**, “the pot exists,” the pot together with its actual presence is manifested. The object’s being as presented is called *artha-tathātva*. When cognition reveals an object in the very way that the object really is, that correspondence itself constitutes the cognition’s validity. Because the object and its actual character are presented together, validity is said to be apprehended intrinsically.
+
+A later inquiry may still remove doubt about whether some defect was present in the original cognition, but that does not mean that validity was absent from the first presentation.
+
+Invalidity is different. An erroneous cognition does not at the time of its arising disclose, “my object is not really as I present it.” In the shell-silver case the initial cognition presents silver; only a later sublating cognition reveals the sensory defect and the fact that the earlier presentation was mistaken. Thus invalidity is known *parataḥ*, from a subsequent defeater, even though validity is presented *svataḥ* with the original cognition.
+</details>

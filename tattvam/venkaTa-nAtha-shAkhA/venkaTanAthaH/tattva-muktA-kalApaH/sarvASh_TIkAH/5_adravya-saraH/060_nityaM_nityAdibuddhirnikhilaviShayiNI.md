@@ -131,3 +131,65 @@ title = "060 नित्यं नित्यादिबुद्धिर्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.420. Guṇa-sara, verse 60**
+
+**Mūla — Devanāgarī**
+
+> नित्यं नित्यादिबुद्धिर्निखिलविषयिणी तद्वदेव स्वभावः  
+> शास्त्रैः क्षेत्रज्ञबुद्धेरपि समधिगतः कर्मभिस्तन्निरोधः ।  
+> संकोचोल्लासयोश्च प्रतिनियतिरिह स्यादुपाधिप्रभेदान्निश्शेषोपाधिमोक्षे निखिलविषयतामश्नुवीत स्वभावात् ॥ ६० ॥
+
+**Translation of the verse**
+The knowledge of the Eternal Lord naturally ranges over all objects. Scripture establishes the same universal capacity as the inherent nature of the individual self's knowledge. Karma restricts that power; its contraction and expansion are regulated by differing limiting conditions. When all such conditions are removed, knowledge attains its natural capacity to apprehend everything.
+
+**Translation of Vedānta Deśika's commentary**
+Having discussed how cognition becomes related to particular objects, he explains why its scope varies. The eternal cognition of the Lord is directed toward everything. Scripture indicates that the individual self's cognition too is, in its intrinsic nature, capable of knowing all things, as is conveyed by scriptural reasoning that its luminosity is not an artificial creation: “just as moonlight is not manufactured,” and similar statements. The natural capacity is not absent; its exercise is obstructed through the individual self's karma. Differing karmic conditions account for the regulated contraction and expansion of *dharmabhūta-jñāna*, knowledge that is an attribute of the self. Once every such condition is removed, that very knowledge possesses its naturally unrestricted range. Here the so-called limiting adjunct is karma, but on final analysis the effect of karma is the restraining power of the Lord. Consequently it is the Lord who, through restraint and grace (*nigraha* and *anugraha*), brings about the contraction and expansion of the self's knowledge. This explains the different extents of actual cognition without compromising its intrinsic capacity.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 60 — Natural universality of cognition and karmic obstruction**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> नित्यं नित्यादिबुद्धिर्निखिलविषयिणी तद्वदेव स्वभावः शास्त्रैः क्षेत्रज्ञबुद्धेरपि समधिगतः कर्मभिस्तन्निरोधः । संकोचोल्लासयोश्च प्रतिनियतिरिह स्यादुपाधिप्रभेदान्निश्शेषोपाधिमोक्षे निखिलविषयतामश्नुवीत स्वभावात् ॥ ६० ॥
+
+**English translation of the root verse:** The eternal cognition of the Eternal One comprehends all objects. Scripture likewise teaches that the individual self's knowledge is of a nature capable of all-object cognition, though karma restricts it. Differences of limiting conditions govern its contraction and expansion; when all such restrictions cease, cognition naturally extends to everything.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The question is how the cognition of embodied and liberated selves can have different ranges if cognition is an eternal substance. The answer begins with an appeal to the nityas, the eternally free beings, the liberated selves, and the Supreme Lord. Their cognition is said to be naturally all-objective; no limitation of range belongs to its fundamental nature. Scripture also teaches that the knowledge belonging to ordinary embodied selves is of that same kind in its intrinsic capacity, although the actual scope available to them is restricted.
+
+The restriction is imposed by deeds (*karma*) and their effects, not by an essential incapacity of the cognizing substance. The Kannada explanation asks what it means for an eternal cognition to be 'obstructed'. It means that particular conditioning factors cause it to be contracted or expanded (*saṅkoca* and *vikāsa*). Distinctions among such conditioning factors account for differences in the actual range of knowledge in a world of embodied selves. Sin contributes to contraction and merit to expansion, in the simplified statement of the commentator.
+
+Consequently, when the conditions created by karma are completely absent in liberation, the inherent capacity of cognition is no longer prevented from operating. It displays its natural universality. The author points back to the discussion near the end of *Jīva-sara* (printed pages 155–160). There is no need to suppose that liberation creates a completely new cognitive substance; it removes an obstruction to the self's existing knowledge. This is the reply to the inequality of knowledge among beings.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.60 — Contraction and expansion of dharmabhūta-jñāna**
+
+**Sanskrit mūla**
+
+> नित्यं नित्यादि बुद्धिः निखिल विषयिणी. तद्वदेव स्वभावः  
+> शास्त्रैः क्षेत्रज्ञबुद्धेरपि समधिगतः, कर्मभिः तन्निरोधः ।  
+> संकोचाल्लासयोश्च प्रतिनियतिरिह स्यादुपाधि प्रभेदात्  
+> निःशेषोपाधिमोक्षे निखिल विषयताम् अश्नुवीत स्वभावात् ॥ ६० ॥
+
+**English translation of the verse**
+
+The cognition of the eternally free and liberated is always capable of taking all things as its objects. Scripture teaches that the cognition of the bound self has the same intrinsic nature, but its operation is obstructed by karma. Its contraction and expansion are regulated according to the differing limiting conditions of merit and demerit. When all such limiting conditions are wholly removed, it naturally attains universal object-range.
+
+**English translation of the commentary**
+
+For the nityas and liberated selves, dharmabhūta-jñāna is fully expanded and manifests all objects. The same essential capacity belongs to the knowledge of every individual self. Scripture, including the teaching **प्रज्ञा च तस्मात् प्रसृता पुराणी**, is understood to establish this natural expansiveness.
+
+Why then is an embodied self not omniscient? Karma obstructs the manifestation of that capacity. Merit can produce a relative expansion and demerit a contraction. Thus the varied degrees of cognition found among embodied beings are not differences in the essential nature of knowledge but conditioned contractions and expansions caused by the karmic adjuncts attaching to the self.
+
+When merit and demerit, together with all karmic limiting conditions, are entirely removed at liberation, the obstruction disappears. Dharmabhūta-jñāna then manifests its natural unlimited range and becomes all-objective. The commentator notes that this doctrine is established repeatedly in the Śrībhāṣya and other works of the tradition.
+</details>

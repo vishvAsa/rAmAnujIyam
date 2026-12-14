@@ -1292,3 +1292,222 @@ title = "020 कार्योपादानभेदे न"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.20. The product is not a substance separate from its material cause**
+
+**Mūla — Devanāgarī**
+
+> कार्योपादानभेदे न कथमधिकतो(ता) गौरवादेस्स्वकार्यं
+> नान्यत्वं नामसंख्याव्यवहृतिधिषणाकारकालादिभेदैः ।
+> द्रव्याभेदेऽप्यवस्थान्तरत इह तु ते पत्रताटङ्कवत्स्युः
+> नो चेदंशांशिनोस्स्यात्प्रतिहतिरुभयोः स्पर्शवत्त्वाविशेषात् ॥ २० ॥
+
+**Translation of the mūla**
+
+If a product were different from its material cause, why would the additional weight and the like not produce additional effects appropriate to themselves? Difference in name, number, practical employment, cognition, shape, time and the like does not establish distinctness: these differences can arise through a change of condition even though the substance remains the same, as when a metal leaf becomes an ear ornament. Otherwise the part and the whole would obstruct one another, since both alike possess tangibility.
+
+**Translation of the author's commentary**
+
+The material causes of earth and the other elements have thus been examined. Now it is established that there is no produced substance over and above its material cause: only a difference of states is admitted. This is precisely the doctrine that the effect exists in its cause (*satkāryavāda*), which is established in the *Ārambhaṇādhikaraṇa* [of the Brahma-sūtra commentary].
+
+> विसृष्ट्युल्लासविक्षेपाः कार्याणां कथिताः क्वचित् । कल्पनीया न सर्वत्र परिणामोक्त्यबाधतः ॥
+
+“Emission, manifestation and projection are sometimes spoken of in relation to effects. These are not to be postulated everywhere, since the statement that there is transformation remains unobstructed.”
+
+> आविर्भावतिरोभावजन्मनाशविकल्पवत् । नित्यं जगदिति स्मृत्या व्यवस्थाद्वयमीरितम् ॥
+
+“Just as there are distinctions between appearance and disappearance, and between birth and destruction, the traditional statement that the world is eternal teaches two different standpoints.”
+
+Here, on the strength of perception and scripture, it has been settled that one and the same substance, by assuming different states, stands in the relation of material cause and product. The author therefore answers the person who maintains that a separate produced substance, previously nonexistent, comes into being. This is introduced by *kārya* (“product”).
+
+If the produced substance were different from the substance serving as its material cause, the weight of the threads and the weight of the cloth, whether equal, smaller or greater, would be combined. Just as the weight of one *pala* and that of two *palas* are added together, why should these not generate a correspondingly greater downward motion? The point is that no satisfactory reason can be given why they fail to do so.
+
+For, first, it cannot be asserted that gravity does not arise in the composite whole: then gravity would remain exclusively in the atoms, something that the opponent himself does not accept, and which is unreasonable. Indeed he infers the gravity of atoms from the gravity of the product. Nor could gravity, once produced, be intrinsically incapable of causing descent. Suppose that the additional descent is prevented by an obstruction. Is this an obstruction to the gravity of the composite whole, or to that of the constituent parts? Not the first, because then the gravity of atoms alone would have to be the cause of descent; and the account whereby gravity and fluidity in the very thing that falls or flows account respectively for falling and flowing would be lost. It would therefore be preferable for the opponent to suppose that gravity and similar properties never arise in the whole; but the objection to this has already been given.
+
+Nor is the second alternative possible. If the gravity of the constituents were obstructed, an immobile whole would sometimes be unable to suspend such things as branches, fruits or hands. How, then, could the whole itself hang there? For no separate conjunction is observed. If one says that the hanging composite holds up its own parts, all the constituent parts would have to be suspended in the same manner. But on the aggregate theory, it is reasonable for some portions to be held by the appropriate connections while others are not.
+
+One might contend that the gravity of the cause perishes when the gravity of the effect arises. No: this abandons the opponent's established doctrine and would imply the same thing in the case of colour and the other properties. Or one might say that the gravity of the product is exceedingly feeble, so that the small difference in descent escapes detection. This too fails: no cause of this weakness is observed, nor is there any ground for assuming it. Thus, weighing a cloth together with the threads from which it is made would have to reveal an effect of additional gravity, just as weighing two cloths does. The word “and so forth” includes fluidity, smell and similar attributes. “Its own effect” means the effect appropriate to each particular property.
+
+Nevertheless, someone might object: if abundant independent evidence established the difference, the absence of an additional gravitational effect might somehow be attributed to the obstruction of one or the other. With this in view, the author declares that there is no difference (*nānyatvam*). Although sameness or difference of names does not invariably determine sameness or difference of things, the “difference of names” here means the employment of distinct designations which are not mere synonyms and are not applicable in a qualifier-qualified relation. Such a difference, as between the words “lion” and “tiger,” could indicate a difference in their referents.
+
+A difference in number can sometimes arise even where one entity merely comes into association with a second; but that explanation is inapplicable here, where people distinguish “many threads” from “one cloth.” “Practical employment” is activity undertaken for the attainment of a purpose: threads are procured in order to produce cloth, whereas cloth is employed for covering and the like. “Difference of cognition” refers to the fact that the bare threads are not cognized as a cloth, nor is a cloth cognized simply as threads. A difference of shape consists in forms such as circular and square, each having a determinate locus. A difference of time consists in the threads being earlier and the cloth later. The word “and so forth” includes differences of causes and other differences. Fibres and the like are the causes of threads, while threads are the causes of cloth; the differences between the respective effects are similarly determinate. The argument is also made that, if the cause itself were the effect, the activity of the productive agents would be pointless. These are the alleged reasons for difference.
+
+The author shows that all of these admit of another explanation with the words “even without a difference of substance.” The particle *tu* has an emphatic force. Where a substance passes through the two states called material cause and product, the foregoing reasons cannot prove a difference like that between a pot and a cloth. As a counterexample difficult for the opponent to escape, he cites a sheet of metal and an ear ornament formed from it. A metal sheet, on being coiled or fashioned, receives a reliably different name. The agents' activity in producing another state has a definite purpose, and yet a second composite substance is not produced. Were it otherwise, one would be compelled to assume new composite substances in every contraction or expansion, including the opening and closing of a lotus.
+
+Nor can a composite whole be produced from only one part, for then the requisite non-inherent cause would be lacking. If the opponent claims that a connection between a part and the parts of that part supplies the non-inherent cause, that connection serves a different purpose. Otherwise even the fibres would become substrates of cloth in exactly the way that threads are. This is inadmissible: the opponent does not recognize the production, at the same time, of a further composite whole by constituent parts that have already produced their own composite effect. For in this case he fears a contradiction from mutual physical obstruction.
+
+Thus, if one rejects the distinction between states alone—something already conceded—and invents an additional substance, the author brings home that very contradiction with “otherwise.” “The part and the whole” means the constituent part and the composite possessing it. He gives the reason his opponent himself accepts: “because both are tangible.” If either of two substances lacked tangibility, there would be no mutual obstruction. Here that is not so; hence “both” is specified.
+
+If the opponent replies that a part and its whole do not occur in the same place, he nevertheless admits co-location of things through conjunction even where they are not co-located by inherence. How, then, is a cloth conjoined with a region of space already occupied by threads? If he refuses such conjunction, conjunction between corporeal and incorporeal things would be eliminated. There would then be no impossibility in mountains such as Meru and Mandara occupying the same undivided region of space; and what could be said of a mixture of milk and water?
+
+“You ask this having forgotten your own system!” For the same reason, familiar illustrations such as “it rises out of the ground” and “it sinks into the ground” are refuted. Accordingly the attempt to limit the rule against mutual obstruction to things other than a part and its whole has no foundation. Thus ends section 20.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 20 — Rejecting absolute difference between material cause and effect (scans 35–36)**
+
+Having established that Brahman is the material cause of the world, the author now refutes the view of certain logicians according to which the material cause (*upādāna*, or in their terminology the inherent cause, *samavāyi-kāraṇa*) and its effect (*upādeya*, *kārya*) are utterly distinct substances.
+
+**Sanskrit mūlam (the scanned metrical wording is partially uncertain):**
+
+> कार्योपादानभेदे न कथमधिकता गौरवादेः स्वकार्यं  
+> नान्यत्वं नामसंख्याव्यवहृतिधिषणाकारकालादिभेदैः ।  
+> द्रव्याभेदेऽप्यवस्थास्तरत इह तु ते पत्रताटङ्कवत्स्युः  
+> नो चेदंशांशिनोः स्यात् प्रतिहतिरुभयोः स्पर्शवत्त्वाविशेषात् ॥२०॥
+
+**Translation of the verse.** If an effect is a substance completely different from the material out of which it is made, why should there not be an increase in weight and the like? Mere differences of designation, number, practical use, cognition, form, or time do not establish another substance; although the underlying stuff is the same, its conditions may vary, as in the example of a leaf and an ornament made from it. Otherwise the parts and the whole would obstruct one another, since both are alike tangible.
+
+**Translation of the Subodhinī.** If the effect is entirely other than the material cause, why is there no greater weight? Take cloth produced from threads. If the cloth were an altogether different substance from the threads, the weight of the threads and that of the cloth would have to coexist and be added together. The resultant cloth would thus be expected to have twice the original weight, and we should experience such an increase. No such experience occurs. It follows that the cloth is not another substance over and above the threads.
+
+The opponent responds that the two are nevertheless distinct, because they differ in name, in number, in their practical function, in the cognitions arising about them, in their shape, and in the time at which each is described. The threads are many while the cloth is one; loose threads cannot cover a body as woven cloth can; the thought “threads” differs from the thought “cloth”; their appearances are different; and the threads exist first, the cloth afterward. From these considerations it is argued that the cloth must be a different entity from the threads.
+
+The conclusion rejects this inference. The differences just enumerated can belong to successive conditions (*avasthās*) of a single and the same substance. Consider a palm leaf. When left in its original state, it is called a leaf; when rolled and fitted for the ear, it is called an ear ornament (*tāṭaṅka*). Its name, use, and shape differ because its condition has been altered. No one is obliged to posit two independent substances. A similar account is sufficient for pots, cloths, and other products. The material cause and its product thus differ in condition, not in substantial identity.
+
+There is also an insuperable difficulty for the theory of an independent whole (*avayavin*) that is additional to its parts (*avayavas*). Both the parts and the supposed whole are tangible. Two distinct tangible things cannot occupy precisely the same space at precisely the same time: one cannot put a second pot in the very place already occupied by the first. If threads and cloth were simultaneously present in the same location as two wholly different tangible substances, they would obstruct each other. Since this is not observed, neither the whole nor the product can be held to be a separate tangible substance superadded to the constituents. This is the purport of verse 20.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.20 — The material cause and its effect are not different substances**
+
+**Sanskrit mūla**
+
+> कार्योपादानभेदे न कथमधिकतो गौरवादेः स्वकार्यं  
+> नान्यत्वं नामसंख्याव्यवहृतिधिषणाकारकालादिभेदैः ।  
+> द्रव्याभेदेऽप्यवस्थान्तरत इह तु ते पत्रताटङ्कवत्स्युः  
+> नो चेदंशांशिनोः स्यात् प्रतिहतिरुभयोः स्पर्शवत्त्वाविशेषात् ॥२०॥
+
+**English translation of the verse**
+
+If the effect and its material cause were distinct, why would increased weight and similar properties not produce corresponding additional effects? Difference of name, number, practical function, cognition, form, time, and so forth does not establish their substantial distinctness, since such differences can arise from different states of one and the same substance, like a leaf and the earring fashioned from it. Otherwise the part and the whole, both equally possessing touch, would occupy the same space and obstruct one another.
+
+**English translation of the commentary**
+
+The Vedāntic established doctrine is that a material cause and its effect are not different substances. Clay becomes a pot. The logicians, however, say that the material cause clay and the effect pot are distinct entities. Svāmi refutes that position in this verse.
+
+If the effect is different from the material cause, consider threads and the cloth made from them. If the weight of the threads and the weight of the distinct cloth are added together, the resulting object ought to fall more rapidly, owing to the increased weight. Weight (**गुरुत्वम्**) is the cause of a thing's downward fall, and increased weight ought to give rise to an increased corresponding effect. Similarly, if the whole cloth is distinct from its threads, a further smell ought to be discernible in the cloth in addition to the smell in the threads.
+
+The logician cannot simply deny that a new weight arises in the effect independently of the weight in its components. If the qualities of the components were not productive of any weight in their effects, the position would imply that weight really resides only in atoms. Dyads and all subsequent composites are effects; they would then be weightless. But it is wrong to say that the pots, cloths, and other objects we observe are without weight. The logician posits weight even in invisible atoms precisely by starting from the weight perceived in visible objects. If there were no weight in such effects, what ground would remain for inferring weight in atoms?
+
+Nor can one say that pots are themselves weightless but fall because it is simply their nature to fall. Air does not fall in that manner, while pots do. One must acknowledge a real basis in falling objects for this difference.
+
+The Vaiśeṣika principle is:
+
+> कारणगुणपूर्वकः कार्यगुणः ।
+
+“A quality of an effect is preceded by the corresponding quality of its cause.”
+
+Accordingly the weight of the constituents would have to produce a distinct weight in the whole, in addition to the weights of the constituents themselves. Taken together, these ought to yield an increased weight, and Svāmi asks why it is not observed.
+
+**Objection.** The weight of the parts produces weight in the whole, but of these multiple weights only one acts as the cause of falling. Another weight is rendered ineffective by some obstruction and thus does not produce a further effect.
+
+**Answer.** If the weight in a composite whole is obstructed in this way, then, as dyads and all larger composites are wholes on your theory, only atomic weight would finally be the active cause of falling.
+
+This would contradict your own inferences, expressed by the Vaiśeṣika sūtras:
+
+> गुरुत्वात् पतनम् ।  
+> द्रवत्वात् स्यन्दनम् ।
+
+“Falling occurs because of weight; flowing occurs because of fluidity.”
+
+You infer weight because an object falls, and fluidity because it flows. If only the unseen atomic properties were effective, how could these inferential claims about perceived wholes be justified? If weight and other qualities of the wholes do not cause their observed effects, those effects cannot be used to infer the existence of those qualities in the wholes.
+
+It would be more consistent to deny weight altogether to the whole than to admit it and then render it wholly ineffective. Yet you cannot do that either, for the weight of atoms would then cease to be established: you infer weight in the unseen atoms only from the weight of the composite things which they supposedly produce.
+
+Another suggestion is that weight in the components generates a new, operative weight in the whole while the component weights become inoperative. This too fails. Sometimes a tree remains stationary while its branches hang downwards. If the constituent weights are all obstructed, the branches could not hang down as they do. Nor can one say that weight in the whole produces that motion while the branches as parts are inactive. The hanging occurs in the region of the branches; if those parts do not hang, how is the whole supposed to hang specifically there?
+
+**Further objection.** The whole may hang in that region because there is no obstructing conjunction there—usually an object restrained by another contact does not fall. Therefore the branches too may be spoken of as hanging.
+
+**Answer.** On that explanation, the same downward movement ought to occur in every component of the whole, but it does not. In our doctrine this problem does not arise, since a new whole distinct from its constituents is not admitted. If weights occur separately in the components and in a distinct whole, their combined effects ought to show an observable increase in falling; as they do not, the supposed separate whole is not established.
+
+**Another objection.** Although the whole is distinct, its weight need not be greater. The weight of the constituent parts ceases after producing the weight of the whole. The combined weight becomes the weight of the whole, and therefore there is no additional weight.
+
+**Answer.** Your theory does not admit that qualities of the constituents perish immediately after producing the corresponding quality in the whole. If you say that the weights perish in that way, you ought similarly to hold that the colour of the constituents perishes as soon as the colour of the whole is produced.
+
+Still another suggestion is that the parts produce an additional weight in the whole, but it is so small that no resulting difference in the rate of falling is observable. There is, however, no valid evidence for the supposed weakness of this additional weight.
+
+The first quarter is thus construed as **कार्योपादानभेदे अधिकतद्गौरवादेः स्वकार्यं कथं न?**: if the cloth as effect is different from the threads as its material cause, and qualities such as weight, liquidity, and smell are increased through the additional effect, why do their own effects—falling, flowing, smelling, and the like—not increase accordingly? **तत्** refers to the effect. The source notes alternate readings of the expression concerning increased weight, including **अधिकतो गौरवादेः** and **अधिगता गौरवादेः**. [Editorial note: The verse in the supplied transcript carries a parenthetical reading **अधिकतो(ता)**; the translation follows the evident argumentative sense without claiming certainty about this word.]
+
+In the second quarter Svāmi refutes the reasons logicians give for distinctness of cause and effect:
+
+> नान्यत्वं नामसंख्याव्यवहृतिधिषणाकारकालादिभेदैः ।
+
+“Distinctness is not established by differences in name, number, usage, understanding, form, time, and the like.”
+
+These arguments are also treated by the author of the *Śrībhāṣya* in the *Ārambhaṇādhikaraṇa*.
+
+**Difference of name (*nāmabheda*).** The material is called “thread” and the product “cloth.” Logicians say that differing names prove differing entities, as *siṃha* denotes a lion while *vyāghra* denotes a tiger. But mere difference of names does not prove difference of their referents. **घट** and **कलश**, for example, designate the same pot despite being different expressions. Likewise terms such as **नील** and **घट** may designate one object, a blue pot, through its qualifier and qualificand. The genuinely applicable linguistic rule must therefore take account of words that are synonyms or signify a qualifier and its possessor, not simply of whether words differ in form.
+
+**Difference of number (*saṃkhyābheda*).** There are many threads but one cloth—**बहवः तन्तवः, एकः पटः**. The logician claims that the difference of numerical designation implies a difference of cause and effect.
+
+**Difference of practical function (*vyavahṛtibheda*).** Here *vyavahāra* includes purposeful activity or effective use (*arthakriyā*). Cloth covers the body, whereas threads have the function of being woven into cloth. Their purposes seem different.
+
+**Difference of cognition (*dhiṣaṇābheda*).** Nobody ordinarily recognizes an existing cloth merely as individual threads, and the cognition “cloth” does not arise in the unassembled threads; hence the things must differ, the opponent argues.
+
+**Difference of configuration (*ākārabheda*).** Cloth has a structure unlike that of threads before weaving.
+
+**Difference of time (*kālabheda*).** The threads exist first; cloth arises afterwards, so cause and effect are assumed to be two entities.
+
+The **आदि**, “and so forth,” also indicates a difference in causes (*kāraṇabheda*) and the alleged futility of causal operations (*kārakavyāpāravaiyarthya*). One may say that the causes of threads and the causes of cloth are different. Or the opponent may claim that, if the threads are already the cloth, then weaving and the other activities needed to produce cloth are useless; the cloth would exist before weaving.
+
+Svāmi rejects the conclusion that these considerations establish a difference between an effect and its material cause. The words of the second quarter mean that the differences of name, number, utility, cognition, form, time, and related things do not prove the substantial otherness of cause and effect.
+
+**The third quarter gives the reason:**
+
+> द्रव्याभेदेऽप्यवस्थान्तरत इह तु ते पत्रताटङ्कवत्स्युः ।
+
+“Even where the substance is one, those differences may occur owing to distinct states, as in a leaf and the earring made from it.”
+
+All the differences mentioned by the logicians can arise in one substance when it enters different conditions. Therefore they are not decisive reasons for assuming distinct substances.
+
+**ते**, the differences already mentioned, occur **द्रव्याभेदेऽपि**, even with substantial identity, **अवस्थान्तरतः**, through a different state, **पत्रताटङ्कवत्**, like a palm leaf and the ear ornament (*tāṭaṅka*) made from it. People make earrings from palm leaves. The leaf and the resulting ear ornament are one and the same material, yet they differ in name, configuration, use, and other respects. The word **पत्र** denotes the leaf, and **ताटङ्क** the earring constructed from it.
+
+Even the number of the original leaf and that of the earring can be one. On the logicians' own system an effect ordinarily requires an *asamavāyikāraṇa*, a non-inherent cause, such as the conjunction of two material constituents. An earring made from a single leaf presents difficulty for that account, because the required conjunction of two original leaves cannot be demonstrated.
+
+**Objection.** The leaf, though one constituent, has many subparts. Could not the conjunction of these subparts (*avayavāvayava-saṃyoga*) serve as the non-inherent cause of the earring?
+
+**Answer.** Such conjunction may be a cause of the constituent leaf itself, but how is it the non-inherent cause of the earring as a supposedly distinct whole? If a conjunction of subparts were sufficient to produce the whole directly, the subparts would have to be supports (*āśrayas*) of the whole just as its immediate constituent parts are. Logicians do not admit that the same whole and its immediate constituents inhere together in the subparts in this fashion.
+
+They also maintain the principle:
+
+> मूर्तयोः समानदेशत्वं नास्ति ।
+
+“Two extended, touch-possessing substances do not occupy precisely the same place.”
+
+Hence the proposal that both leaf and a separate earring occupy its subparts in the same way fails. The third quarter establishes only that the opponent's arguments are unable to prove distinction of cause and effect; it does not, merely by those words, purport to establish identity in every sense.
+
+One substance can undergo many states (*avasthās*). Clay becomes a pot, then shards, then broken fragments, and finally fine particles, but throughout those states the underlying material remains clay. Although it receives different names and serves different purposes in those states, it is still one material. This is established in experience.
+
+Even so, if one persists in establishing a separate whole, Svāmi explains the resulting defect in the fourth quarter:
+
+> नो चेदंशांशिनोः स्यात् प्रतिहतिरुभयोः स्पर्शवत्त्वाविशेषात् ।
+
+“Otherwise mutual obstruction would follow for part and whole, since both are alike in possessing touch.”
+
+If the thread as constituent and the cloth as whole were different substances, how could both be related to the very same part of space? **उभयोः अंशांशिनोः**, the part and the whole, would then involve **प्रतिहतिः**, mutual obstruction, when treated as coexisting in one location.
+
+Suppose the whole cloth occupies the same spatial region as the threads constituting it. That would conflict with the logicians' own rule that two extended substances cannot occupy the identical place at the same time. Co-location is not problematic if one entity lacks touch. For example, ether and the self, both touchless, can be associated with the region of a pot; a cloth possessing touch can also share a region with touchless ether. But the thread and the cloth both possess touch, so how can they each occupy precisely the same spatial region? This is the force of **स्पर्शवत्त्वाविशेषात्**.
+
+**Objection.** We do not say that the part and the whole are conjoined through inherence (*samavāya*) in the same spatial location in the ordinary sense. Hence the principle against co-location is not violated.
+
+**Answer.** On the logicians' own account, both part and whole are related by conjunction (*saṃyoga*) to the same spatial region of ether. The prohibition on the co-location of two extended substances therefore still prevents accepting a separate whole in that region. Logicians themselves require that the location of a delimiting entity be appropriately related to the location of what is delimited. Their statement is:
+
+> अवच्छेद्याधिकरणसम्बन्धिन एवावच्छेदकत्वम् ।
+
+“Only that which is appropriately related to the substratum of the delimited can act as its delimiter.”
+
+Explaining all the technical implications of this rule would be lengthy. The *Sarvārthasiddhi* may be read as first presenting the general objection that a part and a whole would coexist in the same place at the same time and then, after the opponent objects that inherence does not amount to ordinary co-location, specifying that both have conjunction with the same ether, so the conflict remains. It is equally possible that Svāmi intended the more specific objection concerning their relation to ether from the outset, as explained here.
+
+**Further objection from the logicians.** The principle that two substances cannot be in the same place does not hold without exception. Milk and water occupy a single vessel, and their common relation to one vessel is perceived. Thus two substances may sometimes be related to one place. It is also said that accomplished yogins (*siddhas*) enter into the earth, disappear within it, and later emerge. While within the earth their bodies and the earth's parts appear related to the same region. Why may the same not occur for a part and its separate whole?
+
+**Answer.** In speaking this way you have forgotten your own established system. In the *Kiraṇāvalī*, Udayanācārya explains that there is no genuine coincidence of two extended substances in one exact place even in such cases. The portions of space occupied by water-particles and those occupied by milk-particles are different. When yogins enter the earth, the earth's constituents separate (*vibhāga*) to accommodate them. Therefore the parts of the earth and the yogins' bodies do not occupy an identical location. Hence the defect identified in the theory of parts and separate wholes remains valid by the logicians' own principles.
+
+That defect does not arise in our doctrine. Everything proceeds from one *prakṛti*, whose original unitary condition gives way to a condition of multiplicity (**बहुत्वम्**). Accordingly the place occupied by one resulting object, such as a pot, is not necessarily occupied by a different object such as cloth. One may speak of the threads and cloth in one place without contradiction because we do not acknowledge a cloth-substance over and above the organized assemblage of threads as an entirely different whole.
+
+To explain the purport of this verse in every detail, one would need to examine the ancient writings of the Nyāya school. Only a concise account has been given here [by the Tamil commentator].
+</details>

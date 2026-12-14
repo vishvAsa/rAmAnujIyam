@@ -808,3 +808,314 @@ title = "041 मायाविद्यादिशब्दैः प्रक
 स्याद् अविद्या [[तथैवेति|तवैवेति]] ॥  
 इति मायादि-शब्दानां ब्रह्म-दोष-प्रतिपादकत्वानुपपत्तिः ॥ ४१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.186. Nāyaka-sara, verse 41**
+
+**Mūla — Devanāgarī**
+
+> मायाविद्यादिशब्दैः प्रकृतिरनिभिम[हि]ता ज्ञानकर्मादयो वेत्येतत्तत्तत्प्रदेशे स्फुटविदितमतो न त्वदिष्टाऽस्त्यविद्या ।  
+> किंचाविद्यादिशून्यः पर इति विविधाम्नायकष्ठोक्तमर्थं  
+> क्षणं मायादिशब्दः क्षम इति वदतः स्यादविद्या तवैव ॥ ४१ ॥
+
+**Translation of the verse**
+
+In their respective contexts it is plainly established that words such as *māyā* and *avidyā* signify primordial matter, cognition, action, and related things, not the ignorance you postulate. Moreover, one who claims that a word such as *māyā* can overrule the many explicit scriptural declarations that the Supreme is free from ignorance and other defects only demonstrates ignorance in himself.
+
+**Translation of Vedānta Deśika's commentary**
+
+Having dealt with the attempted implication from scripture, the author now responds to the assertion that scripture itself directly establishes positive ignorance. The verse begins with “*māyā*.” Consider:
+
+> मायां तु प्रकृतिं विद्यान्मायिनं तु महेश्वरम् ।
+>
+> “Understand *māyā* to be primordial matter (*prakṛti*), and the possessor of *māyā* to be the great Lord.”
+
+Here there is no assertion that matter is unreal. The passage properly orders what is initially mentioned and what is then supplied to explain it. The preceding references to *māyā* and its possessor invite an inquiry about the terms; the familiar terms *prakṛti* and *Maheśvara* are employed to dispel uncertainty. Otherwise the order of what requires explanation and what explains it would be reversed. Hence the grammatical observation:
+
+> यद्वृत्तयोगः प्राथम्यम् ।
+>
+> “Having a relative expression attached is a mark of what is stated first as the subject to be explained,” together with the other criteria of an *uddeśya*.
+
+Nor does the word *māyā* ordinarily signify “something unreal.” No such meaning is taught by the usage of the world, the Veda, or the traditional lexicons. A particular figurative occurrence would have to be read contextually; otherwise it would conflict with examples including:
+
+> देवमायेव निर्मिता । — “Fashioned as though by divine *māyā*.”
+>
+> स्वमायया सांप्रतमागतं वा । — “Or one now arrived by his own *māyā*.”
+>
+> ऋते मायां विशालाक्षीं तव पूर्वपरिग्रहाम् । — “Apart from Māyā, the wide-eyed one, your former consort.”
+>
+> तेन मायासहस्रं तत् । — “By him those thousand *māyās* ...”
+
+In treatises on statecraft, when seven types of expedients are enumerated, including primary and subsidiary methods, *māyā* and *indra-jāla* (conjuring) are distinguished: one has the power to bring about something in a different fashion, while the other has the power to make something *appear* otherwise. The term *māyāvin* is used of someone equipped with special mantras, medicines, and the like; it is not elsewhere regularly employed for someone connected with the “indefinably unreal.” One does not normally call the rope-snake seen through defective vision, or similar appearances, *māyā*. The novel usage of those bewildered by their own doctrine need not be accepted.
+
+Passages such as
+
+> मायां न सेवे भद्रं ते न वृथा धर्ममाचरे ।
+>
+> “I do not practise deceptive *māyā*, good fortune to you; nor do I practise righteousness in vain,”
+>
+> मायाविनं मायया वर्तमानम् ।
+>
+> “One possessed of *māyā*, acting through *māyā*,”
+
+intend no more than deception or misleading. Similarly:
+
+> तेन वञ्चयते लोकान्मायायोगेन केशवः ।
+>
+> “By employing *māyā*, Keśava deceives people,”
+
+refers to His power to deceive the demons.
+
+The celebrated expression
+
+> इन्द्रो मायाभिः पुरुरूप ईयते ।
+>
+> “Indra assumes many forms through his *māyās*,”
+
+refers to the manifestation of numerous forms by particular powers. Otherwise there would be no coherent connection with the context. It cannot mean that Indra himself is an illusion, because the surrounding passage praises him. How, on the other reading, would declarations such as
+
+> युक्ता ह्यस्य हरयः शता दश । — “For his thousand tawny steeds are harnessed,”
+>
+> भूरि त्वष्टेह राजति । — “The abundant workmanship of Tvaṣṭṛ shines here,”
+
+fit that purpose?
+
+Likewise
+
+> संभवाम्यात्ममायया ।
+>
+> “I manifest Myself through My own *māyā*,”
+
+appropriately signifies His distinctive will or knowledge responsible for His freely undertaken descent. The lexicographers supply *vayuna* and *jñāna* (“intelligence,” “knowledge”) as meanings of *māyā*. Under this interpretation the verse agrees with
+
+> इच्छागृहीताभिमतोरुदेहः ।
+>
+> “He who assumes, by His will, the vast and desired body,”
+
+and
+
+> समस्तशक्तिरूपाणि तत्करोति जनेश्वरः । देवतिर्यङ्मनुष्याख्याचेष्टावन्ति स्वलीलया ॥
+>
+> “The Lord of beings, through His sport, produces forms that embody all His powers, active as gods, animals, and humans.”
+
+In
+
+> मम माया दुरत्यया ।
+>
+> “My *māyā* is difficult to cross,”
+
+the explicit qualification *guṇamayī* (“formed of the guṇas”) directly identifies *māyā* as the substance constituted by the three material qualities. The enumeration of its names establishes the same point. This also explains
+
+> भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया ।
+>
+> “Causing all beings, as if mounted on a machine, to revolve through *māyā*.”
+
+The statement
+
+> भूयश्चान्ते विश्वमायानिवृत्तिः ।
+>
+> “And in the end the cessation of the world's *māyā*,”
+
+is, through the governing context of yoga, about completely crossing beyond *māyā*. Phrases such as
+
+> विष्णुमायामहावर्तम् । — “The great whirlpool of Viṣṇu's *māyā*,”
+>
+> विष्णोर्विचित्राः प्रभवन्ति मायाः । — “The diverse powers of Viṣṇu come forth,”
+
+must likewise be understood as referring to real things or powers.
+
+Even the word of the *Brahma-sūtra*,
+
+> मायामात्रं तु ।
+>
+> “But it is *māyā* alone,”
+
+teaches the extraordinarily wondrous nature of dream creation, arising from the sovereign will of the Lord. The topic can only intend to exclude creation by the individual self. For those who supposedly have already proved the whole world's unreality, no special doubt regarding dreams would be newly born at this point. Conversely, if one concedes the waking world's reality for the sake of the argument, the opponent cannot then make the stated problem rest on universal illusion.
+
+The term *avidyā* is likewise nowhere established as denoting an indefinable material source of the world. For example:
+
+> क्षरं त्वविद्या ह्यमृतं तु विद्या ।
+>
+> “What is perishable is *avidyā*, while what is immortal is *vidyā*.”
+
+This must refer to *pradhāna*, in agreement with contextual declarations such as “the perishable is the primordial principle.” Here material nature is designated *avidyā* merely because it is other than the conscious principle referred to by *vidyā*. It is not thereby made unreal; its permanence is established by texts such as
+
+> गौरनाद्यन्तवती सा जनित्री भूतभावनी ।
+>
+> “That producing mother, which brings beings into existence, has neither beginning nor end,”
+>
+> त्रिगुणं तज्जगद्योनिरनादिप्रभवाप्ययम् ।
+>
+> “That source of the world has three guṇas; its manifestation and withdrawal have no beginning,”
+>
+> अचेतना परार्था च नित्या सततविक्रिया ।
+>
+> “It is unconscious, serves another, is eternal, and continually transforms.”
+
+How then are the statements
+
+> मृत्युर्वै परे देव एकीभवति । — “Death indeed becomes one with the Supreme Deity,”
+>
+> तमः परे देव एकीभवति । — “Darkness becomes one with the Supreme Deity,”
+
+to be understood? Their meaning is merely that these things give up their differentiated condition and abide in an undifferentiated condition within the Supreme Lord, the substrate of everything. This also explains
+
+> प्रकृतिर्या मयाख्याता व्यक्ताव्यक्तस्वरूपिणी । पुरुषश्चाप्युभावेतौ लीयेते परमात्मनि ॥
+>
+> “The nature that I have described, possessing manifest and unmanifest forms, and the person: both are absorbed in the supreme Self.”
+
+The commentator on
+
+> अविद्यया मृत्युं तीर्त्वा ।
+>
+> “Having crossed death by *avidyā*,”
+
+has explained *avidyā* as appropriate good action which counteracts the contrary obstruction to knowledge of truth. In the same passage the original pair of *vidyā* and *karman* is recalled:
+
+> विद्यां चाविद्यां च यस्तद्वेदोभयं सह ।
+>
+> “Whoever knows both *vidyā* and *avidyā* together.”
+
+The negative element can properly function by exclusion (*paryudāsa*) and apply to the nearest relevant concept. The alternative interpretation “having reached and remained in death through ignorance” is exceedingly strained; in the absence of contradiction the straightforward reading should not be discarded. It is also consonant with the supplementary text
+
+> ब्रह्मविद्यामधिष्ठाय तर्तुं मृत्युमविद्यया ।
+>
+> “Taking Brahman-knowledge as one's foundation, to cross death through *avidyā* [action].”
+
+Where scripture says
+
+> अविद्या कर्मसंज्ञाऽन्या ।
+>
+> “Another *avidyā*, designated action,”
+
+the continuation establishes that it concerns action which binds. Similarly the following are interpreted according to their respective contexts:
+
+> अविद्यायामन्तरे वर्तमानाः । — “Abiding in ignorance.”
+>
+> सोऽविद्याग्रन्थिं विकिरतीह सौम्य । — “He, dear one, loosens the knot of ignorance here.”
+>
+> अविद्यासञ्चितं कर्म । — “Action accumulated through ignorance.”
+>
+> अविद्यातरुसंभूति बीजमेतद् द्विधा स्थितम् । — “This seed of the growth of the tree of ignorance exists in two forms.”
+
+The “and the like” in the verse also covers the word *anṛta*, “untruth,” appearing in:
+
+> अनृतेन हि प्रत्यूढाः । — “For they are covered by untruth.”
+>
+> त इमे सत्याः कामाः अनृतापिधानाः । — “These desires are real, but concealed by untruth.”
+>
+> तेषां सत्यानां सतामनृतमपिधानम् । — “Untruth is the covering of those truly existing things.”
+
+Because *ṛta* (“truth” or “right”) is used for good action, *anṛta* can here designate its opposite, bad action. Scripture and remembered tradition alike establish that misdeeds obscure knowledge; even the opponent cannot reasonably abandon that principle. The words *asat* and *avyākṛta* should similarly not be pressed into signifying an unreal entity: they designate differences of condition, including the unmanifest.
+
+The result is stated by “therefore”: the desired *avidyā*—qualified by indeterminability and the rest—has not been shown to exist. Moreover, the postulation of ignorance in Brahman on the strength of isolated words such as *māyā* conflicts with numerous unequivocal scriptural declarations; this is marked by “furthermore.” Even the general declaration that Brahman is faultless eliminates ignorance insofar as it would be a defect. Scripture also teaches that Brahman is not subject to karma and is intrinsically omniscient. There are hundreds of supplementary declarations such as
+
+> सकला न यत्र क्लेशादयः सन्ति परावरेशे ।
+>
+> “In the Lord of higher and lower there are no afflictions or similar evils at all.”
+
+Scripture declares Him the giver of liberation, so He is not Himself bound by *māyā*: these beings cross *māyā* through His grace. The opponent objects that
+
+> त्वं हि नः पिता योऽस्माकमविद्यायाः परं पारं तारयसि ।
+>
+> “You are indeed our father, who carries us to the farther shore of ignorance,”
+
+may designate only a guru who has achieved perfection through yoga while remaining subject to karma. In that particular setting, the teacher may grant passage *indirectly*, in accordance with the character of what he does; yet Brahman is expressly revealed as the **direct** giver of liberation. When Brahman is free from every connection with ignorance, an opponent who fashions ignorance within it through words utterly unsuited to prove such a thing thereby lays himself open to the charge of failure to apprehend and of mistaken apprehension. This is the intention of “ignorance would be yours alone.” Thus ends the demonstration that terms such as *māyā* cannot ascribe defects to Brahman (verse 41).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 41 — The scriptural words māyā and avidyā have contextual meanings (scans 228–229)**
+
+The opponent turns to words such as **māyā** and **avidyā** in scripture, alleging that these prove the existence of an indefinite, unreal ignorance associated with Brahman. The commentator denies that the conclusion follows from their occurrence. Contexts may identify **māyā with material nature (*prakṛti*)**, including its three *guṇas*, or may use language of ignorance for particular **deficiencies of knowledge or karmic entanglement**. Such distinct usages cannot all be assimilated without argument into a single technical entity consisting of *bhāva-rūpa*, indefinable, world-projecting ignorance in pure Brahman.
+
+The Bhagavad Gītā refers to the Lord's divine **guṇa-made māyā**:
+
+> **दैवी ह्येषा गुणमयी मम माया।**
+>
+> “For this māyā of mine, consisting of the guṇas, is divine.”
+
+And the Upaniṣadic instruction explicitly identifies māyā with prakṛti:
+
+> **मायां तु प्रकृतिं विद्यात्।**
+>
+> “One should understand māyā as prakṛti.”
+
+Such clarifications determine the sense appropriate to the respective contexts. They do not establish the special nondualist postulate that the Lord is the substrate of an unreal ignorance which simultaneously conceals him and projects the whole world.
+
+Furthermore, the positive scriptural characterization of the Lord as **stainless and without evil**, often expressed in the terms *niravadya* and *nirañjana*, cannot be abolished merely by quoting the isolated word *māyā*. The commentator again uses polemical language: the person who discards the consistent force of many clear texts upon encountering a deep and multivalent term is exhibiting **his own lack of understanding**, not demonstrating ignorance in Brahman. The proper inquiry is into the contextual sense of each word and its compatibility with the complete scriptural teaching. Verse 41 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.41 — Scriptural words such as māyā and avidyā do not denote the Advaitin's indescribable ignorance**
+
+**Sanskrit mūla**
+
+> मायाविद्यादिशब्दैः प्रकृतिरभिहिता ज्ञानकर्मादयो वा  
+> त्येतत् तत्तत्प्रदेशे स्फुटविदितम् अतो न त्वदिष्टास्त्यविद्या ।  
+> किञ्चाविद्यादिशून्यः पर इति विविधाम्नायकण्ठोक्तमर्थं  
+> क्षेप्तुं मायादिशब्दः क्षम इति वदतः स्यादविद्या तवैव ॥ ४१ ॥
+
+**English translation of the verse**
+
+In their respective contexts, words such as *māyā* and *avidyā* are clearly known to denote prakṛti, cognition or resolve, karma, and the like; hence no avidyā of the kind you desire is established. Moreover, the many Vedic passages explicitly proclaim the Supreme to be free from avidyā and every such defect. If you say that an isolated word such as *māyā* can overturn that plainly expressed meaning, the ignorance is yours alone.
+
+**English translation of the commentary**
+
+The previous verse showed that identity-statements cannot be used to invent avidyā. The present verse rejects the further claim that Vedic passages directly teach the Advaitin's avidyā.
+
+The opponent cites passages containing words such as *māyā* and *avidyā*, for example:
+
+> मायां तु प्रकृतिं विद्यात् ।
+
+—“Know māyā to be prakṛti,”
+
+and:
+
+> अविद्यायामन्तरे वर्तमानाः ।
+
+—“Remaining within avidyā...”
+
+From such passages Advaitins may attempt to infer that scripture itself teaches their indescribable avidyā.
+
+The reply is that the meanings of these words are clear from their respective contexts. *Māyā* may denote *prakṛti*, as explicitly stated in:
+
+> मायां तु प्रकृतिं विद्यात् ।
+
+The word *avidyā* can also denote *prakṛti* in an appropriate context. In:
+
+> अविद्यया मृत्युं तीर्त्वा ।
+
+—“Crossing death by avidyā,”
+
+*avidyā* denotes ritual action or karma. In:
+
+> संभवाम्यात्ममायया ।
+
+—“I manifest through My own māyā,”
+
+*māyā* denotes a special divine resolve or will. In:
+
+> प्रकृतिं स्वामधिष्ठाय ।
+
+—“Taking command of My own prakṛti,”
+
+*prakṛti* denotes nature or intrinsic disposition according to context.
+
+Nowhere do these passages establish the Advaitin's indescribable avidyā.
+
+Moreover, many Vedic statements expressly teach that the Supreme Self transcends avidyā, māyā, and every defect. The clearly stated purport of those passages cannot be overturned merely by finding the words *māyā* or *avidyā* elsewhere. The Veda uses such terms for *prakṛti*, merit and demerit, particular forms of cognition, and similar things, and then teaches that the Supreme stands beyond all such defects.
+
+The Advaitin's own doctrine does not place Brahman “far from” avidyā; rather, it makes Brahman the very locus of avidyā. Thus the claim that these Vedic words denote the Advaitin's special, indescribable ignorance is unfounded.
+
+In the expression *avidyādi-śabdaiḥ*, the word *ādi* may also include the term *anṛta* from statements such as:
+
+> अनृतेन हि प्रत्यूढाः ।
+
+The closing phrase *syād avidyā tavaiva* is deliberately pointed: the real *avidyā*—in the ordinary sense of non-understanding—belongs to the person who misreads these scriptural words. The commentary adds that such misinterpretation involves both non-apprehension (*apratipatti*) and erroneous apprehension (*vipratipatti*), both causes of defeat in debate.
+</details>

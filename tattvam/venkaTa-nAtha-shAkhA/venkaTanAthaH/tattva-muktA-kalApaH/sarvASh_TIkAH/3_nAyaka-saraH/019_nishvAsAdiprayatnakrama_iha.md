@@ -760,3 +760,96 @@ title = "019 निश्वासादिप्रयत्नक्रम इ
 
 उक्तं [[हिं|हि]] जीवैर् एव कर्तृभिर् अदृष्ट-द्वारा सर्व-कार्यं सिध्येद् इति ॥ १९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.164. Nāyaka-sara, verse 19**
+
+**Mūla — Devanāgarī**
+
+> निश्वासादिप्रयत्नक्रम इह भवतां जीव एवास्त्वदृष्टैर्यद्वा तैरेव सर्वं घटत इति भवेत्तत्कृता सिद्धसाध्यम् ।  
+> कॢप्तावन्यस्य कर्तृद्वयमुपनमति त्वत्सपक्षे तथा स्यात्  
+> पक्षेऽपीत्यव्यवस्था यदि विफलतया त्यक्तिराद्येऽपि सा स्यात् ॥ १९ ॥
+
+**Translation of the verse**
+
+According to your own principles, a sequence of efforts such as those accounting for breathing can belong to individual selves and arise through unseen merit and demerit. Or all the effects can occur through those very unseen causes; the action performed would then already have its acknowledged agent. Postulating another maker gives two makers even in your accepted examples, and, when the same reasoning is applied to the disputed subjects, generates an unending series. If you discard the additional agent as useless, you should do so in the first instance too.
+
+**Translation of Vedānta Deśika's commentary**
+
+Someone proposes that, since different means of knowledge are allowed to converge on one object, an eternal-effort-bearing God can be established by inference and His remaining attributes through scripture. The author replies “breathing and the like.” By analogy with effort preceded by life, unseen merit and demerit could produce particular efforts in individual selves, and those selves could account for the making of earth and other things. Why incur the extra complexity of inventing both an eternal exertion and its bearer? The very same unseen forces which the opponent admits as auxiliaries enabling the Lord to create independently of a body and other instruments could more economically be understood to produce efforts directly in the selves who will enjoy the resulting effects. This also refutes the variant position that God has adventitious knowledge arising through the internal organ, because it again requires supposing a bodiless function of mind distinct from ordinary experience.
+
+Alternatively, the entire inquiry into what exertion must be postulated assumes that it should be postulated at all. The verse therefore says “or through these alone.” The unseen factors which regulate production can themselves bring forth everything, from dyads of atoms to mountains, without effort and other intervening mental conditions. Asked what then remains of an inference from products to agents, the author replies “what is done.” A work is attributed to the person who performs the relevant enjoined act, since that person's action generates the unseen efficacy through which the fruit arises. One should not add further kinds of causal qualities when an effect is explained by one accepted quality. Even the opponent teaches, while identifying unseen forces as general auxiliary causes of all works, that for certain motions the unseen is a special operative cause:
+
+> अग्नेरूर्ध्वज्वलनं वायोस्तिर्यक्पवनमणुमनसोश्चाद्यं कर्म ... अदृष्टकारितानि ।
+
+‘Fire's upward flaming, wind's sideways motion, and the initial movements of atoms and mind ... are brought about by the unseen.’ Why? Surely to dispense with imagining some further action-producing quality in these cases. Where the unseen is thus fully efficacious, there is no point in adding knowledge, wish, and exertion immediately before it: earlier actions by the individual have already accounted for the work. Otherwise a person who performs an incantation intended to wound, or an agricultural act, could not be called the agent of the resulting injury, suffering, or crop. To dismiss such agency would conflict with both ordinary and Vedic understanding.
+
+It may be asked how an insentient unseen force could function without being controlled by a conscious being. It functions when it has obtained the co-operating causes brought together by its own causal conditions; there is no further distinct act of “beginning to function.” Its antecedent causes likewise arise through their corresponding causes. If every such insentient cause must be governed by a consciousness, the alleged eternal exertion of God is not similarly explained, for that exertion is not directed by another conscious agent. The opponent might say that an effort belongs to what is not utterly devoid of consciousness and is therefore under conscious governance. But nobody admits that merely inhering in something capable of consciousness is the entire meaning of being controlled by a conscious being. If the opponent elects to define the expression in that way, others may equally define the governance of unseen forces as their residing in individual selves that are not devoid of consciousness. If instead God’s unseen efficacy is taken as a special divine cognition, this does not help: even in that case the opponent cannot demonstrate that it must be separately supervised by consciousness.
+
+Indeed the same problem attends the opponent's eternal divine knowledge, which enters the aggregate of causes. To say that this inert or object-like condition of divine knowledge must itself be consciously apprehended would require postulating another consciousness that apprehends it. The supplementary verse says:
+
+> ईश्वराकूतभेदं च श्रौतादृष्टं यदीच्छसि । नृगुणापूर्वकॢप्तिस्ते निष्फलैव तदा भवेत् ॥
+
+‘If the revealed unseen cause is admitted as the Lord's varying intention, your supposition of a novel unseen potency as a quality of human beings is rendered pointless.’
+
+The opponent objects that, if divine exertion and the like are not established, we cannot cite their absence as a counterexample; once established, a necessary relation between other insentient causes and conscious supervision follows. The reply is that others could equally qualify the supposed rule, making it apply only to things other than unseen forces. Consequently it remains possible for individual selves, equipped with unseen merits, to account for the world's coming into being. The conclusion that a maker exists is therefore already satisfied by an acknowledged maker; it cannot establish a new one.
+
+The phrase “in postulating another” brings out the difficulty. In an accepted positive example reputedly produced by one agent, the postulated universal Lord would become a second agent; where several agents were already accepted, an extra agent would have to be added. This is because the proposed divine agent cannot be restricted to earth and other cosmological objects alone: an eternal exertion directed toward all things has no basis for limiting itself to a certain class of products. The author makes the next consequence explicit with “so in the disputed case.” If the universal Lord is inferred from earth and the like, He must also be accepted as a second maker of pots. By using the pot as a positive example, one would then infer two makers for earth, which in turn requires a third maker for the pot, and so on without end. The result is infinitely many Lords and the destruction of revealed declarations:
+
+> द्यावापृथिवी जनयन् देव एकः । एकः शास्ता न द्वितीयः ।
+
+‘One God brought forth heaven and earth’; ‘there is one governor, not a second.’
+
+Finally the opponent pleads against the infinite additional postulates: after one omnipotent Lord has been admitted, another is pointless and should be discarded. “In the first instance too” answers that if useless suppositions are to be rejected through concern for unnecessary complexity, the same rejection should apply to the very first postulated universal agent: as explained above, individual selves acting through unseen efficacy already account for effects (verse 19).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 19 — Unconscious effort, unseen merit, and a regress of creators (scans 201–202)**
+
+The Naiyāyikas classify efforts into **conscious volitional acts** and **life-sustaining or involuntary activities**, illustrated by breathing even during sleep. They explain the latter through the individual's *adṛṣṭa*, the unseen consequences of earlier action, without requiring an immediately preceding conscious resolution. The commentator asks why, on such an explanatory model, the world's production cannot likewise be connected with the unseen karmic conditions of the multitude of living beings, instead of requiring the special inference of an omniscient maker. Some differences of time, place, and circumstance could be connected with their accumulated merits and demerits.
+
+If the unseen force is said to require a living bearer, its bearer is already available in the individual self whose deeds give rise to that *adṛṣṭa*. If an additional conscious governor is introduced to move the unseen force, the necessity of that move must be **demonstrated**, not merely asserted as an assumption. Such a critic need not deny the Supreme Lord known by scripture; the point is that this particular inferential ground does not prove him independently.
+
+The pot illustration also raises an unending series if the world's maker is introduced as an additional producer of **all effects**, including the pot used as an example. The observed pot has its potter. If an independent universal maker is inferred and also credited with producing the pot, the example now involves another maker. Repeating the same inference from the enlarged example threatens to introduce further universal makers without limit. If the proponent stops this proliferation because the extra maker is unnecessary, the critic can ask why the same principle of economy does not favor ordinary makers and the admitted karmic conditions before the special divine maker was inferred. The inference is thus unable to identify the unique, universally governing creator that it seeks. Verse 19 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.19 — The known jīva and unseen karmic forces can replace the newly inferred creator**
+
+**Sanskrit mūla**
+
+> निश्वासादिप्रयत्नक्रम इव भवतां जीव एवास्त्वदृष्टैः  
+> यद्वा तैरेव सर्वं घटत इति भवेत् तत्कृता सिद्धसाध्यम् ।  
+> क्लृप्तावन्यस्य कर्तृद्वयमुपनमति त्वत्सपक्षे, तथा स्यात्  
+> पक्षेऽपीत्यव्यवस्था, यदि विफलतया त्यक्तिराद्येऽपि सा स्यात् ॥ १९ ॥
+
+**English translation of the verse**
+
+As in your account of the effort responsible for breathing and similar involuntary processes, let the individual self itself, through unseen karmic forces, be the relevant agent here. Or let everything occur through those unseen forces themselves; then an inference intended to prove a further agent would merely prove what is already established. If another, imperceptible maker is nevertheless posited, your own positive example will contain two makers; the same will then have to be admitted in the inferential subject, generating an uncontrolled regress. If the second maker is discarded in the example because it serves no purpose, the same dismissal should apply from the outset in the disputed case.
+
+**English translation of the commentary**
+
+The previous verse showed that cognition and desire are not successfully established as necessary components of the inferred Īśvara. This verse examines the possibility that the already-known individual self itself could function as the relevant agent, making the inference to a separate Īśvara unnecessary.
+
+**Syntactical explanation.** The logicians accept what they call an effort connected with the living self that operates in involuntary processes such as exhalation and inhalation. Such effort arises through **अदृष्ट**, unseen karmic potency, without conscious cognition and desire at the moment of operation. By the same reasoning, **जीव एव अस्तु**, let the jīva itself be the agent relevant to the production of the world through its unseen karmic forces. Or, if **तैरेव सर्वं घटते**, everything can occur through those unseen karmic factors themselves, then the inference to a separate maker suffers **सिद्धसाधन**, the defect of proving something already established: the known jīva, the bearer of those karmic forces, already suffices.
+
+If **अन्यस्य क्लृप्तौ**, one nevertheless invents another imperceptible maker distinct from the familiar maker, then in the logician's own **सपक्ष**, positive example such as the pot, **कर्तृद्वयम्**, two makers, would have to be admitted. The same pattern would carry into the inferential subject such as the earth, mountain, and ocean, and an uncontrolled multiplication of makers would result. If one avoids that by saying that the second maker in the positive example is purposeless and may be discarded, then exactly the same economy permits us to discard the newly invented cosmic maker in the first place.
+
+The logicians themselves accept an involuntary effort connected with the jīva. Breathing continues in sleep even when one is not consciously thinking, “I shall inhale” or “I shall exhale.” They explain such bodily activity by an effort produced through the jīva's *adṛṣṭa*, its unseen accumulation of merit and demerit, without requiring a presently conscious cognition and desire.
+
+Why then could an effort arising through the unseen karmic forces of jīvas not account for world-processes too? Why must a new being called Īśvara be introduced? If the inference intended to establish a creator distinct from the jīvas ends merely by establishing an already-known jīva functioning through *adṛṣṭa*, it suffers the inferential defect called **सिद्धसाधनम्**, proving what is already established. An inference is supposed to yield knowledge of something not already known in the relevant manner.
+
+The commentary notes a grammatical alternative in the first quarter of the verse. The expression connected with **निश्वासादिप्रयत्नक्रम** may be construed with a different case arrangement from the one adopted in the prose *anvaya*, but the meaning is unchanged: in the first half Svāmi allows the possibility that one jīva be the inferred cause, while in the second he emphasizes that known jīvas functioning through their unseen karmic potencies already make the new inference redundant.
+
+A further problem arises if the logician insists on adding a distinct imperceptible Īśvara as maker of all effects. The thesis is that all effects have Īśvara as their maker. The pot, however, is itself an effect and is used as the positive example. It already has the potter, a directly perceived maker. If all effects also have Īśvara as maker, then the pot has two makers - the potter and Īśvara.
+
+One may cite Udayanācārya's principle **संभेदे नान्यतरवैयर्थ्यम्**, to the effect that when two agents cooperate, one need not therefore be useless. Yet if the example contains two makers, then by parity the inferential subject - earth, mountains, oceans, and so on - should also be established as having two makers. But because all effects are included in the inferential domain, the pot again becomes subject to the newly established rule, and one can keep adding further makers. The structure produces an indefinite multiplication: two makers in the example support two in the subject; the expanded subject then feeds back into the example and so on.
+
+The logician cannot simply stop the regress by saying: “One potter is sufficient for the pot, so an additional maker there is useless.” If purposeless duplication justifies discarding a second maker in the familiar case, then the same principle permits us to say that already-known jīvas operating through their *adṛṣṭa* are sufficient and that the additional Īśvara inferred beyond them is unnecessary. Thus the inference fails to compel the desired conclusion.
+</details>

@@ -210,3 +210,76 @@ title = "094 द्वारे भिन्ने"
 सिद्धौ सामानाधिकरण्यस्यानेकान्त-निष्ठत्वम् इत्य् अन्योन्याश्रय इति भावः ॥  
 इति सामानाधिकरण्ये [[मेदा मेदास|भेदाभेदाभास]]-परिहारः ॥ ९४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.319. Buddhi-sara, verse 94**
+
+**Mūla — Devanāgarī**
+
+> द्वारे भिन्ने समानाधिकरणवचसामैक्यतात्पर्यसिद्धेः  
+> भेदाभेदस्थितानामिदमनुगुणमित्यार्हतादेर्दुराशा ।  
+> वस्तुस्थित्यैकरूप्ये वचनमितरथा बोधयत्स्यान्न मानं  
+> तन्मानत्वाद्द्विधैकं स्थितमिति च न सद्भेद एवोपपत्तेः ॥ ९४ ॥
+
+**Translation of the verse**
+Some hope that sentences of common reference, because their terms differ in expressive ground yet intend a single object, favor a doctrine in which difference and identity coexist. This is the vain hope of the Jain and similar thinkers. An utterance contrary to how things actually stand would not be a means of knowledge. Nor can its being authoritative make one thing both different and nondifferent; the use of common reference is fully explicable through genuine distinction.
+
+**Translation of Vedānta Deśika's commentary**
+Having described alternative accounts of how sentences convey meaning, he rejects the claim that words in the same grammatical case establish simultaneous difference and nondifference. Jains and like-minded thinkers say: where supporters of inherence postulate that relation, they themselves accept *difference-in-nondifference*. The doctrine, they claim, is established directly by common-reference constructions. Where the bearer and quality are simply different, they say, a possessive expression is used, such as “staff-bearing,” “bracelet-bearing,” “cow-possessing” and “horse-possessing.” Since a construction of simple common reference dispenses with such a possessive suffix, it must communicate neither pure difference nor pure identity, but both together.
+
+Utterances like “The pot is a cloth” are impossible when the two things are absolutely distinct. Likewise “The pot is a pot” gives no genuinely informative common-reference construction if the terms are absolutely identical in every respect. The fruitful construction occurs with expressions such as “The lotus is blue,” where the opponent says there is identity in the underlying substance and difference in its changing modes or properties (*paryāya*). Because “blue” and “lotus” attach to one substance while denoting different determinations, common reference is presented as evidence of their joint identity and distinction.
+
+The verse rehearses this and calls it “The vain hope of the Jains.” Common reference means that expressions with **different grounds of application** are applied to **one qualified entity**. The difference of the grounds is precisely what explains their common reference without positing an ontologically inconsistent thing simultaneously identical and non-identical with itself in the same respect. To use that already explained grammatical relation as independent proof of the Jain doctrine is wishful argumentation.
+
+If the construction actually conveyed the contradictory notion of genuine identity and difference under one and the same aspect, it would fail as a means of knowledge, because speech cannot alter the actual constitution of its object. The statement “What is past exists [now]” cannot itself overturn the temporal status of what is gone merely by asserting it. The opponent might insist that the authoritative sentence modifies our understanding of reality and makes it both one and two. But this reverses the order of proof: a sentence counts as a means of knowledge only insofar as it reveals the object correctly.
+
+Furthermore, common reference is perfectly intelligible in our account of different qualificatory properties belonging to one bearer. So its existence is evidence against, not for, the imposed doctrine. There is also mutual dependence: the alleged Jain interpretation is taken as established by common reference, while the supposed meaning of common reference as jointly difference and identity is assumed only because the Jain doctrine has already been accepted. Thus concludes the rejection of deriving difference-and-nondifference from common-reference constructions (94).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 94 — A difficulty with the view that words initially express wholly unconnected contents**
+
+If each word first produces a cognition of its own meaning entirely without connection, how does the required relation enter? One might posit a further relation between the words, or say that the meanings themselves subsequently combine. But a mere memory of unconnected entities cannot automatically convey every possible relation among them. The circumstances that make the combination appropriate must be understood.
+
+Conversely, if the opponent claims that every word directly conveys both its own meaning and each of the innumerable relations it may have in different sentences, an excessive multiplication of word-powers threatens. The same word may occur as an agent, object, possession, or qualifier according to the construction. One must explain this flexibility without positing a completely new inherent power for every occurrence.
+
+The commentator therefore appeals to the cooperation of word-signification, the grammatical arrangement, and the known suitability of the meanings. The relations are determinable rather than arbitrary. The comprehension of a sentence does not follow from a heap of unconnected memories, yet it does not require every entire relation to be stored in advance as a separate object under each word. This permits an account of verbal understanding that respects both the constituents and their unity.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.94 — Co-reference does not establish difference-and-non-difference**
+
+**Sanskrit mūla**
+
+> द्वारे भिन्ने समानाधिकरणवचसामैक्यतात्पर्यसिद्धेः  
+> भेदाभेदस्थितानामिदमनुगुणमित्यार्हलादेर्दुराशा ।  
+> वस्तुस्थित्यैकरूप्ये वचनमितरथा बोधयत् स्यान्न मानम्  
+> तन्मानत्वात् द्विधैकं स्थितमिति च न सत्, भेद एवोपपत्तेः ॥ ९४ ॥
+
+**English translation of the verse**
+
+When the grounds of application of two co-referential words are different, their syntactic co-reference has as its purport the unity of the underlying entity. Hence the hope of Jains and others that such expressions support real difference-and-non-difference is vain. If reality has one determinate nature, a statement presenting it as intrinsically both ways would not be a pramāṇa. Nor can one argue that because the co-referential expression is valid, the one thing must really exist in a twofold, different-and-non-different manner; the construction is fully explicable through real difference between qualifier and qualified.
+
+**English translation of the commentary**
+
+Having explained how words and sentences convey their meanings, Svāmi turns to the interpretation of *samānādhikaraṇya*, co-reference or grammatical apposition, and rejects the Jain and certain Mīmāṃsaka claims that such constructions establish *bhedābheda*, simultaneous difference and non-difference.
+
+An expression such as **नीलम् उत्पलम्**, “the blue lotus,” places the two words in the same case and makes them refer to one qualified entity. Jains and some Mīmāṃsakas argue that the blue color and the lotus must therefore be both different and non-different. Nyāya instead explains the relation through inherence (*samavāya*); the bhedābheda theorists take it to be identity-in-difference.
+
+Their argument says that where there is complete difference one normally uses a possessive construction, as in **दण्डी पुरुषः**, “a man possessing a staff.” Where there is sheer identity, a meaningful co-referential construction such as “pot pot” is not normally required. Therefore, they say, genuine grammatical co-reference occurs precisely where the two aspects are both different and identical.
+
+Jains may refine this by saying that color and lotus are non-different insofar as they are one substance, yet different insofar as they are different modes (*paryāya*). Svāmi rejects this.
+
+The relevant grammatical principle is that words with different grounds of application (*pravṛtti-nimitta*) can function with reference to one and the same qualified object. **Nīla** operates through blueness, **utpala** through lotus-nature, yet both terminate in one blue lotus. This is exactly what the traditional definition of *samānādhikaraṇya* expresses: words having different grounds of application function with respect to a single referent.
+
+No contradiction requires one to say that the underlying reality is intrinsically both identical and non-identical in the same respect. A valid statement must correspond to the determinate character of its object. If the object is really one way, a cognition presenting it as intrinsically both ways would not be valid merely because of grammatical apposition.
+
+The construction is fully accounted for by real difference between property and property-bearer together with their qualified unity: blueness is distinct from the lotus, yet the lotus is one entity qualified by that distinct blueness. Thus co-reference establishes the unity of the qualified object, not metaphysical difference-and-non-difference.
+
+Accordingly, the bhedābheda positions of Jains, certain Mīmāṃsakas, Bhāskara, and others do not follow from such sentences. The commentary recalls Udayanācārya's maxim that mutually contradictory predicates do not acquire a third status merely by verbal assertion. The fuller issue is treated in the *Jijñāsādhikaraṇa*, *Samanvayādhikaraṇa*, *Vedārthasaṅgraha*, and *Nyāyasiddhāñjana*.
+</details>

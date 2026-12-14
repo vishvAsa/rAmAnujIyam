@@ -780,3 +780,176 @@ title = "053 आम्नायस्यापि शक्तिर्न"
 
 इति [[निषेधतीनां|निषेध-श्रुतीनां]] प्रत्यक्षादि-विरुद्ध-प्रतिपादकत्वानुपपत्तिः ॥ ५३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.198. Nāyaka-sara, verse 53**
+
+**Mūla — Devanāgarī**
+
+> आम्नायस्यापि शक्तिर्न खलु गमयितुं खोपजीव्यप्रतीपं  
+> यूपादित्यैक्यवाक्यप्रभृतिरितरथा नोपचारं भजेत ।  
+> अक्षाम्नायः स्वपूर्वापरविहतिभयान्नेति नेत्यादिवाक्यं  
+> वैलक्षण्यादिमात्रं प्रथयति भुवनाद्ब्रह्मणो विश्वमूर्तेः ॥ ५३ ॥
+
+**Translation of the verse**
+
+Even the Veda cannot convey a meaning opposed to the valid cognition on which its own comprehension depends; otherwise expressions equating a sacrificial post with the sun could never require figurative interpretation. Scripture, concerned to avoid conflict with perception and other scriptural passages before and after a statement, uses “not this, not this” and similar declarations only to reveal how Brahman, whose body is the universe, transcends the familiar worldly modes of things.
+
+**Translation of Vedānta Deśika's commentary**
+
+The opponent withdraws from inference and proposes that the many unblemished Vedic declarations of pure, attribute-free, self-luminous Brahman as existence, consciousness, and bliss themselves prove that everything else is unreal. The author answers: “Even the Veda [cannot].” Inference operates by depending on perception, and scripture operates by depending on both perception and inference. If scripture could overturn these very conditions of its own understanding, there would be no coherent reason to characterize an inference as contradicted by a stronger cognition, and no way to decide which arguments are sound or unsound. Affirmative debate, disputation, and purely destructive controversy alike would collapse.
+
+The opponent responds that scripture depends only upon perceptual ascertainment of words, referents, and their connections; it need not accept the supposed **reality** of their worldly referents, which is apprehended only by semblances of evidence. But it has not previously been established that perception cognizing the real world is a semblance of evidence. To say that scripture refutes perception because it is merely apparent, and that perception is merely apparent because scripture refutes it, is reciprocal dependence.
+
+If Vedic status alone made every statement stronger than perception, there would be excessive consequences. The Vedic phrase
+
+> आदित्यो यूपः ।
+>
+> “The sun is the sacrificial post,”
+
+would have to assert literal identity rather than admit figurative expression. The opponent says that such a statement is weaker because it forms an ancillary part of an injunction to perform a sacrifice, whereas a sentence exclusively informing us about ultimate reality has no such dependence and therefore can overthrow perception. But can **mere dependence upon a ritual** be what cancels the ordinary meaning of mantras and explanatory statements? If so, innumerable unacceptable consequences would follow. Dependence on a ritual can allow an utterance to convey its meaning **for the sake of another end**; it does not automatically abolish that meaning. In some places an intended primary meaning is indeed set aside, but only because of independent contradiction, not simply because a statement is subordinate to another. This is evident in worldly and Vedic praise. Even expressions having no ancillary ritual purpose, such as
+
+> ब्रह्म वनं ब्रह्म स वृक्ष आसीत् ।
+>
+> “Brahman was the forest; Brahman was that tree,”
+
+receive figurative interpretation when their literal content is impossible.
+
+Perhaps the shared reference of world-terms and Brahman-terms should also be interpreted figuratively because literal identity of their substances would be contradictory. The answer is not to force the opposing figurative construction when hundreds of scriptural and remembered texts allow a coherent meaning without contradiction. Shared predication is explained by a distinctive relation of pervasion or inclusion, as in:
+
+> स भूमिं विश्वतो वृत्वा अत्यतिष्ठद्दशाङ्गुलम् ।
+>
+> “Having surrounded the earth on every side, He stood ten fingers' breadth beyond it.”
+>
+> पुरुष एवेदं सर्वम् ।
+>
+> “The Person alone is all this.”
+>
+> सर्वं समाप्नोषि ततोऽसि सर्वः ।
+>
+> “You pervade everything; therefore You are everything.”
+>
+> सर्वगत्वादनन्तस्य स एवाहमवस्थितः ।
+>
+> “Since the Infinite is all-pervasive, I abide as He,” [under the intended relation, not through numerical identity].
+
+For the same reason emphatic expressions such as
+
+> ब्रह्मैवेदं सर्वम् । — “All this is Brahman itself,”
+>
+> आत्मैवेदं सर्वम् । — “All this is the Self itself,”
+>
+> यत्र त्वस्य सर्वमात्मैवाभूत् । — “But where everything has become the Self for him,”
+
+intend to exclude the idea that things exist without Brahman as their inner Self. The text
+
+> नेह नानास्ति किञ्चन ।
+>
+> “Here there is no multiplicity whatsoever,”
+
+is to be handled in the same way. If it only negates multiplicity **in Brahman**, then, given Brahman's unity, still less can it straightforwardly negate its qualities and manifestations. If, to avoid strained verbal interpretation and redundancy of “whatsoever,” the opponent instead reads it as “nothing multiple exists **in** Brahman,” the world is not thereby negated. A thing absent from Brahman may exist in its own substratum or independently in the way that impermanent, dissolving waves exist in theirs. If the opponent says the intention must be to negate the world because Brahman is known as the omnipresent substrate of all, the passage should simply have said “nothing exists”; the locative expression “here” would otherwise be useless, like the proverbial udder on a goat's neck.
+
+If the passage instead states that multiplicity does not exist **in the world**, or that nothing multiple exists there, it again need not invalidate the nature of the world: it expressly concerns the denial of multiplicity under a given description. To avoid conflict with what is observed and heard, one may understand it as prescribing contemplation of everything through its similarity in having Brahman as its inner Self, or as prohibiting a merely external awareness that contrasts dull and intelligent, friends and enemies, and other distinctions. Such interpretations are supported by statements including:
+
+> एकधैवानुद्रष्टव्यः । — “It is to be contemplated as one.”
+>
+> विद्याविनयसंपन्ने । — “In a person endowed with learning and humility ...”
+>
+> सुहृन्मित्रार्युदासीने । — “Toward well-wishers, friends, enemies, and the indifferent ...”
+
+Thus every such statement must be assigned an interpretation compatible with all the evidence. The verse takes as an example:
+
+> अथात आदेशो नेति नेति । न ह्येतस्मादिति नेत्यन्यत्परमस्ति ।
+>
+> “Now follows the instruction: ‘Not this, not this’; for there is nothing higher than this [as expressed by] ‘not this.’”
+
+The preceding passage begins:
+
+> द्वे वाव ब्रह्मणो रूपे मूर्तं चामूर्तमेव च ।
+>
+> “There are indeed two forms of Brahman, the embodied and the unembodied.”
+
+The following passage begins:
+
+> अथ नामधेयं सत्यस्य सत्यम् ।
+>
+> “Now the designation is ‘the truth of truth.’”
+
+Through fear of contradicting perception, inference, other scriptural statements, and the text before and after this declaration, the intervening “not this, not this” must be construed without negating Brahman's attributes, manifestations, bodies, and other realities. It instead concerns some further excellences of Brahman not exhausted by what has already been described.
+
+Some interpret the passage as negating similarity between Brahman and the forms ordinarily perceived in the world. Others take “not this, not this” to mean that no further **finite description** of the unsurpassed Reality is available by such expressions. The author adopts the understanding developed in the commentary on the *sūtra* concerning the restriction of Brahman to the previously stated magnitude (*prakṛta-etāvattva*): the passage denies that Brahman is limited to possession of the **particular** forms previously described, not that those forms exist. The words “Brahman, whose form is the universe” recall the qualities, manifestations, and other excellences already established through the means of knowledge which establish the substance itself. Thus ends the demonstration that scriptural negations cannot establish what contradicts perception and other evidence (verse 53).
+
+
+---
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.53 — Scripture cannot negate the world contrary to perception on which scripture itself relies**
+
+**Sanskrit mūla**
+
+> आम्नायस्यापि शक्तिर्न खलु गमयितुं स्वोपजीव्यप्रतीपम्  
+> यूपादित्यैक्यवाक्यप्रभृतिरितरथा नोपचारं भजेत ।  
+> अक्षाम्नायस्वपूर्वापरविहतिभयात् नेतिनेत्यादिवाक्यम्  
+> वैलक्षण्यादिमात्रं प्रथयति भुवनाद् ब्रह्मणो विश्वमूर्तेः ॥ ५३ ॥
+
+**English translation of the verse**
+
+Even the Veda cannot communicate a meaning opposed to the perceptual cognition upon which its own operation depends; otherwise statements such as “the sacrificial post is the sun” would not require figurative interpretation. Hence, out of regard for perception, other scriptural passages, and its own preceding and following context, statements such as “not this, not this” teach only Brahman's distinction from the world and related points, Brahman being the One whose body is the entire universe.
+
+**English translation of the commentary**
+
+Up to verse 52 Svāmi argued that the world's falsity cannot be established by inference. This verse rejects the Advaitin's claim that scripture itself establishes the unreality of the world.
+
+The Veda cannot teach something directly opposed to the valid perception upon which linguistic understanding itself depends. Scripture communicates through words and meanings whose connection and operation are learned within ordinary cognition. Perception and inference present the world as real. How could scripture, while relying upon those very means of knowledge, simply overturn the world's existence?
+
+One might object that scripture depends on perception only for apprehending words and their conventional meanings, not for determining the ultimate reality of the objects spoken of. Therefore perhaps scripture may rely on perception instrumentally while later teaching that perception's objects are unreal.
+
+The reply is that this argument is circular. Before scripture has allegedly established the world's falsity, there is no reason to deny the validity of perception that reveals the world as real. Only if perception were already known to be invalid could scripture freely contradict its object. But the Advaitin seeks to show that perception is invalid precisely by appealing to scripture's supposed denial of the world. Thus scripture's ability to negate perception is made to depend on perception's prior invalidity, while that invalidity is made to depend on scripture—a mutual dependence (*anyonyāśraya*).
+
+The opponent may say that revelation is intrinsically stronger than perception, and therefore even where they conflict scripture should prevail. Svāmi answers with a familiar Vedic example:
+
+> आदित्यो यूपः ।
+
+—“The sacrificial post is the sun.”
+
+No interpreter concludes from this that the wooden sacrificial post and the sun are literally numerically identical. Because such an interpretation would contradict perception, the sentence is understood figuratively: the post is sun-like, perhaps in brilliance or ritual symbolism. If Veda could simply override perception without interpretive restraint, no figurative interpretation would ever be needed. Thus scripture itself is interpreted in harmony with undefeated perception.
+
+The Advaitin then appeals to the Bṛhadāraṇyaka passage in the *Mūrtāmūrta-brāhmaṇa*:
+
+> अथात आदेशो नेति नेति ।
+
+“Now, therefore, the teaching: ‘not this, not this.’”
+
+Since the Upaniṣad has just described the world as the formed and the formless, does “not this, not this” not negate all of it and thereby prove that the world is unreal?
+
+No. Perception establishes the world's reality, and many scriptural passages also teach real distinctions, for example:
+
+> पृथगात्मानं प्रेरितारं च मत्वा ।
+
+“Knowing the individual self and the impeller as distinct...”
+
+Moreover, the very section containing “not this, not this” describes the world before that sentence and afterward continues:
+
+> अथ नामधेयं सत्यस्य सत्यं प्राणा वै सत्यं तेषामेष सत्यम् ।
+
+“Now its designation is ‘the Reality of the real’; the vital selves are real, and He is their Reality.”
+
+Thus “not this, not this” must be interpreted without contradicting perception, the other scriptural texts, and its own surrounding context.
+
+A related sentence itself guides the interpretation:
+
+> न ह्येतस्मादिति नेत्यन्यत् परमस्ति ।
+
+“There is nothing higher than what is indicated by this ‘not this.’”
+
+The construction is therefore taken as *iti na, iti na*: Brahman is not exhausted by the previously described modes. The negation does not destroy the reality of the world; it teaches Brahman's transcendence and distinction from the finite modes just described.
+
+A question may be raised from the *Śrībhāṣya*: there the passage is explained not merely as saying that Brahman differs from the world, but as denying that the previously stated attributes exhaust Brahman's nature—Brahman has innumerable further excellences, as the subsequent words “Reality of the real” show. How then can the present verse say that it teaches Brahman's distinction from the world?
+
+The answer lies in the phrase *vailakṣaṇyādi-mātram*. The word *ādi*, “and the rest,” includes precisely the denial of limitation to the previously described set of characteristics (*iyattā-niṣedha*). “Difference from the world” means that Brahman is not exhausted by being the Self whose body consists of the previously described formed and formless universe; He also possesses further modes and excellences.
+
+Accordingly, *bhuvanāt* can be taken as referring specifically to the previously described formed and formless world, while *viśvamūrteḥ* describes Brahman as having the whole universe—including material and non-material, mundane and supramundane realities—as His body. On either reading, the passage does not establish the world's unreality.
+</details>

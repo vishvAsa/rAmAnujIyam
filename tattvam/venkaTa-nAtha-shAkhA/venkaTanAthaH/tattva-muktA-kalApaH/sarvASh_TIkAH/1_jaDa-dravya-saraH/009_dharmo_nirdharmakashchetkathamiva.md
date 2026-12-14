@@ -1676,3 +1676,191 @@ title = "009 धर्मो निर्धर्मकश्चेत्कथ
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.9. A quality can itself be the bearer of a further quality**
+
+**Mūla — Devanāgarī**
+
+> धर्मो निर्धर्मकश्चेत्कथमिव भविता सोऽभिलापादियोग्यो धर्मेणान्येन योगे स च भवति तथेत्यव्यवस्थेति चेन्न ।  
+> कश्चिद्धर्मोऽपि धर्मी स्फुटमतिमथने स्वान्यनिर्वाहकत्वं तन्निष्कर्षप्रयोगेष्वपि भवति पुनस्तस्य धर्मी विशेषः ॥ ९ ॥
+
+**Translation of the verse**
+
+If a quality is without qualities, how can it be fit to be expressed in speech and the like? If it is joined to another quality, and that one must in turn be similarly joined, it is objected that an endless regress results. Not so: under careful examination, a quality can itself plainly be the bearer of a quality, accounting both for itself and for another. Even in expressions that isolate a quality, a particular bearer again provides its determination.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+Having thus established that numerous properties may be cognized in a single substratum, the author again opposes those who seek to deny either member of this distinction by attacking the relation of quality and bearer (*dharma-dharmibhāva*). Otherwise scriptural statements such as **“अन्तस्तद्धर्मोपदेशात्”** (“[That which is] within, because its attributes are taught”) would be virtually incapable of receiving a sound interpretation.
+
+**Objection:** One who accepts inference as a means of valid knowledge cannot properly reject the relation between qualities and their bearers, since inference necessarily requires a substratum for the property serving as reason and for the property to be established. Dharmakīrti indeed says in the *Hetubindu*:
+
+> पक्षधर्मस्तदंशेन व्याप्तो हेतुस्त्रिधैव सः । अविनाभावनियमाद्धेत्वाभासास्ततोऽपरे ॥
+
+“The reason is a property of the subject, pervaded by the relevant aspect of what is to be established, and is of precisely three kinds. Because of the rule of invariable connection, other [apparent reasons] are fallacious reasons.”
+
+Others, too, say:
+
+> ग्राह्यधर्मस्तदंशेन व्याप्तो हेतुः ।
+
+“A reason is a property of the object under consideration, pervaded by its relevant [probandum] aspect.”
+
+That much is true. But it is precisely the underlying doctrine of the Buddhists that inference operates through **imagined** properties serving as reason and probandum, while its validity is spoken of only figuratively, because indirectly it finally comes to rest upon a unique particular (*svalakṣaṇa*). In their account of reality itself, all four kinds of Buddhist thinkers must reject the relation of property and bearer. The author therefore restates their attack on that relation and answers it, beginning with **“धर्मः”** (“a quality”).
+
+The point is this. Is any quality admitted by you itself without qualities, or possessed of qualities? On the first alternative, it could not be referred to by words, since an unqualified thing is incapable of being the object of learning a word's meaning and of the other relevant operations. You yourselves have declared in your commentaries and other works that every cognition and every expression concerns something qualified. On the second alternative, the further quality by which the first quality is itself qualified would, like the first, be a bearer of yet another quality. By continuing to demand another and yet another, one obtains an infinite regress, with no rule allowing the sequence to terminate after two, three, or any other number of stages.
+
+**Objection:** Being a quality is itself a characteristic of qualities. It would have to be called a quality in turn. It cannot be identical with the thing to which it belongs, on pain of self-dependence; nor can it be different, because the same infinite regress would follow. **Reply:** No, because we do not accept that **all** qualities are necessarily devoid of further qualities. The expression **“कश्चिद्धर्मोऽपि धर्मी स्फुटम्”** means: “A certain quality is itself, quite plainly, a substratum.” What is directly and clearly perceived must not be denied. Even you must accept further attributes—such as being a property of the subject—of the properties of reason and probandum; otherwise inference could not be established, and your attempts to prove momentariness and similar doctrines would fail.
+
+The words **“अतिमथने”** mean “upon very thorough discussion.” Alternatively, **“स्फुटम् अतिमथने”** means “when the question is thoughtfully examined with clear understanding and attention.” The expression **“स्वान्यनिर्वाहकत्वम्”** refers to the capacity of a thing to ground the distinctions required for speech and other dealings concerning both itself and what is different from it.
+
+Where, for fear of infinite regress, an additional quality is not admitted, the relevant cognition and expression arise without needing another qualifying cause. Thus **cowness**, which makes an individual describable as a cow, is the ground for applying the word *cow* to that individual. But with regard to cowness itself, no further ground needs to be demanded, since there is no impossibility here in the form of an infinite series or deviation from the rule. The same applies to words such as *white*.
+
+**Objection:** This might be acceptable in statements ending in an explicit qualified subject, such as “the cow is white.” But consider words such as “white” that sometimes designate only a quality, abstract expressions such as those considered in **“द्व्येकयोः”**, derivatives with the suffixes *tva* and *tal*, and terms such as “universal,” “quality,” and “action.” These refer to their own denotations as **this particular thing**. If an additional determining feature is required, there is an infinite regress. If none is required, the account would contradict the statement of your commentaries that all cognition has the form **“this as qualified in such-and-such a way.”**
+
+In reply, the author says **“तन्निष्कर्षप्रयोगेषु”** (“even in expressions that isolate that quality”) and the following words. His meaning is that, in the examples just given—whether the words isolate their referents in a determinate or indeterminate manner—there are still certain qualifying ways of being, according to what valid cognition establishes, even when universality, quality, and similar things are principally designated. You too must acknowledge the qualifications, such as being properties of a subject, belonging to the reason and probandum. And you must find some way of arresting the regress. You already acknowledge a capacity to account both for itself and for another in cases such as awareness of awareness, and a word's application to the word itself.
+
+There is no contradiction here between agent and object: unlike cases in which something would have to produce itself, no defect involving temporal priority and posteriority or similar conditions arises. Moreover, you too must permit the unique particulars and such conventional constructs as universals to be verbally designated somehow, even if you say they are without qualities. Otherwise discussion and other activities of linguistic practice could never take place. Thus the assertion that whatever lacks attributes cannot be the object of a word contradicts both your own doctrine and your own utterance.
+
+Leaving this aside, an expression with different case-relations can determine or delimit something, just as an expression with shared case-reference can; it thereby functions as a qualification. Thus, even in expressions that explicitly isolate a quality, one quality qualifies another—for example, **“the whiteness of a cloth”** or **“the cowness of an ox.”** The particular bearer makes us cognize the difference between the quality's occurrence in that bearer and its occurrence in something else.
+
+There is no mutual dependence here, because the cognitions of qualifier and qualified, and the verbal practices pertaining to them, are not each produced by the other. The contrast between expressions that isolate a quality and those that do not depends upon the intention of the speaker. Indeed, nobody can plausibly deny that both kinds of expression are employed everywhere.
+
+An entity described in a construction with common case-reference as something qualified nevertheless serves in meaning to distinguish its own property from properties inhering elsewhere. The very same entity, in a construction such as “the whiteness of the cloth,” becomes grammatically subordinate and specifies [the property] by the relation to itself that the expression explicitly names. Even in the words *cowness* and *whiteness*, the referent already present to the mind through the underlying word to which a derivative suffix is applied—as taught by the rule **“तस्य भावस्त्वतलौ”** (“the suffixes *tva* and *tal* [express] the state of that”)—is isolated and then employed to determine its own qualifier.
+
+Thus it is the **same qualified subject** that is associated with qualifications in two different ways. The word **“पुनः”** (“again”) makes this clear, or else points out the special case of expressions that isolate a property. Thus ends the ninth section.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 9 — Property and Possessor**
+
+**Sanskrit mūlam**
+
+> धर्मो निर्धर्मकश्चेत्कथमिव भविता सोऽभिलापादियोग्यः  
+> धर्मेणान्येन योगे स च भवति तथेत्यव्यवस्थेति चेन्न ।  
+> कश्चिद्धर्मोऽपि धर्मी स्फुटमितिमथने स्वान्यनिर्वाहकत्वं  
+> तन्निष्कर्षप्रयोगेष्वपि भवति पुनस्तस्य धर्मी विशेषः ॥९॥
+
+*[Two compound boundaries are slightly uncertain in the scanned Kannada typesetting.]*
+
+**Translation of the verse**
+
+If a property itself has no property, how can it be fit for designation and other dealings? But if it is connected with another property, that too requires a further property, and so there would be no end—if this is urged, no. A property itself may, in an appropriate consideration, be a possessor of properties. Careful reflection makes clear its ability to disclose itself and what is other than itself; even in expressions abstracting a property, the possessor stands in a qualifying relationship to it.
+
+**Translation of the Subodhinī**
+
+The opponent asks: is **cowhood** (*gotva*) present in a cow a property possessing further properties (*sa-dharmaka*), or is it without properties (*nir-dharmaka*)? Suppose it is without any further property. How then could the word “cowhood” be applied to it or any meaningful verbal dealing take place concerning it? Unless the animal and the characteristic cowhood are apprehended together, one cannot obtain the knowledge, “This is a cow.” Without awareness of its distinctive characteristic, how could the cow be distinguished from a buffalo or another animal? Denial of the relation of a property to its possessor therefore makes ordinary knowledge and speech impossible.
+
+Suppose, instead, one accepts a second property inhering in cowhood. That second property is again either without a property or has another one. If it has no property, the same defect returns; if it has a further property, the same question continues indefinitely, producing an infinite regress (*anavasthā*). Thus, the opponent argues, the property–possessor relation cannot be upheld.
+
+**The answer is that this argument is unsound.** A property can itself be apprehended as a possessor of properties. The qualification of something as a property or as the possessor is not an absolutely fixed verbal convention apart from the manner in which the object is conceived; it is relative to what is made the subject of a given judgment. In the statement “A pot is blue,” the pot is the possessor, qualified by blueness. In “The ground has a pot,” the pot is a qualification of the ground. What is the possessor in one cognitive presentation may figure as the qualification in another.
+
+Does this not reproduce the regress? No. On careful analysis, what appears as a property is capable of **presenting both itself and the thing it qualifies**, distinguishing both from what is other. In ordinary cognition, one item appears as the qualified object, the *viśeṣya*; another appears as its qualification, the *viśeṣaṇa*. A qualification is that through which an object is apprehended as distinct from others. In apprehending a cow, cowhood makes it distinct from other animals. But cowhood is itself thereby distinguished from buffalohod and other species-characteristics; otherwise one would confuse a cow with a buffalo. Thus the characteristic manifests itself as different from other characteristics at the very time it shows its bearer as distinct from other things.
+
+To see a pot one needs light; to see light one does not require the aid of a further light. Such things are called **sva-para-nirvāhaka**, capable of establishing or presenting themselves and what is other than themselves. A qualifying characteristic functions in that fashion in the relevant cognition. It need not await a further qualification to become manifest, and so there is no infinite regress.
+
+One might ask whether the term “cowhood,” uttered in isolation, is not itself an object that must be qualified. Statements that abstract and name a property by itself are called **niṣkarṣa-prayogas**. In them the individual things possessing that property furnish the relevant qualification, and an endless regress is still not required. The explanation of the word is **“goḥ bhāvaḥ gotvam”**—cowhood is the nature of a cow. It does not denote animality and other qualities shared with every animal, but the special feature belonging to cows and no other kind. Accordingly the technical statement is:
+
+> गवेतरासमवेतत्वे सति निखिलगोसमवेतत्वं गोत्वत्वम् ।
+>
+> Cowhood is that which belongs to every cow while not belonging to what is other than a cow.
+
+In this defining cognition, the fact of belonging to all cows qualifies cowhood: the cow-individuals themselves enter the presentation as qualifications. The point of the final portion of the verse is that knowledge is never simply an unqualified awareness of a bare property.
+
+In short, when one knows an individual cow, cowhood is the qualification; in an abstract consideration of cowhood, the individuals are involved in qualifying its content. No third independently established entity need be inserted. Nor does mutual dependence result. These cognitions do not need to occur simultaneously. At the moment cowhood qualifies an individual, that individual is not thereby also being separately considered as a qualification of cowhood. In the abstract use of the term, a different consideration is made. The cognitions occur on different occasions, and every qualifier, being *sva-para-nirvāhaka*, does its own work. Hence neither regress nor mutual dependence arises.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.9 — A property can itself possess a property**
+
+**Sanskrit mūla**
+
+> धर्मो निर्धर्मकश्चेत् कथमिव भविता सोऽभिलापादियोग्यः  
+> धर्मेणान्येन योगे स च भवति तथेत्यव्यवस्थेति चेन्न ।  
+> कश्चिद्धर्मोऽपि धर्मी स्फुटमतिमथने स्वान्यनिर्वाहकत्वं  
+> तन्निष्कर्षप्रयोगेष्वपि भवति पुनस्तस्य धर्मी विशेषः ॥९॥
+
+**English translation of the verse**
+
+If a property itself has no property, how can it be fit for verbal designation and the like? If it is connected with another property, must that other property likewise be qualified, leading to infinite regress? No. Some properties are themselves possessors of properties. Careful, lucid examination shows that certain properties suffice to establish their own cognition and designation without dependence on other properties. Even in expressions isolating properties, the underlying possessor or a distinguishing feature provides the relevant basis.
+
+**English translation of the commentary**
+
+In the previous verse Svāmi established the relation between property and possessor. In connection with this, an objection was raised in the *Sarvārthasiddhi*: if the qualities of a thing, such as whiteness, and the assistance (*upakāra*) and causal power (*śakti*) belonging to it are different from the thing itself, do the qualities, assistance, and power confer some benefit upon the possessor? If they confer no benefit, how can they be described as belonging to it (*tadīya*)? If a benefactor–beneficiary relation is admitted between the properties and their possessor, then the same kind of relation will have to be postulated again between that benefit and the possessor, creating the defect of infinite regress (*anavasthā*). This objection is put forward by Buddhists. Their verse is:
+
+> धर्मोपकारशक्तीनां भेदे तास्तस्य किं यदि ।  
+> नोपकारस्ततस्तासां तथा स्यादनवस्थितिः ॥
+
+“If properties, benefits, and powers are distinct, what are these to their possessor? If they do no benefit, they cannot belong to him; if they do, an infinite regress follows.”
+
+Svāmi has already answered this objection in that context. Nevertheless, wishing to make the response clear, he gives the present verse.
+
+**The central argument.** The opponent holds that the relation of property and possessor cannot be admitted. He asks: is a property itself the possessor of a property, or is it not? If a property such as colour possesses no further property, it cannot be an object of verbal usage and related activities. If it possesses another property, the second property must in turn possess a further one, and this leads to infinite regress. This is the argument against the property–possessor distinction.
+
+The established view is that a property may itself be the possessor of another property. We directly apprehend some properties as possessing further properties. Wherever another property belonging to a given property is not established by valid evidence, that property itself serves as the basis for the cognitive and linguistic transactions concerning it. Where such properties as universals (*jāti*) and qualities (*guṇa*) are mentioned separately, by an operation of isolation (*niṣkarṣa*), the actual linguistic transaction also has regard to their underlying individual possessor (*vyakti*).
+
+We shall now elaborate the verse.
+
+We know that the sūtra author Bādarāyaṇa accepted the property–possessor relation because he repeatedly uses the word *dharma* in the sūtras.
+
+An argument may be presented here: the relation cannot be overturned through the instrument of inference, for an inference itself presents its probans (*hetu*) and its probandum (*sādhya*) as properties of the subject (*pakṣa*). Consider the familiar inference:
+
+> पर्वतः वह्निमान् धूमात् ।
+
+“The mountain possesses fire because there is smoke.”
+
+Unless fire and smoke are properties connected with the mountain, how could one have knowledge of invariable concomitance (*vyāpti*) and the other elements of inference? How could the inferential cognition “The mountain has fire” arise? Hence it would be improper to deploy inference itself to negate the property–possessor relation, since inference works only if that relation is established. In this connection Svāmi cites a verse of the Buddhist Dharmakīrti from the *Hetubindu*:
+
+> पक्षधर्मः तदंशेन व्याप्तो हेतुः त्रिधैव सः ।  
+> अविनाभावनियमात् हेत्वाभासाः ततः परे ॥
+
+“A reason is a property of the subject, pervaded by the pertinent component [to be established]; it is of only three kinds because of the restriction of invariable connection. Other purported reasons are fallacious.”
+
+In the inference “The mountain has fire because of smoke,” the mountain is the subject and has a property. Fire is the intended property to be established; smoke, the reason, is related to it through invariable concomitance. This citation is adduced to show that inference will not work without a relation between a property and its possessor. Thus it is argued that the relation must be accepted.
+
+**Response.** It is true that inference functions on the basis of a property–possessor relation. Buddhists, however, employ a merely imagined property–possessor relation; in their system a really existent such relation is not needed. For them the relation between reason and probandum and related distinctions are established in conceptual construction alone.
+
+The objection expressed in the present verse is now explained more closely. Those who accept the property–possessor relation admit that a property is distinct from its possessor. Does this property itself have a property or not? If it does not, the property would cease to be denotable through a word (*śabdavācyatva*). Only an object characterized by some property is recognized as the meaning of a word. In other words, to learn the expressive capacity (*śakti*) of a word with respect to an object, that object must be associated with a distinguishing property called the ground of application (*pravṛttinimitta*).
+
+The word's meaning is learned in an entity qualified by that distinguishing property; this process is called **व्युत्पत्ति**, the acquisition of linguistic understanding. Thus, on the supposition that a property lacks a property, it could not become the denoted meaning of a term (*padavācya*). Moreover, the *Śrībhāṣya* states that all cognitions and all words have as their objects entities qualified by some distinctive characteristic. Among its statements establishing this are:
+
+> इदमहमदर्शमिति केनचिद्विशेषेण विशिष्टविषयत्वात् सर्वेषामनुभवानाम् ।
+
+“Because all experiences—such as ‘I saw this’—have as their objects something characterized by a particular distinction.”
+
+> शब्दस्य तु विशेषेण सविशेष एव वस्तुनि अभिधानसामर्थ्यम् ।
+
+“A word possesses denotative power only toward an entity qualified by a distinction.”
+
+Accordingly, if properties are said to be devoid of any characteristics, it remains unexplained how they could be apprehended, spoken of, and otherwise treated. If instead a property is said to possess some further property, the fault of infinite regress arises. Each property would require another, and that in turn yet another without end. If the quality “propertyhood” (*dharmatva*) exists in a property, the propertyhood itself is a property and another propertyhood would again have to be accepted. This is the proposed regress. Thus the meaning of the first two quarters has been presented.
+
+In the last two quarters Svāmi establishes the property–possessor relation. Some properties themselves possess properties, and some are not further qualified. One must not suppose that every property needs another property. Buddhists themselves accept inference as a valid means of cognition, while the reason (*hetu*) and the probandum (*sādhya*) are properties of the subject. Even they must therefore recognize a further property, the status of being a property of the subject (*pakṣadharmatva*), in these inferential factors.
+
+They cannot answer that in their system this relation exists merely in imagination, not in reality; an inference taking only an unreal, imagined property–possessor relation as its object could not establish the doctrine of momentariness (*kṣaṇikatva*), which is fundamental for them. Thus properties too can be qualified by other properties.
+
+If it is again urged that this causes infinite regress, Svāmi answers with **स्फुटमतिमथने स्वान्यनिर्वाहकत्वम्**: upon careful examination with clear understanding, certain properties serve for cognitions and verbal transactions concerning themselves without the need to invoke any other property.
+
+Svāmi Deśika's manner of resolving the difficulty here is remarkable. The word **गो**, “cow,” has an understood denotative power with respect to cattle. If that denotative power is learned only in relation to one particular cow, then another cow, whose relation to the word has not separately been learned, could not be understood through the same word. Yet it is impossible to learn the word's power separately for every individual cow. And if we say that learning the word's denotative capacity from one individual permits knowledge of all the others without any corresponding grasp of the denotative relation, we would obstruct the causal rule that knowledge of word–meaning capacity produces verbal cognition (*śābdabodha*).
+
+To avoid this, logicians establish **गोत्वम्**, “cowness,” as the ground of application (*pravṛttinimitta*) of the word *go*, and hold that the word's denotative power is apprehended in an individual as qualified by cowness (**गोत्वविशिष्ट**). Those very logicians, when determining the word's power to denote an individual cow, invoke cowness as an intermediary; but when explaining the word's power to denote cowness itself, they do not invoke yet another property. We accept this procedure too.
+
+Accordingly it is not necessary that the words referring to properties themselves must invariably refer to those properties through some further property. The objection that, if this is not done, a property devoid of any other property cannot be denoted, and that if it is done for every property infinite regress follows, has thus been answered.
+
+The expression **तन्निष्कर्षप्रयोगेषु**, “even in usages that isolate those [properties],” is introduced in the following manner. Terms such as **जातिः**, **गुणः**, and **क्रिया** designate the properties of universality (the character common to many entities), quality, and action. If they denote their referents only through still further properties, infinite regress would follow. Yet if they designate universality and the rest without any additional distinguishing property, would this not contradict the words of the *Śrībhāṣya*:
+
+> इदमित्थमिति हि सर्वा प्रतीतिः ।
+
+“Every cognition indeed has the form ‘this is thus.’”
+
+There it is stated that all cognitions take as their objects entities together with distinguishing properties. Thus, it is asked, how can infinite regress be avoided?
+
+**Reply.** There is no contradiction of the *Śrībhāṣya*. Words that isolate properties (*niṣkarṣaka-śabdas*) are of two kinds. [A word of isolation is one employed to designate a property separately from its underlying possessor.] The first kind is a **नियतनिष्कर्षक**, a word always used in this way, such as **जातिः**, “universal.” The second kind is an **अनियतनिष्कर्षक**, a word not invariably isolating the quality, such as **शुक्लः**, “white.” In **शुक्लः गौः**, “a white cow,” the term refers to something possessed of whiteness; whereas in **शुक्लः वर्णः**, “the white colour,” the word indicates whiteness itself [the transcript gives an uncertain parenthetical alternative to *varṇa*].
+
+Both sorts of words designate universality and the other qualities through some determining aspect (*prakāra*). Buddhists too accept the validity of inference and must accordingly accept that belonging to the subject is a property of the probans and of the probandum. In the case of a universal, the character of “being a universal” (**जातित्वम्**) serves as the ground of application for the word **जाति**. In the cognition **अयं शुक्लः**, “this is white,” the property of functioning as the determining aspect of an awareness of a substance qualified by whiteness (**शुक्लगुणविशिष्टविषयज्ञानप्रकारत्वम्**) is relevant. Since this cognition resides in the presentation of whiteness through the relation of being an aspect (*prakāratā*), that cognition itself may be taken as the ground of application (*pravṛttinimitta*).
+
+Consequently this account does not contradict the declaration **इदमित्थम्** of the *Śrībhāṣya*. It remains true that in every cognition an object appears through some distinguishing property.
+</details>

@@ -338,3 +338,80 @@ title = "098 नानाधर्मप्रणाड्या बहुभि
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.323. Buddhi-sara, verse 98**
+
+**Mūla — Devanāgarī**
+
+> नानाधर्मप्रणाड्या बहुभिरपि पदैर्धर्मिणोऽत्रैक्यसिद्धौ  
+> नान्योन्याधारतैक्ये प्रसजत उचितज्ञापनैकप्रवृत्तेः ।  
+> बोध्ये सर्वैर्विशिष्टे न च वचनभिदा तच्च सूत्रादिसिद्धं  
+> तात्पर्यं च स्वरूपे क्वचिदपि न भवेन्निर्निमित्तेऽनुपाख्ये ॥ ९८ ॥
+
+**Translation of the verse**
+When several expressions, proceeding through different attributes, establish the unity of their qualified bearer, this does not entail the mutual inherence or identity of those attributes. All the expressions function together to make known what can appropriately be understood, and the qualified entity is their common content; hence there is no multiplication of sentences. This is established by sūtras and related authorities. Nor can a sentence intend a sheer featureless essence, incapable of designation and without any ground of specification.
+
+**Translation of Vedānta Deśika's commentary**
+An objection asks whether several expressions communicate one thing qualified by many properties successively or simultaneously. If successively, the entity as qualified by the first property seems to lack the second property not yet uttered, while there is no necessary fixed order in listing the qualifications; mutual inherence of the qualifications would thus seem to follow. If simultaneously, it is alleged that the qualifications themselves must become mutually identical, because they are marked by grammatical endings standing in common reference. As all the words have the same case endings as the qualified noun, they might seem to denote each other as identical. Nor, it is said, can any qualified thing be communicated if the qualifications are somehow omitted. The opening of the verse rejects these possibilities.
+
+Such objections arise only from ignorance of what common reference means. Common reference of **objects** is the occurrence of different properties in one bearer; common reference of **words** is the application of expressions with different grounds of use to one meaning. Neither the successive nor the simultaneous presentation of words entails the mutual inherence or identity of their distinguishing properties.
+
+Why not? Because the utterance operates solely to communicate what is **appropriate**. Listeners interpret words only after considering mutual expectancy, proximity, and compatibility. They take words in a way consistent with their known relations, not in an impossible way. No one construes “Sprinkle with fire” as establishing an instrumental relation in which fire literally accomplishes the sprinkling appropriate to water. Similarly mutual inherence or identity of the distinct qualifications does not fall within an appropriate interpretation of common-reference language.
+
+Such a sentence therefore communicates one bearer qualified by several properties. The earlier and later order of some expressions is useful at the stage of considering which relations are expected and which are not. When the completed sentence conveys its meaning, the words gathered into one apprehension communicate together the qualified whole, with the pertinent distinctions between attribute and bearer. Otherwise one would destroy the very definition of common reference.
+
+A further feeble objection asks why the singular grammatical number is used when several qualifications are admitted. It is because the **object qualified by them** is one. This is established by sūtras, commentaries, and linguistic tradition, to which the verse refers with “That too is established.” The account is therefore unobjectionable.
+
+One may finally propose that words need not communicate Brahman by their primary meaning at all: their **purport** alone may establish an undifferentiated entity. The verse rejects this with “Purport also.” Purport is itself a mode in which language functions. It must have an object capable of being known and communicated, not an entity that by hypothesis cannot be determined in any fashion. A qualified object is apprehensible; an entirely unqualified one is not. Thus there is neither direct denotation nor secondary indication, figurative usage or ultimate purport which could convey Brahman stripped of every distinguishing determination.
+
+The term “without distinctions,” when legitimately used, negates some **particular** qualification in a subject otherwise positively known. “An undisturbed city,” for example, need not mean a city without elephants, chariots, horses or any relations whatever. It means a city free from particular calamities such as hostile attack, destructive seizures or burning. The same contextual principle applies to the word “without distinctions” used of Brahman.
+
+If this word is used without a valid convention or source, there is no need to invent a meaning for it. The lack of meaning would be a defect of the unauthorized expression, not of our interpretation. We have nothing to lose merely because another person's groundless speech is unintelligible. Thus ends the rejection of a featureless purport in common-reference sentences (98).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 98 — Qualities do not become each other's substrata**
+
+**Objection:** Suppose Devadatta is described as dark-complexioned and young. When the expression “young Devadatta” is used, youth qualifies the already dark-complexioned Devadatta. If the qualification is attached to the whole qualified expression, it appears to follow that youth must also qualify darkness, and that one quality becomes the substrate of another. Similarly, in “I saw young Devadatta,” would not the act of seeing extend to the qualifying properties just as it extends to Devadatta? It is safer, the objector claims, to relinquish every qualification and affirm a bare subject.
+
+**Reply:** In the statement “There is a pot on the ground,” everyone recognizes that the ground supports the pot; no one thinks that *groundhood*, the property belonging to the ground, supports the pot. One applies an assertion to just that aspect for which the stated relation is appropriate. In the same way, distinct qualities can belong to a single Devadatta without standing in the same substrate–attribute relation toward one another. The unity of their possessor does not make the qualities one.
+
+Nor does the singular grammatical form refute this. If the sentence communicates one bearer qualified in several ways, the singular number is exactly what one should expect. It would be inappropriate to force a dual or plural merely because the single individual has two or more qualities. Thus the ordinary grammatical evidence again favors a qualified thing.
+
+The commentator appeals both to the grammatical definition of common reference and to its explanation in earlier grammatical commentary. Words with distinct *pravṛtti-nimitta* — the respective grounds on which they apply — may signify one object. Their grounds are not thereby erased.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.98 — Many predicates can qualify one subject without mutual inherence**
+
+**Sanskrit mūla**
+
+> नानाधर्मप्रणाड्या बहुभ्रिपि पदैः धर्मिणोऽत्रैक्यासिद्धी  
+> नान्योन्याधारतैक्ये प्रसजत उचितज्ञापनैकप्रवृत्तेः ।  
+> बोध्ये निर्विशिष्टे, न च वचनभिदा तच्च सूत्रादिसिद्धम्  
+> तात्पर्यं च स्वरूपे क्वचिदपि न भवेन् निर्निमित्तेनुपाख्ये ॥ ९८ ॥
+
+**English translation of the verse**
+
+When, through many words operating by way of different attributes, the unity of the bearer is established, neither mutual dependence among the attributes nor their mutual identity follows, for language operates only to communicate the appropriate meaning. When one entity qualified by all of them is conveyed, difference of grammatical number creates no difficulty; this is established by grammatical sūtras and related authorities. Nor can language anywhere have its purport in a bare essence devoid of a ground of application and therefore incapable of designation.
+
+**English translation of the commentary**
+
+The preceding verse established that many co-referential predicates can qualify one bearer without dividing that bearer. A further objection is now considered: if several predicates all apply to one subject, do they apply successively or simultaneously?
+
+If successively, one might ask which attribute attaches first. With no special reason to privilege one, it might seem that the attributes themselves would begin to qualify one another, producing an unwanted mutual relation among them. If simultaneously, one might argue that their co-reference entails identity among the attributes themselves.
+
+Svāmi answers that the sentence does not teach that knowledge-hood qualifies truth-hood, or that truth-hood qualifies knowledge-hood. In **सत्यं ज्ञानम्**, what is conveyed is the unity of the entity qualified by truth and the entity qualified by knowledge: both expressions terminate in the same bearer.
+
+This becomes clear once the grammatical account of co-reference is properly understood. Words having different grounds of application converge on one referent. In sentence comprehension the hearer considers expectancy (*ākāṅkṣā*), semantic fitness (*yogyatā*), and proximity (*sannidhi*). An expression such as **अग्निना सिञ्चति**, “he sprinkles with fire,” fails because semantic fitness is absent. Where those conditions are satisfied, the words jointly produce cognition of one entity qualified in several ways. No mutual inherence of the attributes is required.
+
+The singular number is likewise unobjectionable. In **नीलम् उत्पलम्**, although blueness and lotus-nature are distinct, the qualified bearer is one, and singular agreement follows the unity of that bearer. This too is supported by grammatical theory.
+
+Finally, the claim that the sentence’s true purport lies in an absolutely unqualified essence is impossible. An entity with no ground of application would be as inexpressible as a hare’s horn. Neither primary signification, secondary indication, figurative usage, nor sentence-purport can operate with respect to sheer non-designatability. Linguistic purport must terminate in something knowable and expressible, namely a qualified entity.
+</details>

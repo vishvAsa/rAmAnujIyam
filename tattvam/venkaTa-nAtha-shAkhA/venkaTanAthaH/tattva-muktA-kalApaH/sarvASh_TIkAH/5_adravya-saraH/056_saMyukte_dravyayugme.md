@@ -295,3 +295,70 @@ title = "056 संयुक्ते द्रव्ययुग्मे"
 तस्मिन्न् एव काले [[विभक्त प्रतीतिर्|विभक्त-प्रतीतिर्]] अस्तीति ममापि समानम् [[इति भाव|इति भावः]] ॥  
 इति परोक्त-विभागमः[[??]] ॥ ५६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.416. Guṇa-sara, verse 56**
+
+**Mūla — Devanāgarī**
+
+> संयुक्ते द्रव्ययुग्मे सति समुपनतो यस्तु संयोगनाशः  
+> संग्राह्योऽयं विभागव्यवहृतिविषयस्सोऽपि तद्धेतुतस्स्यात् ।  
+> त्वन्निर्दिष्टे विभागे गतवति च सतोः स्याद्विभक्तप्रतीतिः  
+> भूयस्संयोगसिद्धौ कथमिति तु यथा त्वद्विभागान्तरादौ ॥ ५६ ॥
+
+**Translation of the verse**
+Where two formerly conjoined substances exist, the subsequent cessation of their conjunction is precisely what should be understood by the language of separation. That cessation can follow from the causes which terminate the connection, without an additional property of disjunction. If your distinct disjunction disappears but the substances are still called separated, why would that cognition persist when they join again? The same answer that you give for a later disjunction applies to our account.
+
+**Translation of Vedānta Deśika's commentary**
+He rejects disjunction (*vibhāga*) as a category entirely different from the destruction of conjunction. When two entities which had previously been conjoined cease to be conjoined, it is precisely that cessation which warrants the expression “separated.” The opponent may suggest that a special quality of disjunction must be introduced as the cause of the destruction of conjunction. Not so. The physical movement or other recognized causal operation already invoked to explain the terminating of the earlier connection can bring about that cessation; a new quality adds nothing. Another objection is that destruction, once it occurs, endures as the prior conjunction's having ended. If mere destruction constituted separation, the things would still be called separate even after a later reunion. Deśika turns the reasoning against the opponent. On the opponent's own theory, the separately postulated disjunction eventually ceases, but the destruction or cessation of that disjunction remains; why would this not then make the two objects appear divided even after they come together again? The objector replies that a later disjunction produces the later judgment of separation, whereas during an intervening reunion such a disjunction has not yet arisen. We answer likewise: during actual renewed conjunction, the positive fact of their reunion prevents a judgment of present separation. When that conjunction subsequently ceases, the judgment of separation is once again appropriate. The temporary absence of such a judgment during union, followed by its return, creates no greater difficulty for our account than for theirs. A separate disjunction-quality is therefore unnecessary.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 56 — Separation is not an additional quality**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> संयुक्ते द्रव्ययुग्मे सति समुपनतो यस्तु संयोगनाशः संग्राह्योऽयं विभागव्यवहृतिविषयस्सोऽपि तद्धेतुतस्स्यात् । त्वन्निर्दिष्टे विभागे गतवति च सतोः स्याद्विभक्तप्रतीतिः भूयस्संयोगसिद्धौ कथमिति तु यथा त्वद्विभागान्तरादौ ॥ ५६ ॥
+
+**English translation of the root verse:** When two substances that had been joined lose their conjunction, that loss is what the expression 'separation' can properly denote, and it has its own cause. If it is objected that, after a supposed separate category called division has itself ceased, the things are still perceived as divided, exactly the same question arises within the opponent's account concerning repeated joining and parting.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+Next comes the supposed quality *vibhāga*, disjunction or separation. Suppose two substances are at first in conjunction. When one of them moves away, their former conjunction ceases. The commentator says that this destruction of the earlier conjunction is sufficient to explain the ordinary expression 'they are separated'; there is no need for another independent quality called disjunction.
+
+The Vaiśeṣika objects that separation is the cause of the destruction of conjunction and cannot therefore be identical with that destruction. Its analysis proposes a precise series: first motion occurs; next disjunction arises; then the previous conjunction is destroyed; after that a further conjunction arises; finally the motion itself ceases. The reply invokes the maxim that if a cause can produce the later relevant effect, interposing an additional unproved causal entity is pointless. If the same motion can account for the termination of the earlier joining, the newly hypothesized quality disjunction has no necessary explanatory role.
+
+**Second objection:** Destruction (*pradhvaṃsa*) is held to endure once the original object is gone. If disjunction is merely the destruction of a former conjunction, would that destruction persist even when the two things are joined again, so that they would be simultaneously conjoined and separated? **Reply:** The opponent's own theory produces a parallel problem. On its account a produced disjunction also ceases; the destruction of that disjunction would then persist even after the substances rejoin. If the opponent explains that a later perception of separation concerns a newly produced disjunction distinct from the former one, precisely the same reply can be made concerning the loss of a newly occurring conjunction. Distinct occasions have distinct relational states and corresponding cessations.
+
+A position which can distinguish one disjunction from another cannot prohibit the same distinction between earlier and later conjunctions. Therefore no compelling reason has been given for treating disjunction as a further quality over and above the termination of a particular conjunction. The argument aims to preserve experienced changes while refusing an unnecessary enlargement of the categories.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.56 — Disjunction is the destruction of conjunction**
+
+**Sanskrit mūla**
+
+> सम्युक्ते द्रव्ययुग्मे सति यमुपनतो यस्तु सम्योगनाशः  
+> संग्राह्योऽयं विभाग व्यवहृतिविषयः सोऽपि तद्धेतुतः स्यात् ।  
+> त्वनिर्दिष्टे विभागे गतवति च सतोः स्यात् विभक्तप्रतीतिः  
+> भूयः संयोगसिद्धौ कथमिति तु यथा त्वद्विभागान्तरादौ ॥ ५६ ॥
+
+**English translation of the verse**
+
+When two substances have been conjoined, the destruction of that conjunction which subsequently occurs is what should be taken as the object of the usage “disjunction”; it arises from whatever cause produces that destruction. If one asks how the cognition “they are separated” can remain after the independently postulated disjunction has itself ceased, or how it is handled when conjunction later occurs again, the opponent faces exactly the same problem with his successive disjunctions. Hence no independent quality is required.
+
+**English translation of the commentary**
+
+The Naiyāyikas enumerate *vibhāga*, disjunction, as a separate quality parallel to conjunction. Svāmi denies the need for it. When two substances that were conjoined cease to have that conjunction, the destruction of the earlier conjunction itself is what ordinary usage calls their separation.
+
+Whatever motion or other cause the Naiyāyika regards as producing disjunction can instead be treated as producing the destruction of the previous conjunction. There is no need to insert a new entity between the cause and the resulting separated condition.
+
+The objection is that the destruction of a conjunction may continue to be spoken of even after circumstances change. If the two objects are later joined again, how can the earlier destruction of conjunction still explain the cognition of separation? Svāmi replies that the opponent who posits independent disjunctions faces the same temporal problem: an earlier disjunction can cease and another relation can arise. One must in either view identify the presently relevant state.
+
+When a new conjunction is present, the previous conjunction-destruction is no longer the present relational state that grounds the judgment “these are separated.” Thus nothing is gained by adding a separate quality of disjunction. The destruction of the relevant conjunction suffices.
+</details>

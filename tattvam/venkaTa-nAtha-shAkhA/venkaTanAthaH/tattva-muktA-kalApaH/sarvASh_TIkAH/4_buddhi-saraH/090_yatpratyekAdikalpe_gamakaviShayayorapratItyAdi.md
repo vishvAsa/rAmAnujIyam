@@ -318,3 +318,67 @@ title = "090 यत्प्रत्येकादिकल्पे गमक
 कथं तर्हि वाक्य-पद-वाक्यार्थ-पदार्थादिष्व् ऐक्य-बुद्धिर् इति [[चोद्य,|चोद्यं]]  
 पूर्वोक्त-न्यायेन समुदाय-विषयत्वेन परिहृतम् इत्य् आह — वाक्यादाव् इति ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.315. Buddhi-sara, verse 90**
+
+**Mūla — Devanāgarī**
+
+> यत्प्रत्येकादिकल्पे गमकविषययोरप्रतीत्यादिदोषात्  
+> बौद्धाश्शब्दाश्च बुद्धिं कतिचिदभिदधुर्वाक्यवाक्यार्थरूपाम् ।  
+> नैतद्बाह्येन बाह्यो विदित इति मतेर्बाधकोक्तेश्च साम्याद्वाक्यादावैक्यबुद्धेस्त्वनुकथितनयादन्यथासिद्धितश्च ॥ ९० ॥
+
+**Translation of the verse**
+Because individual and collective accounts of signifier and signified lead to difficulties of non-apprehension and the like, some Buddhists and grammarians call a cognition itself the sentence and its meaning. This is not defensible: there is the experienced cognition that an external object is known through an external word, and the dilemmas raised against external signifier and signified apply equally to the proposed cognition. The unity apprehended in sentences and their meanings can already be explained by the previously established account.
+
+**Translation of Vedānta Deśika's commentary**
+Having rejected the grammarian who understands the world as a modification of word-Brahman, as other thinkers understand it as a modification of cognition alone, the author now refutes those Buddhist and quasi-grammatical thinkers who maintain that nothing exists beyond a single cognition, appearing under the forms of sentence and sentence-meaning. Their doctrine is summarized with “Because of the difficulty.”
+
+The opponent divides the possibilities: does each verbal element individually denote an object, or does the whole collection denote it? If each element by itself conveys the meaning, the claim fails by deviation, since single letters do not ordinarily communicate the completed sentence meaning. If the whole conveys it, the opponent alleges a difficulty of indefinitely many elements. Similarly one may ask whether each part of a word signifies, or whether all its components must simultaneously possess significative power. On this basis the opponent argues that signifier and signified cannot be established, either being altogether unapprehended or being mistakenly apprehended. Some Buddhists and grammarians accordingly treat a single cognition as appearing under the two aspects of sentence and sentence-meaning. The first half of the verse presents this theory.
+
+The second half rejects it. Ordinary cognition presents the relation precisely as “An external object was understood by means of an external utterance”; the proposed theory contradicts that experience. Moreover its alternatives are just as destructive of the one cognition it admits. Is the cognition which supposedly constitutes sentence and meaning determinate or indeterminate? If indeterminate, ordinary linguistic practice cannot be explained. If determinate, the same determinate order may be admitted for external expressions and external meanings without turning them into modifications of cognition. There is no advantage in the idealist reconstruction.
+
+Finally the earlier explanation of unity in collective apprehension answers why people speak of one sentence, one word, one sentence meaning and so forth. This was the purpose of “In the sentence and the like.” Thus ends the rejection of making sentence and sentence-meaning mere appearances of cognition (90).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 90 — On the phrase “word is Brahman”**
+
+Texts that speak of “word as Brahman” are discussed. The author does not allow such an expression to overturn the recognized difference between conscious Brahman and an unconscious audible expression. Scriptural and traditional uses of *brahman* can vary according to context, grandeur, connection with the Supreme, and the object of the teaching. A phrase must be interpreted in accord with its intended scope and with established doctrine.
+
+If a word is described as bearing extraordinary sacred significance, that significance does not establish that every uttered sound is itself the ultimate consciousness. Nor does it prove the existence of an additional *sphoṭa*. The account of sacred verbal revelation and the account of phonetic sequence answer different questions. A passage venerating speech may be accepted without surrendering the difference between the signifying medium and what it reveals.
+
+The commentator also notes the use of *sphoṭa* in some traditional discussions as an expression for the clear manifestation of meaning through the letters. Where a poetic or technical term can be understood in this intelligible way, it should not be converted into evidence for an independently existing indivisible object whose presence has not been established.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.90 — The theory that cognition itself is both sentence and sentence-meaning**
+
+**Sanskrit mūla**
+
+> यत्प्रत्येकादिकल्पे गमकविषययोरप्रतीत्यादिदोषात्  
+> बौद्धाः शाब्दाश्च बुद्धिं कतिचिदभिदधुर्वाक्यवाक्यार्थरूपाम् ।  
+> नैतत् बाह्येन बाह्यो विहित इति मतेर्बाधकोक्तेश्च साम्यात्  
+> वाक्यादावैक्यबुद्धेस्त्वनुकथितनयादन्यथासिद्धितश्च ॥ ९० ॥
+
+**English translation of the verse**
+
+Because, when one analyzes the communicator and communicated object into individual or collective alternatives, difficulties such as non-apprehension arise, some Buddhists and grammarians declare a single cognition—*pratibhā*—to be both sentence and sentence-meaning. This too is untenable, because experience presents an external object as made known by an external word; because the objections raised against our view apply equally to theirs; and because the cognition of unity in a sentence and the like has already been otherwise explained.
+
+**English translation of the commentary**
+
+After rejecting the grammarian's external sphoṭa, Svāmi now rejects another theory shared by some Buddhists and grammarians: the claim that *pratibhā*, an internal cognition, alone appears as both sentence and sentence-meaning, while external words and objects are only imagined.
+
+Their motivation resembles the sphoṭa argument. Suppose one asks what precisely conveys the meaning. If one individual utterance of **गामानय**, “bring the cow,” were the complete meaning-bearer, other utterances of the same sentence should fail to convey it. If all tokens of the sentence together were the meaning-bearer, no hearer could apprehend them all. Similar problems are alleged concerning the object: if one individual cow alone were what the sentence means, cognition would fail in other cases; but no one can apprehend all cow-individuals at once. To avoid such alternatives, some say that only an internal flash of cognition, *pratibhā*, is real as both sentence and sentence-meaning.
+
+Svāmi replies that ordinary experience explicitly presents the opposite structure: an external object is known through an external word. We experience “I understood that object from this utterance.” Such experience cannot simply be set aside without a defeating cognition.
+
+Moreover, the same alternatives raised against external words and objects can be reformulated against the *pratibhā* theory itself. It therefore does not gain the claimed explanatory advantage.
+
+Finally, the cognition of one word or one sentence from many phonemes or words has already been explained in verse 87 through a unitary cognition directed toward an organized complex. Thus the unity of linguistic cognition is *anyathā-siddha*, explained otherwise, and supplies no reason to deny external words and objects. Both the distinct-sphoṭa theory and the doctrine that *pratibhā* alone is sentence and sentence-meaning are therefore rejected.
+</details>

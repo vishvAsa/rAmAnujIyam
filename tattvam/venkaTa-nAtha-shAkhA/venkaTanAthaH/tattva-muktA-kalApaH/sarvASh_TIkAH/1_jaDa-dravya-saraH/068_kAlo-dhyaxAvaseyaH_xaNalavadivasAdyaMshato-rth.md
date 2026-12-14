@@ -989,3 +989,150 @@ title = "068 कालोऽध्यक्षावसेयः क्षणल
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.68. Time is directly perceived**
+
+**Mūla — Devanāgarī**
+
+> कालोऽध्यक्षावसेयः क्षणलवदिवसाद्यंशतोऽर्थान्विशिंषन् साक्षाद्धीस्तत्तदर्थेष्विव भवति हि नः कापि कालान्वयेऽपि ।
+> तत्संयोगाः परत्वादय इति च ततोऽप्येष नैवानुमेयो नो चेन्न क्वापि लोकव्यवहृतिविषयोऽव्यक्तवत्स्यादनेहा ॥ ६८ ॥
+
+**Translation of the mūla**
+
+Time is directly apprehended as it qualifies objects through moments, small intervals, days, and the like. Just as we have direct awareness of particular objects, we also have an immediate cognition of their relation to time. Priority, posteriority, and similar features are relations of things to time and therefore cannot be the grounds from which time itself is inferred. Otherwise time would not be an object of ordinary discourse at all, like unmanifest primordial matter.
+
+**Translation of the author's commentary**
+
+The author earlier established that even a substance lacking colour can be perceived. He now determines, on the strength of ordinary experience, that time is perceived. The words “moments and so forth” indicate the manner of this perception: we apprehend an object as having remained for a moment, or as qualified by some other temporal measure. In a first cognition time may be determined as an instant; in recognition it may be apprehended as days or longer intervals.
+
+To reject the claim that time is merely inferred, the verse says “directly.” Since time is seen as a qualifier within our immediate cognitions, making time an object known only inferentially would, by parity with the Sautrāntika argument, lead to all the other objects of those cognitions being only inferred. Moreover, there is no independent inference of time from priority and posteriority. Those who deny time explain these through particular cognitions associated with solar movements and other conditions; those who accept it explain them as relations to time conditioned by those features. As will be established in the discussion of non-substances, no further property independently observed or postulated can furnish the required inference. The verse adds an unwelcome consequence: ordinary people do not first infer that time exists from the marks of priority and posteriority and only afterward employ descriptions qualified by time. If time were such an inferred entity, it would be known only through scripture, like unmanifest matter, and not form part of the commonplace experience presupposed by daily speech.
+
+An objection claims that, according to all schools, the immediate perception of ordinary people without an act of recognition is confined to what is presently existing. It cannot include the past and the future; but the opponent sees no “present” distinct from those temporal relations. How, then, can time be perceptible? The answer begins by asking whether the opponent experiences the cognition of presentness at all. If not, usages such as “I see this” become impossible. If the cognition occurs but is without an object, it opposes the ordinary functions of knowledge and the principle that cognition has a proper object. If it has only an imagined object, imagination presupposes some previously established exemplar somewhere. The present must therefore be established in some case.
+
+Perhaps presentness is observed in colours and other things and is subsequently projected upon time. But a Buddhist who regards colours as only an instantaneously perishing succession has difficulty finding a “present” that is distinguishable from past and future even in that succession. If presentness can be established there, it may equally be established with time. Moreover, a denier of time cannot coherently maintain that the projection is made *onto time*. A projection without a basis would open the way to Madhyamaka arguments. On the doctrine of enduring things, however, presentness can be established in temporal relations just as it is in colours and other things.
+
+An objection says that the presentness of a colour is its relation to the present time, and time cannot stand in such a relation to itself. But this answer already uses time's presentness to account for the presentness of colour. Several verses elaborate:
+
+> वर्तमाननिषेधे च भवित्री विश्वनिह्नुतिः ।
+> न पतति भविष्यद्वा प्रत्यक्षविषयोऽस्ति नः ॥
+
+“If presentness is denied, the whole world will be denied; what is past or future is not an ordinary object of direct perception for us.”
+
+> वर्तमानभ्रमश्चात्र तत एव न सिध्यति ।
+> पौर्वापर्यातिरिक्ता तु दुस्त्यजा वर्तमानता ॥
+
+“For that very reason the appearance of presentness cannot simply be classed as erroneous. Presentness, different from mere earlier and later, cannot be discarded.”
+
+> अतीतागामिधीरेव वर्तमानतिर्यदि ।
+> भूतभाविसमस्ताप्त्या न शोकादिसमुद्भवः ॥
+
+“If the cognition of presentness were simply a cognition of past and future, their indiscriminate assimilation would prevent the arising of grief and similar experiences.”
+
+> पूर्वापरत्वसंभेदे वर्तमानमतिर्यदि ।
+> त्रिकालस्थेऽपि तत्सिद्धेः क्वातीतागामिता भवेत् ॥
+
+“If present cognition consisted in combining earlier and later, that combination could apply even to what exists in all three times; where, then, would pastness and futurity remain?”
+
+> प्रारब्धश्चासमाप्तश्च वर्तमानो य उच्यते ।
+> व्यापारसमुदायोऽसौ विवक्षितफलावधिः ॥
+
+“When an activity is said to be present because it has begun but is not finished, it is a complex of operations considered up to its intended result.”
+
+> तत्रापि क्षणभेदेन नष्टत्वादिविकल्पतः ।
+> वैवक्षिकमिहान्यच्च वर्तमानत्वमक्षतम् ॥
+
+“Even there, through the distinction of instants and the alternatives of cessation and the like, a further context-dependent sense of presentness remains valid.”
+
+Another suggestion identifies presentness with the *prior absence of destruction* of an existent thing. If objects qualified by such a condition are visible, why should time, whether existent or nonexistent, itself be seen? The reply is that time's nonexistence has already been excluded. Once time is admitted, the ordinary treatment of before, after, and simultaneously naturally proceeds from perceiving objects in relation to it.
+
+Moreover, if “existence” in the proposed definition already means presentness, saying that presentness is the prior absence of destruction of something existent merely repeats presentness in the definition. If “existence” instead means being established by a means of knowledge, the prior absence of destruction is just the corresponding counterpositive's condition: persons with special knowledge could then apprehend even things of all three times as present through that aspect. Presentness must consequently be another feature, known in association with time.
+
+Nor may one define it as mere relation to the conditions that delimit present time; then the condition itself would lack presentness and be classified as nonpresent. If the conditions alone account for every usage, there would be no need for the rival's unperceived time. Here ends the proof that time is directly apprehended.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 68 — Time is known by perception, not inference alone (scans 92–93)**
+
+The Vaiśeṣika holds that time, as a substance, is beyond perception and has to be inferred. Against this view the commentator points to ordinary expressions: “It happened in a moment,” “It will take a day,” and similar judgments. In these utterances a moment, a *lava*, a day, and so forth serve as qualifying determinations of the acts and objects being discussed. They distinguish one action from another, and therefore time itself enters ordinary cognition as a perceptible qualification.
+
+Consider the familiar judgment “a blue pot.” Its blueness qualifies the pot and distinguishes it from a red pot. A qualifier's function is to delimit and distinguish. Correspondingly, when someone speaks of an act accomplished in a moment, the temporal qualification marks it off from an act requiring a whole day. Such recognition is not a mere conclusion drawn from an unseen cause. It occurs in the ordinary apprehension of the action itself.
+
+It is objected that fire too may be presented as a qualification in a judgment such as “the mountain possesses fire,” although the fire may have been reached by inference from smoke. Consequently, the presence of a qualifying term does not prove that its referent is perceived. The reply is that our cognition of a presently existing pot involves awareness not only of the pot but also of its *present existence*. We perceive the pot as existing *now*; its relation to the present time is grasped in the very occasion of perception. To allow perception of the pot while insisting that the present time apprehended together with it can only be inferred is unjustified.
+
+Differences in age or temporal priority and posteriority do not overthrow this conclusion. An elder brother is described as temporally prior, a younger brother as later. What grounds the distinction is the different degree or span of their connection with time. Someone without knowledge of their births may infer these differences; parents, however, may know the relevant intervals directly. The fact that one observer sometimes infers a thing does not prove that the thing can never be perceived. Fire inferred from smoke can also be perceived directly. Time is likewise sometimes inferred, but it is not merely inferable.
+
+If time could nowhere be encountered in perception or ordinary experience, it would stand outside practical dealings in the way that unmanifest primordial nature does. Yet judgments involving time occur among all people, including those without philosophical education. This widespread practical cognition is a further reason to accept time as perceptible. Thus verse 68 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.68 — Time Is Directly Perceived, Not Merely Inferred**
+
+**Mūla**
+
+> कालोऽध्यक्षावसेयः क्षणलवदिवसाद्यंशतोऽर्थान् विशिंषन्  
+> साक्षाद्धीस्तत्तदर्थेष्विव भवति हि नः कापि कालान्वयेऽपि ।  
+> तत्संयोगाः परत्वादय इति च ततोऽप्येष नैवानुमेयः  
+> नो चेत् न क्वापि लोकव्यवहृतिविषयोऽव्यक्तवत्स्यादनेहा ॥ ६८ ॥
+
+**Translation of the verse**
+
+Time is knowable through direct perception: by its portions, such as instants, *lavas* and days, it qualifies things. We have immediate cognition of their connection with time, just as we directly know the things themselves. Further, priority and the like are connections with time; hence time is not merely something to be inferred from them. Otherwise time would not anywhere be an object of everyday dealings, but would resemble the unmanifest.
+
+**Translation of the commentary**
+
+In the previous verse Svāmi demonstrated that time is eternal. In this verse he teaches that time is perceived directly. The logicians say that time is imperceptible. Svāmi rejects that doctrine.
+
+Time is perceptible. Whenever we directly perceive objects, we apprehend them as existing in the present. The objects themselves and the time appearing as a qualification (*viśeṣaṇa*) of them are distinct. If time and those objects were not distinct, why would the one appear as a qualification and the other as what is qualified (*viśeṣya*)? One might say that the movements of the sun (*sūryaparispanda*) are the limiting conditions of time, and that through association with them objects appear to be present (*vartamāna*); therefore time itself need not be perceived. But then the movement (*kriyā*) of the sun itself must be perceived as “occurring now.” One would have to invent a further limiting adjunct to explain *that* presence, and so on without end. This is the fallacy of infinite regress (*anavasthā*).
+
+Moreover, objects are apprehended as qualified by instants, days, months and other divisions of time. These divisions differentiate objects from what has already passed and what is still to come. Just as in the cognition **नीलो घटः**, “a blue pot,” blueness appears as a qualification of the pot, time appears as a qualification of the objects cognized. We directly experience expressions and cognitions such as **अयं घटः**, “this is a pot”; **सन् घटः**, “a presently existing pot”; **इदानीं घटः**, “a pot now.” In these, time is apprehended as a qualification of the pot.
+
+Svāmi also examines whether the present must be admitted as a distinct temporal mode. Detailed discussions occur in commentaries on Nyāya and in Buddhist texts. After examining them he explains in his commentary that the present should be recognized as distinct from past and future.
+
+**Objection.** Time is inferred, not perceived. We infer it from priority (*paratva*, being older) and posteriority (*aparatva*, being younger).
+
+**Reply.** Priority and posteriority are not separate qualities; they are relations to time. Connection with a larger number of temporal limiting conditions is called *paratva*, and connection with fewer such conditions is *aparatva*. If these priority and posteriority relations are perceived, time too is perceived. Ordinary people do not, as a practical matter, first conduct an inference to establish time before speaking and acting with reference to it. If time could not be directly known, it would have to be known only from scripture, like the unmanifest primordial *prakṛti*, which is beyond sense perception. That conflicts with lived experience.
+
+Here Svāmi establishes that the present is distinct from both past and future. I present the verses cited in that discussion:
+
+> वर्तमाननिषेधे च भवित्री विश्वनिह्नुतिः ।  
+> न ह्यतीतं भविष्यद्वा प्रत्यक्षविषयोऽस्ति नः ॥
+
+“If the present is denied, denial of the whole world follows: neither the past nor the future is an object of our direct perception.” Its meaning is that rejecting the present compels one to deny the world as perceptually known. What would remain would be past and future entities, neither of which is now directly perceived. Therefore no worldly thing would be directly perceived.
+
+> वर्तमानभ्रमश्चात्र तत एव न सिद्ध्यति ।  
+> पौर्वापर्यातिरिक्ता तु दुस्त्यजा वर्तमानता ॥
+
+“Nor can an illusion of the present be established here for that very reason: presentness, distinct from being earlier and being later, cannot be discarded.” If the present were nonexistent and its appearance were merely an illusion, what appeared illusorily would need some genuine counterpart elsewhere. Therefore a present distinct from past and future must be admitted.
+
+> अतीतागामिधीरेव वर्तमानमतिर्यदि ।  
+> भूतभाविसमस्ताप्त्या न शोकादिसमुद्भवः ॥
+
+“If cognition of the present were merely cognition of past and future, then, by apprehending the totality of what was and will be, grief and similar states would not arise.” If the cognition of something present were wholly cognition of past and future things, knowledge of present things would encompass knowledge of both of those classes. All things would then be known, and sorrow and similar conditions could not arise. After all, grief, delusion and the like do not arise in an omniscient being.
+
+> पूर्वापरत्वसंभेदे वर्तमानमतिर्यदि ।  
+> त्रिकालस्थेऽपि तत्सिद्धेः क्वातीतागामिता भवेत् ॥
+
+“If the cognition of the present is merely a conjunction of earlier and later, then, since that conjunction could be established throughout all three times, how could pastness and futurity be distinguished?” If the present were nothing more than the joining of past and future, there would be no independent present between them. Such a conjunction would continue in relation to things in all three times, making everything “present” and leaving no meaningful distinction of past and future.
+
+> प्रारब्धश्चाऽसमाप्तश्च वर्तमानो य उच्यते ।  
+> व्यापारसमुदायोऽसौ विवक्षितफलावधिः ॥
+
+“What is called presently occurring is an aggregate of activities already begun but not yet completed, extending to the particular result intended.” In a process such as cooking, the series of actions directed toward the intended result—the food becoming properly cooked—is called a present activity until completion. Other commentators similarly define the ongoing process as **उपक्रमप्रभृति अपवर्गपर्यन्तम्**, “from the beginning of the undertaking until its completion.”
+
+> तत्रापि क्षणभेदेन नष्टत्वादिविकल्पतः ।  
+> वैवक्षिकमिहान्यच्च वर्तमानत्वमक्षतम् ॥
+
+“Even there, since successive instants differ and the previous portions undergo destruction and the like, another, context-dependent sense of presentness remains valid.” In a series, earlier activities cease at every moment, while later activities are yet to arise; individual stages may therefore be termed past, present or future in relation to others. Although the activity-series as a whole is presently continuing, within it there are prior and later stages. Past and future are meaningfully ascribed to the individual stages with reference to other stages.
+
+If the whole series is taken together as one action, all its components belong to that process called “present.” The point is thus that individual moments have presentness in the primary sense, while the entire continuing series has presentness by reference to the chosen whole.
+
+I have given the meanings of these verses only very briefly, because a general understanding of time is all that is necessary here for knowledge of our established doctrine.
+
+**Syntactical explanation.** **कालः क्षणलवदिवसाद्यंशतः**, time, through its subdivisions such as instants, *lavas*, days and months (*lava* is a small unit of time), **अर्थान् विशिंषन्**, qualifies objects; **अध्यक्षावसेयः**, it is therefore knowable by perception. **तत्तदर्थेषु इव**, just as in the case of particular objects and their qualities; **कालान्वयेऽपि**, when they are related to time; **क्वापि साक्षाद्धीः हि नः भवति**, we sometimes have immediate cognition, as in “a pot exists now.” **तत्संयोगाः परत्वादयः**, priority and the like are simply relations to time; **ततोऽपि एषः नैव अनुमेयः**, hence time does not need to be established only through an inference from such relations. **नो चेत्**, if this were not granted, **अनेहा अव्यक्तवत् क्वापि लोकव्यवहृतिविषयो न स्यात्**, time would, like unmanifest *prakṛti*, never become an object of ordinary worldly usage and would have to be known through scripture alone.
+</details>

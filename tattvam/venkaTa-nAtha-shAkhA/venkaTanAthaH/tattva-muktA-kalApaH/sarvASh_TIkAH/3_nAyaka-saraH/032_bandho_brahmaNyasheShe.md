@@ -453,3 +453,103 @@ title = "032 बन्धो ब्रह्मण्यशेषे"
 भूतेन्द्रिय-चैतन्य-वाद-समो ऽयं पक्ष इति च भावः ॥ ३२ ॥  
 इति ब्रह्मण औपाधिक-जीव-भाव-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.177. Nāyaka-sara, verse 32**
+
+**Mūla — Devanāgarī**
+
+> बन्धो ब्रह्मण्यशेषे प्रसजति स यदोपाधिसंयोगमात्रात्  
+> सादेश्याच्चेदुपाधौ व्यभिचरति भवेद्बन्धमोक्षाव्यवस्था ।  
+> अच्छेद्ये च्छेदनादिर्विहत उपधिभिर्न स्वतोंऽशस्तवास्मिन्नोपाधिर्जीवतामप्यनुभवितुमलं ब्रह्मरूपोऽप्यचित्त्वात् ॥ ३२ ॥
+
+**Translation of the verse**
+
+If bondage results merely from the conjunction of Brahman with an adjunct, the whole of Brahman would be bound. If it depends instead on the portion spatially associated with the adjunct, that association varies as the adjunct moves, and bondage and release would lose their fixed subjects. Cutting off a portion of what cannot be divided is impossible; the supposed part cannot be intrinsic to Brahman on this theory. Nor can the adjunct, even if called Brahman, experience being a living self, since it is insentient.
+
+**Translation of Vedānta Deśika's commentary**
+
+The opponent defines a living self as Brahman restricted by a qualifying adjunct. Several interpretations of that statement are possible. Does it mean (1) Brahman itself, merely qualified by conjunction with an adjunct; (2) a spatial portion separated by delimitation, like space within a pot; (3) a portion actually cut off, like water drawn into a jar; (4) a partial separation like the split tip of a piece of timber; (5) a naturally existing part of Brahman whose distinction is merely made manifest by contact with an adjunct; or (6) a part whose very dimensions are restricted by the adjunct, like the portion of earth enclosed in a pot? The author considers all six.
+
+Against the first he says “bondage.” If connection with an adjunct qualifies Brahman itself, no eternally liberated divine part can be separated from what is affected; nor can there be a definite distinction between bound and liberated subjects. The second alternative is represented by “through spatial association.” As the adjunct moves, the portion of space it delimits changes, just as the space inside a moving pot is not an unchanging individual section of the all-pervasive sky. There could then be no fixed individual self who remains bound or is liberated: bondage would arise irrespective of karma, while liberation would arise without regard to the knowledge appropriate at the relevant time.
+
+The objector cites the remembered statement:
+
+> आकाशमेकं हि यथा घटादिषु पृथग्भवेत् । तथात्मैकोऽप्यनेकस्थो जलाधारेष्विवांशुमान् ॥
+
+‘As one space appears separately within pots and the like, so the single self appears in many places, like the sun in bodies of water.’
+
+This can be understood in a different manner. Space has parts, like earth and other elements, as shown by the account of their fivefold combination. Although such parts are of a similar kind, their relations to different pots and other containers may differ; similarly the selves may be distinguished through their relation to divine, human, and other bodies, without becoming sections of one indivisible self. Even if the statement is taken as referring to the Supreme Self, its intention is the absence of modification caused by contact with things, not the denial of real distinctions. This has been explained in the sūtra and commentary concerning increase and decrease and should be considered there.
+
+Similarly the text:
+
+> एक एव हि भूतात्मा भूतेभूते व्यवस्थितः । एकधा बहुधा चैव दृश्यते जलचन्द्रवत् ॥
+
+‘The single inner self abides in each being and is seen as one or many, like the reflected moon in water,’
+
+is settled by this account. The saying about liberation:
+
+> घटध्वंसे घटाकाशो न भिन्नो नभसो यथा ।
+
+‘When the pot is destroyed, the pot-space is not different from the sky,’
+
+indicates the removal of distinguishing conditions imposed by adjuncts. It cannot mean that pot-space newly becomes identical in substance with space itself, because it already is space while the pot remains. Nor can it mean becoming identical with the space outside the pot, since even the pot's destruction does not entail such a new identity. Attaining similarity cannot establish literal oneness; indeed the distinction between things is presupposed in a statement of similarity.
+
+The third and fourth alternatives are answered by “in what is incapable of being cut”: genuine cutting or splitting cannot occur in an indivisible Brahman. The fifth abandons the opponent's own doctrine by recognizing intrinsic parts. The sixth contradicts the distinction between sentient and insentient, because the adjunct regarded as a restricted portion of Brahman would be unconscious and incapable of having the experience of an individual self. Such a theory falls into a form of materialist doctrine which derives consciousness from the elements or organs. Thus ends the refutation of the view that Brahman becomes individual selves merely through limiting adjuncts (verse 32).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 32 — Association, proximity, and division fail as accounts of individual bondage (scans 217–218)**
+
+The author examines possible relations between Brahman and the adjunct more closely. **First**, if bondage results from the mere conjunction of Brahman and the adjunct, the conjunction concerns Brahman itself. The consequence ought to be bondage of the undivided Brahman, not of a delimited portion or separately existing individual. **Second**, if bondage is said to concern Brahman only **where a limiting adjunct is present**, spatial proximity becomes decisive. But the bodies serving as adjuncts move from place to place. Brahman at the former location would cease to have that adjunct and be liberated, while Brahman at the new location would become bound. Bondage and liberation would continually shift among places, producing a disorderly succession of liberated and bound 'parts' of an indivisible reality.
+
+**Third**, if an adjunct physically cuts or separates Brahman into individuals, it contradicts the admitted indivisibility of Brahman. If Brahman is claimed to have naturally distinct parts which associate with different adjuncts, the theory has again abandoned the denial of parts. The alleged limiting conditions cannot accomplish actual severance of what is wholly unseverable.
+
+**Fourth**, perhaps the insentient adjunct, considered in some relation of nondifference with Brahman, should itself be identified as the individual. That cannot work because the adjunct is admitted to be **insentient**, while an individual self is a conscious experiencer. A merely material adjunct does not acquire sentience by being described in a formula of difference-and-nondifference. None of the proposed relations establishes the required set of distinct, genuinely experiencing selves while preserving an utterly unmodified universal Brahman. Thus the explanation of selfhood through such adjuncts is defective. Verse 32 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.32 — Six possible ways of identifying the jīva with Brahman under an upādhi all fail**
+
+**Sanskrit mūla**
+
+> बन्धो ब्रह्मण्यशेषे प्रसजति, स यदोपाधिसंयोगमात्रात्  
+> सादेश्याच्चेत् उपाधौ व्यतिचरति भवेद् बन्धमोक्षव्यवस्था ।  
+> अच्छेद्ये छेदनादिर्विहित उपाधिभिर्न स्वतोंऽशस्तवास्मिन्  
+> नोपाधिर्जीवतामप्यनुभवितुमलं ब्रह्मरूपोऽप्यचित्त्वात् ॥ ३२ ॥
+
+**English translation of the verse**
+
+If bondage arises merely from conjunction with an upādhi, bondage would belong to undivided Brahman as a whole. If it belongs only to the region coextensive with the upādhi, then as the upādhi moves, the distinction between bondage and liberation would move with it. If the upādhi is said actually to cut or divide Brahman, that contradicts Brahman's indivisibility; nor, on your view, does Brahman possess naturally differentiated parts. And the upādhi itself cannot become the jīva, for even if it is taken as non-different from Brahman, it remains insentient.
+
+**English translation of the commentary**
+
+In the *Samanvayādhikaraṇa* of the *Śrībhāṣya*, Bhāskara's position is refuted. Following that line of reasoning, Svāmi here considers various possible accounts of the jīva's nature within Bhāskara's doctrine and rejects them.
+
+Bhāskara says that Brahman associated with an *upādhi* is the jīva. Six alternatives may then be distinguished:
+
+1. Is the jīva simply Brahman in conjunction with the upādhi?
+2. Is it a region of Brahman delimited by the upādhi, like the portion of space enclosed by a pot?
+3. Is it a portion of Brahman separated off by the upādhi, like water separated from a pond by a pot or vessel?
+4. Is it a portion of Brahman actually cut or divided by the upādhi, like a small piece cut from a tree?
+5. Is it a naturally existing part of Brahman whose distinction becomes manifest through association with an upādhi?
+6. Or is the upādhi itself the jīva?
+
+The first alternative fails because, if merely being connected with the upādhi makes Brahman a jīva, then bondage and saṃsāra attach directly to Brahman's very nature.
+
+The second fails because, if the jīva is merely the region of Brahman delimited by an upādhi as pot-space is delimited by a pot, then when the upādhi moves away, the previously delimited region of Brahman would become liberated and the newly occupied region would become bound. Bondage and liberation would thus be determined by the movement of an adjunct rather than by karma, contradicting the accepted doctrine.
+
+The third and fourth alternatives also fail. Brahman cannot be severed or cut into pieces. Scripture does not permit *chedana-karmatva*, being an object of cutting, in Brahman.
+
+The fifth fails because scripture establishes that Brahman has no constituent parts. To posit natural parts in Brahman is contrary to scripture.
+
+The sixth fails because the upādhi, even if one tried to say that it is in some sense non-different from Brahman, is insentient. Being insentient, it cannot itself be the conscious jīva.
+
+Thus all six alternatives collapse. The details may be studied in the *Śrībhāṣya* and related works.
+</details>

@@ -376,3 +376,116 @@
 तथा योगी च शास्त्रेण केवलेन प्रसिध्यतु ॥  
 इति योगि (इत्य् अयोग्य १) प्रत्यक्षानुमान-[[मङ्गः|भङ्गः]] ॥ ३७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.262. Buddhi-sara, verse 37**
+
+**Mūla — Devanāgarī**
+
+> प्रत्येकं ह्यक्षवेद्यं प्रतिनियततया सर्वलोकप्रसिद्धं  
+> काकोलूकादिकानामपि निजविषये ह्यैक्षि चक्षुःप्रकर्षः ।  
+> मान्यालव्यालपूर्वेष्वपि खलु रसनास्पर्शनादिक्रमात् स्या-  
+> दक्षस्यानैक्यमात्रं स्थितविषयमतस्त्वक्पिपासादिवाक्यम् ॥ ३७ ॥
+
+**Translation of the verse**
+
+Everyone knows that each sense has its own determinate class of objects. Even in crows, owls and the like, superior sight is observed only within the proper sphere of sight. In creatures such as the mānyāla and the serpent, apparent confusion of sensory functions arises merely from senses and their locations being united in unusual ways; their objects remain fixed. Expressions such as “the skin thirsts” must be understood accordingly.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author elaborates the preceding point with “Each.” The eyes and the other faculties are recognized by the definite ranges of their respective objects, and their activity is likewise so regulated. The mind must also be accepted as concerned with its own determinate sphere; that is in fact observed. Its independent capacity is found in relation to the self and related inner contents, while in dealing with external things it functions with the assistance of other senses. In regard to atoms, unseen merit and demerit, and similar super-sensuous matters, even such assistance is unavailable, since these are beyond the senses. The mind's autonomous competence regarding the self and its cognitions consequently cannot be extended without argument to external objects. The author adduces evidence for this with “Known to everyone.”
+
+The opponent replies that senses sometimes exceed their usual range. A crow sees at a great distance; an owl and similar animals perceive things even in darkness. A sufficiently perfected mind might therefore come to apprehend things normally outside its sphere. The answer is “Crows.” Even the heightened power of the eyes of crows and other animals does not transgress the eyes' proper objects: it apprehends colour and things possessing colour, or what inheres in one and the same object along with colour. A crow does not taste through its eyes, nor does an owl smell through its eyes.
+
+What, then, of creatures in which the functions of sense organs seem mingled? It is said that the *mānyāla* takes in and expels material through the mouth, while a serpent apparently sees and hears by the same organ. The author replies “In mānyālas.” Here the organs or functions are differently co-located, as taste and touch may occupy the same bodily site or as speech and excretion, sight and hearing can exhibit a location shared in an unusual way. It is not a case of one sense performing the distinctive task of another. The respective ranges of sensory operations are therefore not crossed.
+
+The point is summarized in a verse:
+
+> धर्मादिविषयत्वं तु मनसो यद्विशिष्यते ।  
+> चक्षुरादेस्तथाभावो नेष्यते केन हेतुना ॥
+
+“If the mind is singled out as capable of apprehending dharma and the like, on what ground should the same capacity not be ascribed to the eye and other faculties?” The analogy with the restricted eye thus blocks the alleged extension of the mind to such objects.
+
+Why then do great devotees say:
+
+> त्वक् च दृक् च निपिपासति जिह्वा विह्वला श्रवणवत् परवृत्तौ ।  
+> नासिका त्वयि करीश तथेति प्राप्नुयां कथमिमां स्विदवस्थाम् ॥
+
+“O Lord of the elephant, my skin and eyes thirst; my tongue, like my hearing, is overwhelmed in its longing to turn toward you; likewise my nostrils. How might I attain such a state?”
+
+Such language expresses a yearning to experience everything immediately through cognition in its natural, unrestricted condition, without dependence on the usual limited operations of the senses. It does not claim that ordinary senses really begin to perform each other's particular functions. The saying “He sees without eyes and hears without ears” concerns the Supreme and his knowledge which does not depend on instruments. Uncontracted knowledge of a liberated self is also free of such instrumental dependence.
+
+The conclusion is this. If yogic perception is established by a valid means of knowledge, it is established through śruti, smṛti and purāṇa, not by the proposed inference: that inference fails because the supposed universal conclusion is otherwise explainable, and because it cannot evade the parallel challenge concerning sight and the other senses. The author had already stated this. Another verse expresses the conclusion:
+
+> यथौपनिषदस्त्वीशो नानुमानेन सिध्यति ।  
+> तथा योगी च शास्त्रेण केवलेन प्रसिध्यतु ॥
+
+“As the Lord of the Upaniṣads is not established through inference, so too let the yogin be established through scripture alone.” Thus concludes the refutation of inference intended to establish yogic perception (verse 37).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 37 — The senses retain their respective fields even in extraordinary cases**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> प्रत्येकं ह्यक्षवेद्यं प्रतिनियततया सर्वलोकप्रसिद्धं काकोलूकादिकानामपि निजविषये ह्यैक्षि चक्षुःप्रकर्षः । मान्थालव्यालपूर्वेष्वपि खलु रसनास्पर्शनादिक्रमात् स्यादक्षस्थानैक्यमात्रं स्थितविषयमतस्त्वक्पिपासादिवाक्यम् ॥ ३७ ॥
+
+**English translation of the root verse:** The determinate domain of each sense is recognized by everyone. Even when the sight of crows or owls is exceptionally keen within its own range, that acuity does not turn sight into taste or touch. Similar observations concern the enhanced organs of other creatures. Expressions suggesting that a faculty tastes or thirsts are explained by the relevant bodily locations and established sensory functions, not by a universal interchangeability of the senses.
+
+
+
+The opponent appeals to animals and other exceptional instances. Crows and owls discern things under conditions in which human eyes fail; snakes are described as hearing through their eyes; bats are associated with surprising arrangements of bodily functions. Why should one not infer that a sufficiently developed eye could apprehend all the qualities accessible to the other senses?
+
+**Reply:** Greater acuity does not abolish the distinction among sense capacities. The owl's eye still apprehends visible form; it does not cease being an eye and become a universal organ. The same bodily location may house more than one faculty. A tongue has the organ of taste, but it also has the organ of touch: when sugar is placed on the tongue, sweetness and hardness are apprehended through the respective faculties, even though their bodily location is shared. Likewise, an unusual animal may have different functional organs associated with one bodily region. The coincidence of place does not entail the identity of sensory functions.
+
+Expressions from devotional poetry in which the eyes or skin “drink” the Lord's sweetness also do not overturn this determination. A hearer is said to “drink” the nectar of music, without the ear literally becoming a tongue. Such expressions convey the enjoyment or satisfaction given by the corresponding object. If the devotee wishes every sense to rejoice in the experience of the Lord, this need not imply that sight literally performs the task of taste. The respective domains of the faculties therefore remain intelligible in ordinary and extraordinary cases.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.37 — Each sense has its determinate domain**
+
+**Sanskrit mūla**
+
+> प्रत्येकं ह्यक्षवेद्यं प्रतिनियततया सर्वलोकप्रसिद्धम्  
+> काकोलूकादिकानामपि निजविषये ह्यैक्षि चक्षुः प्रकर्षः ।  
+> मान्थालव्यालपूर्वेष्वपि खलु रसनास्पर्शनादि क्रमात् स्यात्  
+> अक्षस्थानैक्यमात्रं, स्थितविषयम् अतः त्वक्‌पिपासादिवाक्यम् ॥ ३७ ॥
+
+**English translation of the verse**
+
+It is universally known that what is apprehended by each sense is apprehended according to a determinate restriction. Even in crows, owls, and the like, superiority of sight is observed only within the proper field of sight. In bats, serpents, and similar creatures too, taste, touch, and other faculties retain their respective order; at most there is identity of the bodily location of more than one organ. Therefore statements such as the skin's “thirsting” to perform another sense's function presuppose, rather than abolish, the established restriction of sensory domains.
+
+**English translation of the commentary**
+
+The preceding verse argued that each sense has a restricted range of objects and that the mind therefore cannot simply apprehend everything. This verse elaborates that principle.
+
+The eye and other senses apprehend only determinate classes of objects such as color, taste, and so forth. Their mutual distinction is itself grounded in this restriction. If no restriction existed, a single sense could apprehend every kind of object and there would be no need for multiple senses.
+
+The mind directly apprehends the self's cognition and internal states such as pleasure and pain. External objects are known by it only with the assistance of the external senses. Atoms and other external entities beyond the range of the senses are not thereby made direct objects of those senses. Merit belonging to oneself or another person is similarly not an ordinary perceptual object.
+
+The opponent cites animals with exceptional faculties. A crow or owl sees things that human beings may not see. Why then could not a yogin's mind apprehend what an ordinary mind cannot?
+
+The answer is that crows and owls still see only things belonging to the proper domain of sight. Their eye does not apprehend odor. An extraordinary degree of acuity does not alter the kind of object to which the faculty is naturally related. So too heightened mental capacity does not make merit and demerit ordinary objects of the mind.
+
+The opponent next says that in a serpent the eye seems also to function as an ear, while in a bat a bodily organ may appear to perform more than one role. Does this not show that sensory domains are not fixed?
+
+The reply is that in such creatures more than one sensory faculty may occupy the same bodily location. That is all. One sense does not literally become another sense or take over an alien object-domain. Identity of physical location must not be confused with identity of faculty.
+
+The opponent then cites Kūratāḻvān's verse from the *Varadarāja-stava*:
+
+> त्वक् च दृक् च निपिपासति जिह्वा विह्वला श्रवणवत् परवृत्तौ ।  
+> नासिका त्वयि करीश! तथेति प्राप्नुयां कथमिमां स्विदवस्थाम् ॥
+
+“The skin and the eye thirst to drink [Your beauty]; the tongue, overwhelmed, longs like the ear to function in another's sphere; the nose likewise, O Lord of Hastigiri! How shall I attain such a state in relation to You?”
+
+Does this not imply that one sense can enter the sphere of another?
+
+No. The very force of the prayer presupposes the ordinary restriction of the senses. The Ācārya's intense devotion cannot bear that limitation and therefore longs to experience the Lord through every sense in every possible manner. He prays for an extraordinary mode of direct realization such as the liberated possess through expansion of knowledge, not because ordinary senses lack fixed domains. The passage therefore confirms, rather than disproves, the normal restriction.
+
+If yogic perception of merit and similar entities were scripturally taught, then it would be accepted on the authority of śruti, smṛti, and Purāṇa. But inference does not independently establish that a yogin directly perceives such things. The inference either fails to prove the special yogic perception or could be paralleled by absurd inferences claiming that merit is visible to someone's eye. As Īśvara is established as such only through śāstra rather than by an autonomous inference of this type, so too any genuine yogic cognition beyond ordinary sensory limits must rest on scriptural authority rather than on this defective proof.
+</details>

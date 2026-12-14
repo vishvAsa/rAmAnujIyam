@@ -394,3 +394,111 @@ title = "066 कालोऽस्मीति स्वगीता"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.66. Why time is not identical with the supreme Lord**
+
+**Mūla — Devanāgarī**
+
+> कालोऽस्मीति स्वगीता कथयति भगवान्काल इत्याप्तवर्यो हेतुः सर्वस्य नित्यो विभुरपि च परः किं परेणेति चेन्न ।
+> कालान्तर्यामितादेः न खलु समुदितः संप्रतीते तु भेदे साधर्म्यं नैक्यहेतुः स हि तदितरवद्घोषितस्तद्विभूतिः ॥ ६६ ॥
+
+**Translation of the mūla**
+
+If it is argued that the Lord declares in his own Gītā “I am Time,” that an eminent authority calls Time divine, and that the supreme Lord, eternal, all-pervading, and the cause of everything, needs no other time, the answer is no. Such language refers to his indwelling rule over time and related modes. When distinction is expressly established, similarity of attributes does not establish identity: time, like other entities, is declared to be one of his manifestations or possessions.
+
+**Translation of the author's commentary**
+
+Even if time has been established as independent of ether and other things, an opponent claims it need not be distinct from the supreme self. The scriptural expression “another form” might be intended merely to refer to Brahman's own essential form, and there are statements supporting identity. The verse says “I am Time”; the word “own” refers to the supreme self. The *Bhagavad Gītā* indeed declares:
+
+> कालोऽस्मि लोकक्षयकृत्प्रवृद्धः ।
+
+“I am Time, grown mighty, the destroyer of worlds.”
+
+Parāśara, recognised as an exceptionally trustworthy teacher, likewise speaks of:
+
+> अनादिर्भगवान्कालः ।
+
+“Time is beginningless and divine.”
+
+His trustworthiness is established in traditional passages on the true supremacy of divinity. It seems that the eternal and pervasive supreme self alone can establish every worldly relation at every place and time. The verse indicates the alleged redundancy of a distinct principle with “what use is another?”
+
+The author replies “no.” The passage on another form should not be subjected to strained interpretation. Common predication involving time and the Lord can be understood just as in passages which equate the Lord with other things through his relation to them. The phrase “being the inner ruler of time and so on” points to the Lord's *antaryāmitva*, his indwelling governance, and can also include a particular form presiding over time. As there are forms such as Saṅkarṣaṇa and others associated with the presiding rule over the individual self, mind, and egoity, an analogous divine manifestation may be spoken of in relation to time. The Gītā's question “Who are you in this terrible form?” is likewise consistent with that interpretation.
+
+The identity inferred from causal power, eternity, and all-pervasiveness is defeated by the fact that different entities may share such attributes. Where scripture states distinction, similarities do not cancel it. Time is expressly enumerated among the Lord's manifestations or possessions, along with Brahmā, Dakṣa, and others. In the expression “Viṣṇu, Manu, and the other times,” “Viṣṇu” refers to a particular divine descent, itself belonging to the Lord's manifestation in that form. Here ends the reply to the suspicion that time is identical with God.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 66 — Time is distinct from the Lord who governs it (scan 90, continued next)**
+
+Another argument attempts to eliminate time as a separate reality by identifying it with the Supreme Lord himself. The *Bhagavad Gītā* declares:
+
+> कालोऽस्मि ।
+
+**Translation:** “I am Time.”
+
+A traditional passage similarly calls the Lord beginningless time. The Supreme is eternal, all-pervasive, and the ultimate cause of all. Since the Lord can accomplish the functions attributed to time, why should an additional substance called time be admitted?
+
+**Translation of the Subodhinī.** The objection is rejected because the same revealed tradition describes the Supreme as the **indwelling ruler of time** (*kālāntaryāmin*). The relation between the Lord and time is therefore that of indwelling Self and body (*śarīrin* and *śarīra*), not absolute numerical identity without any distinction. A scriptural expression such as “I am Time” is intelligible because time is governed from within and has its being as a mode of the Lord's body. Where difference between the governed reality and its indwelling Self is already established, similarity of qualities such as eternity or all-pervasiveness is not a proof that the two are one and the same substance. The argument continues in the following passage.
+
+
+---
+
+**Conclusion of Jaḍa-dravya-sara**
+
+**Editorial note.** This installment continues directly from Part 3 at PDF scan 91. The Kannada-language explanations, rather than a Sanskrit edition of the metrical work alone, are the source of the English prose. Quotations transcribed in Devanagari are separated from the translation of the Kannada explanatory prose. A Sanskrit line labeled “provisional” is not an authenticated critical reading; damage or doubtful recognition is not silently resolved. The supplied scan has an earlier missing printed leaf, noted in Part 3. Source scan numbers here identify location, not text to be carried into the eventual unnumbered translation.
+
+**Verse 66, concluded — Time as a manifestation of the Supreme (scan 91)**
+
+The preceding objection asked whether the Supreme Lord and time should be counted as two substances at all, since each is described as eternal and all-pervading. The answer is that sharing certain properties cannot establish absolute identity when another ground of distinction is available. Scripture makes time, like conscious and unconscious entities, the Lord's *vibhūti*. The word *vibhūti* denotes that in which his divine power becomes manifest. Just as a conscious being's powers are manifested through the body, *prakṛti*, *puruṣa*, and time are bodies of the Supreme and serve as modes through which his powers are displayed. The Supreme, as possessor and indwelling ruler of these manifestations, cannot be identified without remainder with the manifestations themselves. Time is therefore distinct from the Supreme, notwithstanding the statements that speak of the Supreme as time. The treatment of verse 66 is complete.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.66 — Time Is Not Identical with the Supreme Self**
+
+**Mūla**
+
+> कालोऽस्मीति स्वगीता कथयति भगवान् काल इत्याप्तवर्यो  
+> हेतुः सर्वस्य नित्यो विभुरपि च पर: किं परेणेति चेन्न ।  
+> कालान्तर्यामितादेः स खलु समुदितः संप्रतीते तु भेदे  
+> साधर्म्यं नैक्यहेतुः स हि तदितरवद्धोषितस्तद्विभूतिः ॥ ६६ ॥
+
+**Translation of the verse**
+
+If one argues, “In his own Gītā the Lord declares ‘I am time’; the foremost trustworthy sage also calls time Bhagavān; and the Supreme is the eternal, all-pervading cause of everything—what use is a separate time?”, that is not correct. Those statements refer to his being the inner ruler of time and related capacities. Once the distinction is understood, similarity in qualities does not establish identity. For time, like other things, has been proclaimed to be his dependent manifestation (*vibhūti*).
+
+**Translation of the commentary**
+
+This verse rejects the opinion that time is identical with the very nature of the Supreme Self.
+
+**Question.** Since the *Viṣṇupurāṇa* has called time another form of Brahman, how can an opponent maintain that time is Brahman itself?
+
+**The opponent's answer.** Scriptural language sometimes calls Viṣṇu himself his own “form” (**विष्णोः रूपम्**), so it is not improper to call time another form of Brahman and yet regard time as Brahman. There is further evidence: Bhagavān himself declares in the *Bhagavadgītā*:
+
+> कालोऽस्मि लोकक्षयकृत्प्रवृद्धः ।
+
+“I am Time, grown mighty, the destroyer of worlds.” Śrī Parāśara likewise says in the *Viṣṇupurāṇa*:
+
+> अनादिः भगवान् कालः ।
+
+“Time is the beginningless Bhagavān.” Parāśara is an eminent trustworthy teacher (*āpta*). Such a person has both correct understanding and the desire to communicate to others exactly what he has understood. Scripture speaks of his knowledge:
+
+> देवतापारमार्थ्यं च यथावत् ।
+
+“[He understood] the true nature of divinity as it really is.” It was through the grace of exalted sages that Parāśara attained this understanding. The Supreme Self is the cause of everything, eternal and all-pervading. Why should there be, besides him, another eternal and all-pervading cause called time?
+
+**The established conclusion.** The Purāṇic statement **रूपान्तरं तद्द्विज कालसंज्ञम्** explicitly teaches that Brahman possesses another form called time. It would be strained to interpret this as asserting that Brahman himself is simply identical with time. Words primarily denoting a body can also be used to denote the conscious self that possesses that body. Likewise scriptural language mentioning time can be understood as denoting the Supreme Self dwelling within it as its inner controller (*antaryāmin*). **कालोऽस्मि**, “I am time,” accordingly means “I am the inner Self of time.” In some passages the word *kāla* also denotes the deity presiding over time.
+
+Nor does similarity establish identity. Time, like the Supreme Self, is said to be a cause connected with all effects, eternal and all-pervading. But time is the body of the Supreme Self; how can the body and its indwelling Self be identical merely because they have certain common characteristics? Objects do not become one just because some of their qualities agree. Time is a *vibhūti*, a dependent possession or manifestation of Bhagavān, like other things. Scripture places time alongside Brahmā and others among the Lord's dependent manifestations:
+
+> ब्रह्मा दक्षादयः कालः ।
+
+“Brahmā, Dakṣa and others, and time [are among his manifestations].” Therefore time is different from the Supreme Self.
+
+**Syntactical explanation.** **कालोऽस्मीति स्वगीता**, in the Gītā delivered by himself Bhagavān says “I am time”; **आप्तवर्यः भगवान् काल इति कथयति**, the foremost trustworthy teacher, Śrī Parāśara, says that time is Bhagavān. **परः सर्वस्य हेतुः नित्यः विभुरपि**, the Supreme Self is the cause of all things, eternal and all-pervading. **परेण किं**, what purpose is served by an additional time? **इति चेत् न**, this objection is rejected. **स खलु कालान्तर्यामितादेः समुदितः**, Bhagavān is designated “time” because he is its inner ruler (and, in an appropriate context, because of his manifestation as Saṅkarṣaṇa, the deity presiding over time). **भेदे संप्रतीते**, when the distinction between time and the Supreme Self has become clear from their body–indweller relation, **साधर्म्यं नैक्यहेतुः**, sharing certain properties does not prove their identity. **हि तदितरवत् सः तद्विभूतिः घोषितः**, for, like all the other dependent realities, time is declared to be Bhagavān's *vibhūti*. Thus time and Īśvara are distinct.
+</details>

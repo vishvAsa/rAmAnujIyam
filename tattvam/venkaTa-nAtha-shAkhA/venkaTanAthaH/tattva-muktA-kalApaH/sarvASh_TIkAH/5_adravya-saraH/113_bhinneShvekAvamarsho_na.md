@@ -139,3 +139,68 @@ title = "113 भिन्नेष्वेकावमर्शो न"
 [[परमत (पक्ष, प्रस्यानोपन्यासतां|परमत-पक्ष-प्रस्थानोपन्यासतां]] द्योतयति ॥  
 इति परोक्त-जात्य्-अनुवादः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.473. Guṇa-sara, verse 113**
+
+**Mūla — Devanāgarī**
+
+> भिन्नेष्वेकावमर्शो न तु निरुपधिकस्तेषु चैक्यं विरुद्धं  
+> ज्ञानाकारोऽपि बाह्यो न हि भवति न चासिद्धमारोपणीयम् ।  
+> तस्माद् गोत्वादिबुद्धिव्यवहृतिविषयः कोऽपि सत्योऽनुवृत्तस्तस्य त्यागेऽनुमादेः क्षतिरिति कणभुक्तन्यभक्ता गृणन्ति ॥ ११३ ॥
+
+**Translation of the verse**
+A common apprehension of diverse things cannot be without a basis; yet the distinct things are not numerically one. A mere form of cognition cannot itself be the externally perceived universal, nor can something established nowhere be arbitrarily superimposed. Thus there is something real and recurrent that grounds cognitions and expressions such as “cowhood.” Without it, inference and other forms of knowledge are impaired. So argue the followers of Kaṇāda.
+
+**Translation of Vedānta Deśika's commentary**
+For students to understand the opposed teaching, Deśika rehearses the Vaiśeṣika proof of universals. When one and the same generic cognition recurs across numerically different pots or cows, it cannot be entirely without a cause. The individuals themselves are distinct, so their numerical identity cannot account for the unified apprehension. Perhaps the universal is merely the form assumed by cognition. But the purported common characteristic appears as belonging to things outside the cognition, not as the knowing act's own inner form; this explanation therefore fails to address the experience. Perhaps it is a fictitious projection upon external individuals. Yet projection normally transfers something already established elsewhere to a place where it is not present. If the universal is never real anywhere, there is nothing independently established to transfer. Thus the common object of cognitions and linguistic usage such as “cowhood” must be some real and recurrent character in the individual cows. If it were rejected, inference would suffer because the grasp of universal concomitance (*vyāpti*) would lack its recurring terms; verbal testimony too would be compromised because one could not establish a stable connection between words and what they designate. By identifying these as the arguments of Kaṇāda's adherents, Deśika makes clear that he is reporting the opponent's defense, not uncritically adopting every feature of their ontology.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 113 — The Vaiśeṣika justification of real universals**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> भिन्नेष्वेकावमर्शो न तु निरुपधिकस्तेषु चैक्यं विरुद्धं ज्ञानाकारोऽपि बाह्यो न हि भवति न चासिद्धमारोपणीयम् । तस्माद् गोत्वादिबुद्धिव्यवहृतिविषयः कोऽपि सत्योऽनुवृत्तस्तस्य त्यागेऽनुमादेः क्षतिरिति कणभुक्तन्त्रभक्ता गृणन्ति ॥ ११३ ॥
+
+**English translation of the root verse:** Vaiśeṣikas argue that a single judgment about distinct individuals cannot lack a ground, while literal identity between them is contradictory. Neither an inward form of cognition alone nor an unproved superimposition suffices. Therefore, they claim, some real recurring universal such as cow-ness must be the object of common judgments and expressions; without it, even inference would be threatened.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+A proponent of Vaiśeṣika argues that distinct individuals—several cows, for example—are nevertheless referred to through the same expression and cognized under a common description. They are not numerically one entity, so recognition cannot be based upon the identity of the individuals. The common element also cannot be only a shape assumed by consciousness, since the recognized character is represented as belonging to external objects. Nor is it satisfactory to posit an entirely unfounded superimposition; an attribution cannot successfully explain itself without a basis.
+
+Thus, says the Vaiśeṣika, a real recurrent feature such as cowness must exist in multiple instances and ground common judgments. If this were denied, the general terms used in testimony and the recurring characters required for inference would become unintelligible. The argument establishes the rival school's motive for admitting universals rather than proving every feature of its ontology.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.113 — The Vaiśeṣika argument for a real universal**
+
+**Sanskrit mūla**
+
+> भिन्नेष्वेकावमर्शो न तु निरुपधिकस्तेषु चैक्यं विरुद्धं  
+> ज्ञानाकारोऽपि बाह्यो न हि भवति न चाऽसिद्धमारोपणीयम् ।  
+> तस्माद् गोत्वादिबुद्धिव्यवहृतिविषयः कोऽपि सत्योऽनुवृत्त-  
+> स्तस्य त्यागेऽनुमादेः क्षतिरिति कणभुक्तन्त्रभक्ता गृणन्ति ॥ ११३ ॥
+
+**English translation of the verse**
+
+A single common cognition occurring with respect to distinct individuals cannot arise without some basis; nor can the individuals themselves be numerically one. The form belonging to cognition cannot be an external entity, and something never established cannot simply be superimposed. Therefore, say the followers of Kaṇāda, there must be some real, recurrent entity that is the object of cognitions and usages such as “cowhood.” If this is abandoned, inference and the other means of knowledge are impaired.
+
+**English translation of the commentary**
+
+Svāmi now states the Vaiśeṣika account of universals together with the reasoning used to support it.
+
+With respect to many different pots we repeatedly have cognitions of the same form: “this is a pot,” “this too is a pot.” Such a uniform cognition, they argue, must have a common cause. That cause is the universal. Potness is present in all pots and thereby accounts for the recurrence of one and the same pot-cognition.
+
+It will not do to say that all pots are simply one thing, because their numerical plurality is manifest in experience. Nor can one say that the common form exists merely in cognition and is projected outward, for the pots are external objects whereas a cognitive form belongs to cognition. Nor can the universal be dismissed as an arbitrary superimposition of something unreal and previously unknown. Superimposition ordinarily presupposes something previously experienced—as silver previously known elsewhere is superimposed on shell. What has never been established at all cannot serve as the content of such a projection.
+
+Thus, according to the followers of Kaṇāda, a real entity that recurs in many individuals must be admitted as the object of common cognitions and usages such as “cow,” “cowhood,” “pot,” and “potness.” This recurrent entity is the *jāti* or *sāmānya*.
+
+They add that inference and verbal cognition depend on such recurrence. A universal relation (*vyāpti*) must hold across many instances if inference is to function. Likewise, the conventional power of a word is learned through repeated application to things recognized as belonging to one class. If nothing genuinely recurring is admitted, they argue, the operation of inference and verbal testimony becomes difficult to explain.
+</details>

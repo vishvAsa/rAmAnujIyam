@@ -297,3 +297,81 @@ title = "014 भेदो गृह्येत"
 अतो न भेद-प्रत्यक्षत्वानुपपत्तिः ॥  
 इति भेद-प्रत्यक्षत्वायुक्ति[[गः|??]] ॥ १४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.374. Guṇa-sara, verse 14**
+
+**Mūla — Devanāgarī**
+
+> भेदो गृह्येत बुद्ध्वाऽधिकरणमवधिं चेति न ह्यक्रमोऽस्मिन्  
+> प्रत्यक्षस्य क्रमोऽपि क्षणभिदुरतया नेति तुल्यं भ्रमेऽपि ।  
+> अक्षान्धादिव्यवस्थाक्षतिरपि युगपद्योग्यधर्मैर्ग्रहोऽतस्तद्युक्ते भिन्नशब्दः कथिततदुपधिज्ञप्त्यपेक्षः क्रमात्स्यात् ॥ १४ ॥
+
+**Translation of the verse**
+“If difference is known only after knowing both the bearer and the limiting correlate, cognition of the two cannot be simultaneous, and sequential cognition would be impossible for a momentary perception.” That difficulty applies equally to the opponent's supposed illusory difference. Denying perceptible differences would also erase distinctions among sense organs and the blind. Distinct qualified objects are therefore apprehended simultaneously; subsequent use of “different” depends upon awareness of those same previously described distinguishing features.
+
+**Translation of Vedānta Deśika's commentary**
+The author completes the rebuttal of the alleged impossibility of apprehending difference by using the opponent's objection **against the opponent himself**. The original objection is that apprehension of a substantive bearer is independent, while apprehension of its difference is dependent upon recognizing a correlate. Therefore, says the opponent, the two cannot be grasped simultaneously. Because perception allegedly lasts only a moment, they cannot be grasped successively either; two different momentary cognitions do not remember one another. A second perception is no help, for it too would be ignorant of the earlier cognition's content.
+
+The same difficulty arises, however, in a theory that takes difference as **merely imagined**. A conceptual or illusory cognition of difference still necessarily refers to a **subject** and to **that from which the subject is supposed to differ**. If the original cognition of the subject lasts only a moment, the subsequent conceptual cognition is no better able to inherit the prior apprehension by the opponent's own rules. An imagined cognition cannot apprehend difference without a subject and a correlate, nor can it possess knowledge of an earlier subject-cognition simply because its content is called imagined. The same structure that supposedly makes perception of real difference impossible would therefore make the imagination of difference impossible.
+
+Consequently, if the opponent allows an intelligible account of **imaginary difference**, the same kind of account can sustain genuine perception of difference. If he refuses such an account in either case, the use of any distinction in ordinary life collapses. Furthermore, the philosophical attempt to deny the **appearance of difference** would become inexplicable: on the opponent's view the whole of Vedānta has to be undertaken to remove that appearance, yet no such appearance could even arise. “The same applies in illusion too” therefore defeats the objection by parity.
+
+There is also a difficulty concerning the **several sense faculties**. Sight apprehends forms, touch apprehends tactile qualities, and other organs possess their own characteristic fields. Their distinct functions are explained through the differences in the kinds of objects apprehended. If such differences were not perceptible, what would establish the distinct provinces of sight and the other senses? Likewise the distinction between a **blind** person and a person who sees depends on the loss or preservation of an organ suited to apprehending the relevant class of objects. Denial of perceptible difference undermines those everyday classifications.
+
+The better account is that perception apprehends the object **together with its relevant qualifying features in a single act**. Several qualified objects can be encountered simultaneously, just as one apprehends the distinguishable members of a troop, trees in a forest, or plants in a garden. We can immediately perceive “This is a pot; that is a cloth,” “This is white; that is black,” “This moves; that remains still.” Pothood, clothhood, whiteness and blackness exclude erroneous substitution for one another **through their own natures** when apprehended. Precisely in performing this distinguishing function, the same attributes are referred to as **differences** with respect to their contrasting correlates, as was explained in the previous section.
+
+Even in speech there is no unavoidable demand to utter things successively in order to recognize mutual difference: “The five fingers are different from one another” can be a single assertion. Where words must follow one another, as in “The little finger is different from the thumb,” their sequence is imposed by the temporally unfolding **act of speaking**, not by a necessary succession in the original act of apprehension. The author therefore insists on no prior-and-later order in the underlying comprehension. The objection that perception cannot apprehend real difference fails (14).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 14 — How the perception of difference is possible**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> भेदो गृह्येत बुद्ध्वाऽधिकरणमवधिं चेति न ह्यक्रमोऽस्मिन् प्रत्यक्षस्य क्रमोऽपि क्षणभिदुरतया नेति तुल्यं भ्रमेऽपि ।  
+> अक्षान्धादिव्यवस्थाक्षतिरपि युगपद्योग्यधर्मैर्ग्रहोऽतस्तद्युक्ते भिन्नशब्दः कथिततदुपधिज्ञप्त्यपेक्षः क्रमात्स्यात् ॥ १४ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** An opponent says difference can be known only after knowing a substratum and the other term of comparison, so perception cannot disclose it immediately. But this argument would equally challenge the opponent’s account of illusion. Several qualified characteristics can be apprehended together; words such as “different” can then be used after the relevant qualifications are understood.
+
+
+A further puzzle concerns the cognitive order required for seeing difference. To apprehend “The shell differs from silver,” one must know the shell that bears the difference, the silver from which it differs, and the differentiating relation itself. Does this demand successive perceptions that cannot coexist in the brief duration of a sensory cognition? If perceiving the shell is first necessary before the difference can be perceived, and the cognition of the difference then arises separately, the opponent asks how there can be a single immediate perception of a thing as different.
+
+Simply calling such awareness illusory does not help. Even in an erroneous awareness of difference, the supposed shell, the opposed object, and the supposed distinguishing character must be involved. The same proposed obstacle would therefore obstruct error as well as valid perception. Worse, if no difference were apprehensible, there could be no reliable distinction among the contents presented by the various sense organs. The familiar distinction between seeing and hearing, or the fact that one person is blind and another deaf, would cease to be intelligible. Such consequences contradict common experience.
+
+The reply is that a substance and its perceptible qualifying characters can be disclosed together in one perceptual presentation. When one sees several fingers, one sees the fingers and their mutually distinguishing appearances in one view; there is no need first to perceive five utterly featureless objects and then add a sequence of differences. Memory of the counterpart or other relevant conditions may be necessary for an explicit judgment, “That is different from this,” but the later verbal or reflective discrimination should not be mistaken for the absence of a perceptible difference before that judgment.
+
+**Objection.** If shellhood is perceived, must the difference from silver always become explicitly known at once? **Reply.** Only when the appropriate further condition, including remembrance or presentation of the counterpart, is available will the comparison or explicit use of the word “different” arise. A qualifying feature may be presented without every possible comparison being expressed. Thus there can be a temporal order in the speaker's utterance or the subsequent reflective judgment without the simultaneous perceptual disclosure of several appropriately related objects being impossible. Spoken words follow one another because speech is sequential; perception is not bound by that order. The sight of a forest, or the five fingers at once, makes this plain. Consequently perception of difference can be valid and immediate.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.14 — Difference can be perceptually known**
+
+**Sanskrit mūla**
+
+> भेदो गृह्येत बुद्ध्वाधिकरणमवधिं चेति न ह्यक्रमोऽस्मिन्  
+> प्रत्यक्षस्य क्रमोऽपि क्षणभिदुरतया नेति तुल्यं भ्रमोऽपि ।  
+> अक्षान्धादिव्यवस्थाक्षतिरपि युगपद्योग्यधर्मैर्ग्रहोऽतः  
+> तद्युक्ते भिन्नशब्दः कथिततदुपधिज्ञप्त्यपेक्षः क्रमात् स्यात् ॥ १४ ॥
+
+**English translation of the verse**
+
+It is objected that difference can be apprehended only after knowing both its locus and its counterpositive, so that it cannot be grasped simultaneously; yet a sequential perception is also said to be impossible because perceptual moments differ. The same problem would apply even to an erroneous cognition of difference. Moreover, denying perceptual difference would destroy the established distinctions among senses and among the blind and the sighted. Therefore an object is apprehended together with the properties suited to the relevant sense; only the later verbal judgment “different” depends sequentially on cognition of the locus and counterpositive.
+
+**English translation of the commentary**
+
+The opponent argues that difference cannot be perceptual because difference is relational. To know the difference of a pot from cloth, one must first know the pot, the locus of the difference, and the cloth, the counterpositive. If these are known first and difference later, perception would have to operate across multiple moments; yet the opponent also treats each perceptual cognition as momentary. Hence difference, he says, cannot be directly perceived.
+
+Svāmi answers that the objection rebounds on the opponent. If one can have an erroneous cognition involving difference, the same relational materials would still have to be available. The alleged impossibility therefore cannot selectively eliminate veridical perception of difference.
+
+More importantly, ordinary sensory classification itself presupposes directly apprehended differences. The eye is identified as the organ that apprehends color; touch apprehends tactile quality; hearing apprehends sound. Likewise the distinction between a blind person and a sighted person, or between a deaf and hearing person, depends on differences in what is perceptually available. If difference were never perceptual, these ordinary determinations would collapse.
+
+The solution is that an object is directly apprehended together with its sense-appropriate properties. The relevant differentiating character - for example, pot-ness - is itself perceptually present; it does not wait for a later cognition of some other object. What is sequential is the explicit relational judgment expressed by a word such as “different from cloth.” To formulate that verbal judgment one must know both the locus and the counterpositive. The basic differentiating feature itself, however, can be perceptually known at once.
+
+This is the intention behind the Śrībhāṣya statement **गोत्वादिरेव भेदः**, “cow-ness and the like themselves are difference.” The property by which a thing is what it is may itself function as what excludes other things.
+</details>

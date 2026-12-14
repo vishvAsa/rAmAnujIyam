@@ -151,3 +151,66 @@ title = "132 प्रत्यक्षादित्रिकं यत्प
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.357. Buddhi-sara, verse 132**
+
+**Mūla — Devanāgarī**
+
+> प्रत्यक्षादित्रिकं यत्पृथगभिदधता भाष्यकारेण शेषं  
+> नैव क्षिप्तं न चोपस्कृतमिह न ततः स्यात्तदाधिक्यसिद्धिः ।  
+> रीतिः सर्वोदितानामियमिति हि तथोदासि सङ्ख्याविवादे  
+> तेनान्वारुह्य तत्तत्समधिकगणना स्वीकृता नस्सयूथ्यैः ॥ १३२ ॥
+
+**Translation of the verse**
+Although a commentator names separately the three beginning with perception, his failure to reject other proposed means does not establish their independent existence, for he does not positively add them either. This is his method in treating all the proposed kinds: he leaves aside the numerical controversy while identifying the underlying functions. When some of our own fellow adherents accept a larger enumeration, they do so in accommodation to other accounts, not as the settled intention of our tradition.
+
+**Translation of Vedānta Deśika's commentary**
+An opponent observes that some commentators explicitly enumerate the three accepted means but do not **expressly refute** the remaining proposed categories, and concludes that the commentators must therefore admit more than three. “Perception and the other threefold” rejects this: the absence of a rejection is matched by the absence of any independent **affirmation**. Non-rejection alone cannot establish independent authority for other categories.
+
+Moreover, these commentators describe perception, inference and testimony as means of cognition bearing determinate objects and do not enter a fruitless dispute over the precise counting of every subsidiary manner of knowing. The substance of their account remains that such variations fall under the established forms. When certain authors within the same tradition speak of more means, their language may follow the opponents' enumeration for the sake of discussion or accommodation. It is not therefore to be treated as the tradition's distinctive final position. Thus ends the explanation of the customary rule governing the number of means of knowledge (132).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 132: The significance of silence concerning additional means**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> प्रत्यक्षादित्रिकं यत्पृथगभिदधता भाष्यकारेण शेषं नैव क्षिप्तं न चोपस्कृतमिह न ततः स्यात्तदाधिक्यसिद्धिः ।  
+> रीतिः सर्वोदितानामियमिति हि तथोदासि सङ्ख्याविवादे तेनान्वारुह्य तत्तत्समधिकगणना स्वीकृता नस्सयूथ्यैः ॥ १३२ ॥
+
+
+Another argument appeals to the fact that the commentator expressly names perception, inference, and testimony but does not explicitly refute every other candidate in the same sentence. Why not take that silence as tacit acceptance of additional sources of knowledge? The reply is that neither a positive authorization nor a denial follows from mere silence. The commentator described the nature and function of recognized instruments, not a new arithmetical license to multiply them. Some subsequent writers within the same tradition have adopted more numerous lists by following other schools' methods of classification; that does not require accepting that each named kind is substantially independent. The basic threefold account remains sufficient.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.132 — Śrībhāṣya’s silence about additional pramāṇas does not establish a higher count**
+
+**Sanskrit mūla**
+
+> प्रत्यक्षादित्रिकं यत् पृथगभिदधता भाष्यकारेण शेषम्  
+> नैवं क्षिप्तं, न चोपस्कृतमिह न ततः स्यात् तदाधिक्यासिद्धिः ।  
+> रीतिः सर्वोदितानामियमिति हि तथा उदासि संख्याविवादे  
+> तेनान्वारुह्य तत्तत्समाधिकगणना स्वीकृता नः सयूथ्यैः ॥ १३२ ॥
+
+**English translation of the verse**
+
+The Bhāṣyakāra separately speaks of the triad beginning with perception. Whatever additional pramāṇas others name were neither explicitly rejected nor explicitly incorporated by him; therefore their independent additionality is not thereby established. Recognizing that various schools use different enumerative conventions, he remained neutral in disputes about counting. Some teachers of our own group therefore adopted the larger counts used by particular schools for purposes of exposition.
+
+**English translation of the commentary**
+
+Some members of the tradition have said that the Śrībhāṣyakāra favored five pramāṇas. Svāmi explains why this cannot be established merely from the Bhāṣya’s wording.
+
+The Śrībhāṣya explicitly names perception, inference, and verbal testimony. When it discusses the general nature of knowledge and argues that pramāṇas reveal qualified objects, it does not undertake a systematic refutation of every extra pramāṇa proposed by every school. But neither does it explicitly adopt those extra categories as independently valid.
+
+Silence therefore cannot be converted into evidence for a larger number. The Bhāṣyakāra’s aim in those passages lies elsewhere, and he does not enter the numerical controversy in a decisive way.
+
+Different schools often count separately what another school treats as a subdivision of a broader category. Recognizing this conventional element, some teachers in our lineage accepted larger enumerations for expository purposes and in conformity with the terminology of interlocutors. That does not alter the underlying analysis.
+
+Accordingly, the commentator concludes that within the present doctrinal framework the three independent pramāṇas are perception, inference, and verbal testimony.
+</details>

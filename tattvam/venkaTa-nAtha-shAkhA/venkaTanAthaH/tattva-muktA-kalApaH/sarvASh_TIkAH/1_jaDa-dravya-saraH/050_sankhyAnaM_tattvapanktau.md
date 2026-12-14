@@ -276,3 +276,129 @@ title = "050 सङ्ख्यानं तत्त्वपङ्क्तौ
 अतस् तत्त्वान्तर-कल्पनं निर्मूलम् इत्य् अर्थः ॥ ५० ॥  
 इति दिश आकाशादाव् अन्तर्भावः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.50. Why scripture does not require direction as a separate fundamental principle**
+
+**Mūla — Devanāgarī**
+
+> संख्यानं तत्त्वपङ्क्तौ क्वचिदपि न दिशः कालवद्वा न भेदः कण्ठोक्तो व्याक्रियादिव्यवहरणमपि ह्यन्यथैवोपपन्नम् ।
+> श्रोत्रादुक्तस्तु लोकप्रभृतिवदुदयस्तस्य तत्राप्ययो वा नैतावत्तत्त्वभेदं गमयति न च तच्छ्रौत्रतामान्यपर्यात् ॥ ५० ॥
+
+**Translation of the mūla**
+
+Direction is nowhere numbered among the fundamental principles, nor is its difference explicitly declared as time's is. Its treatment in grammar and similar disciplines has another explanation. Its origination from the ear, and any dissolution into it, may concern a particular cosmic manifestation, as with the creation of worlds and other things. Such declarations do not establish direction as another fundamental principle; nor can direction be a material product of hearing, since the context has a different intention.
+
+**Translation of the author's commentary**
+
+One may object that if direction, acknowledged separately in popular and Vedic usage, is denied as a fundamental substance, air can equally be denied. What is the touch apprehended in air—hot, cold, or neither? Whichever alternative is taken, why not regard the relevant phenomenon as merely a form of fire, water, or food taught in the Chāndogya? Sideways blowing could be produced in those elements through unseen causes. Sound, support, and vibration do not compel the inference of a further element, because those effects can be attributed to what is already admitted. Just as wind carries particles of other elements, air could be invisible because its colour remains unmanifest.
+
+The author replies with “the enumeration.” We do not insist that air is established by inferring it from touch, sound, support, and vibration; hence explaining those effects otherwise does not dislodge our position. Air is enumerated among the fundamental principles in authoritative scriptural accounts. Direction is not similarly enumerated. If time is raised as a counterexample, the verse replies “not as time,” since scripture speaks explicitly of another form:
+
+> रूपान्तरं तद्द्विज कालसंज्ञम् ।
+
+“That, O twice-born, is another form bearing the designation ‘time.’”
+
+An objector observes that grammar and other disciplines refer separately to direction, place, and time, as in:
+
+> दिग्देशकालेष्वस्तातिः ।
+
+“The affix *astāti* is employed with reference to direction, place, and time.”
+
+But these disciplines prescribe particular operations involving expressions already current through established usage; their purpose is not to discover the ultimate ontological status of their referents. Thus such grammatical discussions do not demonstrate a distinct direction-substance.
+
+Another objection points to passages such as:
+
+> प्राणाद्वायुरजायत ।
+
+“From the vital principle arose air,”
+
+and analogous descriptions of directions arising separately alongside cosmic entities. There are likewise references to:
+
+> दिशः श्रोत्रम् ।
+
+“The directions [arose from] the ear,”
+
+and accounts of corresponding dissolution. In answer, “from the ear” is interpreted like accounts of the origination of worlds. For example:
+
+> नाभ्या आसीदन्तरिक्षम् ।
+
+“From his navel came the intermediate space.”
+
+Such passages occur in descriptions of the particular cosmic manifestation of Brāhmaṇas, Kṣatriyas, the moon, sun, intermediate world, heaven, and the rest, not necessarily the original production of distinct fundamental substances. The creation of directions may similarly concern a specific manifestation and cannot by itself establish a new ultimate category. If someone insists that direction is a particular manifestation materially produced by the ear, the verse rejects this: senses have already been shown not to be material sources of other substances. The context has a different intention. It may refer to the production from the Lord's ear of the conditions determining directions, or of their presiding divinities, just as the moon and other beings are described as arising from his organs. Thus the postulation of an additional fundamental principle is unsupported. Here ends the inclusion of direction within ether and other admitted things.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 50 — No independent scriptural or linguistic proof of a substance called direction (scans 75–76)**
+
+The author completes the refutation of independently existing direction by reviewing the proposed testimonies in its favor.
+
+**Translation of the Subodhinī.** First, in scriptural enumerations of the fundamental realities, no additional substance called *dik* is distinctly counted among the required *tattvas*. Time, by contrast, has explicit textual support as an individual principle in its own manner. The mere fact that directional words occur in scripture does not establish a numerically separate substance bearing those words. The ordinary expressions of grammar and practical life—for example usages specifying direction, location, and time—are fully intelligible through the conditions already described. The business of grammar is to account for established usages of words, not to decree by itself the ultimate ontology of everything named in a grammatical rule.
+
+Texts which speak of directions arising from the organ of hearing, or merging back into it, need not be read as literal claims that an independent substance named direction is physically generated from hearing. Similar cosmological descriptions associate intermediate worlds and the upper world with parts of a cosmic person:
+
+> नाभ्या आसीदन्तरिक्षं शीर्ष्णो द्यौः समवर्तत ।
+
+**Translation:** “From his navel came the intermediate region; from his head the heavenly world arose.”
+
+Such scriptural language has a specific cosmological or explanatory intention and does not in every instance assign a distinct immediate material cause in the way the opponent requires. Likewise, the association of direction and hearing may have another purpose, without asserting either the separate substantial reality of *dik* or its literal generation from the hearing faculty. There is no sound reason, therefore, to add direction as an independent ultimate category. This concludes verse 50.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.50 — Scripture Does Not Enumerate Direction as a Separate Principle**
+
+**Mūla**
+
+> संख्यानं तत्त्वपङ्क्तौ क्वचिदपि न दिशः कालवद्वा न भेदः कण्ठोक्तः, व्याक्रियादिव्यवहरणमपि ह्यन्यथैवोपपन्नम् । श्रोत्रादुक्तस्तु लोकप्रभृतिवदुदयस्तस्य तत्राप्ययो वा नैतावत् तत्त्वभेदं गमयति, न च तच्छ्रौत्रतामान्यपर्यात् ॥ ५० ॥
+
+**Translation of the verse**
+
+Direction is nowhere separately counted in the series of principles; nor is its distinctness expressly stated, as time's is. References to it in grammar and similar disciplines are otherwise explicable. The origination of direction mentioned from the ear, or its dissolution there, is like the creation of the worlds and related things: such statements do not establish it as a separate principle, nor do they establish that it is literally a product of the ear, since the passage has a different purport.
+
+**Translation of the commentary**
+
+The previous verse explained that, although time must be independently acknowledged, direction need not be. This verse supplies another reason: scripture does not separately declare direction to be an independent principle. In its definite enumeration of principles the Veda does not count direction separately. One may ask whether direction is nevertheless established as distinct elsewhere, even though the Veda does not mention it in the sequences of creation and dissolution. It is not.
+
+Time is a different case. Although it too is not separately listed in the sequence of creation, the Purāṇa explicitly states:
+
+> रूपान्तरं तद् द्विज कालसंज्ञम् ।
+
+“That [reality], O twice-born one, assumes another form called time.”
+
+Because the *Viṣṇupurāṇa* separately speaks of time, time is accepted as an independent principle. No corresponding statement establishes direction as independent.
+
+**Objection.** “The science of grammar was composed by the sage Pāṇini and is called the *Aṣṭādhyāyī*. In its fifth chapter direction is expressly mentioned:
+
+> दिग्देशकालेष्वस्तातिः ।
+
+“[The specified grammatical formation applies] in expressions concerning direction, place and time.”
+
+Since grammar is one of the auxiliaries of the Veda, should we not take its separate enumeration of direction as authorizing a distinct principle, just as in the case of time?”
+
+**Answer.** Grammar is authoritative for the correctness (*sādhutva*) of verbal expressions. It was not instituted to settle the ultimate classification of realities. Hence its separate naming of direction cannot prove an independently existing ontological principle.
+
+**Further objection.** “The Vedic statement **दिशः श्रोत्रात्**—‘The directions [arose] from the ear’—clearly teaches that direction came from the ear of the Supreme Person, the Cosmic Person (*Virāṭpuruṣa*). Similarly, **दिशः श्रोत्रम्** teaches that the directions return to the ear at dissolution. Does this not establish a distinct reality called direction?”
+
+**Answer.** The same passage says:
+
+> नाभ्या आसीदन्तरिक्षम् ।
+
+“From His navel arose the intermediate world.”
+
+But everyone acknowledges that the atmospheric or intermediate world (*antarikṣa*) is not a distinct fundamental principle. The creation described there is *vyaṣṭi-sṛṣṭi*, the production of individual composite manifestations. Everything produced in that mode is not on that account a separately enumerated principle; otherwise we should have to treat every pot and every cloth as a separate *tattva*. Direction's production in this passage likewise belongs to *vyaṣṭi-sṛṣṭi*. The terms *samaṣṭi-sṛṣṭi* and *vyaṣṭi-sṛṣṭi* were explained at verse 13. In brief, production before *pañcīkaraṇa* (the combining of the five elements) is *samaṣṭi-sṛṣṭi*; production after the process of combining is *vyaṣṭi-sṛṣṭi*.
+
+Nor should one infer that the ear is literally the material cause (*upādāna*) of direction merely because the text says that direction emerged from the ear. Scripture likewise says:
+
+> चन्द्रमा मनसो जातः ।
+
+“The moon was born from the mind.”
+
+It would be wrong to conclude that mind is the material cause out of which the moon is constituted. Rather, it says that at a particular stage of individual creation the moon arose in association with the mind. Similarly, **दिशः श्रोत्रात्** means that in *vyaṣṭi-sṛṣṭi* direction was manifested from the ear; it does not describe the production of a basic category in the fundamental sequence of principles. As scripture does not recognize direction as a separate principle, it is not one.
+
+The verbal construction follows. **तत्त्वपङ्क्तौ क्वचिदपि दिशः संख्यानं न**—direction is nowhere counted in the series of *tattvas*. **कालवत् भेदः न कण्ठोक्तः**—its distinctness has not been expressly proclaimed, as that of time has. **व्याक्रियादिव्यवहरणमपि अन्यथैव उपपन्नम्**—grammatical usages and similar mentions of direction are accounted for otherwise, because such works do not have authority for determining separate ontological principles. **श्रोत्रात् तस्य उक्तः उदयः अप्ययो वा**, the statements of direction's origination from the ear and its dissolution therein, **लोकप्रभृतिवत्**, are like those which speak of the world arising from the navel: they concern *vyaṣṭi-sṛṣṭi*. **एतावत् तत्त्वभेदं न गमयति**—that much does not disclose a separate principle; **न च तच्छ्रौत्रताम्**—nor does it establish literal causal derivation from the ear, **अन्यपर्यात्**, for the scriptural statement has a different intended meaning.
+</details>

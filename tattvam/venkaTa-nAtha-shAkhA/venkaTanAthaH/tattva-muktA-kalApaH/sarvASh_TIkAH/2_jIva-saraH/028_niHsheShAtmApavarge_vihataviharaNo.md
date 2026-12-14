@@ -404,3 +404,64 @@ title = "028 निःशेषात्मापवर्गे विहतव
 अल्प-व्याजेनानन्तापराध-सहनाच् च ॥ २८ ॥  
 इति पक्ष-द्वयोक्त-प्रसङ्ग-परिहारः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.98. Divine play, compassion, and the two positions (verse 28)**
+
+**Mūla — Devanāgarī**
+
+> निःशेषात्मापवर्गे विरतविहरणो विश्वकर्ता तदा स्यात्  
+> नित्यं चेत्कोऽपि दुःख्येन्निरुपधिकदयाहानिरस्येति चेन्न ।  
+> पक्षः पूर्वो यदि स्याद्विहरणविरतिः स्वेच्छया नैव दोषः  
+> शिष्टे पक्षे निरुद्धा निरुपधिकदया कुत्रचिन्नित्यमस्तु ॥ २८ ॥
+
+**Translation of the mūla**
+
+“If every self were liberated, the creator would lose his divine sport; if even one eternally suffered, his unconditional compassion would be compromised.” Neither objection succeeds. In the former case, cessation of sport through the Lord's own choice would not be a fault; in the latter, let there be an eternal restraint of compassion in some case through intervening causes.
+
+**Translation of the author's commentary**
+
+The first half raises difficulties for both positions, and the second removes them. Loss of divine sport would be objectionable only if imposed against God's will, as by another person's obstruction; freely ending an activity is as voluntary as undertaking it. On the other position, a soul's own karma could continually obstruct one particular exercise of compassion. The divine mercy remains free to operate wherever the obstruction is absent, and the Lord's endurance of limitless offenses for the smallest occasion for favor itself manifests extraordinary kindness. [End of verse 28.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 28 — Both accounts admit answers; divine freedom and grace (scans 126–127)**
+
+Two apparently competing objections are presented. If every self eventually attains release, the Lord, as creator of a world for embodied beings, would eventually have no further occasion for the play of creation. But if there are eternally bound persons who continue to endure suffering without end, would not this compromise the Lord's boundless, unconditioned compassion?
+
+The author points out that the defenders of either alternative can propose an answer. Those who accept that all become free may appeal to the Lord's absolute independence: if he freely chooses to bring the creative activity to rest, its cessation is no fault. Those who accept a class of permanently bound souls may reply that divine compassion is perfectly free and is not compelled to extend its liberating effect to every particular soul. On that account compassion may remain unmanifest toward some, without placing the Lord under any outside compulsion.
+
+Arguments of this form do not yield a decisive difference between the two positions. The nature of the question itself must be kept in view. The immediate concern is the eligibility of the selves for liberation, not a dogmatic declaration that every possible self has in fact attained liberation at some future time. Moreover, time and the multitude of cosmic systems and living beings are described as immeasurably vast; asking for the exact stage at which every being must have been exhausted from all universes is not a serious proof. Since there is no intrinsic inferiority in the essential nature of some selves which establishes their incapacity for release, there is no warrant for definitively dividing the very selves into naturally eligible and ineligible classes. The order of bondage and release remains subject to divine governance. Verse 28 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.28 — Neither view about eternally bound jīvas entails a defect in God**
+
+**Sanskrit mūla**
+
+> निश्शेषात्मापवर्गे विहतविहरणो विश्वकर्ता तदा स्यात्  
+> नित्यं चेत् कोऽपि दुःख्येत्, निरुपधिकदयाहानिरस्येति चेन्न ।  
+> पक्षः पूर्वो यदि स्यात्, विहरणविरतिः स्वेच्छया नैव दोषः  
+> शिष्टे पक्षे निरुद्धा निरुपधिकदया कुत्रचिन्नित्यमस्तु ॥ २८ ॥
+
+**English translation of the verse**
+
+“If all selves were eventually liberated, the Creator of the universe would then have His play brought to an end; but if someone were eternally miserable, would not His unconditioned compassion be compromised? Neither objection succeeds. If the former view is accepted, there is no defect in His freely choosing to bring His play to an end. Under the remaining view, let His otherwise natural compassion be perpetually restrained with respect to some individual in accordance with the relevant condition.”
+
+**English translation of the commentary**
+
+This verse further shows that both positions discussed above can be defended.
+
+Against the doctrine that there are no eternally bound jīvas one may object that, once every self has been liberated, the *līlā-vibhūti*, the realm of cosmic play, would come to an end. The reply is that Bhagavān began the cosmic play by His own will, and there is no defect if He also ends it by His own will. A defect would arise only if He were forced by another or acted in dependence on something external.
+
+Against the doctrine that some jīvas are eternally bound one may object that Bhagavān's natural, unconditioned compassion would be destroyed if He allowed someone to remain forever in suffering. The reply is that, in relation to particular jīvas and in accordance with their karmic condition, the manifestation of compassion may be restrained without implying any intrinsic deficiency in the Lord.
+
+Thus neither position necessarily introduces a theological fault. Because Svāmi Deśika does not explicitly identify one of the two as his own final view, the commentary says that both may be regarded as defensible. Alternatively, because the second view - that there are no eternally bound jīvas - is introduced with **अन्यथाऽन्ये**, “others hold otherwise,” one may take that later-stated position to be Svāmi's own preference. The no-eternal-saṃsārin position is also found in Nyāya literature such as the *Līlāvatī*. The commentator additionally asks the reader to note the order in which the two views are presented across these verses.
+</details>

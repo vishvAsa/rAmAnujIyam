@@ -214,3 +214,93 @@ title = "030 ख्यातिं भ्रान्तिस्वरूपा
 निर्विषयतया [[माने|भाने]] तु प्रवृत्त्यादि-हेतुत्वं न स्याद् इति भावः ॥  
 इति निर्विषय-ख्याति-भङ्गः ॥ ३० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.255. Buddhi-sara, verse 30**
+
+**Mūla — Devanāgarī**
+
+> ख्यातिं भ्रान्तिस्वरूपां जगदुरविषयां केऽपि तद्धीविरुद्धं  
+> ख्यातिः कस्यापि पुंसः क्वचिदपि विषये सिद्धरूपा हि सिद्धा ।  
+> अत्रार्थासत्त्वतः स्यादियमविषयता सर्वथा सत्त्वतो वा  
+> तादृक्त्वेऽप्यन्यथाख्यात्यसदधिगमयोरेव पर्याय एषः ॥ ३० ॥
+
+**Translation of the verse**
+
+Some have declared that the cognition constituting illusion is objectless. This is contradicted by the very cognition in question, since cognition is established as a definite manifestation of something to someone, somewhere, concerning some object. If it is called objectless because the object is absent here, or because it is altogether nonexistent, the result is merely another name for apprehending one thing as another or apprehending nonexistence.
+
+**Translation of Vedānta Deśika's commentary**
+
+Some thinkers present the following proposal. The alternative doctrines of error ultimately reduce either to non-apprehension (*akhyāti*) or to apprehension otherwise (*anyathākhyāti*). Seeking to avoid both the denial of cognition itself and the consequence of apprehending an absolutely nonexistent thing, one should instead accept that illusion has no object, by analogy with vision absorbed in something else. The author introduces that account with “Cognition constituting illusion.”
+
+He answers “Contradicted by the cognition itself,” meaning that on this view the apprehension, the activity to which it gives rise, its correction, and its being an error would all become unintelligible. He says “Cognition” in order to bring out the consequence that if an erroneous apprehension lacks an object, it will not be cognition at all, any more than an ordinary pot is cognition. The intention is this: according to the Upaniṣadic teaching the self in its intrinsic nature is knowledge; and those bound to the teaching of scripture accept that it is knowledge simply because it is self-luminous. Likewise, the knowledge that is an attribute of embodied selves may have a condition in which it does not manifest objects. Nevertheless one cannot extend that account to the present case. There is no apprehension of the illusion in question *as without an object*. On the contrary, the fact that illusion has an object is stated unmistakably throughout the relevant philosophical treatises. The particle *hi* in the verse emphasizes that this is well established.
+
+Because illusion here necessarily has an object, describing it as objectless must mean either that the supposed object is absent from the place where it is superimposed, or that it does not exist anywhere at all. Under the former reading one has accepted apprehension of one thing as another; under the latter one has accepted the apprehension of something unreal. Therefore the theory of objectless illusion is not a distinct, established theory. This is the import of the verse's second half beginning with “Here.” “This” refers to cognition denoted by the term “illusion.” If that cognition really lacked an object but appeared as possessing an object, that would itself concede apprehension otherwise. If it appeared as objectless, it could not cause the action and other effects which illusion actually causes. Thus ends the refutation of objectless illusion (verse 30).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 30: The theory of illusion without an object**
+
+> **ख्यातिं भ्रान्तिस्वरूपां जगुरविषयां केऽपि तद्धीविरुद्धं**  
+> **ख्यातिः कस्यापि पुंसः क्वचिदपि विषये सिद्धरूपा हि सिद्धा ।**  
+> **अत्रार्थासत्त्वतः स्यादियमविषयता सर्वथासत्त्वतो वा**  
+> **तादृक्त्वेऽप्यन्यथाख्यात्यसदधिगमयोरेव पर्याय एषः ॥ ३० ॥**
+>
+> **Translation.** Some describe the cognition consisting in illusion as devoid of any object. This contradicts the nature of cognition: knowledge is established only as a manifestation of some object to some person. Does the asserted absence of an object mean that the apparent object is absent here, or that it is absolutely nonexistent? Either account is merely another name for cognition of something otherwise than it is or apprehension of the nonexistent.
+
+There are two distinguishable aspects in the cognition of a supposed silver object: the thing which actually stands before the person, and the feature or thing which appears to be imposed upon it. The first is the substratum (*adhiṣṭhāna*); the second is what is apparently superimposed (*adhyasta*). Having dismissed theories which deny the first, the author addresses theories which deny any object to the illusory cognition at all.
+
+Some philosophers say that an erroneous awareness has no object. They appeal to expressions such as “my mind became blank” when the mind is absorbed elsewhere. A person in that state may fail to notice something directly in front of the eyes. They compare illusion to that event: the shell is not apprehended, and the experience occurs without apprehension of any object whatsoever.
+
+But this conflicts with experience. Cognition is universally established as the manifestation of some thing to some sentient person. Cognition wholly without an object does not occur. Even when the mind is absorbed, it is absorbed in something, and its awareness is limited to that object. The claimed objectless experience is not established anywhere.
+
+In short, if a cognition necessarily has an object, what does it mean to call the illusion involving silver “objectless”? Is it because silver is not present before the observer, or because silver exists nowhere at all? If only absent here, the supposed position reduces to *anyathā-khyāti*, where something absent at the present location seems present; if nonexistent absolutely, it reduces to *asat-khyāti*. It cannot be defended as a new and independent theory of objectless cognition.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.30 — A supposedly objectless illusion is either *anyathā-khyāti* or *asat-khyāti***
+
+**Sanskrit mūla**
+
+> ख्यातिं भ्रान्तिस्वरूपां जगदुरविषयां केऽपि, तत् धी विरुद्धम्  
+> ख्यातिः कस्यापि पुंसः क्वचिदपि विषये सिद्धिरूपा हि सिद्धा ।  
+> अत्रार्थासत्त्वतः स्यादियमविषयता, सर्वथाऽसत्त्वतो वा  
+> तादृक्त्वेऽप्यन्यथाख्यात्यसदधिगमयोरेव पर्याय एषः ॥ ३० ॥
+
+**English translation of the verse**
+
+Some declare that illusion is a cognition having no object at all. This contradicts the very nature of cognition, for cognition is established as the manifestation, for some person, of something as its object. Is this alleged objectlessness due to the object's absence in the present locus, or to its total nonexistence everywhere? Whichever alternative is adopted, the theory is merely another name for *anyathā-khyāti* or for apprehension of the nonexistent.
+
+**English translation of the commentary**
+
+The previous verse rejected the claim that the substrate does not enter an erroneous cognition. The present verse rejects the stronger claim that an erroneous cognition has no object whatsoever.
+
+Those who do not accept the *yathārtha-khyāti* taught by Śrīman Nāthamuni attempt to formulate various rival accounts. When examined, however, such accounts tend to collapse into either the Prābhākara theory of *akhyāti* or *anyathā-khyāti*. One might object: if we say that no object appears at all in illusion, how can our view be reduced to one of those two?
+
+The reply is that such a cognition is not established in the first place. The Śrībhāṣya, in the Jijñāsādhikaraṇa, asks in substance:
+
+> कस्यं कं प्रतीति वक्तव्यम्, यदि न कस्यचित् कञ्चित् प्रति, सा तर्हि न सिद्धिः
+
+“One must state whose cognition it is and of what; if it belongs to no one and is of nothing, it is not cognition at all.”
+
+Without an object there is no cognition in the ordinary epistemic sense. If a cognition had no object, how could it generate action? How could a later cognition sublate it? Cognitions conflict because their objects or qualifications conflict. How could the definition of illusion apply to a cognition entirely without content?
+
+An objection is raised from Vedānta itself. The self is said to be of the nature of cognition, yet the self as *jñāna-svarūpa* need not always have an external object. Likewise, during deep sleep *dharmabhūta-jñāna* is not directed toward ordinary objects. Why then say that objectless cognition is unknown?
+
+The answer is that when Vedānta calls the self “cognition,” the relevant feature is its self-manifest character. Scriptural teaching warrants this special usage. Likewise, scripture teaches the contracted, objectless condition of *dharmabhūta-jñāna* in deep sleep. But neither the self's nature nor cognition in deep sleep is called an erroneous cognition. Illusion is cognition that gives rise to action not corresponding to the object as it is. Therefore an illusion, as illusion, must possess some presented content.
+
+Svāmi then asks what “objectless” is supposed to mean. Is it called objectless because the presented object is absent from the present substrate, or because the presented object exists nowhere at all?
+
+If the first is intended—if the object is absent from the substrate in which it is presented—then this is simply *anyathā-khyāti*: apprehending in one locus what belongs elsewhere.
+
+If the second is intended—if the presented object exists nowhere whatsoever—then the theory is *asat-khyāti*, cognition of something nonexistent like a hare's horn.
+
+The opponent protests: “We said only that there is no object; we did not say that a nonexistent object appears. Why should *asat-khyāti* follow?”
+
+The answer is that if it is genuinely a cognition, something must appear as its content. If that content exists nowhere, then by definition it is cognition of the nonexistent. Thus the theory cannot establish a distinct category. The expression **तादृक्त्वेऽपि** indicates that even if the allegedly objectless cognition is reformulated as having some content, it falls under the already known alternatives. And if one truly cognized it merely as objectless, it could not generate the practical behavior characteristic of illusion.
+</details>

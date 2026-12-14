@@ -551,3 +551,125 @@ title = "013 शुक्तित्वारूप्यतादेर्न 
 तथा च [[असत्स्यादूिषणात्|असत्-ख्याति-दूषणात्]] [[विरन्तयम्|विरन्तव्यम्]], [[अन्यथाग्व्याति-साघनाद्|अन्यथा-ख्याति-साधनाद्]] वेति ॥  
 इति अन्यथा-ख्याति-[[वाचकानुमानम्|बाधकानुमानम्]] ॥ १३ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.238. Buddhi-sara, verse 13**
+
+**Mūla — Devanāgarī**
+
+> शुक्तित्वारूप्यतादेर्न तु रजततया भाति शुक्तिर्विगीता  
+> यद्वा धीत्वाद्यथार्था विमतमतिरतो बुद्धिबाधोक्त्ययोगः ।  
+> वैशिष्ट्यासिद्धिमात्रप्रथनमिह परं बाधकस्यापि कृत्यं  
+> किंचासत्ख्यातिरंशे प्रसजति भवतामन्यथाख्यातिवेद्ये ॥ १३ ॥
+
+**Translation of the verse**
+
+The nacre under dispute cannot appear as silver, because it is nacre, not silver; or the cognition under dispute is true, simply because it is cognition. Therefore the alleged contradiction of cognition cannot be asserted as supposed. What a correcting cognition accomplishes is merely the disclosure that the relevant qualification is absent. Moreover your theory of erroneous presentation as otherwise involves the apprehension of the altogether nonexistent in one respect.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author replies to the theory of cognition of one thing as another by inference as well. First he takes the **object** as the subject of inference: “Because of nacrehood.” The nacre whose status is disputed does not appear as silver, because it is nacre, or because it is not silver. The expression “and so forth” includes its ability to perform functions contrary to those of silver. The particle “but” indicates that the unqualified reason “being nacre” is stronger than the opponent's complicated qualified reason intended to establish mistaken appearance. Further, an objection based on our account would involve positing an unnecessary entity, whereas the opponent cannot say that of ours: the distinctive activity has already been explained through the absence of an apprehended distinction.
+
+Next the author takes the **cognition** itself as the subject: “Or else.” The inference is: “The cognition under dispute is true, because it is a cognition, like cognitions everyone accepts as true.” An objection follows. If the alleged erroneous cognition is taken as the subject, its very existence is unestablished or conflicts with what is known of that subject. If only the undisputed element—the real object and its common appearance—is intended, the conclusion is already granted, since neither the substrate nor its shared attribute is claimed to be invented. The same objection would afflict an inference taking another cognition as subject.
+
+The response is that both sides acknowledge that some cognition or other immediately occasions the person's desire to take up what appears before him. Whether that cognition has the nacre as its object is disputed, but its status as a cause of the practical impulse is agreed upon. Just as the opponent is allowed to establish generally that nacre is an object of silver cognition while setting aside the dispute whether that cognition is true or delusive, so we may reason concerning a cognition characterized by an agreed causal function, without first settling every disputed detail of its object.
+
+If “true” means “having an object that is not superimposed,” the objection is that the inference merely establishes a feature of the undisputed substrate and that one cannot define such truth while the supposed superimposed object has not been admitted. If it means “without a superimposed object,” that too appears to require an independently established entity to exclude. The author's “therefore” answers these objections. One cannot first demand that a cognition contrary to its object be admitted and then treat the inability to deny it in just those terms as a defeat of the opposite thesis.
+
+The intent is this. Yogācāras and others infer from the examples of dreams that all cognitions, in virtue of being cognitions, are false, assuming that truth is nowhere established. To meet them, one can adopt the above form of inference, for—as the saying goes—one must answer a *piśāca* in the language of *piśācas*. What example can be offered against them? Their very cognition purporting to prove their own thesis. They cannot call that cognition false without undermining their own proof.
+
+An opponent asks whether there exists anything called “contradiction of cognition.” If it does, how can one deny it? If it does not, how can it even be mentioned? The author replies that we do not first recognize a special entity signified by the expression and then deny it. Rather, we say that the assembled words, as used by the opponent, cannot convey a coherent qualified object; their use in that sense is improper. The same response applies to such challenges as “Does appearance of one thing as another exist or not?” There is certainly the recognized phenomenon of mutually opposed forms of appearance among different objects. An object differing from nacre may be known in a form opposed to nacre. The claim under dispute is the special and incoherent proposition that **nacre itself** appears as possessing what is contrary to its own character. One need not deny the perfectly ordinary apprehension, subsequently, that nacre is different from silver.
+
+The opponent presses: “Without a later cognition contradicting an earlier one, in what sense can the later be called corrective?” The author answers “merely displaying the absence of qualification.” A correcting awareness shows that the object before one does **not** possess silverhood; the silver known elsewhere provides the established counterpositive. When that distinction is apprehended, the undertaking arising from failure to apprehend it is defeated. In this legitimate practical sense the earlier and later cognitions are described as the corrected and correcting ones, even without supposing an impossible earlier presentation of nacre as possessing silverhood.
+
+There is, besides, an unwelcome consequence for those who seek to establish *anyathākhyāti* by refuting the apprehension of the nonexistent (*asatkhyāti*). True, the locus of appearance is real, and silver and silverhood have been established somewhere else, so the opponent can say that neither is wholly nonexistent. But the **identity of nacre with silver**, or the inherence of silverhood in that piece of nacre, has never been established there or elsewhere. Yet this wholly absent relation must be among what their account says is apprehended. In that respect the apprehension of the nonexistent returns inescapably. If they willingly accept *asatkhyāti* to this extent, they increase the theoretical commitments of their own account. Accordingly they must either abandon their objection to the theory of apprehending the nonexistent or desist from using it to prove the theory of apprehending something as otherwise (verse 13).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 13, conclusion, and Verse 14: What does the term “illusion” designate?**
+
+**Sanskrit root verse (independent Rāmānujīyam Devanāgarī recension; readings require collation with the Kannada print):**
+
+> शुक्तित्वारूप्यतादेर्न तु रजततया भाति शुक्तिर्विगीता यद्वा धीत्वाद्यथार्था विमतमतिरतो बुद्धिबाधोक्त्ययोगः । वैशिष्ट्यासिद्धिमात्रप्रथनमिह परं बाधकस्यापि कृत्यं किंचासत्ख्यातिरंशे प्रसजति भवतामन्यथाख्यातिवेद्ये ॥ १३ ॥
+
+**English translation of the root verse:** In the disputed experience of nacre, the nacre is not simply transformed into actual silver. Alternatively, cognition as such has a real object, so it is improper to say the entire cognition is canceled. What the correcting knowledge negates is the falsely asserted qualification. Furthermore, an account of cognizing one thing as another must avoid making part of its content an altogether nonexistent object.
+
+
+
+No one accepts a real relation of silverhood inhering in the shell. It was the remembrance of silverhood that arose there, and the later corrective cognition judges that the remembered attribute has no relation to the shell before us. Hence the hypothesis of *anyathā-khyāti* is not required.
+
+Moreover, the position of its defenders would end in *asat-khyāti* in respect of the very factor they want to explain: the imagined silverhood is absent from the shell. They speak as though, in place of the inherence relation between the shell and shellhood, a relation whose correlate is silverhood were presented. But that alleged relation is not present there. Their supposed apprehension of what exists elsewhere thus terminates in the apprehension of an absent, unreal component.
+
+> **योऽसौ बोधोऽन्यथाधीजनक इति जगे भ्रान्तिरित्युच्यतेऽसौ**  
+> **नेत्थं बोधापलापः क्वचिदपि वदतां बोधमध्यक्षसिद्धम् ।**  
+> **यत्र प्रत्यक्षसिद्धादधिकमपि परे निष्फलं कल्पयेयुः**  
+> **सिद्धैरेवात्र तत्तद्व्यवहृतिरिति हि स्थापितं भाष्यकारैः ॥ १४ ॥**
+>
+> **Translation.** A cognition presenting an object otherwise than it actually exists is termed “illusion.” By saying this we nowhere deny the cognition established by direct experience. Where opponents unnecessarily imagine something additional to what perception establishes, the author of the *Bhāṣya* has shown that the several forms of ordinary behavior are to be accounted for by what is already established.
+
+**Question.** If a cognition involving a shell and silver is true, why is the expression “illusion” used at all?
+
+**Reply.** The term *bhrānti* applies to the cognitional situation in which the apprehension of a support and the recollection of silver are treated as though they formed one cognition of the support under an alien qualification. What its proponents describe as an apprehension of something otherwise (*anyathā-dhī*) can be accounted for through two occurrences: perception of the substratum and remembrance of the silver. These are the cognitions involved in what people call illusion.
+
+The cognition itself, being directly attested by everyone's experience, is not denied anywhere by this explanation. We have not rejected common experience or the ordinary linguistic practices that arise from it. Rather, where the knowledge of the substratum and the remembrance of what is superimposed are the two factors actually established by experience, other theories needlessly postulate a third, peculiar qualified cognition contrary to what is independently verified. The *Śrībhāṣya-kāra* himself establishes that it is better to account for the usages connected with illusion by the two acknowledged cognitions than to invent an additional cognition. This avoids explanatory excess.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.13 — Inference supports veridical cognition; sublation concerns qualification, not cognition itself**
+
+**Sanskrit mūla**
+
+> शुक्तित्वारूप्यतादेर्न तु रजततया भाति शुक्तिर्विगीता  
+> यद्वा धीत्वात् यथार्था विमतमतिः अतो बुद्धिबाधोक्त्ययोगः ।  
+> वैशिष्ट्यासिद्धिमात्रप्रथनमिह परं बाधकस्यापि कृत्यम्  
+> किञ्चासत्ख्यातिरंशे प्रसजति भवतामन्यथाख्यातिवेद्ये ॥ १३ ॥
+
+**English translation of the verse**
+
+The disputed shell does not appear as silver, because it is a shell, is non-silver, and so forth. Or, the disputed cognition is veridical because it is a cognition, just like an admitted cognition of silver. Hence it is improper to speak of one cognition as sublating another cognition. The sole work of the later correcting cognition is to reveal the non-establishment of the supposed qualification. Moreover, in the very object posited by your *anyathākhyāti*, an element of *asatkhyāti*, cognition of the unreal, would follow.
+
+**English translation of the commentary**
+
+This verse supplies formal inferences against the theory of *anyathākhyāti*.
+
+The first inference is:
+
+> विगीता शुक्तिः न रजततया भाति, शुक्तित्वात्, अरूप्यत्वात्, रजतविरुद्धार्थक्रियाकारित्वात्, संप्रतिपन्नशुक्तिवत् ।
+
+“The disputed shell does not appear as silver, because it is a shell, because it is non-silver, and because it performs functions incompatible with silver, just like an undisputed shell.”
+
+The meaning is that a shell does not literally appear as silver. It is a shell, it is not silver, and it cannot perform the characteristic functions of silver. Therefore *anyathākhyāti* should not be admitted.
+
+How then does the silver-seeker move toward the shell? Because he has not apprehended the shell's difference from silver.
+
+A second inference is:
+
+> विगीता बुद्धिः यथार्था बुद्धित्वात् संप्रतिपन्नरजतबुद्धिवत् ।
+
+“The disputed cognition is veridical because it is cognition, just like the admitted cognition of silver in real silver.”
+
+The “disputed cognition” is the cognition that causes the person's approach toward the presented object. In the logician's account this is a false cognition, *bhrama*, consisting in *anyathākhyāti*. In our account it is a cognition of silver accompanied by failure to apprehend the relevant difference—**भेदाग्रहविशिष्टरजतधीः**.
+
+Why define the subject this generally? If one simply said “the disputed cognition,” the two parties would not be speaking of the same thing: the Naiyāyika admits a distinct false cognition, while we do not. Hence the subject must be described neutrally as “the cognition that causes action toward the presented object.”
+
+Similarly, if one tries to prove that the shell is the object of a cognition “silver,” and immediately describes that cognition as an illusion, one incurs the defect of *aprasiddha-viśeṣaṇa*, employing an unestablished qualifier, because the very existence of such a false cognition is what remains to be proved. One must therefore speak more generally of the relevant cognition.
+
+The opponent asks: if all cognitions are veridical, is even **इदं रजतम्**, “this is silver,” in the shell a true cognition?
+
+The answer is yes: cognition as such is veridical. Hence there is no place for the claim that one cognition is itself sublated as false by another cognition.
+
+The opponent then asks: if there is no sublation of cognition, what does the later cognition **नेदं रजतम्**, “this is not silver,” do?
+
+It does not negate a supposed earlier cognition “silverhood inheres in this presented object,” because in our system there was no such erroneous cognition. Rather, it establishes the absence of the relevant qualification or relation: it shows that the presented object does not possess silverhood in the way required for the intended practical function.
+
+What is gained by this? The negative cognition establishes the difference between the object before us and substantial silver. Once that difference is apprehended, the action that arose from failure to apprehend the difference ceases. In this practical sense one may still use the language “sublated” and “sublating” with reference to the two cognitions **इदं रजतम्** and **नेदं रजतम्**, even though the earlier cognition is not intrinsically false.
+
+There is also a difficulty for the *anyathākhyāti* theorist. Silverhood truly exists in real silver, and the shell truly exists before the subject. Both are real. Yet if the relation of silverhood to the shell is what appears in the erroneous cognition, that relation is not real. Thus in at least one component the theory has admitted *asatkhyāti*, cognition of something unreal. The connection of silverhood with shell is as unreal as a hare's horn.
+
+The commentator notes a historical distinction. Earlier logicians said that an unreal relation itself appears in error, and Svāmi's criticism is framed with that account in mind. Later logicians did not formulate the error as perception of an unreal relation in exactly the same manner. Even in their account, however, Svāmi's intention is that some component of *asatkhyāti* remains. Further details may be studied in the works of Vyāsatīrtha and in texts such as the *Prāmāṇyavāda*.
+</details>

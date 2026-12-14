@@ -88,3 +88,62 @@ title = "137 हृद्या हृत्पद्मसिंहासनर
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.497. Guṇa-sara, verse 137**
+
+**Mūla — Devanāgarī**
+
+> हृद्या हृत्पद्मसिंहासनरसिकहयग्रीवहेषोर्मिघोषक्षिप्तप्रत्यर्थिदृप्तिर्जयति बहुगुणा पङ्क्तिरस्मद्गुरूणाम् ।  
+> दिक्सौधाबद्धजैत्रध्वजपटपवनस्फातिनिर्धूततत्तत्सिद्धान्तस्तोमतूलस्तूबकविगमनव्यक्तसद्वर्तनीका ॥ १३७ ॥
+
+**Translation of the verse**
+Victorious is the many-virtued succession of our teachers, pleasing to the heart. The proud confidence of their opponents is scattered by the roaring waves of the neigh of Hayagrīva, who delights in the throne of the heart-lotus. The triumphant banner raised on the palace of the directions stirs a wind that blows away heaps of rival doctrines like tufts of cotton, revealing the clear and excellent path.
+
+**Translation of Vedānta Deśika's commentary**
+In this verse the author celebrates the teachers who transmitted the philosophy and gives expression to his devotion to them. Their lineage is portrayed as triumphant and endowed with many excellences. Hayagrīva, who delights in the lotus-throne of the devotee's heart, is praised through the image of his resonant neighing, which overthrows the pride of philosophical opponents. The succession of teachers is pictured as bearing victorious banners in the mansions of every direction; the moving air raised by those banners scatters the accumulations of rival doctrines as a wind disperses tufts of cotton. Once such obstacles are removed, the sound path becomes clearly visible. Deśika's brief auto-commentary says that the wording of the verse is straightforward. It specifies the verse's intention: by praising the ācāryas who established this teaching, he manifests and strengthens his own devotion, while presenting the teachings of opposing systems as no more substantial than a cloud of dust. No additional independent doctrinal exposition is offered in the commentary on this stanza.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 137 — Salutation to the succession of teachers**
+
+**Sanskrit mūlam (independent Devanāgarī witness; spelling variants remain subject to critical collation):**
+
+> हृद्या हृत्पद्मसिंहासनरसिकहयग्रीवहेषोर्मिघोषक्षिप्तप्रत्यर्थिदृप्तिर्जयति बहुगुणा पङ्क्तिरस्मद्गुरूणाम् ।  
+> दिक्सौधाबद्धजैत्रध्वजपटपवनस्फातिनिर्धूततत्तत्सिद्धान्तस्तोमतूलस्तबकविगमनव्यक्तसद्वर्तनीका ॥ १३७ ॥
+
+
+The author celebrates the company of his teachers. He pictures Hayagrīva, enthroned upon the lotus of the heart, whose resonant neigh silences the self-importance of those opposed to true teaching. The masters of the lineage, rich in virtues, are made victorious through the presence of that divine knowledge. The imagery becomes that of a triumphant banner fixed upon the palaces at the ends of the directions.
+
+The movement of the banner's cloth is imagined as a wind driving away bundles of cotton: in the same way, the teachers' instruction disperses masses of inconsistent doctrines and clears a path for their students. The praise conveys the conviction that the guru-paramparā is not an incidental historical embellishment of the teaching. It is the living means by which knowledge of the Lord is transmitted and defended.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.137 — The lineage of teachers triumphs through Hayagrīva's grace**
+
+**Sanskrit mūla**
+
+> हृद्या हृत्पद्मसिंहासनरसिकहयग्रीवहेषोर्मिघोष-  
+> क्षिप्तप्रत्यर्थिदृप्तिर्जयति बहुगुणा पङ्क्तिरस्मद्गुरूणाम् ।  
+> दिक्सौधाबद्धजैत्रध्वजपटपवनस्फातिनिर्धूततत्तत्-  
+> सिद्धान्तस्तोमतूलस्तबकविगमनव्यक्तसद्वर्तनीका ॥ १३७ ॥
+
+**English translation of the verse**
+
+Victorious is the delightful and many-virtued lineage of our teachers, whose opponents' pride is cast away by the resounding waves of the neigh of Hayagrīva, who delights in the lotus-throne of their hearts. The winds swelling the victorious banners fixed upon the mansions of every quarter scatter like tufts of cotton the heaps of rival doctrines, and by their removal the true path stands clearly revealed.
+
+**English translation of the commentary**
+
+The preceding verse praised both the founding teachers and the distinctive method of the tradition. This verse attributes its victory over rival systems ultimately to the grace of Śrī Hayagrīva.
+
+The teachers of the lineage enthrone Hayagrīva in their hearts. Their hearts are poetically imagined as lotuses serving as royal seats, and Hayagrīva delights in residing there. His neighing resounds in waves, and through that divine sound the arrogance of opposing disputants is thrown down. The point is that the teachers' victories are not merely feats of personal cleverness; they are achieved through the Lord's grace dwelling within them.
+
+These teachers establish banners of victory throughout all directions. The wind swelling those banners blows away the collections of opposing philosophical systems as if they were clusters of cotton. When those false or confused doctrines are cleared away, the path of Vedānta becomes clearly visible to all.
+
+The lineage is therefore described as both richly endowed with virtues and deeply pleasing to the heart. Even though Śrīman Nāthamuni is identified as the historical reviver of the later tradition, the verse indicates that the lineage is ultimately rooted in Hayagrīva's grace. The siddhānta is established through refutation of opponents, but the inner source of its success is divine favor.
+</details>

@@ -611,3 +611,96 @@ title = "002 नानासिद्धान्तनीतिश्रमव�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.2. The author and his intellectual lineage**
+
+**Mūla — Devanāgarī**
+
+> नानासिद्धान्तनीतिश्रमविमलधियोऽनन्तसूरेस्तनूजो वैश्वामित्रस्य पौत्रो विततमखविधेः पुण्डरीकाक्षसूरेः ।  
+> श्रुत्वा रामानुजार्यात्सदसदपि ततस्तत्त्वमुक्ताकलापं व्यातानीद्वेङ्कटेशो वरदगुरुकृपालम्भितोद्दामभूमा ॥ २ ॥
+
+**Translation of the verse**
+
+Veṅkaṭeśa, son of Anantasūri, whose understanding was purified through diligent study of the methods of many systems; grandson of Puṇḍarīkākṣasūri, of the Viśvāmitra lineage and performer of extensive sacrifices; having heard from the venerable Rāmānuja what is sound and what is unsound, and having acquired extraordinary greatness through the grace of his teacher Varada, composed the *Tattva-muktā-kalāpa*.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+In order to establish that the proposed composition deserves confidence, the author demonstrates the distinctive excellence of his lineage of teachers by beginning with the word **“नाना”** (“various”).
+
+The **sound** (*sat*) is that which is established by valid means of knowledge and deserves acceptance by a person seeking liberation. What is other than this is the **unsound** (*asat*). What is intended here is to hear and understand the sound as sound and the unsound as unsound. The word “from that” signifies that hearing itself is the cause [of the knowledge and accomplishment just mentioned]. Thus ends the second section.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Second Verse: The Author's Lineage and Composition**
+
+[The following verse begins the next topic in the source. The translation of the Kannada explanation reaches only as far as the supplied twelfth scanned leaf; the discussion continues in the next installment. The second and fourth Sanskrit pādas are imperfect in the scan and are marked accordingly.]
+
+> नानासिद्धान्तनीतिश्रमविमलधियोऽनन्तसूरेस्तनूजः  
+> मैत्रामित्रस्य पौत्रो विततमखविधेः पुण्डरीकाक्षसूरेः ।  
+> श्रुत्वा रामानुजार्यात् सदसि [पाठ अस्पष्ट] तत्त्वमुक्ताकलापं  
+> व्यातानीद् [पाठ अस्पष्ट] वरदगुरुकृपालम्भितोद्दामभूमा ॥२॥
+>
+> The son of Ananta Sūri, whose intellect had been purified by labor among the methods of many doctrines; the grandson of Puṇḍarīkākṣa Sūri, performer of many sacrifices; having heard the teaching from Rāmānuja Ārya in the assembly and having attained abundant excellence through the grace of Varada Guru, he composed the *Tattva Muktā Kalāpa*. [Some grammatical qualifications of the author in the printed verse are not securely readable.]
+
+In explaining the first verse, the commentator takes up the beautiful darkness of the Lord's form. The expression describing the splendor of the lotus-like eyes indicates the intimacy of the Lord's association with Lakṣmī. The garland of tulasī and the other dark objects mentioned in the verse augment its beauty. These objects are not spoken of as defects in the Lord's color, but as ornaments and sources of delight.
+
+The beauty of the Lord's form is to be apprehended as especially desirable by devotees. The quotation about the Lord's form being supremely desirable supports this point. The term referring to the navel-lotus implies Brahmā's production from that lotus and thus the divine sovereignty of the Lord. The expressions concerning the body, wealth, and ourselves foreshadow the categories investigated in the treatise.
+
+In the second verse, the author proceeds to set forth his own descent and the circumstances of the composition. The phrase **nānā-siddhānta-nīti-śrama-vimala-dhiyaḥ**, “whose intellect was purified by exertion in the methods of diverse doctrines,” qualifies Ananta Sūri. The reference to **Pundarīkākṣa Sūri**, who performed many sacrificial rites, identifies his grandfather. His connection to **Varada Guru** marks the importance of the preceptor's grace in enabling the composition. [The detailed commentary on this verse continues beyond this installment.]
+
+---
+
+**Textual policy.** The Kannada prose is the object translated. Sanskrit verses printed in Kannada script are set in Devanagari, sometimes collated with the independent 1933 Sanskrit printing of the *Tattva Muktā Kalāpa*, as explicitly distinguished below. This outside text has **not** been substituted for the Kannada *Subodhinī*. Square brackets identify uncertain readings or explanations, not additions silently passed off as original. Transliteration of technical vocabulary is retained wherever a loose English approximation would obscure an argument. Printed running heads, printer's noise, and external page numbering are excluded.
+
+---
+
+**The Author's Lineage: Conclusion of the Explanation of Verse 2**
+
+It was through the grace of the teacher that Veṅkaṭeśa received that immeasurable greatness. The phrase **“having heard what is good and what is bad from Rāmānuja Ārya in the assembly”** means that, through instruction from Ātreya Rāmānujācārya, called Kiḍāmbi Appuḷḷār, he came to know both what should be accepted and what should be rejected, namely, the merits and defects of the various views. **“Thereafter he composed the Tattva Muktā Kalāpa”** means that, drawing strength from that instruction, he composed this work.
+
+The name conferred on this Ācārya by his elders was **Veṅkaṭanātha**; the remaining names are titles. The succession of teachers runs: Bhagavad Rāmānuja, Kureśa, Viṣṇucitta, Vātsya Varadācārya, Ātreya Rāmānujācārya, and Vedānta Deśika. It is narrated in his life that his revered predecessor blessed him with words to the effect, “Having refuted all false opinions and established the doctrine of Vedānta, may you become the recipient of every excellence.” The words of that blessing are cited in the original; [the opening Sanskrit syllables of the citation cannot be recovered confidently from this Kannada-script impression]. This is what is suggested by the expression **varada-guru-kṛpā-lambhitoddāma-bhūmā**—one who had attained exceptional greatness through the grace of his teacher.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.2 — The author's lineage and teachers**
+
+**Sanskrit mūla**
+
+> नानासिद्धान्तनीतिश्रमविमलधियोऽनन्तसूरेः तनूजः  
+> वैश्वामित्रस्य पौत्रो विततमखविधेः पुण्डरीकाक्षसूरेः ।  
+> श्रुत्वा रामानुजार्यात् सदसदपि ततस्तत्त्वमुक्ताकलापम्  
+> व्यातानीत् वेङ्कटेशो वरदगुरुकृपालम्भितोद्दामभूमा ॥२॥
+
+**English translation of the verse**
+
+Veṅkaṭeśa, son of Anantasūri, whose intellect was purified by diligent study of the reasoning of many established doctrines, grandson of Puṇḍarīkākṣasūri of the Viśvāmitra lineage, who performed extensive sacrifices, and endowed with extraordinary greatness through the grace of Varadaguru, learned from the venerable Rāmānuja what is sound and unsound and thereafter composed the *Tattvamuktākalāpa*.
+
+**English translation of the commentary**
+
+**Meaning.** Śrī Veṅkaṭanātha is the son of the great Śrī Anantasūri, who had thoroughly studied the reasoning of many systems of doctrine and thereby attained intellectual clarity. He is the grandson of the sacrificer Puṇḍarīkākṣa, born in the Viśvāmitra *gotra*, who performed extensive sacrifices. Through the grace of Vātsya Varadaguru, known as Naḍādūr Ammāl, he attained immeasurable glory. Learning from his maternal uncle Ātreya Rāmānujācārya the matters established through valid sources of knowledge that are necessary and unnecessary for a seeker of liberation, Śrī Veṅkaṭanātha composed the *Tattvamuktākalāpa*.
+
+When Svāmi Deśika was a child, Śrī Varadaguru (Svāmi Naḍādūr Ammāl) graciously blessed him with these words:
+
+> प्रतिष्ठापितवेदान्तः प्रतिक्षिप्तबहिर्मतः ।  
+> भूयास्त्रैविद्यमान्यस्त्वं भूरिकल्याणभाजनम् ॥
+
+“May you establish Vedānta, refute doctrines outside the Veda, become honoured by those learned in the three Vedas, and be the recipient of abundant auspiciousness.”
+
+The expression **वरदगुरुकृपालम्भितोद्दामभूमा**, “one who acquired great eminence through the grace of Varadaguru,” was employed with this incident in mind.
+
+A *siddhānta* means a settled determination that a particular matter is indeed thus and not otherwise. Nyāya science expresses this as:
+
+> सिद्धस्य संस्थितिः । संस्थितिरित्थंभावव्यवस्था ।
+
+“The settled standing of that which has been established”; “a determination that it is precisely thus.”
+
+Our scriptures contain many established conclusions, and each is founded through many forms of reasoning (*nīti*). For example, that the Supreme Self possesses infinite auspicious qualities is one established conclusion; that Brahman is the material cause of this universe is another. The words **नानासिद्धान्तनीतिश्रमविमलधियः** show that Anantasūri had thoroughly reflected on the reasonings required for each such doctrine and acquired an intellect made clear thereby.
+
+The qualifier **नानासिद्धान्तः**, as well as the qualifiers **वैश्वामित्रस्य** and **विततमखविधेः**, can be construed with Svāmi's father and grandfather [respectively, according to the author's grammatical observation].
+</details>

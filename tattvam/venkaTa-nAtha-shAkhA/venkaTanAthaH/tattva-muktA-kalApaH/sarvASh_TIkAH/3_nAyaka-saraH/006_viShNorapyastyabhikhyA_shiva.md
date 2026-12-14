@@ -577,3 +577,199 @@ title = "006 विष्णोरप्यस्त्यभिख्या श
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.151. Nāyaka-sara, verse 6**
+
+**Mūla — Devanāgarī**
+
+> विष्णोरप्यस्त्यभिख्या शिव इति शुभतारूढिरत्रानुपाधिस्तस्माद्ध्येयः श्रुतोऽसौ शिव इति शिव एवेति वाक्यं त्वनुक्तिः ।  
+> उक्तं नारायणाधिष्ठितमिति च तमोऽनेकबाधोऽन्यथा स्यात्  
+> ब्रह्मेशादेर्भहत्यामुपनिषदि लयाद्युक्तमेवं तु नात्र ॥ ६ ॥
+
+**Translation of the verse**
+
+“Śiva” is also a name of Viṣṇu, for the established sense of supreme auspiciousness applies here without qualification. Thus the one declared to be meditated upon as Śiva is that very Lord. The statement “Śiva alone” does not refute this: its darkness has already been said to be governed by Nārāyaṇa, and otherwise many texts would contradict it. In the Great Upaniṣad, moreover, the arising and dissolution of Brahmā, Īśāna, and others are stated; the darkness passage says nothing comparable.
+
+**Translation of Vedānta Deśika's commentary**
+
+The word *śiva* does not apply to Nārāyaṇa merely because He possesses auspicious qualities in abundance; it is also actually one of His names. Thus the author says “Viṣṇu also has the designation,” since the thousand names include:
+
+> सर्वः शर्वः शिवः स्थाणुः ।
+
+‘All, Śarva, Śiva, Sthāṇu.’ An objector proposes that the name has become conventional for Rudra because of auspiciousness. The verse replies “established through auspiciousness.” The origin of that conventional usage is precisely auspiciousness, and the unrestricted quality of being auspicious belongs properly to Bhagavān, who is declared to be:
+
+> मङ्गलानां च मङ्गलम् ।
+
+‘The auspiciousness even of auspicious things.’ Applied to someone else the expression would be justified through possession of a trace of that quality. Prevalence of an alternative conventional usage proves no more than that the word is frequently used, as with *brahman* in Vedic passages and other contexts.
+
+Where a passage prescribes meditation upon Śiva, it enjoins meditation on the one already identified as eternally auspicious. Merely because of that usage one cannot assign causal supremacy, contrary to scripture, to the popularly known Śiva. Thus the verse says “therefore the one to be meditated upon.” “That one” means Viṣṇu alone. For the teaching concerning knowledge of the Great Person says that such knowledge brings liberation and immediately adds the restriction:
+
+> नान्यः पन्था अयनाय विद्यते ।
+
+‘There is no other path for attaining [the goal].’
+
+Another objection cites a sentence beginning “When [there was] darkness,” in which “Śiva alone” is mentioned, and argues that the well-known Śiva must therefore be the cause. The verse answers “Śiva alone.” To start with, the statement does not independently teach a darkness that is the cause: it recalls a darkness belonging to a specified time, indicated by “when.” Its antecedent is given in the *Subāla Upaniṣad*:
+
+> अव्यक्तमक्षरे लीयते अक्षरं तमसि लीयते ।
+
+‘The unmanifest dissolves into the imperishable, and the imperishable dissolves into darkness.’ That same Upaniṣad repeatedly declares Nārāyaṇa the cause and the being to be contemplated. In its sequence of the unmanifest, the imperishable, and darkness, it says of the one in the place of darkness:
+
+> यस्य मृत्युः शरीरम् ।
+
+‘Of whom Death is the body.’ Thus the prior identification is a darkness controlled by Nārāyaṇa.
+
+Someone might suggest that the real antecedent is the creation hymn:
+
+> नासदासीन्नो सदासीत् तदानीं तम आसीत् ।
+
+‘There was then neither non-being nor being; there was darkness.’ Even so, it must be interpreted in agreement with the passage of the *Subāla*. Hence it is Nārāyaṇa, already identified as the governor of causal darkness, who is referred to by another name here. The same text proceeds with such expressions as “that is imperishable” and “that excellent [splendour] of Savitṛ” to elucidate His distinct aspects. The text of Manu begins:
+
+> आसीदिदं तमोभूतमप्रज्ञातम् ।
+
+‘This was in the condition of darkness, unknowable,’
+
+and ends its account with:
+
+> तेन नारायणः स्मृतः ।
+
+‘For that reason He is called Nārāyaṇa,’
+
+making explicit that He governs primordial darkness. The word “said” in the verse encompasses this evidence; “many contradictions” refers to the conflict with numerous passages of revelation, remembered tradition, and epic history that would result from the opponent's reading.
+
+Furthermore, in the *Mahopaniṣad*, which teaches Nārāyaṇa as the universal cause, the opening “neither Brahmā, nor Īśāna, nor these heavens and earth” presents the arising and other dependent conditions of Brahmā and Īśāna from Nārāyaṇa. The statement about darkness merely says “neither day nor night” and does not establish the independent priority of another deity. This also settles the passage:
+
+> हिरण्यगर्भः समवर्तताग्रे ।
+
+‘Hiraṇyagarbha arose in the beginning,’
+
+since another passage on the same subject says:
+
+> अद्भ्यः संभूतो हिरण्यगर्भः ।
+
+‘Hiraṇyagarbha arose from the waters.’ Thus ends verse 6.
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 6 — The interpretation of references to Śiva and Śambhu (scans 187–188)**
+
+An opponent cites scriptures saying that Śiva alone is to be meditated upon, or that when neither day nor night and neither manifest existence nor nonexistence was distinguishable, 'Śiva alone' remained. The commentator distinguishes a **name descriptive of auspiciousness** from a rigid identification of the highest being with any particular finite cosmic office. Nārāyaṇa himself bears the name *Śiva* in the Viṣṇu-sahasranāma, where the cluster of divine names includes *Sarva*, *Śarva*, *Śiva*, and *Sthāṇu*. The Supreme is intrinsically auspicious and is the very source of all auspiciousness. Consequently the name Śiva can truly describe him.
+
+In statements beginning with “when darkness ...” a specific cosmic condition is mentioned. The commentator treats these words as referring to a previously known condition, not as a fresh and definitive assertion of a new supreme cause. Moreover, the Subāla Upaniṣad identifies **darkness as the body of Nārāyaṇa**, through words of the form:
+
+> **यस्य तमः शरीरम्।**
+>
+> “Of whom darkness is the body.”
+
+If darkness is dependent upon and internally ruled by Nārāyaṇa, the mention of darkness cannot displace his priority. Another Upaniṣadic account expressly denies the presence of Brahmā and Īśāna at a stage of dissolution:
+
+> **न ब्रह्मा नेशानः।**
+>
+> “There was neither Brahmā nor Īśāna.”
+
+The passage about Śiva does not similarly assert the explicit exclusion of those other beings, and therefore does not carry the same probative force in determining ultimate causality. The interpretive rule is that the general or titular expressions should be understood consistently with the clearer statements directly naming the Supreme cause. Thus the apparently competing texts can be reconciled without positing a second independent supreme reality. This completes verse 6.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.6 — The name “Śiva” in supreme-cause passages applies to Viṣṇu**
+
+**Sanskrit mūla**
+
+> विष्णोरस्त्यभिख्या शिव इति; शुभतारूढिरत्रानुपाधिः  
+> तस्मात् ध्येयः श्रुतोऽसौ शिव इति; शिव एवेति वाक्यं त्वनूक्तिः ।  
+> उक्तं नारायणाधिष्ठितम् इति च तमोऽनेकबाधोऽन्यथा स्यात्  
+> ब्रह्मेशादेर्महत्यामुपनिषदि विलयाद्युक्तम्; एवं तु नात्र ॥ ६ ॥
+
+**English translation of the verse**
+
+“Śiva” is indeed a name of Viṣṇu, and in His case its established sense of supreme auspiciousness applies without qualification. Therefore the One taught as the object of meditation under the name Śiva is that very Lord. The statement “Śiva alone” is a reiteration of what has already been taught. Darkness, the primordial principle, has elsewhere been declared to be ruled by Nārāyaṇa; otherwise numerous contradictions would arise. In the Mahopaniṣad dissolution and origination are taught of Brahmā, Īśa, and others, but nothing of that kind is taught of Him.
+
+**English translation of the commentary**
+
+The preceding verse established that Nārāyaṇa alone is the cause of the universe and the true Īśvara. It follows the thought expressed in the *Śrī Varadarājapañcāśat*:
+
+> सामान्यबुद्धिजनकाश्च सदादिशब्दाः तत्त्वान्तरभ्रमकृतश्च शिवादिवाचः
+
+“Words such as *sat* generate only a general conception, while expressions such as ‘Śiva’ can generate confusion concerning another entity.”
+
+This verse clarifies that the word **शिव** in the Atharvaśikhā Upaniṣad, the Śvetāśvatara Upaniṣad, and similar passages refers to Viṣṇu.
+
+**Syntactical explanation.** **शिव इति अभिख्या विष्णोरपि अस्ति**: “Śiva” is also a name of Bhagavān Viṣṇu. The *Viṣṇusahasranāma* says:
+
+> सर्वः शर्वः शिवः स्थाणुः
+
+“He is Sarva, Śarva, Śiva, Sthāṇu.”
+
+In the case of Viṣṇu, **अनुपाधिः शुभतारूढिः**, the established sense of immeasurable auspiciousness belongs to the name without restriction. **तस्मात्**, therefore, **ध्येयः असौ शिव इति श्रुतः**, the one declared under the name Śiva as the object to be meditated upon is that very Bhagavān. The statement **शिव एव** in the Śvetāśvatara passage beginning **यदा तमः...** is **अनूक्तिः**, a restatement of something already established. In the Subāla Upaniṣad, **तमः नारायणाधिष्ठितम् इति उक्तम्**, primordial darkness has been taught as ruled by Nārāyaṇa. If this understanding is not accepted, **अनेकबाधः स्यात्**, many scriptural and traditional statements would be contradicted. In the Mahopaniṣad, **ब्रह्मेशादेः विलयादि उक्तम्**, dissolution, origination, and the like are taught of Brahmā, Rudra, and others. No such origination or dissolution is taught of Nārāyaṇa.
+
+The word **शिव** is a name of Viṣṇu. In the *Viṣṇusahasranāma* it occurs among Bhagavān's own names, **सर्वः शर्वः शिवः स्थाणुः**. Bhagavān is described as **मङ्गलानां मङ्गलम्**, “the auspiciousness of all that is auspicious,” and therefore possesses auspiciousness without limit. Accordingly He is the primary referent of the name *Śiva*, “the auspicious one.” In Rudra, auspiciousness is finite and dependent; the name does not apply there in the same unrestricted manner. Thus the “Śiva” declared in the Atharvaśikhā injunction
+
+> शिव एको ध्येयः
+
+“Śiva alone is to be meditated upon,”
+
+is Viṣṇu.
+
+**Question.** The Śvetāśvatara Upaniṣad says:
+
+> यदा तमस्तन्न दिवा न रात्रिः न सन्न चासत् शिव एव केवलः ।  
+> तदक्षरं तत्सवितुर्वरेण्यं प्रज्ञा च तस्मात् प्रसृता पुराणी ॥
+
+“When there was darkness, there was neither day nor night, neither being nor non-being; Śiva alone was. That is the imperishable, that is the adorable radiance of Savitṛ; from Him the ancient wisdom proceeded.”
+
+Since it says **शिव एव केवलः**, “Śiva alone,” does this not establish Śiva as the cause of the universe?
+
+**Answer.** The statement beginning **यदा तमः** is an *anuvāda*, a reiterative statement - a restatement, for another purpose, of something already taught elsewhere. Its very use of **यदा**, “when,” indicates that it presupposes an already known state of affairs. The prior teaching is supplied by the Subāla Upaniṣad. There we find:
+
+> अव्यक्तमक्षरे लीयते, अक्षरं तमसि
+
+“The unmanifest dissolves into the imperishable, and the imperishable into darkness.”
+
+Here *tamas* denotes primordial prakṛti. The same Upaniṣad teaches Nārāyaṇa as the indwelling ruler of all and as the cause of the universe. Thus the “Śiva” of the Śvetāśvatara passage is Nārāyaṇa, the indwelling controller of primordial prakṛti called *tamas*.
+
+The passage **यदा तमः** says that, when only the primordial darkness existed as the material condition, there was neither day nor night. Correspondingly, **शिव एव** means that among conscious rulers no one other than that supreme ruler remained independently existent in the relevant causal condition. Elsewhere the being known to exist when primordial *tamas* alone remains is Nārāyaṇa; hence the present passage too teaches that no other supreme ruler exists apart from Nārāyaṇa. The following phrase **तदक्षरं तत्सवितुर्वरेण्यम्** further qualifies the same Nārāyaṇa who was designated by the word *Śiva* in the preceding portion.
+
+The *Manusmṛti* similarly begins its cosmogony with
+
+> आसीदिदं तमोभूतम्
+
+“This [universe] was in the condition of darkness,”
+
+and then says
+
+> तेन नारायणः स्मृतः
+
+“Therefore He is remembered as Nārāyaṇa,”
+
+identifying Nārāyaṇa as the ruler connected with primordial prakṛti. Thus in **यदा तमः** too, the one denoted by *Śiva* is Nārāyaṇa, already established elsewhere as the controller of that *tamas*.
+
+If the word *Śiva* were not understood in this way here, numerous statements of Śruti, Smṛti, and Itihāsa would be contradicted. The Mahopaniṣad, which teaches Nārāyaṇa as the cause, begins:
+
+> एको ह वै नारायण आसीत्
+
+“Nārāyaṇa alone indeed existed,”
+
+and continues:
+
+> न ब्रह्मा नेशानः
+
+“Neither Brahmā nor Īśāna existed.”
+
+Thus prior to creation there was no manifested Brahmā or Rudra; this shows them to possess origination and dissolution. No comparable origination or dissolution is taught of Bhagavān Nārāyaṇa.
+
+In the phrase **एवं तु नात्र**, the word **अत्र** may be construed as “in this Upaniṣad,” as in the syntactical explanation above. It can also be understood as referring to Viṣṇu Himself: “Nothing of this kind - origination, dissolution, and so forth - is taught anywhere in the case of Viṣṇu.”
+
+The passage
+
+> हिरण्यगर्भः समवर्तताग्रे
+
+“Hiraṇyagarbha arose in the beginning,”
+
+is to be interpreted on the same principle where context requires it: the term *Hiraṇyagarbha* can designate Bhagavān rather than forcing the identification of the supreme cause with the created four-faced Brahmā.
+</details>

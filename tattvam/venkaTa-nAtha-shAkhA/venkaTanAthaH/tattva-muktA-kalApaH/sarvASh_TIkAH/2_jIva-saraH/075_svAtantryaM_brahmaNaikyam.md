@@ -511,3 +511,248 @@ x- x - x
 
 [जड-द्रव्य-सरे श्लोकाः ७०, जीव-सरे श्लोकाः ७५, आहत्य श्लोकाः १४५ ।
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.145. Concluding examination of rival definitions of liberation (verse 75)**
+
+**Mūla — Devanāgarī**
+
+> स्वातन्त्र्यं ब्रह्मणैक्यं पशुपतिसमतां वासनोच्छेदमात्रं  
+> धीसन्तानप्रणाशं निजमतिसुखयोर्नित्ययोस्सन्निकर्षम् ।  
+> चित्तेन स्वात्मसौख्यानुभवमुपलवद्भावमूर्ध्वप्रयाणं  
+> शून्याद्वैतं च मुक्तौ श्रुतिरुपकृतये कल्पतां जल्पतां वः ॥ ७५ ॥
+
+**Translation of the mūla**
+
+Independence, identity with Brahman, equality with Paśupati, the mere destruction of latent impressions, the ending of the stream of cognitions, union of one's own eternal cognition and bliss, experiencing the self's own happiness through the mind, the state of being like a stone, upward travel, and the nonduality of emptiness—may revelation prove beneficial to you who speak of these as liberation!
+
+**Translation of the author's commentary**
+
+The author briefly collects the assertions of various disputants about liberation, leaving his readers to apply to each the particular defects established earlier; he immediately draws attention to the common defect of conflict with revelation. Thus he begins with “independence.” Independence is sought by persons whose minds are colored by impressions of spiritual accomplishments, whether auspicious or inauspicious. But the assertion is untenable, because it is impossible for every individual to become the independent governor of every other.
+
+Some interpreters of portions of Vedānta declare “identity with Brahman.” That doctrine is opposed by the scriptural teachings of similarity, likeness of attributes, association with, and other expressions preserving a distinction between the liberated individual and Brahman. For those who consider identity to be eternal—whether they also admit difference or not, or declare absolute indistinguishability—what further identity remains to be achieved now? The theory of a power or condition that differentiates unity from plurality, or division from nondivision, is also not one that people relying on valid knowledge can accept. If it is said instead that souls originate at the beginning of a cosmic aeon and achieve identity with Brahman at its close, a further problem arises: consequences would arrive without deeds to warrant them, while performed deeds would be lost without yielding their due results.
+
+“Equality with Paśupati” is asserted by followers of that Lord. Distinctions among the branches of those schools must be examined as appropriate. Their doctrine has already been refuted under the aphoristic objection concerning the inconsistency of the alleged Lord:
+
+> पत्युरसामञ्जस्यात् ।
+
+“Because of the inconsistency in the account of the Lord.”
+
+“Mere destruction of impressions” is taught by some Buddhists. One must distinguish those who suppose that all cognitive continua merge into one from those who do not. In either case the answers already given against their explanatory system suffice.
+
+“The destruction of the continuum of cognition” is the theory of those following Prajñākara. If the final cognition in that stream is held nonexistent because it performs no causal function, the same reasoning would apply to earlier cognitions, and the doctrine collapses into emptiness.
+
+“Union of one's own eternal cognition and bliss” is maintained by a section of the Naiyāyikas; this doctrine too has already been rejected. “Enjoyment of the self's own happiness through the mind” belongs to the Bhāṭṭas. The condition “like a stone” is taught by the Vaiśeṣikas and certain sections of Nyāya and Mīmāṃsā. For both doctrines the impossibility of establishing the necessary grounds has already been shown.
+
+“Upward movement” belongs to the Jainas. Some imagine that the liberated soul rises perpetually, like the endless falling of an object toward the earth, but upward instead. Others say that after passing beyond inhabited cosmic space (*lokākāśa*), souls abide in noncosmic space (*alokākāśa*) at the summit of all worlds, acquiring a single body or several bodies. Such a proposal, however, rests solely on their own narrative and has no independent establishment.
+
+“The nonduality of emptiness” is advanced by the Mādhyamikas. Its contradictions in all directions may be inferred from the preceding refutations. The sūtra rejecting the position states:
+
+> सर्वथानुपपत्तेश्च ।
+
+“And also because it is in every way untenable.” The word “and” includes other positions not individually set out here, such as grades of release and a condition in which bare consciousness alone shines forth.
+
+Finally, “may revelation prove beneficial to you who speak thus” can be heard with the reproachful intonation of criticism: scripture stands opposed to these assertions. Alternatively it may be understood as a compassionate wish to help, prompted by concern for all beings. Even those who know the medical science teach:
+
+> आत्मद्रुहममर्यादं मूढमुन्मुक्तसत्पथम् । सुतरामनुकम्पेत नरकार्चिष्मदिन्धनम् ॥
+
+“One should feel particular compassion for the deluded person who injures himself, transgresses restraint, and forsakes the good path, for he is fuel for the flames of hell.” The author's conclusion is that liberation is precisely the attainment established by the Upaniṣadic statement:
+
+> परात्परं पुरुषमुपैति दिव्यम् ।
+
+“He attains the divine Person who is higher than the highest.” This completes the demonstration that the conflicting doctrines of liberation advanced by other schools are incompatible with the true account of release. [End of verse 75 and of the second *sara*.]
+
+**Closing of the second *sara***
+
+> ॥ इति श्रीसर्वार्थसिद्धिसमेते तत्त्वमुक्ताकलापे जीवसरः द्वितीयः ॥ २ ॥
+
+“Thus concludes the second *sara*, concerning the individual self, in the *Tattva-muktā-kalāpa* accompanied by the *Sarvārtha-siddhi*.”
+
+---
+
+---
+
+**Completion and source-integrity notice**
+
+The **first sara** ends at 1.70; the **second sara** ends at 2.145 (Jīva-sara verse 75). All 145 root verses, and English versions of the 145 verses, are included. The commentary translation follows the user-provided Sanskrit in continuous order **including the newly recovered section 2.115 commentary from the user’s photographed page**, whose difficult reading is noted. One should not use this working edition as a substitute for checking a printed Sanskrit text when exact textual readings are decisive. This concludes the second sara. The complete third sara follows.
+
+
+---
+
+**Tattva-muktā-kalāpa and Sarvārtha-siddhi**
+**Complete third *sara* — Nāyaka-sara (3.146–3.225)**
+
+**Author:** Vedānta Deśika (Veṅkaṭanātha). **Source:** user-supplied *Sarvartha Siddhi.txt*. The root verses are also available in the [online Nāyaka-sara edition](https://vishvasa.github.io/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/tattva-muktA-kalApaH_sarvArtha-siddhiH/sarva-prastutiH/3_nAyaka-saraH/).
+
+**Scope:** All 80 sections of the third *sara* (3.146–3.225), containing Devanāgarī original verses, their English translations, and translations of the accompanying commentaries. This document does not contain the fourth or fifth *saras*. Editions may contain damaged readings, noted when conjectured.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 75 — A survey of rival definitions of liberation (scan 179; subsequent printed page absent)**
+
+**Sanskrit mūlam (parallel Sanskrit verse text; check individual textual variants against the Kannada scan):**
+
+> स्वातन्त्र्यं ब्रह्मणैक्यं पशुपतिसमतां वासनोच्छेदमात्रं धीसन्तानप्रणाशं निजमतिसुखयोर्नित्ययोस्सन्निकर्षम् ।  
+> चित्तेन स्वात्मसौख्यानुभवमुपलवद्भावमूर्ध्वप्रयाणं शून्याद्वैतं च मुक्तौ श्रुतिरुपकृतये कल्पतां जल्पतां वः ॥ ७५ ॥
+
+
+
+The discussion collects differing conceptions of release and indicates that they are incompatible with the scriptural description of the ultimate state. The terms in the verse are accusative expressions governed by its larger construction. The alternatives enumerated on the available page include these:
+
+**Complete independence** (*svātantrya*) is the view of an older Śaiva school, according to which liberation consists in the soul's total autonomy. **Identity with Brahman** (*brahmaṇaikyām*) is the conception of the *vivarta*-oriented nondualists. **Equality with Paśupati** (*paśupati-samatā*) is ascribed to the Pāśupatas; it is presented as a qualified identity which retains an element of distinction. **Only the exhaustion of impressions** (*vāsanoccheda-mātra*) is assigned to the Yogācāra Buddhists who maintain a succession of momentary cognitions but envisage an end to their latent dispositions. **Destruction of the succession of cognitions** (*dhī-santāna-praṇāśa*) is assigned to a section of the Mādhyamikas, associated here with the author of the *Bodhicaryāvatāra* tradition. **Manifestation of one's own enduring knowledge and happiness** is attributed to a subdivision of the Naiyāyikas identified with the *Bhūṣaṇa* authors.
+
+**English translation of the complete root verse 75 (not a reconstruction of its missing Kannada explanation).** You speak variously of liberation as complete independence, identity with Brahman, equality with Paśupati, mere extinction of latent impressions, the destruction of the stream of cognition, conjunction with one’s eternal knowledge and happiness, the experience of one’s own bliss through the mind, a condition like a stone, ascent to a higher realm, or a nondual emptiness. May revelation serve to instruct you who propose these accounts of liberation.
+
+**Source-critical distinction.** The preceding verse is recoverable from the independent Sanskrit edition and is now complete in Devanāgarī; the Kannada gloss breaks off during its enumeration on printed page 169. The gloss presumably continued on printed page 170, which the user's scan omits. The English above translates **the verse only**; it is not offered as the missing Kannada gloss.
+
+**Source defect:** after the available printed page 169, the supplied scan jumps to printed page 172 and later repeats that page out of order. Printed page 170, which contained the continuation of the commentary on this verse and possibly the end of *Jīva-sara*, is absent. Printed page 171 opens *Nāyaka-sara* and survives elsewhere in the supplied scans. I do not invent an English translation of that absent material; the lacuna must be restored from a complete exemplar.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.75 — Conclusion: rival conceptions of mokṣa and the Vedic account**
+
+**Sanskrit mūla**
+
+> स्वातन्त्र्यं ब्रह्मणैक्यं पशुपतिसमतां वासनोच्छेदमात्रम्  
+> धीसन्तानप्रणाशं निजमतिसुखयोर्नित्ययोः सन्निकर्षम् ।  
+> चित्तेन स्वात्मसौख्यानुभवमुपलवद्भावमूर्ध्वप्रयाणम्  
+> शून्याद्वैतं च मुक्तौ श्रुतिरुपकृतये कल्पतां जल्पतां वः ॥ ७५ ॥
+
+**English translation of the verse**
+
+“To those of you who variously proclaim liberation as absolute independence, identity with Brahman, equality with Paśupati, the mere destruction of latent impressions, the destruction of the continuum of cognitions, the conjunction of one's own eternal cognition with one's own eternal pleasure, the experience through mind of the pleasure of one's own self, a stone-like condition, endless upward movement, or a non-duality of voidness—may śruti become your aid in understanding liberation.”
+
+**English translation of the commentary**
+
+This is the final verse of Jīva-sāra. Svāmi concludes the inquiry into liberation by gathering together ten rival conceptions of mokṣa, rejecting them in light of the preceding discussion, and establishing the Vedic account. Most of these positions have already been examined individually; they are collected here to bring the mokṣa discussion to a formal conclusion.
+
+The expressions from **स्वातन्त्र्यम्** through **शून्याद्वैतम्** are all objects governed by the final appeal: “May śruti become helpful to you who speak in these ways about liberation.” The sense is that revelation, properly understood, should correct these speculative accounts.
+
+**1. स्वातन्त्र्यम् — Absolute independence**
+
+One Pāśupata position says that in mokṣa the jīva becomes absolutely independent, not subordinate even to Īśvara. This conflicts with the Brahma-sūtra teaching:
+
+> जगद्व्यापारवर्जम् ।
+
+“[The liberated self's powers extend to everything] except the operations of the universe.”
+
+It also conflicts with the many śruti passages that establish Bhagavān as the universal indwelling ruler in every state. Liberation removes karmic subjection; it does not abolish the jīva's eternal dependence upon the Supreme.
+
+**2. ब्रह्मणैक्यम् — Numerical identity with Brahman**
+
+Some Vedāntins speak of mokṣa as becoming numerically one with Brahman. The commentator associates one such view with the sage Auḍulomi. This interpretation conflicts with śruti and smṛti passages that preserve a real distinction between Brahman and the liberated self even in liberation.
+
+Expressions such as:
+
+> परमं साम्यमुपैति ।
+
+“He attains the highest likeness,”
+
+> मम साधर्म्यमागताः ।
+
+“Having attained likeness of nature with Me,”
+
+and
+
+> सह ब्रह्मणा विपश्चिता ।
+
+“Together with the all-knowing Brahman,”
+
+use words of similarity, common possession, or companionship that presuppose distinct terms related to one another. The Śaṅkara position that Brahman and jīva were never truly different has already been rejected earlier in the chapter.
+
+**3. पशुपतिसमता — Equality with Paśupati in lordship**
+
+Another Pāśupata claim is that the liberated self becomes equal to Paśupati, the Lord, in the full sense of divine sovereignty. This too is rejected. Vyāsa himself, the author of the Brahma-sūtras, refutes the Pāśupata system, and the Lord's unique cosmic rulership cannot be transferred to the liberated jīva.
+
+**4. वासनोच्छेदमात्रम् — Mere destruction of latent impressions**
+
+Certain Buddhists describe bondage as the continuation of beginningless *vāsanās*, a succession of homogeneous impressions or cognitive tendencies that generate the appearance of distinct streams of experience. Mokṣa is then the mere destruction of that series of impressions.
+
+But the Buddhist doctrine of momentary cognition and the associated theoretical apparatus have already been rejected. Consequently this proposed liberation, which depends upon that apparatus, is also rejected.
+
+**5. धीसन्तानप्रणाशम् — Destruction of the continuum of cognitions**
+
+Followers of Prajñākara are described as holding that liberation is the cessation of the stream or continuum of cognitions. If the final cognition in that series has no further function and is therefore regarded as unreal, the same reasoning threatens all cognitions with unreality, leading toward a nihilistic conclusion. This position too belongs to the Buddhist framework already refuted.
+
+**6. निजमतिसुखयोर्नित्ययोः सन्निकर्षम् — Conjunction of one's eternal cognition with one's eternal pleasure**
+
+Some older logicians hold that liberation is the direct apprehension, by one's own eternal cognition, of one's own eternal pleasure. The *Nyāyabhūṣaṇa* is cited as presenting this position. This account too has already been rejected in the preceding discussion.
+
+**7. चित्तेन स्वात्मसौख्यानुभवम् — Experience of the self's pleasure through the mind**
+
+Kumārila Bhaṭṭa is described as holding that in mokṣa the jīva experiences the happiness of its own self through the mind. The commentator says there is no adequate supporting pramāṇa for this position.
+
+**8. उपलवद्भावम् — A stone-like condition**
+
+The Vaiśeṣika view makes liberation analogous to the condition of a stone, in which neither pleasure nor pain nor cognition and the other special qualities are present. This has already been rejected as contrary to the śruti descriptions of the liberated self and as unsupported by proper revelation or smṛti.
+
+**9. ऊर्ध्वप्रयाणम् — Endless upward movement**
+
+Some Jains are said to describe liberation as the soul's endless upward movement. Other Jain accounts place the liberated soul beyond the cosmic world-space, above all worlds, where it remains with one or more bodies. These doctrines are held to be without adequate basis, and the relevant Jain theoretical system is rejected in the Brahma-sūtras.
+
+**10. शून्याद्वैतम् — Non-duality of voidness**
+
+The Mādhyamikas maintain that emptiness alone is ultimately real. Svāmi regards this position as afflicted by numerous contradictions. The commentator recalls the Brahma-sūtra:
+
+> सर्वथानुपपत्तेश्च ।
+
+“And because [the doctrine] is in every way untenable.”
+
+The conjunction **च** in the verse also indicates another rejected view: Ānandatīrtha's doctrine that liberated selves possess different degrees of bliss and do not enjoy parity with Brahman in respect of bliss. To accept gradation of bliss in mokṣa would, according to this commentary, conflict with scriptural declarations of the liberated self's *parama-sāmya*, supreme likeness, in enjoyment.
+
+**The Vedic account of mokṣa**
+
+The mokṣa taught by the Upaniṣads is summarized as follows. The jīva departs from this material world and reaches an *aprākṛta*, non-material realm. Having become entirely free from all merit and demerit, it manifests its intrinsic nature without karmic contraction. There it directly realizes the Supreme Reality, inseparably associated with Śrī, endowed with every auspicious quality and utterly free from every defect. On the basis of that direct realization, the liberated self performs service that brings delight to the Divine Couple.
+
+In brief, mokṣa is the ending of the contraction of the jīva's knowledge that had been produced by karma, together with the consequent full manifestation of its natural knowledge, bliss, dependence upon Bhagavān, and loving service.
+
+**Principal subjects treated in Jīva-sāra**
+
+The commentator concludes by reviewing the principal matters established in this sāra:
+
+**1.** The jīvātman is distinct from the body and the other bodily constituents.
+
+**2.** He is self-revealing and is *pratyak* because, for his own sake, he is apprehended by himself or by his own cognition.
+
+**3.** The one-jīva theory, theories concerning many jīvas, and various other rival doctrines are untenable.
+
+**4.** The nature of bhakti, the means to mokṣa.
+
+**5.** Eligibility for Brahma-vidyā.
+
+**6.** The Advaitins' theories concerning cessation of the world are untenable.
+
+**7.** The non-attachment and destruction of sin through vidyā, together with the explanations pertaining to them.
+
+**9.** The nature of liberation.
+
+**10.** The incompatibility of other doctrines concerning liberation.
+
+**[Source-numbering note.]** The supplied Tamil transcript itself passes directly from item 7 to item 9; no item numbered 8 is present. In addition to these principal matters, the commentator says that Svāmi establishes at many places throughout this sāra numerous further points necessary for understanding the Siddhānta.
+
+**Jīva-sāra is complete.**
+
+
+---
+
+**Third Sāra — Nāyaka-sāra (The Supreme Lord)**
+
+**Tamil exposition by Kāṇiyampākkam Śrī U. Ve. Devanāthācārya, Tirupati**
+
+**Translator's note**
+
+This translation follows the supplied Tamil transcript. The Sanskrit mūla of each verse is retained in Devanāgarī, followed by an English translation and then a complete English rendering of the Tamil commentary. Sanskrit quotations occurring in the commentary are likewise retained in Devanāgarī and translated. Obvious transcript noise such as page-number notices and duplicated standalone source markers is omitted. Where the transcript appears corrupt or incomplete and a contextual reading has been adopted, this is marked in an editorial note; unsupported missing matter is not supplied from outside the source.
+
+**Nāyaka-sāra**
+
+**Introduction**
+
+The self is called *pratyak*, an inward or conscious subject. In the Jīva-sāra, Svāmi explained one such *pratyak* entity, the individual self. In this section he explains the other *pratyak* entity, the Supreme Self. *Nāyaka* means Īśvara, the Lord; this section explains Him.
+
+The principal topics treated in this sāra are: (1) Īśvara is known through the Veda; (2) Nārāyaṇa together with Śrī is the Supreme Reality; (3) Īśvara is not established by inference as an independent means of knowledge; (4) the impossibilities that arise if the Advaitin's entity called *avidyā* is admitted; (5) why the world cannot be declared imagined or *mithyā*; (6) the absence of proof for that claim; and (7) replies to doubts concerning the eternal realm (*nityavibhūti*) and the Lord's divine auspicious forms.
+</details>

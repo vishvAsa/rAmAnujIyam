@@ -194,3 +194,107 @@ title = "084 शब्दैस्तन्वंशरूपप्रभृत�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.309. Buddhi-sara, verse 84**
+
+**Mūla — Devanāgarī**
+
+> शब्दैस्तन्वंशरूपप्रभृतिभिरखिलः स्थाप्यते विश्वमूर्तेरित्थंभावः प्रपञ्चस्तदनवगमतस्तत्पृथक्सिद्धमोहः ।  
+> श्रोत्राद्यैराश्रयेभ्यः स्फुरति खलु पृथक्च्छब्दगन्धादिधर्मो  
+> जीवात्मन्यप्यदृश्ये वपुरपि हि दृशा गृह्यतेऽनन्यनिष्ठम् ॥ ८४ ॥
+
+**Translation of the verse**
+Scriptural expressions such as “body,” “part,” “form,” and the like establish that the world is a mode of the Lord whose form is the universe. Failure to recognize Him accounts for the illusion that the world is independently established. Sounds, smells, and other properties appear separate from their bearers when apprehended through senses incapable of apprehending those bearers; likewise a visible body is apprehended by sight although the individual self, its possessor, is unseen.
+
+**Translation of Vedānta Deśika's commentary**
+Having determined the definition of a body, he now affirms that the world is inseparably established in relation to God because it is His body. He begins with “By words.” Sacred texts declare the universe to be the manner of being, the inseparable qualification, of Viṣṇu whose body is the cosmos. Among the expressions cited are:
+
+> तत्सर्वं वै हरेस्तनुः ।
+
+“All this is indeed the body of Hari.”
+
+> ममैवांशो जीवलोके ।
+
+“An eternal portion of Mine is in the world of living beings.” [The transcript quotes only this portion of the Gītā verse.]
+
+> रूपान्तरं तद्द्विज कालसंज्ञम् ।
+
+“O twice-born one, that is another form, designated time.”
+
+> विष्णुशक्तिः परा प्रोक्ता ।
+
+“The supreme power is said to be Viṣṇu's.”
+
+> यदम्बु वैष्णवः कायः ।
+
+“That water is the body belonging to Viṣṇu.”
+
+> यस्यात्मा शरीरम् ।
+
+“For whom the individual self is a body.”
+
+Statements of scripture and sacred tradition such as these establish the world as the inseparably established qualification of the Supreme Lord. If that is so, why do ordinary people regard the world as independently existing? “Because He is not apprehended.” When the underlying Lord, who is the qualified whole, is not understood, the world, which is His qualification, is mistakenly regarded as separately established. But the wise seers, who know the true relation, constantly apprehend and speak of the world as inseparable from Him.
+
+A familiar analogy is supplied with “By hearing and the other senses.” Hearing may apprehend a sound without apprehending the substance in which it exists; other senses similarly encounter smells and properties without grasping the respective bearer. Those senses are not equipped to apprehend the substrate in every case. In the same way, means of knowledge available to a person of limited understanding may reveal the world without directly showing the Lord upon whom the world depends. This does not establish its independent existence.
+
+He strengthens the argument with another example. An embodied individual self is accessible to a different means of knowledge, not directly to the eye. The body can nevertheless be grasped by sight without being grasped **as** a qualification of the self, since the eye does not see that self. Likewise ordinary cognition apprehends the world without grasping it as the qualification of the Supreme Self. That failure does not overturn its inseparable dependence, established by scripture and sacred tradition. Thus concludes the inseparable existence of the world in relation to the Lord (84).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 84 — The universe as the body of the Supreme**
+
+The foregoing distinction prepares the scriptural account of the world's relation to Brahman. All conscious and nonconscious entities are dependent upon the Supreme as their inner self, and in this sense the universe is His body. The language that calls the universe God's form or body is not a claim that the Supreme is identical with an inert material collection in every respect. It states a relation in which the world is upheld and governed by the indwelling Lord.
+
+**Objection:** “We know bodies through our senses, but the individual soul dwelling within them is not always directly perceived. How then can the bodily designation convey an unseen self?”
+
+**Reply:** Our understanding of a living person already illustrates that the expression can reach beyond the immediately visible physical configuration. The sense perceives the body and its qualities; knowledge of the embodied being is not exhausted by the bare presentation of visible matter. The body's relation to its possessor is integral to its identity as a body. The same kind of dependent relation, established on the basis of scripture, applies more universally to the conscious and nonconscious world with the Lord as the indwelling self.
+
+Thus the Lord is not inferred to be merely one more visible form. All such forms possess their dependent reality through Him. As terms denoting the body can convey its possessor, words denoting the world can, in an appropriate scriptural context, convey the Supreme who is its inner self.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.84 — Why the world can be perceived without separately perceiving the Lord**
+
+**Sanskrit mūla**
+
+> शब्दैस्तन्वंशरूपप्रभृतिभिरखिलः स्थाप्यते विश्वमूर्तेः  
+> इत्थंभावः प्रपञ्चः तदनवगमतस्तत्पृथक्सिद्धिमोहः ।  
+> श्रोत्राद्यैराश्रयेभ्यः स्फुरति खलु पृथक् शब्दगन्धादिधर्मः  
+> जीवात्मन्यप्यदृश्ये वपुरपि हि दृशा गृह्यतेऽनन्यनिष्ठम् ॥ ८४ ॥
+
+**English translation of the verse**
+
+By scriptural words such as “body,” “part,” and “form,” the entire universe is established as a mode or qualifying state of the One whose form is the universe. Because that Lord is not apprehended, there arises the mistaken impression that the world is established separately from him. Yet sound, smell, and other properties are apprehended by the respective senses apart from direct apprehension of their substrata; and even when the individual self is invisible, its body, existing in no independent locus, is grasped by the eye.
+
+**English translation of the commentary**
+
+The previous verse defined body in a manner applicable to the entire universe as the body of the Supreme Lord. An objection now asks: if the world is truly inseparably established in the Lord, why do we experience the world as though it were independent of him?
+
+Scripture repeatedly describes conscious and non-conscious reality as the Lord's body, part, form, or mode. Passages such as
+
+> तत्सर्वं वै हरेः तनुः
+
+“All this indeed is the body of Hari,”
+
+> तानि सर्वाणि तद्वपुः
+
+“All those are his body,”
+
+> ममैवांशो जीवलोके
+
+“A portion of mine in the world of living beings,”
+
+and statements speaking of the world as another form of the Lord establish that the universe is an *apṛthak-siddha-viśeṣaṇa*, an inseparably existent qualification, of Brahman.
+
+The reason ordinary people do not experience it in that way is not that the relation is absent, but that the qualified substratum—the Supreme Lord—is not an object of ordinary sense perception. The world is perceived while the Lord who is its inner Self is not. Because the qualificand is not directly apprehended, people mistakenly take the perceived world to be independent.
+
+There is no principle that a qualification cannot be cognized unless its substratum is simultaneously cognized by the same sense-organ. Sound and smell, for example, can become manifest through the ear and nose while the underlying substance is not at that moment separately apprehended. Likewise, one's individual self is not visible to the eye, yet the body belonging inseparably to that self is visible.
+
+Thus the body may be apprehended even when the embodied self is not directly apprehended by the same sense-organ. In exactly the same way, the world can be perceptually known while the Supreme Lord, its inner Self and substratum, is not perceptually known. This does not diminish the world's status as his inseparable qualification.
+</details>

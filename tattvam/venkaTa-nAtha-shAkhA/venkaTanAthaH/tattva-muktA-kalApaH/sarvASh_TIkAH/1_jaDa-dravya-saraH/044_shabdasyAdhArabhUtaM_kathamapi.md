@@ -513,3 +513,105 @@ title = "044 शब्दस्याधारभूतं कथमपि"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.44. Why ether is not established solely by inference**
+
+**Mūla — Devanāgarī**
+
+> शब्दस्याधारभूतं कथमपि गगनं शक्यते नानुमातुं स्वेच्छातः पारिशेष्यक्रम इह कथितोऽतिप्रसङ्गादिदुःस्थः ।
+> निष्क्रान्त्यादेर्न तद्धीस्सति नभसि यतो नास्ति कुड्यादिकेऽसौ रोधस्त्वावारकैश्चेत्तदभवनवशान्निष्क्रमादिश्च सिध्येत् ॥ ४४ ॥
+
+**Translation of the mūla**
+
+Ether as the support of sound cannot be inferred by any satisfactory argument. The reasoning by elimination advanced arbitrarily here founders on overextension and similar faults. Nor is ether established through exit and entry, for these do not occur in walls and the like, although ether is present there. If one says that coverings obstruct them, those movements can be explained by the absence of obstruction instead.
+
+**Translation of the author's commentary**
+
+The author next refutes the attempt to establish ether by inference. The argument “sound resides somewhere, because it is a quality” does not establish a support different from earth and the other elements, since it proves only that sound has some locus. Arguments that proceed by eliminating the known elements have no convincing opposing-instance contradiction. Nothing absurd follows if sound inheres in earth or another admitted substance. Ordinary people speak of the sound of a drum, just as they speak of the fragrance of a flower, and following such common cognition would be the lighter explanatory course.
+
+One can also construct an opposite inference by elimination: sound is not a quality of an all-pervading substance, because it is a quality known by an external sense. Corresponding arguments such as “touch is not an attribute of earth or the other elements, since it is apprehended by a sense that is without colour” would compel the invention of a separate bearer of touch. The verse alludes to such arbitrariness with “at one's own pleasure”; the accompanying expression “and so forth” gathers in the converse undesirable consequences.
+
+Another proposed mark of ether is the possibility of moving out from, or entering into, a place. The verse rejects this by “not from exiting” and explains with “when it exists.” Where ether exists, departure and entrance do not necessarily occur: one cannot go through a wall, although a wall is pervaded by ether. Nor may one avoid this by denying ether's presence in the wall, for that would undermine the opponent's account of its pervasive character and of the wall's constitution with openings.
+
+“But the absence of cooperating conditions, or the presence of a covering, prevents movement through walls.” The verse answers “obstruction, however, by coverings.” The particle distinguishes such walls from unobstructed ether. Once that explanation is admitted, exit and entry are already explained by the absence of obstructions; introducing ether on their account becomes groundless. Ether is not the inherent cause of exit or entry, since the action of moving belongs to the body and not to ether. It is not their non-inherent cause either, because the opponent does not place a substance in that category and because the required close relation to an inherent cause is absent. As to an efficient cause, there is no need to introduce an unprecedented one besides God and other accepted causes. Here ends the rejection of ether's inferability by those arguments.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 44 — Objections to Vaiśeṣika inferences concerning ether (scans 68–69)**
+
+The Vaiśeṣikas try to infer ether rather than holding it directly perceived. One inference starts from the premise that sound is a quality and thus must inhere in a substance. Since sound, according to that system, does not inhere in any of eight recognized substances, there must be a ninth substance, ether, to serve as its substrate. This is an inference by elimination (*pariśeṣa*).
+
+**Translation of the Subodhinī.** Such an inference is not compelling. Its process of elimination is framed according to the opponent's own preferences about admissible substances and properties. If an individual substance has to be separately postulated for each particular quality on the strength of this pattern, one would be driven to admit as many different supporting substances as there are qualities: the commentary mentions the Vaiśeṣika enumeration of twenty-four qualities to make the point. The inference does not in this fashion establish one independent ether. In the established position, sound can be described as a quality connected with the five elements, so the proposed elimination does not go through.
+
+The opponent also invokes the claim of a Vaiśeṣika sūtra:
+
+> निष्क्रमणं प्रवेशनमित्याकाशलिङ्गम् ।
+
+**Translation:** “Going out and entering are indications of ether.”
+
+The thought is that one cannot enter or leave a house unless an open doorway is present; the open interval is identified with ether, and the action of entering or leaving is made its inferential sign. The author replies that ether, as an all-pervasive entity on the opponent's own account, is also present within a solid wall. Yet one cannot simply walk through that wall. Presence of ether is therefore not by itself a sufficient explanation of the difference between a doorway and a wall. If one adds that the wall obstructs the movement while the doorway lacks such an obstruction, the relevant explanatory condition is **the absence of an obstruction**. That alone explains why one may pass through the door; no further inference to ether as a special independent prerequisite has been established. This concludes verse 44.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.44 — Ether cannot be established solely by inference from sound or movement**
+
+**Mūla**
+
+> शब्दस्याऽऽधारभूतं कथमपि गगनं शक्यते नानुमातुं स्वेच्छातः पारिशेष्यक्रम इह कथितोऽतिप्रसङ्गादिदुःस्थः ।  
+> निष्क्रान्त्यादेर्न तद्धीः सति नभसि यतो नास्ति कुड्यादिकेऽसौ रोधस्त्वावारकैश्चेत् तदभवनवशात् निष्क्रमादिश्च सिद्ध्येत् ॥ ४४ ॥
+
+**Translation of the verse**
+
+Ether cannot properly be inferred as a separate substratum of sound by any such procedure; an arbitrarily proposed inference by elimination is beset by unwarranted extensions and other defects. Nor can ether be inferred from the ability to go out or enter, since those movements do not occur through a wall even though ether is present there. If it is said that obstructing objects prevent them, then their occurrence is adequately explained by the absence of those obstacles.
+
+**Translation of the commentary**
+
+The preceding verse explained that it is appropriate to call ether perceptible. This verse refutes the logicians' attempt to establish ether solely by inference.
+
+The Vaiśeṣikas seek to infer ether from sound. Sound is apprehended by the ear; its existence is not disputed. Because sound is a quality (*guṇa*), they reason, it must reside in a substance. They exclude earth, water, fire and the other substances they recognize as its possible substratum. Consequently they posit another substance, which scripture names *ākāśa*, ether. Their reasoning is expressed through inferences such as:
+
+> शब्दः किञ्चिद्द्रव्याश्रितः, गुणत्वात् ।  
+> शब्दः पृथिव्याद्यष्टद्रव्यातिरिक्तद्रव्याश्रितः, पृथिव्याद्यष्टद्रव्यानाश्रितत्वे सति द्रव्याश्रितत्वात् ।
+
+“Sound resides in some substance, because it is a quality. Sound resides in a substance distinct from earth and the eight recognized substances, because it resides in a substance while not residing in those eight.”
+
+Such reasoning cannot establish the intended *distinct* substance. Used indiscriminately, analogous inferences could create a special substratum for each quality occurring in earth. In ordinary experience everyone knows **वीणायां शब्दः**, “The sound is in the vīṇā.” If sound is admitted as a quality of the vīṇā or the related material object, the inference to ether as a distinct supporting substance loses its force.
+
+A counter-inference could also be offered:
+
+> शब्दो न विभुगुणः, बाह्येन्द्रियग्राह्यविशेषगुणत्वात् ।
+
+“Sound is not the quality of an all-pervasive substance, because it is a distinctive quality apprehended by an external sense.”
+
+Distinctive externally perceptible qualities, such as colour, are not attributed to all-pervasive direction (*diś*) and the like. Thus, according to the same style of inference, sound could be excluded from the all-pervasive ether the logicians acknowledge. Or consider touch: one could invent a new substratum apart from earth by reasoning that touch is perceived by the colourless tactile organ:
+
+> स्पर्शो न पृथिव्यादिधर्मः, नीरूपेन्द्रियग्राह्यत्वात् ।
+
+“Touch is not a property of earth and the other such elements, because it is apprehended by a sense organ without colour.”
+
+These inferences would multiply substances according to arbitrary distinctions. Hence reasoning of this kind is unsuitable for establishing ether.
+
+The Sāṃkhyas attempt a different inference, from going out (*niṣkramaṇa*) and going in (*praveśana*). They begin with the statement:
+
+> निष्क्रमणं प्रवेशनमित्याकाशस्य लिङ्गम् ।
+
+“Departure and entrance are inferential signs of ether.”
+
+The Vaiśeṣikas previously rejected this argument. Svāmi's intention is to remind them that the very reasoning they used to refute the Sāṃkhyas can be used to question their own inferential construction. Why should ether be a cause of an object being able to move out? Is it the inherent material cause of that movement, or some other cause? Ether cannot be the material substratum of an action occurring in another object, nor does it need to be invoked as a distinct operative cause. A body can exit when there is no obstructing gross substance in its path; when an obstructing body is present, the movement is prevented. The Vaiśeṣikas themselves characterize the relevant condition as:
+
+> मूर्तद्रव्यसंयोगाभावः ।
+
+“Absence of contact with an obstructing extended substance.”
+
+This, rather than the mere presence of ether, explains why passage is possible. Svāmi recalls their own reply.
+
+Ether is present even within a solid wall, yet a person cannot enter through the wall or walk out through it. Thus the presence of ether cannot be a sufficient reason for movement. Nor can the logician say that ether allows passage but other material things obstruct it: if the relevant condition is the absence of obstructing substances, that absence itself explains why movement is possible. Ether becomes an idle additional supposition. Accordingly neither sound nor entrance and departure, treated in these ways, provides an adequate independent inferential establishment of ether.
+
+Word by word: **गगनं शब्दस्य आधारभूतं कथमपि अनुमातुं न शक्यते**, ether cannot be proved through these inferences as the separate substratum of sound. **स्वेच्छातः ... पारिशेष्यक्रमः ... अतिप्रसङ्गादिदुःस्थः**, the arbitrary attempt to arrive at ether by excluding other substances invites excessive consequences, including inventing fresh substances for other qualities. **निष्क्रान्त्यादेः तद्धीः न**, the knowledge of ether cannot be established from exit and entrance, **यतः नभसि सति कुड्यादिके असौ नास्ति**, for those actions do not occur through a wall even though ether is there. If the objection is **आवारकैः रोधः**, movement is prevented by obstructing objects, then **तदभवनवशात् निष्क्रमादिः सिद्ध्येत्**, the absence of those objects sufficiently explains the movements. Therefore an additional inference to ether is unnecessary and unsuccessful.
+</details>

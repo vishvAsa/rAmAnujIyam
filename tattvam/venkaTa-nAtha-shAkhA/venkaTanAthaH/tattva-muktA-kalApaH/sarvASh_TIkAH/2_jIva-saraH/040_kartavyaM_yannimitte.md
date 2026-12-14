@@ -184,3 +184,70 @@ title = "040 कर्तव्यं यन्निमित्ते"
 
 [[डति|इति]] नैमित्तिकावान्तर-विभागः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.110. The two divisions of occasional rites (verse 40)**
+
+**Mūla — Devanāgarī**
+
+> कर्तव्यं यन्निमित्ते सति तदुभयधा पापशान्त्यर्थमेकं  
+> तत्स्यात्काम्येन तुल्यं परमकरणतो दोषकृन्नित्यतुल्यम् ।  
+> सत्यां कामश्रुतौ संवलितमपि भवेत्तद्बलादेतदेव  
+> त्यागं च प्रत्यवायस्त्वनधिकृतिमुखस्तत्रतत्रावसेयः ॥ ४० ॥
+
+**Translation of the mūla**
+
+A rite prescribed when a particular occasion arises is of two kinds. One is performed to remove sin and resembles an optional undertaking; the other incurs a fault when neglected and so resembles an obligatory duty. Even an occasional rite can, where scripture assigns a desired benefit, acquire an additional fruit-seeking character. The fault in neglecting it is to be understood in each context, including loss of eligibility.
+
+**Translation of the author's commentary**
+
+The question is precisely how to define the subdivisions of an occasion-bound action. “One” means an expiatory rite, *prāyaścitta*. Omitting the particular expiation, over and above the existing fault to be expiated, does not necessarily create the independent fault characteristic of a mandatory occasional duty; thus it resembles a rite voluntarily undertaken for a desired result. “The other” means a purely occasion-bound duty, whose neglect itself incurs blame and so resembles a regular obligation. The birth-sacrifice provides an example of an occasional rite with combined forms of eligibility, because it is associated with the desired purification or sanctification of the child. “Where a desire is declared” means that an explicit text can give an additional fruit even to what is otherwise occasion-bound. For obligatory and strictly occasional rites, the form of default or fault from nonperformance—such as disqualification—must be determined from the specific applicable teaching. [End of verse 40.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 40 — The two kinds of occasional duty (*naimittika-karman*) (scans 140–141)**
+
+Scriptural duties may be grouped as daily or continuing obligations (*nitya*), occasional obligations (*naimittika*), and optional acts undertaken for specified rewards (*kāmya*). The second class is defined through the occurrence of a particular occasion (*nimitta*) on which performance becomes appropriate. But occasional acts are not all alike.
+
+One kind is remedial: some sin or other defect has already occurred and a corrective rite, such as an appropriate *prāyaścitta*, is prescribed for its removal. If the person does not undertake that particular remedy, the previous sin is not removed; nevertheless it does not necessarily follow that an additional, entirely new sin is incurred merely for omitting the remedy. This class resembles a voluntary act insofar as one undertakes it when wishing to remove the existing impediment.
+
+The other kind is a duty attached to a periodically arising occasion, for example a *śrāddha* prescribed on an *amāvāsyā* or comparable date. When the qualifying occasion occurs, performance becomes obligatory. Omission may incur the fault connected with neglected duty. In this respect the occasional act resembles a daily obligation, even though its timing and occasion differ. Such an act is termed occasional because it is performed only when its determining occasion occurs, not because it is necessarily optional.
+
+Some occasional rites have additional promises of children, prosperity, or other particular benefits. Their status may then be mixed: the obligation associated with the occasion remains while a specific reward is also described. The results assigned by individual scriptural passages must be considered separately. This yields a practical summary: daily duties always bind when applicable; remedial occasional acts answer an incurred defect; calendar- or event-based obligatory acts bind on their occasion; purely optional rites are performed when the desired result is sought; and certain acts combine an occasional requirement with an additional promised fruit. This completes verse 40.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.40 — The two kinds of naimittika action**
+
+**Sanskrit mūla**
+
+> कर्तव्यं यन्निमित्ते सति तदुभयधा, पापशान्त्यर्थमेकम्  
+> तत्स्यात् काम्येन तुल्यम्, परमकरणतो दोषकृन्नित्यतुल्यम् ।  
+> सत्यां कामश्रुतौ संवलितमपि भवेत् तद्बलादेतदेव  
+> त्यागे च प्रत्यवायस्त्वनधिकृतिमुखस्तत्र तत्राऽवसेयः ॥ ४० ॥
+
+**English translation of the verse**
+
+“An act that becomes obligatory when a particular occasion arises is of two kinds. One is undertaken to pacify a sin already incurred and is, in that respect, similar to a kāmya act, since omission does not create that original sin. The other produces a fault if omitted and is therefore like a nitya duty. If a scriptural statement of a desired result is also present, that same naimittika act may additionally acquire kāmya character. The particular adverse consequences of omission - beginning with loss of eligibility - are to be learned from the relevant contexts.”
+
+**English translation of the commentary**
+
+The preceding verse said that the meaning of *naimittika* becomes clear by analyzing the word itself. This verse gives the detailed classification.
+
+When a specific *nimitta*, occasion, arises, a prescribed act may become obligatory in one of two ways.
+
+The first type is performed to remove a sin already incurred. An expiatory Kūṣmāṇḍa-homa is an example. The act does not become obligatory until the transgression or other occasion has occurred, and omission of the expiation does not itself create the original sin. In this limited respect it resembles a kāmya act: it is undertaken to obtain a definite remedial result.
+
+The second type is one whose omission, once the occasion has arisen, itself produces a fault. In that respect it resembles a nitya duty.
+
+A naimittika rite can also acquire a kāmya aspect when scripture associates a desired result with it. The commentary gives the example of the *jāteṣṭi*, performed after the birth of a son and the relevant birth rites. Its occasion makes it naimittika; yet scripture may also state fruits such as purity, brilliance, food, strength of the senses, or cattle. When such fruit-statements are present, the performer may also undertake the rite under desire for those fruits. The expression **कामश्रुतिः** should therefore include not only an explicit word “desiring,” but any scriptural wording that directly or indirectly presents an optional fruit and thereby motivates desire.
+
+When obligatory nitya or non-optional naimittika duties are abandoned, different adverse consequences may follow in different contexts. One example is loss of eligibility to perform other acts: a person who neglects an obligatory practice such as Sandhyāvandana may thereby become unqualified for other Vedic performances. The specific faults attached to omission of eclipse-bathing and other naimittika rites are to be learned in detail from the relevant Dharmaśāstra passages.
+</details>

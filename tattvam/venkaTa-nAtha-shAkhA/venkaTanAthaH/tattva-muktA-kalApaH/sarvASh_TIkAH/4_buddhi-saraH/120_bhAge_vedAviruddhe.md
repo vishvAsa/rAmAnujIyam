@@ -187,3 +187,77 @@ title = "120 भागे वेदाविरुद्धे"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.345. Buddhi-sara, verse 120**
+
+**Mūla — Devanāgarī**
+
+> भागे वेदाविरुद्धे पशुपतिकपिलाद्यागमास्स्युः प्रमाणं  
+> मोहाद्यर्थं तु शेषं मुनिभिरभिहितं यत्र मज्जन्ति डिम्भाः ।  
+> भूयस्यर्थे प्रधाने विहतिमति सतां संशयश्च क्वचित्स्यात्  
+> श्रुत्वा बाधं न रुन्धे श्रुतिसहपठितिर्हेत्वहन्तव्यता च ॥ १२० ॥
+
+**Translation of the verse**
+The teachings of Paśupati, Kapila and others may be authoritative in portions not opposed to the Veda; their remaining teachings may have been declared by sages for purposes such as delusion, in which the immature become submerged. Where a major and essential part is contradictory, even thoughtful people should hesitate to trust the remainder. Being named beside the Veda does not prevent contradiction, nor does the claim that a system is immune to refutation by reasoning.
+
+**Translation of Vedānta Deśika's commentary**
+An opponent proposes that just as one accepts Purāṇic passages consistent with the Veda, the teachings of Paśupati, Kapila and others should be accepted in the portions that do not oppose revelation. If so, why are these systems rejected in the *Tarka-pāda* of the Brahma-sūtras? The verse opens with the possible partial acceptance and then considers the objection.
+
+From the objector's standpoint, the Veda-opposed portions may be explained as teachings intentionally promulgated for misleading the *asuras* or others, passages in which the immature become confused. One could then accept the remaining parts by analogy with selected Purāṇic texts. But “In a major portion” provides the answer: the Purāṇas that are predominantly *sāttvika*, according to Deśika's classification, do not exhibit widespread contradiction in their principal message; they broadly follow what the Veda teaches. Passages he judges *tāmasa* and contrary to the Veda are not accepted as authoritative merely because they occur in a Purāṇa.
+
+By contrast, systems identified with Kapila and the Pāśupatas are, he argues, pervasively opposed to scripture on major issues. They cannot therefore be assimilated to predominantly concordant texts; at best, they may be compared with the contradictory *smṛti* and Purāṇic passages already rejected. A few isolated correct statements within a system whose main teaching is opposed to the accepted standard do not make **the whole system** trustworthy; the predominance of conflict must at least cause serious doubt even where an apparently sound passage occurs.
+
+“But Sāṅkhya, Yoga, and Pāñcarātra are mentioned beside the Vedas; are these systems not also described as beyond overthrow by reasoning?” The author replies that an explicitly demonstrated contradiction with the Veda still counts as a defeating consideration. Mere juxtaposition under one heading does not eliminate relevant differences between the things juxtaposed. Thus concludes the discussion of the mixture of consonant and contradictory teaching ascribed to Pāśupata and related systems (120).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 120 — Partial agreement with scripture is not full authority**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> भागे वेदाविरुद्धे पशुपतिकपिलाद्यागमास्स्युः प्रमाणं मोहाद्यर्थं तु शेषं मुनिभिरभिहितं यत्र मज्जन्ति डिम्भाः ।  
+> भूयस्यर्थे प्रधाने विहतिमति सतां संशयश्च क्वचित्स्यात् श्रुत्वा बाधं न रुन्धे श्रुतिसहपठितिर्हेत्वहन्तव्यता च ॥ १२० ॥
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent transcription):**
+
+An objection proposes a limited acceptance of teachings attributed to Paśupati, Kapila, and others: the portions agreeing with the Veda might be authoritative, while the remaining, Veda-opposing portions could have been spoken by sages for the sake of those of limited intelligence. Such instructional accommodation is imagined as allowing the same authors to utter statements which are not strictly true without losing their standing in the matters where they happen to agree with revelation.
+
+The reply distinguishes an occasional correct claim from an independent and reliable *pramāṇa*. If serious contradiction occurs in many primary and important matters, reflective persons naturally acquire doubt about the reliability of the remaining statements of that source as well. The issue is not whether everything in a text must be false: even an opponent may repeat what the Veda teaches. It is whether the full system can be taken as an authoritative means of knowledge once its central conclusions are defeated. Mere agreement in a selected matter does not grant the work such comprehensive authority.
+
+A further challenge cites a traditional enumeration of Sāṃkhya, Yoga, Pāñcarātra, the Vedas, and Pāśupata, describing them as teachings which should not be overthrown by reasoning. Would that statement not make them equally authoritative? The commentator answers that appearing alongside the Veda in an enumeration does not establish Vedic status, nor does a general warning against destructive dialectical argument license doctrine contrary to an unambiguous Vedic assertion. If the import of a text is contradicted by decisive Śruti, its being mentioned in a respected list or its being praised as beyond refutation does not eliminate the conflict.
+
+This discussion deliberately prepares a distinction rather than simply rejecting every non-Vedic work under one heading. In the following verse the Pāñcarātra is considered separately: its origin is traced to the omniscient Lord, whom the faultless Upaniṣadic revelation teaches as the cause of the entire universe, and it is defended as unlike merely human doctrinal compilations. The argument for that particular tradition must therefore be established on its own grounds.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.120 — Extra-Vedic systems are authoritative only where they agree with the Veda**
+
+**Sanskrit mūla**
+
+> भागे वेदाविरुद्धे पशुपतिकपिलाद्यागमाः स्युः प्रमाणम्  
+> मोहाद्यर्थं तु शेषं मुनिभिरभिहितं यत्र मज्जन्ति डिम्भाः ।  
+> भूयस्यर्थे प्रधाने विहतिमति सतां संशयश्च क्वचित् स्यात्  
+> श्रुत्या बाधं न रुन्धे श्रुतिसहपठितिर्हेत्वहन्तव्यता च ॥ १२० ॥
+
+**English translation of the verse**
+
+The scriptures of Paśupati, Kapila, and others may be valid in portions that do not conflict with the Veda. The remainder, however, was taught by sages for purposes such as delusion, and the immature sink into it. Where contradiction occurs in many principal matters, even the learned rightly entertain doubt. Mere mention alongside śruti, or a statement that such systems are not to be refuted by reasoning, does not block sublation by śruti itself.
+
+**English translation of the commentary**
+
+An objection asks why the systems of Kapila, Paśupati, and others cannot be treated like the Purāṇas: perhaps their Veda-conforming sections are valid and their Veda-opposed portions were intentionally introduced only to delude demonic dispositions.
+
+Svāmi replies that there is an important difference. In the sāttvika Purāṇas, principal doctrines such as the supremacy of Viṣṇu remain in agreement with the Veda. In the systems of Kapila and Paśupati, by contrast, contradiction extends into major doctrinal matters. Their agreement with the Veda on occasional points does not secure the authority of the whole system.
+
+Where a work contains numerous conflicts in central teaching, a learned person has reason to doubt its reliability as a source even in other places. A few sāttvika elements do not remove the pervasive problem.
+
+The opponent cites a verse listing Sāṃkhya, Yoga, Pāśupata, and other systems and saying that they are not to be destroyed by reasoning. This does not establish immunity from Vedic criticism. The statement means that the genuine core subjects for which those disciplines are useful - such as discussion of prakṛti, yoga, or particular ascetic practices - need not be rejected merely by speculative logic. But if a claim is directly opposed to śruti, śruti remains the superior authority.
+
+Thus extra-Vedic systems may be accepted only insofar as their particular teachings conform to the Veda. Widespread conflict with śruti prevents them from being treated as independent authoritative canons.
+</details>

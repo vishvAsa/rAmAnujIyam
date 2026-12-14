@@ -113,3 +113,82 @@ title = "051 ख्यातत्वाच्छब्दवाच्यो व
 प्रयोजनवान् एवायम् अनुमान-प्रयोग इत्य् उत्तरार्द्धस्य भावः ।  
 इति केवलान्वयि-विशेष-प्रयोजनम् ।
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.276. Buddhi-sara, verse 51**
+
+**Mūla — Devanāgarī**
+
+> ख्यातत्वाच्छब्दवाच्यो विमतिविषय इत्यादिरूपे तु साध्ये  
+> व्यर्थोऽसौ हेतुरित्थं विमतिसमुदयासंभवादित्ययुक्तम् ।  
+> व्याघातव्यक्त्यभावाच्छ्रुतिशकलवलात् कूटयुक्त्यादिभिर्वा  
+> पाकः कश्चित् प्रमुह्यन् प्रमितिगतिकथापक्तिमैर्हि प्रबोध्यः ॥ ५१ ॥
+
+**Translation of the verse**
+It is not correct to say that, in an inference such as “What is disputed is expressible because it is known,” the reason is pointless because no one can genuinely dispute the conclusion. A simpleton may become confused through failing to perceive the contradiction, through a fragment of scripture, or through specious reasoning; such a person must be instructed by those skilled in tracing the course of valid cognition.
+
+**Translation of Vedānta Deśika's commentary**
+An objection remains: the purely positive inference “The disputed object is expressible because it is knowable” serves no purpose, because there is no real disagreement over that proposition. The author rejects this objection in the first half of the verse, beginning with “Because it is known.” He explains why such an inference does serve a purpose through the expression “Failure to recognize the contradiction.” Thoughtless persons whose intellectual maturity is like that of children may fail to recognize the self-contradiction involved in denying the expressibility of something while discussing it. Hearing an isolated fragment of scripture, “From which words return” (*yato vāco nivartante*), or encountering the doctrine of disguised Buddhists, they may be bewildered. The purely positive inference can awaken such persons to the contradiction and guide them to understanding. That is the meaning of the latter half. Thus concludes the purpose served by a special purely positive inference (51).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Buddhi-sara, verse 51 — The practical use of exclusively affirmative inference**
+
+**Objection:** “To infer ‘This is nameable because it is knowable’ or ‘The subject is expressible in words because it is an object of valid cognition’ is idle. No person acquainted with the thing disputes that it can be known or spoken about. While an object is being seen and discussed, no doubt concerning whether it is knowable can properly arise. Where it is not known or discussed, there is no accepted subject to debate. What purpose, then, can this kind of inference serve?”
+
+**Reply:** The absence of a common dispute in familiar cases does not prove that the inferential form is meaningless or illegitimate. A person may become confused through apparently forceful arguments that deny knowability and nameability, and reasoned instruction may be needed to restore a correct understanding. The author's examples address precisely such philosophical objections, not an ordinary person's need to discover whether a pot can be named. A proposed denial can be answered by showing that its own utterance and claim to validity are subject to the rules it challenges, and by using the admitted scriptural testimony where appropriate. The inference may disclose a principle whose application has been obscured, or dissolve a contradiction created by a critic. Its usefulness is not limited to supplying information that no one has ever thought about before.
+
+The commentator also considers the legitimate place of a reasoning based on words or testimony in an argument about things that are not ordinarily observed. The validity of such a proof requires attention to the particular objection; neither universal knowability nor universal nameability is disproved by a mere declaration that an affirmative proof is unnecessary. If an opponent is misled by the processes of cognition and their analysis, he may be instructed by a demonstrative argument that shows how his own position defeats itself. This is the practical justification for the type of inference already defended.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.51 — Why an apparently universal affirmative inference can still be useful**
+
+**Sanskrit mūla**
+
+> ख्यातत्वात् शब्दवाच्यो विमतिविषय इत्यादिरूपे तु साध्ये  
+> व्यर्थोऽसौ हेतुरित्थं विमतिसमुदयासंभवादित्ययुक्तम् ।  
+> व्याघातव्यक्त्यभावात् श्रुतिशकलबलात् कूटयुक्त्यादिभिर्वा  
+> पाकः कश्चित् प्रमुह्यन् प्रमितिगतिकथापक्त्रिमैः हि प्रबोध्यः ॥ ५१ ॥
+
+**English translation of the verse**
+
+When the conclusion is of the form “the disputed object is denotable by a word because it is known,” it is not correct to say that the reason is useless because no doubt concerning such a universally present property could ever arise. Someone immature may fail to see the contradiction in denying it, may be confused by isolated scriptural passages, or may be deceived by specious arguments. Such a person must be instructed through mature explanations of the proper course by which valid cognition is reached.
+
+**English translation of the commentary**
+
+After answering Vādīndra's objections to *kevalānvayin*, Svāmi now explains the practical use of an inference of this kind.
+
+The opponent says that an inference such as:
+
+> इदं वाच्यं मेयत्वात्
+
+“This is denotable because it is knowable”
+
+is pointless. Denotability is supposed to occur everywhere, and knowability also has no counterinstance. If the probandum is universally present, how could anyone meaningfully doubt whether it is present in the subject? If no doubt can arise, what purpose is served by proving denotability?
+
+Svāmi replies that error or doubt can still arise in persons who fail to recognize the contradiction involved in denial. When someone says “this is not denotable,” he may not immediately notice that the very demonstrative and predication by which he states the denial already bring the object within discourse.
+
+Misunderstood scriptural passages can also create doubt. Statements such as:
+
+> यतो वाचो निवर्तन्ते
+
+“From which words turn back,”
+
+or
+
+> यद्वाचाऽनभ्युदितम्
+
+“That which is not expressed by speech,”
+
+may be taken by an immature interpreter to mean that Brahman is absolutely incapable of being denoted. Advaitins likewise argue that Brahman, being devoid of differentiating attributes in their system, is literally *avācya*, beyond denotation. Such arguments may confuse a person who has not understood the intended force of scripture.
+
+Therefore there is genuine pedagogical value in a carefully formulated inference establishing denotability from knowability. A learner who has been misled by isolated texts or clever but deceptive reasoning must be instructed through a properly refined account of the ways in which valid cognition operates.
+
+The phrase **प्रमितिगतिकथापक्त्रिमैः** refers to mature explanatory procedures concerning the path (*gati* or *prakriyā*) by which valid knowledge (*pramiti*) is produced. Such disciplined analysis ripens the student's understanding and removes the confusion that makes an otherwise universal truth appear doubtful.
+</details>

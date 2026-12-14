@@ -434,3 +434,98 @@ title = "066 अन्ये चानादिशुद्धाः"
 सूत्रितं चैतत् – "भोग-मात्र-साम्य-लिङ्गाच् च" इति ॥ ६६ ॥  
 इति नित्य-सूरि-सिद्धिः, नित्य-मुक्तेश्वराणाम् अपि भोग-साम्यं च ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.136. Eternally free beings and equality of enjoyment (verse 66)**
+
+**Mūla — Devanāgarī**
+
+> अन्ये चानादिशुद्धाः श्रुतिसमधिगतास्सूरयस्सन्त्यसङ्ख्याः  
+> कर्माभावादनादेर्न तु भवति कदाऽप्येषु संसारबन्धः ।  
+> शेषाणां शेषिणश्च स्फुरति सुखतया सर्वदा सर्वतत्त्वे  
+> नित्यानां मुक्तिभाजामपि भुवनकृता भोगमात्रं' समानम् ॥ ६६ ॥
+
+**Translation of the mūla**
+
+There are also countless other exalted beings, known from scripture, eternally pure. As they have been without karma from beginningless time, they have never entered the bondage of transmigration. Both those who exist to serve and their Lord perceive all realities as delightful at every time; the creator of the worlds confers the same enjoyment in this respect upon the eternally free and the liberated.
+
+**Translation of the author's commentary**
+
+Some followers of other systems say:
+
+> मुक्तात्मानोऽपि शिवाः किं त्वेते यत्प्रसादतो मुक्ताः । सोऽनादिमुक्त एको विज्ञेयः पञ्चमन्त्रतनुः ॥
+
+“The released souls too are Śivas, but there is one, having the five mantras as his form, eternally released from beginningless time, through whose favor they were released.” With the contradiction between this doctrine and revelation in view, the author says, “There are also others.” “Known from scripture” means established without any possible contradiction by the scriptural words “They always behold.” That passage cannot refer merely to souls that have attained liberation: for such souls, considered individually, the act of seeing did not occur at every prior time. Scripture characterizes their seeing as perpetual and, in its natural construction, declares the existence of beings whose seeing is always such. It is not merely saying that a stream of perceptions, having had a beginning, will thereafter continue forever: no ground has been found to limit the plural expression in that manner. Since the relevant supplementary traditions also preclude imposing the conventional restriction associated with the *kapiñjala* example, the author says they are “countless.”
+
+An objector argues that beings dependent upon another must necessarily undergo saṃsāra, as we have; how then could they be eternally perfected? “Because of the absence of karma” answers this. The opponent says that their subordinate status should necessarily entail karma too. Not so: scripture's assertion of perpetual vision itself excludes antecedent ignorance and the karma dependent on it. Otherwise, why would the opponent accept a supreme Lord at all? If he says that he would not, let him read the scripture that refutes him. If he argues that the supreme ruler cannot be governed by karma because he is not bound by any command, he must recognize that absence of karma is possible also among dependent persons possessed of beginningless and complete knowledge.
+
+A further objector attempts to classify this absence of karma. It cannot, he says, be a mutual absence (*anyonyābhāva*), since that would not explain the absence of bondage; not a prior absence, since prior absence has a subsequent positive term; not an absence following destruction, since that presupposes prior existence; nor an absence of relation, because the same dilemmas recur. The objection fails: what is intended is an absolute absence of karma (*atyantābhāva*). The same objections, if relevant, would apply to the Lord himself. They would also undermine the received explanation that in eternal things destruction is absent because a cause of destruction is absent. Those who demand a separate cause explaining why something is without beginning may learn the distinction between what requires a cause and what does not. So too is removed the unequal-treatment objection that some wishes of the Lord are eternal and others noneternal. One cannot infer that beings such as Ananta, who have distinct offices, must be karma-bound embodied agents like Indra, for their activity is comparable with the Lord's sovereign manifestations, undertaken freely and not from bondage.
+
+What does the assertion that the liberated become “Śivas” mean? Does it mean identity with the Lord, belonging to the same species, or likeness in qualities? Not identity, because what was once bound cannot be identical with one free from beginningless time. Not sameness of species, because scripture declares, “There is none equal to or superior to you,” and “There is none your equal.” If merely likeness in attributes is meant, freedom from impurity, auspiciousness, complete knowledge, and similar excellences already establish the admissible similarity without abolishing dependence.
+
+The opponent may add: If the eternally free and liberated are not sovereign, how can their enjoyment be equal to the Lord's? The answer is given by “of those who serve and of their Lord.” Equality concerns what is enjoyed: the independent Lord and his dependent servants may enjoy the same object, each in a manner appropriate to his own status. The aphorism states:
+
+> भोगमात्रसाम्यलिङ्गाच्च ।
+
+“And because the sign indicates equality with respect to enjoyment alone.” Thus the eternally free beings are established and the enjoyment of eternal beings, liberated beings, and the supreme Lord may be equal without their status becoming identical. [End of verse 66.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 66 — Eternally free beings and the proper meaning of supreme similarity (scans 170–171)**
+
+Besides formerly bound individuals who attain liberation there exist **countless eternally free beings** (*nitya-sūrayaḥ*). The scripture recognizes these exalted beings, traditionally associated with the words *sadā paśyanti sūrayaḥ*—“the seers behold always.” They have never been caught in saṃsāra because from beginningless time they have had no connection with the actions responsible for binding souls. They and the freed selves belong to the Supreme as dependents to their possessor, and the whole divine order is experienced as delightful to them. Their likeness to the Lord is in their unstinted participation in joy, not in possession of his office as creator and universal ruler.
+
+The opponent cites the declaration:
+
+> **निरञ्जनः परमं साम्यमुपैति।**
+>
+> “Being stainless, he attains the highest likeness.”
+
+Absolute nondualists interpret the highest likeness as complete identity. Another opponent admits likeness only in freedom from sorrow while allowing grades among liberated knowers. Both interpretations are rejected as inadequate. The fuller scriptural setting refers to a **knower** who has shaken off good and evil deeds. When one says ordinarily, “This scholar is equal to that scholar,” the natural basis of comparison is knowledge. Here too the subject is the knower, and the purification signified by 'stainless' is the condition under which knowledge no longer suffers impediment. The highest likeness therefore denotes the uncontracted excellence of the liberated self's knowing and bliss.
+
+'Likeness' itself does not mean numerical identity, for comparison presupposes distinguishable terms. Nor is it necessary to posit inequalities in liberated cognitive attainment merely because the released are distinct persons. The distinction between the Supreme Lord and the soul continues, but it does not entail imperfection or misery. Verse 66 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.66 — The eternally free nityasūris and equality in divine enjoyment**
+
+**Sanskrit mūla**
+
+> अन्ये चानादिशुद्धाः श्रुतिसमधिगता सूरयः सन्त्यसंख्याः  
+> कर्माभावादनादेर्न तु भवति कदाप्येषु संसारबन्धः ।  
+> शेषाणां शेषिणश्च स्फुरति सुखतया सर्वदा सर्वतत्त्वे  
+> नित्यानां मुक्तिभाजामपि भुवनकृता भोगमात्रं समानम् ॥ ६६ ॥
+
+**English translation of the verse**
+
+“There also exist innumerable sūris, known from śruti, who have been pure from beginningless time. Because of their beginningless absence of karma, the bondage of saṃsāra never occurs in them. Since every reality always shines forth as blissful both to the dependents and to their Lord, the nityas and those who attain liberation share with the Maker of the worlds equality specifically in enjoyment.”
+
+**English translation of the commentary**
+
+This verse teaches two points: the reality of the nityasūris, and the equality of nityas and liberated selves with Bhagavān in respect of blissful experience.
+
+The nityasūris—such as Ananta and Garuḍa—are distinct both from bound selves and from those who were formerly bound and later became liberated. They have never had any association with merit or demerit and never will. Their existence is established by śruti, especially:
+
+> सदा पश्यन्ति सूरयः ।
+
+“The sūris behold [Him] always.”
+
+The commentator argues that this passage should not be restricted to muktas. A liberated individual has not, in the literal sense, been seeing Bhagavān “always,” because prior to liberation that individual was in saṃsāra. The passage therefore points to beings whose experience of Bhagavān has never been interrupted—namely the nityasūris.
+
+Śruti also says of liberated selves:
+
+> परमं साम्यमुपैति ।
+
+“He attains the highest likeness.”
+
+This teaches a profound equality with Bhagavān in respect of blissful experience. Even where the same formula is not separately applied to nityasūris, their beginningless freedom from karma establishes that they too possess unobstructed divine enjoyment.
+
+The equality intended is *bhoga-mātra-sāmya*, equality specifically in enjoyment. It does not erase the distinction between the Lord (*śeṣin*) and the dependent selves (*śeṣas*), nor does it confer upon the latter the Lord's unique cosmic sovereignty. It means that all reality manifests to them as blissful and that their experience is free from the limiting hierarchy produced by karma.
+</details>

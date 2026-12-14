@@ -195,3 +195,69 @@ title = "127 सम्बन्धे सर्वतुल्ये"
 
 इति समवायस्याभीष्ट-विशिष्ट-[[बुद्यनिर्वाहकत्वम्|बुद्ध्य्-अनिर्वाहकत्वम्]] ॥ १२७ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.487. Guṇa-sara, verse 127**
+
+**Mūla — Devanāgarī**
+
+> संबन्धे सर्वतुल्ये प्रसजति गुणजात्यादिसङ्कीर्णभावः  
+> तत्तद्द्वन्द्वस्वभावादनियतिशभने निष्फलाऽन्यस्य कॢप्तिः ।  
+> त्यक्ते तत्तद्विशेषे स्वयमुभयसमे चात्र संबन्धरूपे  
+> नानासंबन्धपक्षेऽप्ययमधिकरणाधेयभेदः कथं स्यात् ॥ १२७ ॥
+
+**Translation of the verse**
+If one and the same relation operates indiscriminately everywhere, qualities, universals, and their possessors would become confused. If the definite natures of each pair prevent such confusion, positing another relation serves no purpose. Conversely, once these differences are put aside, the relation is equally connected with both terms and cannot decide which is the support and which the supported. The difficulty remains if many relations are admitted.
+
+**Translation of Vedānta Deśika's commentary**
+The independent category of inherence, when made common to all pairs of things, fails to determine their proper restrictions. Why should cowhood inhere only in cows rather than in horses, and why should smell belong to earth rather than to everything else? A universal, undifferentiated connection would produce an indiscriminate mixture of qualities, kinds, and bearers. The opponent replies that the natures of the things connected fix the relevant pairs: cowhood is by its nature connected with cows, smell with earth, and so forth. But if the definite natures of those terms already account for these restrictions, there is no explanatory task for a third entity called inherence. A related asymmetry must also be explained. In an instance of inherence one member is the support (*adhikaraṇa*) and the other the supported thing (*ādheya*). If the distinctive natures of the two members are set aside, while the relation is regarded as equally attached to both, what makes one the support and the other dependent on it? In the absence of an intrinsic distinction, the supported could equally become the support, and the support the supported. Once one admits the natural difference between their roles, inherence adds nothing. Nor is the matter saved by multiplying relations instead of retaining a single relation: for the same difficulty of identifying the bearers and determining the direction of dependence recurs in each instance. Therefore the natural relatedness of qualities and their bearers is adequate, and a separately established *samavāya* is purposeless.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 127 — A uniform inherence fails to explain asymmetric dependence**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> संबन्धे सर्वतुल्ये प्रसजति गुणजात्यादिसङ्कीर्णभावः तत्तद्द्वन्द्वस्वभावादनियतिशमने निष्फलाऽन्यस्य कॢप्तिः । त्यक्ते तत्तद्विशेषे स्वयमुभयसमे चात्र संबन्धरूपे नानासंबन्धपक्षेऽप्ययमधिकरणाधेयभेदः कथं स्यात् ॥ १२७ ॥
+
+**English translation of the root verse:** If the relationship called inherence is entirely the same everywhere, qualities, universals, and other dependents would become indiscriminately confused. If their own distinct natures regulate the relation, positing another bond is superfluous. Once those distinguishing characteristics are discarded, even a theory of multiple inherences cannot by itself explain which entity is the support and which is supported.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+If one inherence is equally responsible for joining a substance and its qualities and an individual with its universal, why are these relations not confused with one another? How does one establish that a color resides in its bearer rather than the bearer residing in the color, when the single supposed connector is equally associated with both? The needed asymmetry does not emerge from the mere existence of the connector.
+
+The Naiyāyika may appeal to the special character of the things conjoined to explain which is the substrate and which the dependent determination. That appeal, however, is precisely what the preferred doctrine employs without first inventing an independent inherence. The natural characteristics of the pair, and the dependent condition of the quality, already explain the distinction between bearer and borne. Alternatively, multiplying inherence-relations would reproduce the question for each relation, for their assignments also require explanation. The additional category therefore contributes no necessary foundation.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.127 — One universal samavāya cannot preserve determinate relations**
+
+**Sanskrit mūla**
+
+> सम्बन्धे सर्वतुल्ये प्रसजति गुणजात्यादिसङ्कीर्णभाव-  
+> स्तत्तद्द्वन्द्वस्वभावादनियतिशमने निष्फलाऽन्यस्य क्लृप्तिः ।  
+> त्यक्ते तत्तद्विशेषे स्वयमुभयसमे चाऽत्र सम्बन्धरूपे  
+> नानासम्बन्धपक्षेऽप्ययमधिकरणाधेयभेदः कथं स्यात् ॥ १२७ ॥
+
+**English translation of the verse**
+
+If the same relation is common to all cases, qualities, universals, actions, and the rest would become confused with one another. If this indeterminacy is removed by appealing to the specific natures of each pair of related things, positing an additional relation becomes fruitless. If those specific differences are set aside, and the relation is itself equally connected with both terms, how can the distinction between substratum and what inheres in it be established? The same problem remains even if many distinct inherence-relations are admitted.
+
+**English translation of the commentary**
+
+The logicians maintain that *samavāya* is one single relation. Since they infer it rather than perceive it, they appeal to economy: one inherence is enough to connect all inseparable pairs. Svāmi now shows that this produces serious difficulties.
+
+If precisely the same *samavāya* operates everywhere, confusion follows among qualities, universals, actions, and the various loci in which they occur. If the inherence joining touch to air is numerically the same relation as that joining color to a colored substance, why should one not cognize color in air merely because the same inherence is present there? Likewise, if the inherence of a universal and the inherence of an action are the same, the boundaries between the categories would collapse.
+
+The opponent must therefore appeal to the natures of the related terms: the nature of touch restricts it to the appropriate locus; the nature of color prevents its occurrence in air; the natures of quality, action, and universal determine what belongs where. But once the work of preserving the order of predication is done by the intrinsic natures of the relata, the separate relation *samavāya* contributes nothing. The very appeal used to save inherence makes inherence redundant.
+
+A second difficulty concerns the asymmetry of substratum and property. We cognize “color is in the pot,” not “the pot is in color.” Yet if *samavāya* is one relation equally connecting the pot and the color, the relation itself cannot explain why one is the locus and the other what resides in the locus. One must again introduce a special difference in the terms. But once that difference is admitted, it can itself explain the experienced order without the additional relation.
+
+Nor is the problem solved by abandoning one universal inherence and positing many different inherence-relations. Even then, the question remains why in a given pair one term is apprehended as substratum and the other as dependent property. Thus neither a single *samavāya* nor many *samavāyas* explains what the experienced natures of the related things do not already explain.
+</details>

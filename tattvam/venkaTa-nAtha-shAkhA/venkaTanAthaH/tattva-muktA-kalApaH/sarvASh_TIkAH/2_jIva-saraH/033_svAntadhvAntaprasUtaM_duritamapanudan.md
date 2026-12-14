@@ -514,3 +514,109 @@ title = "033 स्वान्तध्वान्तप्रसूतं द
 अधिकाराङ्गताज्ञासु - यथार्हम् अवतिष्ठते ॥ ३३ ॥  
 इति कर्मणां विद्योपकारकत्व-प्रकारः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.103. How obligatory duties assist Brahman-knowledge (verse 33)**
+
+**Mūla — Devanāgarī**
+
+> स्वान्तध्वान्तप्रसूतं दुरितमपनुदन् योगिनस्तत्त्वशुद्ध्यै  
+> सर्वो वर्णादिधर्मश्शमदममुखवत्सन्निपत्योपकारी ।  
+> विद्यां चेत्यादिवाक्येऽप्यनुकथितमिदं नैकवाक्यानुरोधात्  
+> कर्मापेक्षाभिसन्धिं क्वचन विवृणुते तत्समुच्चित्यवादः ॥ ३३ ॥
+
+**Translation of the mūla**
+
+Every duty associated with caste and the other prescribed divisions assists the yogin directly, like tranquillity and restraint, by removing faults born of darkness in the mind and thereby purifying understanding. The words “and knowledge” in another scriptural passage teach this too. Statements apparently prescribing a combination of action and knowledge, when read alongside other passages, specify dependence on action rather than two independent coequal means.
+
+**Translation of the author's commentary**
+
+The aphorism beginning “It also depends on everything, on account of scripture speaking of sacrifice and the like, as with a horse” establishes that duties serve spiritual knowledge. The author now explains the mode of their assistance and dismisses the proposal that rituals are separately and equally salvific. “Darkness” is a figurative designation for the quality of *tamas*. Purification of *sattva* means its freedom from admixture with other qualities. Tranquillity and sense-restraint are the example because they undeniably assist concentration of mind. “Directly assisting” means preparing the apparatus through which meditative knowledge is produced. To prevent a different reading, he construes the other revealed passage in the same way:
+
+> विद्यां च ।
+
+“And knowledge ...”
+
+> अविद्यया मृत्युं तीर्त्वा ।
+
+“Crossing death through ignorance [here, ritual action].” In this context the intended meaning is overcoming karma that obstructs the development of knowledge through meritorious action, in accord with declarations that sin is removed through dharma and that actions mature the inner impurities. The interpretation “remaining alive after passing through death” is strained, since crossing death and attaining immortality would then describe the same end rather than two distinct effects; hence one cannot posit two independent liberating means. An explanatory text states:
+
+> ब्रह्मविद्यामधिष्ठाय तर्तुं मृत्युमविद्यया ।
+
+“Relying upon Brahman-knowledge, [one employs] action to cross death.”
+
+> हतं ज्ञानं क्रियाहीनं हता चाज्ञानिनां क्रिया ।
+
+“Knowledge without action is ineffective; the action of the unknowing is likewise ineffective.” Such statements join knowledge and action to reject false alternatives and emphasize that knowledge requires the assistance of action. They do not treat action as an independent saving means. Forbidden and desire-motivated deeds are rejected; regular and occasion-bound duties are retained, in the forms suitable to each aspirant's eligibility. [End of verse 33.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 33 — How karma supports knowledge without being an independent coequal cause of liberation (scans 132–133)**
+
+The text returns to the earlier assertion that duties assist *bhakti-yoga*. Actions prescribed to the life stations, when performed properly, help remove sins and impurities arising from the darkness of the internal organ. They purify the mind of the aspiring yogin and encourage the qualities of tranquility, restraint, and fitness for meditation. Accordingly karma functions like an ancillary discipline that sustains the principal act of contemplation.
+
+Scriptural instructions which place knowledge and action together are understood in this light:
+
+> विद्यां चाविद्यां च यस्तद्वेदोभयं सह ।
+
+**Translation:** Whoever knows both knowledge and what is called ignorance [in this context, the prescribed action] together.
+
+Likewise, passages declaring that knowledge without proper conduct or conduct without knowledge is fruitless do not teach two strictly equal, independent efficient causes of liberation. They establish that the subordinate practices needed to sustain contemplative knowledge must not be omitted. The relationship is one of **principal discipline and its accessory**, not two unrelated paths each capable of producing the same liberation.
+
+The commentary reviews competing positions. The Śaṅkara view as described here attributes liberation to knowledge alone and denies karma any continuing relation to the liberating act. Bhāskara's view joins knowledge and karma as coequal means (*sama-samuccaya*). Yādavaprakāśa assigns the cessation of obstructing sin to karma and final liberation to knowledge as separate results produced by separate means. Certain Dvaitins say knowledge alone produces release, but activities after direct realization further enhance the happiness of the liberated state.
+
+The present *siddhānta* distinguishes itself from each. It holds knowledge in the distinctive form of loving contemplation to be the principal means of liberation, while prescribed actions remain obligatory as its accessories (*aṅga*) because they provide the indispensable purification and support of the mind. The distinction between principal and subordinate is compatible with their continuing cooperation. Since the relevant purification and devotional knowledge are inseparably connected in a practitioner's progress, actions must be maintained so long as they are required for the performance of the higher discipline. This position is called the *aṅga–aṅgi-bhāva-samuccaya* understanding, and verse 33 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.33 — Varṇāśrama duties are auxiliaries to upāsanā**
+
+**Sanskrit mūla**
+
+> स्वान्तध्वान्तप्रसूतं दुरितमपनुदन् योगिनः सत्त्वशुद्ध्यै  
+> सर्वो वर्णादिधर्मः शमदममुखवत् सन्निपत्योपकारी ।  
+> विद्यां चेत्यादिवाक्येऽप्यनुकथितमिदं नैकवाक्यानुरोधात्  
+> कर्मापेक्षाभिसन्धिं क्वचन विवृणुते तत्समुच्चित्यवादः ॥ ३३ ॥
+
+**English translation of the verse**
+
+“All the duties of varṇa and the like, by removing sin produced from the darkness of the inner organ and thereby purifying the aspirant's sattva, assist upāsanā directly, like tranquility, self-restraint, and the other disciplines. This meaning is also taught in the text beginning ‘vidyā and avidyā,’ when it is read together with the many other relevant passages. Even statements that seem to teach a combination of knowledge and action merely disclose the dependence of the vidyā upon karma as an auxiliary.”
+
+**English translation of the commentary**
+
+This verse explains in what sense duties such as Agnihotra, belonging to varṇa and āśrama, are limbs of upāsanā.
+
+All such prescribed duties purify the inner organ of the worshipper. They remove sins that arise through the darkness of the mind and thereby produce *sattva-śuddhi*, purity of mind. In this respect they are comparable to *śama*, control of the inner faculties, *dama*, control of the outer senses, and the other spiritual disciplines. They are described as *sannipatyopakāraka*: auxiliaries that contribute directly to the proper constitution or successful performance of the principal upāsanā.
+
+The commentary recalls statements such as:
+
+> धर्मेण पापमपनुदति
+
+“By dharma he removes sin,”
+
+and:
+
+> कषायपक्तिः कर्माणि ज्ञानं तु परमा गतिः
+
+“Actions mature and exhaust the impurities; knowledge, however, is the supreme course.”
+
+This understanding also supplies the interpretation of the Īśāvāsya passage:
+
+> विद्यां चाविद्यां च यस्तद्वेदोभयं सह ।  
+> अविद्यया मृत्युं तीर्त्वा विद्ययाऽमृतमश्नुते ॥
+
+“He who knows both vidyā and avidyā together crosses death through avidyā and attains immortality through vidyā.”
+
+Here **avidyā** should not be understood as ignorance. It signifies prescribed action performed without desire for its independent fruit. By such action one crosses “death,” that is, removes the sin that obstructs the vidyā; through vidyā, namely para-bhakti, one attains liberation.
+
+To interpret **अविद्यया मृत्युं तीर्त्वा** as “through ignorance one enters or crosses saṃsāra” is inappropriate. If the first *avidyā* meant ignorance in the ordinary sense, the wording would suggest that one becomes bound only by *knowing* ignorance, whereas people remain in saṃsāra without any such cognition. Therefore in this context the word denotes prescribed karma.
+
+Some passages appear to advocate a *samuccaya*, a conjunction of knowledge and action. The Yādavaprakāśa-style combination theory says that mokṣa has two components - removal of ignorance and positive bliss - with karma causing the former and knowledge the latter. Svāmi's point is that statements apparently of this kind need not teach two coequal direct causes of liberation. Properly interpreted, they show only that the liberating vidyā depends upon prescribed karma as an auxiliary. Thus varṇāśrama duties are limbs of upāsanā, not separate direct means to mokṣa.
+</details>

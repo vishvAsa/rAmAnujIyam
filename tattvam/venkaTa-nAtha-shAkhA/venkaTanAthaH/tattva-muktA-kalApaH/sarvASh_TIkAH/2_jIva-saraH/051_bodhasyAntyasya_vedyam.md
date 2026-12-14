@@ -385,3 +385,85 @@ title = "051 बोधस्यान्त्यस्य वेद्यम्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.121. What is the object of the final cognition? (verse 51)**
+
+**Mūla — Devanāgarī**
+
+> बोधस्यान्त्यस्य वेद्यं किमु तव विशदं ब्रह्म मायान्वितं वा  
+> किं वा भेदप्रपञ्चः किमु तदनृतता किन्नु वेद्यं न किञ्चित् ।  
+> आद्ये स्याद्ब्रह्म दृश्यं तदुपरि युगले मोहसत्ताऽथ तुर्ये  
+> सूते द्वैतं सती सा स्वविहतिमनृता पञ्चमे स्यान्न धीत्वम् ॥ ५१ ॥
+
+**Translation of the mūla**
+
+What, precisely, does your last cognition know? Pure Brahman, Brahman associated with māyā, the realm of differences, the falsity of that realm, or nothing at all? In the first case Brahman becomes an object, in the next two illusion survives; in the fourth, a real falsity would generate duality while an unreal falsity would destroy your claim; in the fifth, the occurrence would not be cognition.
+
+**Translation of the author's commentary**
+
+The cognition alleged to cancel illusion is either object-directed or objectless. If object-directed, is it directed at Brahman or something other than Brahman? If at Brahman, does it know pure Brahman or Brahman with māyā? If at something else, does it know the world of difference or the alleged falsity of that world? These make four cases; objectlessness is a fifth. In the first, Brahman must be an object of awareness and so would become a “seen” item, violating the opponent's own distinction between seeing consciousness and seen things. His arguments that the seen is unreal would become inconclusive—or would equally make Brahman unreal.
+
+In the second case, perceiving Brahman together with māyā retains illusion. In the third, perceiving a differentiated world likewise retains illusion. In the fourth, does the cognition have the falsity of the world as a real or unreal object? If real, a second real item exists alongside Brahman and nonduality is defeated. If unreal, the claim that the final knowledge has genuinely established falsity contradicts itself. A supplementary verse states:
+
+> मिथ्यात्वस्य हि मिथ्यात्वे मिथ्यात्वं बाधितं भवेत् । सत्यत्वस्य तु सत्यत्वे सत्यत्वं साधितं भवेत् ॥
+
+“If falsity itself is false, falsity is cancelled; if reality itself is real, reality is established.” In the fifth case the cognition is objectless. But the opponent admits that mental modifications called cognitions are always intentional, directed toward an object; an objectless modification cannot have the required character of cognition. [End of verse 51: Impossibility of specifying the final cognition's object.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 51 — What exactly is known by the supposed final cognition? (scans 154–155)**
+
+The author asks the opponent to specify the content of the cognition said to remove world-illusion. Is it pure Brahman, Brahman as associated with illusion, the world regarded as distinct from Brahman, the falsehood of the world, or nothing whatsoever? Each alternative presents a difficulty.
+
+If pure Brahman is the object, Brahman becomes a determinate object known by a particular cognition, contradicting the opponent's claim that the ultimate is beyond the distinction of knowing subject and known object. If Brahman as qualified by *māyā*, or the supposed world of difference, is the object, then a cognition of what the opponent regards as illusory has not thereby acquired the authority to deliver the reality of absolute liberation. These options do not identify an independently established truth that could ground the final act.
+
+Perhaps the cognition takes **the world's falsehood** as its object. The author asks whether this falsehood is real or unreal. If real, the opponent has admitted at least one truth distinct from the bare Brahman, namely the fact of the world's falsehood. The alleged absolute exclusion of all difference is destroyed. If unreal, the assertion that the world is false cannot be trusted as a genuinely established property; the world has not been shown to be unreal. The very assertion relied upon to negate the world negates itself.
+
+Finally, if the cognition has no object at all, the author asks in what sense it can be called knowledge. Knowledge as an apprehension cannot be represented as an objectless pot-like thing without the distinctive character of cognition. Thus each proposed account of the final cognition's content conflicts with the premises of the doctrine. There is no adequate answer to the question what the supposed liberating knowledge knows. Verse 51 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.51 — What is the object of the final knowledge?**
+
+**Sanskrit mūla**
+
+> बोधस्यान्त्यस्य वेद्यं किमु तव विशदं ब्रह्म मायान्वितं वा  
+> किं वा भेदप्रपञ्चः किमु तदनृतता किन्नु वेद्यं न किञ्चित् ।  
+> आद्ये स्याद् ब्रह्म दृश्यम् तदुपरि युगले मोहसत्ताथ तुर्ये  
+> सूते द्वैतं सती सा स्वविहतिमनृता पञ्चमे स्यात् न धीत्वम् ॥ ५१ ॥
+
+**English translation of the verse**
+
+“What, in your system, is the object known by the final cognition? Is it pure Brahman, or Brahman associated with māyā? Is it the manifold world of difference, or the unreality of that world? Or is there no object at all? In the first alternative Brahman becomes an object of cognition. In the next two, ignorance remains. In the fourth, if that unreality is real, it generates duality; if it is unreal, it defeats itself. In the fifth, the cognition would not even possess the character of cognition.”
+
+**English translation of the commentary**
+
+Svāmi asks what exactly is the object of the *tattva-jñāna* that is supposed to remove avidyā. He divides the alternatives and rejects each one.
+
+For the Advaitin, the final knowledge that removes ignorance must either have an object or have no object. If it has an object, that object must be Brahman or something other than Brahman. If Brahman is its object, one must again ask whether it is pure Brahman or Brahman associated with māyā. If something other than Brahman is its object, one must ask whether that is the differentiated world or the unreality (*mithyātva*) of the world.
+
+1. **Pure Brahman as the object.** If pure Brahman is the object of the final cognition, Brahman becomes something cognized or presented to knowledge. But the Advaitin holds that Brahman cannot be made an object in this way; to make it an object would, on that theory, compromise its character as pure consciousness and introduce objecthood.
+
+2. **Brahman associated with māyā, or the differentiated world, as the object.** Neither māyā-qualified Brahman nor the differentiated world is ultimately real according to Advaita. If the final knowledge still presents Brahman through māyā or presents the world of difference, then Brahman is not known as it really is and avidyā has not been removed. Bondage therefore remains.
+
+3. **The unreality of the world as the object.** Suppose the content of the final cognition is “the world is unreal.” Is that unreality itself real or unreal? If the world's unreality is a real fact distinct from Brahman, Advaita has accepted a second reality besides Brahman. If that unreality is itself unreal, then the claim of the world's unreality is defeated and the reality of the world is left standing. Either way the theory fails.
+
+4. **No object at all.** This is also impossible. Cognition is distinguished through its object; a wholly objectless cognition would be like a hare's horn. In the Advaita account, the cognition that removes avidyā is a *vṛtti-jñāna*. Pure Brahman-consciousness does not, as such, take objects; object-directed cognition is said to be a modification (*vṛtti*) of the inner organ. Brahman together with such a vṛtti is called vṛtti-jñāna. Every such vṛtti-cognition is object-directed. The liberating cognition, being of this class, cannot suddenly be made objectless.
+
+Svāmi also gives a verse against the fourth alternative:
+
+> मिथ्यात्वस्य हि मिथ्यात्वे मिथ्यात्वं बाधितं भवेत् ।  
+> सत्यत्वस्य तु सत्यत्वे सत्यत्वं साधितं भवेत् ॥
+
+“If the unreality of the world is itself unreal, the world's unreality is sublated. But if its reality is real, the world's reality is thereby established.”
+
+Thus, according to the commentator, the Advaitin cannot coherently specify the object of the final knowledge that is supposed to destroy avidyā.
+</details>

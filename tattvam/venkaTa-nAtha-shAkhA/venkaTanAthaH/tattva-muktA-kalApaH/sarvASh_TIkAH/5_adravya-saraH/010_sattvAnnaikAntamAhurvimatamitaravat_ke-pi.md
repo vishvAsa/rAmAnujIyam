@@ -206,3 +206,81 @@ title = "010 सत्त्वान्नैकान्तमाहुर्�
 इति न [[विरोध|विरोधः]] ॥  
 इति [[अनेकान्तानुमानम् अङ्गः|अनेकान्तानुमान-भङ्गः]] ॥ १० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.370. Guṇa-sara, verse 10**
+
+**Mūla — Devanāgarī**
+
+> सत्त्वान्नैकान्तमाहुर्विमतमितरवत् केऽपि तद्धीविरुद्धं  
+> न ह्यत्राकारभेदात् परिहृतिरनवस्थानदोषप्रसङ्गात् ।  
+> स्वव्यापारोक्तिचर्यासमयनियतयोऽप्येवमेवाकुलाः स्युर्दृष्टान्तेऽपि ह्युपाधिद्वयवति नियतस्थौल्पसौक्ष्म्यादियोगः ॥ १० ॥
+
+**Translation of the verse**
+Some infer that every disputed entity is many-sided because it exists, as with space contained in a pot and space without it. Yet this contradicts the cognition of distinct realities. Distinguishing forms or aspects does not resolve the contradiction, for the proposed distinction generates an infinite regress. The regularities governing their own acts, speech and principles would also collapse. Even in the illustrative case, the qualifications are distinct, while the space qualified remains the same, so that descriptions such as large and small are explained without contradiction.
+
+**Translation of Vedānta Deśika's commentary**
+Here an advocate of *anekānta* objects: every entity is **many-sided**, because it exists, just as the space apparently enclosed by a pot is both distinguishable from and not different from the greater space beyond it. The author replies that the proposed universal identity-and-difference is contrary to the actual cognition of the things concerned.
+
+The opponent tries to remove the contradiction by saying that at the level of the **universal** things are identical, whereas in their **individual forms** they are different. The reply is that this merely transfers the difficulty to the relation between universal and individual. The universal has been introduced to account for the identity of distinct individuals. To establish in turn that the universal is itself identical with the individuals, despite their conflicting characteristics, one would need to invent another differentiating or reconciling property. That new property would call for another in its turn, leading to an **infinite regress**. Without such a property, how can two realities appearing under incompatible forms be pronounced identical in precisely the disputed respect?
+
+Other unacceptable consequences follow. If being both identical and different in all respects were affirmed without a coherent limitation, no settled distinction could be maintained regarding **appropriate action**, **correct speech**, or **the established principles of a school**. The opponent's own regulated conduct and doctrinal claims would become indeterminate, for each would also admit its own contrary in the same respect.
+
+The analogy of space in a pot does not save the theory. Different containing conditions—pots, water vessels and the like—give rise to descriptions such as “large” and “small” when speaking of regions of space. In that example the **limiting adjuncts** are distinct, while space regarded as their underlying reality is not thereby transformed into a thing intrinsically both identical and different from itself. A difference belonging to a conditioning adjunct may be spoken of in reference to what it conditions, without converting the conditioned reality into an internally contradictory substance. Therefore the many-sided inference fails to prove its conclusion (10).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 10: Critique of the Jain thesis of *anekānta***
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> सत्त्वान्नैकान्तमाहुर्विमतमितरवत् केऽपि तद्धीविरुद्धं न ह्यत्राकारभेदात् परिहृतिरनवस्थानदोषप्रसङ्गात् ।  
+> स्वव्यापारोक्तिचर्यासमयनियतयोऽप्येवमेवाकुलाः स्युर्दृष्टान्तेऽपि ह्युपाधिद्वयवति नियतस्थौल्यसौक्ष्म्यादियोगः ॥ १० ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Some argue from the fact that a thing exists that it cannot have any determinate single nature; this contradicts the knowledge of distinct forms. Invoking different respects without restriction brings an infinite regress. Speech, practical activity, and observances would then lose their definite rules; even the example exhibits determinate differences in size under its two qualifications.
+
+
+The Jain seeks to prove a universal conjunction of difference and nondifference, sometimes using the fact of existence as an inferential sign: the disputed thing has an indeterminate or many-sided character because it exists, like spaces described with differing limitations. But direct awareness and contradiction are not erased by giving a doctrine the name *anekānta*. Difference and nondifference, in precisely the same respect, are opposed; the demonstration cannot avoid this by invoking an endless succession of qualifying standpoints.
+
+**Objection.** Several cows are one through cowhood but different through their several individual forms. Therefore the difference and nondifference are in separate respects and need not be contradictory. **Reply.** When distinct individuals are said to be one through a universal, one must still decide whether the universal is different from those individuals. If it is different, one has not established their identity; if one instead declares identity, another shared feature will be demanded to account for the relation between the universal and its bearers, producing a regress. The proper solution is their genuine difference with inseparability, rather than an unlimited interplay of identity and difference.
+
+To adopt unrestricted many-sidedness would make coherent activity and debate impossible. When deciding whether an act ought to be performed, one must settle upon a determination rather than affirming every opposed alternative indiscriminately. In debate, too, an account must distinguish its own doctrine from the opponent's: if the two are simply identical, there is nothing to refute; if they are different, the uncompromising denial of determinacy has already been abandoned. The example of space “inside” and “outside” a vessel does not help. The descriptions “small” and “large” are governed by the limiting conditions of the pot and other adjuncts; the distinct verbal usages do not demonstrate that one and the same unqualified entity has opposed intrinsic attributes in the same respect. The inquiry continues in the following verse.
+
+*Continuation note: The commentary runs beyond source scan 430. The foregoing remains a working translation and has not been subjected to a complete line-by-line check against the printed Kannada and all Sanskrit quarters.*
+
+---
+
+***Adravya-sara*: Difference, the Sevenfold Doctrine, and the Classification of Qualities (scans 431–455)**
+
+**Editorial record.** This is a working English rendering based on the Kannada commentary in the scanned printing. The Sanskrit root verses are not silently reconstructed wherever their scan is uncertain; the Sanskrit terms cited within the exposition are retained. Material designated as an editorial note is not a translation of a missing original line.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.10 — Refutation of Jain anekāntavāda**
+
+**Sanskrit mūla**
+
+> सत्त्वान्नैकान्तमाहुर्विमतमितरवत् केऽपि तद्धीविरुद्धम्  
+> न ह्यत्राकारभेदात् परिहृतिरनवस्थानदोषप्रसङ्गात् ।  
+> स्वव्यापारोक्तिचर्यासमयनियतयोऽप्येवमेवाकुलाः स्युः  
+> दृष्टान्तेऽपि ह्युपाधिद्वयवति नियतः स्थौल्यसूक्ष्मादियोगः ॥ १० ॥
+
+**English translation of the verse**
+
+Some say that the disputed world, because it exists, is non-one-sided - both different and non-different - like space as delimited in different ways. This contradicts cognition. The contradiction cannot be removed by appealing to different aspects, for that would generate an infinite regress. The determinate order of one's own actions, assertions, conduct, and doctrine would likewise become confused. Even in the proposed example, the regular attribution of largeness, smallness, and the like arises only because two distinct limiting adjuncts are present.
+
+**English translation of the commentary**
+
+This verse begins a three-verse refutation of the Jain doctrine of *anekāntavāda*. The Jains described here maintain that all real things are in some respect one and in another respect different. Since both difference and non-difference appear in experience, they argue, there is no contradiction in one thing's being both.
+
+Svāmi replies that simultaneous difference and identity in the same respect are contrary to cognition. To say that the class cow-ness and the individual cow are non-different under the aspect of class but different under the aspect of individuality does not solve the problem. One must then ask about the relation between each “aspect” and the thing possessing it. If that relation is again difference-and-non-difference, further aspects are required to explain it, and an infinite regress follows.
+
+The practical consequence is also destructive. If mutually opposed predicates can equally apply through endlessly shifting standpoints, determinate distinctions governing one's own actions, assertions, religious conduct, and philosophical commitments become unstable. A doctrine cannot coherently deny fixed determination while depending on determinate rules to state and defend itself.
+
+The Jain may cite “pot-space” and “house-space”: the same space appears small within a pot and large within a house. But even here the determinate predicates small and large arise because two distinct limiting adjuncts - pot and house - are present. The example therefore presupposes real distinctions; it does not prove that one and the same entity is intrinsically both identical and different in the contradictory sense required by *anekāntavāda*.
+</details>

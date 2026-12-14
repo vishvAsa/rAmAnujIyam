@@ -771,3 +771,85 @@ title = "004 नित्यं ब्रह्मादिशब्दा"
 
 इति [[सद्वह्मादि|सद्-ब्रह्मादि]]-शब्दानां नित्य-लक्षकत्वानुपपत्तिः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.149. Nāyaka-sara, verse 4**
+
+**Mūla — Devanāgarī**
+
+> नित्यं ब्रह्मादिशब्दा निरुपधिकसतो लक्षका इत्ययुक्तं  
+> मुख्यस्यान्यस्य हानेर्न च निपुणधियो मुख्यमिच्छन्ति लक्ष्यम् ।  
+> मुख्यत्वे बाधकं च क्वचिदपि न वयं किञ्चिदालोकयामो  
+> मुख्यं लक्ष्यं च वाचः पदमिति न च तद्गोचरत्वातिपातः ॥ ४ ॥
+
+**Translation of the verse**
+
+It is untenable to say that expressions such as “Brahman” invariably designate unconditioned Being only indirectly; this would require abandoning another primary referent, while careful thinkers do not treat the primary referent as something indirectly indicated. We find no obstruction anywhere to the direct use of these words. To claim that their object is at once primarily expressed and indirectly indicated does not escape the problem of its being within the reach of speech.
+
+**Translation of Vedānta Deśika's commentary**
+
+Someone proposes: “Let words denoting the subject and other parts of the inference operate by indirect indication (*lakṣaṇā*). We intend merely to prove the absence of primary designation. What contradiction arises then?” The response begins “invariably ...”, followed by the reason for the proposal's unacceptability, “because another primary referent would have to be abandoned.” An indirect referent has never been observed where no primary referent is available, as illustrated by the word “Gaṅgā,” which indirectly means its bank. A term can be said to indicate something indirectly only when that thing is identified, generally or specifically, through some other expression that primarily denotes it. Without that condition, to say “the words ‘Brahman’ and so on operate through indication” would simply repeat the opponent's assertion without establishing anything.
+
+Even if one says that the word *Brahman* indicates something indirectly while refraining from distinguishing the particular entity conveyed by it, the very same difficulty remains, since the term could thereby refer to primordial matter or some other entity. If one instead claims that “Brahman” and similar words indicate indirectly the bearer of such marks as being the cause of the whole universe, nothing prevents these terms from applying to that bearer primarily. Indeed their application is appropriate, because the grounds for their usage are amply present. Some different primary referent would have to be sacrificed, while usage involving it could at best be explained through its possession of a small fraction of the relevant qualities.
+
+The opponent would also have to say that the word expressing the proposed predicate has an indirect usage in relation to something that cannot be named. But nothing else is either seen or admitted as absolutely inexpressible. Even were it admitted, all that could be established is Brahman's relation to an inexpressible entity, not His own inexpressibility. Similarly “because He is self-luminous” would have to denote an entity related to something self-luminous. It would then follow that some entity other than Brahman is self-luminous and that Brahman is merely associated with it—a splendid defence of our own conclusion!
+
+The verse next rejects the suggestion that Brahman's primary verbal designation is only imaginary by “nor do the discerning ...”. The point is that, according to the opponent, the primary significance of other words is also imagined; in that case, it is the opponent who must accept the absurdity of making the very same thing both the primary and the indirectly indicated referent of one word. The phrase “to the primary meaning” points out that, in the case of “Being,” “Brahman,” and similar expressions, no ground at all exists for resorting to indirect designation. Finally “primary and indicated” states that the opponent wished to evade scriptural contradiction by excluding direct verbal applicability; but even if he accepts indirect application, the same objection based on scriptural language remains. Our interpretation, by contrast, provides a satisfactory resolution of the apparent conflict. This concludes the refutation of the doctrine that words such as *sat* and *brahman* must always be indirect in their application (verse 4).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 4 — Words do not need to abandon their primary sense to indicate Brahman (scans 184–185; continues)**
+
+The nondualist offers a linguistic defense. Words such as “Brahman” ordinarily refer, he argues, not to utterly undifferentiated reality but to Brahman provisionally associated with attributes, called the **lower (*apara*) or qualified Brahman**. By way of the secondary or indicative function of a word (*lakṣaṇā*), the listener is then to understand the unqualified **higher (*para*) Brahman**. Scriptures describing Brahman as the cause of the world are said to mark the lower reality directly but to identify the higher indirectly, as one may point to the moon by referring to a branch in the foreground: “The moon is at the tip of the branch.” The branch provides a convenient indication without being a property of the moon.
+
+The commentator objects that secondary indication depends upon an established **primary sense** and a recognizable reason for not maintaining it in the intended context. If a word has no genuine principal meaning at all, it cannot simply be assumed to lead to a further nonliteral meaning. Nor does a merely figurative meaning become a primary meaning through verbal insistence. The division into an utterly ineffable higher Brahman and a qualified lower Brahman makes a severe additional demand: how is the alleged higher Brahman actually established rather than merely posited?
+
+In the present case no contradiction has been demonstrated in taking “Brahman” as directly designating the Supreme who truly possesses the perfections taught by scripture. Words need not discard a proper direct meaning in order to say what scripture intends. The commentator therefore rejects the attempt to treat the entire scriptural vocabulary about the Supreme as only indirect reference to an allegedly wordless absolute. The analysis continues on the following scan.
+
+**Verse 4 — Conclusion: figurative indication does not avoid knowability (scan 186)**
+
+The opponent's recourse to secondary indication is powerless to establish that the higher Brahman is utterly beyond speech or cognition. Whatever a word communicates, whether through its direct meaning (*mukhya-vṛtti*) or through an indicated meaning (*lakṣaṇā*), becomes in that respect the **object of the word's communication**, and thereby something cognized. If “Brahman” indirectly indicates a wholly unqualified reality, that reality has still been indicated and understood in the manner claimed by the opponent. To escape this point the latter cannot simply call it indicated rather than directly expressed. Since a word's ability to make its hearer understand something is what is disputed, the difference of direct and secondary signification does not establish absolute unknowability. The earlier claim that knowing Brahman would convert it into insentient matter also remains unproved. This completes verse 4.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.4 — Brahman is not merely a secondary or figurative referent of scriptural words**
+
+**Sanskrit mūla**
+
+> नित्यं ब्रह्मादिशब्दाः निरुपधिकसतो लक्षका इत्ययुक्तम्  
+> मुख्यस्यान्यस्य हानेर्न च निपुणधियो मुख्यमिच्छन्ति लक्ष्यम् ।  
+> मुख्यत्वे बाधकं च क्वचिदपि न वयं किञ्चिदालोकयामः  
+> मुख्यं लक्ष्यं च वाचः पदमिति न च तद्गोचरत्वातिपातः ॥ ४ ॥
+
+**English translation of the verse**
+
+It is unreasonable to say that words such as “Brahman” always indicate, only by secondary signification, an unconditioned existent. When there is no other primary referent to be abandoned, competent thinkers do not make the primary meaning itself a secondary meaning. Nor do we see anywhere any obstacle to these words having Brahman as their primary referent. And even what is secondarily indicated, no less than what is primarily denoted, remains an object of speech; thus secondary signification does not escape the fact of being linguistically presented.
+
+**English translation of the commentary**
+
+The preceding verse refuted the thesis that Brahman is not a referent of words at all. This verse rejects a modified position: Brahman is not the primary meaning of the word **ब्रह्म**, but is known by the secondary function of language called *lakṣaṇā*.
+
+**Syntactical explanation.** To say that **ब्रह्मादिशब्दाः**, words such as “Brahman” and “sat,” are **नित्यं लक्षकाः**, always merely indicators by secondary signification, of **निरुपधिकसतः**, Brahman conceived as unconditioned, attributeless, and undifferentiated existence, **इति अयुक्तम्**, is not reasonable. **निपुणधियः**, competent scholars, do not treat **मुख्यम्**, a primary meaning, as **लक्ष्यम्**, a secondary indicated meaning, **अन्यस्य मुख्यस्य हानेः**, when there is no distinct primary meaning that must first be given up. Nor do **वयं**, we, see **किञ्चित् बाधकम्**, any obstacle whatever, **क्वचिदपि**, anywhere, to **मुख्यत्वे**, Brahman's being the primary meaning of words such as *sat* and *brahman*. Furthermore, **मुख्यं लक्ष्यं च वाचः पदम्**, both a primary referent and a secondary indicated referent are objects of speech; therefore **तद्गोचरत्वातिपातः न**, one does not escape being an object of verbal cognition merely by saying that the relation is secondary rather than primary.
+
+Suppose the Advaitin retreats from the claim that Brahman is altogether unknowable through words and instead says: “Brahman is not the direct or primary meaning of a word, but may be understood through *lakṣaṇā*, secondary signification.” This verse answers that position.
+
+A thing known secondarily through one expression normally has some primary verbal presentation elsewhere, from which the secondary use becomes intelligible. If Brahman is the primary meaning (*vācya*) of at least one word, it can perhaps become the secondary indicated meaning (*lakṣya*) of some other word. But the opponent refuses to admit Brahman as the primary meaning of any word whatsoever. In that case, the appeal to *lakṣaṇā* has no proper basis.
+
+**Question.** We may take the word **ब्रह्म** to indicate secondarily “the entity that is the cause of the whole universe.” What is wrong with saying this?
+
+**Answer.** Why not take that very meaning as the primary meaning? Bhagavān is in fact the complete and ultimate cause of the entire universe. There is no defect in taking **सर्वजगत्कारणम्**, “the cause of the whole universe,” as directly belonging to the sense conveyed by the word “Brahman.” There is no reason to force that meaning into secondary signification.
+
+**Question.** Brahman cannot truly be the primary referent of a word. Any apparent verbal referentiality (*vācyatva*) concerning Brahman is itself merely superimposed. In reality Brahman is not the primary referent of any word.
+
+**Answer.** In your system, the verbal referentiality of all empirical objects is ultimately superimposed. Why should one single out Brahman's verbal referentiality as though this alone required special dismissal? According to your own doctrine, everything other than Brahman is superimposed. More importantly, there is no independent reason establishing that Brahman cannot be the direct meaning of a word.
+
+You originally said that Brahman cannot be the primary meaning of any word because this would conflict with the revelation **यतो वाचो निवर्तन्ते**, “whence words turn back.” But if Brahman is accepted even as a secondary indicated meaning, Brahman still remains an object conveyed by language, and the same alleged conflict with that revelation would remain. Therefore the interpretation you assign to that passage must itself be abandoned, and the interpretation given by us must be accepted: Brahman is not exhaustively measurable or delimitable by speech. The passage does not deny all verbal reference.
+
+Thus the doctrine that words referring to Brahman do so only through *lakṣaṇā* is rejected.
+</details>

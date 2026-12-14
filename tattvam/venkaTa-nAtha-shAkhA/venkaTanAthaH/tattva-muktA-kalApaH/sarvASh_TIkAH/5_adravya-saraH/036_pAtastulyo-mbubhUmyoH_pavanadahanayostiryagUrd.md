@@ -171,3 +171,67 @@ title = "036 पातस्तुल्योऽम्बुभूम्यो�
 अतो गुरुत्वस्यानुमानिकत्वम् अनुमान-[[वानभिज्ञतानिबन्धनम्|त्वानभिज्ञता-निबन्धनम्]] इति ॥  
 इति गुरुत्वाख्य-गुणानुमान-भङ्गः ॥ ३६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.396. Guṇa-sara, verse 36**
+
+**Mūla — Devanāgarī**
+
+> पातस्तुल्योऽम्बुभूमेयोः पवनदहनयोस्तिर्यगूर्ध्वप्रवृत्त्या  
+> पाते भेदात् पलादिप्रत्तिनियतिरपि ह्यंशवैषम्यतः स्यात् ।  
+> भागानां तारतम्याञ्जलशिखिमरुतां स्यन्दनादे[र्भिदेष्टा]र्विशेषस्तस्मात् सर्वोऽप्यदृष्टादिह भवतु न चेत् स्याद् गुणोऽन्योऽनलादौ ॥ ३६ ॥
+
+**Translation of the verse**
+The falling of water and earth may be explained in the same way as the lateral movement of air and the upward movement of fire. Differences in falling, and thus the determination of weights such as the *pala*, can arise from differences in the quantity of constituent portions. Differences in the flowing and movements of water, fire, and air likewise follow their varying portions. Therefore let all this result from unseen causes; otherwise a further quality would have to be postulated in fire and the other elements also.
+
+**Translation of Vedānta Deśika's commentary**
+He denies, by a counter-analogy, the claim that a quality called gravity or heaviness (*gurutva*) is inferentially established. Fire's upward blazing and wind's lateral motion are explained by the opponent as arising solely from an unseen cause (*adṛṣṭa*). Let the descent of water and earth likewise arise from such an unseen cause. Why introduce the imagined additional quality of heaviness, multiplying assumptions without need? The objection is that, without gravity, one cannot explain differences in falling or the everyday distinction between two *palas* and other measures made when weighing. **“Through differences in portions”** gives the answer. A greater amount of material produces different observable effects: ten coins or measures dropped together may produce a different effect from five, precisely because of the additional constituents. The same applies to a full and a half measure of gold. Indeed, even a defender of greater degrees of gravity must appeal to something that explains why the degree is greater; the difference in constituents is already at hand. Why posit an ineffectual extra gravity-quality, like the imaginary udder hanging from a goat's neck? In other elements as well, greater numbers or quantities of component portions account for differences in effects without a newly assumed quality. A stronger fire blazes fiercely when its fiery portions are more abundant, while a smaller one simply burns. A greater mass of air gusts forcefully, whereas a smaller one merely blows. Water likewise courses more vigorously with a larger body of moving water. Consequently the differences in movement may all be assigned to the requisite unseen causal conditions and variations in parts. If this explanation were refused, similar distinct qualities would have to be invented for fire's rising and wind's movement, which even the opponent does not do. Inferring gravity as an additional quality is therefore, he says, due to insufficient care concerning sound inference.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 36 — An independent quality of heaviness is unnecessary**
+
+**Complete Sanskrit root verse (independent Devanāgarī witness, not fully collated with the Kannada scan):**
+
+> पातस्तुल्योऽम्बुभूम्योः पवनदहनयोस्तिर्यगूर्ध्वप्रवृत्त्या पाते भेदात् पलादिप्रतिनियतिरपि ह्यंशवैषम्यतः स्यात् ।  
+> भागानां तारतम्याज्जलशिखिमरुतां स्यन्दनादे(र्भिदेष्टा)र्विशेषस्तस्मात् सर्वोऽप्यदृष्टादिह भवतु न चेत् स्याद् गुणोऽन्योऽनलादौ ॥ ३६ ॥
+
+**English translation of the root verse (not a substitute for the accompanying Kannada prose):** Earth and water share downward motion, whereas wind and flame characteristically move laterally and upward. Differences in falling and measures of weight can follow from differences in the constituent parts. Similar differences explain flows and motions of water, flame, and air. Therefore one should not assign every variation to an unseen force; otherwise yet more special qualities would have to be invented.
+
+
+The analysis now concerns *gurutva*, heaviness or gravity. Water and earth fall downward, while fire rises and air may move sideways. If the characteristic rising of fire and sideways motion of air can be explained through unseen causes, what necessitates a distinct heaviness-property to explain falling? The occurrence of downward movement may be understood through the corresponding causal conditions rather than by assuming an additional ultimate quality simply because movement has a direction.
+
+**Objection.** The world unmistakably contains measurable differences in weight. One object weighs one unit; another weighs two. If heaviness is not an independently varying quality, how can the differences be accounted for?
+
+**Reply.** Differences in the constituents of bodies and their distribution can ground differences in their behavior. The number, concentration, and arrangement of parts bear upon how bodies fall or press upon their supports. Likewise the speed of the flow of water changes with circumstances such as greater pressure and concentration, and alterations in constituent arrangements affect the movement of fire and air. The effect of falling may therefore vary without introducing a distinct *gurutva* on top of the existing relevant causes. If the existence of upward motion does not require a special additional ultimate entity parallel to heaviness, there is no reason to insist upon one here.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.36 — Heaviness need not be an independent quality**
+
+**Sanskrit mūla**
+
+> पातस्तुल्योऽम्बुभूम्योः पवनदहनयोस्तिर्यगूर्ध्वप्रवृत्त्या  
+> पाते भेदात् पलादिप्रतिनियतिरपि ह्यंशवैषम्यतः स्यात् ।  
+> भागानां तारतम्याज्जलशिखिमरुतां स्यन्दनादेर्विशेषः  
+> तस्मात् सर्वोऽप्यदृष्टादिह भवतु न चेत् स्याद् गुणोऽन्योऽनलादौ ॥ ३६ ॥
+
+**English translation of the verse**
+
+The downward motion of water and earth is comparable to the transverse motion of air and upward motion of fire. Differences in falling, and therefore conventional measures such as *pala*, may arise from inequality in the constituent parts. Variations in flowing, flaming, and blowing likewise arise from differences among the parts of water, fire, and air. Hence these motions may all be explained through nature and adṛṣṭa; otherwise distinct additional qualities should equally be posited in fire and air.
+
+**English translation of the commentary**
+
+Naiyāyikas posit *gurutva*, heaviness, as a distinct quality that causes a fruit or other object to fall. Svāmi questions the need for this category.
+
+Air naturally moves sideways and fire naturally rises. In the same way earth and water may naturally tend downward. Differences in the speed or manner of falling can be explained by the differing constitution and amount of the parts. One object falls faster, another slower; this supports practical gradations of weight without compelling a separate entity called heaviness.
+
+Similarly, water flows, fire flames upward, and air moves transversely. Variations in these activities can be accounted for by differences in their constituent structure and, where appropriate, adṛṣṭa. If one nevertheless insists on a separate quality for downward falling, consistency would demand additional independent qualities in fire to explain upward flaming and in air to explain transverse movement. The Vaiśeṣika does not normally multiply such qualities in those cases.
+
+The commentary therefore favors explaining the observed motions through the natures of the elements, their constituent differences, and the accepted unseen causal factors, rather than by positing an independently established *gurutva*. The term **pala** in the verse denotes a conventional unit of weight.
+</details>

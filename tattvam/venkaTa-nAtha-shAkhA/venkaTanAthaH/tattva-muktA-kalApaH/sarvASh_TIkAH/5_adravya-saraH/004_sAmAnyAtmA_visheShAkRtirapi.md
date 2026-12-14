@@ -228,3 +228,80 @@ title = "004 सामान्यात्मा विशेषाकृति
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.364. Guṇa-sara, verse 4**
+
+**Mūla — Devanāgarī**
+
+> सामान्यात्मा विशेषाकृतिरपि यदि न स्वीकृतो धर्भवर्गः  
+> स्यातां न भ्रान्तिबाधौ न किमपि कथकास्साधयेयुः स्वसाध्यम् ।  
+> यस्मिन् बाधानवस्थे क्वचन न खलु तं नीतिरन्यत्र दृष्टे  
+> नो चेन्निश्शेषकुक्षिम्भरिरुपनिपतन् दुस्तरश्शून्यपक्षः ॥ ४ ॥
+
+**Translation of the verse**
+If the class of attributes, both universal and particular, is not admitted, neither illusion nor its correction can be understood, and disputants could not establish any thesis of their own. Where a further attribute is barred by observation and infinite regress, that reasoning does not apply to a first attribute actually perceived. Otherwise the all-consuming doctrine of emptiness would rush in and could not be resisted.
+
+**Translation of Vedānta Deśika's commentary**
+The author reinforces that no school can eliminate the category of properties without conflicting with every practical use of knowledge. If **universal** attributes are rejected, no common feature could be recognized and so no illusion grounded upon resemblance could occur. If **particularizing** attributes are rejected, no correction distinguishing the mistaken object from the real one would occur. Without the paired phenomena of illusion and correction, disputants could not establish even the conclusions they wish to defend.
+
+A reason such as “being endowed with smoke” is a property common to the subject of an inference and favorable examples, while differentiating them from contrary examples. Thus properties support both agreement and disagreement, *sādharmya* and *vaidharmya*. Relations between reason and conclusion, and between a mistaken cognition and what corrects it, function through these distinguishable aspects. Without them every disputant would be left with silence rather than argument.
+
+An objector proposes that just as one can conduct discourse without positing a **second** existence, distinction or attribute to qualify a first, one should be able to dispense with the **first** existence or distinction too. This would eliminate the entire class of attributes. The author replies: where someone introduces a second “existence of existence” or “difference of difference,” the additional entity is defeated by its **non-apprehension** and by the threat of an infinite regress. But those considerations do not apply to the **initial existence or distinction directly apprehended**. That initial characteristic is established by evidence; it is neither unseen in the relevant way nor the source of the regress that follows if a further such characteristic must be invented indefinitely.
+
+The words “Where there is contradiction and regress” therefore mark a limited class of proposed additional attributes. The same refutation cannot be extended to the primary attributes established by perception. If one discards even these and relegates all properties to a merely conventional status, one may, by the very same tactic, discard the alleged bearers of properties as conventional too. Universal **emptiness** would then remain as the inevitable residue. Thus concludes the demonstration that attributes cannot be denied without endangering all discourse (4).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 4: The need for general and particular characteristics**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> सामान्यात्मा विशेषाकृतिरपि यदि न स्वीकृतो धर्मवर्गः स्यातां न भ्रान्तिबाधौ न किमपि कथकास्साधयेयुः स्वसाध्यम् ।  
+> यस्मिन् बाधानवस्थे क्वचन न खलु तं नीतिरन्यत्र दृष्टे नो चेन्निश्शेषकुक्षिम्भरिरुपनिपतन् दुस्तरश्शून्यपक्षः ॥ ४ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Were the entire class of characteristics, whether universal or particular, rejected, neither illusion nor its correction could occur, and disputants could establish nothing. A refutation is not transferable indiscriminately to cases where its conditions are absent. Otherwise the doctrine of universal emptiness would overwhelm everything.
+
+
+**Objection.** Even if one admits that things have qualities, why classify them further by general and specific features? Would such grouping not add needless abstract entities?
+
+**Reply.** Without both general and specific characteristics, neither error nor its correction could be explained. Confusion can arise when a shared characteristic is apprehended but the distinguishing characteristic is not; correction occurs when a relevant specific feature becomes known. The structure of actual cognition therefore requires the difference between what several objects share and what makes an individual object distinct.
+
+Disputants would also be unable to prove a position if they abandoned all determinate predicates. In the debate “The self exists” versus “The self does not exist,” there is a common subject, self, to which the opposed determinations of existence and nonexistence are ascribed. The claims become mutually opposed and capable of investigation only by taking seriously the respective subject and properties. Even the discussion of whether existence belongs to a thing presupposes the legitimacy of an intelligible determination.
+
+**Objection.** Does existence itself possess existence? If it does, one must posit another existence belonging to that existence, and so forth without end. If it does not, existence itself seems unreal. Might we not therefore reject qualifications altogether and regard even the self as without properties?
+
+**Reply.** The threatened regress is introduced only at a second reflective stage. When one says “A pot exists,” the pot's existence is already manifest in a first-order experience. That fact is not eliminated by a later puzzle about the existence of existence. Where a principle suffices to account for itself and other instances, there is no necessity to fabricate an endless series of additional properties. The author invokes a distinction between what is directly established and what is imposed by a subsequent argument. To apply the difficulty artificially from the second stage to the originally evident reality would destroy the basis of all knowing and let universal emptiness consume every category. General and specific characteristics must therefore be admitted as real.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.4 — Denying real properties destroys error, correction, and inference**
+
+**Sanskrit mūla**
+
+> सामान्यात्मा विशेषाकृतिरपि यदि न स्वीकृतो धर्मवर्गः  
+> स्यातां न भ्रान्तिबाधौ न किमपि कथकाः साधयेयुः स्वसाध्यम् ।  
+> यस्मिन् बाधानवस्थे क्वचन न खलु तन्नीतिरन्यत्र दृष्टेः  
+> नो चेन्निःशेषकुक्षिम्भरिरुषनिपतं दुस्तरः शून्यपक्षः ॥ ४ ॥
+
+**English translation of the verse**
+
+If the class of properties, both those of a common character and those of a distinctive form, were not admitted, neither error nor its cancellation could be explained, and disputants could establish none of the conclusions they seek to prove. A defect that arises in some particular admission does not follow elsewhere merely because it arises there; experience itself determines the matter. Otherwise the doctrine of emptiness, swallowing everything without remainder, would descend upon us and become impossible to cross.
+
+**English translation of the commentary**
+
+The relation of property and bearer can be explained only if the distinction between substance and non-substance is accepted. Svāmi shows what would follow if real properties were denied.
+
+Properties are of two broad kinds: common properties and uncommon or distinctive properties. Error arises when a common feature is apprehended but the distinguishing feature is not. In the classic shell-silver error, some features common to shell and silver are apprehended while the distinctive property of shell is not. When the distinctive feature of the shell is later known, the erroneous cognition “this is silver” is cancelled. If common and distinctive properties are not admitted, neither the original error nor its sublation can be explained.
+
+Inference too requires properties. In inferring fire from smoke, smoke functions as a property found in the subject and in positive instances, while being absent from negative instances such as a lake. The whole structure of inferential reasoning presupposes common and differentiating features. Therefore a disputant who denies properties undercuts his own capacity to prove anything.
+
+One may argue that admitting entities beyond the bare substantive leads to regress or other difficulties in some contexts. Svāmi answers that a defect established in one particular construction does not automatically infect every admission of a distinct entity. Here perception itself reveals the property-bearer structure. What is directly established by experience cannot be denied merely by importing a difficulty from some other theory.
+
+If one rejects every such distinction despite experience, the result is the *śūnya-pakṣa*, the doctrine of emptiness that devours all reality without remainder. Once that path is taken, no ordinary knowledge, inference, error, or correction can be preserved. Hence real properties must be admitted.
+</details>

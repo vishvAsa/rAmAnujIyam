@@ -594,3 +594,90 @@ title = "021 कार्यं स्यात्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.166. Nāyaka-sara, verse 21**
+
+**Mūla — Devanāgarī**
+
+> कार्यं स्यात् कर्त्रभावेऽप्यवधिभिरितरैः कालवत्स ह्यसिद्धिस्ते चादृष्टप्रयुक्तास्तदपि यतनवत्स्यात्तु यत्नानपेक्षम् ।  
+> एकत्यागेऽन्यहेतुत्यजनमिति च न ध्वंसवत्सावधित्वात्  
+> तस्माद्धेतोरभावे न फलमिति गतिस्तद्विशेषे विशेषः ॥ २१ ॥
+
+**Translation of the verse**
+
+An effect can arise without an additional maker, through other delimiting conditions, such as time. Nor are these conditions unestablished. Their operation is directed by unseen causes, and those causes, just like an alleged divine effort, need not depend upon a further effort. Abandoning one alleged cause does not mean abandoning all causes: as in the production of destruction, being limited in time shows the need for some cause, not for every proposed cause. Hence “no result in the absence of a cause” applies to the cause actually necessary; a particular cause accounts for the corresponding particular result.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author now attacks the alleged impossibility of a counter-instance. The opponent reasons: “Both sides admit that without a cause an effect cannot arise. Yet how could other causes, whose limits the Maker determines, operate in the Maker's absence? Without Him, in the manner of Sāṅkhyas, Buddhists, or Cārvākas, the effect would have to be eternal, nonexistent, or spontaneously produced.” The response is “an effect could arise.” An effect cannot exist without a cause, but it does not follow that it cannot exist without a particular proposed cause. Otherwise every action would fail whenever an ingredient, actor, or instrument observed in some other production was missing. Therefore the remaining causes may suffice to produce the effect even without a separate maker.
+
+The opponent responds that God, like time, is a condition common to every product. If the divine cause may be dispensed with, should time also be discarded? The verse says “as with time.” Let time be, according to the theory accepted, either a distinct factor besides particular adjuncts or nothing over and above them. Its relevance is established by common practice and scripture: farmers and others wait for suitable seasons; rites are prescribed at particular times; and a Vedic ancillary science distinguishes fortunate and unfortunate times. Such evidence is not available independently for an unperceived cosmic agent.
+
+But how can these insentient delimiting factors operate without the governance of consciousness? “Directed by the unseen” answers that their operation is intelligible through unseen causal efficacy. Why then hunt for an additional volition? If the opponent insists that an unseen, unconscious cause must itself be overseen by conscious effort, the verse adds that this unseen cause, like the alleged divine effort, may function without being prompted by another effort. The Lord's supposed effort, although itself something other than pure consciousness, is neither governed by the effort of a second maker when producing the universe nor aided by an individual self's effort as in the making of a pot. Thus the opponent must restrict his alleged universal rule. The very same restriction can be made for unseen forces; otherwise the supposition of an extra supervisor adds needless complexity. An answer that divine exertion is eternal and for that reason needs no preceding effort is inadequate, since the opponent admits that even eternal entities, such as atoms, require other conditions for some activities.
+
+Another objection is that if one rejects one of several factors established together by positive and negative concomitance, nothing prevents rejecting them all. The words “no” and “as with destruction” answer this. Rejecting every cause would indeed conflict with an effect's occurrence at one time and not another, but rejecting a special, unnecessary cause does not. The opponent himself accepts that destruction, although it arises after having not existed and therefore needs a cause, has no material or non-inherent cause and is produced by an efficient cause alone. Likewise, if a maker of the sort posited is not independently demonstrable, one should accept either the agency of individual selves in some form or the operation of conditions without a separate conscious maker.
+
+The concluding “therefore” makes clear that no contradiction establishes the opposite thesis. The absence of every relevant cause prevents the effect, but the absence of a specific ingredient not required by the effect does not. In some cases it prevents only the corresponding particular product, as the absence of a seed for a specific grain prevents a sprout of that grain. This conforms to the principle:
+
+> हेत्वभावे फलाभावो विशेषस्तु विशेषवान् ।
+
+‘Where a cause is absent, the result is absent; a specified cause corresponds to a specified effect.’ Alternatively, the precise point is that other causes by themselves can produce a result, as in the example of destruction (verse 21).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 21 — Not every effect has to share the same particular kind of cause (scans 204–205)**
+
+A final challenge disputes the sweeping major premise **“Every effect has an intelligent maker.”** Effects have different particular causal conditions. An earthen pot requires clay, and woven cloth requires threads, but cloth does not require clay and a pot does not require threads. Some phenomena have a material cause, some additional assisting causes, some an agent or operator, and the precise requirements are to be established for each class rather than attributed to every effect without distinction.
+
+The commentator invokes the accepted distinction concerning **destruction**, which Naiyāyikas themselves describe without an ordinary inhering material cause of the kind associated with the production of a pot. The absence of one specific causal type in some effects does not entail that anything whatsoever can occur without any conditions. There remains the general truth that an effect has some appropriate causal ground; what is denied is the unwarranted universal addition of a **particular type of agent** to every effect merely because that agent occurs in certain familiar examples.
+
+An opponent says that without Īśvara there could be no activation of time, place, and the unseen forces of karmic merit; what is insentient cannot initiate itself. The critic replies that the unseen causal potencies could, for purposes of this argument, be treated as efficacious under the laws of causal connection without positing a further willing being to initiate them. One does not demand an additional act of effort before **every act of effort**, on pain of infinite regress. So the proposal of appropriate operation without another superadded personal activator is not self-contradictory merely on its face.
+
+Nor does rejecting one proposed cause imply rejecting **every cause**. Destruction can occur without the same inhering material cause required for other kinds of production, yet is not causeless. The claim 'no effect without a cause' and the claim 'no effect without a potter-like conscious maker' have different scopes. The inference fails by conflating the general necessity of **some sufficient cause** with the particular necessity of **a maker like the makers of artifacts**. Earth and other parts of the cosmos have not been shown, by this argument, to require an inferred Īśvara. This completes verse 21 and the series of objections to an autonomous inferential proof of the Lord.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.21 — The mere absence of a maker does not imply that no effect can arise**
+
+**Sanskrit mūla**
+
+> कार्यं स्यात् कर्त्रभावेऽप्यवधिभिरितरैः कालवत् स ह्यसिद्धः  
+> ते चादृष्टप्रयुक्तास्तदपि यतनवत् स्यात्तु यत्नानपेक्षम् ।  
+> एकत्यागेऽन्यहेतुत्यजनमिति च न, ध्वंसवत् सावधित्वात्  
+> तस्मात् हेतोरभावे न फलमिति गति स्तद्विशेषे विशेषः ॥ २१ ॥
+
+**English translation of the verse**
+
+An effect may arise even in the absence of a maker, through other limiting causal conditions; the maker is not independently established as a universal cause in the way time is. Those other causes may be activated by unseen karmic forces, and such unseen force, like the effort you posit in the Lord, may operate without depending on a further effort. Nor does abandoning one proposed cause force us to abandon every other cause: destruction, for example, can arise without one kind of cause while still having others. The proper rule is therefore that without any cause there is no effect; the absence of a particular cause entails only the absence of a corresponding particular effect.
+
+**English translation of the commentary**
+
+The previous verse showed that the inference to Īśvara does not establish the omniscient creator desired by the logicians. This verse rejects a supporting *tarka* they use for the inference.
+
+The proposed inference is of the form: “Earth, mountains, and the like have a maker, because they are effects.” Here effecthood is the *hetu* and possession of a maker is the *sādhya*. One may ask: why must every effect have a maker? Could an effect not arise without an agent? The logician answers by a supporting argument: if there were no maker, the effect could not arise at all. Hence the inference is said to be secure. Svāmi rejects this supporting argument.
+
+**Syntactical explanation.** Even **कर्त्रभावे**, in the absence of a maker, **कार्यम् स्यात्**, an effect may arise through **इतरैः अवधिभिः**, other relevant causal conditions. The proposed maker is **असिद्धः**, not independently established as a necessary cause, **कालवत्**, in the way time is already known as a causal condition. Those other causal factors can be **अदृष्टप्रयुक्ताः**, set into operation by *adṛṣṭa*, unseen karmic potency. And *adṛṣṭa* itself may, just as the Lord's effort is said to do, function **यत्नानपेक्षम्**, without depending upon some further effort.
+
+Nor is the argument valid that, once one cause is discarded, every other cause may likewise be discarded. Destruction (*dhvaṃsa*) illustrates that an effect can lack one sort of cause while still depending upon other causes. The correct rule is only: **हेतोरभावे न फलम्**, when there is no cause whatsoever, there is no effect. Where a particular causal condition is absent, what follows is the absence of the particular result tied to that cause, not the impossibility of every effect.
+
+The logician's thought is: “Even if other causal conditions exist, how can an effect arise when the agent-cause is absent? Therefore the inference from effecthood to a maker is valid.” Svāmi answers that the general truth “an effect cannot arise without causes” does not establish the stronger proposition “every effect must have this specific kind of cause, namely a conscious maker.” A particular cause must itself be independently established as indispensable.
+
+Time is different in this respect. It is already recognized in ordinary life and in scripture as a condition relevant to the arising of events. Farmers sow and reap with attention to seasons; Vedic rites are prescribed for specific times. Īśvara, however, is the very entity still being inferred. One cannot simply say, “Just as no effect occurs without time, no effect occurs without Īśvara,” when the universal indispensability of Īśvara has not yet been established.
+
+**Question.** If there is no conscious agent, how can insentient causal factors act? Do they not require conscious effort to set them in motion?
+
+**Answer.** Their operation may be explained through *adṛṣṭa*. One might object that *adṛṣṭa* itself is insentient and therefore must depend upon a conscious effort. But on the logician's own theory, Īśvara's effort is also treated as a factor that does not in turn require some further effort to activate it. In the same way, *adṛṣṭa* may be taken as functioning without requiring another effort above it. The inference does not compel the introduction of Īśvara.
+
+**Question.** If an effect can arise without one cause - the maker - why not say that it can arise without all other causes as well? Would not everything then become eternal or causeless?
+
+**Answer.** No. The fact that one specific causal category is unnecessary in a particular case does not imply that all causal conditions are unnecessary. Destruction provides an example: the destruction of a thing does not require a material cause (*samavāyi-kāraṇa*) in the same manner as the positive production of a substance does, yet destruction still has other causal conditions, such as an instrumental cause. Therefore the principle “if one cause is absent, all causes may be absent” is invalid.
+
+The correct rule is that an effect cannot arise with no cause whatsoever. A particular effect also fails when its own specific indispensable cause is absent - just as a neem sprout does not arise without a neem seed. This is the sense of the phrase **तद्विशेषे विशेषः**. Svāmi also allows a second construal: even where one particular type of cause is absent, the arising of an effect through other causal factors remains a situation distinct from the total absence of every cause. Either way, the general causal principle does not establish a universal conscious maker.
+</details>

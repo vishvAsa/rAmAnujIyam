@@ -680,3 +680,132 @@ title = "001 लक्ष्मीनेत्रोत्पलश्रीस�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.1. Invocation**
+
+**Mūla — Devanāgarī**
+
+> लक्ष्मीनेत्रोत्पलश्रीसततपरिचयादेष संवर्धमानो नाभीनालीकरिङ्गन्मधुकरपटलीदत्तहस्तावलम्बः ।  
+> अस्माकं संपदोघानविरलतुलसीदामसंजातभूमा कालिन्दीकान्तिहारी कलयतु वपुषः कालिमा कैटभारेः ॥ १ ॥
+
+**Translation of the verse**
+
+May the darkness of the body of the foe of Kaiṭabha grant us abundant streams of prosperity! It increases through unceasing intimacy with the beauty of the lotus-like eyes of Lakṣmī; it finds a supporting hand in the swarm of bees humming around the lotus of His navel; its splendour is heightened by the unbroken garland of tulasī; and it steals the lustre of the Yamunā.
+
+**Author's introductory verses in the commentary — Devanāgarī and English**
+
+> जयति सकलविद्यावाहिनीजन्मशैलो जनिपथपरिवृत्तिश्रान्तविश्रान्तिशाखी ।  
+> निखिलकुमतिमायाशर्वरीबालसूर्यो निगमजलधिवेलापूर्णचन्द्रो यतीन्द्रः ॥
+
+Victorious is the lord of ascetics [Rāmānuja]: the mountain from which flow the streams of every branch of knowledge; the tree giving rest to those exhausted by wandering on the road of repeated births; the rising sun that dispels the night of the illusions of all erroneous schools; and the full moon over the shore of the ocean of the Vedas.
+
+> ताराकल्पे स्फुरति सुधियां तत्त्वमुक्ताकलापे दूराद्वृत्त्या दुरधिगमतां पश्यतां सर्वसिद्ध्यै ।  
+> नातिव्यासव्यतिकरवती नातिसंकोचखेदा वृत्तिस्सेयं विशदरुचिरा कल्प्यतेऽस्माभिरेव ॥
+
+For the complete success of intelligent readers who see that the *Tattva-muktā-kalāpa*, shining like a constellation of stars, is difficult to understand without an explanatory commentary, I myself compose this clear and pleasing commentary, neither encumbered by excessive expansion nor afflicted by excessive compression.
+
+**Translation of the *Sarvārtha-siddhi* commentary**
+
+For the unhindered completion, and other desired accomplishments, of the treatise he proposes to undertake, the author performs an auspicious invocation. At the same time, he incidentally indicates in summary form the distinction between substance and non-substance that will be explained, as well as special doctrines distinguishing this system from others. Accordingly he begins with the word **“Lakṣmī.”**
+
+The expression **“यज्ञविद्या”** (“the knowledge of sacrifice”), and other such passages, declare that every branch of knowledge depends upon Her. To make this dependence known, Lakṣmī is mentioned at the outset. The expression “constant intimacy” serves to indicate that Her conjunction [with the Lord] is eternal.
+
+The reference to the navel and the other expressions indicates that the lotus-born Brahmā is an effect, that he is subject to karma, and consequently that those who come after him are, *a fortiori*, not independent sovereigns. In the expression “for us,” the distinction of individual selves both from the Lord and from one another is made known, together with their character as inward selves and their being the referents of the word “I.” By that indication, as one may judge a whole pot of rice by testing a single grain, the rejection of opposing doctrines is also exemplified.
+
+By “streams of prosperity” are meant the successive attainments beginning with knowledge of reality and continuing up to the attainment of the Lord Himself. The further qualifying expression indicates that He is to be distinguished from others as the One deserving worship with the most excellent of non-substantial attributes, foremost among which is sattva. The phrase “stealing the lustre of the Yamunā” further suggests that His qualities surpass the corresponding excellences of other things.
+
+In the expression **“कैटभारेर्वपुषः”** (“of the body of the foe of Kaiṭabha”), the use of the separative genitive establishes both His possession of a body constituted of pure sattva and the distinction of that body from His essential nature. The reference to the *darkness of the body* serves to exhibit the distinction between substance and non-substance. In the same way, distinctions such as that between the insentient and the non-insentient should be inferred at the appropriate places. Thus ends the first section.
+
+**Textual note:** The supplied commentary has **“अखिलेत्यादिना”**, apparently pointing to a word not found in the mūla as supplied by the online edition. The nearby qualifying expression **“अविरलतुलसी…”** seems the intended referent. This identification is tentative; no unmarked alteration of the Sanskrit quotation has been made.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Auspicious Invocation: First Verse**
+
+[The Sanskrit is restored into Devanagari from its Kannada-script printing. The first pāda contains a small reading uncertainty, indicated below.]
+
+> लक्ष्मीनेत्रोत्पलश्रीसततपरिचयादेष संवर्धमानः ।  
+> नाभीनालीकरिज्जन्मधुकरपटलीदत्तहस्तावलम्बः ।  
+> अस्माकं संपदौघानविरलतुलसीदामसंजातभूमा ।  
+> कालिन्दीकान्तिहारि कलयतु वपुषः कालिमा कैटभारेः ॥१॥
+>
+> May the dark splendor of the body of the foe of Kaiṭabha bestow abundant riches upon us: a darkness enhanced by its continual intimacy with the beauty of Lakṣmī's lotus-like eyes, further enriched by the swarms of bees born among the lotuses of his navel and the thick garlands of tulasī, and surpassing the dark beauty of the Yamunā.
+
+**The Subodhinī's Introductory Verses**
+
+> विश्वं सृजन् करुणया परिपालयन् यः  
+> विश्वक्रियासु यमयत्यखिलान्तरात्मा ।  
+> विद्यास्वयंवरपतिर् विदधातु सोऽयं  
+> विश्वस्य मङ्गलममेयमहाविभूतिः ॥
+>
+> May he of immeasurable, mighty glory—the inner Self of all, who creates the world, compassionately protects it, and directs every activity within it, the Lord associated with Vidyā's *svayaṃvara*—bring auspiciousness to the universe.
+
+> अभिवन्द्य गुरून् सर्वान् देशवाण्या सुबोधिनीम् ।  
+> लघुटीकां तत्त्वमुक्ताकलापस्य विरच्यते ॥
+>
+> Having saluted all the teachers, a short commentary called *Subodhinī* is composed on the *Tattva Muktā Kalāpa* in the language of this land.
+
+Śrīman Nigamānta Mahādeśika, independent in all the sciences and a lion among poets and dialecticians, decided to compose a philosophical treatise. Before beginning it, he performed an auspicious invocation. By employing the word “Lakṣmī” at the very beginning, he indicated the subject taught by the work in its several divisions. [The number in this sentence is visually uncertain in the scan.]
+
+The expression **lakṣmī-netrotpala-śrī-satata-paricayād eṣa saṃvardhamānaḥ** speaks of the color that grows richer through ceaseless association with the beauty of Lakṣmī Devī's eyes, which resemble lotus petals.
+
+The phrase about **bees born in the lotus of the navel offering the support of their hands** conveys the idea that the dark color gains further richness through the company of the swarm of bees moving about in the navel-lotus. Its greatness increases again through the thick garland of tulasī. The color steals the beauty of the Yamunā river; this is the dark hue of the divine and auspicious body of the Lord, the enemy of Kaiṭabha. May it grant us every kind of wealth, beginning with knowledge.
+
+By saying **“the dark color of the body of the enemy of Kaiṭabha,”** the Ācārya draws attention to the Lord's divine, auspicious embodiment and the distinction between a quality and its possessor. The reality of the Supreme Self together with his divine glories is central to this doctrine. To devotees, the divine, auspicious form of the Lord and its beauty are especially precious. Thus it is said:
+
+> स्वरूपात् स्वामिनो रूपम् उपादेयतमं विदुः ।
+>
+> The wise regard the Lord's form as even more desirable than [contemplation of] his essential nature.
+
+That he is **always qualified by Lakṣmī** (*Lakṣmī-viśiṣṭa*) is another distinctive feature of this doctrine. The word *satata-paricaya*, “constant association,” suggests precisely this. The mention of the navel-lotus points to Brahmā's creation and thereby indicates the supremacy of Lakṣmī's Lord.
+
+The expression **“the color of his body”** also indicates the distinction between substances and non-substances; **“for us”** indicates the class of individual selves; and **“multitudes of riches”** suggests the questions taken up in the *Buddhi-sara*. In this fashion, numerous subjects treated in the text are foreshadowed in this auspicious verse.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 1.1 — Auspicious invocation**
+
+**Sanskrit mūla**
+
+> लक्ष्मीनेत्रोत्पलश्री सततपरिचयादेष संवर्धमानः  
+> नाभीनालीकरिङ्खन् मधुकरपटलीदत्तहस्तावलम्बः ।  
+> अस्माकं संपदोघानविरलतुलसीदामसञ्जातभूमा  
+> कालिन्दीकान्तिहारी कलयत्तु वपुषः कालिमा कैटभारेः ॥१॥
+
+**English translation of the verse**
+
+May the dark complexion of the body of the enemy of Kaiṭabha bestow abundant wealth upon us: a darkness ever deepened through constant contact with the splendour of the lotus-like eyes of Lakṣmī; supported, as though by a hand, by the swarm of bees hovering about the lotus of his navel; made more splendid by thick garlands of tulasī; and robbing the river Kālindī of the lustre of its own dark colour.
+
+**English translation of the commentary**
+
+**Meaning.** The divine body of Bhagavān is dark in colour. That colour grows still deeper through perpetual association with the beauty of the water-lily-like eyes of Periya Pirāṭṭiyār, who never leaves him. Bees hum and swarm about the divine lotus at the Lord's navel. Through association with those dark bees also, the body's darkness increases. That body becomes still more glorious through the dense garlands of sacred tulasī. Its colouring is such as to take away the very radiance of the dark Yamunā River. Svāmi utters an auspicious benediction that the colour of Kṛṣṇa's divine body may confer riches on us.
+
+It is customary to begin the composition of a book with an auspicious invocation (*maṅgalācaraṇa*). Here Svāmi begins the work by praying to the delightful colour of Kṛṣṇa, who is a delight to the eyes.
+
+The word **कालिन्दी**, “Yamunā,” establishes that Kṛṣṇa's incarnation is being referred to here.
+
+By the word **कैटभारेः**, “enemy of Kaiṭabha,” the incarnation of Śrī Hayagrīva, who destroyed the demon Kaiṭabha and taught the Vedas, is recalled. Among the Lord's incarnations, these two are especially distinguished by their role as teacher. Since Kṛṣṇa is the teacher of the world, that incarnation possesses an additional greatness.
+
+The words **संपदोघान्** (“hosts of riches”) and **भूमा** (“greatness, abundance”) disclose the meaning of the word *Brahman*. The word *bhūman* can indicate greatness just as it can indicate numerical multiplicity. The meaning of the word *Brahman* is that he is himself possessed of greatness and makes the surrendered persons who resort to him great likewise. The wealth prayed for here is the sovereignty of liberation (*mokṣa-sāmrājya*).
+
+Commentators explain that this verse conveys the mutual distinctions among the entities designated as substance (*dravya*) and non-substance (*adravya*), and inward or conscious (*pratyak*) and outward (*parāk*). It thereby introduces our established doctrine.
+
+Not merely the meaning of this verse but the very words are auspicious. Words such as **लक्ष्मी**, **संवर्धमानः**, **संपत्**, **भूमा**, **नालीक**, and **तुलसी** are well known in the world as auspicious.
+
+There is a reason why Svāmi begins with Lakṣmī, placing Pirāṭṭi first. In the *Viṣṇupurāṇa*, Indra praises her as the deity presiding over knowledge:
+
+> यज्ञविद्या महाविद्या गुह्यविद्या च शोभने ।  
+> आत्मविद्या च देवि त्वं विमुक्तिफलदायिनी ॥
+
+“O beautiful Goddess, you are the knowledge of sacrifice, the great knowledge, the secret knowledge, and the knowledge of the Self; you bestow the fruit of liberation.”
+
+Since all branches of knowledge originate from Pirāṭṭi, Svāmi mentions her first.
+
+It is the understanding of the commentators that the very essence of the established doctrine is presented in this verse. Because Svāmi himself will explain the doctrinal matters clearly in the verses that follow, we shall examine them at greater length there.
+</details>

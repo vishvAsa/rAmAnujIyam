@@ -632,3 +632,99 @@ title = "047 नित्यत्वाद्यम्बरादेर्य�
 
 इत्य् आकाशादेर् अनित्यत्वाव्यापित्वादि ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.47. Non-eternity and non-pervasiveness of ether and related things**
+
+**Mūla — Devanāgarī**
+
+> नित्यत्वाद्यम्बरादेर्यदि निरवयवद्रव्यताद्यैः प्रसाध्यं कः स्याद्बाधो विपक्षे कथमिव निगमे वाधकेऽत्रानुमा स्यात् ।
+> बाधस्सामान्यदृष्ट्या श्रुतिसमधिगते नैव कुत्रापि शक्यस्तेनामूर्तत्वलिङ्गान्न सृजति विमतो मूर्तमित्याद्यपास्तम् ॥ ४७ ॥
+
+**Translation of the mūla**
+
+If eternity and the like are to be proved of ether and other entities from their being partless substances and similar features, what contradiction would arise in the opposite case? And how could inference prevail when revelation contradicts it? An inference drawn merely from general observation cannot invalidate anything established by scripture. Accordingly arguments such as “the disputed thing does not produce what has form, because it lacks form” are rejected.
+
+**Translation of the author's commentary**
+
+Vaiśeṣikas and others consider ether all-pervading and eternal. Jainas further divide it into world-space and non-world-space; Sāṅkhyas ascribe pervasiveness to primordial matter, and Bhāṭṭas to the mind. The author repeats these theses, together with their attempted proofs, in “eternity and the like.” Eternity and pervasiveness are distinct conclusions. Arguments offered for either include: the disputed thing is eternal and pervasive because it is great while possessing no parts; because it is great while remaining forever motionless; or because it is always a touchless substance. “It is a quality perceptible by a partless organ” is advanced specifically with respect to ether, while “it is the locus of a conjunction that is the non-inherent cause of cognition” is advanced regarding mind.
+
+Their common defect is that these reasons have no demonstrated necessity for producing their proposed conclusions. The phrase “what contradiction?” asks what impossibility would occur if the subject were non-eternal or limited. If the opponent is allowed to imagine undesirable consequences at will, the opposite can be imagined no less easily.
+
+The author then states a decisive further objection: “how could it?” For the very entities whose production and non-pervasiveness are established by passages describing creation and other statements concerning their being surrounded by distinct principles, arguments establishing their eternity and all-pervasiveness are contradicted by scripture. Partlessness and similar reasons also contradict authoritative accounts of the fivefold combination of the elements. “Always a touchless substance” is an inconclusive reason for pervasiveness, because individual selves, which scripture teaches to be atomic, lack touch. The claim that mind and self are the loci of conjunction acting as a non-inherent cause of cognition has not been established, since knowledge will be shown to be a substance and its states do not arise through conjunction between self and mind as such a cause.
+
+For ether, is the subject of an inference of eternity the substance ether itself, or a particular condition called “etherhood”? In the first case, the existence of the material substance is already granted, and proving that much establishes nothing disputed. In the second case, the opponent improperly makes a subject of an entity whose status as a distinct condition he denies; if revelation establishes it, that revelation also defeats the proposed eternity of the condition. Were general inference allowed to overturn scripture, sophistical arguments could abolish scriptural authority altogether. That is the force of “no contradiction of what scripture establishes.” If a generally observed inference could nullify an unambiguous scriptural command not contradicted by perception, arguments such as “Vedic sacrifice involving killing is not meritorious, because it involves violence” or “the disputed bone is pure, because it is bone, like a conch-shell” would become admissible against scripture.
+
+The author applies the same defect to other conclusions and reasons. “Ether is not a material cause of a tangible thing, because it is without touch,” and “air is not a material cause of fire, because it is without colour,” or “fire is not a material cause of water, because it is without taste,” and similar arguments are all defeated by the relevant scriptural testimony. Here ends the examination of eternity and pervasiveness attributed to ether and related substances.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 47 — Ether is neither eternal nor necessarily all-pervasive (scan 72)**
+
+The Vaiśeṣika supposes that because ether has no physical parts it must be eternal and all-pervasive. The author rejects both attempted inferences.
+
+**Translation of the Subodhinī.** “Ether is eternal because it is a partless substance,” or “Ether is all-pervasive because it is an inactive substance,” are not compelling inferences. When the opposite of these conclusions is entertained, the opponent cannot supply an independent decisive contradiction that follows solely from the alleged partlessness or inactivity. More importantly, scripture explicitly describes the origination of ether:
+
+> आकाशः सम्भूतः ।
+
+**Translation:** “Ether came into being.”
+
+This statement is an obstacle (*bādhaka*) to an inference seeking to establish its uncreated eternity. When scripture establishes a matter that lies outside the range of ordinary empirical ascertainment, one should not overturn it merely by appealing to a generalized pattern formed from ordinary worldly objects. If such unrestricted worldly generalizations could cancel the explicit teaching of the Veda, the Vedic means of knowledge would lose its independent function.
+
+A related inference is also rejected: “Ether cannot be the material source of air, because ether is not a grossly formed or tangible substance whereas air is.” Scripture states:
+
+> आकाशाद्वायुः ।
+
+**Translation:** “From ether, air [comes into being].”
+
+Since this causal succession is taught by revelation, the merely verbal contrast of “unformed” and “formed” cannot disprove it. The rule of causation employed by the opponent is not established as overriding such testimony. Thus both the eternality claim and the objection to ether's causal role fail. This concludes verse 47.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.47 — Inferential Arguments for the Eternity of Ether Cannot Defeat Scripture**
+
+**Mūla**
+
+> नित्यत्वाद्यम्बरादेः यदि निरवयवद्रव्यताद्यैः प्रसाध्यम् कः स्यात् बाधो विपक्षे कथमिव निगमे बाधकेऽत्राऽनुमा स्यात् । बाधः सामान्यदृष्ट्या श्रुतिसमधिगते नैव कुत्रापि शक्यः तेनामूर्तत्वलिङ्गात् न सृजति विमतो मूर्तमित्याद्यपास्तम् ॥ ४७ ॥
+
+**Translation of the verse**
+
+If eternality and the like are to be established for ether and other things on grounds such as their being partless substances, what argument would refute the contrary possibility? And how could inference operate here when scripture contradicts it? What is learned from scripture cannot, in any case, be overturned by reasoning based merely on what is ordinarily observed. Hence arguments such as “The disputed thing [ether], being without bodily movement, does not produce a moving substance [air]” are dismissed.
+
+**Translation of the commentary**
+
+In this verse too ether is examined. The logicians maintain that ether is eternal and all-pervasive. The Jainas divide it into *lokākāśa* and *alokākāśa*, ether within the world and ether outside the world. The Sāṃkhyas regard primordial *prakṛti* as all-pervasive. Followers of Kumārila Bhaṭṭa hold that mind (*manas*) is all-pervasive. Svāmi explains and then refutes these positions.
+
+The proposed demonstrations maintain that ether, primordial matter and mind are eternal and pervasive because they are extended substances without parts; because they remain great in magnitude while devoid of action; or because they are substances permanently without touch. The inferences are formulated:
+
+> विगीतं नित्यं विभु च निरवयवत्वे सति महत्त्वात् ।
+
+“The disputed object is eternal and pervasive, because it possesses magnitude while being without parts.”
+
+> विगीतं नित्यं विभु च सर्वदा स्पर्शरहितद्रव्यत्वात् ।
+
+“The disputed object is eternal and pervasive, because it is a substance always devoid of touch.”
+
+These inferences are offered for ether, primordial *prakṛti* and mind. A more specific inference for ether is:
+
+> आकाशं नित्यं विभु च निरवयवत्वे सति इन्द्रियग्राह्यगुणवत्त्वात् ।
+
+“Ether is eternal and all-pervasive because, though without parts, it possesses a quality apprehensible by a sense organ.”
+
+This last argument cannot establish eternality for mind and the others, since mind has no quality directly apprehensible by an external sense organ. A separate inference offered for mind relies on its being the locus of conjunction between self and mind, which is regarded as the non-inherent cause of cognition:
+
+> मनः नित्यं विभु च ज्ञानासमवायिकारणसम्योगाश्रयत्वात् ।
+
+“Mind is eternal and pervasive because it is the locus of conjunction serving as the non-inherent cause of knowledge.”
+
+Thus the logicians and others attempt to prove eternality for ether and the rest. But the arguments are erroneous. What reasoning excludes the possibility that the proposed reason is present while the thing to be proved is absent? The argument that rules out such a contrary case is called *vipakṣe bādhaka-tarka*. Suppose one asks whether smoke might exist without fire: the reasoning “There cannot be smoke in the absence of fire” is required to rule out that possibility. Corresponding reasoning is unavailable in the present case. Furthermore, the Veda teaches the non-eternality and non-pervasiveness of ether and certain other objects. How can eternality contrary to scripture be established by inference?
+
+The word-by-word connection of verse 47 is as follows. **अम्बरादेः नित्यत्वादि**—the eternality and other alleged attributes of ether and the like; **निरवयवद्रव्यताद्यैः यदि प्रसाध्यम्**—if these are to be established by the fact of being a partless substance and similar features, using a supposed universal concomitance that whatever is partless must be eternal, **विपक्षे बाधः कः स्यात्**—what reasoning defeats the contrary possibility that the reason may obtain without the intended conclusion? Furthermore, **निगमे बाधके सति अत्र कथमिव अनुमा स्यात्**—when scripture contradicts the claim, how can inference even operate? Scripture expressly declares ether's production. Inference contradicting that declaration cannot stand.
+
+**श्रुतिसमधिगते सामान्यदृष्ट्या बाधः कुत्रापि नैव शक्यः**—what is established through scripture cannot in any instance be refuted by generalizations taken from everyday observation. **तेन अमूर्तत्वलिङ्गात् विमतः मूर्तं न सृजति इत्यादि अपास्तम्**—therefore the inference “The disputed ether, being without motion or corporeal action, cannot produce air, which possesses motion” and arguments like it are set aside. That inference was constructed from familiar worldly analogies, supposing that an inactive ether could never produce active air. But when scripture clearly teaches that ether is the cause from which air arises, such an inference cannot proceed against it.
+</details>

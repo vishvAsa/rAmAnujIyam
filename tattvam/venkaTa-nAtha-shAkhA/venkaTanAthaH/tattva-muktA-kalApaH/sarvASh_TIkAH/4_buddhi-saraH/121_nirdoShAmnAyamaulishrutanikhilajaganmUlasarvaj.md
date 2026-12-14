@@ -310,3 +310,79 @@ title = "121 निर्दोषाम्नायमौलिश्रुत�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.346. Buddhi-sara, verse 121**
+
+**Mūla — Devanāgarī**
+
+> निर्दोषाम्नायमौलिश्रुतनिखिलजगन्मूलसर्वज्ञमूले  
+> हेतुर्व्यूढे चतुर्धा क्वचिदपि न भवेद्विभ्रमः पञ्चरात्रे ।  
+> युक्ता भक्तानुकम्पागरिमसमुदिते विप्रलिप्साऽपि नास्मिन्  
+> वेदाच्छ्रैष्ठ्योक्तिरर्थस्थितिविशदतया भूमविद्यादिवच्च ॥ १२१ ॥
+
+**Translation of the verse**
+The Pāñcarātra derives from that omniscient source whom faultless revelation at its summit declares to be the source of the entire universe. No error is possible in it, even where its divisions are set out in four forms. Deliberate deception is also inapplicable to a teaching promulgated from the greatness of compassion for devotees. Statements praising it above the Veda are appropriate in respect of the clarity with which it unfolds its subject, as with the teaching of *bhūman*.
+
+**Translation of Vedānta Deśika's commentary**
+Someone may object that the revered Pāñcarātra should also be placed on the same level as the Pāśupata and other systems just criticized. The verse decisively rejects that comparison. “From the faultless revelation” points to the difference in **the source of the teaching**. Deśika explains that Bādarāyaṇa himself, in order to prevent unreflective people from supposing all systems listed together must have equal standing, distinguished them by their transmitters and origins. Of the former systems it was said, for example, “सांख्यस्य वक्ता कपिलः” (“Kapila is the teacher of Sāṅkhya”), whose pronouncements may be susceptible to error. Of Pāñcarātra the relevant assertion is “पञ्चरात्रस्य कृत्स्नस्य वक्ता नारायणः स्वयम्” (“Nārāyaṇa himself is the speaker of the entire Pāñcarātra”). Because the Lord himself is its source, its authority is established rather than denied.
+
+But perhaps only some of the text is reliable, while other divisions are defective. The divisions in question might be four groups of *tantra*, *mantra* and related classifications; or sections centered on knowledge and other subject matters; or presentations of the Lord's four manifestations beginning with Vāsudeva. The answer “In a teaching arranged fourfold” affirms that no Vedic contradiction is to be found in any of these divisions; given a single divine source, there is no ground for suspecting erroneous teaching in a particular subdivision when its doctrinal import is properly understood.
+
+Even where error is excluded, may not the Lord **intentionally mislead**? The objector points to texts in which the Lord directs Rudra to promulgate delusive doctrines: “त्वं हि रुद्र महाबाहो मोहशास्त्राणि कारयेत्” (“O mighty-armed Rudra, cause scriptures of delusion to be made”), and to statements such as “क्षिपाम्यजस्रमशुभान्” (“I repeatedly cast away the inauspicious”). “From compassion for devotees” answers that divine actions can be distinguished by their intention. Some teachings serve to bewilder hostile beings; others serve to protect those who have taken refuge in the Lord. Pāñcarātra belongs to the latter purpose. Deśika adduces its propagation by predominantly *sāttvika* teachers, such as Śāṇḍilya, as confirming that intention. Hence deliberate deceit does not explain this scripture.
+
+One final objection concerns a statement that Śāṇḍilya, after failing to attain satisfaction through the Veda with all its ancillary branches, studied the Pāñcarātra system. Does the implied superiority of Pāñcarātra to the Veda not contradict the Veda's authority? “The statement of superiority” offers two interpretations. Its point can be the **greater clarity of explanation** achieved by texts like histories and Purāṇas; alternatively, Śāṇḍilya did not acquire sufficiently clear understanding of the relevant matter from the Vedic sentences available to him **until** he studied Pāñcarātra.
+
+The analogy is the *Bhūma-vidyā*. At the beginning of that teaching the student says “ऋग्वेदं भगवोऽध्येमि” (“Revered sir, I have studied the Ṛgveda”), enumerating his prior Vedic study, yet the higher instruction praises knowledge of *bhūman* as the knowledge to be acquired. That does not condemn the other teachings in the Veda; it praises the special instruction under discussion. The Pāñcarātra statement is to be understood in the same manner. Thus concludes verse 121.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 121 — The authority of the Pāñcarātra**
+
+**Sanskrit mūlam (collated with an independent Devanāgarī witness; Kannada source scans 405–406):**
+
+> निर्दोषाम्नायमौलिश्रुतनिखिलजगन्मूलसर्वज्ञमूले हेतुर्व्यूढे चतुर्धा क्वचिदपि न भवेद्विभ्रमः पञ्चरात्रे ।  
+> युक्ता भक्तानुकम्पागरिमसमुदिते विप्रलिप्साऽपि नास्मिन् वेदाच्छ्रैष्ठ्योक्तिरर्थस्थितिविशदतया भूमविद्यादिवच्च ॥ १२१ ॥
+
+**Translation of the verse.** The Pāñcarātra comes from the omniscient Being whom the faultless crown of the Vedas reveals as the origin of the entire universe. Since it is arranged into four parts, error has no ground in any of them. It was proclaimed through abundant compassion for devotees, so an intention to deceive is equally inappropriate. Statements that it is superior to the Veda concern its clearer disclosure of the matter taught, just as in the account of the knowledge of Bhūman.
+
+**English translation of the accompanying Kannada explanation.** The commentator now treats what distinguishes the Pāñcarātra. Its source is the Supreme Lord himself, established by the eternally faultless Upaniṣads as the cause of the whole world. The teaching is given in four divisions—*caryā*, *kriyā*, *yoga*, and *jñāna*. Consequently there is no room to attribute error or inadvertence to it. Since it arose from the Lord's very great compassion for devotees, a desire to deceive cannot reasonably be alleged either. The Pāñcarātra is sometimes described as surpassing the Veda because it brings out the Veda's meaning with greater clarity, not because the Veda is defective.
+
+**Objection.** Śāṇḍilya is said to have gained from the Pāñcarātra an attainment he had not obtained from the Vedas. Would that not disparage the Veda? If so, how could the Pāñcarātra be an authoritative teaching?
+
+**Reply.** Ordinary people cannot easily penetrate the meaning of the Veda, whereas the Pāñcarātra is accessible. The statement therefore means that Śāṇḍilya learned through the Pāñcarātra what he had been unable to understand from the Veda; it describes the profundity of the Vedic teaching. In the *Bhūma-vidyā* of the *Chāndogya Upaniṣad*, Nārada acknowledges that studying all the Vedas has not given him the attainment sought. Everyone agrees that this is not a condemnation of the Vedas. The statement about Śāṇḍilya has the same force. Thus the Pāñcarātra is authoritative.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.121 — Pāñcarātra is not subject to the defects of rival human scriptures**
+
+**Sanskrit mūla**
+
+> निर्दोषाम्नायमौलिश्रुतनिखिलजगन्मूलसर्वज्ञमूले  
+> हेतुर्व्यूढे चतुर्धा क्वचिदपि न भवेद् विभ्रमः पञ्चरात्रे ।  
+> युक्ता भक्तानुकम्पागरिमसमुदिते विप्रलिप्सापि नास्मिन्  
+> वेदाच्छ्रैष्ठ्योक्तिरर्थस्थितिविशदया भूमविद्यादिवच्च ॥ १२१ ॥
+
+**English translation of the verse**
+
+Pāñcarātra has as its source the omniscient One, the cause of the entire universe, who is taught in the crown of the defectless Veda; it is arranged in four divisions. Hence error cannot serve as a cause of invalidity anywhere in it. Nor is deceptive intent appropriate in a scripture that arose from the greatness of His compassion toward devotees. Its statements of superiority over the Veda are to be understood as praise of the greater clarity with which it sets forth the nature of things, just as in the case of the Bhūmavidyā and similar passages.
+
+**English translation of the commentary**
+
+The opponent asks whether Pāñcarātra should be rejected on the same grounds as Pāśupata and other systems. Svāmi answers that the cases are fundamentally different.
+
+The Upaniṣads, which are the crown of the faultless Veda, establish Śrīman Nārāyaṇa as omniscient and as the cause of the entire universe. The Pāñcarātra was taught by that very Lord. The commentary recalls the traditional statement, **पञ्चरात्रस्य कृत्स्नस्य वक्ता नारायणः स्वयम्**, “Nārāyaṇa Himself is the speaker of the whole Pāñcarātra.” The system is organized into four well-established divisions, such as the tantra and siddhānta forms.
+
+Since its source is the omniscient Lord, error on the part of the speaker cannot be invoked to discredit it. Could He have taught it deceptively? That too is rejected. Pāñcarātra arose out of compassion for devotees such as Śāṇḍilya and other sāttvika seekers. The deceptive scriptures commissioned for the delusion of demonic dispositions have a different purpose and audience.
+
+An objection remains: some Pāñcarātra passages praise the teaching as superior even to the Veda, and a narrative says that Śāṇḍilya, though learned in the Vedas with their auxiliaries, attained certainty only through Pāñcarātra. Does this denigrate the Veda?
+
+No. Such statements praise the clarity and explicitness with which Pāñcarātra presents doctrines such as the supremacy of Viṣṇu. They do not deny Vedic authority. The commentary compares the Bhūmavidyā, where Nārada lists his extensive Vedic learning and yet says that he has not attained knowledge of the Self. That passage glorifies the teaching about to be given; it does not condemn the disciplines previously studied. The Pāñcarātra praise is to be understood in the same way.
+
+The fuller defense, the commentator notes, is treated in the *Śrībhāṣya* and its explanatory literature.
+</details>

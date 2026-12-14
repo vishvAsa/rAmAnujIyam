@@ -263,3 +263,78 @@ title = "048 अस्मिन् सत्येतदस्तीत्यव
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.273. Buddhi-sara, verse 48**
+
+**Mūla — Devanāgarī**
+
+> अस्मिन् सत्येतदस्तीत्यवितथनियतेरन्वयव्याप्त्यभिख्या  
+> तस्याभावे तु तन्नेत्ययमपि नियमस्तौ पृथक् चापृथक् च ।  
+> तस्मात् त्रेधाऽनुमानं कतिचिदकथयन्नेकहानाद्द्विधैके  
+> कश्चिच्चेद्व्याप्तियुग्मप्रिय इह भविता वर्णयत्वैकविध्यम् ॥ ४८ ॥
+
+**Translation of the verse**
+“This exists when that exists”: the infallible regularity so expressed is called positive concomitance. “Where that is absent, this too is absent”: that regularity is negative concomitance. These may occur together or separately. Hence some distinguish three kinds of inference; others, rejecting one, distinguish two. If someone insists on retaining only their combination, he is welcome to describe a single kind of inference.
+
+**Translation of Vedānta Deśika's commentary**
+He now clarifies the divisions of concomitance, beginning with “When this exists.” Positive concomitance (*anvaya*) is the presence of the probandum where the reason is present. He illustrates negative concomitance by “In its absence.” Negative concomitance (*vyatireka*) is the absence of the reason where the probandum is absent; it is **not** the absence of the probandum wherever the reason is absent. As authorities say:
+
+> व्याप्यव्यापकभावो हि भावयोर्यादृगिष्यते । तयोरभावयोस्तस्माद्विपरीतः प्रतीयते ॥
+
+“The relation of pervaded and pervader that is admitted between two positive properties is apprehended in the reverse order between their absences.”
+
+According to the tradition of Nyāya, the two modes of concomitance occur together in an inference possessing positive and negative instances, but separately in purely positive and purely negative inference respectively. This is conveyed by “They both,” and is the basis of the threefold division announced by “Hence.” Kumārila and his followers reject purely negative inference, while Vādīndra and others reject purely positive inference; the words “rejecting one” refer to such differences.
+
+If someone is attached exclusively to combined positive-and-negative inference, let him accept only that form and reject both the others. This is the force of “If someone.” The actual purpose is to indicate that purely positive inference should not be rejected as combined inference is not rejected, since its positive concomitance remains steady; the author himself will reject the purported purely negative form. Thus concludes the distinctions of concomitance (48).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 48 — Affirmative and negative pervasion and classifications of inference**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> अस्मिन् सत्येतदस्तीत्यवितथनियतेरन्वयव्याप्त्यभिख्या तस्याभावे तु तन्नेत्ययमपि नियमस्तौ पृथक् चापृथक् च । तस्मात् त्रेधाऽनुमानं कतिचिदकथयन्नेकहानाद्द्विधैके कश्चिच्चेद्व्याप्तियुग्मप्रिय इह भविता वर्णयत्वैकविध्यम् ॥ ४८ ॥
+
+**English translation of the root verse:** The positive rule “when this is present, that is present” is called affirmative pervasion; the negative rule “when this is absent, that is absent” is another. They can be considered separately or together. Accordingly some enumerate three kinds of inference and others two. If a philosopher insists that the positive and negative are inseparable, the number of varieties may be reduced without altering the underlying relations.
+
+
+
+When the presence of the inferential reason invariably accompanies the presence of the property to be proved, the relation is described as affirmative, *anvaya-vyāpti*: “Wherever there is smoke, there is fire.” When absence of the property entails absence of the reason, it is negative, *vyatireka-vyāpti*: “Where there is no fire, there is no smoke.” Some systems distinguish three kinds of inference according to whether affirmative evidence, negative evidence, or both kinds occur. Thus the inference of fire from smoke is commonly classified as employing both affirmative and negative pervasion.
+
+A purely negative example is constructed concerning earth and its distinction from water and other elements, with smell serving as the characteristic under discussion. When the whole class designated by the subject is already comprehended, the required affirmative instance outside the subject may not be available; the rule is then displayed by negative concomitance. Conversely, “The pot is nameable because it is knowable” is presented as a purely affirmative example, involving characteristics admitted wherever there is a knowable thing and hence lacking an accepted counter-domain for a negative illustration.
+
+The commentator reports varying classifications. Naiyāyikas describe *kevalānvayin*, *kevalavyatirekin*, and *anvaya-vyatirekin* as three kinds. Some Mīmāṃsakas and the accepted tradition admit two in a different division, whereas another author may group an inference with both affirmative and negative elements together with the purely negative case, rejecting the purely affirmative as a separate valid form. A thinker who accepts only the combined form may even describe inference as one kind. These disputes over classification do not of themselves decide the truth of the particular inferential relations. The author affirms that the relevant twofold distinction including the exclusively affirmative case has a proper basis.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.48 — Three forms of inferential reason based on affirmative and negative pervasion**
+
+**Sanskrit mūla**
+
+> अस्मिन् सत्येतदस्तीत्यवितथनियतेरन्वयव्याप्त्यभिख्या  
+> तस्याभावे तु तन्नेत्ययमपि नियमः तौ पृथक् चापृथक् च ।  
+> तस्मात्रेधानुमानं कतिचिदकथयन्, एकहानात् द्विधैके  
+> कश्चिच्चेत् व्याप्तियुग्मप्रिय इह भविता, वर्णयत्वैकविध्यम् ॥ ४८ ॥
+
+**English translation of the verse**
+
+The unfailing rule “when this is present, that is present” is called affirmative pervasion (*anvaya-vyāpti*). The rule “when that is absent, this too is absent” is negative pervasion (*vyatireka-vyāpti*). These two may occur separately or together in one reason. Hence some describe inference as threefold; others, rejecting one of the types, make it twofold. And if someone insists that both forms of pervasion must always be present together, let him describe inference as only one kind.
+
+**English translation of the commentary**
+
+Svāmi here explains divisions of pervasion, and through those divisions the corresponding divisions of inferential reasons.
+
+When the presence of the reason invariably accompanies the presence of the probandum—“where the reason is, the probandum is”—this is *anvaya*, affirmative concomitance. The invariant co-presence of reason and probandum is *anvaya-vyāpti*. A reason possessing this relation is an affirmative reason.
+
+When absence of the probandum invariably entails absence of the reason—“where there is no fire, there is no smoke”—this is *vyatireka*, negative concomitance. The invariant relation between absence of the probandum and absence of the reason is *vyatireka-vyāpti*.
+
+A reason possessing both affirmative and negative pervasion is called *anvaya-vyatirekin*. A reason for which only affirmative pervasion is available is called *kevalānvayin*. A reason for which only negative pervasion is available is called *kevala-vyatirekin*.
+
+Thus the Naiyāyikas traditionally divide inference into three kinds. Kumārila Bhaṭṭa and some other Mīmāṃsakas reject the *kevala-vyatirekin*. Where Naiyāyikas make use only of negative pervasion, the Mīmāṃsakas instead employ *arthāpatti*, postulation. Vādīndra and some others reject *kevalānvayin* inference. In our system *kevalānvayin* is admitted, whereas *kevala-vyatirekin* is not. Svāmi rejects the latter in the Nyāyapariśuddhi and again in verses 52–55 below.
+</details>

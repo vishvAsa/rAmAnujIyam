@@ -224,3 +224,92 @@ title = "055 भेदोऽबादेर्घटादौ विदित"
 लोक-व्यवहारस्यैव प्रायेण नियामकत्वाद् इति ॥  
 इति परोक्त-लक्षण-साध्य-द्वय-भङ्गः ॥ ५५ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.280. Buddhi-sara, verse 55**
+
+**Mūla — Devanāgarī**
+
+> भेदोऽबादेर्घटादौ विदित इतरथा त्वप्रसिद्धिः पुरोक्ता  
+> कृत्स्नक्षोण्यन्वितोऽसौ न विदित इति चेत् पक्षसिद्धिः कथं स्यात् ।  
+> व्याहारेऽप्येवमूह्यं न खलु न विदितं तन्निमित्तं घटादौ  
+> नो चेत्तत्तन्निमित्तव्यवहृतिनियमस्थापनं दुश्शकं ते ॥ ५५ ॥
+
+**Translation of the verse**
+The difference of pots and the like from water and other things is already known; otherwise, as stated earlier, the very subject is not established. If that difference, as extending throughout all earth, is not known, how is the inferential subject itself established? The same objection holds when the intended result is verbal usage. Its basis is certainly already understood for familiar pots; otherwise you cannot establish the rules assigning the corresponding words to their objects.
+
+**Translation of Vedānta Deśika's commentary**
+The preceding objection was removed by showing that the inference can be otherwise understood. Now he separately examines and rejects both purposes attributed by the opponent to a definition, beginning with “Difference.” The opponent says that a definition determines either difference or linguistic practice. Neither account supports the required purely negative inference.
+
+First, consider difference. One proposes the inference: “This pot differs from water and the like.” But that is already an established fact. Were it not, familiar distinctions between stones and water and similar things could not be employed at all. As explained earlier, the subject of an inference would then be qualified by something not established. This is “Otherwise.”
+
+Perhaps the opponent grants that each pot and similar thing is known to differ from water taken separately, but says the difference as simultaneously extending to the whole earth has not previously been known. For pots, rocks, wood, and similar things are each perceived as different from water; but the simultaneous exclusion of water from every earthly thing—from atoms, dyads and minute particles to Mount Meru and a mustard seed—has not been previously established. An inference based on their possessing smell is supposed to establish precisely that, without merely proving something already known. This is stated in “Throughout all earth.”
+
+The answer is “How is the subject established?” Inference must begin with a subject that is known, and its status as a determinate subject already involves delimitation from positive and negative instances. If the entire collection called earth is known as excluded from the relevant negative instances, the proposed inference has nothing left to prove, since exclusion itself is the target. If not known in that way, how can the inference begin? It cannot proceed without prior cognition of its subject.
+
+The same objection applies when the proposed result is a regulation of verbal usage: “The disputed thing should be called earth because it possesses smell.” The appropriateness of calling familiar pots “earth” must already be established, else no rule connecting that word with that type of object would have been established anywhere. Without such an established rule, the reversed argument “The disputed thing ought to be called water because it possesses smell,” or “It ought to be called earth because it is unctuous,” would enjoy equal standing. If the opponent says these reversed usages contradict common speech, then common speech itself already determines correct usage: what need remains for the inference? If usage is not already fixed, what use has the inference, which cannot establish the rule independently? This is conveyed by “Otherwise you cannot establish.”
+
+Thus the rules of linguistic usage are already founded upon generally recognized verbal practice, and the proposed inference is superfluous for establishing them. Why, then, do teachers convey definitions of individual things? They display to students the determining properties of usages known from beginningless established practice. This is unobjectionable. The entire instruction in the meanings of words is not manufactured through formal definitions; in most cases ordinary usage is what governs understanding. Thus concludes the refutation of both alleged objectives of the opponent's definition (55).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 55 — Defining marks and the regulation of correct usage**
+
+One purpose of a defining characteristic is to exclude the things that do not belong to the class; another is to regulate proper usage. In the case of a pot or similar object, people already know it differs from water and other incompatible objects. The pertinent positive characteristic can be shown in an agreed example, and the remaining contested case can be examined by an appropriate affirmative relation. There is therefore no necessity to replace the correct analysis with a negative inference devoid of a known affirmative basis.
+
+The expression “This is earth” is governed by the defining mark under discussion; the fact that such designation occurs in accordance with the mark is admitted in ordinary experience. If one denies that the relevant characteristic grounds the use of the class-name, one cannot explain why some objects are correctly called earth and others are not. This orderliness of designation and distinction is exactly what a definition is intended to secure.
+
+The commentary points out that a universal negative method would also be unable to classify its cases with precision without drawing upon the previously grasped defining content. The use of a characteristic as both an excluding mark and a basis of conventional designation therefore does not require a separate, exclusively negative pramāṇa. The analysis of difference depends on determinate things with determinate properties.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.55 — The functions of a definition can be explained through ordinary affirmative inference and established usage**
+
+**Sanskrit mūla**
+
+> भेदोऽपादे घटादौ विदित इतरथा त्वप्रसिद्धिः पुरोक्ता  
+> कृत्स्नक्षोण्यन्वितोऽसौ न विदित इति चेत्, पक्षसिद्धिः कथं स्यात् ।  
+> व्याहारेऽप्येवमूह्यम्, न खलु न विदितं तन्निमित्तं घटादौ  
+> नो चेत्, तत्तन्निमित्तव्यवहृतिनियमस्थापनं दुश्शकं ते ॥ ५५ ॥
+
+**English translation of the verse**
+
+Difference from water and the like is already known in pots and similar things; otherwise the earlier defect of an unestablished probandum would arise. If it is said that such difference has not been known as belonging to all earth-things, how then is the inferential subject “all earth-things” itself established? The same reasoning applies to linguistic usage. The feature that grounds the usage “earth” is certainly already known in pots and the like; otherwise you could not establish a regular rule that this particular usage follows this particular ground.
+
+**English translation of the commentary**
+
+The preceding verse showed how odor and other defining marks can establish exclusion of rival classes without a purely negative inference. Svāmi now further explains the point.
+
+The logicians state:
+
+> व्यावृत्तिः व्यवहारो वा लक्षणस्य प्रयोजनम्
+
+“The purpose of a definition is either exclusion [of other things] or regulation of linguistic usage.”
+
+Thus they might formulate:
+
+> पृथिवी जलादिभ्यो भिद्यते गन्धवत्त्वात्
+
+“Earth differs from water and the rest because it possesses odor,”
+
+or:
+
+> अयं पृथिवीति व्यवहर्तव्यः गन्धवत्त्वात्
+
+“This should be called ‘earth’ because it possesses odor.”
+
+Svāmi says that in a pot and other familiar earthy objects, difference from water and the other elements is already known. There is no need to infer that this particular pot differs from water. If the opponent says that, although difference is known in individual pots, it has not been established universally for *all* earth-things, a new difficulty arises. What is the inferential subject? If “all earth-things” have not yet been sufficiently identified to be distinguished from water and the rest, how are they established as one inferential subject in the first place?
+
+A subject must be distinguishable from both known positive and known negative instances. If all earthy things were already known as distinct from the water-class, the proposed inference is unnecessary; if they are not known at all, the subject itself is not established. Hence no purely negative inference is gained by expanding the subject to “all earth-things.”
+
+The same applies to the second claimed purpose of a definition, regulation of linguistic usage. If the use of the word “earth” is already known with respect to pots and similar objects, then no wholly new linguistic practice is being created by inference. If the usage were nowhere known, the probandum “should be called earth” would itself be unestablished.
+
+If a person had never observed how the term “earth” is used, mere acquaintance with odor could not establish the regular worldly rule that odor-bearing objects are to be called “earth” rather than “water.” The convention must already be known in some examples. Once it is known there, application to further cases such as ghee proceeds through ordinary affirmative reasoning.
+
+Svāmi's deeper view is that linguistic conventions are beginninglessly established in ordinary practice. A definition does not create those conventions from nothing. Rather, it identifies the feature that makes an already established usage intelligible and enables it to be extended correctly to doubtful cases. Hence the theory of definitions does not require a distinct *kevala-vyatirekin* pramāṇa.
+</details>

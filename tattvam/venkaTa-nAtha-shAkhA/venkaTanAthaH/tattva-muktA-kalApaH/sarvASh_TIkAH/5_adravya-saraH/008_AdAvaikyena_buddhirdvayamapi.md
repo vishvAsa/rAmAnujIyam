@@ -242,3 +242,74 @@ title = "008 आदावैक्येन बुद्धिर्द्वय
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.368. Guṇa-sara, verse 8**
+
+**Mūla — Devanāgarī**
+
+> आदावैक्येन बुद्धिर्द्वयमपि मिलितं गृह्णती व्यक्तिजात्योभैदाभेदाविरोधं दिशति यदि न तत्तद्विशिष्टैक्यबुद्धेः ।  
+> इत्थंत्वेदंत्वशून्यं न हि किमपि कदाऽप्यर्भकोऽपि प्रतीयात्तद्वैशिष्ट्यप्रतीतिर्निरुपधिरपृथक्सिद्धिमात्रेण सिध्येत् ॥ ८ ॥
+
+**Translation of the verse**
+If a primary cognition of unity is alleged to apprehend the individual and the universal together and thereby to establish their simultaneous difference and identity, that does not follow. It is simply a cognition of one thing qualified by the other. Even a child never apprehends anything utterly devoid of the distinction between “this” and “thus.” The perception of qualification is adequately secured by natural inseparability, without an intervening relation.
+
+**Translation of Vedānta Deśika's commentary**
+Having established the existence of non-substances, the author rejects the theory that substance and attribute are **both different and identical** in the same respect. The theory is defended by several arguments: at a first encounter with a lump or individual, the universal and the individual are not apprehended as separate things; they share an expression without requiring a possessive suffix; they are invariably apprehended together; and cognitions concerning them are permeated by a single word. These observations, it is said, establish identity-and-difference.
+
+But is the alleged simultaneous identity and difference known through **perception** or through **inference**? The present verse examines the perceptual claim. The opponent reasons that when one sees “This is a cow” the cognition presents both the **individual cow** and the **universal cowhood** as a united whole, and that the resulting cognition of unity resolves any conflict between acknowledging their difference and their identity.
+
+The author rejects that move. The apprehension is of **an individual qualified by a universal**, not of two things known to be numerically identical while also really different. The distinction is evident in the structure of all cognition: “This is thus.” The “this” aspect refers to the **bearer** (*dharmin*), and the “thus” aspect to its **attribute** (*dharma*). Even a very young or unreflective person does not apprehend a completely unqualified object that lacks every contrast between the presented thing and its presented character. The author's mention of a child ironically stresses the obviousness of the point.
+
+But if bearer and attribute are really distinct, how can a single cognition apprehend them together as a qualified whole? Must one accept the additional entity of *samavāya* and thereby depart from the present doctrine? The last line answers no. Their **natural inseparability** (*apṛthaksiddhi*) is fully sufficient to explain qualified cognition. A superadded relation imagined as a connecting condition is not required. Thus ends the rejection of a perceived identity-and-difference between substance and property (8).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 8: The relation of universal and individual is not literal identity-and-difference**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> आदावैक्येन बुद्धिर्द्वयमपि मिलितं गृह्णती व्यक्तिजात्योर्भेदाभेदाविरोधं दिशति यदि न तत्तद्विशिष्टैक्यबुद्धेः ।  
+> इत्थंत्वेदंत्वशून्यं न हि किमपि कदाऽप्यर्भकोऽपि प्रतीयात्तद्वैशिष्ट्यप्रतीतिर्निरुपधिरपृथक्सिद्धिमात्रेण सिध्येत् ॥ ८ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** A cognition that initially grasps individual and universal together does not show that difference and nondifference are literally one. It is cognition of one qualified thing. Even a child never perceives a thing entirely without its particularity or character. Apprehension of qualification is explained by inseparable existence, without contradiction.
+
+
+The defender of *bhedābheda*, identity-and-difference, appeals to the way a cow and cowhood are grasped together. In ordinary perception the individual cow and its universal are not first observed as two wholly separated objects; nevertheless when several cows are encountered, one recognizes what is shared and what is particular to each. Does this not establish that the individual and universal are both identical and different?
+
+**Reply.** The perception is of one qualified object, not a perception establishing that the quality and its bearer are numerically the same. Every ordinary cognition takes the form “This is such-and-such.” “This” indicates the bearer and “such-and-such” its nature or qualification. Even a child apprehends objects in this structured way, though the technical divisions may not be explicitly articulated. Hence the unity of a qualified cognition cannot be cited as evidence that the qualifier and the qualified are literally identical.
+
+**Objection.** If universal and individual are genuinely different, why can the former never be apprehended on its own, as cloth can be seen separately from a pot? **Reply.** Because this is an instance of *apṛthak-siddhi*: the universal is established only as inseparably belonging to the individual. Its inseparability accounts for their being perceived together without dissolving the real distinction. Co-presentation is not numerical identity, and the correct account is difference in a necessarily connected qualified whole, not an indeterminate simultaneous identity-and-difference.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.8 — The cognition of a qualified object does not prove difference-and-non-difference**
+
+**Sanskrit mūla**
+
+> आदावैक्येन बुद्धिर्द्वयमपि मिलितं गृह्णती जातिव्यक्तयोः  
+> भेदाभेदाविरोधं दिशति यदि न तत् तद्विशिष्टैक्यहेतोः ।  
+> इत्थंत्वेदन्त्वशून्यं न हि किमपि कदाप्यर्भकोऽपि प्रतीयात्  
+> तद्वैशिष्ट्यप्रतीतिर्निरुपधिरपृथक्सिद्धिमात्रेण सिद्ध्येत् ॥ ८ ॥
+
+**English translation of the verse**
+
+If it is argued that the first cognition, apprehending class and individual together as one, proves that difference and non-difference between them are compatible, that is not so: the unity cognized is the unity of the individual qualified by that class. Even a child never cognizes an object devoid of the structure “this is thus.” The invariant cognition of a qualificand together with its qualifier is adequately explained simply by inseparable existence, without any further device.
+
+**English translation of the commentary**
+
+This verse rejects the doctrine, held by certain Mīmāṃsakas and some Vedāntins, that property and bearer are both different and non-different.
+
+Their argument begins with ordinary perception: one sees **इयं गौः**, “this is a cow.” The pronoun “this” indicates the individual, while “cow” indicates the class or form (*jāti/ākṛti*). Since both are grasped in one cognition, they say, non-difference is directly given. Yet another cognition distinguishes this cow from another cow; hence difference is also given. Therefore class and individual must be both different and non-different.
+
+Svāmi replies that the unity experienced in **इयं गौः** is not an identity between class and individual. It is the numerical unity of the individual as qualified by cow-ness. The cognition says, in effect, “this one thing is a cow”; it does not say “the class and this individual are absolutely identical.” Thus perception does not establish identity between the two.
+
+All ordinary cognition has the structure “this is thus” - **इदम् इत्थम्**. Even a child does not apprehend a bare, qualificationless object. The fact that an individual is invariably known together with its class therefore does not require identity. It is fully explained by *apṛthaksiddhi*, inseparable existence: the class is distinct from the individual but cannot occur independently of an appropriate bearer.
+
+Accordingly, in the present siddhānta the relation of property and bearer is one of real difference together with inseparability. Neither pure identity nor the contradictory doctrine of difference-and-non-difference is accepted.
+</details>

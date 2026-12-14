@@ -315,3 +315,70 @@ title = "119 सादृश्यस्यानुवृत्तौ भवत
 [[सौ|??]]सादृश्य-[[शब्दार्थना|शब्दार्थतां]] भजन्त इति निरवद्यम् ॥  
 इति व्यावृत्तानां [[सस्यानानां|संस्थानानां]] सादृश्य-रूपत्वम् ॥ ११९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.479. Guṇa-sara, verse 119**
+
+**Mūla — Devanāgarī**
+
+> सादृश्यस्यानुवृत्तौ भवति परमता जातिरेवान्यथा चेत्तन्मूला नानुवृत्तव्यवहतिरुचितेत्येतदप्यात्तसारम् ।  
+> एकैकस्थं तु तैस्तैर्निरुपधिनियतैस्सप्रतिद्वन्द्विकं स्यात्  
+> धर्माभावप्रतीतिप्रभृतिनियमवद्दुस्त्यजेयं व्यवस्था ॥ ११९ ॥
+
+**Translation of the verse**
+If resemblance itself is a single recurring thing, the opponent says, it is just a universal; if it is not one, uniform usage cannot rest upon it. This objection has already been answered. Each feature in its own object is naturally related by a determinate correspondence to features in other objects. This ordering, like our determinate cognitions of the absence of particular properties, must be acknowledged.
+
+**Translation of Vedānta Deśika's commentary**
+An objector demands to know how separate configurations can have a fixed resemblance without a common universal. Is resemblance one numerically identical character in all of them? Then it would simply be the opponent's universal. Is resemblance itself different in every individual? Then how could it ground common linguistic usage? Deśika replies that the features belonging to each individual may, through their own determinate natures, correspond to certain features in other individuals. A dewlap and the other characteristic structures found in cows have this mutual correspondence with the respective structures in other cows, rather than with a horse's mane. This particular, directly ascertained correspondence is what the word “resemblance” names. Asking for yet another cause fixing the correspondence merely denies that the nature of a thing may be as knowledge establishes it. The accepted principle is to recognize whatever character is disclosed by valid cognition. Heat is properly connected with fire and coldness with water according to their natures; no new qualifier is needed at every stage to establish this relation. Similarly, the absence of a pot is the absence of a pot, while the absence of a cloth is the absence of a cloth. Their determinate counterpositives are accepted according to apprehension, not fixed by an infinite succession of further relationships. The opponents themselves must acknowledge that certain pot-individuals, rather than cloth-individuals, manifest their supposed potness; this is likewise a particular fact of determination. Therefore the mutually corresponding features of cows naturally occasion the cognition of close resemblance and stable class usage. Their distinct numerical existence does not prevent that operation.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 119 — Resemblance is relational and does not become one genus**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> सादृश्यस्यानुवृत्तौ भवति परमता जातिरेवान्यथा चेत्तन्मूला नानुवृत्तव्यवहृतिरुचितेत्येतदप्यात्तसारम् । एकैकस्थं तु तैस्तैर्निरुपधिनियतैस्सप्रतिद्वन्द्विकं स्यात् धर्माभावप्रतीतिप्रभृतिनियमवद्दुस्त्यजेयं व्यवस्था ॥ ११९ ॥
+
+**English translation of the root verse:** If resemblance itself recurs, the opponent says, it is simply a universal; if not, shared usage cannot depend on it. This dilemma is unsound. The determinate resemblances belong to their respective individuals in relation to appropriate counterparts, much as judgments of the absence of a property are regulated without inventing one universal absence shared by all cases.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+A renewed objection insists that if likeness is recognized again and again, it must be numerically the same quality in each bearer, and that quality would itself be a universal. But likeness is essentially comparative: to say “This resembles that” invokes a counterpart. The likeness of one thing to another does not need to be one extended entity identically present in both.
+
+The actual recognition is made possible by the particular features of each bearer and the relations between them. A uniform mode of mental comparison does not imply an additional independently existing common property. The same pattern occurs in negative judgments: many unlike objects can be recognized under “not fire,” without the absence of fire becoming a self-subsisting universal inhering in every non-fire. Attention to the counterpart and to the objects' determinate properties is what governs the comparison.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.119 — Resemblance need not itself be one recurrent universal**
+
+**Sanskrit mūla**
+
+> सादृश्याऽनुवृत्तौ भवति परमता जातिरेवाऽन्यथा चेत्  
+> तन्मूला नाऽनुवृत्तव्यवहृतिरुचितेत्येतदप्यात्तसारम् ।  
+> एकैकस्थन्तु तैस्तैर्निरुपधिनियतैः सप्रतिद्वन्द्विकं स्याद्  
+> धर्माभावप्रतीतिप्रभृतिनियमवद् दुस्त्यजेयं व्यवस्था ॥ ११९ ॥
+
+**English translation of the verse**
+
+The objection says: if resemblance itself recurs identically, it becomes the very universal of the opposing system; if it does not recur, it cannot ground recurrent usage. This too lacks force. What resides separately in each individual can, by its own determinate nature, stand in a reciprocal relation to the corresponding feature in another individual. This fixed order is no more dispensable than the fixed relation by which a particular property's absence is cognized with its own counterpositive.
+
+**English translation of the commentary**
+
+The siddhānta explains uniform class-usage through strong resemblance rather than through a separately existing eternal universal. The opponent now asks whether this resemblance is itself one entity recurring in many individuals.
+
+If one numerically identical resemblance pervades them all, says the opponent, that is simply the universal accepted by the logicians. If, however, every individual has a different resemblance, how can those many distinct resemblances produce one uniform usage? Thus, the opponent argues, resemblance cannot replace a universal.
+
+The reply is that the reasoning assumes without proof that only a numerically identical entity can ground a regular relation. Distinct properties in distinct individuals can, by their very natures, stand in determinate reciprocal relations. A characteristic in one cow naturally corresponds to a characteristic in another cow and not to an unrelated characteristic in a horse. This regularity is established by experience.
+
+An analogy is heat and cold. The heat in one fire is numerically distinct from the heat in another fire, but the two stand in a natural relation of similarity. The heat of fire does not thereby become similar in the same way to the coldness of water. The restriction follows from the nature of the properties themselves.
+
+The same holds with absence. Why is a pot, rather than a cloth, the counterpositive of “absence of pot”? Ultimately the fixed reciprocal relation between a thing and its own absence is accepted because experience establishes it. One does not postulate a further universal merely to connect each absence with its proper counterpositive.
+
+Likewise, the configurations in different pots are distinct yet naturally related to one another in the way required for resemblance. That experienced reciprocal relation is enough to ground the repeated common cognition. Hence strong resemblance can explain class-usage without becoming a Naiyāyika universal.
+</details>

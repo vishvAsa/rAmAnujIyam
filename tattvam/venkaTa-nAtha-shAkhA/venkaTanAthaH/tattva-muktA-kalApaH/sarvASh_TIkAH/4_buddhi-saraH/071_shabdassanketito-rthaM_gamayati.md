@@ -296,3 +296,101 @@ title = "071 शब्दस्सङ्केतितोऽर्थं गम
 
 इति [[सर्व-शब्द-साङ्केतिकत्वम् अङ्गः|सर्व-शब्द-साङ्केतिकत्व-भङ्गः]] ॥ ७१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.296. Buddhi-sara, verse 71**
+
+**Mūla — Devanāgarī**
+
+> शब्दस्संकेतितोऽर्थं गमयति विमतोऽपीति शास्त्रप्रतीपं  
+> तत्कर्ताऽद्य ह्यसिद्धस्स च दुरधिगमस्सृष्टिकालेऽनुमानैः ।  
+> श्रुत्या चेत्प्रत्युतैतद्विभुरपि तनुते वेदतो नामरूपे  
+> व्याकृत्यादेर्विरुद्धौ क्रमजनिविलयौ क्षुद्रभाषासु नैवम् ॥ ७१ ॥
+
+**Translation of the verse**
+The assertion that even the disputed Vedic words signify their meanings by an original convention is opposed to scripture. No author of such an agreement is established now, nor could one be inferred with certainty at the time of creation. If the proposed author is inferred from scripture, scripture rather teaches that the Lord unfolds names and forms from the Veda. The observed order of exposition does not imply the production and destruction of the Vedic words; the case of lesser, ordinary languages is different.
+
+**Translation of Vedānta Deśika's commentary**
+Some maintain that every word depends upon a convention: “Disputed words have a conventional association with their meanings because they are words, just as words in ordinary languages do.” The opening of the verse rehearses this assertion. “Contrary to scripture” refutes it, for it conflicts with scriptural statements such as “With speech, with the eternal Virūpa…” (*vācā virūpa nityayā*, as cited in the source). It is consequently an inference whose conclusion has already been defeated by another means of knowledge.
+
+Who established the supposed convention? Someone alive now, or someone present at the first creation of the world? No present person has been observed doing so for the whole body of Vedic words. If the creator is said to be God, this was already rejected as something incapable of establishment by independent inference. That is why he says “The maker is not established.”
+
+If the originator of the word-meaning convention is said to be known from scripture, the appeal has the opposite consequence. Scripture teaches that names and forms are manifested on the basis of Vedic speech already given. The text cites:
+
+> धाता यथापूर्वमकल्पयत् ।
+
+“The Creator fashioned things as before.”
+
+> नामरूपं च भूतानां कृत्यानां च प्रपञ्चनम् । वेदशब्देभ्य एवादौ देवादीनां चकार सः ॥
+
+“He first produced the unfolding of the names and forms of beings and their activities, including the gods, precisely from Vedic words.”
+
+How then are designations associated with particular Vedic schools, such as the Kāṭhaka, to be understood? Why do expositions describe successive modes of recitation, including the *vyāhṛtis*, or successive arrangements of Ṛgvedic and other mantras? Such statements concern distinctive manifestations, promulgations and arrangements of what is already present; they do not assert an original production of the words themselves. The expression “Of grammatical manifestation and the like” points to distinct modes of making the already established material known. Actual origination and annihilation of Vedic speech would conflict with the scriptural account of the articulation of names and forms.
+
+Would ordinary languages then be equally independent of convention? The verse answers “Not so with lesser languages.” Their conventional usages stand on a different footing. Thus concludes the rejection of the claim that all language depends upon an originating convention (71).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 71 — Why Vedic signification is not merely a newly imposed convention**
+
+A view associated with certain Naiyāyikas explains every meaningful word as conveying its referent through a deliberate convention: someone at some time assigns a name to a thing. The author distinguishes this account from the status of Vedic expressions. The Veda is admitted by the accepted tradition as beginningless; the Lord reveals or teaches the Veda, but is not thereby asserted to invent its words and meanings as a human author would invent a new vocabulary.
+
+The alleged person who originally assigned each Vedic word to its meaning is not identified, and the attempt to infer such an act at the beginning of creation has not been established. If a scriptural statement is cited as proof that the Veda emerged from the Supreme, it should be understood within the doctrine that the Lord manifests or discloses the beginningless Veda. It need not imply that He arbitrarily selected a new set of words and then imposed meaning upon them. For some things the inherited relation is prior to the human acts of learning and teaching by which it becomes known.
+
+Ordinary languages allow new names and deliberate stipulations. That possibility is not denied. But what occurs in a conventional naming practice must not automatically be projected onto the Veda, whose revealed and beginningless status is separately asserted. Hence the word-meaning connection in Vedic testimony is not explained as a new human or divine act of arbitrary designation.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.71 — The Vedic word-meaning relation is not created by divine convention**
+
+**Sanskrit mūla**
+
+> शब्दः संकेतितोऽर्थं गमयति विमतोऽपीति शास्त्रप्रतीपम्  
+> तत्कर्ताऽद्य ह्यसिद्धः, स च दुरधिगमः सृष्टिकालेऽनुमानैः ।  
+> श्रुत्या चेत् प्रत्युतैतत् विभुरपि तनुते वेदतो नामरूपे  
+> व्याकृत्यादेः विरुद्धौ क्रमजनिविलयौ क्षुद्रभाषासु नैवम् ॥ ७१ ॥
+
+**English translation of the verse**
+
+The claim that a disputed word conveys its meaning because it was assigned that meaning by convention is contrary to scripture. The maker of such a convention is not independently established now, and at the beginning of creation he cannot be reached by inference. If scripture is invoked to establish him, scripture teaches the reverse: the all-pervading Lord unfolds names and forms from the Veda. A sequential origination and destruction of the Veda would contradict the texts concerning the differentiation of names and forms. This does not apply to minor, non-eternal languages.
+
+**English translation of the commentary**
+
+This verse rejects the Naiyāyika doctrine that the power by which a word communicates its meaning is ultimately the convention or intention (*saṅketa*) of God.
+
+The logicians hold that all words convey their objects because Īśvara has assigned those objects to them. Gautama's sūtra is interpreted in this way. The relation between a word and its meaning is called its *śakti*, and according to this view that śakti is the Lord's act of convention.
+
+Svāmi says that this cannot be the account of Vedic words. It conflicts with the Vedic expression:
+
+> वाचा निरूपनित्यया
+
+“By speech that is beginningless and eternal.”
+
+This statement establishes the eternality of the Veda. Therefore the Lord is not to be regarded as an author who newly composes the Veda and then fixes its meanings by a fresh convention.
+
+Nor is the existence of God as creator and convention-maker independently established by some presently available inference. The inferences proposed to establish Īśvara as maker of the world are not accepted as conclusive in the Śrībhāṣya tradition. Thus one cannot first establish by inference an Īśvara who creates the world and then infer that he imposed the semantic conventions of Vedic words.
+
+Suppose scripture itself is invoked to prove that God is the maker of the word-meaning convention. The scriptural evidence points in the opposite direction. It says:
+
+> धाता यथापूर्वमकल्पयत्
+
+“The Creator fashioned [the world] as before.”
+
+And the traditional verse says:
+
+> नाम रूपं च भूतानां कृत्यानां च प्रपञ्चनम् ।  
+> वेदशब्देभ्य एवाऽऽदौ देवादीनां चकार सः ॥
+
+“He manifested the names and forms of beings, their functions, and the gods and the rest at the beginning precisely from the words of the Veda.”
+
+These passages teach that the Lord brings forth the connections of names and forms through the Veda itself. Therefore it is wrong to place the Veda after the differentiation of names and forms, as though the Lord first devised a convention and only then composed the Veda. If the Veda is eternal, its capacity to convey its meanings is natural and beginningless.
+
+The names of Vedic branches, such as Kāṭhaka and Kālāpaka, do not show that those sages created the Vedas bearing their names. The names arise from the manifestation, transmission, or recension of the Vedic branch through them, not from authorship of the Veda itself.
+
+There is no difficulty in admitting convention in the case of other, minor languages. Such languages are non-eternal and their linguistic usages may be established by human convention. But one cannot take those changing languages as examples and infer that Vedic words too depend upon a newly imposed convention. The phrase **व्याकृत्यादेः** is explained with reference to the scriptural teaching that names and forms are differentiated through Vedic words; a sequential origination and dissolution of the Veda would conflict with that teaching.
+</details>

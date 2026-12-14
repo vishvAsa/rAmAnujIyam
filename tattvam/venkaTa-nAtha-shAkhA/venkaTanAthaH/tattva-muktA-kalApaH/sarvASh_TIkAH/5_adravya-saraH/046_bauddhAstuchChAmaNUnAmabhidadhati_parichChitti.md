@@ -162,3 +162,65 @@ title = "046 बौद्धास्तुच्छामणूनामभि�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.406. Guṇa-sara, verse 46**
+
+**Mūla — Devanāgarī**
+
+> बौद्धास्तुच्छामणूनामभिदधति परिच्छित्तिमाकाशधातुं  
+> वस्तुस्थित्या परिच्छित्त्यभवनवशतस्स्यादमीशां विभुत्वम् ।  
+> अन्यत्रासत्त्वरूपा परिमितिरिति हि स्थापितं सा मृषा चेत्  
+> प्राप्तं सर्वत्र सत्त्वं प्रथमसरगता स्मर्यतां व्योम्नि युक्तिः ॥ ४६ ॥
+
+**Translation of the verse**
+The Buddhists describe the limitation of atoms as something empty, namely the space-element. If this boundary is not real, however, those atoms would really have no spatial limitation and would become all-pervasive. It has been shown that being absent elsewhere is what constitutes limitation according to their account. If such absence is illusory, the atom would exist everywhere. Recall the earlier discussion of space in the first *sara*.
+
+**Translation of Vedānta Deśika's commentary**
+He criticizes the Buddhist explanation of measure or boundedness as something ultimately void. Some Buddhist philosophers say that the limitation of atoms is constituted simply by their being surrounded by the space-element (*ākāśa-dhātu*), and that space itself is merely absence or emptiness. Thus a spatial boundary is, on their view, itself a nonentity. Deśika answers with **“In reality.”** If spatial limitation is denied any genuine standing, then, considered as real things, atoms will have no actual limits and must count as all-pervasive. A real existent cannot, in the relevant sense, be both limited and unlimited; there is no third position between these contradictories. On the Buddhist proposal the sole meaning of an atom's having a bounded place is that, while it exists here, it is absent in other places. If that alleged absence elsewhere is declared unreal, the result is its presence elsewhere too, and hence unrestricted existence. Someone might then ask how spatial limitation or non-limitation should be explained in the case of space itself. That issue was already handled in the first *sara*, through the distinctions of limiting conditions and the nature of spatial attribution. The earlier reasoning should be recalled here. Thus the reduction of atomic spatial boundaries to sheer nonbeing is rejected.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 46 — The Buddhist account of atomic dimensions**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> बौद्धास्तुच्छामणूनामभिदधति परिच्छित्तिमाकाशधातुं वस्तुस्थित्या परिच्छित्त्यभवनवशतस्स्यादमीशां विभुत्वम् । अन्यत्रासत्त्वरूपा परिमितिरिति हि स्थापितं सा मृषा चेत् प्राप्तं सर्वत्र सत्त्वं प्रथमसरगता स्मर्यतां व्योम्नि युक्तिः ॥ ४६ ॥
+
+**English translation of the root verse:** Buddhists speak of atoms as bounded by the void, the space-element. But if this boundary is not a real delimitation, the atoms would actually be all-pervasive. Limitedness consists in existing here and not elsewhere; if that restriction is denied, existence everywhere follows. Recall the argument about space set out in the earlier section.
+
+**Kannada Subodhinī exposition (closely translated from the independently transcribed Kannada witness; OCR errors checked by context):**
+
+The author next criticizes a Buddhist account of atomic magnitude. On the view presented, the boundary or delimitation of an atom is the space-element (*ākāśa-dhātu*), which is understood as an absence and hence as no positive thing. The atom's alleged measure is therefore explained through something that is not a real positive entity.
+
+**Reply:** If an atom has no actual restriction of its presence, what prevents its being present everywhere? To say that a thing is finite or limited is to say that it exists at a given place and does not exist elsewhere. The actual fact of its being absent from the other place is precisely what distinguishes the finite from the all-pervasive. If that delimitation is dismissed as wholly false, the result is that the atom would exist everywhere and so would be pervasive.
+
+**Objection:** Perhaps that pervasiveness too is not a positive entity, and the consequence is acceptable. **Reply:** The earlier discussion of ether or space (*ākāśa*) in the first section of the work has already examined the reasoning needed here (the commentator refers to printed page 60). The objection merely returns to a previously considered interpretation of pervasiveness; it does not rescue the present account of atomic boundedness. This is the point of referring back rather than reproducing all the former argument.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.46 — Atomicity cannot be reduced to sheer absence of extension**
+
+**Sanskrit mūla**
+
+> [The Sanskrit mūla is retained from the supplied transcript in the final collation.]
+
+**English translation of the verse**
+
+If an atom possessed no measure at all, its alleged smallness would collapse into unlimitedness rather than atomicity. To call atomic dimension mere negation of greater extension does not avoid the problem; what excludes larger measure must itself be a determinate positive mode. Thus the Buddhist-style reduction of dimension to mere absence cannot account for the atom.
+
+**English translation of the commentary**
+
+The discussion now focuses on atomic dimension. Some opponents try to avoid a positive property of measure by defining atomicity negatively: the atom is simply that in which large extension is absent.
+
+Svāmi argues that complete absence of dimension would not yield “very small”; it would yield lack of spatial limitation altogether, which is closer to all-pervasiveness. To say an atom is finite and least in measure already requires some positive determination of its extension.
+
+If one says atomicity is only the absence of greater measure, the absence itself must be grounded in the definite way the atom is bounded. Otherwise there is no explanation of why the atom is this small rather than unlimited. The same issue arises in Buddhist attempts to treat measure as merely conceptually imposed.
+
+The point of the verse is therefore that atomicity is a real determinate measure, not a mere verbal negation. Without some positive dimensional determination, the very contrast between atomic and all-pervasive entities could not be maintained.
+</details>

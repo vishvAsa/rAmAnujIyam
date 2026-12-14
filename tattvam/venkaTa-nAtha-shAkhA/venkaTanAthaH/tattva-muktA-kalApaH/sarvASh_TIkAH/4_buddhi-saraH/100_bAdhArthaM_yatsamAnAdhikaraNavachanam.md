@@ -202,3 +202,70 @@ title = "100 बाधार्थं यत्समानाधिकरणव
 
 इति [[चाघार्थ सामानाधिकरण्ये|बाधार्थ-सामानाधिकरण्ये]] ऽपि विशिष्टार्थत्वम् ॥ १०० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.325. Buddhi-sara, verse 100**
+
+**Mūla — Devanāgarī**
+
+> बाधार्थं यत्समानाधिकरणवचनं नाविशिष्टं वदेत्  
+> त्तत्रैकोऽध्यासयोग्याकृति वदति परो भेदयुक्तं तु शब्दः ।  
+> निर्दिष्टे वस्तुमात्रे भवतु कथमिहारोपितं बाधनीयं  
+> भ्रान्तिर्भेदाप्रतीतौ विरमतु च कथं हेतुपौष्कल्ययुक्ता ॥ १०० ॥
+
+**Translation of the verse**
+Even a sentence of common reference intended to correct an error does not communicate a bare entity without qualifications. In such a sentence one word denotes a thing as apt to bear the mistaken superimposition; the other denotes that same thing with its distinctive true character. If the thing were indicated only as an indeterminate something, what would overthrow the imagined property? If difference were not apprehended, how could an illusion cease while all its causes remained active?
+
+**Translation of Vedānta Deśika's commentary**
+The opponent says that his theory recognizes common-reference expressions whose purpose is **sublation**, and that therefore such expressions need not convey a qualified entity. The example is “The thief is a post” (*coraḥ sthāṇuḥ*), compared to scriptural expressions such as “All this is the Person” and “Thou art that.” Deśika responds with “Even the expression employed for correction.” An expression of corrective common reference also communicates a qualified object.
+
+How? One word designates the object as it was apprehended under a mistaken superimposition—“what was taken to be a thief.” The other word presents that same object with its true differentiating property—“a post.” We therefore understand that what had for some time been taken as a thief is actually a post. Both its status as the former object of mistaken apprehension and its true post-character belong in the correct account of the same object. That is still cognition of a qualified reality.
+
+Because thiefhood and posthood are opposed, the apprehension of posthood defeats the previously imposed thiefhood. If posthood too were false, it could not serve to refute thiefhood. Thus the positive presence of an incompatible determining property is part of the condition for correcting an error. The supposed silver in nacre is similarly not dispelled without apprehending nacre and the characteristic properties that identify it.
+
+The opponent should not say that perception merely of “something existing” can do all the work of sublation, with no further property needed. The bare object was already apprehended in some fashion during the illusion; the illusion survived that general apprehension. This is the point of “When the thing itself has been indicated.” Unless the differentiating character is grasped, the mistaken cognition would remain, since the relevant cause that sustains the error—the failure to notice the difference—would continue. With that cause still present in full force, how could the error stop? Such distinguishing knowledge is indispensable.
+
+Accordingly, as posthood sublates thiefhood in the familiar case, so the revelation of the distinctive true characters of an entity is required for sublating an imposed appearance elsewhere. Otherwise the very distinction between what sublates and what is sublated would disappear. Even statements of correction therefore have a determinate, qualified object. Thus concludes the account of common reference used for sublation (100).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 100 — Statements correcting an error do not erase every property**
+
+The opponent now appeals to **bādhārtha-sāmānādhikaraṇya**, common reference used to cancel an earlier mistaken identification. Someone sees a tree stump at a distance and takes it for a thief. A more knowledgeable observer says, “The thief you saw is a stump.” Here, it is argued, the sentence removes thiefhood from the thing; likewise, **सर्वं खल्विदं ब्रह्म** — “All this indeed is Brahman” — supposedly removes every worldly determination from Brahman and establishes a featureless absolute.
+
+But the example supports no such conclusion. Denying that the stump is a thief does not deny that it is upright or possesses the other features of a stump. The word “thief” refers here to the thing under an appearance that prompted the erroneous superimposition; “stump” refers to that thing as actually possessing stumphood. Their reference is one, while their employment rests on different apprehensions. The correction excludes the particular error, not all qualifications whatever.
+
+Even where a scriptural utterance prevents a mistaken independent conception of the world, one cannot leap to the thesis that Brahman has no qualities. The proper relation between the world and Brahman was previously discussed under the relation of body and indwelling self (*śarīra-śarīri-bhāva*). That relation supplies an affirmative account of unity which does not abolish distinction.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.100 — Even a sublating co-referential sentence conveys qualifications**
+
+**Sanskrit mūla**
+
+> बाधार्थं यत् समानाधिकरणवचनं नाविशिष्टं वहेत् तत्  
+> तत्रैकोऽध्यासयोग्याकृति वदति, परो भेदयुक्तं तु शब्दः ।  
+> निर्दिष्टे वस्तुमात्रे भवतु कथमिहारोपितं बाधनीयम्  
+> भ्रान्तिर्भेदाप्रतीतौ विरमतु च कथं हेतुपौष्कल्ययुक्ता ॥ १०० ॥
+
+**English translation of the verse**
+
+A co-referential statement employed for sublation does not thereby convey something unqualified. In such a statement one word presents the entity under the form fit to be superimposed, while another presents it as possessed of the differentiating feature that excludes that superimposition. If only the bare thing were indicated, how could what had been superimposed be sublated? And if no differentiating feature were cognized, how could an error produced by a full complement of causes come to an end?
+
+**English translation of the commentary**
+
+The Advaitin next appeals to *bādhārtha-samānādhikaraṇya*, co-reference used for the sake of sublation. A sentence such as **चोरः स्थाणुः**, “the thief is a post,” is taken to remove the previously superimposed thief without positively presenting a qualified object. The same pattern is then applied to **तत्त्वमसि** and **सत्यं ज्ञानमनन्तम्**: the sentences are said merely to negate distinctions and leave behind a bare Brahman.
+
+Svāmi answers that even the example “the thief is a post” involves qualified cognition. One expression refers to the object as it had been apprehended under the form fit for superimposition, namely as “that which was taken to be a thief.” The other expression presents the same locus as possessed of the distinguishing feature *post-hood*, which excludes thief-hood.
+
+Thus two relevant determinations are involved: the earlier imposed mode and the differentiating mode that removes it. The construction is called a co-referential statement for sublation because it cancels the thief-cognition, not because it reveals a featureless substratum.
+
+Indeed, if *post-hood* were unreal, it could not sublate the equally alleged thief-hood. And if no property distinct from the bare substratum were cognized, the error would have no reason to cease. The bare substratum had already been cognized at the very time the illusion arose; merely cognizing it again would not remove the illusion. What removes the illusion is cognition of the differentiating qualification.
+
+Accordingly, if the phenomenal world is to be sublated, the cognition that performs that sublation would itself have to reveal Brahman with some real differentiating qualification. The Advaita appeal to sublating co-reference therefore fails to establish an unqualified Brahman.
+</details>

@@ -902,3 +902,106 @@ title = "026 तत्त्वेदन्त्वे हि"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.26. Recognition of the same object at two times**
+
+**Mūla — Devanāgarī**
+
+> तत्त्वेदंत्वे हि कालान्तरघटनमये नैककाले घटेतां
+> कालद्वैतेऽनवस्थाद्यत इह न मितिः प्रत्यभिज्ञेति चेन्न ।
+> स्वस्य स्वाभावकाले विहतिनियमनात्स्वेन चात्रैककाल्यात्
+> काले कालानपेक्षे कथमपि सुवचौ नानवस्थाविरोधौ ॥ २६ ॥
+
+**Translation of the mūla**
+
+If it is said: “The determination ‘that’ and the determination ‘this’ refer to different times and cannot occur at one time; if they belong to two times, an infinite regress and similar faults arise; therefore recognition here is not valid knowledge,” we answer: No. Contradiction is restricted to a thing's being present in the time opposed to its own; yet its association with each time occurs in that time itself. Since time does not require another time, neither regress nor contradiction can properly be asserted.
+
+**Translation of the author's commentary**
+
+Once again the opponent imagines the attribution of contrary properties as a defect invalidating recognition, this time giving it the form of a special counterargument introduced by the words “thatness and thisness.” “Thatness” means connection with the past; “thisness” means connection with the present. That which is past cannot literally be present—otherwise everything would have to be eternal. Conversely, if what is present is past, how could it be perceived by persons such as ourselves?
+
+Further, when the conditions of thatness and thisness are understood as association with two times, does one thing possess both of them at a single time or at different times? The first alternative is contradictory. No time—whether the earlier, the later, one preceding both, or one succeeding both—can admit the simultaneous intermingling of another time with itself. Otherwise past, present and future would all occur simultaneously. Consequently, the qualifier “not subject to mutually opposed properties,” used in the preceding discussion, would fail. The second alternative, the appeal to different times to explain connection with two times, would demand two further times to explain the first pair; and the same requirement would recur without end. Such a regress is neither observed nor accepted. An analogy with two places cannot be invoked, says the opponent, because he does not admit a corresponding identity involving two places.
+
+He concludes: every recognition referring to one thing qualified by two times is invalid, because it concerns a contradictory object, like the cognition of silver in mother-of-pearl; alternatively, it is invalid simply because it is recognition, like the apparent recognition of one continuous lamp-flame. The author replies with “No,” intending that association with two times is not in itself contradictory: only association with mutually incompatible temporal conditions in the same respect would be contradictory.
+
+> अतत्तामनिदन्तां च तत्त्वेदन्त्वे निरस्यतः । अन्योन्यप्रतिषेधस्तु न ततः सेद्धुमर्हति ॥
+
+“The designations ‘thatness’ and ‘thisness’ deny being ‘not-that’ and ‘not-this’ respectively; their mutual exclusion, however, cannot be established merely from this.”
+
+> एकस्य भिन्नकालाभ्यां वैशिष्ट्यं विहतं यदि । तथा स्याद्भिन्नदेशाभ्यां पुञ्जबुद्धिस्ततो न ते ॥
+
+“If one thing's qualification by different times is contradictory, so is its qualification by different places; then even your cognition of an aggregate would be untenable.”
+
+The opponent asks where, in that case, the incompatibility between two times is to be located. The verse answers with “in its own.” “Through restriction” means the assignment of the appropriate relation in accordance with evidence. Consequently we need not suppose that what was past is now present, or that what is present has at the same instant become past.
+
+The opponent may still insist that pastness and presentness must be incompatible: otherwise, he says, there would be no difficulty in their simultaneity. The author therefore adds “with its own [time].” Connection with an earlier and later time as though both were the very same determinate time would indeed be contradictory. When one general time is distinguished through successive limiting adjuncts, the opposition concerns the corresponding particular conditions of those temporal portions; it does not follow that one enduring thing cannot be related successively to them. If any relation to an earlier and a later time were incompatible, even a single instant can be called earlier or later with reference to another instant; consequently a thing's existing at any given instant would become contradictory.
+
+If one dismisses the relation to an instant as merely imagined, the Mādhyamika position again follows. The Buddhist may answer: “What we establish is the reality of a thing's own nature together with its relation to one instant, not merely its relation to an instant; thus our three Buddhist schools are distinguished from the fourth.” But then the conclusion that an entity and its own temporal determination are real proves only what we admit. On either the momentary or the enduring account, the point is that a thing must not be assigned existence in a time opposed to the particular time in question; its existence in its own time is not to be excluded.
+
+“And with regard to time”—the author says that there is not even a serious occasion for apprehending regress or contradiction. The time belonging to this object does not need another time to be the time that it is; much less must that further time require yet another. Similarly the time belonging to another occurrence does not need to be located in this one's time. Thus two temporal relations can apply to a single thing without appeal to additional times to situate those times, and without opening the possibility of either an infinite regress or a contradiction.
+
+It may nevertheless be objected that the two times each require the other's absence, so that a thing cannot possess both. No: even if either time is absent in the other, it does not follow that either is absent from an enduring thing which is connected with them successively. We do not claim that a time with which a thing has no relation exists as one of its times. For we are not abolishing the distinction between what is eternal and what is noneternal. Thus ends section 26.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 26 — Recognition is valid knowledge despite references to past and present (scans 44–46)**
+
+The Buddhist now questions the evidential standing of the judgment “This is that.” If recognition is invalid, it cannot serve to disprove momentariness. The author therefore considers the alleged contradiction within recognition itself.
+
+**Sanskrit phrases recoverable in the commentary:**
+
+> कालान्तरघटनयैव नैककाले घटेताम् ।  
+> स्वस्य स्वाभावकाले विहतिनियमनात् ... ।  
+> काले कालानपेक्षे कथमपि सुवचौ नानवस्थानिरोधौ ॥
+
+**Translation of the Subodhinī.** In the cognition “This is that,” *that* refers to the thing as connected with an earlier time, and *this* refers to it as connected with the present time. The former qualification is termed *tattva* and the latter *idantva* in the analysis given here. Are these two temporal qualifications asserted together at a single time, or at two different times? The opponent contends that the former is impossible because past and present cannot be the same time, while the latter requires additional temporal links between the two and produces an infinite regress. Hence, he says, the recognition cannot be a means of valid knowledge concerning a persistent object.
+
+This argument is mistaken. The contradiction would arise if the same object were required to be connected and unconnected with the very same temporal qualification in the same respect. It does not arise simply because one object extends through different temporal determinations. Nor does time itself stand in need of a further time to establish its relations, since time is not something that must acquire its own temporal condition through another time. The alleged infinite regress and contradiction therefore have no basis.
+
+To explain this more plainly, **time is an indivisible, beginningless, endless, all-pervading reality**. It does not contain, by its own inherent nature, separate fixed substances called days, months, and so forth. We mark divisions by reference to conditioning events. The apparent motion of the sun is the conventional basis for speaking of a day or month; the blink of an eyelid provides a basis for speaking of a moment. Within a day we distinguish many smaller spans, yet relative to the sun's cycle these are included in the one day. Thirty such days together form a month.
+
+Suppose a pot has remained in existence for ten years. In relation to the recurring solar cycles, there have been many days and years. But when the pot itself is taken as the relevant conditioning basis, those ten years together constitute the single period of the pot's existence. Both the earlier day and the present day belong to this period. There is no difficulty in saying that one object was connected with an earlier time and is now connected with the present. Recognition refers to the persisting object across these differences, and is a valid source of knowledge. The stability of objects may therefore be established through recognition. This concludes verse 26.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.26 — Pastness and presentness do not invalidate recognition**
+
+**Mūla**
+
+> तत्त्वेदन्त्वे हि कालान्तरघटनमये नैककाले घटेताम् कालद्वैतेऽनवस्थाद्यत इह न मितिः प्रत्यभिज्ञेति चेन्न ।  
+> स्वस्य स्वाभावकाले विहतिनियमनात् स्वेन चात्रैककाल्यात् काले कालानपेक्षे कथमपि सुवचौ नानवस्थाविरोधौ ॥ २६ ॥
+
+**Translation of the verse**
+
+If it be objected that “thatness” and “thisness,” being relations to different times, cannot belong to one thing at one time, and that distinguishing two times leads to regress and other defects, so recognition is not valid knowledge—we deny it. Contradiction is confined to attributing existence to a thing at a time when it does not exist; here the respective times belong to that very thing. Since time does not require another time to establish itself, neither infinite regress nor contradiction can be successfully alleged.
+
+**Translation of the commentary**
+
+In the previous verse Svāmi refuted the Buddhist doctrine by establishing the endurance of objects through recognition. He answered the doubts arising from that cognition, such as the objection that capacity and incapacity, action and non-action, and association and nonassociation with auxiliary causes are mutually contradictory features incapable of belonging to one substratum. Here he replies to another objection: the **तत्त्वम्** (“thatness”) and **इदन्त्वम्** (“thisness”) apprehended in recognition seem themselves mutually opposed. “Thatness” indicates having been the object at a former time; “thisness” indicates being present before us now. How can the same thing possess both?
+
+The objection occupying the first two quarters is this. Recognition **सोऽयम्**, “He is that very person,” is not valid, because *thatness* is a relation to an earlier time and *thisness* a relation to the present. How can the relations to these two times be present in a thing at one and the same time? One might reply that the two relations do not occur in one time; they obtain at their respective different times. But then a regress is threatened. If the relation of a thing to each of two times must itself be established by reference to two further times, those new relations must again be established by other temporal relations, without end. Alternatively, if the first and second sets of temporal relations must mutually establish one another, there is *anyonyāśraya*, mutual dependence. Hence, the opponent concludes, recognition (*pratyabhijñā*) is erroneous (*ayathārtha*).
+
+**Our position.** A contradiction arises when existence is attributed to a thing during a time at which it is absent. The thing cannot exist when it does not exist. But no contradiction occurs in the experience **सोऽयं देवदत्तः**, “This is that very Devadatta.” A time at which Devadatta does not exist is not his time of existence, but both the former and latter times during which he actually endures are his own times. They do not require further temporal relations to establish that fact, so neither contradiction nor regress follows.
+
+The elaboration is that the opponent assumes different temporal associations are mutually contradictory. They are not. The two times in question may equally be times during which the same thing exists; it follows that their association with the thing is not incompatible. Consequently there is no need for another set of temporal associations to establish the first, and there is no infinite regress.
+
+The construction of the opening quarters is:
+
+> तत्त्वेदन्त्वे कालान्तरघटनमये एककाले न घटेताम्; कालद्वैतेऽनवस्थादि; अत इह प्रत्यभिज्ञा न मितिः इति चेत्, न ।
+
+“‘Thatness and thisness, consisting in association with different times, cannot occur in one time; distinguishing two times entails regress and the like; therefore recognition is not valid knowledge’—if this be said, no.”
+
+The concluding two quarters are construed:
+
+> स्वस्य स्वाभावकाले विहतिनियमनात् अत्र च स्वेन ऐककाल्यात्, काले कालानपेक्षे सति अनवस्थाविरोधौ कथमपि न सुवचौ ॥
+
+“Since contradiction is restricted to the time of its own nonexistence, and since both times here belong to the thing itself, while time has no dependence upon a further time, regress and contradiction cannot be asserted at all.”
+
+The **स्वस्य स्वाभावकाले** expression means “in the time of its own absence”; **विहतिनियमनात्** indicates that contradiction is restricted to such a case. **स्वेन अत्र ऐककाल्यात्** indicates that both relevant temporal periods are associated with the very same enduring entity; **काले कालानपेक्षे** means that time does not demand another time for its own establishment. The *Sarvārthasiddhi* discussion of this verse is difficult to reproduce in Tamil; therefore I have given its essential teaching.
+</details>

@@ -1831,3 +1831,173 @@ iv) अद्वैतिकळिल् सिलर् - मोक्षम्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.87. Objections to theories of the self's destruction (verse 17)**
+
+**Mūla — Devanāgarī**
+
+> स्थैर्यं चेन्नाभ्युपेतं भवभृति न भवेदैहिकार्थप्रवृत्तिः  
+> देहान्तत्वे तु धर्म्ये पथि निरुपधिका विश्ववृत्तिर्न सिध्येत् ।  
+> आकल्पस्थायिपक्षे कृतमफलतया मुक्तिमार्गोपदेशैः  
+> आमोक्षस्थायितायां श्रुतितरनभिमुखी पूरुषार्थे चतुर्थे ॥ १७ ॥
+
+**Translation of the mūla**
+
+If stability were denied to the embodied person, no one would undertake endeavors with results in this life. If the self lasted only until bodily death, the universal, unqualified pursuit of the path of righteousness would be inexplicable. If it lasted only until cosmic dissolution, teachings on the way to liberation would be fruitless; and if only until liberation, scripture would fail to teach the fourth human goal as something desirable.
+
+**Translation of the author's commentary**
+
+Four theories deny the self's eternality. Advocates of knowledge as self take the self to perish even while the body persists. Advocates of breath or senses as self let it last through bodily life. One section of Purāṇic interpreters makes it endure to the end of a cosmic period. Pseudo-Upaniṣadic interpreters make it last only until liberation. The verse indicates objections to each, selecting representative faults.
+
+Against the first: someone believing he will not survive into the time when a result matures would not rationally strive for a prospective result. All such actions aim at later pleasure or avoiding future pain. But if he is absent when the result occurs and no result occurs while he exists, such action would be unintelligible. Evasions through a unity of successive cognitions have already been rejected. Against the second: if the self ceases with the body, an intelligent person's universal and beginningless religious conduct, independent of immediate material benefit, cannot be accounted for. Thus it is said:
+
+> विफला विश्ववृत्तिर्नो न दुःखैकफलाऽपि च । दृष्टलाभफला नापि विप्रलम्भोऽपि नेदृशः ॥
+
+“Our universal practice is neither fruitless nor productive only of suffering; neither is visible gain its result, nor can a deception of this extent explain it.”
+
+Against the third: if the destruction of the self at the end of the aeon, with the consequent ending of all suffering, itself constitutes liberation, liberation will happen spontaneously; instruction in a path to liberation is therefore futile. One cannot justify hastening one's destruction: no means of knowledge establishes one's nonexistence as a human good. So it is said:
+
+> अहमर्थविनाशश्चेन्मोक्ष इत्यध्यवस्यति । अपसर्पेदसौ मोक्षस्थाप्रस्तावगन्धतः ॥
+
+“If someone decides that the destruction of the ‘I’-subject is liberation, let him withdraw from even the first suggestion of the prospect of liberation.”
+
+Against the fourth: scripture does not commend the extinction of the subject as the fourth human goal. It instead describes enjoyment and other properties of one who emerges in his true form. The passage “becoming a mass of knowledge, arising from these elements, he perishes again with them” need not teach extinction of the self; it can restate everyday usage or refer to disappearance from perception. Tradition itself speaks of entering invisibility and returning to invisibility. Otherwise the explicit teaching would be contradicted:
+
+> अविनाशी वा अरे अयमात्माऽनुच्छित्तिधर्मा ।
+
+“Dear one, this self is indestructible; destruction is not its nature.”
+
+Nor does “after departure there is no distinctive cognition” mean extinction of awareness in release. It refers to the cessation of cognition that identifies the self with the body or to the removal of names and distinctions based on those bodies. Complete merger in Brahman is to be understood like an apparent merger that is not destruction: one comes into contact with Brahman as the qualified whole while abandoning adventitious differences. Otherwise texts proclaiming difference even in liberation would be contradicted.
+
+The simile of rivers entering the ocean, “abandoning name and form,” likewise does not entail annihilation of the water entering the sea. Mixing two measured portions of water cannot leave only one measure behind. Other passages beginning with the analogy “as water” affirm that the released self remains what it truly is. When a pot breaks, “pot-space” is likewise not annihilated; destruction is predicated figuratively because its bounded conjunction has ceased. Statements denying difference in liberation refer to cessation of inequalities caused by karma, which is how teachers of likeness also understand them. “Becomes Brahman alone” does not exclude survival of the self; its point is supreme likeness, just as an injunction tells someone seeking supremacy to offer a dwarf animal to Viṣṇu and promises that, “becoming Viṣṇu himself,” he will conquer the worlds. This accords with the Vedānta aphorism:
+
+> नात्मा श्रुतेर्नित्यत्वाच्च ताभ्यः ।
+
+“The self is not produced, because scripture teaches its eternity, established from both kinds of statements.” [End of verse 17: Contrary views about the self's noneternity conflict with evidence.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 17 — The enduring self is required for action, duty, and liberation (scan 114)**
+
+The permanence of the self is defended by comparing alternatives. If selves existed for only an instant and were destroyed and replaced by new selves at every moment, there would be no rational foundation for an individual to strive now for a good that would arrive later. The agent who undertook the exertion would cease to exist before enjoying its fruit. Ordinary practical activity would lack its expected continuity.
+
+Suppose instead that a self persists only for the duration of one body. This avoids the immediate difficulty of momentary destruction but makes action undertaken for the sake of a later birth or world unintelligible. Religious acts prescribed for future results presuppose that the same conscious being can receive those results. One should not dismiss the widespread pursuit of religious duty as mere collective foolishness, while boasting that oneself alone understands the truth; such dismissal is an expression of conceit and provides no trustworthy account of the actual religious practices.
+
+A third alternative allows a self to endure up to the cosmic dissolution but not beyond. This makes postmortem actions more plausible, yet still renders the path to final liberation useless. The soul would perish at dissolution and thus never enjoy permanent freedom. If it is suggested that mere temporary survival in a condition described as liberation is sufficient, scripture again disagrees: its description of release is the manifestation of the self in its proper nature, not the absence of the self:
+
+> स्वेन रूपेणाभिनिष्पद्यते ।
+
+**Translation:** It becomes manifest in its own proper form.
+
+If the self itself were eliminated in release, the fourth human goal, *mokṣa*, would lose its bearer and the cited testimony would be denied. Hence the self is an enduring reality that is neither extinguished at every instant, nor with the body, nor at universal dissolution, nor upon liberation. This completes verse 17.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.17 — Four theories of the jīva's destruction are untenable**
+
+**Sanskrit mūla**
+
+> स्थैर्यं चेन्नाभ्युपेतं भवभृति, न भवेदैहिकार्थप्रवृत्तिः  
+> देहान्तत्वे तु धर्म्ये पथि-निरुपधिका विश्ववृत्तिर्न सिद्ध्येत् ।  
+> आकल्पस्थायिपक्षे कृतमफलतया मुक्तिमार्गोपदेशैः  
+> आमोक्षस्थायितायां श्रुतिरनभिमुखी पूरुषार्थे चतुर्थे ॥ १७ ॥
+
+**English translation of the verse**
+
+“If stability or persistence is not admitted for the embodied self, there could be no activity directed toward a benefit to be obtained even later in this life. If the self lasts only until the end of the body, the world's disinterested adherence to the path of dharma cannot be explained. If it lasts only until the end of a kalpa, instruction concerning the path to liberation is fruitless. And if it lasts only until liberation, scripture would turn one away from the fourth human goal rather than toward it.”
+
+**English translation of the commentary**
+
+This verse establishes that destruction cannot be attributed to the jīva. Those who call the jīva non-eternal fall into four principal groups:
+
+1. Those who identify the self with momentary cognition say that many selves arise and perish even while a single body remains.
+2. Those who identify the self with prāṇa or the senses hold that the self endures only as long as the body.
+3. Certain Purāṇic thinkers say that the jīva lasts until cosmic dissolution.
+4. Certain Vedāntins say that it persists only until liberation.
+
+Svāmi rejects all four.
+
+First, if the self does not persist, a person would not act today for a benefit to be obtained tomorrow. One who knows that he himself will not exist tomorrow has no reason to labor today for tomorrow's result. The Buddhist theory of momentary selfhood has already been rejected.
+
+Second, the theory that the self is born with the body and destroyed with the body incurs the same defects as the Cārvāka doctrine that the body itself is the self. How could thoughtful people, without deviation, have engaged from beginningless time in dharmic conduct whose results are not immediately perceptible, if the self lasts only as long as the present body? If nothing of the agent remains after the body is destroyed, scripture cannot meaningfully promise heaven and similar post-mortem results to that agent. Why then perform dharma, and why fear adharma, when the self that acted will no longer exist to experience the fruit?
+
+Svāmi cites a verse of Śrī Udayanācārya:
+
+> विफला विश्ववृत्तिर्नो न दुःखैकफलापि वा ।  
+> दृष्टलाभफलेनापि विप्रलम्भोऽपि नेदृशः ॥
+
+The source notes that its meaning is explained in detail in the *Nyāyakusumāñjali*. Its force here is that the persistent, widespread human engagement in religious and purposive activity cannot be dismissed as entirely fruitless, as yielding only pain, or as an extraordinary universal deception reducible merely to immediately visible gains.
+
+Third, the doctrine that the jīva survives only until the end of a kalpa is also untenable. If liberation consists merely in the disappearance of all suffering together with the destruction of the self, and this destruction will occur automatically at the end of the kalpa, there is no reason to strive for liberation now. Nor does it help to say that one should strive merely to secure that destruction sooner. One's own annihilation is not a human goal. The *Śrībhāṣya* says:
+
+> अहमर्थविनाशश्चेत् मोक्ष इत्यध्यवस्यति ।  
+> अपसर्पेदसौ मोक्षकथा प्रस्तावगन्धतः
+
+“If one determines that liberation is the destruction of the entity denoted by ‘I,’ he would recoil at the very scent of a discussion of liberation.”
+
+Thus, if liberation were self-annihilation, no one would wish even to hear about it.
+
+Fourth, the doctrine that the jīva exists only until liberation is equally defective. If attaining liberation brings about one's own destruction, who would strive for it? Scripture does not teach annihilation of the self as liberation. On the contrary, it teaches that in liberation the self remains with its own distinctive nature and enjoys desired experiences.
+
+**Objection.** The scriptural statement:
+
+> विज्ञानघन एवैतेभ्यो भूतेभ्यः समुत्थाय तान्येवानुविनश्यति
+
+appears to say that the jīva ceases to exist and therefore is non-eternal.
+
+**Reply.** In this passage **विनश्यति** need not mean “is destroyed.” It can mean that the self is no longer seen as connected with the elements or body. The verbal root is glossed as:
+
+> णश अदर्शने
+
+“*naś* - in the sense of non-appearance.”
+
+Therefore **अनुविनश्यति** is not evidence that liberation is annihilation of the self.
+
+The passage:
+
+> अविनाशी वाऽरेऽयमात्मा अनुच्छित्तिधर्मो
+
+“This self, indeed, is indestructible; its attribute is not cut off,”
+
+teaches the eternity of the jīva and also the enduring nature of its attribute of cognition.
+
+**Objection.** The Upaniṣadic statement:
+
+> न प्रेत्य संज्ञास्ति
+
+“After departure there is no saṃjñā,”
+
+says that the liberated self has no cognition; therefore it is more reasonable to say that the self itself no longer exists.
+
+**Reply.** Here *saṃjñā* means the erroneous cognition that identifies the self with the body. That delusion is absent in liberation; cognition itself is not destroyed.
+
+**Objection.** The passage:
+
+> ब्रह्मवेद ब्रह्मैव भवति
+
+“He who knows Brahman becomes Brahman itself,”
+
+shows that the jīva as a distinct entity no longer exists in liberation.
+
+**Reply.** It means that the knower becomes similar to Brahman in excellence, not that the jīva is annihilated or numerically identical with Brahman. The lexicographical principle is:
+
+> साम्ये चैव क्वचित् शब्दः
+
+“In some usages a word expresses similarity.”
+
+For example, in the Vedic statement:
+
+> वैष्णवं वामनमालभेत स्पर्धमानो विष्णुरेव भूत्वेमान् लोकान् अभिजयति
+
+“One who seeks superiority should offer the dwarf victim belonging to Viṣṇu; becoming, as it were, Viṣṇu, he conquers these worlds,”
+
+the word **एव** carries the force of **इव**, “like,” indicating similarity. The same principle applies here. Thus no contradiction arises, and destruction must not be attributed to the jīva. Further detail is available in works such as the *Nyāyasiddhāñjana*.
+</details>

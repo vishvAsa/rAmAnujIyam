@@ -555,3 +555,99 @@ title = "064 आविर्भूतस्वरूपा निरवधिक
 
 एवं मुक्तस्य स्व-देह-सृष्ट्यादि-रागो ऽपि व्याख्यात इति ॥ ६४ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.134. Liberation as limitless, joyful service (verse 64)**
+
+**Mūla — Devanāgarī**
+
+> आविर्भूतस्वरूपा निरवधिकसुखब्रह्मभुक्तिस्तु मुक्तिः  
+> सेवात्वाद्दुःखकृत्या भवति यदि न तद्धर्मिमानेन बाधात् ।  
+> पाप्मा चास्मिन्नुऽपाधिस्स च न खलु तदा पुण्यपापव्यपायादात्मानो विष्णुशेषा इति च सुखमयी सा स्वरूपानुरूप्यात् ॥ ६४ ॥
+
+**Translation of the mūla**
+
+Liberation is manifestation of the soul's true nature and the enjoyment of Brahman in unlimited happiness. “Since it is service, it must be painful work.” Not so: scripture describing its subject defeats that inference. Pain has sin as an auxiliary condition, and such sin is absent after the disappearance of both merit and demerit. The selves exist for Viṣṇu; such service, appropriate to their essence, is itself blissful.
+
+**Translation of the author's commentary**
+
+An opponent first states the position he intends to fault. “Manifestation of true nature” means revealing the self whose essence is wholly characterized by belonging to the Supreme as the one to be served. He then objects from common experience: service presupposes a master-servant relationship, and serving is usually painful in itself or accompanied by distress. Therefore divine service in liberation must also involve pain. The author replies that the alleged causal rule lacks an established subject in the case at issue; the liberated service whose painful nature is to be proved is not independently known to possess the relevant faults. Scripture directly describing it as blissful supplies contrary evidence. It says:
+
+> रसो वै सः, रसं ह्येवायं लब्ध्वाऽऽनन्दीभवति ।
+
+“He is bliss indeed; obtaining that bliss, one becomes joyful.” The nature of Brahman as happiness becomes manifest in release. Tradition also speaks of the attainment of God as the ultimate and exclusive remedy whose nature is incomparable delight and happiness.
+
+“Sin is an auxiliary” explains the restriction. In worldly service, sorrow requires the contribution of binding sin; in noneternal worldly tasks the very activity may also arise from karma. The association between worldly forms of service and suffering thus holds only under those auxiliary conditions, and not universally. In liberation both merit and demerit have vanished; the required cause of sorrow is absent. “The selves belong to Viṣṇu” further explains why service is appropriate rather than alien to their essence. Karma-conditioned service can be unfavorable, neutral, or partially favorable according to karmic circumstances; service to the Lord without such conditions is unlimited joy in agreement with scripture. No inference from worldly labor can oppose the direct scriptural testimony. Similar arguments purporting to derive sorrow from a liberated person's knowledge, desire, endeavor, pleasure, or chosen bodily form are answered by the same distinction, and by counterexamples in the Lord himself.
+
+Another objection holds that if liberation is pleasant, the aspirant seeks it from desire for pleasure and thus fails the qualification of freedom from passion; moreover desire would cause renewed bondage. But does every desire bind, or only some particular desire? If every desire, even the universally commended longing to escape saṃsāra would be binding. If only particular desires, why should desire for the happiness of liberation qualify? Merely being directed toward pleasure cannot be the distinction, since a desire not founded on sin cannot cause misery. Scripture would directly contradict the claim that such a desire causes fresh sin. The same argument justifies the liberated person's desire to create an optional body for service. [End of verse 64: The intrinsically blissful character of liberation.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 64 — Dependence on the Supreme is not suffering (scans 168–169)**
+
+Liberation has been described as the unbounded experience of the blissful Supreme, together with the full manifestation of the soul's actual nature as a **servant and dependent of the Lord** (*śeṣa*). The opponent asks whether this dependence must be painful. In common opinion freedom is happiness and subjection is misery. If a liberated being is always subject to another's will, can that condition really be the highest human good?
+
+The commentator answers that **dependence by itself is not the cause of suffering**. It is karmic evil or a relation at variance with one's nature which makes subordination distressing. In liberation good and bad karmic bonds have disappeared entirely. The argument that dependence invariably causes suffering therefore introduces an irrelevant condition present in some worldly cases but absent in liberation.
+
+The scriptural and traditional definition of the self makes service to the Supreme an intrinsic, not accidental, feature of the self:
+
+> **दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः।**
+>
+> “All selves are, by their own nature, servants of the Supreme Self.”
+
+A devoted student takes joy in belonging to a worthy teacher; the commentator also uses the conventional comparison of a devoted wife delighting in fidelity to her husband. In such cases, subordination appropriate to an accepted relationship can be an adornment rather than a misfortune. The self's belonging to Viṣṇu is more fundamental still. As the servant of the Supreme, the soul fulfills its own nature when unimpeded service is manifested. Independence is not invariably bliss—for a foolish person it can itself become the cause of ruin—and dependence is not invariably suffering. The liberated soul's complete accordance with its own nature is a condition of delight, not distress. This establishes verse 64.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.64 — Service in liberation is bliss, not suffering**
+
+**Sanskrit mūla**
+
+> आविर्भूतस्वरूपा निरवधिकसुखब्रह्मभुक्तिस्तु मुक्तिः  
+> सेवात्वाद् दुःखकृत् सा भवति यदि न तद् धर्मिमानेन बाधात् ।  
+> पाप्मा चास्मिन्नुपाधिः स च न खलु तदा पुण्यपापव्यपायात्  
+> आत्मानो विष्णुशेषा इति च सुखमयी सा स्वरूपानुरूप्यात् ॥ ६४ ॥
+
+**English translation of the verse**
+
+“Liberation is the experience of Brahman, whose bliss is without limit, by the self whose true nature has become fully manifest. If it is objected that such service must produce suffering because it is service, that is not so, for the inference is contradicted by the very scripture that establishes the subject. Moreover, sin is a limiting condition in that inference, and it is absent there because merit and demerit have disappeared. Since the selves are the dependents of Viṣṇu, that service, being consonant with their very nature, is wholly blissful.”
+
+**English translation of the commentary**
+
+According to the Siddhānta, in liberation the self's natural attributes—such as freedom from sin—become fully manifest. The mukta experiences Brahman, who is of limitless bliss, and performs service (*kaiṅkarya*) to Bhagavān. The objection is that service is painful. Servants in ordinary life experience hardship; therefore, if the mukta remains a servant of the Lord, would he not also experience suffering?
+
+The objection may be framed as an inference:
+
+> सेवा दुःखहेतुः सेवात्वात् ।
+
+“Service is a cause of suffering, because it is service.”
+
+Worldly service appears to support the inference. But Svāmi says that the inference is defective.
+
+The relevant *upādhi*, or restricting condition, is **पापारब्धत्वम्**—being a form of service arising under the force of sin or karma. An upādhi is a condition whose presence makes one mistakenly extend a relation found in a restricted class to a wider class where that relation does not obtain. The genuine concomitance is not “whatever is service causes suffering,” but “service arising through karmic bondage and sin causes suffering.”
+
+Service in liberation is not produced by sin. All merit and demerit have already disappeared. Therefore the causal connection between service and suffering established from worldly examples does not extend to liberated service.
+
+The verse also says **धर्मिमानेन बाधात्**. The very śāstra that establishes Bhagavad-kaiṅkarya as the state of the liberated self establishes it as blissful, not as a source of misery. An inference cannot be used to prove that the subject supplied by authoritative scripture has the opposite nature from that which scripture itself teaches.
+
+The opponent may still appeal to perception: in ordinary experience service causes distress, and how can scripture overturn such evidence?
+
+The reply is that scriptural teaching reveals the jīva's intrinsic nature as one of service to the Lord. The commentator cites:
+
+> दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मानः ।
+
+**[The quotation is retained as it appears in the supplied transcript.]**
+
+“All selves are by their own nature servants of the Supreme Self.”
+
+Because dependence and service to Bhagavān are natural to the jīva, their unobstructed manifestation in mokṣa is not painful but blissful. Heat is contrary to the nature of water; service to the Supreme is not contrary to the nature of the self. It is the fulfillment of that nature.
+
+The commentator refers readers to Svāmi Deśika's *Nyāyasiddhāñjana*, *Nyāyapariśuddhi*, and related works for a fuller treatment.
+</details>

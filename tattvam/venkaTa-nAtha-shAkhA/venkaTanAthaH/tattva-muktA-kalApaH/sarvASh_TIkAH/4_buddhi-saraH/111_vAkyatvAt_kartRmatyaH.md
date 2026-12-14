@@ -245,3 +245,83 @@ title = "111 वाक्यत्वात् कर्तृमत्यः"
 
 न हि सत्य-निष्ठास् तादृशा महात्मानस् तम् अपि [[भगवन्तम पलपन्नीति|भगवन्तम् अपलपन्तीति]] [[सम्पवीत्याह|सम्भवतीत्याह]] सन्तश् चेति ॥ १११ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.336. Buddhi-sara, verse 111**
+
+**Mūla — Devanāgarī**
+
+> वाक्यत्वात् कर्तृमत्यः श्रुतय इति यदि ब्रूहि बाधं विपक्षे  
+> श्रुत्या स्मृत्या च बाध्या त्वदनुमितिरियं कर्तुरत्रास्मृतेश्च ।  
+> त्वं तावत्तिष्ठ लोकैर्नहि पुरुषगुणप्रत्ययात्तद्गृहीतिस्सन्तश्चापह्नुवीरंस्तमिह न मुनयस्सत्यनिष्ठाः कृतज्ञाः ॥ १११ ॥
+
+**Translation of the verse**
+If you infer that the Vedas have an author because they are sentences, state what contradiction would follow if they had none. Your inference is defeated by scripture and remembered tradition, and by the fact that no author is remembered where one ought to be. Put aside your own unsupported assertion: people did not receive the Veda because they had previously determined the virtues of a human author. Truth-loving, grateful sages would not have suppressed the existence of such an author had they known one.
+
+**Translation of Vedānta Deśika's commentary**
+Having established the Veda's natural validity, the author begins to criticize the inference, “The Veda has an author because it consists of sentences.” He thereby rejects the theory that Vedic authority must rest on its production by a trustworthy speaker. If the proposed inference, “Vedic statements have a maker, because they are statements,” is sound, the proponent should produce a reasoning showing that the opposite supposition is impossible. Without any such supporting reductio the alleged reason is inconclusive and does not establish what it is supposed to establish.
+
+One might reply that without a speaker no sentence could exist. But the existence of sentences is equally explained by a succession of teachers transmitting them, even though none independently composes the transmitted sequence. Even a humanly composed statement depends for its actual audible utterance on the activity of an earlier speaker's palate, lips, and other organs: being uttered as a sentence does not by itself prove original independent authorship. Perhaps an original author's freedom is essential to the type of sentence that occasionally first comes into existence. That is a feature of *newly arranged* sentences, not of a sequence of identical statements recited through a beginningless succession.
+
+The opponent himself admits a distinction of this kind in another context. Although he regards ordinary valid cognitions as transient and dependent on excellences in their causes, he attributes to the Lord's eternal knowledge a validity not dependent on the same adventitious excellences. Correspondingly, the fact that occasional new sentences depend on their composer does not prove that a beginningless series of sentences of a fixed form depends on an original human composer. Thus the reason “being a sentence” is explicable otherwise and fails to establish independent authorship.
+
+Suppose the opponent argues instead, “Every sentence, because it is a sentence, is impermanent.” That proves what is already admitted: **each individual utterance** is impermanent. No objection has been made to a beginningless series of such utterances, however, and that is all that is needed here for the eternality of the Veda. We do not hold that particular spoken Vedic sentences are beginningless in some sense other than a beginningless stream of utterances of the same configuration. Who denies that an uninterrupted succession of universes of the same general character can be beginningless? Even if a universe considered as a composite has a beginning, nothing follows against the prior existence of another universe of the same type. So too the fact that each separately voiced sentence has a speaker is compatible with a beginningless succession of sentences.
+
+Moreover, the alleged inference conflicts with statements in revelation and remembered tradition, including “वाचा विरूपनित्यया” (“with speech, eternal in its varied form”) and “नामरूपं च भूतानाम्” (“and the names and forms of beings”). It is therefore an inference contradicted by stronger evidence; this is “defeated by scripture and tradition.”
+
+There is also no remembered author of the Veda, although an author, if one existed, would be someone whose identity should be preserved in the tradition. This differs from an old well, tank or garden whose builder has simply been forgotten; given a continuous teaching tradition and a matter that would naturally be remembered, the absence of such remembrance supports the absence of an original author.
+
+Should an opponent say, “I remember the author, and I establish Vedic authority through his virtues,” his solitary partisan assertion has no authority. Neither Manu nor other revered sages accepted the Veda after first ascertaining the excellent human qualities of its alleged author. On the contrary, the ancient seers teach that the Veda is not a human composition. Nor is it reasonable to suppose that these followers, despite knowing the Lord to be its author, knowingly concealed his authorship. They had no motive to conceal it, and great and truthful souls would not deny the Lord himself. Thus concludes this verse's criticism of inferred original authorship (111).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 111 — Whether the Veda must have been authored**
+
+**Sanskrit mūlam (independent Devanāgarī witness; confirm difficult readings against the printing):**
+
+> वाक्यत्वात् कर्तृमत्यः श्रुतय इति यदि ब्रूहि बाधं विपक्षे श्रुत्या स्मृत्या च बाध्या त्वदनुमितिरियं कर्तुरत्रास्मृतेश्च । त्वं तावत्तिष्ठ लोकैर्नहि पुरुषगुणप्रत्ययात्तद्गृहीतिस्सन्तश्चापह्नुवीरंस्तमिह न मुनयस्सत्यनिष्ठाः कृतज्ञाः ॥ १११ ॥
+
+**English translation of the root verse:** If the Veda must have an author because it contains sentences, furnish the argument excluding the opposite possibility. Your inference is opposed by Śruti and Smṛti and by the absence of remembrance of an author. Put your own claim aside: people do not accept it merely from belief in an author’s virtues, yet truthful and grateful sages do not deny the Lord.
+
+**English translation of the Kannada *Subodhinī* explanation (expanded against the independent Kannada transcription):**
+
+The objection is put in the form of an inference: “The Vedas are made by a person, because they consist of sentences.” If this is advanced, one must first supply the supporting consideration that excludes the counterpossibility: why could sentencehood not belong to an eternal revelation? Indeed the very inference conflicts with statements of Śruti and Smṛti which describe the Vedic word as eternal, including **वाचा विरूप नित्यया** (“with the eternal, manifold speech”) and the traditional description **अनादिनिधना ह्येषा** (“this is without beginning or end”). A further defect is the absence of any author remembered as composing the Veda. Humanly composed works, such as the *Raghuvaṃśa*, have authors known to the tradition. The relation “having a remembered author” is thus offered as a restricting condition (*upādhi*) on the intended inference from sentencehood: the alleged pervasive association of sentences with human authors is not established for scripture. The opponent may reply that, since we acknowledge the Lord's teaching of the Veda, it has an author after all. But the divine manifestation and instruction of an eternal body of words is not the same claim as composition by a remembered human poet.
+
+An objection can then be put differently: if Vedic validity does not depend upon the personal virtues of an identifiable author, what need is there to establish the Lord? The reply first sets aside the disputant's own assertion as an authority: ordinary Vedic adherents do not accept the Veda merely because they have assessed the qualifications of a particular speaker. Nevertheless, truthful sages who know and remember the good the Lord has done do not deny Him. Accepting the independent authority of the Veda is thus consistent with acknowledging God. What is denied is only that human authorship is a prerequisite for the existence or authority of Vedic sentences.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.111 — The Veda is not established as authored merely because it is verbal**
+
+**Sanskrit mūla**
+
+> वाक्यत्वात् कर्तृमत्यः श्रुतय इति यदि, ब्रूहि बाधं विपक्षे  
+> श्रुत्वा स्मृत्या च बाध्या त्वदनुमितिरियं कर्तुरत्रास्मृतेश्च ।  
+> त्वं तावत् तिष्ठ, लोकैः नहि पुरुषगुणप्रत्ययात् तद्गृहीतिः  
+> सन्तश्चापह्नुवीरन्, तमिह न मुनयः सत्यनिष्ठाः कृतज्ञाः ॥ १११ ॥
+
+**English translation of the verse**
+
+If one infers that the Vedas must have an author merely because they are sentences, state what contradiction would follow from denying that conclusion. Your inference is defeated by śruti and smṛti, and also by the absence of any memory of such an author. Quite apart from you, ordinary people do not accept the Veda because they have first cognized some human speaker’s reliability. Nor would truthful, grateful sages have concealed such an author had there really been one.
+
+**English translation of the commentary**
+
+Earlier the discussion mentioned the Naiyāyika idea that the Veda is reliable because its speaker possesses trustworthy qualities. The present verse rejects the preliminary inference by which Nyāya attempts to prove that the Veda must have a personal author.
+
+The proposed inference is: “The Vedas possess an author, because they are sentences, like the Mahābhārata.” Svāmi replies that the opponent must first show what contradiction follows if one denies an author in the case of the Veda. The mere fact of being a verbal sequence does not establish produced authorship in every case.
+
+More decisively, the inference conflicts with śruti and smṛti passages that present Vedic speech as beginningless and eternal, such as the statement concerning eternal speech and the smṛti declaration that this speech is beginningless and endless. An inference contradicted by stronger scriptural testimony cannot stand.
+
+There is also no remembered first author of the Veda. If someone had composed it in the way Vyāsa composed the Mahābhārata, the tradition ought to preserve remembrance of that fact. Yet no such memory exists.
+
+Further, people do not first establish the Veda by identifying a human author and then inferring his reliability from personal qualities. They receive the Veda as Veda, not as the testimony of some remembered individual speaker.
+
+The sages are truthful and grateful. If a personal author had actually composed the Veda, it would be contrary to their integrity and gratitude to suppress his name and present the work without acknowledgment. Since no such author is remembered or acknowledged, the inference from “sentencehood” to “personal authorship” fails.
+
+The commentator connects this with the earlier argument in Nāyaka-sāra that Īśvara cannot be established merely by the generic reason “being an effect.” The present discussion likewise refuses to make the Veda a produced human-like work simply because it is verbally structured.
+</details>

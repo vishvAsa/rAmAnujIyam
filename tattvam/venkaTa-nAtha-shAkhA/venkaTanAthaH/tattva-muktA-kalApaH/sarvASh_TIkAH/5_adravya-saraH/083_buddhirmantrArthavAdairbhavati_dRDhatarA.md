@@ -172,3 +172,67 @@ title = "083 बुद्धिर्मन्त्रार्थवादै�
 
 इति देवतानां [[तत्तच्छन्द मातादि|तत्तच्छब्द-मात्रादि]]-व्यतिरेकः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.443. Guṇa-sara, verse 83**
+
+**Mūla — Devanāgarī**
+
+> बुद्धिर्मन्त्रार्थवादैर्भवति दृढतरा देवतातद्गुणादौ  
+> बाधश्चातीन्द्रियेऽक्षैर्न हि भवति धियां मानता च स्वतो नः ।  
+> दुःखासंभिन्नदेशादिकमिव फलदा देवता तत्रतत्र  
+> प्राप्या च श्रूयतेऽतः कथय कथमियं शब्दमात्रादिरूपा ॥ ८३ ॥
+
+**Translation of the verse**
+Mantras and explanatory texts establish firm cognition of deities and their properties. Sense perception cannot refute supersensible matters, and on our view cognitions are intrinsically authoritative unless defeated. Scripture speaks of deities as givers of fruits and as beings to be reached, just as it speaks of heaven beyond suffering. How, then, can deities be mere words?
+
+**Translation of Vedānta Deśika's commentary**
+When authentic means of knowledge establish the existence and character of deities, why reduce them to the mere sounds or words by which they are designated? Deśika examines the possible grounds for doing so. Perhaps mantras and explanatory texts generate no cognition of deities; but they plainly do. Perhaps the cognition remains mere doubt; but their statements can establish determinate, firm understanding of deities and their qualifications. Perhaps, though determinate, the cognition is refuted. But by what? Perception cannot either affirm or deny supersensible subjects beyond the scope of the senses, and an inference contradicting sound scripture is not thereby an authoritative defeater. Perhaps, despite the absence of a defeater, the cognition is intrinsically invalid and needs further proof to acquire validity. That is a thesis characteristic of an opposed epistemological view, not of the author's accepted doctrine that cognition is authoritative of itself in the absence of a defeating consideration. A final objection might deny that scripture even speaks of deities as real beings involved in producing results. That simply denies an observed fact about what the texts state. Scripture teaches both the nature of heaven, described as free from admixture with pain, and the reality of deities who are propitiated and who grant results or are themselves approached. Why accept the scriptural language in the former instance but treat the latter as naming no real entity? The deity cannot justly be reduced to its name alone.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 83 — The deities are not merely sounds**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> बुद्धिर्मन्त्रार्थवादैर्भवति दृढतरा देवतातद्गुणादौ बाधश्चातीन्द्रियेऽक्षैर्न हि भवति धियां मानता च स्वतो नः । दुःखासंभिन्नदेशादिकमिव फलदा देवता तत्रतत्र प्राप्या च श्रूयतेऽतः कथय कथमियं शब्दमात्रादिरूपा ॥ ८३ ॥
+
+**English translation of the root verse:** Mantras and explanatory passages strengthen knowledge concerning deities and their characteristics. Sensory perception cannot defeat testimony about supersensible things, and cognition is intrinsically valid unless defeated. Since deities are described both as bestowers of fruits and as beings to be attained, just as particular realms free from misery are described, how could a deity be merely a word or verbal construction?
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Some Mīmāṃsakas explain a ritual deity as essentially the word or form of speech appearing in the mantra, rather than as a conscious being. But mantras and explanatory texts produce determinate knowledge of deities and of their attributes. Those beings are beyond ordinary sight, so an appeal to perceptual non-apprehension cannot overturn the testimony. The intrinsic trustworthiness of cognition, defended earlier, is also relevant: one should not treat Vedic apprehension as false without a defeater.
+
+The interpretation of heavenly happiness through scriptural language is accepted by these same opponents. The commentary cites a traditional description of heaven as happiness sought by the aspirant, not mixed with suffering or overtaken by its termination; this is accepted despite its being conveyed through an explanatory passage. Likewise descriptions such as the Vedic characterization of Vāyu as exceptionally swift warrant belief in a distinctive conscious deity, not merely in the sound of that deity's name. What scripture describes as granting results cannot without reason be replaced by an inert phonetic item.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.83 — Deities are not mere words**
+
+**Sanskrit mūla**
+
+> बुद्धिर्मन्त्रार्थवादैर्भवति दृढतरा देवतातद्गुणादौ  
+> बाधश्चातीन्द्रियेऽक्षैर्न हि भवति धियां मानता च स्वतो नः ।  
+> दुःखासंभिन्नदेशादिकमिव फलदा देवता तत्र तत्र  
+> प्राप्या च श्रूयतेऽतः कथय कथमियं शब्दमात्रादिरूपा ॥ ८३ ॥
+
+**English translation of the verse**
+
+Mantras and arthavādas produce firm cognition of deities, their qualities, forms, and the like. Sense perception cannot sublate what lies beyond the senses, and on our view cognition is prima facie valid in itself. Just as scripture teaches a realm unmingled with pain, so too it teaches deities as givers of results and as objects to be attained. Tell us, then, how such a deity can be merely a word or a word-meaning complex.
+
+**English translation of the commentary**
+
+Some Pūrvamīmāṃsakas reduce the deity to the sacrificial word itself—such as the dative expression in **अग्नये स्वाहा**—or to the word together with its conventional meaning. They deny that the deity has a real form, receives offerings, becomes pleased, is simultaneously present in many rites, or grants results. Their position is summarized in the traditional verse beginning **विग्रहः हविरादानं ... देवतानां न विद्यते**, which denies these features to deities.
+
+Svāmi answers that mantras and arthavādas repeatedly and firmly describe deities, their bodies, weapons, qualities, satisfaction, and actions. A familiar example is the description of Indra as **वज्रहस्तः पुरन्दरः**, bearer of the thunderbolt and destroyer of cities. Such matters are supersensible; failure of ordinary sense perception to see them cannot serve as a defeater.
+
+Moreover, cognition is intrinsically valid unless a genuine defeater appears. Scriptural testimony therefore stands. The same Mīmāṃsakas accept supersensible heaven from arthavāda passages describing happiness unmixed with pain. If such supersensible content may be accepted, there is no principled reason to reject scriptural descriptions of deities.
+
+Śruti also presents deities as agents who confer fruit—e.g. statements that a satisfied Indra grants offspring and cattle—and as attainable objects in statements such as **सायुज्यमाप्नोति**, “he attains communion.” A mere sound or linguistic expression cannot plausibly perform these functions. Therefore the deity is a real conscious being, not a word alone.
+</details>

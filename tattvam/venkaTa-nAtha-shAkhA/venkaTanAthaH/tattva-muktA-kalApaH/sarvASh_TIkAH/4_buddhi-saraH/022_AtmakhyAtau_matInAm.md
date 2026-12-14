@@ -240,3 +240,64 @@ title = "022 आत्मख्यातौ मतीनाम्"
 
 इत्य् आत्म-ख्याताव् अनुपपत्तिः ॥ २२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.247. Buddhi-sara, verse 22**
+
+**Mūla — Devanāgarī**
+
+> आत्मख्यातौ मतीनां मिथ इतरतया संविदन्या न सिध्येदन्योन्यार्थानभिज्ञाः कथमिव च धियो वादजल्पादि कुर्युः ।  
+> मानाभासादिसीमा न कथमपि भवेद् ग्राह्यमिथ्यात्वसाम्यात्  
+> सर्वं तत्संवृतेश्चेन्न खलु सदितरा साऽपि तत्तन्नियन्त्री ॥ २२ ॥
+
+**Translation of the verse**
+
+On the doctrine that cognition apprehends only itself, another cognition could not be established as different from the first. How could cognitions ignorant of one another's objects engage in debate, argument, and similar practices? No distinction between valid means of knowledge and semblances of such means could remain, since all their supposed objects would be alike in being unreal. If it is said that convention regulates everything, that convention too cannot be other than cognition, and so cannot regulate the distinctions.
+
+**Translation of Vedānta Deśika's commentary**
+
+Having defended the possibility of external appearance, the author now shows why the position that **only cognition itself appears** is untenable: “On self-appearance.” The earlier argument showed that, if an apprehended object is literally identical with the cognition apprehending it, then a different cognition cannot be established; or else the doctrine is forced into the assertion of a single consciousness, contrary to what the Yogācāra seeks to affirm.
+
+“Being ignorant of one another's objects” exposes the conflict with the opponent's own activity. How could a cognition belonging to the respondent initiate a rejection of what is apprehended in a cognition belonging to the proponent, if it never cognizes the proponent's cognition or its object? The same argument extends to the exchanges between teacher and student and every other form of communication.
+
+“Limits of valid knowledge and its semblances” gives a second unacceptable consequence. “And the like” includes genuine and defective reasoning, sound and unsound statements, and related distinctions. If the object in every such case is unreal simply because the only genuine entity is the cognition itself, no principled difference between a valid means of knowledge and something merely appearing to be one can be maintained.
+
+The author anticipates the general answer “everything is governed by convention” and rejects it through a dilemma, signalled by “surely not.” Is the supposed convention different from consciousness itself, or identical with it? If different, how can that separate thing be apprehended on a doctrine that excludes every object distinct from its cognition? If it is not apprehended, it cannot be established as depending for its existence upon awareness, nor can it function as the regulating condition that distinguishes true and seeming proofs. If it is **identical** with consciousness, a distinction established through convention is simply one established by consciousness itself. The opponent must then abandon the assertion that these distinctive cognitions and their objects are unreal, or else he also denies the reality of the very consciousness of which convention is alleged to be no more than a form. Thus the appeal to convention cannot rescue the doctrine (verse 22).
+
+---
+
+---
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.22 — Ātmakhyāti cannot explain interpersonal knowledge or the distinction between pramāṇa and error**
+
+**Sanskrit mūla**
+
+> आत्मख्यातौ मतीनां मिथ इतरतया संविदन्या न सिद्ध्येत्  
+> अन्योन्यार्थानभिज्ञाः कथमिव च धियः वादजल्पादि कुर्युः ।  
+> मानाभासादिसीमा न कथमपि भवेत् ग्राह्यमिथ्यात्वसाम्यात्  
+> सर्वं तत् संवृतेश्चेत्, न खलु सदितरा सापि तत्तन्नियन्त्री ॥ २२ ॥
+
+**English translation of the verse**
+
+On the theory of *ātmakhyāti*, because streams of cognition are mutually distinct, one cognition belonging to another could never be established. Cognitions ignorant of one another's objects could not conduct debate, disputation, and the like. Nor could any boundary between valid cognition and pseudo-cognition be drawn, since the falsity of the supposed object is the same in every case. If all these distinctions are said to arise from *saṃvṛti*, then unless that *saṃvṛti* is something real and distinct, it cannot regulate them.
+
+**English translation of the commentary**
+
+The previous verse defended the existence of external objects. This verse directly rejects the Yogācāra theory of *ātmakhyāti*. The earlier theories of *anyathākhyāti* and *anirvacanīya-khyāti* have already been examined.
+
+According to Yogācāra, cognitions are momentary; a stream of such cognitions is what is called a self. There are no external objects distinct from cognition. The forms that appear as pot, cloth, and the like are merely forms of cognition. Cognition is experienced as “I,” and that same cognition appears in the guise of its objects. This is *ātmakhyāti*.
+
+The Yogācāra, like the Advaitin with avidyā, invokes a principle called **संवृति**, *saṃvṛti*, to explain worldly appearance and practical distinctions. Śrībhāṣyakāra, in the discussion of the sūtra **नाभाव उपलब्धेः**, calls Advaitins “crypto-Buddhists” precisely because of such structural resemblance. Refutation of the Yogācāra's *saṃvṛti* is famous in the *Ślokavārttika* tradition.
+
+In this view, each person's stream of cognition is distinct. If there are no external objects common to several knowers, what one person knows cannot become the object of another person's cognition. Ordinary interpersonal activity therefore becomes impossible. How could proponent and opponent engage in *vāda*, debate for truth, or *jalpa*, disputation for victory, if neither can know the content presented to the other? If external objects distinct from both cognitions existed, the same object could be apprehended by both. But the Yogācāra expressly refuses such an independent object.
+
+A second problem concerns the distinction between valid cognition and *pramāṇābhāsa*, pseudo-cognition or error. If every apparent object is equally unreal as an external thing, on what basis can one cognition be called valid and another erroneous?
+
+The Yogācāra answers that *saṃvṛti* generates external appearances and regulates these conventional distinctions, much as the Advaitin's avidyā is invoked to explain empirical order. Through *saṃvṛti* one may say, at the conventional level, “this cognition is valid; that cognition is error.”
+
+Svāmi replies: if *saṃvṛti* is real, then the Yogācāra has admitted a real entity distinct from the stream of cognition, contrary to the theory. If *saṃvṛti* is not real, how can a false entity impose and regulate the stable structures of experience, interpersonal conduct, and the distinction between valid and invalid cognition? The earlier objections raised against avidyā apply here as well. Hence *ātmakhyāti* is not tenable.
+</details>

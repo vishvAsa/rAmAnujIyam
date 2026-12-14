@@ -310,3 +310,73 @@ title = "129 सोऽभावो यः"
 किम् अतिरिक्तेनाभावेन कल्पना-गौरव-[[पराहतेनेनि|पराहतेनेति]] ॥  
 इति अभावस्य भाव-[[स्वम्|त्वम्]] ॥ १२९ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.489. Guṇa-sara, verse 129**
+
+**Mūla — Devanāgarī**
+
+> सोऽभावो यः स्वभावं नियमयति दशादेशकालादिभेदो  
+> नैवं सर्वाश्रितानां त्यजनमनितरस्थाप्यधीप्रापितत्वात् ।  
+> तत्तत्प्रत्यर्थिभावस्फुरणसहकृतो नञ्प्रयोगक्षमोऽसौ  
+> नाभावानामभावं त्वमपि कलयसे भावभेदादितोऽन्यम् ॥ १२९ ॥
+
+**Translation of the verse**
+The distinctions of state, place, time, and other conditions that determine a thing's actual nature can equally account for statements of absence. This does not lead to abandoning qualities found in their bearers, because those qualities are established by cognitions that admit of no other explanation. An appropriate object's contrary character, apprehended under particular conditions, licenses the negative particle. Even you do not imagine a separate existence for the absence of absences.
+
+**Translation of Vedānta Deśika's commentary**
+Having examined positive entities, he turns to absence (*abhāva*). Certain philosophers establish absence as an additional category separate from positive existence. Deśika regards that postulate as both unperceived and unnecessary. To say that a pot is absent at one place and present elsewhere is to understand the determinate nature of the relevant things under restrictions of place, time, and condition. These very differences can account for negative judgments and expressions. The opponent worries that this would make it possible to discard all attributes residing in things, since they too could be explained by the bearer. Deśika denies the parallel. Sensible qualities such as color and taste are disclosed through distinctive cognitions that cannot be reduced to mere differences of place and time; their acceptance is demanded by the means of knowledge. By contrast, a separate absence has no similarly independent evidential function once the actual natures and conditions of things are understood. One can also explain use of the negative particle (*nañ*): cognizing the relevant counterpositive—say, the pot—and apprehending the nature of a specified place or time as excluding its occurrence permits the statement “there is no pot here.” This capacity of the relevant conditions is itself fixed by their nature, just as the opponent must appeal to natural determinations to account for the application of negation to his proposed absences. Indeed the opponent accepts that the absence of an absence corresponds to a positive presence; he does not need to create an endlessly multiplied new category for negating each absence. If positive and negative realities are said to exclude one another, Deśika allows that different positive states may similarly exclude one another. A determinate state restricted by time and place thus performs the work for which a separate absence was introduced.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 129 — Absence (*abhāva*) is not a separate kind of independent thing**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> सोऽभावो यः स्वभावं नियमयति दशादेशकालादिभेदो नैवं सर्वाश्रितानां त्यजनमनितरस्थाप्यधीप्रापितत्वात् । तत्तत्प्रत्यर्थिभावस्फुरणसहकृतो नञ्प्रयोगक्षमोऽसौ नाभावानामभावं त्वमपि कलयसे भावभेदादितोऽन्यम् ॥ १२९ ॥
+
+**English translation of the root verse:** Absence is intelligible as a difference of condition, place, time, or the nature of a thing under a determinate restriction. It is not necessary to abandon the established objects to which such judgments refer. A negative expression is warranted by the apprehension of a relevant contrary condition; even the opponent does not treat the absence of an absence as a new entity distinct from an appropriate positive difference.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Finally, absence is examined. When someone says, “There is no pot here now,” the judgment is intelligible because of determinate conditions of object, place, time, and state. A particular absence can be explained by the positive reality of the present situation as incompatible with the counterpositive object under the specified conditions. There is no need to imagine a new substance or property called absence occupying the vacant region in addition to all that is positively established.
+
+**Objection:** Does this mean every positive object is nothing but the absence of something else? Is blue merely the absence of yellow? **Reply:** The recognition of blue directly presents an identifiable positive color. Negation becomes appropriate when one compares it with its opposed alternative. The positive presentation and the use of a negative expression have different conditions. In particular, saying “The pot exists” need not always prompt “The earlier lump no longer exists,” unless that preceding state is brought to mind.
+
+An important comparison is the absence of absence. The opponent does not ordinarily treat the absence of a pot's absence as another entity in addition to the positive pot. In much the same way the present account interprets the original absence through a determinate positive state. The discussion of mutual absence and differentiation has already occurred earlier; the issue here is whether absence must be established as an additional category.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.129 — Absence is not a separate non-being**
+
+**Sanskrit mūla**
+
+> सोऽभावो यः स्वभावं नियमयति दशादेशकालादिभेदो  
+> नैवं सर्वाश्रितानां त्यजनमनितरस्थाप्यधीप्रापितत्वात् ।  
+> तत्तत्प्रत्यर्थिभावस्फुरणसहकृतो नञ्प्रयोगक्षमोऽसौ  
+> नाभावानामभावं त्वमपि कलयसे भावभेदादितोऽन्यम् ॥ १२९ ॥
+
+**English translation of the verse**
+
+That particular state, place, time, or other determination which fixes a thing's nature in the relevant way is what is called its absence. This does not entail abandoning all other properties residing in things, because those properties are not established through cognition of some other entity in the same manner. Such a positive determination, when accompanied by cognition of the relevant counterpositive, becomes fit for negative usage with *nañ*. You too do not posit the absence of an absence as something over and above the corresponding positive state or difference.
+
+**English translation of the commentary**
+
+Having rejected a separate *samavāya*, Svāmi now argues that *abhāva*, absence or non-existence, should likewise not be counted as a separate ontological entity.
+
+The siddhānta explained here is often called **भावान्तराभाववाद**, the doctrine that what is spoken of as an absence is in fact another positive state. An absence may be constituted by a determinate condition, a determinate place, a determinate time, or another positive distinguishing factor.
+
+The destruction of a pot, for example, is the later condition of the clay fragments. Before the fragments arise, one does not speak of “the destroyed pot” in that sense. Thus the so-called destruction-absence of the pot is the positive condition of the shards. Similarly, “the pot is absent from the ground” refers to a determinate spatial condition of the ground. Temporal absence can likewise be understood through a determinate time. The word *ādi* in the verse allows other differentiating factors, including class-character: the difference of cloth from a pot is grounded in the pot's own determinate nature.
+
+The opponent may ask whether this method would force us to eliminate ordinary qualities such as color and taste as separate properties as well. It does not. The cognition of an absence is established through a positive condition that is already available through another cognition; color and taste are not reducible in that way to some different object apprehended by another cognition. Cognition of color and cognition of another object do not simply have one and the same content.
+
+Negative verbal usage also requires cognition of the relevant counterpositive. Cowhood may itself constitute the exclusion of horsehood, but to utter “this is not a horse” one must also have the cognition of the horse that functions as the counterpositive. Thus a positive state becomes the basis of a negative judgment when accompanied by awareness of what is being excluded.
+
+The commentator adds that even the logicians who posit absences as separate entities do not multiply absences without end. They treat the absence of the absence of a pot as the pot itself, a positive entity. If the second-level absence can be collapsed into a positive entity, the siddhāntin asks why the first absence should not similarly be explained through a positive state. Hence a separate category of non-being is unnecessary.
+</details>

@@ -236,3 +236,71 @@ title = "122 सत्तासामान्यमेके त्रिषु
 सत्त्वस्य [[ब्रह्मत्वोक्ते|ब्रह्मत्वोक्तेः]] ॥  
 इति सत्ता-निरूपणम् ॥ १२२ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.482. Guṇa-sara, verse 122**
+
+**Mūla — Devanāgarī**
+
+> सत्तासामान्यमेके त्रिषु परिजगृहुः केऽपि जातावपीदं  
+> प्रख्यादीनां समत्वात्कथय न किमिदं सर्वनिष्ठं गृहीतम् ।  
+> किञ्च प्रामणिकत्वप्रभृतिसमधिकं सत्त्वमन्यन्न दृष्टं  
+> तद्ब्रह्मेत्याश्रितं यैर्ध्रुवमपलपितं तत्तु तैर्धर्मतोक्तेः ॥ १२२ ॥
+
+**Translation of the verse**
+Some confine the universal “existence” to substance, quality, and action; others extend it even to universals. Since cognitions of being occur equally in those cases, why not recognize existence wherever it is known? Yet, examined ultimately, existence is nothing beyond being established by a valid means of knowledge and related determinations. Those who identify existence itself with Brahman thereby mistake an attribute for its bearer.
+
+**Translation of Vedānta Deśika's commentary**
+After the general discussion of universals, Deśika considers the alleged universal of existence (*sattā*) in particular. Its recognized range in one Vaiśeṣika account includes substances, qualities, and actions. Some expand the range to universals themselves. Their reason is that cognition and usage provide the very evidence for universals: we say “cowhood exists” and “horseness exists,” as we say a substance or quality exists. If recurrence of such cognition is the argument for existence, why should its application to a universal be arbitrarily excluded? Deśika agrees that ordinary usage cannot simply be disregarded; yet further analysis shows no need for a separately existing universal called being over and above the object's being genuinely established or known through a valid means of knowledge. The status of being established is itself intelligible, and a cognition such as “existence exists” does not introduce a vicious regress or self-dependence, since the distinction between bearer and qualifying consideration may be understood according to ordinary and philosophical usage. Dependently framed predicates remain applicable wherever their relevant conditions obtain. Deśika then addresses the Advaitin assertion that existence is Brahman itself. Existence, as functioning in “this exists,” is a qualifying character, not the thing that is qualified. To equate it outright with Brahman confuses the attribute with its subject. If Brahman is instead treated as a predicate inhering in another bearer, that bearer would have to be supplied; on the theory that such attribution is a superimposition, the result would even make Brahman depend on something else as the substratum of a supposed false appearance. Thus the verbal equation of existence with Brahman, taken in that simplistic ontological sense, undermines what its proponents wished to establish.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 122 — Examination of existence as a universal**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> सत्तासामान्यमेके त्रिषु परिजगृहुः केऽपि जातवपीदं प्रख्यादीनां समत्वात्कथय न किमिदं सर्वनिष्ठं गृहीतम् । किञ्च प्रामणिकत्वप्रभृतिसमधिकं सत्त्वमन्यन्न दृष्टं तद्ब्रह्मेत्याश्रितं यैर्ध्रुवमपलपितं तत्तु तैर्धर्मतोक्तेः ॥ १२२ ॥
+
+**English translation of the root verse:** Some admit a universal called existence in three kinds of entities; others extend it to universals themselves. But why not include everything equally recognized as existent? Nor is an additional existence, distinct from being warranted by evidence and other established determinations, observed. Those who identify such existence with Brahman undermine their own account when they also describe it as a property.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Vaiśeṣika recognizes an existence-universal (*sattā*) in substance, quality, and motion; some other thinkers extend it into universals as well. But the judgment “It is” can arise with reference to many other accepted realities. If common affirmative speech establishes the same abstract existent throughout, why exclude the remaining categories? The selective boundary requires a reason.
+
+Moreover, the author sees no additional experienced entity called existence over and above the recognized reality or warranted establishment (*prāmāṇikatva*) of the respective objects. The fact that a thing is correctly known to exist does not demonstrate a distinct transferable universal inhering in it. The passage turns a further objection toward those who speak of existence as Brahman while denying real attributes to Brahman: if existence is treated as a separate property yet the ultimate is alleged to be devoid of all properties, the description becomes unstable. The preferred reading affirms real beings and their determinations without making “existence” a newly hypostasized substance common to everything.
+
+---
+
+**Adravya-sara — particularity, inherence, absence, and the conclusion (source scans 536–549)**
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.122 — There is no independently existing universal called “existence”**
+
+**Sanskrit mūla**
+
+> सत्तासामान्यमेके त्रिषु परिजगृहु: केऽपि जातावपीदं  
+> प्रख्यादीनां समत्वात् कथय न किमिदं सर्वनिष्ठं गृहीतम् ।  
+> किञ्च प्रामाणिकत्वप्रभृतिसमधिकं सत्त्वमन्यन्न दृष्टं  
+> तद् ब्रह्मेत्याश्रितं यैर्ध्रुवमपलपितं तत्तु तैर्धर्मतोक्तेः ॥ १२२ ॥
+
+**English translation of the verse**
+
+Some accept a universal called existence in substance, quality, and action; others extend it even to universals themselves. If cognition and usage are alike, tell us why this existence should not then be admitted in every category. Moreover, no existence distinct from being established by a valid means of knowledge and the like is ever observed. Those who take that existence itself to be Brahman surely deny Brahman, for they thereby speak of It as a property.
+
+**English translation of the commentary**
+
+In the preceding verse it was shown that recurrence of usage in qualities too can be explained through resemblance without positing a separate universal. Svāmi now rejects the Vaiśeṣika universal called *sattā*, “existence.”
+
+The Vaiśeṣikas cite the sūtra **सदिति यतो द्रव्यगुणकर्मसु सा सत्ता** and maintain that the universal *sattā* resides in three categories: substance, quality, and action. Some Mīmāṃsakas extend the same “existence” even to universals. But if the cognition and verbal usage “existent” occur in this common manner, why restrict *sattā* to only those categories? We also say “an existent universal,” “an existent particular,” and even speak of an absence as established. On the opponent's own principle the universal of existence would have to pervade every category.
+
+The siddhānta does not admit a separate universal called *sattā*. To say that something “exists” means that it is established through a valid means of knowledge, that it has a determinate status in time, or the like. No additional entity called “existence,” over and above such facts, is given in experience.
+
+Some thinkers identify this supposed *sattā* with Brahman. That too is untenable. *Sattā*, as they describe it, is a property or universal inhering in things. If Brahman is reduced to such a property, Brahman as the substantive reality is effectively denied. Thus neither the Vaiśeṣika conception of *sattā* as an independent universal nor the identification of that universal with Brahman is acceptable.
+</details>

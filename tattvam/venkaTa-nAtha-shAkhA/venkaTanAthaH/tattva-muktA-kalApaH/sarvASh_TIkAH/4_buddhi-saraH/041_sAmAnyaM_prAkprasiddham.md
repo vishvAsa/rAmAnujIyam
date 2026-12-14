@@ -272,3 +272,112 @@
 
 इत्य्-अनुमान-बाधक-तर्क-परिहारः ॥ ४१ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.266. Buddhi-sara, verse 41**
+
+**Mūla — Devanāgarī**
+
+> सामान्यं प्राक्प्रसिद्धं न पुनरनुगमस्सिद्धपूर्वो विशेषे  
+> व्याप्तिस्सर्वाऽपि भग्ना क्वचिदपि सकलव्याप्यसङ्गत्यदृष्टेः ।  
+> भूयोदृष्टेर्व्यवस्था न हि भवति तथोपाधयः स्युर्दुरूहा  
+> इत्याद्याः स्वेष्टतर्कस्थिरनियमजुषां दर्शनेनैव बाध्याः ॥ ४१ ॥
+
+**Translation of the verse**
+
+The general property is already known; and no pervasion known beforehand extends to the individual particular. Every supposed pervasion collapses, since no one observes its occurrence with every instance of what is pervaded. Repeated observation cannot yield an absolute rule, and hidden qualifying conditions are hard to determine. Claims such as these are defeated by the very experience of people who themselves rely on fixed rules in their preferred arguments.
+
+**Translation of Vedānta Deśika's commentary**
+
+The Cārvāka now raises an objection. Does inference establish a particular or a universal? It does not establish a universal, for that is already known. The general property of possessing fire must be familiar beforehand; otherwise, as the kitchen, used as an illustration, is not known as containing fire, the example itself would fail to possess the property to be proved. This is indicated by “The universal.” Nor does inference establish a particular, since no established invariable concomitance reaches that unique particular. The author indicates this with “Nor in the particular.” As some have said:
+
+> विशेषेऽनुगमाभावात्सामान्ये सिद्धसाधनात् ।  
+> अनुमाभङ्गपङ्केऽस्मिन्निमग्ना वादिदन्तिनः ॥
+
+“Because there is no general concomitance concerning a particular, and because proving a universal merely proves what is already established, the disputants' elephants are sunk in this mud of ruined inference.”
+
+Others similarly say:
+
+> विशेषेऽनुगमाभावात्सामान्ये सिद्धसाधनात् ।  
+> तद्वतोऽनुपपन्नत्वादनुमानकथा कुतः ॥
+
+“Since there is no concomitance concerning the particular, proving the general property is redundant, and neither can what possesses it be established, what room remains for speaking of inference?”
+
+Another verse presses the objection:
+
+> व्याप्तिरेवानुमानस्य जीवातुः सा च सर्वथा ।  
+> न संभवति संबन्धग्रहस्यानुपपत्तितः ॥
+
+“Invariable concomitance alone is the life of inference, but it cannot be established at all because apprehension of such a relation is impossible.”
+
+If a causal connection is gathered from observing a few individual cases, this procedure is equally available for correlations that turn out to admit exceptions. An ordinary person cannot inspect every instance of the pervading property. If someone is omniscient and already knows every instance, what need does that person have for inference? In consequence, every alleged pervasion collapses. Even for properties such as knowability and nameability one cannot bring every instance together for observation and thereby establish unrestricted pervasion. This is the force of “All pervasion.”
+
+An opponent may suggest that repeated observation is sufficient to establish it. The Cārvāka answers “Repeated observation,” intending that even correlations repeatedly observed a thousand times may subsequently be found to admit exceptions in one circumstance or another. Another suggestion defines pervasion as connection free from any limiting condition (*upādhi*) and proposes to establish it by excluding every such condition. But the number of seen and unseen possible limiting conditions is endless and their existence often very difficult to ascertain. One cannot be certain of having removed them all. That is the point of “Limiting conditions are difficult to discern.”
+
+The author now asks whether the hostile arguments used to abolish inference are themselves founded on inference, on hypothetical reasoning, or on nothing. If on nothing, they are merely empty talk. If founded on inference or reasoning, they too cannot function without grasping some invariable concomitance. The Cārvāka would then have to acknowledge the very pervasion he seeks to deny, contradicting his own position. This is the point of the reply “And similar statements.” Moreover it is not reasoning alone that defeats the Cārvāka position; ordinary observation does so too. Hence the verse adds “By experience itself.” Thus ends the first reply to arguments offered against inference (verse 41).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 41 — The problem of establishing universal concomitance**
+
+**Sanskrit root verse (independent Devanāgarī witness; requires photographic collation):**
+
+> सामान्यं प्राक्प्रसिद्धं न पुनरनुगमस्सिद्धपूर्वो विशेषे व्याप्तिस्सर्वाऽपि भग्ना क्वचिदपि सकलव्याप्यसङ्गत्यदृष्टेः । भूयोदृष्टेर्व्यवस्था न हि भवति तथोपाधयः स्युर्दुरूहा इत्याद्याः स्वेष्टतर्कस्थिरनियमजुषां दर्शनेनैव बाध्याः ॥ ४१ ॥
+
+**English translation of the root verse:** A critic says that a general property may be known, but its unrestricted occurrence in every particular cannot be ascertained. Since no one has observed every instance of a pervaded thing, all alleged pervasions fail; repeated observation establishes no fixed number, and hidden limiting conditions may escape us. These objections are refuted by the critic's own reliance on stable reasoning and general rules in asserting them.
+
+
+
+A subtler objection asks how inference can proceed from a general rule to a particular unseen instance. If one knows only that smoke in kitchens has been accompanied by fire, that relation was observed among those particular kitchen occurrences. The smoke currently on the mountain is not one of those occurrences. If, alternatively, the universal connection is said to hold of all smoke and all fire everywhere and at every time, an ordinary finite observer has not surveyed every instance in all places and in the past and future. Therefore, the opponent argues, the pervasion required for inference cannot be established.
+
+This objection distinguishes knowing smoke and fire through their general characters from knowing individual instances. The observer has certainly seen fires and smokes in kitchens; how then can he gain new knowledge about an unobserved mountain fire? It is not enough simply to announce that the mountain smoke is “of the same kind,” unless the regularity connecting the relevant kinds has been secured.
+
+The possibility of an unnoticed counterexample is also invoked. Repeated encounters do not guarantee a universal relation merely by their number. Many observed fires are accompanied by smoke, yet red-hot iron is a familiar instance of fire or intense heat without visible smoke. Thus the attempt to infer smoke from fire in general fails. The critic asks why a similarly hidden counterexample might not exist for the reverse inference from smoke to fire. The theory must explain how the danger is addressed without requiring omniscience.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.41 — Cārvāka objections to pervasion already presuppose inferential reasoning**
+
+**Sanskrit mūla**
+
+> सामान्यं प्राक् प्रसिद्धम्, न पुनरनुगमः सिद्धपूर्वो विशेषे  
+> व्याप्तिः सर्वापि भग्ना, क्वचिदपि सकलव्याप्यसंगत्यदृष्टेः ।  
+> भूयोदृष्टेः व्यवस्था न हि भवति, तथोपाधयः स्युर्दुरूहाः  
+> इत्याद्याः स्वेष्टतर्कस्थिरनियमजुषां दर्शनेनैव बाध्याः ॥ ४१ ॥
+
+**English translation of the verse**
+
+The Cārvāka says: the universal feature such as fire is already known beforehand, whereas connection with the particular fire to be established has never previously been known. All pervasion is broken, since nowhere has one observed the sign in conjunction with every instance of the probandum. Repeated observation does not establish an invariable rule, and hidden conditions (*upādhi*) are difficult to exclude. Objections such as these are themselves defeated by the very fact that their proponents employ reasonings depending upon firm invariable relations accepted by themselves.
+
+**English translation of the commentary**
+
+Having established inference as a valid cognition, Svāmi now refutes the Cārvāka doctrine that perception alone is a pramāṇa and that inference has no independent validity.
+
+The standard example is inference of fire on a mountain from smoke. The Cārvāka asks: are you proving fire in general, or the particular fire located on this mountain?
+
+If fire in general is the probandum, it has already been known in the kitchen and elsewhere. The inference would merely prove what is already established. Indeed, if fire had never been previously known in the kitchen, that kitchen could not serve as a positive example in which both reason and probandum are recognized.
+
+If, on the other hand, the particular mountain-fire is to be proved, how was the pervasion of smoke by *that very particular fire* ever learned before the fire on the mountain was known? The Cārvāka summarizes the dilemma in a verse:
+
+> विशेषेऽनुगमाभावः सामान्ये सिद्धसाध्यता ।  
+> अनुमाभङ्गपङ्केऽस्मिन् निमग्ना वादिदन्तिनः ॥
+
+“With regard to the particular there is no previously known concomitance; with regard to the universal one merely proves what is already proved. In this mire that destroys inference, the elephants that are disputants have sunk.”
+
+The Cārvāka next attacks *vyāpti*, pervasion, the life of inference. Observing smoke together with some fires does not show that all smoke is invariably associated with fire. We cannot observe every instance of fire and smoke throughout all places and times. Only an omniscient being could do that, and for an omniscient being inference would be unnecessary because everything would already be directly known.
+
+The opponent anticipates the response that repeated observation establishes pervasion. Repeatedly seeing smoke with fire does not suffice, it says, because repeated uniform experience can later encounter an exception. We repeatedly observe that earthy things are cut by metal, yet a diamond, though earthy, is not cut by ordinary metal and must itself be cut by diamond. Mere multiplicity of concordant observations cannot guarantee unrestricted pervasion.
+
+The logician may define pervasion as an invariable relation free from an *upādhi*, a restricting condition. An *upādhi* is a factor whose own pervasion with the probandum is mistakenly attributed to the proposed reason, thereby making the reason appear universally connected when it is not. One might therefore say that genuine pervasion is simply the sign-probandum relation when no such condition is present.
+
+The Cārvāka answers that innumerable perceptible and imperceptible restricting conditions might exist. How can one know that every possible *upādhi* is absent? Even in **पर्वतो वह्निमान् धूमात्**, “the mountain has fire because it has smoke,” perhaps the apparent fire-smoke regularity belongs in fact to some unknown factor and is mistakenly attributed to smoke. If imperceptible *upādhis* are possible, how can certainty ever arise?
+
+The source notes that the Cārvāka critique is treated more fully in works such as the Śāstradīpikā and Nyāyapariśuddhi.
+
+Svāmi's fundamental answer is reflexive. If the Cārvāka rejects inference *by means of an inference*, then it already relies upon inference. If it rejects inference by “mere reasoning” (*tarka*), that reasoning itself operates through recognized invariant connections. The very objection therefore presupposes the possibility of apprehending regular relations. Likewise, ordinary life constantly employs reasons whose invariable connection with their consequences is treated as established. The claim that pervasion can never be cognized is thus contradicted by the opponent's own argumentative and practical conduct.
+</details>

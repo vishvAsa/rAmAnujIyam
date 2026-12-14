@@ -266,3 +266,71 @@ title = "066 यस्मिन्मानप्रवृत्तिस्त�
 मध्यस्था निवारयन्तीति न्याय्यम् एतत् ॥  
 इति [[पपक्षी|षट्पक्षी]]-सम्भवः ॥ ६६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.291. Buddhi-sara, verse 66**
+
+**Mūla — Devanāgarī**
+
+> यस्मिन्मानप्रवृत्तिस्तदिदमशरणैरभ्युपेत्यं हि सर्वैव्याघातो यत्र दृष्टस्तदपि न शरणं साधने दूषणे वा ।  
+> इत्थं सिद्धे कथानां रहसि कथकयोस्सावधानत्वभूम्ने  
+> षट्पक्ष्यन्ता सदुक्तिः परिषदनुमता रुद्धरोधावकाशा ॥ ६६ ॥
+
+**Translation of the verse**
+All disputants, having no other refuge, must accept what is established by the operation of a valid means of knowledge; where contradiction is evident, no such statement can be relied upon either as proof or as refutation. This is the secret of debate. Nevertheless, to ensure the abundant vigilance of both speakers, a correct rule of discussion approved by the assembly permits successive responses extending to six turns, until further legitimate grounds for restraint have been exhausted.
+
+**Translation of Vedānta Deśika's commentary**
+Someone may ask: if the appearance of any of the faults already explained suffices to end a debate at the second or another early stage, what is the purpose of a scheme of six turns (*ṣaṭpakṣī*)? The author answers with “That in which a means of knowledge operates.” Whatever is established by an authoritative means of knowledge must be accepted by every participant, even one who otherwise lacks a common basis with his opponent. Conversely, if either a proof or a refutation contains manifest contradiction, it is no means for establishing one's own position or overthrowing another's.
+
+Once this secret of all three forms of debate has been settled, an impartial assembly may discover an objection already at the second turn. Nevertheless the procedure may allow the participants to proceed as far as six successive turns, to promote vigilance on both sides. “No further occasion for restraint” means that until those exchanges have taken place, the arbiters may not yet have the appropriate occasion for a definitive intervention.
+
+There are two principal starting conditions: an exchange introduced by a sound proof, and one introduced by an unsound proof. The impartial adjudicators must be able to declare the fault of failing to challenge something that should have been challenged (*paryanuyojyopekṣaṇa*). If both disputants are at fault, they must not name only one person's defect, for that would compromise impartiality.
+
+In an exchange initiated by sound proof, the original proponent is not at fault. If the opponent replies with a defective answer in the second turn, it is the opponent who is at fault. If the original proponent then adopts a defective statement in the third, he incurs the further fault of neglecting to challenge a defective answer; this is the appropriate occasion for the arbiters to speak. Suppose instead that they wait for the opponent to offer a sound response, but he again speaks incorrectly: a fourth turn results. They then await a proper response from the original proponent, but he too speaks incorrectly: a fifth turn results. Finally, should the two speakers become silent and expect a question from the presiding judge, while the judge fails to ask one, the outcome becomes mere irrelevant talk at the sixth stage.
+
+Thus an exchange starting from a sound proof allows the analysis of six turns. An exchange starting from an unsound proof has only five relevant stages, since failure to challenge what ought to have been challenged arises already in the second turn. It is reasonable for the arbiters to intervene according to this six-turn or five-turn scheme. Thus concludes the account of the possibility of *ṣaṭpakṣī* (66).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 66 — The transition from inference to verbal testimony**
+
+The examination of inferential knowledge and its use in debate having been completed, the author turns to cognition arising from language. The first question is whether verbal cognition is a distinct means of knowledge or merely another form of inference. One might suggest that, after hearing a sentence, the listener infers what the speaker knows or intends, and thereby obtains the meaning. But in ordinary verbal comprehension, the meaning is immediately presented through the established capacities of the words and their construction, without the listener's first undertaking a separate inference about the speaker.
+
+The subject of verbal cognition may be something never previously understood by that hearer. In that case the listener has no independently established pervasion by which the heard words, considered as inferential signs, necessarily establish that subject matter. The signifying relation between a word and what it conveys is different from the invariable concomitance used in inference. The one makes verbal understanding possible, while the other serves the acquisition of inferential knowledge.
+
+Further, a listener may understand words even without knowing the proposed personal signs from which another's mental state is to be inferred. The difficulty becomes decisive with the Veda, traditionally acknowledged as not authored by a finite person. If verbal knowledge required inference from the state of a speaking mind, how could scriptural testimony possess authority where no such human speaker is admitted? Accordingly verbal cognition is not reducible to an inference of the speaker's knowledge. It is a distinct kind of knowledge.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.66 — The conclusion of regulated debate**
+
+**Sanskrit mūla**
+
+> यस्मिन् मानप्रवृत्तिः तदिदमशरणैः अभ्युपेत्यं हि सर्वैः  
+> व्याघातो यत्र दृष्टः तदपि न शरणं साधने दूषणे वा ।  
+> इत्थं सिद्धे कथानां रहसि कथकयोः सावधानत्व भूम्ने  
+> षट्पक्ष्यन्तासदुक्तिः परिषदनुमता रुद्धरोधावकाशा ॥ ६६ ॥
+
+**English translation of the verse**
+
+Whatever matter is established by the operation of a valid means of knowledge must indeed be accepted by all who have no other refuge. Whatever is seen to involve contradiction cannot serve as support either in establishing a thesis or in refuting one. With this secret of disputation thus settled, the assembly permits objectionable statements up to the limit of the six turns (*ṣaṭpakṣī*), in order to heighten the vigilance of the two disputants and to defer the occasion for terminating the debate.
+
+**English translation of the commentary**
+
+This is the final verse of the section on inference. Here Svāmi explains the manner in which a debate is brought to its conclusion.
+
+The anvaya is as follows. In whatever matter there is the operation of a pramāṇa, that matter must be accepted by all members of the assembly who have no other legitimate refuge. Wherever contradiction is perceived by the neutral adjudicator, that contradictory statement is not a valid support either for establishing one's own side or for criticizing the opponent. When this inner principle of regulated controversy has been established, the convention called *ṣaṭpakṣī*—allowing objectionable or defective statements up to six turns—is admitted by the assembly conducting a victory-oriented debate, so that the vigilance of the two disputants may be increased and the point at which the debate is terminated may be postponed.
+
+Debates are undertaken for ascertainment of truth. Such truth-directed debate is *vāda*. Debate undertaken for victory is called *jalpa*. In vāda the participants do not knowingly employ false or defective reasons, because the purpose is to know reality. In jalpa, by contrast, a disputant may knowingly resort to defective reasoning because his governing aim is somehow to secure victory. Jalpa operates in two ways: for establishing one's own position, and for refuting the opponent's position.
+
+If one of the two disputants commits an error—for example, gives an incorrect reply, fails to answer, or intentionally gives the opponent's sentence a different meaning—the moderator or panel of moderators could in principle point it out immediately and declare that disputant defeated. Yet, in order to improve the disputant's care and attention, this is not always done immediately. Three opportunities are allowed to each disputant. Taken together, the two sides therefore receive six opportunities; this convention is called **षट्पक्षी — ṣaṭpakṣī**.
+
+If both disputants repeatedly commit errors, the assembly may disperse without a definite judgment. If one corrects his errors and proceeds properly while the other fails to do so, the former is adjudged the victor. Wherever a valid pramāṇa operates, everyone is obliged to accept what it establishes.
+
+If the moderator recognizes a defect such as a *jāti* in a statement of the proponent or respondent but the opposing disputant does not himself perceive it, the moderator need not immediately point it out. The assembly in question is, after all, one organized for victory. Nor may the moderator simply decide the truth or falsity of the entire matter merely on the basis of that unnoticed fault. The elders approve allowing the disputation to proceed up to the six turns. If, however, no defective replies such as *jāti* occur, the debate may be concluded even before all six turns have elapsed. The detailed regulations are to be learned from works such as the *Nyāyapariśuddhi*.
+</details>

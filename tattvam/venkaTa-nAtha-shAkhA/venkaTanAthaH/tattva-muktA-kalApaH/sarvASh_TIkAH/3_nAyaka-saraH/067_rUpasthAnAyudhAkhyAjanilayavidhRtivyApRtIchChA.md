@@ -293,3 +293,92 @@ title = "067 रूपस्थानायुधाख्याजनिलय�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.212. Nāyaka-sara, verse 67**
+
+**Mūla — Devanāgarī**
+
+> ये तु मन्यन्ते - परस्य ब्रह्मणो विग्रहादिषु विधिनिषेधौ दृश्येते, तत्र निषेधप्राबल्याद्विधीनामन्यार्थत्वम् इति, तान् प्रत्याह - रूपेति ॥ विषयद्वैतं - विषयभेदः । तेन विधिनिषेधौ शाम्यद्विरोधौ । ततः किमित्यत्राह - इत्थमिति । इत्थंभूते - आलम्भादिवद्विशेषविधिसिद्धावित्यर्थः । एवमनभ्युपगमेऽतिप्रसङ्ग इति भावः । विधिनिषेधयोरत्र विषयभेदं विवृण्वन् तस्यैकश्रुतिपठितत्वेन न्यायनिरपेक्षप्र(?)सिद्धिमप्याह - कल्याणैरिति । एतेनापच्छेदन्यायस्यात्र दूरनिरस्तत्वं सूच्यते ॥ ६७ ॥
+
+**Translation of the verse**
+
+Concerning the universal support, both affirmations and negations are found regarding form, location, weapons, name, abode, bearing, action, desire, qualities, and the like. Because their subjects are distinct, they are freed from mutual contradiction. When the affirmation applies in its appropriate specific sense, an unqualified negation cannot overthrow it. In a single scriptural passage He is described as united with auspicious qualities and free from their opposites.
+
+**Translation of Vedānta Deśika's commentary**
+
+Some maintain that scriptural texts both affirm and deny Brahman's form and related attributes; on their view the negations are stronger, so affirmative declarations must be interpreted as having some other purpose. The author replies by indicating that the two classes of statement have **different subject matters**. An affirmation of divine form and a negation of a mundane or limiting form are not inconsistent when the intended properties differ. This resolves the apparent contradiction.
+
+The author then explains why a negation does not override a specific affirmation. Where a form or another attribute has been established through special affirmative testimony—just as a special circumstance may specify the sense of “support” or “substrate”—a general negative expression still has its own proper scope and need not erase the more specific teaching. Otherwise a limitless range of valid specific injunctions would be nullified by broadly worded negations.
+
+The passage itself makes the intended distinction explicit: “with auspicious [qualities]” and free from what is opposed to them. Thus the affirmation of auspicious qualities and the denial of their opposites occur within **the same scriptural utterance**. Their distinct reference is not a forced solution devised through independent logic but is available from the very wording of revelation. For this reason the alleged principle that a later negation overrides an earlier affirmation is even further removed from the present case. Thus ends the reconciliation of positive and negative scriptural descriptions of the divine form (verse 67).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 67 — Reconciling the statements that deny and affirm the Lord's form**
+
+The commentary considers the declaration of the *Jitante* hymn:
+
+> **न ते रूपं न चाकारो नायुधानि न चास्पदम्।** [Standardized from the Kannada quotation; confirm the exact textual recension.]
+>
+> You have no form, no bodily configuration, no weapons, and no fixed dwelling.
+
+How is this to be reconciled with the numerous texts positively describing the Lord's form, place, weapons, name, creative activity, dissolution and preservation of the universe, will and divine qualities? The answer is that the **subjects qualified by affirmation and negation differ**. Statements of negation deny the presence of ordinary material shape, worldly dependency, imperfection and the defects that characterize mundane bodies. Statements of affirmation teach the Lord's positive, auspicious divine attributes. When the range of each kind of statement is properly identified, there is no contradiction.
+
+A negating sentence whose meaning can be established in a harmonious manner does not cancel an affirmative sentence. In the same Vedic literature one finds expressions such as “without qualities” and “possessed of qualities, all-knowing,” and also the juxtaposition:
+
+> **अजायमानो बहुधा विजायते।**
+>
+> Although unborn, he appears or is born in many ways.
+
+In such instances the affirmative teaching concerns the Lord's divine and auspicious qualities, while the negation excludes finite, material qualities and the defects belonging to them. The contrast is necessary even within a single sentence: the Lord's not being born through a karma-produced bodily process is consistent with his appearing in many forms of his own accord.
+
+The commentator adds a comparison with ritual hermeneutics. A general prohibition of injury, “one should not injure,” must be interpreted together with a specific Vedic prescription concerning a sacrificial victim. The opponent himself does not claim that the general rule makes the specific injunction devoid of meaning. Equally, statements negating common material limitations of the Supreme should not be used to cancel Vedic affirmations of his divine qualities and form. To insist upon such cancellation only when the Lord's qualities are discussed would be arbitrary. Thus the two classes of revelation remain authoritative and mutually consistent.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.67 — Scriptural affirmations and negations concerning the Lord do not conflict**
+
+**Sanskrit mūla**
+
+> रूपस्थाना युधाख्याजनिलयविधृतिव्यापृतीच्छागुणादेः  
+> विश्वाधारे निषेधो विधिरपि विषयद्वैतशाम्यारोधौ ।  
+> इत्थंभूते निषेधः क्वचिदपि न विधिं बाधते सावकाशः  
+> कल्याणैरस्य योगः तदितरविरहोऽप्येकवाक्यश्रुतौ च ॥ ६७ ॥
+
+**English translation of the verse**
+
+With respect to the Support of the universe, scripture both denies and affirms form, abode, weapons, name, birth, dissolution, sustaining activity, action, will, qualities, and the like; the apparent opposition is removed because the objects intended by the two kinds of statements are different. A negation that has such a proper scope does not anywhere cancel the corresponding affirmation. Indeed, in a single scriptural sentence His possession of auspicious qualities and His freedom from their opposites are both taught.
+
+**English translation of the commentary**
+
+In the previous verse Svāmi showed by reasoning that there is no fault in admitting weapons, ornaments, and the like for Bhagavān. In this verse he shows that there is no contradiction between scriptural passages that teach Bhagavān's body and other attributes and those that negate such things.
+
+The terms enumerated in the verse include form, abode such as Śrī Vaikuṇṭha, weapons, names, birth, death or dissolution, support of the universe, activities, resolve, auspicious qualities, and so forth. In connection with the Supreme Self, scripture contains both affirmations and negations of such things. These do not conflict because their intended objects are different.
+
+Strictly speaking, one should not say that a negative sentence itself “sublates” an affirmative sentence, as though there were a relation of sublator and sublated between scriptural passages. Rather, the cognition produced by the negative sentence does not invalidate the cognition produced by the affirmative passage. In the expression *sāvakāśaḥ niṣedhaḥ*, “a negation having a legitimate scope,” the word *niṣedha* denotes a negative sentence; similarly, *vidhi* in the verse denotes the affirmative sentence.
+
+Statements saying that Bhagavān has no form and the like do not negate statements teaching that He has them. The negative passages can be understood as denying forms and other attributes that arise through connection with material prakṛti. With that interpretation they do not conflict with the affirmative passages.
+
+Thus bodies and other conditions produced through merit and demerit are denied in Bhagavān. Since this meaning is available without conflict with the affirmative texts, the negative passages are *sāvakāśa*: they have a proper and non-destructive scope.
+
+The same point is illustrated by a single scriptural passage. Scripture says:
+
+> एष आत्मा अपहतपाप्मा ... सत्यकामः सत्यसंकल्पः ।
+
+“This Self is free from evil ... whose desires are true and whose resolves are true.”
+
+In that very passage, the expressions *satyakāmaḥ* and *satyasaṅkalpaḥ* teach auspicious qualities. The same passage also says:
+
+> अपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः ।
+
+“He is free from evil, free from old age, free from death, free from sorrow, free from hunger, and free from thirst.”
+
+These terms deny qualities other than auspicious qualities. Thus even within one sentence-group scripture both affirms auspicious attributes and denies undesirable ones. Following this model, the apparently opposed passages elsewhere in the Veda should likewise be reconciled. It is improper to use some Vedic passages to deny the characteristics of Bhagavān that other Vedic passages positively teach.
+</details>

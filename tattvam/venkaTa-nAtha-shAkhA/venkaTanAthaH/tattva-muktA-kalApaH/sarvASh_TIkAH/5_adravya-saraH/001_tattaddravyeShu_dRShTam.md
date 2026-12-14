@@ -222,3 +222,78 @@ title = "001 तत्तद्द्रव्येषु दृष्टम्
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.361. Guṇa-sara, verse 1**
+
+**Mūla — Devanāgarī**
+
+> तत्तद्द्रव्येषु दृष्टं नियतिमदपृथक्सिद्धमद्रव्यजातं  
+> तद्वद्विश्वं परस्य व्यवधिनियमनान्न स्वरूपेऽस्य दोषः ।  
+> इत्थं निर्धार्य भाव्ये भगवति विविधोदाहृतिव्यक्तिसिद्ध्यै  
+> निर्बाधान् द्रव्यधर्मान्निरनुगतिगलद्दुर्नयान्निर्णयामः ॥ १ ॥
+
+**Translation of the verse**
+Classes of non-substantial properties are seen to be fixed in their respective substances and to be inseparably established in them. In the same way, the universe is inseparably dependent on the Supreme Lord; because modifications belong to what qualifies him through the relevant intervening substances, defects do not affect his essential nature. Having established this concerning the Lord who is to be contemplated, we shall distinguish the unobstructed properties of substances in order to make these relations clear through varied illustrations and to expose defective reasoning that lacks the required concomitance.
+
+**Translation of Vedānta Deśika's commentary**
+Having thus examined the group of substances, the author proposes to examine **non-substances** (*adravya*) and indicates the principal purpose of that examination by beginning “In those several substances.” The properties observed in their several bearers are “fixed” in this sense: whatever attribute is proper to a given substance occurs precisely in the bearer appropriate to it. These are the classes of non-substances, each of them **inseparably established** (*apṛthaksiddha*) in the substance that supports it.
+
+In the same manner, the entire universe is inseparably established in relation to the Supreme Lord. Because alterations and similar features belong to that which qualifies the Lord **through the interposition of its own substantive bearer**, such changes are not defects of the essential nature of God himself. The phrase “through delimitation by the intervening substances” indicates just this structure: the mutable world qualifies the Lord through its dependence upon him, while its mutations do not become mutations of his intrinsic nature.
+
+Once that point has been determined concerning the Lord who is the object of meditation, it becomes appropriate to examine the reliable attributes of substances in detail. “Unobstructed” means established through a genuine means of knowledge and not refuted by any conflicting evidence. These discriminations enable the relation between bearer and attribute to be made clear through many distinct examples. As for the opponent's faulty arguments, they collapse through lack of **universal concomitance** (*vyāpti*). The verse's expression concerning the absence of pervasion refers precisely to that deficiency. Thus concludes the statement of the principal purpose of the investigation of non-substances (1).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 1: Why inseparable attributes must be examined**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> तत्तद्द्रव्येषु दृष्टं नियतिमदपृथक्सिद्धमद्रव्यजातं तद्वद्विश्वं परस्य व्यवधिनियमनान्न स्वरूपेऽस्य दोषः ।  
+> इत्थं निर्धार्य भाव्ये भगवति विविधोदाहृतिव्यक्तिसिद्ध्यै निर्बाधान् द्रव्यधर्मान्निरनुगतिगलद्दुर्नयान्निर्णयामः ॥ १ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** The kinds of non-substance seen in individual substances have definite characteristics and cannot exist apart from their substrates. In the same way, the universe depends on the Supreme, without thereby producing a defect in his essential nature. With this established, we shall investigate the unobjectionable attributes of substances by examples, rejecting theories that deny such relations.
+
+
+The exposition turns next to *adravya*, those categories which are not substances. Things such as color and taste are known to inhere in particular substances, not to stand independently. Their existence and their dependence upon their appropriate supports are established in everyone's experience. The investigation of them also serves a theological purpose. Just as colors and similar properties are inseparably connected with the substances in which they are found, the universe is inseparably connected with the Supreme Lord.
+
+**Objection.** If the world is thus inseparable from the Lord, then its faults and imperfections must become faults of the divine nature. **Reply.** There is an intervening order of dependence. The particular limitations and defects belong to conscious and insentient beings, not to the Lord's intrinsic nature. In the example of the embodied individual, childhood and old age are spoken of in relation to a person, yet these changes directly concern the body and not the essential nature of the self. Similarly, the defects observable in the cosmic body are restricted to their proper seats. They are not transferred to Brahman's essential nature by virtue of inseparability.
+
+The examination of non-substances will establish this point by presenting illustrations of the relation between what is qualified and what qualifies it. It will scrutinize rival reasons for denying the reality of attributes and show why such arguments fail. The analysis brings two gains: an array of familiar analogies for the intimate relationship of universe and Supreme, and the confirmation that Brahman is actually possessed of determinate, meaningful qualifications, not an utterly unqualified entity.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.1 — Why the non-substances must be examined**
+
+**Sanskrit mūla**
+
+> तत्तद् द्रव्येषु दृष्टं तनयतिमदपृथक्सिद्धमद्रव्यजातम्  
+> तद्वत् विश्वं परस्य, व्यवधिनियमनान्न स्वरूपेऽस्य दोषः ।  
+> इत्थं निर्धार्य भाव्ये भगवति विविधोदाहृतिव्यक्तिसिद्ध्यै  
+> निर्बाधान् द्रव्यधर्मान् निरनुगतिगलद् दुर्नयान् निर्णयामः ॥ १ ॥
+
+**English translation of the verse**
+
+The class of non-substances is observed to be inseparably established in the corresponding substances according to a fixed order. In just this way the universe is inseparably established in the Supreme; because His governance operates through intervening substances, no defect or modification reaches His essential nature. Having determined the matter thus, we shall establish the unobstructed attributes of substances, so that the various modes under which Bhagavān is to be contemplated may be distinctly understood, while defective rival reasonings collapse for want of true pervasion.
+
+**English translation of the commentary**
+
+In the preceding four sāras Svāmi established the substances - insentient reality, the sentient self, and Īśvara. In this sāra he explains the *adravyas*, the non-substantial entities that reside in substances. This opening verse states the purpose of examining them.
+
+**Syntactical explanation.** **अद्रव्यजातम्**, the class of non-substances, is **तत्तद्द्रव्येषु**, in the appropriate respective substances, **नियतिमत्**, according to a definite restriction, and **अपृथक्सिद्धं दृष्टम्**, is observed to be inseparably established. **तद्वत्**, in the same manner, **विश्वम्**, the universe, is **परस्य**, inseparably established in the Supreme Lord. Since His governance of these attributes occurs **व्यवधिनियमनात्**, through the mediation of the substances in which they reside, **अस्य स्वरूपे दोषः न**, no change or defect is admitted in His own essential nature. Having determined in this way that the Lord is the support of all things either directly or through substances, Svāmi says: **भाव्ये भगवति**, with respect to Bhagavān who is to be contemplated, **विविधोदाहृतिव्यक्तिसिद्ध्यै**, in order to determine distinctly the diverse modes and attributes presented for contemplation, **निर्बाधान् द्रव्यधर्मान् निर्णयामः**, we shall establish the properties of substances that are supported by valid means of knowledge; the bad arguments of opponents fall away because they lack genuine invariable concomitance.
+
+There are many non-substances, and their existence is established in ordinary experience. They cannot therefore be dismissed as unreal. They occur inseparably in their respective substances according to an order: a given attribute resides only where it is appropriate for it to reside. This is the restriction indicated in the verse.
+
+Just as an attribute is inseparable from its substantive bearer, the world is inseparable from Bhagavān. By *adravya* here one means such properties as color, taste, and so forth. These do not qualify Bhagavān directly; they are related to Him through the substances that constitute His body. Thus there is no contradiction with the śruti:
+
+> अशब्दमस्पर्शमरूपमव्ययम्
+
+“Soundless, touchless, formless, undecaying.”
+
+The transformations that belong to material things are not admitted as direct modifications of Bhagavān's essential nature. Once it is understood that His status as the support of all may obtain directly in some cases and through substances in others, the need to explain the non-substances becomes clear. Bhagavān is the object of contemplation, and different meditations present Him under different qualifying modes. These modes include attributes; therefore they must be properly understood. Svāmi accordingly undertakes to establish those properties on the basis of undefeated pramāṇas and to show why contrary reasonings fail.
+</details>

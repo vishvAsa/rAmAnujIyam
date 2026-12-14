@@ -722,3 +722,90 @@ title = "046 साध्ये सत्येतरत्वे"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.191. Nāyaka-sara, verse 46**
+
+**Mūla — Devanāgarī**
+
+> साध्ये सत्येतरत्वे कथित इह भवेत् स्वस्य हि स्वान्यभावो  
+> नान्यत्सत्यं तु दृष्टं तदवधिकभिदासाधने चेष्टसिद्धिः ।  
+> सत्यत्वं चेन्निषेध्यं प्रसजति दहनेऽप्युष्णताया निषेधस्साध्यं त्वक्षाद्यबाध्यं यदि किमपि परं तेन न व्याप्तिसिद्धिः ॥ ४६ ॥
+
+**Translation of the verse**
+
+If the proposed conclusion is merely that the world is other than some true thing, then a thing's difference from itself must be faced, while no separate, unqualified “truth” has been established. If it is difference from Brahman that is to be proved, the conclusion is already accepted by us. If the conclusion is the absence of truth, it would entail denying heat even in fire. And if what is to be denied is some higher truth inaccessible to perception and the other ordinary means, no universal concomitance with that conclusion can be established.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author examines the intended meaning of “unreal” by showing that none of its proposed interpretations survives examination. Is the opponent trying to prove difference from **some** real thing or difference from **every** real thing? In the first case he merely proves something already established, because real things such as earth and the other elements are different from one another. In the second case every thing, being itself included under the expression “real,” is declared different even from itself. That is contradictory: being that thing and not being that thing cannot both belong to one and the same subject. Otherwise, how could the opponent escape the doctrine of manifold, incompatible predications which he condemns in the Jains?
+
+An objection follows: “We do not seek to prove mere difference among the disputed things in respect of their empirical reality. There exists something absolutely real without any attributed distinctions whatsoever; our claim is only their difference from that.” The response is “no other truth.” Nothing entirely devoid of distinguishing features has been established through perception or any other means of knowledge as the absolutely real. Nor does such an entity reveal itself spontaneously in that manner, as the opponent's own inward experience makes evident.
+
+The opponent observes that Vedānta Deśika too accepts Brahman as truly real; why then criticize a proof that the world differs from it? The verse responds: “if [the difference] is measured by that.” We do not profess that the world is numerically **identical** with Brahman in the manner of a position tinged with Jain doctrine. Establishing that the world differs from Brahman would therefore establish what we ourselves desire.
+
+Perhaps *mithyā* means “devoid of reality.” This leads to a condemnation applicable to the example itself, expressed by “it would entail ...”. What sort of reality is negated: apparent (*prātibhāsika*), empirical (*vyāvahārika*), or absolute (*pāramārthika*)? Negating the first simply attacks what the adversary does not assert. The second and third remain. If empirical reality is denied, the opponent denies its existence precisely in the sphere and sense in which he himself accepts it. That would merit defeat for having employed a reason contradicted by the recognized facts (*kālātīta*) and for abandoning his own position (*apasiddhānta*). Moreover he already treats empirical reality as itself unreal, so by denying an unreal “reality” he has only affirmed what the opposing party finds acceptable.
+
+He may instead intend denial of another, absolute kind of reality. The verse presents the reply with “if the conclusion ... is something higher.” The expression “but” marks the rejection of precisely the opponent's desired distinction. Absolute reality would have to be something other than what people encounter through perception; its absence in worldly things would similarly lie beyond perception and hence would not, he supposes, be liable to contradiction by everyday evidence. The author answers “no concomitance.” Through what means is absolute reality known—through empirical evidence, or through an absolutely real means of knowledge? If the former, the same evidence establishes the world's own reality, and there is no ground to accept its testimony in one case while discarding it in the other. If the latter, the opponent abandons his declared position, and an empirical means of knowledge cannot establish a universal relation involving the **absence** of a reality admittedly inaccessible to it. Attempting to establish that relation by an absolute means of knowledge repeats the inconsistency.
+
+The illustrative instance, “silver appearing in a shell,” is itself ambiguous. What precisely is denoted by that expression? (1) A glittering substance apparently apprehended as the bearer of silverhood or as identical with silver; (2) silverhood apparently inhering in that thing; (3) silver as it appears under the presentation “this”; (4) a relation connecting the thing and silverhood; (5) identity with silverhood; (6) an absolutely nonexistent object conceived through alternatives as the exclusion of everything else; (7) a specific configuration of awareness resembling silver; (8) a modification of consciousness, conditioned by the shell and generated by ignorance; (9) merely some object to which the everyday expression “shell-silver” applies; or some related construction?
+
+In the first four cases the opponent would have to allow that the object of an erroneous cognition is something apprehended **otherwise than it is** (*anyathā-khyāti*). In such cases, unconditioned unreality has not been observed. If only unreality under qualifying conditions is being proved, the conclusion is already accepted: anything can, under an added condition involving another place, time, or object, be mistaken for something else. The fifth and sixth cannot serve as examples, since the relevant identity or exclusion may be properly characterized in its **own** place, whereas the opponent cannot invoke their residence in the shell, which we deny. The seventh fails for the same reason; allowing the same status to all empirically real things would also be required. Nor will the eighth serve: the mode of an actual awareness cannot simply be unreal, whether it is apprehended as distinct or nondistinct from that awareness; and what has not been established cannot serve as an example without licensing unlimited arbitrary claims. Saying that in an erroneous cognition both the cognition and its apparent mode are unreal will not do: their alleged sublation has not been demonstrated, and the opposing party does not concede the proposition. The ninth type of hypothesis, requiring an indescribable production, is entirely unestablished, and such production will itself be refuted. Finally, taking only the object of everyday transactions concerning shell-silver leaves some genuine shell or associated thing as the referent, according to what the speaker intends; otherwise the expression has no more meaning than a mere sequence of letters. The example would then lack an independent subject of the required kind.
+
+Thus no interpretation succeeds in establishing the universal concomitance essential to the inference (verse 46).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 46 — What precisely is the 'unreality' being inferred? (scans 233–234)**
+
+The author analyzes several proposed definitions of *mithyātva*, the property inferred by the opponent. **First**, does “unreal” simply mean **different from what is true**? If every object is different from every true object, the statement threatens to make a thing different from itself, for an established true thing must be included among the true objects with which the comparison is made. Such universal self-difference is impossible.
+
+Perhaps “different from the real” is restricted to **different from the Supreme reality**. But this distinction between the world and the Supreme is not the same as the world's unreality. The accepted doctrine itself distinguishes dependent selves and matter from their supreme ruler without denying their reality, so an inference establishing merely **difference from Brahman** would prove something the critic already accepts. Furthermore, if the nondualist declines any independently established experience of the allegedly absolutely real Brahman, he has not shown how his chosen comparison can be fixed in the way required by the proposed inference.
+
+**Second**, perhaps unreality means **the absence of the property of truth** from the world. But if the truth thereby denied is the reality known through the ordinary means of knowledge, the inference flatly contradicts perception; one could with equal arbitrariness deny the heat of fire in opposition to direct experience. If it means an entirely different, **transcendent 'reality' immune to perceptual standards**, the proponent has not established a correlation between that unfamiliar property and the mark of visibility. There is no observed universal relation that whatever is cognized cannot have the reality in question.
+
+Thus each definition leaves the inference defective: it either asserts impossible self-difference, proves an innocuous distinction already accepted, contradicts established perception, or invokes a property for which the necessary invariable connection has not been demonstrated. Verse 46 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.46 — “Falsity” cannot be defined as mere difference from reality or absence of reality**
+
+**Sanskrit mūla**
+
+> साध्ये सत्येतरत्वे कथित इह भवेत् स्वस्य हि स्वान्यभावः  
+> नान्यत् सत्यं तु दृष्टं तदवधिकभिदासाधने चेष्टसिद्धिः ।  
+> सत्यत्वं चेत् निषेध्यम् प्रसजति दहनेऽप्युष्णताया निषेधः  
+> साध्यं त्वक्षाद्यबाध्यं यदि किमपि परं तेन न व्याप्तिसिद्धिः ॥ ४६ ॥
+
+**English translation of the verse**
+
+If “being other than the real” is proposed as the probandum, then one would have to establish even a thing's difference from itself if “the real” includes all that is real; while no distinct ultimate reality of the kind you posit is independently observed. If only difference from Brahman is meant, that is precisely what we accept. If reality itself is what is to be negated, then by the same license one might negate heat in fire. And if what is denied is some special “ultimate reality” immune to perception and other means of knowledge, there is no established pervasion connecting your reason with its absence.
+
+**English translation of the commentary**
+
+The preceding verse established that the world cannot be proved false by inference. This verse, and the next several verses, show that the proposed *sādhya*—“falsity” itself—cannot be given a coherent definition.
+
+Is *mithyātva* the property of being different from what is real, or is it the absence of reality?
+
+Suppose “difference from the real” is the probandum. If this means difference from all real things collectively, then every individual thing included among those real things would have to be different even from itself, because the totality designated by “the real” includes it. That is impossible.
+
+If it means difference from some particular real thing, the inference merely proves what is already known. A cloth is different from a real pot, a pot from a real cloth, and so forth. Since individual pots and cloths are themselves included in the world that serves as the subject, this yields only *siddhasādhana*.
+
+The Advaitin replies that what is intended is not difference from empirical realities, but difference from the one *paramārtha-satya*, Brahman. Advaitins distinguish three levels of reality: *prātibhāsika-satya*, what exists only for an erroneous appearance, such as silver seen in a shell; *vyāvahārika-satya*, what remains effective in ordinary transactions, such as pots; and *paramārtha-satya*, Brahman, which is never sublated.
+
+But the nirviśeṣa Brahman posited by the Advaitin, stripped of every characteristic, is not independently established by the accepted means of knowledge in the form required for this inference. More importantly, if the *sādhya* is merely “difference from Brahman,” that difference is precisely what Viśiṣṭādvaita accepts. The inference would therefore establish the Siddhāntin's own position rather than the world's unreality.
+
+Perhaps falsity means the absence of reality. But which reality is being denied? It cannot be *prātibhāsika-sattā*, since Advaitins themselves deny that ordinary worldly objects have merely illusory reality, and the example of illusory silver possesses precisely such a status. It cannot coherently be the absence of *vyāvahārika-sattā* either, because the Advaitin explicitly admits that the world has empirical reality; denying it would actually move the world toward genuine non-existence rather than the intended intermediate status.
+
+The intended denial must therefore be the absence of *paramārtha-sattā*. Yet no established universal relation (*vyāpti*) has been shown between the reason “being cognized” and the absence of this special ultimate reality. Without such a pervasion the inference fails.
+
+The phrase about fire makes the general point vivid. Reality is as directly established for the experienced world as heat is established for fire. If one is permitted simply to negate the world's experienced reality despite the relevant means of knowledge, the same arbitrary procedure could negate the heat of fire. That is not legitimate reasoning.
+
+The commentary also observes that the Advaitin's example, “silver in a shell,” can itself be questioned in numerous ways as to what exactly is being designated by the expression *śuktirūpya*. Svāmi is said to analyze it through ten possible interpretations and show that none supplies the required example. Without a proper example, the inference fails in yet another way.
+</details>

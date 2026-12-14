@@ -330,3 +330,75 @@ title = "111 मृत्स्वर्णादिप्रसूते भव
 तथा जाताव् अपि [[सकर|सङ्करः]] स्वीकार्य इत्य् [[अर्थ|अर्थः]] ॥  
 इति [अ]परापर-जाति-समावेश-[[सभवः|सम्भवः]] ॥ १११ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.471. Guṇa-sara, verse 111**
+
+**Mūla — Devanāgarī**
+
+> मृत्स्वर्णादिप्रसूते भवति हि घटधीर्नान्यदन्यद् घटत्वं  
+> नैकं बाध्यं समत्वात्तदिह परिहृतिः कुत्रचित्क्वापि योगः ।  
+> पारापर्यं विरोधः परिहरणसमावेशनं चास्त्युपाधौ  
+> तुल्यं चातिप्रसङ्गादिकमिति न यथादृष्टभङ्गः क्वचित्स्यात् ॥ १११ ॥
+
+**Translation of the verse**
+A cognition of “pot” arises both from earthen and from golden vessels. Potness is not a different universal in each, nor can one common potness be rejected in either without an unequal standard. In some instances universals exclude one another, in others they coexist. Hierarchy, opposition, exclusion, and interpenetration are all found in qualifying conditions too; their occurrence does not authorize denying what is observed.
+
+**Translation of Vedānta Deśika's commentary**
+The preceding discussion admitted that classifications can overlap; he now defends this in the case of universals (*jāti*). Some logicians propose a rigid rule: universals related as superior and subordinate may coexist, but mutually excluding universals do not, and an overlap contrary to that hierarchy must be eliminated. Applied to a golden pot, their convention threatens to deny potness to the golden vessel because gold belongs to the class of fiery substances whereas clay is earthy. But the evidence for a universal is recurring, uniform cognition. The awareness and expression “pot” occurs for a golden vessel as surely as for an earthen vessel. One cannot therefore say that the potness of the earthen pot is different from the potness of the golden pot, since this contradicts precisely the unified awareness offered as evidence of a universal. One cannot simply reject potness in one: rejecting it in the earthen pot would contradict the opponent's own accepted example, while rejecting it in the golden pot would conflict with the equal occurrence of the relevant cognition and ordinary designation. Prevalence of earthen pots in one country does not determine the universal's primary extension; in another land golden vessels could be the commonest. The appropriate approach is to acknowledge that earthness and potness coexist in clay pots, while potness occurs without earthness in golden pots. This does not entail that cowhood and horseness must coexist: their exclusion is likewise established by actual evidence. Thus some universals, like being and potness, occur in a superior–subordinate relation; others, like cowhood and horseness, are mutually opposed; still others overlap in some subjects and not in others, like earthness and potness. Similar overlapping of temporary or dependent qualifying conditions is already admitted by opponents on the ground of observation. The same appeal to what is observed must be allowed for universals. One should not distort established cognition to protect a preconceived taxonomy.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 111 — The alleged defect of overlapping universals**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> मृत्स्वर्णादिप्रसूते भवति हि घटधीर्नान्यदन्यद् घटत्वं नैकं बाध्यं समत्वात्तदिह परिहृतिः कुत्रचित्क्वापि योगः । पारापर्यं विरोधः परिहरणसमावेशनं चास्त्युपाधौ तुल्यं चातिप्रसङ्गादिकमिति न यथादृष्टभङ्गः क्वचित्स्यात् ॥ १११ ॥
+
+**English translation of the root verse:** The understanding of a pot arises with respect to products of clay and other suitable materials. That does not require that pot-ness be either an entirely separate universal or a bare undifferentiated identity. Conditions of restriction, inclusion, opposition, and relevant relations explain the judgments. Similar alleged overextensions can be answered through those conditions, without abandoning what experience actually shows.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+The exposition turns to universals (*jāti*). The logicians often criticize universal properties that overlap without one containing the other, calling this *saṅkara*. Yet a pot made from clay and a pot made from gold are both intelligibly described as pots, while earthiness belongs to some pots and not to others. Conversely there are earthy objects that are not pots. The judgments of potness and earthiness therefore intersect without standing in strict inclusion.
+
+The opponent could claim that the potness of the golden pot differs from the potness of the clay pot, but their shared recognition and usage provide no proof of two unrelated potnesses. Nor can either potness be rejected without contradicting the observed common classification. Cases of mutually excluding kinds also occur, as pot and cloth, while other classifications stand as broader and narrower, and still others overlap. The possible relations should be understood through the objects themselves.
+
+The same kinds of overlap, exclusion, and inclusion occur among conventional limiting conditions (*upādhi*) accepted by the opponent. Merely invoking these formal relations as defects in universals therefore lacks force. The point is not that any proposed category may be combined with any other at whim: experience remains the measure of where combinations do and do not occur.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.111 — Overlap does not disqualify a universal**
+
+**Sanskrit mūla**
+
+> मृत्स्वर्णादिप्रसूते भवति हि घटधीर्नान्यदन्यद् घटत्वं  
+> नैकं बाध्यं समत्वात् तदिह परिहृति: कुत्रचित् क्वापि योगः ।  
+> पारापर्य्यं विरोधः परिहरणसमावेशनञ्चास्त्युपाधौ  
+> तुल्यञ्चातिप्रसङ्गादिकमिति न यथादृष्टभङ्गः क्वचित् स्यात् ॥ १११ ॥
+
+**English translation of the verse**
+
+The cognition “pot” arises equally with respect to pots made of clay, gold, and the like; the potness in each is therefore not to be split into distinct potnesses merely to avoid overlap. Some properties are found apart, while others coexist in one locus. Even among admitted *upādhis* there are relations of wider and narrower extension, mutual exclusion, separation, and coexistence. The same alleged overextension can be raised there as well. Hence what is established by experience should nowhere be rejected merely on account of such overlap.
+
+**English translation of the commentary**
+
+The preceding verse mentioned the intermixture or overlap (*saṅkara*) found in the classifications proposed by the logicians. Here Svāmi explains that *saṅkara* is not in itself a defect that destroys the status of a universal (*jāti*). The logicians sometimes treat overlap as a defect of a proposed universal; this restriction is rejected.
+
+A pot may be made of gold and another of clay. In both cases everyone has the same cognition, “this is a pot.” In a golden pot, goldness and potness coexist. Goldness is also present in ornaments that are not pots, while potness is also present in clay pots that are not golden. Thus the two properties overlap in the golden pot.
+
+One might therefore say that potness cannot be a genuine universal because it intersects with goldness. Some Naiyāyikas answer by claiming that the potness in a golden pot and the potness in a clay pot are different. The commentator rejects this: experience gives the same pot-cognition in both, and there is no warrant for multiplying potness merely to avoid overlap. Nor may one arbitrarily say that potness exists only in the golden pot or only in the clay pot.
+
+The proper rule is to follow experience. Some properties occur together in certain loci and not in others. Goldness and potness coexist in a golden pot; goldness exists without potness in a golden ornament, and potness exists without goldness in a clay pot.
+
+The same kinds of relation are admitted even among *upādhis*. For example, *bhūtatva* (being an element) and *indriyatva* (being a sense-organ) stand in a wider-and-narrower relation: not every element is a sense-organ, whereas the relevant sense-organs are constituted from elements. Again, *bhūtatva* and *mūrtatva* may be separated in some loci—mind lacks *bhūtatva*, while ether lacks *mūrtatva*—yet they coexist in earth and water. Thus separation, exclusion, inclusion, and overlap are already admitted among *upādhis*.
+
+If one objects that, once overlap is allowed, cowhood and horseness too should be allowed in the same individual, a parallel question can be raised about any admitted *upādhi*: why should *indriyatva* and *śarīratva*, for example, occur together or apart only in their observed loci? The answer in both cases is that the distribution is fixed by the nature of things as known in experience.
+
+Therefore overlap is not by itself a defect in a universal. The subject is treated in greater detail in the commentarial tradition and in works such as Svāmi Deśika's *Nyāyasiddhāñjana*.
+</details>

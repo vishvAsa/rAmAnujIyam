@@ -272,3 +272,70 @@ title = "130 प्रध्वंसप्रागभावो द्वित
 
 इति [[यसादेर्|ध्वंसादेर्]] भावत्वस्येष्टत्वम् [[अधुकृत्यमाचच|अधिकृत्याचष्ट]] ॥ १३० ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.490. Guṇa-sara, verse 130**
+
+**Mūla — Devanāgarī**
+
+> प्रध्वंसप्रागभावो द्वितनुरभिमतः प्रागभावात्ययश्च  
+> प्रागूर्ध्वानाद्यनन्तप्रतिनियतदशासन्ततिः स्यात्तथा नः ।  
+> कॢप्तेऽन्यस्मिन्नभावे परमपि च [पु]पराभावपारम्परीतस्संपद्येतानवस्था स्वत उपरमणं दृष्ट एवास्त्वभीष्टे ॥ १३० ॥
+
+**Translation of the verse**
+You describe the prior absence and subsequent destruction of a thing as having a twofold aspect: the thing and its absence. In our view an unbeginning succession of earlier states constitutes its prior nonoccurrence, and an unending succession of later states its destruction. If an additional absence were imagined, its own prior and subsequent absences would generate a new endless succession; the regress should terminate in the observed states themselves.
+
+**Translation of Vedānta Deśika's commentary**
+He specifies how the notions of prior nonexistence (*prāgabhāva*) and subsequent destruction (*pradhvaṃsa*) can be retained without independently existing absences. In the opponent's account the ending of a pot's prior absence is bound up with the appearing pot, and the ending of the prior absence itself must be expressed in relation to pot and absence; conversely, the destruction of an absence of a future state leads into the state it precedes. The relation between existence and its temporal negatives thus already gives these absences a two-sided description. In Deśika's own analysis, the beginningless series of earlier states of the relevant substance serves to express that the later state called “pot” was not yet present; the subsequent succession of other states expresses the pot's cessation. These recognized successions suffice as the referents of the expressions for prior absence and destruction. If, instead, a separately existing prior absence and a separately existing destruction are introduced, one must examine the prior absence of that absence, its own destruction, and the destruction of that destruction. Successively added absences proliferate without end. If the opponent halts the regress somewhere by allowing a state to be understood without another distinct absence, the halt can and should occur at the outset, in the already recognized succession of earlier and later states. The explanation is then both faithful to experience and free from an unnecessary ontological regress.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 130 — Prior absence and destruction**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> प्रध्वंसप्रागभावो द्वितनुरभिमतः प्रागभावात्ययश्च प्रागूर्ध्वानाद्यनन्तप्रतिनियतदशासन्ततिः स्यात्तथा नः । कॢप्तेऽन्यस्मिन्नभावे परमपि च (पु)पराभावपारम्परीतस्संपद्येतानवस्था स्वत उपरमणं दृष्ट एवास्त्वभीष्टे ॥ १३० ॥
+
+**English translation of the root verse:** Prior nonexistence and destruction are treated as two forms of absence; yet they may be understood through a succession of determinate states, extending back or forward as appropriate. If a separate absence were posited each time, the absence of that absence would invite an endless regress. The explanation should terminate in the real state actually observed, without multiplying entities.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Prior non-existence (*prāgabhāva*) and the absence following destruction (*pradhvaṃsābhāva*) are traditionally contrasted. The commentator analyzes these through successive states of a persisting material basis. Before the clay has the configuration of a pot, it may exist as a lump; after the pot is broken, the same material may persist in fragments. The preceding ordered material states are what is referred to by “prior absence of the pot,” and the subsequent states by “the pot's destruction.”
+
+Because the underlying material continuant is not annihilated, its preceding and succeeding states can be referred to in indefinitely extending temporal relations. Thus the traditional assertions that prior absence has no beginning and destruction has no end are intelligible without adding two infinite chains of invisible non-existent entities. If each absence had to be further qualified by its own prior absence or later destruction, new explanatory absences would accumulate without limit.
+
+Where the positive continuity and the mutually excluding forms provide the explanation, one should stop there rather than multiply kinds of absence beyond what experience warrants. This is especially pertinent to the pot–lump–shard sequence used throughout the discussion of material transformation.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.130 — Prior absence and destruction are sequences of positive states**
+
+**Sanskrit mūla**
+
+> प्रध्वंसप्रागभावो द्वितनुरभिमतः प्रागभावात्ययश्च  
+> प्रागूर्द्धानाद्यनन्तप्रतिनियतदशासन्ततिः स्यात् तथा नः ।  
+> क्लृप्तेऽन्यस्मिन्नभावे परमपि च पुराऽभावपारम्परीतः  
+> संपाद्येतानवस्था स्वत उपरमणं दृष्ट एवास्त्वभीष्टे ॥ १३० ॥
+
+**English translation of the verse**
+
+The prior condition of destruction and the cessation of a prior absence are spoken of in twofold ways. For us, the beginningless sequence of determinate states before production and the endless sequence of determinate states after destruction constitute these respectively. If some additional absence is separately imagined, then before and after it a further series of absences must be generated, producing regress. Let the process therefore terminate naturally in the positive states that are actually observed.
+
+**English translation of the commentary**
+
+Absence is commonly divided into four kinds: prior absence (*prāgabhāva*), destruction or posterior absence (*pradhvaṃsa*), absolute absence (*atyantābhāva*), and mutual absence or difference (*anyonyābhāva*). Svāmi now explains why prior absence and destruction need not be separately reified.
+
+Before a pot is produced, there is a beginningless sequence of positive states: clay, a lump of clay, progressively shaped clay, and so forth. These determinate states, insofar as the pot has not yet arisen, are what may be spoken of as the pot's prior absence. There is no need for a distinct entity called *prāgabhāva* over and above the actual preceding conditions.
+
+After the pot is destroyed, there is likewise a sequence of later states: shards, powder, dust, and further transformations. These are the positive states that support the usage “the pot has been destroyed.” The so-called posterior absence is therefore not an additional non-being hovering over the later material conditions.
+
+The opponent who treats absences as separate entities encounters a regress. There would be the absence of the prior absence, then the absence of that absence, and similarly a chain associated with destruction. The logician himself stops this regress by saying that the absence of the prior absence is simply the positive object, and that the absence of destruction likewise terminates in a positive state.
+
+Svāmi's point is that, if the regress must ultimately be stopped in a positive entity anyway, it is simpler and more faithful to experience to stop at the experienced states from the beginning. The pot's “prior absence” is the series of positive conditions preceding the pot; its “destruction” is the series of positive conditions following it. There is no reason to multiply independent absences between the experienced states.
+</details>

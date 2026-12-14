@@ -752,3 +752,102 @@ title = "036 रूपादिज्ञानसिद्धौ यदि"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.36. The eleven senses, including the organs of action**
+
+**Mūla — Devanāgarī**
+
+> रूपादिज्ञानसिद्धौ यदि करणतया कल्पनं धीन्द्रियाणां
+> तद्वद्गत्यादिकर्मस्वपि करणतया सन्तु कर्मेन्द्रियाणि ।
+> कर्मज्ञानाक्षहेत्वोस्समपरिहरणा ह्यन्यथासिद्धिशङ्का
+> तस्मादेकादशाक्षाण्यपि निगमविदो मन्वते न्यायपूर्यम् ॥ ३६ ॥
+
+**Translation of the mūla**
+
+If cognitive senses are postulated as instruments to explain cognition of colours and the other objects, in the same way organs of action must be admitted as instruments of movement and other activities. For the suspicion that such operations can be otherwise explained, and its resolution, apply equally to the grounds offered for organs of action and organs of cognition. Therefore those who know the Veda accept eleven senses with the support of reasoning.
+
+**Translation of the author's commentary**
+
+Some maintain that there are only six senses—the five cognitive organs and mind—and that the word “sense” is applied figuratively to speech and the other organs of action. The author rejects this through an argument from a parallel case, supported by evidence, beginning with “cognition of colour.” The intention is that, if revelation is given priority, the matter is settled by the words:
+
+> इन्द्रियाणि दशैकं च ।
+
+“The senses are ten and one [eleven].”
+
+But if one argues instead from the pervasion “every operation presupposes an instrument,” and thus infers an instrument of the cognition of colours and of pleasure and the like, or of recollection because it too is an activity, exactly the same reasoning entails instruments for speaking, taking hold and the other actions.
+
+If the opponent says that the inference gives only a bodily location and does not establish a distinct organ, the same objection arises in the case of the cognitive senses, whose visible physical locations and auxiliary factors such as light are already admitted. If one says that a distinct organ is established because, although the eyeball and other physical parts are present, the relevant cognition sometimes fails to occur, the same observation applies to speech and the other organs of action. If one answers that in those cases the failure is due to a missing auxiliary factor or an obstruction, the same answer is available with regard to sight.
+
+If it is said that, even when there is light and no visible defect, a physical eyeball does not always produce cognition, the same situation occurs in the organs of action. Suppose the opponent invokes an unobserved subtle defect. The reply is that one may admit the same in the other case. As with seeds that have been touched by flame, an otherwise imperceptible defect can reasonably be assumed even when no external difference is visible. And even when an imperceptible sense has been postulated, the opponent must admit a subtle defect causing its failure at a particular time; otherwise how could the inference of an additional organ of action be explained away?
+
+An objection follows: if the physical eyeball itself is the organ, why does it not disclose an object far away or hidden by a barrier? The answer is that, just as a magnet attracts things only when they are unobstructed and within the requisite distance, the physical eye can disclose only under its own suitable conditions. The distinctive orientation of the eye can count as the contact required by the rival philosophers.
+
+But how then can one see one's own face or things located behind oneself through a mirror and similar objects, although the normal orientation is absent? The same question faces the opponent. If he says that the luminous substance of sight travels backward, why does that not occur with a wall or a stone, while it occurs with gems, water and mirrors? If he answers that it depends on the irreducible particular natures of those objects, we may say that those very natures, in suitable conditions of proximity, enable the perception of an object not directly facing the eye. Rather than imagine another substance, it is preferable simply to recognize another employment of an already established power, the capacity involved in reflection and similar phenomena.
+
+Consequently, if the cognitive organs must be postulated, postulation of the organs of action is equally unavoidable; the suspicion that another explanation might suffice, and its solution, are the same for both. All this is intended by “action.” The author then forestalls the Cārvāka's response that both groups of organs ought simply to be rejected. The reason is that the postulation of an imperceptible organ cannot be completed through inference alone, so that revelation has a genuine subject not otherwise established. The words “knowers of the Veda” indicate adherence to both scripture and traditional texts. There is no contradiction of the teaching about the ten organs, such as the statement “one maiden, ten senses.” Nor is it appropriate simply to adopt a sixfold definition of sense established by Kaṇāda, Akṣapāda and others, excluding what does not fit.
+
+> सिद्धानुगममात्रं हि कर्तुं युक्तं परीक्षकैः । न सर्वलोकसिद्धस्य लक्षणेन निवर्तनम् ॥
+
+“Investigators should frame their definitions in accordance with what is already established, not abolish a universally established thing by means of a definition.”
+
+A general definition covering all eleven will be given below: being a product of *sāttvika ahaṃkāra*. One should not simply adopt the distinction of other systems that the action-organs are products of *rājasa ahaṃkāra*, since an object established through verbal authority must be settled as the authoritative wording directs. The Sāṅkhyas too have followed their texts here:
+
+> सात्त्विक एकादशकः प्रवर्तते वैकृतादहङ्कारात् ।
+
+“The elevenfold [group] of the sāttvika class proceeds from the modified *ahaṃkāra*.”
+
+And the concluding position of the *Saptagatyadhikaraṇa* establishes, with reasoning, that hands and other action-organs are genuinely senses of the relevant kind. Even if one infers only that individual activities require some instrument, following the pervasion “action presupposes an instrument,” the apprehension of the specific suprasensory character of those instruments comes exclusively through scripture. Accordingly the *Śāstrayonyadhikaraṇa* commentary declares:
+
+> अतीन्द्रियेऽर्थे शास्त्रमेव प्रमाणम् ।
+
+“For a matter beyond the senses, scripture alone is the means of knowledge.”
+
+With such things as the far side of the moon's disc, which cannot be apprehended by our senses because of separation, distance and other impediments, inference by itself does not establish every unknown specification. It can proceed only upon the support of a subject, a reason and a general relation of pervasion. The general fact to be established cannot prove an intended specificity if it is equally compatible with something opposed to it. The author therefore prefers accepting limited differences among observed things to inventing additional imperceptible entities without sufficient evidence. Thus ends section 36: the establishment of eleven senses.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 36 — Why five organs of action must be admitted in addition to the cognitive senses (scan 60)**
+
+The author next establishes the organs of action (*karmendriyas*). If one accepts subtle organs of cognition (*jñānendriyas*) as instruments by which knowledge of form, taste, and other objects arises, the same kind of reasoning warrants separate instrumental faculties for actions such as movement.
+
+**Recoverable Sanskrit:**
+
+> रूपादिज्ञानसिद्धौ यदि करणतया कल्पनं धीन्द्रियाणां  
+> तद्वद् गत्यादिकर्मस्वपि करणतया सन्तु कर्मेन्द्रियाणि ।  
+> ... तस्मादेकादशाक्षाण्यपि निगमनिजा मन्यते न्यायसपूर्वम् ॥३६॥
+
+**Translation of the Subodhinī.** If it is held that no special organs of action are needed, because the bodily limbs such as the feet themselves accomplish walking, one should similarly dispense with the subtle cognitive organs and say that the visible eyeball alone performs vision. But even when the eyeball is physically intact, sight may fail. Therefore a subtle visual sense must be recognized apart from the gross visible organ. In the same way, the legs or other bodily parts may be physically intact while the capacity to walk or perform the relevant act is absent. This calls for an instrumental faculty of action beyond the gross limb, just as a cognitive faculty was required beyond the physical eye.
+
+The supposed objection that the senses are unnecessary because ordinary bodily parts suffice arises equally for cognitive organs and organs of action; its reply is equal in both cases. Consequently the Vedic authorities reasonably recognize eleven faculties in all: the five cognitive senses, smell (*ghrāṇa*), taste (*rasana*), sight (*cakṣus*), touch (*tvak*), and hearing (*śrotra*); the five active faculties, speech (*vāk*), grasping (*pāṇi*), locomotion (*pāda*), evacuation (*pāyu*), and generation (*upastha*); together with the inner faculty of mind (*manas*). Thus the eleven senses are established. This concludes verse 36.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.36 — The five organs of action must also be recognized**
+
+**Mūla**
+
+> रूपादिज्ञानसिद्धौ यदि करणतया कल्पनं धीन्द्रियाणाम् तद्वत् गत्यादिकर्मस्वपि करणतया सन्तु कर्मेन्द्रियाणि ।  
+> कर्मज्ञानाक्षहेत्वोः समपरिहरणा ह्यन्यथासिद्धिशङ्का तस्मादेकादशाक्षाण्यपि नियमविदो मन्वते न्यायपूर्वम् ॥ ३६ ॥
+
+**Translation of the verse**
+
+If cognitive senses are postulated as instruments for the occurrence of cognitions of colour and other qualities, let organs of action likewise be accepted as instruments for motion and similar activities. The suspicion that the proposed reasons may be explained otherwise can be answered equally in the case of the organs of knowledge and those of action. Therefore those who know the established rules accept all eleven senses on rational grounds.
+
+**Translation of the commentary**
+
+The preceding verse discussed the senses of knowledge. This verse concerns the organs of action. The logicians deny that there is a separate class of organs called *karmendriyas*. Svāmi establishes them at length in the *Nyāyasiddhāñjana*, and presents the point here also. Scripture, traditional texts and the sūtras teach that there are eleven senses.
+
+The purport is that just as eyes and the other cognitive senses are admitted as instruments of direct knowledge of colour and other sensible qualities, so feet and the other organs of action are to be accepted as the instruments of walking and corresponding activities.
+
+**Question.** Even when the visible eyeball (*cakṣur-golaka*) is sound, a person may lack sight. This provides a reason to postulate an invisible visual faculty in addition to the physical organ. No comparable reason exists, however, to postulate faculties of feet, hands and other organs beyond the corresponding bodily members.
+
+**Answer.** The same type of reasoning applies to the feet and other bodily members. We observe cases in which the relevant bodily part shows no apparent defect but its characteristic function, such as walking, nevertheless fails. Hence an operative faculty distinct from the gross bodily structure must also be acknowledged there. Thus those learned in the distinctions of reality accept eleven senses by sound reasoning.
+
+The verse's construction is: **यदि रूपादिज्ञानसिद्धौ करणतया धीन्द्रियाणां कल्पनम्**, if we posit cognitive senses as instruments needed to produce awareness of colours and the like; **तद्वत् कर्मेन्द्रियाणि गत्यादिकर्मसु अपि करणतया सन्तु**, so also let the organs of action be accepted as instruments for walking and other activities. Any suspicion that the reasoning for their existence might be otherwise explained (**अन्यथासिद्धिशङ्का**) is **समपरिहरणा**, equally removable for both classes. Hence **तस्मात् ... एकादश अक्षाणि**, all eleven senses, are admitted by those versed in sound doctrine on rational grounds.
+</details>

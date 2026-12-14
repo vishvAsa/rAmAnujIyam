@@ -783,3 +783,100 @@ title = "049 छायादिर्न त्वसत्यस्सदवग
 
 इत्य् असत्यात् सत्य-सिद्धि-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.119. Can an unreal cause yield real knowledge? (verse 49)**
+
+**Mūla — Devanāgarī**
+
+> छायादिर्न त्वसत्यस्सदवगतिकरस्तत्र हेतुर्हि तद्धीस्स्याध्यज्ञप्त्यादिवत्सा स्वयमिह न मृषा नास्ति धीरित्यबाधात् ।  
+> सत्येनैव प्रसूता घट इव विमता शेमुषी कार्यभावाद्धेतुत्वालीकभावौ कथमिव विहतावेकमेवाश्रयेताम् ॥ ४९ ॥
+
+**Translation of the mūla**
+
+A shadow or reflection is not an unreal thing that brings true knowledge into existence. Rather, the cognition arising in those examples is what functions as a cause, as do cognitions of actions to be accomplished; that cognition itself is not unreal, for no one sublates it with “there was no cognition.” A disputed cognition, being an effect like a pot, is produced by what is real. How can the contradictory properties of causal efficacy and absolute falsity reside in one thing?
+
+**Translation of the author's commentary**
+
+An opponent says that erroneous inference is rejected only because it oversteps the conventions of empirical practice, whereas the nondualist may trust scripture before discovering nonduality, since scripture then appears valid. False things can produce true cognition: a reflection in a mirror reveals a face, and the shadow on the ground indicates a bird. Many other examples exist, and false appearances produce real fear, surprise, and other effects. Thus an unreal sentence “you are that” could produce genuine knowledge and liberation.
+
+“Shadow and the like” rejects this. An absolutely false reflection does not cause genuine knowledge of a face. An illusory face in a mirror is seen through defective circumstances, but an actual face may also be seen by rays of sight directed through a mirror, as light is reflected; that true perception does not arise from an unreal face. An inference from a bird's real shadow likewise uses a real shape and a real relation of resemblance. If an absolutely unreal bird-shadow were a genuine cause of cognition, why would illusory silver in nacre not effect the normal functions of silver?
+
+Even examining the cases from the opponent's own perspective, what is supposed to be the cause—the apparent reflection itself, or the thought of the reflection? Not the former, because the theory does not permit things that have only a momentary illusory existence to produce real effects. If the latter, the cognition exists and it is real cognition giving rise to another real occurrence. “In those examples” has precisely that point. It equally answers the production of fear from an imagined object: the apprehension of danger is the operative cause, not an unreal external danger. A further objection is that if a cognition alone produced a particular action, any cognition whatsoever should produce it. If cognition qualified by an object is needed, does the object not thereby become an operative cause? “Cognition of something to be accomplished” answers by analogy. An artisan's cognition of the future pot can lead to making the pot, although the unmade pot itself is not the cause of its own manufacture. The pot would have to be both already existing and yet to be produced. Likewise a recollection of something destroyed can contribute to an action, though the destroyed object no longer acts; a desire for heaven can lead to the means of reaching it, while heaven itself is not the cause of the means. Such reasoning protects the causal power of thought without attributing it to an absent or falsely supposed object.
+
+An objection says that consciousness always takes an object, so if the object is false the awareness of it must be false. The opponent should then ask how his own universal witnessing awareness stays real while it witnesses a falsely projected world. If he calls that witness unreal, he must supply another witness, causing regress; and a directly self-established witness cannot be dismissed in that fashion. A cognition may thus be real while its apparent object is erroneous. The words “it itself is not false” stress that there is no valid sublating judgment “that cognition did not occur.” A denial removes what was mistakenly superimposed, not the occurrence of superimposition. Calling the cognition “nonexistent” in its contents does not deny that awareness occurred. If absence of a negating perception proved the unreality of something, the same argument would endanger Brahman; if positive cognition establishes Brahman, the same mode of argument supports cognition itself.
+
+“Caused by the real” provides a positive inference. A disputed cognition is an effect, like a pot, and so arises from causes that genuinely function. The word “alone” excludes already admitted real factors such as the inner organ from being merely used as a trivial proof of something the opponent concedes. An objection says that if the existence of what is excluded is uncertain, the exclusion is contradictory. There is no problem: the claim simply excludes production by things other than the already acknowledged real operative causes. If the opponent complains that the formulation does not explicitly exclude his peculiar unreal cause, one may reply that his own thesis has not demonstrated it in any proper manner. The terms “unreal” and “illusory” either have learned meanings based on things known elsewhere but falsely imposed here—in which case there is no genuine production by an absolute nonentity—or are never defined from experience, in which case he has supplied no meaningful alternative cause. Even according to the opponent's theory of negating something first cognized, the necessary contrary term is found in what his own words allege. Such debate must answer an unfounded doctrine on its own terms.
+
+Moreover, if an apparently real but illusory thing can exert causal power, what forbids a wholly nonexistent thing from doing the same when imagined? Sky-flowers and a falsely seen face would be indistinguishable for the argument. “Causal efficacy and falsity” finally exposes direct contradiction: the opponent calls an apparent item unreal because it has no effect, yet also says it produces a cognition, which is a real effect. The example of a pot is legitimate because even the opponent recognizes clay as empirically real and causally effective. This accords with the scriptural statement:
+
+> मृत्तिकेत्येव सत्यम् ।
+
+“Clay alone [as the enduring material] is real.”
+
+The commentator ends with his own verse:
+
+> सत्यधीर्मम सत्येन तवासत्यादसत्यधीः । सत्यादसत्यधीर्वेति क्वासत्यात्सत्यधीर्भवेत् ॥
+
+“For me true cognition comes from the real; for you false cognition may come from the unreal, or false cognition from the real. But how should true cognition arise from the unreal?” [End of verse 49: Refutation of true knowledge caused by unreality.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 49 — True effects are not produced by completely nonexistent causes (scans 152–153)**
+
+The next controversy concerns the assertion that something unreal may lead to a real result. A reflection of a face may occasion knowledge of one's face. From this an opponent argues that the false can produce the true. The commentator replies that the relevant cause of the cognition is the **actual cognition of the reflection**; it is not an unreal reflected face somehow exercising causal power while nonexistent. The reflective appearance and the cognition it gives rise to must be carefully distinguished.
+
+An erroneous judgment, considered as an act of knowing, is not nothing. Even if it misrepresents its object, the occurrence of the judgment itself is established and is not canceled by a later judgment “No cognition occurred.” When a rope is mistaken for a snake, the fear is caused by the actual fearful cognition and its accompanying disposition, not by a nonexistent real snake. What is false is the attribution of snakehood to the rope, not the actual occurrence of cognition.
+
+The potter provides another illustration. He begins to make a pot on the basis of his thought of a pot not yet existing. The future pot does not at that moment exist as a finished object, but the potter's idea and intention exist and actually motivate his labor. Even a cognition concerning something not yet in existence can be a real cognitive event. Therefore the examples show that a cognition whose object is absent or misrepresented may be real and causally effective. They do not show that an altogether nonexistent thing is a real producer of effects.
+
+For the same reason a reflection observed in a mirror may be regarded as misleading or dependent without making the observer's perception itself nonexistent. If an effective liberating cognition arises, that cognition is a particular event and must have an appropriate existent cause. As an effect it cannot be supposed to have arisen from a cause absolutely lacking being. If scripture and the cognitive event really have the capacity to bring about liberation, they cannot both be dismissed as wholly unreal.
+
+The notions “being a cause” and “being absolutely nonexistent” cannot coherently characterize one and the same thing in the same respect. Causality presupposes a real bearer of the causal relation; a wholly nonexistent object cannot support a real property of causal efficacy. The attempt to build a true liberation out of an entirely false scriptural cause thus fails. Verse 49 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.49 — A false object does not produce true knowledge merely by being false**
+
+**Sanskrit mūla**
+
+> छायादिर्न त्वसत्यः सदवगतिकरः, तत्र हेतुर्हि तद्धीः  
+> साध्यज्ञप्त्यादिवत् सा स्वयमिह न मृषा, नास्ति धीरित्यबाधात् ।  
+> सत्येनैव प्रसूता घट इव विमता शेमुषी कार्यभावात्  
+> हेतुत्वालीकभावौ कथमिव विहतावेकमेवाश्रयेताम् ॥ ४९ ॥
+
+**English translation of the verse**
+
+“A shadow, reflection, or other allegedly unreal thing does not itself generate cognition of a real entity; rather, the cognition of that appearance is the operative cause. That cognition is not itself false merely because its object is false, just as cognition and desire directed toward something yet to be produced can themselves be real; nor is there any sublating cognition ‘that cognition did not occur.’ The disputed cognition is produced from something real, like a pot, because it is an effect. How could causal efficacy and utter unreality, which are mutually opposed, belong to one and the same thing?”
+
+**English translation of the commentary**
+
+An Advaitin may respond to the preceding objection: even an unreal means can lead to knowledge of something real. An unreal reflection can reveal a real face, and an unreal shadow on the ground can reveal the presence of a real bird such as an eagle. Likewise, even if scripture belongs to the empirical and ultimately unreal order, it can reveal the real non-dual Brahman.
+
+Svāmi answers first from within the opponent's own assumption that the reflection is unreal. What actually causes recognition of the face is not the allegedly unreal reflection as an unreal entity; it is the real cognition of that reflection. Similarly, the cognition of the shadow, not an unreal shadow considered as a non-entity, mediates recognition of the bird. Thus there is no example of sheer unreality functioning as an efficient revealer of truth.
+
+**Objection.** But if the object of a cognition is false, must not the cognition itself also be false?
+
+**Reply.** No. A cognition can be real even when its intentional object does not yet exist or is otherwise absent. Before a potter produces a pot, he genuinely cognizes the pot he intends to make and genuinely desires to make it. The not-yet-existing pot does not make the cognition or desire unreal. If the pot already existed, there would be no need to produce it.
+
+The mere dependence of a cognition's content on its object also does not make the cognition itself false. After seeing a reflection, one may later cognize “There is no such independent object as that reflected figure,” but one does not cognize “The earlier awareness of the reflection never occurred.” The occurrence of the cognition is directly established in experience.
+
+Perception therefore proves the reality of the cognition, and the absence of any later sublation of the cognition's occurrence supports the same conclusion.
+
+Svāmi also offers an inference:
+
+> विमता शेमुषी सत्येनैव प्रसूता कार्यत्वात् घटवत्
+
+“The cognition under dispute is produced by something real, because it is an effect, like a pot.”
+
+The opponent says that knowledge of the real face is generated from an unreal reflection. The Siddhāntin replies that it arises through the real cognition of the reflection. An effect requires a real cause. Something utterly unreal like a hare's horn has no causal efficacy.
+
+Thus the properties “being a cause” and “being utterly unreal” are mutually incompatible. A sheer non-entity cannot at the same time function as an efficacious cause. Therefore the analogy does not establish that an unreal scripture can produce absolutely real liberating knowledge.
+</details>

@@ -214,3 +214,72 @@ title = "081 मत्वर्थीयानुशिष्टिर्गु�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.306. Buddhi-sara, verse 81**
+
+**Mūla — Devanāgarī**
+
+> मत्वर्थीयानुशिष्टिर्गुणवचनगणे वैभवात्स्यादसौत्री  
+> शक्तिस्तत्रापि तत्तद्गुणवति नियता जातिशब्दाविशेषात् ।  
+> निष्कृष्यैषां प्रयोगे क्वचिदगतितया द्रव्य[शक्ति]वृत्तिनिरुद्धा  
+> शक्तिस्साम्ये विभक्तेस्तदवधिररुणाधिक्रियायामभाषि ॥ ८१ ॥
+
+**Translation of the verse**
+The grammatical instruction of possessive suffixes for words expressing qualities need not imply that these words lack the power to denote what possesses the quality. Here too denotation is fixed upon the qualified bearer, as with terms for universals. When such a word is used in abstraction, the direct reference to its bearer is restricted and a possessive formation may be employed. In constructions of common reference, the settled explanation is that the case ending reaches the bearer; this was stated in the discussion of the red-colored object.
+
+**Translation of Vedānta Deśika's commentary**
+Just as terms signifying natural kinds can express their bearers, words signifying qualities can also denote the substances qualified by those qualities. One may ask why, then, possessive derivatives are used with quality words: “possessed of whiteness” (*śuklavān*), “possessed of sweetness” (*madhuravān*), and so on. The author replies with “The possessive.” Quality words can already possess the power of reference extending to the substance; the further use of a possessive suffix is possible through their expressive versatility. It does not follow that a possessive suffix is mandatory whenever a quality's bearer is meant. The expression “Not based on a grammatical sūtra” means there is no rule taught by the grammarians requiring such a universal restriction.
+
+Even where possessive formations such as “white-possessing” and “sweet-possessing” occur, the basic word's semantic relation may still reach the qualified bearer, just as with a word for a natural kind. Both usages are found in ordinary language. Sometimes “white” indicates the quality as such, for instance in “Whiteness is a quality.” At other times it reaches the qualified object: “The cloth is white.”
+
+When a term like “white” is deliberately extracted and used only for the quality, its reference to the bearer is held back. In that setting a possessive suffix may be joined to express the quality's possession by another thing. But in a construction such as “The cloth is white,” where the two terms have the same referent, the reference extends to the substance itself. This was explained by the earlier commentators through the reasoning of the *Aruṇādhikaraṇa* in the *Śārīraka* tradition, referred to in the verse as the discussion of the red-colored object. Accordingly the familiar grammatical rule concerning gender is intelligible:
+
+> गुणो शुक्लादयः पुंसि गुणिलिङ्गास्तु तद्वत् ।
+
+“Terms such as ‘white,’ when referring to qualities as such, have the masculine form; when referring to the qualified bearer, they follow that bearer's gender.”
+
+Thus concludes the doctrine that words expressing qualities can directly designate the qualified substance (81).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 81 — The meaning of qualifying words**
+
+Words expressing qualities, such as a color or number, are examined in the same way. A qualifying expression used in a phrase conveys its quality in relation to the object that possesses that quality. A word for a quality need not signify a free-standing abstraction divorced from the qualified thing in ordinary use.
+
+Some grammarians and interpreters allow direct linguistic force in the quality alone and add the bearer by indication. The commentator instead explains how the use of case endings, agreement, and constructions connecting quality-words with nouns reveals an intended relation to a bearer. A quality can be specified because a thing possesses it; the word is understood through the qualified content that arises in the relevant use. This is especially clear where a quality-word is employed without a separate explicit noun: the hearer still understands a bearer appropriately determined by the quality, not merely a separate abstract attribute.
+
+The linguistic account must follow the actual content of comprehension rather than multiply secondary indications. Where the word is employed with a genuine independent sense, that sense is retained; where the construction concerns a qualified object, the qualification and its possessor are known together. The examples involving colored objects and the word *aruṇa* illustrate why an expression of a feature cannot be detached without remainder from the feature's bearer.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.81 — Quality-words directly extend to the qualified substance**
+
+**Sanskrit mūla**
+
+> मत्वर्थायानुशिष्टिर्गुणवचनगणे वैभवात् स्यादसौत्री  
+> शक्तिस्तत्रापि तत्तद्गुणवति नियता जातशब्दाविशेषात् ।  
+> निष्कृष्यैषां प्रयोगे क्वचिदगतितया द्रव्यवृत्तिर्निरुद्धा  
+> शक्तिः साम्ये विभक्तेस्तदवधिररुणाधिक्रियायामभाषि ॥ ८१ ॥
+
+**English translation of the verse**
+
+The grammatical teaching that supplies an affix in the sense of “possessing” after quality-words is not a binding sūtra establishing that the quality-word itself excludes its substratum. In these words too, as with class-words, semantic power extends to the substance qualified by the respective quality. Only in an explicitly abstracting use is that extension to the substance blocked because there is no other way to account for the usage. Where adjective and substantive stand in the same case, the word's semantic reach extends up to the substance; this was explained in the *Aruṇādhikaraṇa*.
+
+**English translation of the commentary**
+
+This verse and the next extend the preceding analysis beyond class-words. Just as words denoting a universal can directly denote the individual possessing that universal, so words denoting qualities and bodies can directly extend to the substances or selves inseparably connected with them.
+
+An objection appeals to grammar. If a quality-word such as **शुक्लः**, “white,” already directly denotes a white substance, why does grammar employ an affix with the sense “possessing,” as in formations corresponding to “possessing whiteness”? Would not a separate possessive affix be redundant?
+
+Svāmi answers that the grammatical instruction in question does not establish a semantic doctrine excluding the substratum from the quality-word. The often-cited statement **गुणवचनान्मतुपो लुग्दृष्टः** is not itself a Pāṇinian sūtra but a vārttika-style grammatical explanation. The ordinary expression **शुक्लः** can already denote the thing possessing whiteness.
+
+The behavior of the word depends on context. In **शुक्लो गुणः**, “whiteness is a quality,” the word is used in an abstracting (*niṣkarṣa*) fashion and refers to the quality as such. In **शुक्लः पटः**, “the cloth is white,” the quality-word directly reaches the substance qualified by whiteness. Where the speaker explicitly uses a possessive formation, the basic quality-word can be restricted to the quality and the affix carries the expression to its possessor. This does not prove that ordinary adjectival use is always secondary.
+
+The *Śrībhāṣya*, in discussing the sentence **अरुणया पिङ्गाक्ष्या क्रीणाति**, explains in the *Aruṇādhikaraṇa* that when adjective and substantive occur with the same case-ending and stand in syntactic agreement, the quality-word reaches up to the substance qualified by that quality. Thus words denoting inseparable properties (*apṛthak-siddha-dharmas*) can directly denote their substrata. Whether the inseparable property is a universal or a quality makes no difference to this principle.
+</details>

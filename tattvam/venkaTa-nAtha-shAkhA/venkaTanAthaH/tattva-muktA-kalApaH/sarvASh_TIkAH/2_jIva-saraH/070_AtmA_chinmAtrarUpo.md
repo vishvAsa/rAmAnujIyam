@@ -566,3 +566,148 @@ title = "070 आत्मा चिन्मात्ररूपो"
 
 इति समीक्षोक्त-संसारानुवादः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.140. The Sāṅkhya account of bondage and discriminative release (verse 70)**
+
+**Mūla — Devanāgarī**
+
+> आत्मा चिन्मात्ररूपो विकृतिमति जडे बिम्बितो बुद्धितत्त्वे  
+> तच्चास्मिँस्तद्विवेकाग्रहणविरचितः पुंसि संसारमोहः ।  
+> अन्त्या विज्ञानवृत्तिः प्रकृतिपुरुषयोरन्यतां गाहमाना  
+> तादृक्संसारभेत्त्री पुरुष इह सदा मुक्त एवेति साङ्ख्याः ॥ ७० ॥
+
+**Translation of the mūla**
+
+The Sāṅkhyas hold that the self is nothing but consciousness, reflected in the mutable, insentient principle of intellect, and that intellect is likewise reflected in the self. Failing to discriminate these two produces the person's delusion of bondage. The final modification of intellect, apprehending the difference between nature and spirit, destroys such bondage; the person, they say, was in truth always liberated.
+
+**Translation of the author's commentary**
+
+The author now summarizes the Sāṅkhya account of distinguishing consciousness from the unconscious, of transmigration, and of the manner in which it ceases. “Nothing but consciousness” purifies, in their view, the definition of the self: it is not of the nature of the unconscious and is not a knower in the ordinary sense. “The mutable, insentient principle” indicates properties belonging to the unconscious. Their distinction is expressed in the following celebrated verses:
+
+> मूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयः सप्त । षोडशकस्तु विकारो न प्रकृतिर्न विकृतिः पुरुषः ॥
+
+“Root nature is not itself a transformation. Seven principles beginning with *mahat* are both causes and effects. The group of sixteen are effects alone; the conscious person is neither nature nor a transformation.”
+
+> त्रिगुणमविवेकि विषयः सामान्यमचेतनं प्रसवधर्मि । व्यक्तं तथा प्रधानं तद्विपरीतस्तथा च पुमान् ॥
+
+“Both what is manifest and *pradhāna* possess the three qualities, are undiscriminating, objects of experience, common to all, unconscious, and productive; the person has the opposite characteristics.”
+
+“Reflected” names the special alleged cause of the reciprocal attribution of qualities between nature and the person. Because it might be asked how qualities that do not themselves shine could be mistakenly superimposed, the verse adds “and that [intellect] in this [self].” The superimposition is put thus:
+
+> तस्मात्तत्संयोगादचेतनं चेतनावदिव लिङ्गम् । गुणकर्तृत्वे च तथा कर्तेव भवत्युदासीनः ॥
+
+“Because of their conjunction, the insentient subtle body seems conscious; and, though indifferent to action, the person seems to be the agent of the operations of the *guṇas*.”
+
+“The failure to discriminate them” states the consequence. Discrimination here means perceiving their difference. The phrase “not apprehending that” specifies one part of the complex conditions of bondage, for the Sāṅkhyas also enumerate another relevant cause:
+
+> ज्ञानेन चापवर्गो विपर्ययात्तद्विपर्यासः । वैराग्यात्प्रकृतिलयः संसारो भवति राजसाद्रागात् ॥
+
+“Release comes from knowledge, its opposite from error; dissolution into nature follows dispassion, while transmigration arises from passion dominated by *rajas*.” The word “delusion” evokes the example of a face appearing stained because it is reflected in a stained sword blade: apparent attributes of the reflection are mistakenly imputed to the original.
+
+What removes this delusion? “The final modification of cognition” answers: it is either a modification of the internal organ that has knowledge as its form, or a transformation of *buddhi* characterized by discriminative insight. The Sāṅkhya texts declare:
+
+> विवेकख्यातिपर्यन्तमज्ञानं चितचेष्टितम् ।
+
+“Ignorance continues until discriminative knowledge; what seems the activity of consciousness belongs to that process.” And:
+
+> एवं तत्त्वाभ्यासान्नास्मि न मे नाहमित्यपरिशेषम् । अविपर्ययाद्विशुद्धं केवलमुत्पद्यते ज्ञानम् ॥
+
+“By repeated contemplation of the principles there arises pure, unerring and solitary knowledge, leaving nothing over: ‘I am not [nature]; it is not mine; I am not that.’” They continue:
+
+> तेन निवृत्तप्रसवामर्थवशात्सप्तरूपविनिवृत्ताम् । प्रकृतिं पश्यति पुरुषः प्रेक्षकवदवस्थितः स्वस्थः ॥
+
+“Through it the person, standing as a spectator in his own nature, sees nature cease producing and turn away from its seven forms for the sake of the purpose achieved.” And:
+
+> प्रकृतेः सुकुमारतरं न किंचिदस्तीति मे मतिर्भवति । या दृष्टाऽस्मीति पुनर्न दर्शनमुपैति पुरुषस्य ॥
+
+“I conclude that nothing is more delicate than nature: having said, ‘I have been seen,’ she does not again come within the person's sight.”
+
+“Such” indicates the comparison with removing a red flower beside a colorless crystal: the crystal's alleged redness disappears when the adjunct is gone. Although the Sāṅkhyas treat bondage as falsely attributed to the person, it might be asked why that illusion should be difficult to abandon. The author accordingly adds, “The person is always liberated”: even while saṃsāra occurs here, the person remains untouched by it, like a lotus leaf unaffected by water. Thus their own verse says:
+
+> तस्मान्न बध्यतेऽद्धा न मुच्यते नापि संसरति कश्चित् । संसरति बध्यते मुच्यते च नानाश्रया प्रकृतिः ॥
+
+“Consequently no [conscious person] is really bound, released, or transmigrates; it is nature, in its manifold forms, that transmigrates, is bound, and is released.” This completes the presentation, not the endorsement, of the Sāṅkhya doctrine of bondage. [End of verse 70.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 70 — The Sāṃkhya understanding of the bondage and release of puruṣa (scans 174–175)**
+
+The commentator next states the Sāṃkhya position before refuting it. On this view, *puruṣa* is of the nature of **pure consciousness** and is essentially inactive, stainless, and always separate from material nature (*prakṛti*). Yet it is reflected, as a face is reflected in a mirror, in the insentient but changeable principle of *buddhi*. Owing to a failure to discriminate properly between the two, the properties of the active buddhi are ascribed to puruṣa, and the consciousness of puruṣa appears as though it belonged to buddhi. This reciprocal attribution is the basis of experienced agency, attachment, pain, and delusion.
+
+A person looking at a face in a dirty mirror may mistake the dirt of the mirror as appearing on the reflected face; likewise the activities belonging to material intellect are associated by misapprehension with the conscious self. The apparent agent then says “I act,” becomes absorbed in suffering, and accepts the conditions of the world as its own.
+
+A final discriminative cognition arises concerning the **radical difference of prakṛti and puruṣa**. This removes the false identification and the worldly misery resulting from it. Such separateness is called *kaivalya*. The Sāṃkhyas therefore say that in truth puruṣa has always been free, and bondage was never an actual modification of its essence. Their system does not accept a supreme personal ruler in the manner of the Viśiṣṭādvaita doctrine. Verse 70 concludes with this presentation of the opponent's position.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.70 — The Sāṃkhya account of bondage and liberation**
+
+**Sanskrit mūla**
+
+> आत्मा चिन्मात्ररूपो विकृतिमति जडे बिम्बितो बुद्धितत्त्वे  
+> तच्चास्मिन् तद्विवेकाग्रहणविरचितः पुंसि संसारमोहः ।  
+> अन्त्या विज्ञानवृत्तिः प्रकृतिपुरुषयोरन्यतां गाहमाना  
+> तादृक्संसारभेत्री पुरुष इह सदा मुक्त एवेति सांख्याः ॥ ७० ॥
+
+**English translation of the verse**
+
+“The self is pure consciousness alone. It is reflected in the insentient and mutable principle of buddhi, while that buddhi is in turn reflected in it. The delusion of saṃsāra in the puruṣa is fashioned by failure to apprehend the distinction between the two. The final cognitive modification, penetrating the difference between prakṛti and puruṣa, breaks that saṃsāric delusion. Thus, say the Sāṃkhyas, the puruṣa is in truth eternally liberated.”
+
+**English translation of the commentary**
+
+The preceding verse rejected the Vaiśeṣika account of liberation as a stone-like state devoid of cognition. This verse sets out the Sāṃkhya account of bondage and its cessation.
+
+The commentator first recalls the Sāṃkhya enumeration of twenty-five tattvas:
+
+> मूलप्रकृतिरविकृतिः महदाद्याः प्रकृतिविकृतयः सप्त ।  
+> षोडशकस्तु विकारो न प्रकृतिर्न विकृतिः पुरुषः ॥
+
+“Root prakṛti is itself unmodified. The seven beginning with mahat are both causes and effects. The group of sixteen are effects; puruṣa is neither prakṛti nor a modification.”
+
+He then cites a description of prakṛti and puruṣa:
+
+> त्रिगुणमविवेकि विषयः सामान्यमचेतनं प्रसवधर्मि ।  
+> व्यक्तं तथा प्रधानं तद्विपरीतस्तथा च पुमान् ॥
+
+“Both the manifest and the primordial are constituted by the three guṇas, non-discriminating, objective, common, insentient, and productive; the puruṣa is contrary to them, while in other respects such as beginninglessness he has a corresponding status.”
+
+The commentary explains these terms. Prakṛti is the conjunction of sattva, rajas, and tamas; the three guṇas are not separable from it as independent substances in this context. It is an object, not consciousness; it is common to all puruṣas, insentient, and capable of producing many transformations. Both the unmanifest prakṛti and the manifest principles beginning with mahat are constituted by these guṇas. Puruṣa, by contrast, is devoid of the three guṇas and is conscious, while sharing such features as beginninglessness.
+
+Buddhi, a transformation of prakṛti, is itself insentient. Yet because of its purity or transparency, consciousness appears reflected in it. Conversely, the determinations of buddhi appear reflected in or superimposed upon the conscious puruṣa. Thus properties belonging to the two are mutually attributed.
+
+The Sāṃkhya account of this superimposition is expressed in the verse:
+
+> तस्मात् तत्संयोगादचेतनं चेतनावदिव लिङ्गम् ।  
+> गुणकर्तृत्वे च तथा कर्तेव भवत्युदासीनः ॥
+
+“Therefore, through conjunction with that [puruṣa], the insentient subtle complex appears as though conscious; and when the guṇas are the agents, the indifferent puruṣa appears as though he were the agent.”
+
+Consciousness belongs to the self; agency belongs to buddhi and the guṇas. Because of their conjunction, the insentient evolutes beginning with mahat seem conscious, while the non-acting puruṣa seems to be an agent.
+
+The cause of bondage is therefore failure to discriminate prakṛti and puruṣa. The commentary adds that rajas also functions as a cause of saṃsāra. Saṃsāra consists in mistakenly attributing to the self such prakṛtic qualities as agency.
+
+This delusion ends when buddhi reaches the modification called *viveka-khyāti*, discriminative knowledge. The Sāṃkhya statement cited is:
+
+> विवेकख्यातिपर्यन्तमज्ञानं चित्तचेष्टितम् ।
+
+“The activity of citta under ignorance continues up to discriminative knowledge.”
+
+On the Sāṃkhya account, puruṣa was never truly transformed by bondage and therefore is, in himself, eternally free. Another cited verse says:
+
+> तस्मान्न बध्यतेऽद्धा न मुच्यते नापि संसरति कश्चित् ।  
+> संसरति बध्यते मुच्यते च नानाश्रया प्रकृतिः ॥
+
+“Therefore no puruṣa is in truth bound, liberated, or transmigrating. It is prakṛti, resting upon many [puruṣas], that transmigrates, is bound, and is released.”
+
+One might ask how this can establish that puruṣa is “liberated” if the verse explicitly says “he is not liberated.” The explanation is that **न मुच्यते** denies a newly produced act or state of release in puruṣa; it does not deny his intrinsic freedom. Liberation is not a new modification of him. The Sāṃkhya thesis is precisely that the self is by nature always free and that discrimination merely ends the false attribution of bondage.
+
+The commentator notes that the *Śrībhāṣya* discussion on the Brahma-sūtra **विप्रतिषेधाच्चासमञ्जसम्** should be recalled in connection with this Sāṃkhya position.
+</details>

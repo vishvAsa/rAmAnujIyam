@@ -207,3 +207,75 @@ title = "130 ऐतिह्यं वृद्धवाक्यम्"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.355. Buddhi-sara, verse 130**
+
+**Mūla — Devanāgarī**
+
+> ऐतिह्यं वृद्धवाक्यं बहुदिवसगतेर्यत्त्वनिर्द्धार्यमूलं  
+> मानं चेदागमस्तत्तदितरदपि च स्यात्तदाभास एव ।  
+> लक्षादिभ्यश्शतादिप्रमितिरनुमितिर्व्याप्यतादेरबाधाच्चेष्टालिप्यादि लिङ्गं शितमतिभिरतश्शिष्टमप्येवमूह्यम् ॥ १३० ॥
+
+**Translation of the verse**
+An ancient report whose original source has become untraceable through the passage of time is, if valid, verbal testimony; otherwise it is only the appearance of such a means. Knowledge of a hundred or another smaller number through knowledge of a hundred thousand and similar larger numbers is inference, since inclusion and pervasion are unimpaired. Gestures, writing, and like signs are inferential marks; the intelligent should understand the remaining examples on the same pattern.
+
+**Translation of Vedānta Deśika's commentary**
+**Traditional report** (*aitihya*) is likewise included under verbal testimony if it is authoritative and is merely the semblance of testimony if it is not. This is the meaning of “If it is a means, it is testimony; otherwise it is only its appearance.” An oft-repeated observation expresses the point:
+
+> जगति बहु न तथ्यं नित्यमैतिह्ययुक्तं भवति तु यदि सत्यं नागमाद्भिद्यते तत् ।
+>
+> “Much that passes through the world as ancient report is not true; but when such a report is true, it does not differ from verbal testimony.”
+
+Next, cognition of a hundred or some other lesser numerical quantity from apprehension of a hundred thousand or a similar larger number is simply **inference**. The relevant relation of inclusion or pervasion is not defeated. For example, one can reason, “This group of a hundred thousand includes a hundred, because it is a group of a hundred thousand.” The author recalls a previously cited statement to the same effect: “इह भवति शतादौ संभवाद्यासहस्रे मतिरवियुतिभावात् साऽनुमानादभिन्ना” (“Here the knowledge of a hundred and so forth from the possibility of a thousand is not distinct from inference, because the included quantity cannot be separated from it”).
+
+The same treatment applies to **gestures**: from an observed gesture one infers the particular intention of the person making it. From written characters, when the relevant convention is understood, one infers or recognizes the corresponding letters and their expression by means of those marks. Other conventional indications of similar kinds should be interpreted by intelligent students as forms of inferential cognition, not multiplied into wholly separate categories of knowledge. Thus concludes the treatment of historical report, inclusion-based knowledge and further proposed means (130).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 130: Tradition, inclusion, gesture, and writing**
+
+**Sanskrit mūlam (parallel Devanāgarī edition; Kannada scan still requires complete textual collation):**
+
+> ऐतिह्यं वृद्धवाक्यं बहुदिवसगतेर्यत्त्वनिर्द्धार्यमूलं मानं चेदागमस्तत्तदितरदपि च स्यात्तदाभास एव ।  
+> लक्षादिभ्यश्शतादिप्रमितिरनुमितिर्व्याप्यतादेरबाधाच्चेष्टालिप्यादि लिङ्गं शितमतिभिरतश्शिष्टमप्येवमूह्यम् ॥ १३० ॥
+
+
+The author considers further proposed instruments of knowledge: *aitihya* (traditional report), *sambhava* (knowledge by inclusion), *ceṣṭā* (significant gesture), and *lipi* (writing). A statement preserved from long ago whose original speaker is unknown is called *aitihya*. If it is reliable and accords with the reality of the matter, it falls under testimony; if it does not, it is merely an appearance of proof, not a valid means of knowing. Antiquity and uncertainty about the speaker do not create an independent *pramāṇa*.
+
+When one hears that there are one hundred thousand items, one knows that the number includes a hundred. This is sometimes called *sambhava*. Yet the containment relation between the greater and lesser quantities is sufficient for inference. The larger known quantity establishes the smaller by necessary inclusion; there is no additional means involved.
+
+A hand gesture can convey hunger, thirst, or a request. Written marks can convey letters and, through them, meanings. But the interpreter knows the established connection between the sign and what it signifies and can infer the intended information; the commentator treats such operations under established forms of cognition, not as an autonomous *pramāṇa*. Other conventional signals adopted by particular communities are to be understood similarly. Those capable of subtle discrimination should extend the analysis to them rather than multiplying the list without necessity. Thus the basic instruments admitted in this discussion are three: perception, inference, and authoritative speech.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.130 — Aitihya, sambhava, gesture, and writing reduce to testimony or inference**
+
+**Sanskrit mūla**
+
+> ऐतिह्यं वृद्धवाक्यं बहुदिवसगतेर्यत्त्वनिर्धार्यमूलम्  
+> मानं चेत् आगमस्तत् तदितरदपि च स्यात् तदाभास एव ।  
+> लक्षादिभ्यः शतादिप्रमितिरनुमितिर्व्याप्यतादेरबाधात्  
+> चेष्टालिप्यादि लिङ्गं शितमतिभिरतः शिष्टमप्येवमूह्यम् ॥ १३० ॥
+
+**English translation of the verse**
+
+A traditional report whose first source can no longer be determined because many generations have passed is simply the statement of elders. If it is valid, it belongs to verbal testimony; if not, it is merely an appearance of testimony. Cognition of hundreds and the like from a number such as a lakh is inference, since the relation of inclusion or pervasion is unopposed. Gestures, writing, and similar signs function as inferential marks. Thus the remaining proposed pramāṇas should likewise be assigned by sharp-minded persons to the established categories.
+
+**English translation of the commentary**
+
+Some systems multiply pramāṇas further by admitting *aitihya*, traditional report, *sambhava*, inclusion or presumption from a larger quantity to a smaller one, and other modes of cognition. Svāmi reduces these to the established three.
+
+*Aitihya* is a report passed down among elders for so long that the first speaker is no longer known. If such a report is trustworthy, it is simply a case of verbal testimony (*āgama/śabda*). If it is not trustworthy, it is a semblance of testimony and not a pramāṇa. Lack of knowledge of the first speaker does not create a new epistemic category.
+
+*Sambhava* is illustrated by knowing that where there is a lakh there are also hundreds. This is not a new pramāṇa; it is inference based on the understood relation that the smaller number is contained within the larger.
+
+Gestures likewise function as signs. By observing a movement of the hand or another bodily indication, the observer infers the communicator’s intention and acts accordingly. Written marks function similarly: from written symbols one infers the corresponding linguistic units and meanings according to learned conventions.
+
+The commentator concludes that only three independent pramāṇas are required: perception, inference, and verbal testimony. Other named modes are either instances of these or depend upon them and should be classified accordingly.
+</details>

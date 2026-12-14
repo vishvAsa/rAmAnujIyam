@@ -208,3 +208,82 @@ title = "057 अन्यस्मै स्वप्रतीतम्"
 
 इत्य् अवयव-गणना ॥५७॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**4.282. Buddhi-sara, verse 57**
+
+**Mūla — Devanāgarī**
+
+> अन्यस्मै स्वप्रतीतं प्रकटयति यया वाक्यवृत्त्याऽनुमानं  
+> तत्रोदाहृत्युपेताऽप्यविकलमिह तद्बोधयेन्नोपनीतिः ।  
+> युक्ता तूदाहृतिस्स्वोपनयनिगमना सप्रतिज्ञादिका वा  
+> वक्तव्या वावदूकैस्तदधिकमपि वा संमतेः स्याद्यथेष्टम् ॥ ५७ ॥
+
+**Translation of the verse**
+The verbal procedure by which a person makes known to another an inference already understood by himself must convey that inference fully. Mere application to the subject, even accompanied by an example, need not suffice. A suitable statement may comprise the example, application and conclusion, or begin with a thesis and contain the other elements. Those accustomed to disputation may, by agreement, state even more, as required.
+
+**Translation of Vedānta Deśika's commentary**
+One may object that, in accordance with Nyāya, every inference must always be expressed through five members. Yet scholars sometimes use only three. To decide the allowable number of members, the author begins with “To another,” defining inference for the sake of someone else. Whatever is needed to communicate the inferential content should be spoken.
+
+The Buddhists imagine an argument consisting merely of an example and its application to the subject. This cannot be respected as sufficient, for it does not establish the intended probandum in the subject. This is the force of “There even with an example.” How much, then, must be stated? “A suitable example,” and so forth. In the arrangement traditionally expressed as “three members ending with the example, or beginning with the example,” a three-member argument is generally complete.
+
+Others maintain that without a thesis the reason should not be stated, since it is precisely the conclusion that is sought. Without a reason the example cannot be appropriately introduced, because an example displays the concomitance of reason and probandum. Without the example there can be no established application to the subject, since application presents in the subject, in the same form, the reason whose inseparability was learned from the example. Application does not merely repeat the reason: stating the reason communicates its occurrence in the subject, whereas application communicates the presence in the subject of a reason **already grasped as pervaded** by the probandum. The concluding statement is not useless either: it specifies the proposed property with emphasis—“The hill certainly possesses fire”—thereby indicating the absence of a defeating means of knowledge in the subject.
+
+These logicians consequently regard a sentence containing five members as the complete form of instruction. Because their account is not incompatible with the intended purpose, it too is admitted under the phrase “Even more.” The point is that both three-member and five-member forms are accepted; one who states his position through either form is not guilty of a defect of deficiency or excess merely on that account. Thus concludes the account of the members in the verbal presentation of inference (57).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 57 — Inference used to convince another person**
+
+Having completed the inquiry into inference for one's own knowledge (*svārthānumāna*), the author examines inference communicated to another (*parārthānumāna*). One first comes to know the conclusion through the appropriate cognition of sign and pervasion. To make another person understand the same matter, words are required. The organized sentences constitute an argumentative method conventionally called *nyāya*.
+
+Five parts are commonly enumerated: the proposition (*pratijñā*), the reason (*hetu*), the example (*udāharaṇa*), the application (*upanaya*), and the conclusion (*nigamana*). In the illustration of fire inferred on a mountain from smoke, the five can be given as follows:
+
+1. **Proposition:** पर्वतो वह्निमान्। — “The mountain possesses fire.”
+2. **Reason:** धूमवत्त्वात्। — “Because it possesses smoke.”
+3. **Example:** यो यो धूमवान् स स वह्निमान्, यथा महानसम्। — “Whatever possesses smoke possesses fire, as in a kitchen.”
+4. **Application:** वह्निव्याप्यधूमवानयं पर्वतः। — “This mountain possesses smoke which is pervaded by fire.”
+5. **Conclusion:** तस्मादयं पर्वतो वह्निमान्। — “Therefore this mountain possesses fire.”
+
+The Sanskrit here is the conventional reconstructed wording of the examples, not a claim to have mechanically transcribed every indistinct syllable of the scan. A listener need not always be given five separate sentences when the meaning is already clear. Certain Vedāntic explanations consider three parts sufficient, and a particular teaching context may employ the example and application alone. The number and arrangement of stated sentences serve the purpose of conveying the relevant known relation. The author rejects the notion that the absence of all five explicit items invariably makes a proof impossible, and emphasizes that the real purpose is to generate in the other person the same inferential cognition obtained by the instructor.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 4.57 — The number of members in a formal inference is not rigidly fixed at five**
+
+**Sanskrit mūla**
+
+> अन्यस्मै स्वप्रतीतं प्रकटयति यया वाक्यवृत्त्यानुमानम्  
+> तत्रोदाहृत्युपेताऽप्यविकलमिह तत् बोधयेत् नोपनीतिः ।  
+> युक्ता तूदाहृतिः सोपनयनिगमना, सप्रतिज्ञादिका वा  
+> वक्तव्या वावदूकैः तदधिकमपि वा सम्पतेः स्यात् यथेष्टम् ॥ ५७ ॥
+
+**English translation of the verse**
+
+The sequence of statements by which one makes known to another what one has oneself inferred is called inference for another (*parārthānumāna*). An example together with application alone does not fully communicate the inference. A suitable formulation may consist of example, application, and conclusion; or of thesis, reason, and example. Skilled disputants may also employ more members than these according to prior agreement and need.
+
+**English translation of the commentary**
+
+Having said that Nyāya should be appropriately followed, Svāmi now explains that one need not rigidly insist upon a five-member syllogism in every debate.
+
+When a person has cognized the pervasion between reason and probandum, recognizes the reason in the subject, and thereby reaches the inferential judgment for himself, that process is *svārthānumāna*, inference for oneself. When he verbally communicates to another the grounds from which the other can form the relevant *parāmarśa* and infer the conclusion, the sequence of statements is called *parārthānumāna*, inference for another.
+
+The constituent statements are called *avayavas*, members. Classical Nyāya commonly gives five:
+
+1. **प्रतिज्ञा** (*pratijñā*): statement of the thesis, that the probandum belongs to the subject.
+2. **हेतु** (*hetu*): statement of the reason.
+3. **उदाहरण** (*udāharaṇa*): statement or example showing the pervasion between reason and probandum.
+4. **उपनय** (*upanaya*): application, stating that such a reason is present in the subject.
+5. **निगमन** (*nigamana*): conclusion, restating that the probandum belongs to the subject.
+
+Buddhist logicians sometimes regard only example and application as sufficient. Svāmi says this is incomplete. The example communicates the general pervasion, and application communicates the presence of the reason in the subject, but neither by itself explicitly communicates that the probandum belongs to the subject. A thesis or conclusion is therefore still needed for complete expression.
+
+Pūrva-Mīmāṃsakas accept three-member forms, either example–application–conclusion or thesis–reason–example. Such forms are acceptable. Depending on prior convention among the disputants, even more members may be used. The point is communicative sufficiency, not a rigid numerical dogma.
+
+The agreement made before a debate concerning procedure is called *samaya-bandha*. According to such agreed conditions, disputants may use the number of inferential members appropriate to the exchange. Śrībhāṣyakāra's use of all five members in the Jijñāsādhikaraṇa does not prove that five are absolutely mandatory; it shows that such a fuller form is legitimate.
+</details>

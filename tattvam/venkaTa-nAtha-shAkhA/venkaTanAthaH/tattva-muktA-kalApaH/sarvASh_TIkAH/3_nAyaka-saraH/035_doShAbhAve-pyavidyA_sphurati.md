@@ -485,3 +485,84 @@ title = "035 दोषाभावेऽप्यविद्या स्फु
 
 इत्य् अविद्या-दर्शनानुपपत्तिः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**3.180. Nāyaka-sara, verse 35**
+
+**Mūla — Devanāgarī**
+
+> दोषाभावेऽप्यविद्या स्फुरति यदि ततः किं न विश्वं तथा स्यात्  
+> सा चान्यां कल्पितां चेदभिलषति तथा साऽपि चेत्यव्यवस्था ।  
+> नापेक्षा चेदनादेरकलुषधिषणागोचरत्वात् सती स्यात्  
+> ब्रह्मैवास्यास्तु दोषो यदि न तु विरमेद्ब्रह्मणो नित्यभावात् ॥ ३५ ॥
+
+**Translation of the verse**
+
+If ignorance can appear even without a defect, why should the whole world not similarly appear? If ignorance requires another imagined ignorance to make it appear, that other ignorance requires yet another, and so forth without limit. If no such further cause is needed, beginningless ignorance, apprehended by pure consciousness without defect, would have to be real. If Brahman itself serves as the defect explaining it, ignorance could never cease, since Brahman is eternal.
+
+**Translation of Vedānta Deśika's commentary**
+
+The author considers whether Brahman, as the witness through which ignorance becomes manifest, cognizes ignorance independently of a defect or only with the help of such a defect. The first horn is recalled by “even without a defect.” If something false can appear without any defect, it would be simpler to acknowledge that the entire world of space and other things appears in just that fashion. The opponent cannot cite the ordinary world as a special causal defect responsible for its own appearance, nor is that defect established by observation in the way ordinary sources of illusion are; a proposed inference will be refuted later. The second alternative is answered by “another imagined [ignorance].” If the illusion called ignorance itself requires a second ignorance to be illuminated, that too would need a third, without end.
+
+The opponent suggests that ignorance, being beginningless, requires no other condition to establish it. If it is beginningless in its very being it needs no imaginer, and if its succession is beginningless the series can be explained without an extra cause. The author answers both versions with “by pure consciousness.” Even a beginningless ignorance must be manifested by knowledge untainted by error; otherwise the regress returns. But something manifested by faultless awareness in that manner cannot be dismissed as unreal. If ignorance itself is said to be a defect affecting its self-revelation or the revelation of its own effect, there is no reason why all other alleged indefinable things should not manifest without a distinct defect. The opponent may reply that those other things arise occasionally and therefore depend on causes. Yet causal factors such as clay, although they bring about pots, are not therefore called *defects*. Nor does the opponent regard his preferred knowledge leading to liberation as a defect. It is possible to be a cause without being an error-producing defect.
+
+Suppose instead the theorist accepts a beginningless *series* of ignorance. In such a series the later ignorance is said to persist for a time even when the former has perished; its manifestation can similarly endure. If the illumination of an object is acknowledged to continue after the defect producing it has ceased, that object's reality could be inferred as in the preceding case. If it is proposed that the last moment of the defect, while the aggregate of causal conditions is present, produces a subsequent enduring illumination, the reply is that the mental modifications illuminating a lasting object are themselves admitted to perish quickly; a continuing perception of a stream or sequence occurs through a continuity of causal conditions. One cannot say that ignorance shines only during an act of superimposition but then persists unmanifest in its own essence, since ignorance, whose established existence depends on awareness, cannot subsist through an entirely unilluminated interval.
+
+If it is said that ignorance is manifested to God, and therefore need not be manifest to ordinary people, the same dilemma persists. If God's cognition illuminates the object independently of a defect, the object must be real. If it depends upon a defect, we must ask whether that further defect is itself known through error-free or defective cognition, and the regress returns.
+
+The final alternative is voiced as “Brahman itself”: perhaps Brahman alone, independently of all other factors, is the defect causing ignorance to appear. But then an ignorance beginningless in its own essence or in an uninterrupted series would never cease, since the supposed defect, Brahman, is eternal. If the opponent says only Brahman qualified by the prior nonexistence of true knowledge functions as the defect, the crucial condition is precisely that prior absence of true knowledge. The opponent has thereby conceded that absence of knowledge is sufficient as the condition; there is no need to covet a second entity called *positive ignorance*. Thus ends the proof that the appearance of this alleged ignorance cannot be coherently explained (verse 35).
+
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 35 — If ignorance needs no ground, it becomes unnecessary; if it needs one, regress follows (scans 221–222)**
+
+The critique of ignorance is sharpened into a dilemma. Suppose *avidyā*, although false, is **self-manifesting without any prior ignorance or cause**. Then why not say that the allegedly false **world itself** appears without avidyā? The additional postulate would no longer perform a necessary function. If it is possible for the illusion called ignorance to appear unaided, the same mere possibility has not been denied to the illusion of visible differences. Ignorance is therefore an explanatory surplus.
+
+If a false ignorance requires a **second ignorance** in order to appear, that second requires a third, and so forth. There is an endless regress (*anavasthā*) with no established starting point. If the opponent escapes by saying that ignorance is **beginningless**, an additional question arises: a beginningless ignorance occurring without the defects that make it false looks like a **real and enduring condition**, contrary to the theory. If Brahman itself is the supporting cause of the ignorance, and Brahman is unchanging and eternal, why should an ignorance that arises from this unchanging support ever disappear? There would be no newly arisen change in the cause to account for a final cancellation.
+
+The opponent must therefore either make the illusion self-explanatory, making avidyā unnecessary; or supply an endless chain of explaining illusions; or make ignorance an enduring reality; or attach it eternally to Brahman in a way that defeats liberation. None of these alternatives supplies a sound basis for the doctrine of a false yet effective root ignorance. Verse 35 concludes.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 3.35 — The attempt to avoid an infinite regress of avidyās creates further contradictions**
+
+**Sanskrit mūla**
+
+> दोषाभावेऽप्यविद्या स्फुरति यदि ततः किं न विश्वं तथा स्यात्  
+> सा चान्यां कल्पिकां चेदभिलषति तथा सापि चेत्यव्यवस्था ।  
+> नापेक्षा चेदनादेरकलुषधिषणागोचरत्वात् सती स्यात्  
+> ब्रह्मैवास्यास्तु दोषो यदि, न तु विरमेत् ब्रह्मणो नित्यभावात् ॥ ३५ ॥
+
+**English translation of the verse**
+
+If avidyā can appear even without some further defect responsible for its superimposition, why could not the world itself appear in the same way without avidyā? If avidyā, being itself imagined, requires another imagined avidyā as its cause, and that one another in turn, there is an infinite regress. If, because it is beginningless, avidyā requires no such defect, then, being apprehended by a cognition not corrupted by a defect, it would have to be real. And if Brahman itself is the defect that causes avidyā, avidyā could never cease, because Brahman is eternal.
+
+**English translation of the commentary**
+
+Svāmi develops the problem of infinite regress in the doctrine of avidyā.
+
+Advaitins say that the world is imagined through avidyā. But if avidyā itself is unreal or imagined, then another defect must be posited as the cause of the imagination of avidyā. That second defect, if also imagined, requires another, and so on without end. There would be no terminus to the series of superimpositions.
+
+If one replies that avidyā, although unreal, appears without any further defect producing its superimposition, then the same privilege could be given to the world: why not let the unreal world appear without avidyā as its cause? What need is there to posit avidyā at all as the defect responsible for the world's appearance?
+
+Another reply might be that avidyā is beginningless, and therefore it does not require a prior defect. But then cognition of avidyā is not itself produced by a defect. A cognition not produced through a defect apprehends what is real. One would therefore have to admit that the avidyā apprehended by such cognition is real. Yet the Advaitin cannot accept a second real entity distinct from Brahman.
+
+If one says that Brahman itself is the defect that causes the imagination of avidyā, another difficulty results. Brahman is eternal. A defect that remains eternally would continue to produce avidyā eternally. Avidyā could never cease through knowledge of reality. Liberation would therefore become impossible.
+
+These matters are treated at greater length in the *Śrībhāṣya*; the present verse gives their substance.
+
+The commentary cites a verse said to be from the *Śrutaprakāśikā* and attributed to Śrī Ammāl:
+
+> स्वरूपानादित्वस्वपरघटने दुर्घटनता  
+> प्रवाहानादित्वमिति चतस्त्रो हि गतयः ।  
+> असत्याविद्याया गदितुमनवस्थापरिहृतौ  
+> मतास्त्वेतास्तुल्याः स्फुटमसदधिष्ठानसरणौ ॥
+
+“For avoiding an infinite regress in explaining unreal avidyā, four courses are proposed: that it is beginningless in its own nature; that it is capable of accounting for itself and for what is other; that its very inexplicability is accepted; and that its stream is beginningless. Plainly, these same expedients would be equally available on a theory of an unreal substratum.”
+</details>

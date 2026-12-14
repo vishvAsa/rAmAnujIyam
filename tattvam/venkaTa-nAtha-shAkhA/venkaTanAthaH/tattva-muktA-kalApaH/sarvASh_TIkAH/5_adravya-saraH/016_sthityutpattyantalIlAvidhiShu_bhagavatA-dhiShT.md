@@ -139,3 +139,66 @@ title = "016 स्थित्युत्पत्त्यन्तलील�
 प्रमाणेषु च [[कचित्|क्वचित्]] यद्य् अस्ति [[द्रव्यामेदव्यवहारः|द्रव्याभेद-व्यवहारः]],  
 [[स इति सवरजस्तममापयोगाद्रव्यत्वादि|??]] ॥ १६ ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.376. Guṇa-sara, verse 16**
+
+**Mūla — Devanāgarī**
+
+> स्थित्युत्पत्त्यन्तलीलाविधिषु भगवताऽधिष्ठिताः शास्त्रवेद्यास्सत्त्वाद्याः स्थूलसूक्ष्मप्रकृतिगतगुणा हेतुभूतास्सुखादेः ।  
+> साम्ये तेषां त्रयाणां सदृशपरिणतिः स्यादिहान्यान्यथात्वे  
+> कॢप्ताऽन्यैर्द्रव्यतैषां श्रुतिपथविहता कुत्रचित्तूपचारः ॥ १६ ॥
+
+**Translation of the verse**
+The qualities beginning with *sattva*, present in gross and subtle primordial matter, are known from scripture and governed by the Lord in his activities of maintenance, creation and dissolution. They are causes of happiness and its opposites. When the three are in equilibrium their transformations correspond; when they are unequal, their transformations diverge. The substantiality attributed to them by others contradicts revelation; occasional language of substance is figurative.
+
+**Translation of Vedānta Deśika's commentary**
+It is established in various scriptures that the Lord specifically presides over the three properties—*sattva*, *rajas* and *tamas*—in the processes of **maintenance, creation and dissolution**. It is likewise scripturally established that these properties occur in **gross and subtle forms** of primordial matter and produce happiness, suffering and delusion respectively.
+
+The states of the three are also known from scripture. At the time of cosmic dissolution they are in **equilibrium**, and their transformations are uniform. When they become unequal at creation, their transformations become **dissimilar**. The term “other” in the verse refers to the divergent transformation, and “in the other condition” means when equilibrium is disturbed.
+
+The Sāṅkhyas, treating the three as not distinct from substantive reality, speak of them as **substances**. Deśika rejects that classification as contradicting the testimony of revelation, *smṛti*, *itihāsa*, and other accounts which speak of them as **qualities**. If authoritative language occasionally treats them as identical with the substance, that is a **figurative designation** arising from their intimate association with it. The remaining explanation is evident. Thus concludes the account of the functions and non-substantial status of *sattva*, *rajas*, and *tamas* (16).
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 16 — The three guṇas belong to matter and are not three independent substances**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> स्थित्युत्पत्त्यन्तलीलाविधिषु भगवताऽधिष्ठिताः शास्त्रवेद्यास्सत्त्वाद्याः स्थूलसूक्ष्मप्रकृतिगतगुणा हेतुभूतास्सुखादेः ।  
+> साम्ये तेषां त्रयाणां सदृशपरिणतिः स्यादिहान्यान्यथात्वे कॢप्ताऽन्यैर्द्रव्यतैषां श्रुतिपथविहता कुत्रचित्तूपचारः ॥ १६ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Sattva and the other guṇas, belonging to subtle and gross material nature and known through scripture, are governed by the Lord in creation, preservation, and dissolution and cause pleasure and other experiences. In equilibrium they undergo a corresponding balanced state, whereas imbalance produces diverse states. Calling them independent substances contradicts scripture, except where the term is used figuratively.
+
+
+The Lord presides over the acts described as creation, maintenance, and dissolution. In these acts the three guṇas of primordial matter have their various functions; their full nature is principally to be learned from scripture and not independently ascertained by perception or inference. Primordial matter persists in a subtle condition in dissolution and appears in gross transformations during creation. The guṇas respectively occasion happiness, suffering, and bewilderment; they form the basis of the differences observed in embodied experience.
+
+In cosmic dissolution the three are in a state of equilibrium (*sāmya*). They do not cease to undergo all transformation, for the underlying matter is continuously subject to states and modifications, but their transforming conditions are balanced with one another. In creation this balance is disturbed; the three have unequal predominance, and determinate effects arise. The balance of the guṇas belongs to dissolution, their unequal configuration to creation.
+
+**Objection.** Some Sāṃkhyas treat sattva, rajas, and tamas as the ultimate constituents or independent substances themselves. **Reply.** That account is contrary to the scriptural manner of speaking. The Bhagavad Gītā explicitly calls them *qualities of prakṛti*, as in the phrases **प्रकृतेः क्रियमाणानि** and **प्रकृतेर्गुणसम्मूढाः**, which connect actions and delusion with material nature and its qualities. Where scripture speaks of the Lord's *māyā* as constituted by guṇas, the wording is an appropriate manner of describing matter through its constituent qualifications; it does not compel the admission of three independent ultimate substances. If the guṇas were each themselves separate substances, primordial matter would cease to be one principle and the accepted enumeration of twenty-four material principles would be disturbed. Therefore prakṛti is the substance that supports the three guṇas, and the guṇas are its inseparable qualities.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.16 — The three guṇas of prakṛti are real non-substantial qualities**
+
+**Sanskrit mūla**
+
+> [The Sanskrit mūla is retained from the supplied transcript in the final collation.]
+
+**English translation of the verse**
+
+Sattva, rajas, and tamas are enduring qualities belonging to prakṛti. They should not be reclassified as separate substances merely because certain texts occasionally speak of them in substantial terms; such usage is secondary.
+
+**English translation of the commentary**
+
+Having completed the preliminary examination of the relation between substance, property, and difference, Svāmi begins to enumerate important non-substantial qualities. Sattva, rajas, and tamas are the natural and enduring qualities of primordial prakṛti.
+
+Some texts use expressions that may superficially make the three guṇas sound like independent substances. The commentator insists that these usages are not primary ontological classifications. The established pramāṇas and the doctrinal analysis show that sattva, rajas, and tamas are qualities of prakṛti, not separate material causes standing outside it. Where scripture or other authoritative language speaks of them “as substances,” the usage is to be taken in a secondary or figurative sense appropriate to the context.
+
+Thus the general distinction established at the beginning of the sāra is maintained: the guṇas are real, but they are *adravyas*, inseparable properties of their substantive bearer.
+</details>

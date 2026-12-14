@@ -181,3 +181,79 @@ title = "011 सिद्धे वस्तुन्यशेषैः"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.371. Guṇa-sara, verse 11**
+
+**Mūla — Devanāgarī**
+
+> सिद्धे वस्तुन्यशेषैः स्वमतमुभयधा वर्ण्यते तत्रतत्र स्यादर्थस्यैकरूप्ये कथमिदमिति चेत्तन्न भिन्नाशयोक्तेः । मन्तव्या वैभवोक्तिः क्वचिदनभिमते संशयोक्तिः क्वचिद्वा भाग(द्वन्द्वा)द्वैतान्नृसिंहप्रभृतिषु घटते चित्रसंस्थानयोगः ॥ ११ ॥
+
+**Translation of the verse**
+
+After a thing has been established, people sometimes describe it differently according to their respective positions. If one objects that its single reality cannot admit these different formulations, that is not so, because the intended meanings differ. Sometimes speech expresses the abundance of a quality; sometimes it expresses uncertainty about something not accepted. And in such cases as the man-lion form, varied configurations are explicable through the union of distinct bodily parts, not through a contradiction in one nature.
+
+**Translation of Vedānta Deśika's commentary**
+
+The following objection is raised: “If the doctrine of *anekānta* (the coexistence of contrary determinations) is not admitted, why do disputants of every school sometimes set forth two positions within one and the same established system? Thus the Naiyāyikas speak both of the correctness and of the incorrectness of memory. In this way, divergent opinions are found stated in the various systems. Even among you, both *anvitābhidhāna* (the direct expression of connected meaning) and *abhihitānvaya* (the connection of meanings already expressed) are propounded.” The author raises this objection with the words **“When the thing has been established”** and those that follow.
+
+He answers it with **“That is not so.”** He supplies the reason in **“because of statements made with different intentions.”** That is to say, the exposition of different positions is proper when the authors who expound the respective treatises have different intentions. He offers another reply to this point with **“It should be understood.”** One and the same speaker may on one occasion make a statement expressing greatness or exceptional abundance (*vaibhavokti*) and on another occasion state the matter as it actually is (*paramārthokti*).
+
+He presents a third reply with **“or an expression of uncertainty.”** When the matter has not been determined, disputants may put forward two alternatives, each considered possible. Consequently, no acceptance of the doctrine of *anekānta* follows. If it is asked, “How, then, can there be apparently contrary forms in manifestations such as Narasiṃha?”, the answer is that there is no contradiction because the parts are different. This is conveyed by the expression concerning the distinction or combination of bodily parts (*bhāga*).
+
+**Recovered Sanskrit commentary — Devanāgarī**
+
+> सर्वार्थः—कथं तर्ह्यनेकान्ताभावे सर्वैरपि वादिभिरेकस्मिन् सिद्धान्ते पक्षद्वयोपवर्णनं क्रियते? यथा स्मृतेर्याथार्थ्यमयाथार्थ्यं चेति न्यायवादिनः। एवं तेषुतेषु सिद्धान्तेषु मतभेदोपवर्णनं दृष्टम्। यथा भवत्सु एवान्विताभिधानमभिहितान्वयं चाभिदधत इत्याशङ्कते—सिद्ध इत्यादिना। परिहरति—तन्नेति। तत्र हेतुमाह—भिन्नाशयोक्तेरिति। तत्तच्छास्त्रप्रवक्तॄणामाशयभेदेन पक्षभेदोपवर्णनं न्याय्यमित्यर्थः। अस्मिन्नर्थे परिहारान्तरमप्याह—मन्तव्येति। एकस्यैव वक्तुः क्वचिद्वैभवोक्तिः, क्वचित्परमार्थोक्तिरिति। तृतीयमपि परिहारमाह—संशयोक्तेरिति। अर्थानिर्धारणेन वादिभिः संभावितकोटिद्वयोपादानमिति। अतो नानेकान्तवादप्रसङ्गः। कथं तर्हि नृसिंहादिरूपेषु विरुद्धाकार इति चेत् अंशभेदादविरोध इत्याह—भाग[द्वन्द्व]दृतेरिति ॥ ११ ॥
+
+*Textual note:* This commentary was supplied separately as a photograph by the reader, because the original text transcript duplicated verse 12 in place of this section. The recovered prose is transcribed from that photograph, with punctuation normalized. The ending's bracketed reading `भाग[द्वन्द्व]दृतेरिति` is preserved as an editorially marked reading, not claimed as an independently verified emendation; `अस्मिन्नर्थे` is normalized to grammatical locative. This restoration does not constitute a full critical collation of the remaining text.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 11 — There is no necessity to accept *anekānta* anywhere**
+
+**Complete Sanskrit root verse, parallel Devanāgarī transcription (not a critical collation of the Kannada-printed verse):**
+
+> सिद्धे वस्तुन्यशेषैः स्वमतमुभयधा वर्ण्यते तत्रतत्र स्यादर्थस्यैकरूप्ये कथमिदमिति चेत्तन्न भिन्नाशयोक्तेः ।  
+> मन्तव्या वैभवोक्तिः क्वचिदनभिमते संशयोक्तिः क्वचिद्वा भाग(द्वन्द्वा)द्वैतान्नृसिंहप्रभृतिषु घटते चित्रसंस्थानयोगः ॥ ११ ॥
+
+**English translation of the root verse (separate from the explanatory commentary below):** Different descriptions of an established object need not imply contradictory natures. They can express different intentions, speak of its magnificence, or register doubt where a claim is not accepted. Complex forms such as that of Nṛsiṃha can also be understood as possessing a distinctive arrangement of parts rather than as a logical impossibility.
+
+
+A given thing's distinctions occur in a definite, ordered way. They do not occur without restriction, and they are not simply the intrinsic nature of that thing under every possible description. Thus mutually opposed characteristics such as identity and difference cannot be present in one and the same place in one and the same respect. The theory of *anekānta*, according to which apparently opposed determinations may alike be affirmed, cannot be maintained on this ground.
+
+**Objection.** If *anekānta* is rejected and the nature of each thing is settled in a single way, why do thinkers within one and the same doctrinal tradition sometimes give two different explanations? Earlier, for example, there were different ways of speaking about the eternal realm: whether it should be classified as insentient or not. If the object has a definite nature, the existence of two accounts appears to imply that both accounts are admissible. Would this not require the same many-sidedness that is rejected elsewhere?
+
+**Reply.** A difference in what speakers intend is not a difference in the nature of the object. Two contrary descriptions may be offered by two interpreters; it does not follow that both are ultimately the established doctrine. One alternative is what is finally accepted. In some places an interpretation that the author does not himself accept is set forth as an expansive, permissive position (*vaibhava-vāda*). In other places two descriptions express an unresolved question or doubt pending the appropriate determination. These manners of exposition are not admissions that one thing possesses opposed natures in a single respect. Accordingly no doctrinal necessity for *anekānta* follows from interpretive differences.
+
+**Objection.** Does not Nṛsiṃha combine the opposed natures of a human being and a lion? **Reply.** In this divine form the characteristics corresponding to a human and to a lion have distinguishable bodily locations or parts. Their conjunction forms an extraordinary composite appearance. The author does not accept a wholly distinct, independently existing “whole” over and above its constituent parts in a manner that would require the very same part to be both human and leonine in a contradictory respect. Thus the manifestation of Nṛsiṃha supplies no instance of contradictory predicates existing in precisely the same subject and respect. It cannot establish the Jain thesis.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.11 — Opposed descriptions do not establish anekāntavāda**
+
+**Sanskrit mūla**
+
+> सिद्धे वस्तुन्यशेषैः स्वमतमुभयथा वर्ण्यते तत्र तत्र  
+> स्यादर्थस्यैकरूप्ये कथमिदमिति चेत्तन्न भिन्नाशयोक्तेः ।  
+> मन्तव्या वैभवोक्तिः क्वचिदनभिमते संशयोक्तिः क्वचिद्वा  
+> भागद्वैतान्नृसिंहप्रभृतिषु घटते चित्रसंस्थानयोगः ॥ ११ ॥
+
+**English translation of the verse**
+
+If it is objected that even among established systems the very same object is sometimes described in two different ways, so that an object cannot have one fixed character, the objection fails because the statements are made with different intentions. In some places an unpreferred view is merely reported as a *vaibhava* or secondary statement; elsewhere a doubt is being expressed. In forms such as Narasiṃha, diverse configurations are perfectly possible because they belong to different parts.
+
+**English translation of the commentary**
+
+The Jains raise an objection against the rejection of *anekāntavāda*: even orthodox philosophers sometimes describe the same thing in apparently contrary ways. For example, within the same tradition some call the eternal realm insentient and others call it non-insentient. If reality had a single fixed character, how could opposed descriptions arise?
+
+The reply is that apparently opposed statements need not have the same intention. A single thing may be spoken of differently for different purposes. Thus cognition may be called a substance because it undergoes states, and also a quality because it invariably resides in the self. These statements are not contradictory because the terms are being used with different explanatory intentions.
+
+At times a statement merely reports a *vaibhava-vāda*, a secondary or non-final opinion for which the speaker has no doctrinal commitment. The commentary gives the example of calling the jīva all-pervading: the final siddhānta is that the jīva is atomic, while statements of all-pervasiveness are secondary. In other places a text may be voicing a doubt rather than a settled conclusion.
+
+There are also cases in which apparently different characters belong to different parts of one whole. Narasiṃha has human and leonine configurations in different bodily regions; this is no contradiction. Hence a single established object cannot, in the same respect and with the same intention, possess mutually contradictory characteristics. The maxim cited by the commentator is **सिद्धे वस्तुनि विकल्पायोगात्** - “once the object is established, mutually exclusive alternatives do not both apply.” Where apparently opposed language occurs, it must be resolved through differences of intention, secondary reporting, doubt, or distinct parts, not by adopting anekāntavāda.
+</details>

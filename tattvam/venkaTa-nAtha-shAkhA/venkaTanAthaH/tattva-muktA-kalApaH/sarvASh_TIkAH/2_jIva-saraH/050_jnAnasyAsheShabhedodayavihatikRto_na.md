@@ -428,3 +428,85 @@ title = "050 ज्ञानस्याशेषभेदोदयविहत�
 ज्ञानं तावत् तिष्ठति, तद्-अनुबन्धाद् अहङ्कार-देहानुबन्धश् च दुर्वार इति भावः ॥ ५० ॥  
 इति निवर्तक-ज्ञान-निवर्तकानुपपत्तिः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.120. What destroys the final knowledge? (verse 50)**
+
+**Mūla — Devanāgarī**
+
+> ज्ञानस्याशेषभेदोदयविहतिकृतो न स्वनाश्यत्वयुक्तिर्वाताद्यैरेव सद्यश्शममधिकुरुते दग्धदाह्योऽपि वह्निः ।  
+> तस्मात्तस्यान्यदेव प्रशमकमपरं तस्य चेत्यव्यवस्था  
+> तच्चेच्छान्तिं न गच्छेत्कथमिव भविता सर्वभेदोपमर्दः ॥ ५० ॥
+
+**Translation of the mūla**
+
+It is not reasonable that a final cognition canceling every apparent difference should destroy itself. Fire, even after consuming its fuel, can be extinguished by wind and other causes. If another cognition destroys the last, another must destroy that one, producing infinite regress. But if the last cognition is not extinguished, how can every form of difference finally cease?
+
+**Translation of the author's commentary**
+
+The claimed final nondual cognition that destroys the world was already rejected because no appropriate means could produce it. There is another defect: nothing can explain its own subsequent disappearance. What destroys the cognition that annihilates ignorance? Not pure Brahman as its object, because the opponent refuses any causal role to pure Brahman; nor impure Brahman, since all impurity is supposed to have been eliminated. For the same reason it cannot be destroyed by another indefinable appearance. Its destruction also cannot be accomplished simply by the prior destruction of something else, since the opponent's own analyses would raise insoluble questions whether destruction is identical with or different from being, real or false, and so forth.
+
+If the cessation of the final cognition had no cause, its beginning at a particular time would be inexplicable. If that cessation were beginningless, how could the cognition it negates ever occur? The remaining claim would be that the cognition destroys itself. But mere presence of an existing thing never produces its own absence without another relevant condition. “Fire” rejects the analogy of a fire dying with the fuel it burns: even there an additional process is visible. A lamp may be extinguished by wind or by moths and other things. What appears to be spontaneous extinguishing is the loosening of an aggregate through the movement and separation of parts, activated by unseen causes. No underlying substance is thereby annihilated; its change of state makes it invisible.
+
+The example of clearing muddy water with the powder of the clearing-nut (*kataka*) is no better. The powder does not annihilate mud but separates and collects it; the powder itself does not simply vanish either, but ceases to be mixed with the water. If another cognition ends the final cognition, another cognition must in turn end that second cognition, without a principled stopping point. Perhaps the final counteracting cognition need not perish by itself or another. “If it does not cease” replies that its continued existence would leave enduring links to the “I” and the bodily identifications that are allegedly to disappear completely. [End of verse 50: No cause for cessation of the cancelling cognition.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 50 — The alleged self-destruction of the cognition that removes error (scans 153–154)**
+
+The opponent faces a further difficulty. Suppose verbal knowledge removes every distinction and object other than Brahman. Since that knowledge itself is a cognition distinct from the absolute, must it not also disappear before perfect nondifference can be attained? If another knowledge is needed to remove it, that second knowledge will in turn require removal, and an infinite regress follows.
+
+A proposed escape is the example of a forest fire. A fire that consumes the whole of its fuel may then cease; likewise the cognition that destroys the entire apparent world may, after fulfilling its work, disappear of itself. The commentator replies that the example has been inaccurately described. When the fire loses its combustible material, it is extinguished through conditions such as the absence of fuel and the operation of air; it does not prove an intrinsic power of self-annihilation detached from all further causes. The specific conditions of extinction matter. A cognition, on the opponent's own account, does not simply cancel its own occurrence for no reason.
+
+Indeed, if a false cognition can cease entirely without any appropriate canceling condition, why should the original world-illusion not disappear by itself? The separate apparatus of liberating knowledge would become pointless. If the first liberating cognition requires another cognition for its removal, that further cognition requires the same explanation, and the sequence never ends. If the first remains, a distinction from Brahman remains and the allegedly complete destruction of otherness has not occurred.
+
+In either case the asserted outcome is unavailable: endless successive removers do not yield an accomplished final condition, and an unremoved final cognition remains a counterexample to the claim that all difference is erased. Therefore knowledge of the sentence's meaning, conceived as a transient remover of all other appearances that then removes itself, cannot be shown to be the means of liberation. Verse 50 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.50 — Advaita cannot explain the destruction of the final sublating cognition**
+
+**Sanskrit mūla**
+
+> ज्ञानस्याशेषभेदोदयविहतिकृतो न स्वनाश्यत्वयुक्तिः  
+> वाताद्यैरेव सद्यः शममधिकुरुते दग्धदाह्योऽपि वह्निः ।  
+> तस्मात् तस्यान्यदेव प्रशमकमपरं तस्य चेत्यव्यवस्था  
+> तच्चेच्छान्तिं न गच्छेत् कथमिव भविता सर्वभेदोपमर्दः ॥ ५० ॥
+
+**English translation of the verse**
+
+“The claim that the knowledge which destroys the source of all arising distinctions destroys itself as well is not reasonable. Even a fire that has consumed its fuel is extinguished only through other conditions such as the cessation of fuel, movement of air, and the like. Therefore, if some other cognition must pacify that final knowledge, yet another will be needed to pacify that one, and so on without end. But if the final sublating cognition never ceases, how can there be complete elimination of every distinction?”
+
+**English translation of the commentary**
+
+The preceding verses argued that an unreal scripture cannot coherently be made the source of absolutely real non-dual knowledge. Svāmi now asks what happens to the final *tattva-jñāna* which, according to Advaita, removes avidyā and all the plurality projected upon Brahman.
+
+If this knowledge remains after destroying avidyā, there is still something other than Brahman - namely, the liberating cognition itself. If it disappears, what causes its disappearance?
+
+Pure Brahman cannot be the cause, because on the Advaitin's own account pure, attributeless Brahman is not an agent or causal operator. Nor can one say that Brahman qualified by some additional feature destroys the cognition, because those qualifications are themselves projected and, by the opponent's account, are not part of the pure object revealed by the final knowledge.
+
+It will not do to say that the cognition simply ceases without a cause. A produced cessation, like other events, requires an explanatory condition.
+
+Nor is it established in experience that something destroys itself wholly by itself.
+
+The opponent gives the analogy of fire: fire burns the fuel and, once the fuel is consumed, itself dies out. In the same way, liberating knowledge destroys avidyā and then destroys itself, so no second remover is required.
+
+Svāmi replies that even fire does not literally annihilate itself without conditions. In some cases it is extinguished by wind or by removal or exhaustion of fuel. Where it seems to go out “by itself,” changes in the motions and conjunctions of its material constituents, governed by other conditions, bring the fiery state to an end. The underlying substance does not pass into sheer non-being; it undergoes another state (*avasthāntarāpatti*) and is no longer perceived as fire.
+
+**Objection.** The tattva-jñāna is a modification of avidyā and can be removed by another cognition. Since it is itself projected, there is no problem if it does not endure.
+
+**Reply.** The second cognition that removes it is likewise projected. A third cognition will then be needed to remove the second, a fourth to remove the third, and so on without end. This is an infinite regress.
+
+**Objection.** Then let the knowledge that removes avidyā remain permanently, destroyed neither by itself nor by another.
+
+**Reply.** In that case a reality distinct from Brahman remains forever, so the promised destruction of all distinctions has not occurred. Moreover, if the final cognition remains as a distinct projected entity, there is no principled reason why body, senses, and other projected differentiations could not also arise again. Bondage has therefore not been fully removed.
+
+Thus the Advaita account cannot satisfactorily explain the cessation of the very cognition that is supposed to eliminate avidyā and every distinction.
+</details>

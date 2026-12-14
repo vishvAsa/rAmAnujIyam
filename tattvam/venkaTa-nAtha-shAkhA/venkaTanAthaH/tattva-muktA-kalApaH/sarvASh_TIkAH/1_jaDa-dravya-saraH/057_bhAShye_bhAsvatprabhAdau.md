@@ -528,3 +528,74 @@ title = "057 भाष्ये भास्वत्प्रभादौ"
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.57. Reconciling different authoritative accounts of radiance**
+
+**Mūla — Devanāgarī**
+
+> भाष्ये भास्वत्प्रभादौ प्रतिहतिबह(हु)लीभावपूर्वं यदुक्तं तेन स्रोतस्समाधिं परमतनयतः प्राहुरेके प्रभायाम् ।
+> वस्तुन्यस्ते विकल्पे स्फुटविघटनयोर्वेक्तुराप्तस्य वाचोस्तात्पर्यं तर्कमानानुगुणमधिगुणैश्चिन्त्यमन्तेवसद्भिः ॥ ५७ ॥
+
+**Translation of the mūla**
+
+Some interpret the descriptions in the authoritative commentary—of luminous rays being obstructed and growing denser—as permitting, in the light of another philosophical position, an explanation of radiance as a stream. When the two explanations present an apparent contradiction regarding an existing thing, capable students must examine the real intention of the trusted teacher's different statements in accordance with reasoning and the means of knowledge.
+
+**Translation of the author's commentary**
+
+The author here mentions an alternative view established in another discussion. The commentary describes the rays of the sun being blocked by the palm and becoming more conspicuous and dense there. Similarly, in explaining reflection, it speaks of rays issuing from the eye and being obstructed at a mirror. These descriptions appear difficult to reconcile with the view that a luminous object and its radiance arise and perish together. Moreover, the radiance of a jewel seems to contract when an obstructing object is brought near and to expand when it is removed.
+
+On that basis some argue that a jewel made of all five elements, though firmly constituted through its earthly and other portions, can undergo outward scattering and extension through its fiery component, as fragrances and other qualities are described as passing beyond their bearers. The obstruction of sunlight by an object would then, like the obstruction of rain, imply rays traveling and being stopped. Heat remaining in earth and water after sunshine has passed likewise suggests the spreading and transfer of fiery portions.
+
+On this account, the description of luminosity and its source as attribute and bearer in the commentary merely sets out a theory acceptable to another school. Others instead consider luminosity to be produced and destroyed together with its lamp. Sāṅkhya writers employ this analogy when explaining the operation of the senses:
+
+> दीपप्रभा यथा तस्मिन्विनश्यति विनश्यति ।
+> तथा बहिर्गताऽप्येषा मूलच्छेदाद्विनश्यति ॥
+
+“As the lamp's radiance perishes when the lamp itself perishes, so the radiance that has spread outward also perishes when its source is cut off.”
+
+An objector says that two contradictory accounts should both be rejected and the Buddhist account accepted instead. The verse replies “when there is an alternative concerning a thing.” The thing itself is not in doubt. Nor should a forced interpretation be adopted to make the two authoritative statements identical in meaning, when their literal tension is plain. Yet trustworthy statements are not both to be abandoned. Moreover, the Buddhist account of two streams of instantly perishing aggregates, arising together, has already been rejected with universal momentariness. Therefore, since one of the relevant statements must be understood as having an alternative intention, learned students should ascertain the actual intended view through appropriate reasoning and reliable evidence. Here ends the discussion of how to interpret the two authoritative passages about radiance.
+
+**Textual note:** The variant `बह(हु)लीभाव` has been translated in accordance with the contextual meaning “becoming dense.”
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 57 — A difference of opinion regarding the expansion of light (scan 82)**
+
+The commentary reports a subsidiary difference among teachers who otherwise accept the established position. Some understand the explanations given in authoritative works, including the *Śrī Bhāṣya*, concerning the reflection, interception, or concentration of sunlight to suggest a model in which parts or rays of luminous matter spread. Their argument relies upon how the light becomes concentrated or intensified when obstructed or reflected.
+
+The author does not dismiss the authority of the teachers but says that the intention of their words must be ascertained in a way consistent with the observed facts and with the larger doctrine. If a literal model of separated particles leads to an unnecessary contradiction or multiplication of entities, an appropriate interpretation of the wording is to be sought. The distinction between an authoritative statement and a particular possible physical explanation must therefore be maintained. The verse comments upon such a position under the name *para-mata* [the exact Sanskrit verse and a few Kannada lines on this particular page are badly corrupted in the scan]. The central instruction is not to surrender either perception or the trustworthy teaching, but to discern their proper purports.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.57 — Reconciling the Descriptions of Radiance in the Śrībhāṣya**
+
+**Mūla**
+
+> भाष्ये भास्वत् प्रभादौ प्रतिहतिबहुलीभावपूर्वं यदुक्तम् तेन स्रोतः समाधिं परमतनयतः प्राहुरेके प्रभायाम् । वस्तुन्यस्ते विकल्पे स्फुटविघटनयोः वक्तुराप्तस्य वाचो: तात्पर्यं तर्कमानानुगुणमधिगुणैः चिन्त्यमन्तेवसद्भिः ॥ ५७ ॥
+
+**Translation of the verse**
+
+Because the *Bhāṣya* speaks of such things as obstruction and concentration in connection with the sun's radiance, some, following another school's reasoning, explain radiance as a flowing stream. But when an option between alternatives regarding an established thing is ruled out, intelligent disciples must consider, in accordance with reasoning and the means of valid knowledge, the intended meaning of two apparently conflicting statements of a trustworthy teacher.
+
+**Translation of the commentary**
+
+In the preceding verse Svāmi stated that radiance (*prabhā*) is a quality (*guṇa*) of a lamp. Although radiance is a substance (*dravya*), it can also be called a quality because it always remains inseparable from the lamp. It was also made clear there that the lamp comes into being together with its light. In this verse the question is discussed whether the constituents of light spread out or become dispersed (*viśīrṇa*).
+
+First Svāmi sets out another position. The sun's rays are obstructed by the palm of our hand and then are seen spreading. Ordinarily we see sunlight; when its rays are checked by the palm and then apprehended, they are apprehended with particular brightness. This was stated by the author of the *Śrībhāṣya*. Likewise, when establishing the validity of cognition (*yathārthakhyāti*), he explained that rays from the eye are obstructed by a mirror and return. How, then, can light be called one? Must we not accept that the parts of radiance can spread and perish? But this would conflict with the conclusion of the preceding verse: that one lamp has one radiance, appearing clearly in some places and less distinctly in others.
+
+Some reply that the position stated in the *Śrībhāṣya* is not its author's own position but an account of someone else's. They therefore deny that the dispersion and partial destruction of radiance belong to our doctrine. Others ask whether both positions might be equally correct, so that an option (*vikalpa*) between them can be allowed. Svāmi replies, **विकल्पे वस्तुनि अस्ते**: such an option does not apply to a thing whose nature is already established. Optional alternatives arise in regard to actions. One theory holds that radiance is one and that its parts neither disperse nor perish; another holds that the parts of radiance flow out like water and perish gradually. How can both accounts be accepted as correct?
+
+What, then, is Svāmi's intention? According to one account, lamp and radiance arise and perish together; according to the second, radiance spreads and perishes even while the lamp remains. A trustworthy person (*āpta*) reports what he has correctly understood. If the statements of trustworthy teachers appear mutually contradictory, an interpretation removing the contradiction ought to be found. It is the responsibility of intelligent disciples to seek a reconciliation that conflicts neither with valid knowledge nor with reasoning.
+
+Our Svāmi's resolution is as follows. To suppose destruction among the parts of radiance contradicts perception and also requires difficult assumptions. No such defect arises on the position that radiance, like the lamp's flame, is one. Moreover, the contraction (*saṃkoca*) and expansion (*prasaraṇa*) of the parts of radiance may be accepted without accepting the destruction of those parts. The *Śrībhāṣya* describes the obstruction (*pratihati*) of the sun's rays by the palm, their increased concentration (*bahulatva*), their turning back (*pratinivṛtti*), and similar circumstances. All these can be explained without positing the destruction of radiance's parts. Consequently, the correct position is that a lamp and its radiance arise and perish together. This also involves no contradiction of the *Śrībhāṣya*. The *Śrutaprakāśikā* also treats this matter. Light therefore exists as long as the lamp exists and ceases when the lamp is destroyed, although it possesses the capacity to spread while the lamp remains.
+
+**Syntactical explanation (*anvaya*).** **भाष्ये**, in the *Śrībhāṣya*; **भास्वत्प्रभादौ**, concerning the rays of the sun; **प्रतिहतिबहुलीभावपूर्वं यदुक्तम्**, what was stated regarding their obstruction, increase in concentration, and similar phenomena; **तेन**, on that basis; **प्रभायाम्**, with regard to radiance; **एके**, some; **परमतनयतः**, following the approach of another school; **स्रोतःसमाधिम्**, the explanation of a stream—just as a stream of water flows onward and disappears, the flood of radiance spreads and perishes, even while the lamp continues to exist—**प्राहुः**, they propose. **वस्तुनि विकल्पे अस्ते सति**, when alternation between options is excluded regarding an established object; **आप्तस्य वक्तुः**, of a trustworthy speaker; **स्फुटविघटनयोः वाचोः**, two statements apparently in evident conflict; **तात्पर्यम्**, their intended purport; **तर्कमानानुगुणम्**, consistently with reasoning and the means of valid knowledge; **अधिगुणैः अन्तेवसद्भिः**, by capable and intelligent pupils; **चिन्त्यम्**, must be examined.
+
+The reading **बहुलीभाव** is considered correct in the verse. In the *Sarvārthasiddhi*, the explanation **प्रमाणतर्कानुगुणम्**, “in conformity with evidence and reasoning,” for **तर्कमानानुगुणम्** is particularly interesting. Fearing excessive length, we conclude this exposition of the verse here.
+</details>

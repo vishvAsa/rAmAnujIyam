@@ -152,3 +152,66 @@ title = "107 केचिद्देशान्तराप्तेर्ज�
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**5.467. Guṇa-sara, verse 107**
+
+**Mūla — Devanāgarī**
+
+> केचिद्देशान्तराप्तेर्जनिमभिदधते कर्म या कर्मजेष्टा  
+> नेत्येकेऽम्भःप्रवाहस्थिरवपुषि झषे तत्प्रतीतेरभावात् ।  
+> खादौ स्रोतःप्रदेशान्तरयुतिरुदके खादिदेशान्तराप्तिस्तुल्या तल्लौल्यदृष्टिः पयसि तदधिकं कर्म नालम्बते चेत् ॥ १०७ ॥
+
+**Translation of the verse**
+Some call the coming into existence of contact with another place *motion*, without positing a further act which produces that contact. Others disagree: a fish remaining stationary in a current is successively related to flowing water, yet motion is not perceived in the fish. The flowing water and the region of space acquire changing mutual relations, but only the water appears to move. Accordingly, movement is more than the bare acquisition of another place or relation.
+
+**Translation of Vedānta Deśika's commentary**
+He now considers the nature of action or motion (*karma*). According to one school, motion is nothing beyond the production of contact with a new spatial location: what others call the *result* of motion is itself all that is observed. There is no independent perception of an additional motion that brings this contact into being; simplicity therefore favors identifying the two. A second group rejects this reduction. Imagine a fish maintaining a steady position against a flowing current. Fresh portions of the flowing water repeatedly come into contact with it, but one does not consequently perceive the fish as moving. Movement is perceived in the water instead. Again, as a current passes through space, the change of mutual relation between a portion of space and the current can be described from either side. Yet mobility is perceived in the flowing water and not in space. Such examples suggest that the awareness of something as moving requires a factor over and above the mere occurrence of new contacts between places and bodies. The section thus reports these contrasting attempts to define motion.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 107 — Motion cannot be identified simply with new conjunction**
+
+**Independent Sanskrit root verse (Devanāgarī witness; variant readings require collation):**
+
+> केचिद्देशान्तराप्तेर्जनिमभिदधते कर्म या कर्मजेष्टा नेत्येकेऽम्भःप्रवाहस्थिरवपुषि झषे तत्प्रतीतेरभावात् । खादौ स्रोतःप्रदेशान्तरयुतिरुदके खादिदेशान्तराप्तिस्तुल्या तल्लौल्यदृष्टिः पयसि तदधिकं कर्म नालम्बते चेत् ॥ १०७ ॥
+
+**English translation of the root verse:** Some define motion as acquiring another place; others deny this because a fish holding its position in flowing water supplies a troublesome example. Yet changes of spatial relation can equally be described for the flowing water and for the fish's situation. The relevant appearances of displacement need not require a separately existing motion beyond what the relations and states establish.
+
+**Kannada Subodhinī exposition (existing English working rendering):**
+
+
+Now motion (*karma*) itself is considered. Some define movement as the production of conjunction with a new region; perhaps motion adds nothing real to successive spatial contacts. The commentator tests this against flowing water and a fish that holds its position in the stream. The fish comes into relation with new portions of water as the water passes, yet that does not mean the fish is itself moving in the same sense as the stream.
+
+Likewise the flowing water acquires new relations to regions of space, and those spatial regions stand in corresponding relations to the water. The formation of relational contacts considered abstractly is mutual. Nevertheless ordinary observation distinguishes the moving stream from the unmoving spatial field. A description solely in terms of the occurrence of conjunction fails to identify the subject in which motion is apprehended. Therefore movement is admitted as a real determination not exhausted by the abstract fact of new contact.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 5.107 — Motion is a real category distinct from mere acquisition of a new place**
+
+**Sanskrit mūla**
+
+> केचिद्देशान्ताप्तेर्जनिमभिधते कर्म या कर्मष्टा  
+> नेत्येकेऽम्भः प्रवाहस्थिरवपुषि झषे तत्प्रतीतेरभावात् ।  
+> खादौ स्रोतः प्रदेशान्तरयुतिरुदके खादिदेशान्तराप्ति-  
+> स्तुल्या तल्लौल्यदृष्टि पयसि तदधिकं कर्म नालम्बते चेत् ॥ १०७ ॥
+
+**English translation of the verse**
+
+Some reduce motion to the production of conjunction with a new place. Others reject this, noting that a fish remaining stationary in flowing water repeatedly acquires new conjunctions without being cognized as moving. Likewise, in falling or flowing water, new spatial relations arise mutually between water and regions of space, yet the cognition of movement belongs to the water, not to space. Unless that cognition has something more than new-place conjunction as its object, the asymmetry cannot be explained. Hence motion is a distinct category.
+
+**English translation of the commentary**
+
+The discussion now turns from saṃskāras to *karma*, action or motion. Some thinkers try to eliminate motion as a separate category by identifying it with the production of a new conjunction between an object and a different place. Naiyāyikas ordinarily regard such later conjunction as the result of motion, not the motion itself.
+
+The reduction fails in a simple example. A fish may hold its body steady while water flows around it. Different parcels of water successively contact the fish, so new conjunctions constantly arise. Yet one says “the water is moving,” not “the stationary fish is moving.” New conjunction alone therefore does not define motion.
+
+Similarly, as water falls through the air it becomes related to successive regions of space, and those regions are correspondingly related to the water. Relation is symmetrical in that sense, but movement is not: the water is cognized as moving while space is not.
+
+The cognition of motion must therefore take as object a positive state over and above the bare fact that a new spatial relation has come into existence. Motion or action is accordingly retained as a genuine category.
+</details>

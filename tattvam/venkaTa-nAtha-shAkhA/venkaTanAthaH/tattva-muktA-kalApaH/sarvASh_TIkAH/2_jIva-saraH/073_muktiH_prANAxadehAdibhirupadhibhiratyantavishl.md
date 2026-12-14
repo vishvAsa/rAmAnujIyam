@@ -326,3 +326,94 @@ title = "073 मुक्तिः प्राणाक्षदेहादि
 श्रुत्य्-आदिष्व् अप्य् अगत्याम् उपचारः स्वीकृत इति भावः ॥ ७३ ॥  
 इति जीवन्-मुक्ति-भङ्गः ॥
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**2.143. The rejection of liberation while living (verse 73)**
+
+**Mūla — Devanāgarī**
+
+> मुक्तिः प्राणाक्षदेहादिभिरुपधिभिरत्यन्तविश्लेषरूपा  
+> जीवद्भावोऽपि तैस्सङ्गम इति विहतेर्जीवतस्सा कथं स्यात् ।  
+> आपस्तम्बादयश्च श्रुतिगतिभिरिमां युक्तिभिश्च व्युदासुर्जीवन्मुक्तादिशब्दः क्वचिदुपचरितस्तत्समावस्थयैव ॥ ७३ ॥
+
+**Translation of the mūla**
+
+Liberation consists in complete separation from the limiting adjuncts—life-breath, senses, body, and the rest; being alive, by contrast, is conjunction with them. How, then, could liberation occur while one still lives, given this contradiction? Āpastamba and other authorities refuted that supposition on scriptural and rational grounds. When expressions such as “liberated while living” occur, they are used figuratively, in view of a resemblance to that state.
+
+**Translation of the author's commentary**
+
+The author now refutes *jīvanmukti*, a conception entertained by persons who fail to distinguish between primary and secondary uses of words. “Liberation” marks a complete absence of association with the relevant adjuncts. If the word liberation is used for a mere partial removal of some of those adjuncts, the result would be unacceptable overextension: innumerable persons who had only escaped one constraint could be described as liberated. “Being alive” explains that the existence of a soul, which is itself eternal, is not what is meant by *living* in this ordinary expression; rather, living denotes a special association with adjuncts such as bodily instruments. “Because of the contradiction” states the consequence: one cannot maintain both that association and its entire removal at once. The verse also appeals to the statements of great seers, including Āpastamba, as an objection to living liberation; their force was explained earlier. What, then, is to be done with passages such as “one becomes immortal here” and “they become liberated while living”? “The expressions ‘liberated while living’ and the like” answers that, where their literal meaning is impossible, even expressions in scripture and allied authoritative texts may be taken figuratively because of a resemblance to the condition of release. [End of verse 73; refutation of *jīvanmukti*.]
+
+---
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 73 — The rejection of liberation while living (scans 177–178)**
+
+**Sanskrit mūlam (parallel Sanskrit verse text; check individual textual variants against the Kannada scan):**
+
+> मुक्तिः प्राणाक्षदेहादिभिरुपधिभिरत्यन्तविश्लेषरूपा जीवद्भावोऽपि तैः संगम इति विहतेर्जीवतस्सा कथं स्यात् ।  
+> आपस्तम्बादयश्च श्रुतिगतिभिरिमां युक्तिभिश्च व्युदासुर्जीवन्मुक्तादिशब्दः क्वचिदुपचरितस्तत्समावस्थयैव ॥ ७३ ॥
+
+
+
+The commentator turns to the doctrine of **jīvan-mukti**, liberation while one continues to live with a body. Release in the final and unqualified sense has been established as freedom from the restricting adjuncts of life in bondage, including the body, sense-organs, and vital breaths. Living embodied existence, by contrast, is precisely existence in conjunction with these adjuncts. The two descriptions therefore cannot both apply to a person in precisely the same sense and at the same time.
+
+The objection appeals to scriptural sentences concerning the present experience of Brahman, but the reply makes a distinction. The contemplative worshiper can achieve an experience or immediate realization of Brahman **in this life**, and such a state is recognized in Vedāntic discussion. Yet the realization associated with an embodied worshiper is not identical in all particulars with the consummate experience of Brahman after separation from a karmically determined body. That there are two states with important differences is acknowledged even by those who explicitly distinguish 'embodied liberation' from 'disembodied liberation'. If both conditions are called final release in exactly the same sense, gradation and qualification are introduced into the absolute goal.
+
+The commentator adduces Āpastamba and other sages as rejecting literal liberation in embodied bondage on scriptural and rational grounds; the Āpastamba Dharma-sūtra is cited in this connection. Expressions that sometimes call an advanced knower a 'living liberated one' can be understood **figuratively**, because that person already possesses a state resembling release, not because the ultimate fruit has been attained in its full and consummate form. This secures the meaningfulness of present divine experience without confusing it with the final liberation reached after the body is discarded. Verse 73 ends.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**Verse 2.73 — Rejection of liberation while still embodied**
+
+**Sanskrit mūla**
+
+> मुक्तिः प्राणाक्षदेहादिभिरुपधिभिरत्यन्तविश्लेषरूपा  
+> जीवद्भावोऽपि तैः संगम इति विहतेर्जीवतः सा कथं स्यात् ।  
+> आपस्तम्बादयश्च श्रुतिगतिभिरिमां युक्तिभिश्च व्युदासुः  
+> जीवन्मुक्तादिशब्दः क्वचिदुपचरितस्तत्समावस्थयैव ॥ ७३ ॥
+
+**English translation of the verse**
+
+“Liberation is complete separation from limiting adjuncts such as prāṇa, senses, and body, while the state of living consists precisely in conjunction with those. Because these two conditions are opposed, how could liberation belong to one who is still living? Āpastamba and others also reject such liberation through the course of scripture and through reasoning. Where expressions such as ‘liberated while living’ occur, they are figurative, on account of a condition resembling liberation.”
+
+**English translation of the commentary**
+
+While examining rival conceptions of mokṣa, Svāmi here rejects the doctrine of *jīvanmukti*, liberation while one continues to live in the present body. The Advaitins accept jīvanmukti and cite the śruti:
+
+> तमेवं विद्वान् अमृत इह भवति ।
+
+“Knowing Him thus, one becomes immortal here.”
+
+Since *iha* literally means “here,” they take the passage to teach that once Brahman is directly realized, liberation itself is attained here in this embodied life.
+
+Svāmi replies that the expression *jīvanmukti* is internally problematic if taken in the primary sense. Liberation consists in complete separation from the karmically generated adjuncts—prāṇa, senses, body, and the rest. But ordinary embodied life consists precisely in conjunction with these. To say “a living liberated person” in the literal sense would therefore combine mutually opposed conditions, like saying “my mother is barren” after her motherhood has already established the contrary.
+
+A living person, so long as the present embodied condition continues, has not yet attained the final state defined by complete severance from those adjuncts. Conversely, in the final liberated state the present karmic mode of embodied living is no longer present.
+
+How, then, should the scriptural expression “he becomes immortal here” be understood? The commentator says that the word is figurative. When upāsanā has fully matured in a person, a very exalted experience of Bhagavān and a corresponding bliss arise even before final departure. That bliss is not equal in extent to the unlimited bliss of mokṣa, but because the condition resembles liberation in an important respect, the upāsaka may be called *amṛta*, “immortal” or “liberated,” by secondary usage.
+
+Āpastamba is cited as rejecting immediate final liberation upon the arising of tattva-jñāna:
+
+> बुद्धे चेत् क्षेमप्रापणमिहैव न दुःखमुपलभेत ।
+
+“If attainment of the secure state occurred immediately upon knowledge, one would no longer experience suffering here.”
+
+Yet the knower continues to undergo embodied experiences while prārabdha remains. Hence complete mokṣa has not yet occurred.
+
+The Veda itself contains figurative predications, for example:
+
+> यजमानः प्रस्तरः ।
+
+“The sacrificer is the bundle of darbha grass.”
+
+No literal identity is intended. In the same way, calling a highly advanced upāsaka *amṛta* or *jīvanmukta* need not imply that final mokṣa has already occurred while the karmic body remains.
+
+The commentator points to the *Samanvayādhikaraṇa* discussion in the *Śrībhāṣya* and to the *Śatadūṣaṇī* for fuller treatment of jīvanmukti.
+</details>

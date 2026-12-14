@@ -791,3 +791,117 @@ title = "029 कालानन्तर्यसाम्ये क्षणि
 </details>
 </details>
 </details>
+
+<details><summary>सर्वार्थसिद्धिः (GPT 6 Sol.)</summary>
+
+**1.29. Momentariness cannot establish restricted causal streams**
+
+**Mūla — Devanāgarī**
+
+> कालानन्तर्यसाम्ये क्षणिकवपुषि ते देशकालाद्युपाधौ
+> सर्वे पूर्वे भवेयुस्तदुपरि भवतां कारणानि क्षणानाम् ।
+> सन्तानैक्यव्यवस्था निजफलनियतिर्वासनानां च न स्यात्
+> कार्पासे रक्ततादिक्रमविपरिणमत्संस्कृतद्रव्यतस्स्यात् ॥ २९ ॥
+
+**Translation of the mūla**
+
+When all things are momentary and alike in standing immediately before what follows, all preceding instants would become causes of all succeeding instants—even when one invokes limiting conditions of place, time and the like. No definite unity of causal streams would be established, nor any restriction whereby latent impressions yield their own appropriate results. In cotton, by contrast, the successive appearance of redness and other qualities is explained by the enduring material substance, modified through its treatment [with dye].
+
+**Translation of the author's commentary**
+
+The author also offers a counterargument of an unfavourable logical consequence, beginning with “when temporal succession is equally present.” The word “and so forth” includes direction among the proposed limiting conditions. The point is this. When the opponent maintains that everything is momentary, does he identify something as an effect of a particular preceding thing solely because it occurs in the next instant, or because of some special factor in addition to immediate temporal succession?
+
+If the first, every earlier instant within the three worlds would be a cause of every later instant immediately following it. If the second, is this special factor independent of limiting conditions such as place, or dependent upon them? Not the first: if the supposed factor is imperceptible, it is not established; if it is perceptible, properties such as being fire and being smoke would be so widely applicable that they would not restrict the causal relation as intended.
+
+Not the second either. One cannot lay down an invariable rule that something arising in a particular place is caused by whatever was present in that place. If the instant of the effect existed in the place of its cause, that same place would persist over two instants, contrary to momentariness. How, then, is one to distinguish a particular causal relation through succession? Since the opponent does not admit enduring spatial and other conditions, no constraint based upon them is available, and the unrestricted consequence remains.
+
+It may be proposed that a cause-instant located in a given place produces its own effect in the next instant of that place. Again no: the causal relation between the two spatial moments has itself not been established. This is what the verse means by “no definite unity of causal streams.”
+
+The Buddhists also say:
+
+> यस्मिन्नेव हि सन्तान आहिता कर्मवासना । फलं तत्रैव बध्नाति कार्पासे रक्तता यथा ॥
+
+“Within the very stream in which the latent impression of an act was deposited, its fruit becomes attached, just as redness arises in cotton.”
+
+“Latent impression of an act” is intended to include traces left by experience as well. This is criticized by the phrase “nor would impressions have determinate results of their own.” One can use expressions such as “in that very stream” only after the unity of the relevant stream has been established.
+
+How, then, is the cited example to be understood? This is answered by “in cotton.” Owing to the continued existence of parts of a seed or material body affected by the special dyeing substance, an appropriately differentiated stream of subsequent effects can arise. The resulting quality is established according to what is perceived. But on the opponent's theory, because no basis exists for delimiting one series rather than another, he cannot successfully prescribe that the result attaches precisely to the series in which the trace was deposited. Thus ends section 29.
+
+---
+</details>
+
+<details><summary>वरदार्य-सुबोधिनी (GPT 6 Sol.)</summary>
+
+**Verse 29 — Momentariness is incompatible with definite causal series, dispositions, and memory (scans 49–50; discussion continues)**
+
+**Selected recoverable Sanskrit:**
+
+> कालानन्तर्यसाम्ये क्षणिकवपुषि ते देशकालाद्युपाधौ ... ।  
+> सर्वे पूर्वे भवेयुस्तदुपरिभवतां कारणानि क्षणानाम् ।  
+> सन्तानैक्यव्यवस्था निजफलनियतिर् वासनानां च न स्यात् ।  
+> कार्पासे रक्ततादि क्रमपरिणमत्संस्कृतद्रव्यतः स्यात् ॥२९॥
+
+*[The complete first half is not securely recoverable from the photographed Kannada lettering and requires Sanskrit collation.]*
+
+**Translation of the visible verse.** Since, on your doctrine, the qualifications of place, time, and so forth are also momentary, and successive moments stand in the same relation of temporal succession, all earlier moments could be held to be causes of all later ones. There would be no fixed identity of individual streams, nor any definite assignment of particular results to particular latent impressions. The acquisition of redness in cotton and comparable transformations is explicable instead through a persisting material that undergoes a succession of changes.
+
+**Translation of the Subodhinī.** The Buddhist theory is shown to be opposed to sound reasoning in another way. According to the theory under consideration, a pot, a piece of cloth, and every other substance are continually destroyed and recreated. Each succeeding member is supposed to arise from its immediate predecessor, but the succession is too subtle to be perceptible. Thus the pot seen yesterday and the pot seen today are numerically different things, even though they belong to what the Buddhist calls one stream (*santāna*). Different series of pots, persons, and cognitions are said to remain distinct because later moments in each series arise from earlier moments within that same series.
+
+This appeal to separate streams is important for the Buddhist attempt to explain the continuity of personal experience without accepting a permanent self. Instead of the enduring self affirmed by the orthodox schools, the position recognizes a succession of moments of consciousness (*vijñāna*). The convention “I” refers, on this account, to a connected succession or composite, not to an indivisible continuing subject. Memories, dispositions, and the effects of actions are explained as arising later within the very stream in which the relevant cognition or latent impression previously occurred.
+
+But the alleged rule distinguishing one stream from another cannot be sustained if every alleged condition, including space and time, is itself wholly momentary. A causal relation built solely on temporal succession would be shared by innumerable earlier and later moments. Why should all the earlier moments not equally be causes of every later moment? What ensures that the latent disposition belonging to one supposed series yields its effect **only** in that series and not in another? The determinate unity of each continuum and the fixed connection between a *vāsanā* and its proper result remain unexplained.
+
+A genuine continuous substance that undergoes progressive modifications makes such explanations intelligible. A material such as cotton can come to acquire a particular color through a succession of causal influences and through appropriate constituent seeds and dispositions. The later state belongs to the material that is progressively modified; it does not require the absolute destruction of one entire substance and the arbitrary birth of a completely different one at each moment. The Buddhist account of the continuity of consciousness faces the same problem when it attempts to explain how the person remembers in the evening what was seen in the morning: if the morning cognition has disappeared without leaving a persisting subject, it must explain on what basis the later remembering belongs to this stream in particular. **The source discussion continues beyond scan 50; the concluding reply of verse 29 is not included in this installment.**
+
+
+**Continuation and conclusion of verse 29 (scan 51).** The Buddhist explains the supposed transfer of memory from one moment of consciousness to the next as follows. In the morning a cognition of some object occurs, and in that moment of consciousness a disposition (*saṃskāra*) is produced. This disposition is called a *vāsanā*, a latent impression. Just as the fragrance of perfume appears to pass into the folds of a cloth, the first moment of consciousness is held to impress its latent disposition upon the second moment which it produces. The process is called *vāsanā-saṃkrama*, transmission of a latent impression. This is offered as the explanation of the recollection, later in the evening, of what was experienced in the morning. The same alleged transmission from moment to moment, continuing over successive lives, is invoked to explain the distribution of the fruits of merit and demerit.
+
+But the explanation does not succeed. The transfer of a disposition could be definite only if the distinct series of cognition had already been established as definite. That itself requires an ordered and restricted relation of cause and effect among the moments. The mere claim that an immediately earlier moment gives rise to a later one cannot determine these restrictions: from the standpoint of subsequent moments, all preceding moments are alike earlier. If temporal precedence alone sufficed, all earlier cognitions would transmit their dispositions to all later cognitions. Every memory would thus arise in every stream, and the allocation of results to the particular person whose deeds occasioned them would collapse.
+
+Nor is it possible that a *vāsanā* should remain and travel onward by itself after the cognition which was its substrate has utterly vanished. Once the supporting cognition has disappeared, there is nothing in which the disposition can subsist. The analogy of perfume and cloth does not establish the contrary. When fragrance passes from perfume to cloth, minute portions of the fragrant substance are also transferred; an ungrounded quality does not travel independently of every substance that bears it.
+
+Another analogy may be offered: when a pale or white cotton seed is treated with a dyeing substance and planted, redness may appear in the later plant or flower. Does this not show that a property can outlast its original substrate? No. When the seed develops into the plant, subtle constituents of the seed continue into the later organism, and it is through this material continuity that the alteration can become manifest. A quality never exists entirely detached from its substance. In just the same way, the absolute disappearance of every preceding consciousness would preclude the independent continuation of its disposition. The momentariness theory cannot account either for later remembrance of prior experience or for the ordered results of meritorious and sinful deeds. Thus ends verse 29.
+</details>
+
+<details><summary>काणियम्-पाक्कम् देवनाथः (GPT 6 Sol.)</summary>
+
+**1.29 — The Buddhist account cannot delimit causal streams or karmic fruition**
+
+**Mūla**
+
+> कालानन्तर्यसाम्ये क्षणिकवपुषि ते देशकालाद्युपाधौ सर्वे पूर्वे भवेयुः तदुपरि भवतां कारणानि क्षणानाम् ।  
+> सन्तानैक्यव्यवस्था निजफलनियतिर्वासनानां च न स्यात् कार्पासे रक्ततादि क्रमविपरिणमत्संस्कृतद्रव्यतः स्यात् ॥ २९ ॥
+
+**Translation of the verse**
+
+If your determining conditions, such as place and time, are themselves momentary, then, since all earlier moments equally immediately precede the later ones, every preceding moment would become the cause of every subsequent moment. No determinate unity of a causal continuum could be established, nor could impressions be restricted to producing their own particular fruits. The appearance of redness and the like in cotton occurs through an enduring, treated substance undergoing successive transformations.
+
+**Translation of the commentary**
+
+Svāmi points out a further defect in Buddhist momentariness. The Buddhists declare all entities momentary; they refer to those entities as “moments.” If all objects are momentary, all preceding momentary things would have to be regarded as causes of all the things arising immediately afterward.
+
+They might reply that a momentary thing causes the momentary thing arising at the next instant *in the same place* where the first existed. But this is not an adequate explanation, for place and time themselves are momentary according to them. Were a particular place enduring, one could use it to distinguish those successive items related as cause and effect within it; but if the place itself perishes instantly, it cannot supply such a stable ground. The meaning of *upādhi*, a delimiting condition, has been explained earlier: conditions such as place and time allow us to distinguish one relevant group from another.
+
+Moreover, the Buddhists employ the word **सन्तानः** (*santāna*), continuum or succession. They may argue that a particular place itself is a collection or continuum of momentary entities, and that prior moments within a given continuum cause succeeding moments in that same continuum. Svāmi replies **सन्तानैक्यव्यवस्था न स्यात्**: the determination of a single continuum itself cannot be established. What unifies these separate moments into *one* spatial continuum in the first place? Unless that is determined, the proposed restriction of cause and effect within it remains unproved.
+
+A further difficulty concerns the restriction of latent impressions to their own fruits: **वासनानां निजफलनियतिः न स्यात्**. Buddhists regard the self as a succession (*santati*) of momentary cognitions. Since that putative self ceases at every instant, how does recollection arise from prior experience? They reject a stable self that endures as the substratum of both experience and recollection. Their answer is that recollection occurs within the same mental series in which the *vāsanā* or latent impression of an experience has continued, and that the fruits of action occur within the same mental continuum in which the karmic impression was deposited. Thus, they say, one person's deeds do not become another person's experiences.
+
+But that reply works only if the identity of one continuum is established. The alleged continuum of momentary cognitions must be distinguished from another through unity of place or time. Yet all its moments occupy different times, and their places too are not numerically one if every place and time is momentary. To call these times or places “a continuum” would require another independent ground by which their membership in one series is established. None exists in their system. If spatial and temporal continuities cannot be grounded, how can the continuum called a self be grounded through them?
+
+The Buddhist verse advanced in reply is:
+
+> यस्मिन्नेव हि सन्ताने आहिता कर्मवासना ।  
+> फलं तत्रैव बध्नाति कार्पासे रक्तता यथा ॥
+
+“For in whatever continuum the latent impression of an action is deposited, its fruit is bound to that very continuum, just as redness [persists] in cotton.”
+
+They mean that when action plants an impression in the stream regarded as a self, that impression connects the fruit to that stream alone, so there is no danger of one person's action bearing fruit for another. **कार्पासे रक्तता यथा**: the reddening initially imparted to cotton-seed components continues, through the relevant developing parts, until redness appears in the cotton's flowers. The impressed feature similarly bears fruit in its own cognitive series. Śrī U. Ve. Uttamūr Svāmi has also explained this illustration in another way.
+
+Svāmi refutes it. When the unity of the continuum has not been established, how can the Buddhist meaningfully say “in whichever continuum” (**यस्मिन् सन्ताने**) and “in that very continuum” (**तस्मिन्**)? Nor does the cotton illustration help. According to our doctrine the seed receives a coating or dye from a colouring substance (*rañjaka-dravya*). Its components, thus modified, continue to endure while undergoing developmental transformations up to flowering. The persistence of red coloration in its flowers is therefore intelligible. The Buddhists cannot allow this account, because all components must perish at each moment. They would have to say that redness first arises at one instant of a continuum and, without any enduring carrier, later gives rise to redness in a flower belonging to the same continuum; but they still cannot establish the numerical identity of that continuum.
+
+The verse may be construed word by word as follows. **ते**, “in your position”; **क्षणिकवपुषि देशकालाद्युपाधौ**, “when the delimiters, such as place and time, are momentary”; **कालानन्तर्यसाम्ये**, “since all preceding moments stand alike in being temporally immediately prior”; **सर्वे पूर्वे**, “all preceding momentary things”; **तदुपरि भवतां क्षणानां कारणानि भवेयुः**, “would become causes of the momentary things arising afterward.” That is, if a momentary pot exists in one earlier instant, why could it not cause even a momentary cloth arising subsequently elsewhere? To say that it can cause only an object arising in *its place* is unavailable when the putative place is no more enduring than the things it delimits. The **आदि** in **देशकालादि** may include direction and kind or universal classification (*jāti*); **क्षणानाम्** here means “of momentary entities.”
+
+The proposed answer that causal relations are confined within their own spatial continuum fails because **सन्तानैक्यव्यवस्था न स्यात्**, unity of the continuum cannot be established. Thus **वासनानां निजफलनियतिः च न स्यात्**: karmic impressions arising from actions and experiential impressions deposited by cognitions cannot be shown to produce their effects solely within one and the same stream. The requisite ground for distinguishing “this stream” from “another stream” has not been supplied.
+
+As the Buddhist says, red colour deposited in cotton seed develops in its own flowers and not in those of another tree. Likewise, recollection should occur in the particular cognitive succession (*vijñāna-santati*) where the impression was left and not in a different succession. Svāmi's answer is **कार्पासे रक्ततादि क्रमविपरिणमत्संस्कृतद्रव्यतः स्यात्**: redness in cotton results from a **संस्कृतद्रव्य**, a materially modified or dye-treated constituent, which **क्रमविपरिणमत्**, undergoes gradual transformations. The parts coloured in the seed persist into the developing flower. Since the Buddhist rejects enduring seed-components, the example supports our position rather than his. Here **विकार** means transformation. This completes verse 29; we proceed to the next.
+</details>
