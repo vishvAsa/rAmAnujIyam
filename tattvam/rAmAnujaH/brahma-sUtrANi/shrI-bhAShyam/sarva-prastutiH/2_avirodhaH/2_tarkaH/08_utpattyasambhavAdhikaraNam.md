@@ -2,7 +2,6 @@
 title = "०८ उत्पत्त्यसम्भवाधिकरणम्"
 +++
 
-
 **श्रीशारीरकमीमांसाभाष्ये उत्पत्त्यसम्भवाधिकरणम्॥८॥**
 
 <details><summary>अधिकरणार्थः</summary>
@@ -97,6 +96,51 @@ that the Pañcarātra tantra – which sets forth the means of attaining supreme
 जीवादि-शब्दानां सङ्कर्षणादि-शब्द-विशेषणत्वे जीवोत्पत्त्यादेर् अविवक्षितत्वेन  
 क्वचिद् अपि श्रुति-विरोधो नास्तीति कार्त्स्न्येन प्रमाणत्वात् कार्त्स्न्येन निःश्रेयसार्थिभिर् उपादेयत्वं सिध्यते ।
 </details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**Śrutaprakāśikā — Pāñcarātra Adhikaraṇa**
+
+**Complete English Translation of the Uploaded Transcript**
+
+**Text translated:** *Śrutaprakāśikā*, Brahma-sūtra 2.2.39–42, the discussion of the authority of Śrī Pāñcarātra.
+
+**Editorial principles**
+
+- The translation is **unabridged**: the argumentative prose, objections, replies, cross-references, and quotations are retained in sequence.
+- For a sūtra, verse, or other quotation/citation actually given in Sanskrit in the transcript, the order is **Sanskrit mūla in Devanāgarī → English translation → continuation of the commentary**.
+- Obvious OCR noise (for example doubled consonants, missing spaces, or malformed punctuation) is normalized where the intended reading is certain. Where the restoration affects the meaning or remains uncertain, it is explicitly marked **[Conjectural reading]** or **[Transcript uncertain]**.
+- The translation intentionally stays close to the Sanskrit and avoids expanding technical expressions beyond what the text itself says.
+
+---
+
+**2.2.39.1**
+
+**Sūtra**
+
+> **॥ उत्पत्त्यसम्भवात् ॥**
+
+**Translation:** “Because origination is impossible.”
+
+The internal connection [with the preceding topic] is stated by the words “Kapila and the others.” The expression “it is suspected” gives the purport of the two sūtras presenting the *pūrvapakṣa*; the expression “it is refuted” gives the purport of the two sūtras presenting the established conclusion (*siddhānta*). This is the division.
+
+Is Pāñcarātra, like Sāṅkhya and the other systems, authoritative only in some respect, or is it authoritative in its entirety? Does it conflict with Śruti somewhere, or does it nowhere conflict with Śruti? Is the origination of the individual self and the like intended here, or is it not? Are the words “Saṅkarṣaṇa,” “Pradyumna,” and so forth stated as qualifiers of the words “individual self” and so forth, or are the words “individual self” and so forth stated as qualifiers of “Saṅkarṣaṇa” and the other names?
+
+---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+**Śrī Bhāṣya Candrikā: The Pāñcarātra (Utpattiasaṃbhava) Adhikaraṇa**
+
+**Complete English Translation**
+
+**Source:** *Śrī Bhāṣya Candrikā Pāñcarātrādhikaraṇa*, supplied Devanāgarī transcript, Brahmasūtra 2.2.39–42, including the conclusion of the second pāda and opening invocation of the third pāda.
+
+**Editorial practice.** This is a continuous translation of the supplied commentary, not a summary. Its sequence, objections, answers, technical distinctions, and concluding quotations are retained. Scriptural, metrical, and explicitly cited Sanskrit passages are supplied in Devanāgarī followed by their English translation. Short words quoted as interpretive lemmata appear in transliteration where this avoids obstructing the continuous reading. Obvious OCR spacing and conjunct errors are silently normalized only in translations; conjectural restorations and uncertain passages are identified in square-bracketed editorial notes. The original text sometimes refers to lemmas from the underlying *Śrībhāṣya* without reproducing those lemmas in full; the translation preserves those references rather than fabricating the missing text.
+
+---
+</details>
 </details>
 
 ## प्रकृताधिकरणारम्भोपयोगिनी आशङ्का
@@ -149,6 +193,19 @@ The theory of the Bhāgavatas is that from Vāsudeva, who is the highest Brahman
 कथम् आशङ्क्यत इत्य् अत्राह - **तत्रैवम्** इति ।  
 परम-कारणाद् इत्यादिः पञ्चरात्र-ग्रन्थः ॥ 39 ॥
 </details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.39.2**
+
+If the words “Saṅkarṣaṇa” and so forth qualify the words “individual self” and so forth, then the origination of the individual self and the like would be intended. Since in that case there would be conflict with Śruti, only the non-conflicting portion would be authoritative, and only that portion of the teaching would be fit to be accepted.
+
+But if the words “individual self” and so forth qualify the words “Saṅkarṣaṇa” and so forth, then the origination of the individual self and the like is not intended. Since there is then no conflict with Śruti anywhere, the text is authoritative in its entirety and is therefore to be accepted in its entirety by those who seek the highest good.
+
+To the question, “How is the objection raised?”, [the Bhāṣya] says, “There, thus…”. The passage beginning “from the Supreme Cause…” is a Pāñcarātra text. Thus [ends the explanation of sūtra] 39.
+
+---
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -181,6 +238,21 @@ And out of the agent (i.e., the jīva) the instrument (namely, the mind) cannot 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **न च कर्तुः करणम्** ॥ 2-2-40 ॥
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.40.1**
+
+**Sūtra**
+
+> **न च कर्त्तुः करणम् ॥**
+
+**Translation:** “And the instrument cannot originate from the agent.”
+
+The “agent” is the individual self (*jīva*). Thus [sūtra] 40.
+
+---
 </details>
 </details>
 
@@ -238,6 +310,37 @@ Out of the agent who is the jīva, the instrument which is the mind, cannot be p
 **न च कर्त्तुः करणम्** ॥  
 कर्त्ता - जीवः ॥ 40 ॥
 </details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+**Brahmasūtra 2.2.39 — The Adhikaraṇa on the Impossibility of Origination**
+
+**उत्पत्त्यसंभवाधिकरणम्** — *The topic concerning the impossibility of origination.*
+
+He sets forth the connection [with what precedes] by the words beginning *kapila*. “Commonality of a tantra” means similarity to [the other] tantras. In the earlier topics the lack of validity of all five tantras previously mentioned was established. Therefore, since Pāñcarātra too is not different from them in being a tantra, the objection arises that it too must lack authority. This is the intended connection through an objection. In fact, the words beginning “spoken by the Lord” indicate that such invalidity would be an undesirable conclusion. The meaning is: “In the Pāñcarātra tantra, which makes known that means to the highest final good which was taught by the Lord.” If the whole reading is adopted, the syntactic connection is: “In that Pāñcarātra tantra which makes known the means to the highest final good taught by the Lord.” Taking the first two sūtras to state the prima facie view (*pūrvapakṣa*) and the latter two to state the established conclusion (*siddhānta*), he says that an objection is raised and refuted.
+
+But how is this topic connected with the present pāda? In the preceding topics the authority of other tantras was provisionally proposed and then rejected. Since the purport of this pāda is to refute opposing positions, one ought likewise to propose and reject the authority of the Pāñcarātra tantra. Otherwise, in the earlier discussions too, the absence of authority of those other tantras ought to have been provisionally proposed and then refuted. This topic is therefore entirely out of place. Precisely for this reason, it is said, the interpretation of the sūtra beginning “because of the inconsistency of the Lord” as meaning “the doctrine of the Lord alone is to be accepted because the doctrines of others are inconsistent” is rejected as the interpretation favored by the opponents.
+
+We reply: this pāda is devoted to eliminating opposition to the Veda. In the Sāṃkhya topic and the others, it is exactly the opposition of the respective tantras to the Veda that was rejected; here also that very thing is rejected. To explain: the Sāṃkhya and other tantras, being founded on defective reasoning and therefore weak, stand in opposition to the Veda. The holy Pāñcarātra tantra, on the other hand, is in accord with the Veda and does not stand opposed to it. The apparent perception of a meaning contrary to the Veda is only an error. Thus, the removal of opposition to the Veda is common throughout the pāda, and there is no lack of connection. Alternatively, there is proper connection because the topic refutes the opposing view that Pāñcarātra is invalid.
+
+For this very reason the explanation given by others of the sūtra **महद्दीर्घवत्** — “As in the case of the great and the long” — as intended to ward off an objection to Brahman’s being the cause is inappropriate in this place. In a pāda devoted to refuting other systems, it might be suitable, after all opposing views had been criticized, to state at the end that no defect applies to one’s own doctrine. There is no occasion for such a discussion in the middle. The word *patiḥ* (“the Lord”) must be construed with all three sūtras: “because of the impossibility of the Lord’s superintendence”; “because of the Lord’s enjoyment and the like”; and “because the Lord would be finite or not omniscient.” The sūtrakāra’s intention is that, since Paśupati himself is characterized by inconsistency, his doctrine too is inconsistent. How otherwise could there arise the possibility that one who is established to be omniscient would declare himself to be the original cause and the like, notwithstanding such statements as the Vaiṣṇavas’ “Śambhu is like ...” and:
+
+> **आवां तवांगे संभूतौ ।**
+>
+> “We two have arisen from a limb of yours.”
+
+[Editorial note: The fragment beginning **वैष्णवानां यथा शंभुः** is incomplete in the supplied transcript. Its force in this sentence is retained without supplying a conjectural complete quotation.]
+
+He presents the prima facie view with “In this connection, thus ...”. The passage from *param* to *jāyate* is from a Pāñcarātra work. He explains, with the words beginning “Here ...”, the allegation that it teaches a meaning contrary to the Veda.
+
+**Brahmasūtra 2.2.40**
+
+In the preceding sūtra the entirety of the sentence needed by the proponent of the prima facie view was cited. Here only that portion which is required for the present sūtra has been taken. The word to be explained is *kartuḥ* (“from the agent”). By connecting it with the word “origination” introduced earlier and following the consequent syntactic meaning, it has been modified in explanation to *karaṇasya* (“of the instrument”). “Of the mind” is its interpretation. The sense of “from the highest Brahman alone” is that it is Brahman, having *ahaṃkāra* as its body, which is the cause in relation to the mind, and not the individual soul; for this is what the Śruti teaches. This also indicates something more: since *ahaṃkāra* is not produced by mind, the statement “From that arises *ahaṃkāra*, called Aniruddha” also teaches a meaning opposed to the Veda. He sums this up with “Therefore ...”. In the preceding sūtra the ground of invalidity was the assertion of the inconceivable origination of the individual soul; here the ground of invalidity is the assertion of a contradicted proposition, namely that the mind, an evolute of *ahaṃkāra*, arises from the individual soul. This is the distinction.
+
+**Brahmasūtra 2.2.41**
+
+“Because of the word *vā*”: the particle *vā* signifies an alternative. First, the interpretation belonging to the prima facie position was stated; now the interpretation belonging to the established position is given. Thus there is a change of standpoint. This indeed is why, in the earlier Mīmāṃsā as well, the particle *vā* is explained as separating one position from another, as in:
+</details>
 </details>
 
 ## जीवोत्पत्तिवादादितात्पर्यव्यक्तीकरणेन सिद्धान्तः
@@ -272,6 +375,17 @@ If it be so arrived at, we give the following reply.
 <details><summary>मूलम्</summary>
 
 एवं प्राप्ते प्रचक्ष्महे
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+> **अपि वा कर्तृसामान्यात् ।**
+>
+> “Or rather, because of the common agent.”
+
+> **एकं वा संयोगरूपचोदनाख्याविशेषात् ।**
+>
+> “Or it is one, because there is a particular difference in the form of conjunction and in the designation of the injunction.”
 </details>
 </details>
 
@@ -308,6 +422,11 @@ However, it (i.e., the authoritativeness of the Pāñcharātra) is not negatived
 
 वाशब्दात् पक्षो विपरिवर्तते ।  
 ... ... यथा आकाश-प्राणादि-शब्दैः ब्रह्मणो ऽभिधानम् ॥ 41 ॥
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+“And *ādi*”: although the word *ādi* is ordinarily always masculine, a derivative formed with the affix *ṇini* from the verbal root **अद् भक्षणे** (“to eat”) is not [restricted in the way assumed in the objection]. It conveys the supreme causal status through the fact of being the destroyer of all. [Editorial note: The transmitted clause concerning the gender and derivative formation is grammatically compressed and appears disturbed; the argument concerning the alternative derivation of *ādi* is clear.]
 </details>
 </details>
 
@@ -418,6 +537,97 @@ What is said is this. This is the objection raised by those who are ignorant of 
 
 के पुनः सङ्कर्षणादयः, तेषां पर-ब्रह्म-भावः कथं, तथा ब्रह्मणः उत्पत्तिर् वा कथं, शास्त्र-प्रामाण्यं वा कथम् इत्य् अत्राह - **एतद् उक्तं भवती**ति ।
 </details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.41.1**
+
+**Sūtra**
+
+> **विज्ञानादिभावे वा तदप्रतिषेधः ॥**
+
+**Translation:** “Or, when [the expressions are understood as referring to] knowledge and the like, there is no rejection of it.”
+
+[The commentator] shows that this is a sūtra stating the established conclusion. “Because of the word *vā* (‘or’)” means that it is like the usages:
+
+> **अपि वा कर्तृसामान्यात्**
+
+**Translation:** “Or rather, because the agent is common [to both].”
+
+and:
+
+> **एकं वा संयोगरूपचोदनाख्याविशेषात्**
+
+**Translation:** “Or [it is] one, because there is no distinction in conjunction, form, injunction, and designation.”
+
+This is the intention.
+
+The expression “*vijñāna* and the rest” is explained as “knowledge and what begins with it.” From the indicatory force of the mantra referring to Him as one whose very nature is consciousness, and from the statement:
+
+> **भगवान् वासुदेवः परा प्रकृतिः**
+
+**Translation:** “The Blessed Lord Vāsudeva is the supreme nature.”
+
+Vāsudeva is taught as being of the nature of knowledge and as the Supreme Cause. Therefore the term “knowledge and the rest” recalls Bhagavān Vāsudeva Himself.
+
+If instead one construes the expression as “the presence of the qualities knowledge, lordship, and so forth,” then the identity of Saṅkarṣaṇa and the others with Vāsudeva would have to be reached only by implication. A construction that follows the direct wording is preferable even to that. Moreover, in order to indicate the unanimity of the Vedānta passages that teach Brahman—whose nature is knowledge—as the Supreme Cause, [the Bhāṣya] explains the expression as “knowledge and the rest,” with such passages as:
+
+> **सत्यं ज्ञानमनन्तं ब्रह्म ॥**
+
+**Translation:** “Brahman is reality, knowledge, and infinite.”
+
+> **तस्माद् वा एतस्मादात्मन आकाशः सम्भूतः ॥**
+
+**Translation:** “From this very Self, indeed, space came into being.”
+
+> **यतो वा इमानि भूतानि जायन्ते ॥**
+
+**Translation:** “From whom, indeed, these beings are born.”
+
+By the passage beginning with “Saṅkarṣaṇa…,” the sentence-meaning of the sūtra is stated.
+
+But who are Saṅkarṣaṇa and the others? How are they the Supreme Brahman? And how could there be an origination of Brahman? Or how is the authority of this śāstra established? In answer to these questions [the Bhāṣya] says, “What is meant is this…”.
+
+The passage beginning “in the Bhāgavata [teaching]…” is to be understood as follows. The statement beginning with “as something to be performed…” is intended to explain the derivation or significance of the word *āgama*. “By their own designations” means “by the respective names of the Vyūhas, accompanied by the word *namaḥ* and the like.”
+
+The verse means that the scripture is called an *āgama* because, in an ordered succession, it teaches the entities that are to be worshipped. By the statement:
+
+> **चातुरात्म्यमुपास्यते**
+
+**Translation:** “The fourfold Self is worshipped.”
+
+it is shown that the fourfold manifestation beginning with Saṅkarṣaṇa is to be resorted to [as an object of worship].
+
+---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+Here the sūtra says “in the condition of knowledge and the like,” rather than “in the condition of the supreme Brahman,” in order to recall the teaching of that Āgama. For in that Āgama it is said:
+
+> **सर्वे ते चैतन्यस्वरूपिणः ।**
+>
+> “All of them have consciousness as their essential nature.”
+
+Thus all, beginning with Vāsudeva, have the nature of knowledge. And by the words:
+
+> **भगवान् वासुदेवः परा प्रकृतिः ।**
+>
+> “The Blessed Vāsudeva is the supreme source,”
+
+it teaches that the Supreme Self, qualified by the special bodily form named Vāsudeva, is the highest cause. Accordingly, because the Vedāntas establish that the supreme Brahman alone is of the nature of knowledge and is the highest cause, the status of the supreme Brahman is established also for Vāsudeva and the others, who are described as knowledge and as the highest cause. Their consistency with Vedānta is thereby shown. This is indicative also of further things, namely the state of Brahman as possessed of qualities such as *vīrya* and as the creator and so on. This is precisely why the *Bhāṣya* uses the expression “of Saṃkarṣaṇa, Pradyumna and Aniruddha too.”
+
+There is the doctrine of four *vyūhas* and the doctrine of three *vyūhas*. According to a traditional explanation, because the Vāsudeva who is included among the *vyūhas* is not different in any respect from the supreme Vāsudeva, it is properly a doctrine of three *vyūhas*. In this connection one should contemplate the following verse:
+
+> **षाड्गुण्यात् वासुदेवः पर इति स भवान् मुक्तभोग्यो बलाढ्यात् ।**
+> **बोधात् संकर्षणस्त्वं हरसि वितनुषे शास्त्रमैश्वर्यवीर्यात् ।**
+> **प्रद्युम्नः सर्गधर्मौ नयसि च भगवन् शक्तितेजोऽनिरुद्धः ।**
+> **बिभ्राणः पासि तत्त्वं गमयसि च तथा व्यूह्य रंगाधिराज ॥**
+>
+> “O Lord of Raṅga! As Vāsudeva, possessing all six qualities, You are supreme and are enjoyed by the liberated. As Saṃkarṣaṇa, manifesting strength and knowledge, You withdraw [the universe] and propagate the scriptures. As Pradyumna, possessing sovereignty and vigor, You direct creation and dharma. As Aniruddha, bearing power and splendor, You protect and also impart knowledge of reality, thus arranging Yourself into the *vyūhas*.”
+
+The six qualities denoted by the word *Bhagavat* are present in Him; of those qualities, one pair apiece is especially manifest in Saṃkarṣaṇa and the others. The meaning, therefore, is “in the condition of Brahman qualified by such attributes.” Hence it follows that Saṃkarṣaṇa and the others are the presiding deities of the individual soul and the other principles.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -470,6 +680,19 @@ To the same effect, it is given in the Pauṣkara Saṁhitā, commencing with th
 **स्व-संज्ञाभिः** - नमश्-शब्दाद्य्-उपेतैस् तत्-तद्-व्यूह-नामभिर् इत्य् अर्थः ।  
 क्रमागतैर् उपास्य-वस्तु-प्रतिपादनाच् छास्त्रस्यागमत्वम् इति श्लोकार्थः  
 "चातुरात्म्यम् उपास्यते" इत्य् अनेन सङ्कर्षणादि-चातुर्विध्यं समाश्रयणीयत्वायेति दर्शितम् ।
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+Or, in the sūtra, the word “knowledge” may refer to the individual soul, and *ādi* may refer to mind and *ahaṃkāra*. Then the meaning is “in the condition of the individual soul, mind and *ahaṃkāra*, Saṃkarṣaṇa and the others,” that is, “in their condition as presiding deities of the individual soul and so forth.” The purport is this: the word *ādi* has three meanings: “beginning with,” “cause,” and “destroyer.” In expressions such as “all things beginning with ...” and “qualities beginning with accessibility and affectionate concern,” it means “beginning with.” In “Brahman is the primordial source of the entire world,” it means “cause,” according to the etymologies:
+
+> **आदीयते अस्मात्कार्यम् । आदिः कारणम् ।**
+>
+> “The effect is taken from this; *ādi* means cause.”
+
+When derived with the *ṇini* affix from **अद् भक्षणे** (“to eat”), it has the meaning “destroyer.” All three meanings are possible here.
+
+On the first interpretation, “knowledge” refers to the Supreme Self qualified by the distinctive attribute of knowledge, while *ādi* refers to Brahman qualified by attributes other than that, such as power. Thus Saṃkarṣaṇa, Pradyumna and Aniruddha indicated by the cited Pāñcarātra passage denote Brahman qualified by knowledge or Brahman qualified by power and the like; they do not denote individual souls. The terms “individual soul,” “mind,” and “*ahaṃkāra*” do not designate those entities themselves, but their presiding deities. In expressions such as “the individual soul is born,” the words “individual soul” and so forth do not designate the substantive, but only the qualifier: their meaning must be understood as “Saṃkarṣaṇa who presides over the individual soul,” and similarly in the other cases. Although the individual soul and the others seem to be presented as the substantives, that appearance must be abandoned because their literal sense is contradicted; for subsequently the origination of the individual soul is denied.
 </details>
 </details>
 
@@ -527,6 +750,13 @@ That this worship of the fourfold Self is also (the same as) the worship of the 
 सङ्कर्षणाद्य्-अर्चनं किम्-अर्थं, वासुदेवार्चनं हि मोक्ष-प्रदं,  
 न केवलं चातुरात्म्योपासनम् एव प्रतिपाद्यते विभवार्चनादिकम् अपि प्रतिपाद्यत इति शङ्कायाम्  
 अयोग-व्यवच्छेद-ज्ञापनार्थं चातुरात्म्य-विवरणार्थं चाह -
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+On the second interpretation the meaning is “in the condition of Brahman, well known in the Upaniṣads as knowledge itself and as the cause.” Even in the previously cited passage in question, this causal meaning is indicated by the ablative expressions “from Vāsudeva,” “from Saṃkarṣaṇa,” and “from him.” If the meaning “destroyer” is adopted, Saṃkarṣaṇa is the one who carries out dissolution. Accordingly Saṃkarṣaṇa is declared to be the destroyer who is qualified by knowledge.
+
+Next he repeats the prima facie objection and refutes it expressly with the words beginning “What has been stated is ...”. The sentence beginning “named Vāsudeva” declares that the four *vyūhas*—Vāsudeva and the others—are the supreme Brahman, and also states the cause and purpose of Brahman’s [manifesting in those forms]. Next he shows the validity of the scripture that treats this subject, beginning “Just as ...”. Here, that is, in the scripture under discussion, *cāturātmya* means the four selves, Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha. “It is worshipped as something to be done” means that they are taught as objects of worship. “By their own names” means by the respective names of the *vyūhas*, accompanied by the word *namaḥ* and the like. “That” means the Āgama, and “is said by Brāhmaṇas” means it is so called by those who know Brahman. Among the divisions of this system into Āgama, Mantra, Tantra and Tantrāntara, the derivation of “Āgama” is given in that verse.
 </details>
 </details>
 
@@ -602,6 +832,66 @@ It is also declared by them (i.e., their śāstras) that the vyūha is attained 
 <details><summary>मूलम्</summary>
 
 विभवार्चनाद् व्यूहं प्राप्य व्यूहार्चनात् परं ब्रह्म वासुदेवाख्यं सूक्ष्मं प्राप्यत इति वदन्ति। 
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.41.2**
+
+How are Saṅkarṣaṇa and the others the Supreme Brahman? In answer [the Bhāṣya] says, “And that…”. Since the śāstra devoted to the worship of the fourfold Self is seen to be devoted to the worship of the Supreme Brahman called Vāsudeva, it is established that this fourfoldness belongs to Vāsudeva Himself.
+
+One might object: “Why worship Saṅkarṣaṇa and the others? Worship of Vāsudeva is itself the means to the state of liberation. Further, the scripture does not teach only the worship of the fourfold Self; it also teaches the worship of the Vibhavas and so forth.” In response, both in order to exclude the false conclusion that there is no relation [between these teachings] and in order to explain the expression “fourfold Self,” [the Bhāṣya] continues.
+
+In “that indeed…”, the two words *sūkṣma* (“subtle”) and *para* (“supreme”) have one and the same meaning. To the question “What are the Vibhavas and the rest?”, it says, “The Vibhava indeed…”. “The fourfold Vyūha” means “that which is divided into four.”
+
+For the stated meaning it gives an authority by saying, “As in the Pauṣkara [Saṃhitā]…”. The quotation beginning “because…” shows that the Supreme Brahman, called Vāsudeva, is the object to be attained. By the word “and so forth,” one is to understand the other statements in that same context concerning the worship of the Vyūhas and Vibhavas, the fruits of that worship, and so on.
+
+In order to show that there is not merely an absence of contradiction with Śruti, but actual conformity with it, the passage beginning:
+
+> **अजायमान…**
+
+**Translation:** “[He/it is] unborn…”
+
+is cited.
+
+[The Bhāṣya] then explains how co-reference with the words “individual self” and so forth is to be understood by saying, “There…”.
+
+Thus, a favorable contextual indication has been stated for taking Saṅkarṣaṇa and the others as the substantives qualified by the words “individual self” and so forth. Now an unfavorable indication is stated against taking the individual self and the rest as the substantives qualified by the names Saṅkarṣaṇa and so forth.
+
+---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+With the words beginning “And that ...” he demonstrates, on the basis of textual authority, that worship of the fourfold Self is worship of the supreme Brahman. Since the phrase “the real Brahman named Vāsudeva” teaches Vāsudeva’s status as the supreme Brahman, and since this very Vāsudeva assumes a fourfold form, the fourfold worship of Him is precisely worship of Brahman. Because it is Vāsudeva Himself who becomes fourfold in this manner, the worship of Saṃkarṣaṇa and the others also leads to the attainment of Vāsudeva. This he states with the words beginning “For that ...”.
+
+Then he explains the purpose of the worship of the *vibhavas* (manifest incarnations), *arcā* (consecrated manifestations), and the others described there, beginning “From the worship of the *vibhavas* ...”. Here the view of liberation attained through successive stages (*krama-mukti*) is stated. The expression “the subtle supreme Brahman named Vāsudeva” is employed to indicate that there is no very great difference between the supreme Vāsudeva and the subtle Vāsudeva. Since the question was introduced specifically in relation to the *vyūhas*, the answer too was intended to culminate in that subject, and the *vyūha* is therefore explained after the *vibhava*. “The fourfold *vyūha*” means a division into four. Some also say that among the twelve *vyūhas* beginning with Keśava, groups of three are respectively manifestations of Vāsudeva and the other *vyūhas*. Since the four *vyūhas* are themselves manifestations of the supreme Brahman in the subtle state, and that is relevant to the present matter, the subtle form is explained after the *vyūha*. The word “named Vāsudeva” is supplied on the authority of the passage beginning “From whom ...”.
+
+Now the Śruti too teaches that the supreme Brahman descends in bodily forms freely assumed by His own will. Since this is also consistent with the Śruti, the authority of the [Pāñcarātra] tantra cannot be opposed. He says this with “Therefore ...”. But, if this is so, how can the words for the individual soul and the other principles be used in apposition to Saṃkarṣaṇa and the other forms of Brahman? He answers with the words beginning “There ...”. Moreover, because the individual soul and the others are not themselves Saṃkarṣaṇa and the others, the names “Saṃkarṣaṇa,” and so forth should not be taken as signifying the essential nature of an individual soul and the like. With “Just as ...” he gives an illustration: the relation here is like the co-reference between a body that is governed and the embodied indweller who governs it. Although the account of the origination of the individual soul occurring here could readily have been reconciled in the manner used to reconcile Śruti statements about the origination of the soul, and although the prima facie objector could somehow have been silenced in that way, such is not the meaning of the passage as it stands. Therefore an alternative explanation has been given.
+
+**Brahmasūtra 2.2.42**
+
+“The form of *prakṛti*” means “the essential nature of *prakṛti*.” “In the form of pervasion” is stated because of the derivation of the word *ātman* from the verbal expression *āpnoti* (“it pervades” or “reaches”). The intention is this: how could the very same text which describes [the individual soul] as “in truth without a beginning and without an end,” thereby affirming both its eternity and its reality, also teach its origination? Taking the word *vipratiṣedha* in the sense of negation, he says “it is indeed denied.” By “in all [the texts], in this way ...”, he brings out the significance of the prefix *vi-*.
+
+But if the Pāñcarātra tantra denies the origination of the individual soul, surely this makes its authority all the more impossible. For passages in the Veda such as:
+
+> **प्रजापतिः प्रजा असृजत ।**
+>
+> “Prajāpati created the creatures.”
+
+> **तोयेन जीवात् व्यससर्ज भूम्याम् ।**
+>
+> “[He] emitted [them] upon the earth through water and from the living being.”
+
+[Editorial note: The second Vedic quotation is reproduced as transmitted; its boundaries and verbal form may be corrupt, and the English rendering is correspondingly tentative.]
+
+teach the production of the individual soul, whereas the Pāñcarātra teaches its contrary, eternity. That the individual soul is non-eternal is also reasonable, given ordinary speech such as “he was born.” Passages such as “it is not born” may refer to the supreme Brahman, since they also speak of unrestricted omniscience, or may refer to something else. In answer to this he says “Birth, death, and so forth ...”. The intention is that conventional expressions about birth and death refer to the soul’s association with and separation from particular bodies, which cause the contraction and expansion of its knowledge. Therefore, since the Śruti itself intends to teach the eternity of the soul, and since the Pāñcarātra likewise denies its origination and the like, there is no teaching in it of a meaning opposed to the Śruti. He concludes with “Therefore ...”: there is no room to suspect invalidity on that account.
+
+But the assertion that Pāñcarātra is authoritative is untenable, because it teaches what contradicts the Veda. Indeed, in Pāñcarātra itself, by the statement beginning “in the Vedas along with their limbs ...”, the Veda is disparaged. For there it is told how Śāṇḍilya did not attain the highest goal of human life even after studying the Vedas with their auxiliaries, and that he therefore studied Pāñcarātra. From this one learns that the highest human end taught in Pāñcarātra is different from that taught by the Veda. It is thus not a valid means of knowledge. This prima facie objection he repeats with “And this also ...”.
+
+He answers with “That too ...”, intending that the statement is a eulogy rooted in [Pāñcarātra’s] clarity of exposition, in accordance with the principle that apparent disparagement [of one thing] may serve to praise [another]. The sense is: certain people, who have not studied the Vedas and have not understood the body of interpretive reasoning that supplements them, make such proclamations, developed out of their fondness for [a text] merely on that account. Alternatively, the sense is that it arises from these very people’s reverence for the authority of the Veda. To establish that the passage has a laudatory intention, he gives illustrations, beginning “Just as ...”. The first illustration is from the ritual portion of the Veda, and the second from the Upaniṣads.
+
+On examining the statement “Then, not finding firm establishment ...”, he gives, beginning “Or rather ...”, a different understanding of the second illustration. With “Precisely so ...”, he brings the meaning established in the illustration into correspondence with what is being illustrated. The syntactic connection is: “Because it declares the reality of the supreme Brahman, it is understood to have been exactly thus with Śāṇḍilya.” The reason for understanding it in that way is the later declaration that the supreme Brahman known through Vedānta is named Vāsudeva.
 </details>
 </details>
 
@@ -684,6 +974,45 @@ The vyūha consists of Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha, and
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **चतुर्-व्यूहः** - चतुर्-विभागः ।
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+The purport is as follows. The highest reality taught by the Vedas together with their auxiliaries is precisely the reality taught in the *Bhūmavidyā*. Yet Nārada, who wished for knowledge of the Self, had not understood the highest reality taught by those Vedas; and because he had not obtained that knowledge, he spoke as he did. Exactly so here: the supreme reality called Vāsudeva, taught by the Vedas and their auxiliaries, is what the holy Pāñcarātra also teaches. Śāṇḍilya, however, even after studying the Vedas with their auxiliaries, could not grasp their meaning because the meaning taught by the exceedingly profound Veda is difficult to apprehend. Since he had not attained that meaning, he studied the Pāñcarātra scripture. Thus this is not a teaching contrary to the Veda.
+
+But how is it known that Pāñcarātra makes clear the meaning of the Veda, and that the reality taught by the Veda can thus be easily understood through it? He replies with “Likewise ...”. Since the text says “I do not perceive the way to the highest good free from doubt,” and since the responding verse says “He summarized it so that it could be easily [understood],” it is evident that the purpose of the scripture is easy understanding. And the words “having gathered its essence” clearly show that it is an elucidation [of the Vedic meaning].
+
+One might still ask: the Lord produced the Buddhist Āgama in an incarnation as the Buddha; why could not His creation of this Āgama likewise be intended to delude? In response, he points out that defects such as deception are impossible in the Lord, explains the purpose of His composing Pāñcarātra, and argues that, although the Pāñcarātra is authored by a person, its author cannot suffer from defects such as delusion or inadvertence. It therefore deserves confidence like the Veda, and has authority because it teaches the meaning taught by the Veda. He concludes with “Therefore ...”. “Therefore” means “because the meaning of the Veda is difficult to understand.”
+
+The true position here is this. Since the purpose of divine incarnation is the destruction of the wicked and the protection of the virtuous, the Lord, appearing in incarnations such as the Buddha, composed the Buddhist Āgama for the destruction of the wicked. The very same Lord composed the Pāñcarātra tantra to protect good persons such as Nārada and Śāṇḍilya by instructing them in the truth. For it is Nārada and the others who are the hearers of Pāñcarātra, as the tantra itself says. The account of Nārada and the others being its hearers cannot itself be designed to deceive; otherwise everyone would be left distrusting everything everywhere. Furthermore, disparagement of the authority of the Veda is evident among the Buddhists and others, but not in this work. Moreover, thousands of meanings taught by the Vedas are expounded here, unlike in the others. It is expressly stated that the Vedas alone are the root of Pāñcarātra, and that the Vedas constitute valid authority. Therefore it is not right for those who acknowledge valid means of knowledge to impose a similarity to non-Vedic Āgamas upon this work, which was composed for the purpose of elucidating the Veda.
+
+Next he repeats and refutes the interpretation favored by others, according to which these four sūtras were all formulated in order to teach that, because certain parts of Pāñcarātra do indeed teach things contrary to the Veda, the whole Pāñcarātra is not authoritative: some of it has authority and the remainder does not. Their intention is that, because this pāda aims to refute opposing doctrines, even in the case of Pāñcarātra the four sūtras should teach that certain portions lack authority. What follows is their interpretation.
+
+**The rival interpretation:** Although the authority of the Pāñcarātra Smṛti must be accepted insofar as it accords with Śruti, there are certain portions whose lack of authority must nevertheless be admitted. It is to establish precisely this that the present topic is introduced. To explain: there is one Blessed Lord alone, Vāsudeva, pure, whose nature is knowledge, the ultimate reality. Dividing Himself fourfold, He is established in the forms of the four *vyūhas*, Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha. The one named Vāsudeva is called the Supreme Self; the one named Saṃkarṣaṇa is called the individual soul; Pradyumna is called the mind; and Aniruddha is called *ahaṃkāra*. Of these, Vāsudeva is the supreme source, while Saṃkarṣaṇa and the others are effects. The Bhāgavatas hold that a person who has worshipped the Blessed Supreme Lord in this form for a hundred years through *abhigamana* (approach), *upādāna* (preparation and gathering the materials), *ijyā* (worship), *svādhyāya* (recitation or study), and *yoga* becomes free from afflictions and attains the Lord Himself.
+
+The Pāñcarātra teaching as reproduced in this opposing account runs as follows (word divisions regularized):
+
+> **भगवानेवैकः वासुदेवः निरञ्जनज्ञानस्वरूपः परमार्थतत्त्वं स चतुर्धा आत्मानं प्रविभज्य प्रतिष्ठितः वासुदेवसंकर्षणप्रद्युम्नानिरुद्धव्यूहरूपेण । वासुदेवो नाम परमात्मोच्यते । संकर्षणो नाम जीवः । प्रद्युम्नो नाम मनः । अनिरुद्धो नाम अहंकारः । तेषां वासुदेवः परा प्रकृतिः । इतरे संकर्षणादयः कार्यम् । तमित्थंभूतं परमेश्वरं भगवन्तमभिगमनोपादानेज्यास्वाध्याययोगैर्वर्षशतमिष्ट्वा क्षीणक्लेशो भगवन्तमेव प्रतिपद्यते ।**
+>
+> “There is one Blessed Vāsudeva alone, stainless and of the nature of knowledge, the highest reality. Dividing Himself fourfold, He abides as the four *vyūhas*, Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha. Vāsudeva is called the Supreme Self; Saṃkarṣaṇa is called the individual soul; Pradyumna the mind; and Aniruddha *ahaṃkāra*. Vāsudeva is their supreme source, and Saṃkarṣaṇa and the others are effects. Whoever worships that Supreme Blessed Lord in this manner for a hundred years through approach, preparation, worship, study and yoga, becomes free of afflictions and reaches the Lord Himself.”
+
+The claim that the Supreme Self is established in four differentiated *vyūhas* is not rejected, because the Supreme Self’s multiplicity is known from the declaration:
+
+> **स एकधा भवति त्रिधा भवति ।**
+>
+> “He becomes onefold; He becomes threefold.”
+
+Likewise, the claim that *abhigamana* and the rest constitute worship of the Lord is wholly accepted, since such devotion to the Lord, in the form of *īśvarapraṇidhāna*, is sanctioned by Śruti and Smṛti. What is not consistent, however, is that the individual soul called Saṃkarṣaṇa is produced from Vāsudeva. If that were so, defects such as the impermanence of the individual soul would follow; and, if the soul were impermanent, its attainment of the Lord and the like would be impossible. For this very reason the sūtrakāra denied origination [of the soul] in such sūtras as:
+
+> **नात्मा श्रुतेर्नित्यत्वाच्च ताभ्यः ।**
+>
+> “The Self is not [produced], because of the Śruti, and because its eternity is known from those [texts].”
+
+Therefore the statement that the individual soul is produced is inconsistent. Similarly, since instruments such as axes are not seen to arise from agents such as Devadatta, it is also inconsistent to say that the mind, an instrument called Pradyumna [in this account], arises from Saṃkarṣaṇa, the individual soul, who is an agent. Nor is there any Śruti teaching such an origination.
+
+But suppose one says that Vāsudeva, Saṃkarṣaṇa and the rest, all endowed with the six qualities beginning with knowledge, are exclusively forms of the Supreme Self, and are not individual soul and the like. Even then it is impossible to refute the objection concerning the impossibility of origination. For what is being proposed here? Is the proposal that Vāsudeva and the other three are four beings with identical attributes, but without unity of self? Or is it that they are the four *vyūhas* of a single Blessed Lord, with identical attributes? The first alternative is not acceptable, because it entails imagining several Lords, and because plurality is purposeless when the task can be accomplished by one alone. The second alternative too is not acceptable, because origination is impossible: Saṃkarṣaṇa cannot arise from Vāsudeva, Pradyumna from Saṃkarṣaṇa, and Aniruddha from Pradyumna. All four have equal attributes, and no superiority is seen in the products compared with their producers; whereas the admission of such production requires that there be an appropriate superiority or distinctive excess [in the causal relation].
+
+Thus, since it contradicts itself as well as the Veda, Pāñcarātra is not authoritative. In some places it says that knowledge and the other qualities are attributes of Vāsudeva, while in others it describes them as Vāsudeva’s essential nature. Further, by celebrating Śāṇḍilya’s failure to obtain the highest good from the Vedas and his obtaining it from Pāñcarātra, it seems to disparage the Veda. Accordingly Pāñcarātra is not a valid authority. **Thus ends the rival interpretation.**
 </details>
 </details>
 
@@ -771,6 +1100,109 @@ As it is said in the Pauṣkara (Saṁhitā) in the following and other passages
 **यस्माद्** इत्यादि-वचनं परस्य ब्रह्मणो वासुदेवाख्यस्य प्राप्यत्वं दर्शितम्,  
 आदि-शब्दोपात्तेषु तत्-प्रकरण-स्थ-वचनेषु व्यूह-विभवार्चन-तत्-फलादि द्रष्टव्यम् इत्य् अर्थः ।
 </details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.1**
+
+**Sūtra**
+
+> **विप्रतिषेधाच्च ॥**
+
+**Translation:** “And because of [their] express rejection [of that doctrine].”
+
+The word *vipratiṣedha* may mean a special prohibition or a prohibition occurring in various ways. Just as in the expression “one who has been especially ascertained by hearing from us” the prefix *vi-* has the sense “especially,” so too here. Or, just as in the statement “the attainment of welfare for the intellect is expressly rejected by those śāstras,” the word *vipratiṣedha* denotes rejection, so here too it has the sense of prohibition.
+
+Alternatively, *vipratiṣedha* may mean contradiction. With the intention that a statement asserting the origination of the individual self would contradict a śāstra that teaches the denial of the self’s origination, [the Bhāṣya] states the denial of the origination of the self—which would be the ground of that contradiction—by saying, “For it is expressly rejected…”.
+
+By saying “in all the Saṃhitās,” the special force of the prefix *vi-* in the word *vipratiṣedha* is intended.
+
+Suppose, however, that the origination of the individual self is indeed spoken of. Even then there would be no contradiction with Śruti, because origination of the individual self is also seen in Śruti. This is indicated by the phrase “birth, death, and so forth.”
+
+How, then, is that to be understood? [The Bhāṣya] says, “It will be explained.” The intended meaning is that what is called “origination” and “destruction” is the expansion and contraction of knowledge produced by conjunction with a body, which is the locus of the instruments and so forth. This will be explained later.
+
+[The Bhāṣya] concludes with “Therefore…”. Those who concluded that this śāstra was unauthoritative because it allegedly taught the origination of the individual self and the like would in fact have superimposed upon the śāstra, as intended, a meaning that it did not intend, and on that basis pronounced it unauthoritative. Therefore unauthoritativeness is a position to be raised by the *pūrvapakṣin*; it is not to be established as the final conclusion.
+
+For this reason, in order to refute the reason for unauthoritativeness asserted by the opponent—a reason not intended by the sūtra—[the Bhāṣya] restates it. In the passage beginning “And this…”, the words beginning “that too…” answer the phrase “not finding a settled conclusion” by temporarily accepting the meaning proposed by the opponent.
+
+Then, intending to give another meaning, [the Bhāṣya] first teaches that meaning through an illustration, with the words “Or else…”. It then applies the very same point to the matter illustrated by saying, “Thus…”.
+
+How is this understood? It says, “Later, [what is] known from Vedānta…”. It then states that Śrī Pāñcarātra has the nature of making the meaning of the Veda clear, by saying “Likewise…”, that is, “precisely in conformity with what has been stated.”
+
+The expression “without doubt anywhere” refers to a doubt of this form: “Is there or is there not, in branches [of the Veda] that I have not studied, something opposed to the meaning I have heard?” Alternatively, it means: “Among the meanings that have been apprehended, I do not know which is superior.”
+
+---
+
+**2.2.42.2**
+
+The following is the verse that comes after the verses beginning “O Blessed Lord, the Vedas have been studied”:
+
+> **वेदान्तेषु यथासारं संगृह्य भगवान् हरिः ।  
+> भक्तानुकम्पया विद्वान् सञ्चिक्षेप यथासुखम् ॥**
+
+**Translation:** “Bhagavān Hari, fully knowing, gathered the essential teaching contained in the Vedāntas and, out of compassion for His devotees, condensed it in an accessible form.”
+
+In the *Mokṣadharma* [it is said]:
+
+> **यं वाकेष्वनुवाकेषु निषत्सूपनिषत्सु च ।  
+> गृणन्ति सत्यधर्माणः सत्यं सत्येषु सामसु ॥**
+
+**Translation:** “Him whom those whose dharma is truth praise in the Vedic utterances, in the anuvākas, in the secret teachings and Upaniṣads—as the Truth among the true Sāmans.”
+
+And concerning the Ekāyana branch there is the statement in the *Pārameśvara*:
+
+> **महतो वेदवृक्षस्य मूलभूतो महानयम् ।  
+> स्कन्धभूता ऋगाद्यास्ते शाखाभूतास्तथा मुने ॥**
+
+**Translation:** “This great [Ekāyana] is the root of the great tree of the Veda. The Ṛg and the others are its trunks, and their branches are the subsidiary branches, O sage.”
+
+And other such passages are to be seen.
+
+An objection may be raised: “Why should this not, like the teaching of the Buddhists and others, have been composed for the purpose of deluding people? If it merely states the meaning of the Veda, then the Vedas themselves should be taught; what need is there to compose another treatise?” Wishing to remove this doubt, and intending the meaning of the statement beginning “Having gathered the essence in the Vedāntas…,” [the Bhāṣya] says, “Therefore that Bhagavān…”.
+
+“Therefore” means: because the meaning of the Veda is difficult to understand. The qualifiers beginning with “Bhagavān” are intended to exclude the suspicion that error, deception, and the like are possible in Him. Since by the word *Bhagavān* one intends one whose nature is wholly auspicious and opposed to every defect, one may ask what proves this. It therefore says, “He who is known through the Veda alone.”
+
+The word “alone” is used with the intention of blocking an inference such as “because He is a person, He must possess that defect,” since such an inference is contradicted by the very pramāṇa that establishes the subject in question.
+
+If one says, “That Brahman is not Vāsudeva,” [the Bhāṣya] answers by saying, “He who is denoted as the Supreme Brahman.” It then expresses the meaning established by the conventional force of the word *Bhagavān* by saying, “free from every defect…”. As a qualifier appropriate to the explanation that follows, it says, “whose will is true.”
+
+The word “devotees” is appropriate because of the statement:
+
+> **शुद्धभावं गतो भक्त्या शास्त्राद् वेद्मि जनार्दनम् ॥**
+
+**Translation:** “Having attained purity of disposition through devotion, I know Janārdana from the śāstra.”
+
+Thus devotion is a cause of correct knowledge of scripture.
+
+The Buddhist and similar śāstras were composed for the destruction of Asuras who, taking shelter in the Veda, oppressed people of sāttvika nature; they were composed for the protection of the sāttvikas in that way, but those teachings themselves are not instruments suitable for the protection [of devotees through true knowledge]. Therefore, since this present treatise was composed for the protection of devotees, there is not even the slightest trace of defect in it. This is the intention.
+
+To exclude the possibility of deception, [the Bhāṣya] uses the expression beginning “boundless…”, referring to the Lord’s boundless knowledge and capacity.
+
+If one objects, “The Vedas alone are sufficient; what need is there for Pāñcarātra?”, it answers by referring to the immeasurable śāstras differentiated as Ṛg, Yajus, Sāman, and Atharvan.
+
+The expression “consisting of injunction, explanatory praise, and mantra” means that everything concerning reality taught here is already taught in the Veda in explanatory passages, mantras, and the like.
+
+If one says, “It can simply be known by extraordinary forms of knowledge; what need is there for this text?”, the reply is introduced with the expression beginning “other than oneself…”. “Faultless” means: the defects found in Pāśupata and similar teachings are not found here.
+
+One may object: “But the Buddhist, Ārhata [Jaina], and similar teachings too were promulgated by Bhagavān. Why could this not be like those?” The answer is as follows. The purpose of an avatāra is both the destruction of the wicked and the protection of the good. In that framework, the promulgation of the Buddhist and similar systems is for the destruction of the wicked, whereas this teaching is for the protection of sādhus such as Nārada and Śāṇḍilya. This is the difference, for Nārada and the others are here the hearers of the teaching.
+
+---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+He rejects it by saying that it does not conform to the very wording of the sūtras: that is, it does not conform to words such as *vā* and *tadapratiṣedhāt* (“because that is not denied”). Indeed, the word *Pāñcarātra* is itself explained by the etymology:
+
+> **पञ्च इतराणि शास्त्राणि रात्रीयन्ते ।**
+>
+> “Five other systems are consigned to night [obscured].”
+
+But, one may ask, since Pāñcarātra teaches minor occult practices such as immobilization and bewilderment (*stambhana* and *mohana*), how can it be accepted by those who desire liberation? We reply: just as the section of the Veda prescribing hostile rites (*abhicāra*) and the like is accepted according to the qualifications of the practitioner, so it is here. And, as trust in rites with unseen results, such as those leading to heaven, is supported by trust in rites with visible results, such as the *kārīrī* rite, minor practices with immediately apparent results are taught so that trust in the accomplishment of the promised result of a scripture about liberation may be established. There is therefore no contradiction to its authority.
+
+Moreover, the Sāṃkhyas and Vaiśeṣikas, though accepting the dharma taught by Śruti, did not accept reality as it actually is. The Buddhists, Jains and Pāśupatas, on the other hand, altered both [reality and dharma]. In the Pāñcarātra tantras, the practice and dharma taught are precisely those established in the Vedānta, the end of the three Vedas. Therefore there is no contradiction with the Veda in any respect.
+
+The sense of the passage is as follows. In statements such as “Saṃkarṣaṇa, called the individual soul, is born,” the birth of the deity who presides over the individual soul and the others is what is admitted. Hence there is no occasion for the objections stated in the two sūtras, which rest on a different understanding. Nor do we accept the supposition of many independent Lords. What we accept is a plurality of bodily forms of the one Lord, Vāsudeva. That such manifestations can arise is well known from the Śruti:
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -819,6 +1251,13 @@ Therefore, because Saṅkarṣaṇa and others are of the nature of forms taken 
 
 न केवलं श्रुति-विरोधाभावः तद्-आनुगुण्यम् एवास्तीति दर्शयितुम् "**अजायमान**" इत्यादि-वाक्यम् उपात्तम् ।
 </details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+> **अजायमानो बहुधा विजायते ।**
+>
+> “Though unborn, He is born in many ways.”
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -861,6 +1300,11 @@ Because the individual self, the manas and the ahaṅkāra are presided over by 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 जीवादि-सामानाधिकरण्य-निर्वाहम् आह - **तत्रे**ति ।
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+Thus the proposed objection has no place. As to the assertion that what is produced must possess some distinction or superiority in relation to the producer, that has already been answered by the manifestation of the specific functions proper to the respective incarnations. Nor is there any mutual contradiction. For our established doctrine accepts that Brahman, whose very nature is knowledge and the other auspicious qualities, is also their possessor; therefore statements expressing either of these are not mutually inconsistent.
 </details>
 </details>
 
@@ -918,6 +1362,60 @@ Because also of the negation (of the origination of the jīva in the Pāñcharā
 यद् वा विप्रतिषेदो व्याघातः,  
 जीवोत्पत्ति-प्रतिषेध-प्रतिपादक-शास्त्रेण जीवोत्पत्ति-वचनस्य व्याघातम् अभिप्रेत्य व्याघात-हेतु-भूत-जीवोत्पत्ति-निषेधम् आह - **विप्रतिषिद्धा ही**ति ।
 </details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.3**
+
+If one says that even the account of Nārada and the others as hearers was invented for deception, that will not do, because it would result in distrust everywhere. One could equally well suspect that the omnipotent Bhagavān proclaimed the Vedas to be authorless and so forth with an intention to deceive.
+
+Moreover, the very meanings taught in the Veda are heard thousands of times throughout Śrī Pāñcarātra. In the Buddhist and similar systems, on the contrary, one actually sees the repudiation of the authority of the Veda and the like.
+
+Further, in authoritative works one hears that the Buddha-āgamas and similar texts are to be abandoned because they conflict with Śruti. Nothing of that kind is said about Śrī Pāñcarātra. On the contrary, it is seen precisely as an elucidation of the essential meaning of Śruti.
+
+Thus, because it is undertaken for the protection of sāttvika persons such as Nārada and Śāṇḍilya; because it teaches many meanings enjoined by the Veda; because authoritative works themselves describe it as having been promulgated to make the meaning of the Veda easier to understand; because it teaches the meaning of Vedānta in a manner appropriate to its character as an elucidation of the Veda; and because excessive suspicion on this point would produce distrust even in the Veda—it follows that the thought of equating Śrī Pāñcarātra with the Buddhist āgamas and the like can never approach this śāstra. Those other āgamas were promulgated for the destruction of the wicked, teach matters opposed to Śruti, and are censured by other authoritative texts. This is the meaning.
+
+In this way the opponent’s alleged reason for denying the authority of Pāñcarātra has been refuted.
+
+Now [the commentator] restates the opponent’s interpretation of the sūtra and criticizes it. “As for the claim…” means that [the opponent must be interpreting] all four sūtras, not merely two sūtras. “Not in accordance with the actual words of the sūtras” means: it does not fit such words of the sūtras as *vā* and *tad-apratiṣedha*.
+
+In such statements as:
+
+> **अपि वा कर्तृसामान्यात् प्रमाणमनुमानं स्यात् ॥**
+
+**Translation:** “Or rather, because of the common agent, inference would be a means of knowledge.”
+
+and:
+
+> **एकं वा संयोगरूपचोदनाख्याविशेषात् ॥**
+
+**Translation:** “Or it is one, because there is no difference in conjunction, form, injunction, and designation.”
+
+the word *vā* is seen to indicate a reversal from the preceding alternative. Likewise, because the word *vipratiṣedha* occurs in proximity to *tad-apratiṣedha* and to the word *vā*, it too is to be understood in the sense of negation. This is the intention.
+
+[The commentator] then establishes that the opponent’s interpretation conflicts with the intention of the author of the sūtras, with the words “For thus…”. If this very meaning has already been stated by the sūtrakāra in the sūtras, one may ask why it is stated again in the *Mahābhārata*. The answer is that the purposes are different.
+
+The expression “which state the reasoning of Vedānta” is connected with the phrase “and for the amplification of the Veda.” The *nyāya* removes doubt, error, and the like concerning the meaning of the branch of the Veda that has been studied. *Upabṛṃhaṇa* (“amplification”) means the understanding of the meaning of the studied branch as being in one voice with the meaning of branches not studied.
+
+In the extensive passage beginning with “the householder…”, the expressions are to be understood thus: “This is *śreyas*” means “what is stated in this śāstra alone is the means to worldly prosperity”; “this is Brahman” means “what is taught here alone is the Supreme Brahman that is to be attained”; and “this is the unsurpassed good” means “this is the means to final release.”
+
+“Atharvāṅgirasa” refers to portions of the Atharvaveda seen by Atharvan and Aṅgiras. By the words “Ṛg” and so forth the corresponding contents of those Vedas are intended.
+
+The expressions “Sāṅkhya” and “Yoga” are then explained. “Sāṅkhya…” means a discipline endowed with karma-yoga and jñāna-yoga.
+
+The [commentator] now raises the objection that the mere fact of being praised in the *Mahābhārata* is inconclusive, with the words “But is it not…?”.
+
+---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+Even if some seeming inconsistency existed anywhere, it would not be right to impose a contradiction upon it and then forcibly divert the sūtras to some other meaning in order to prove Pāñcarātra invalid on that basis. The answer to the allegation of disparagement of the Veda has already been given.
+
+But if this topic supports the authority of the Pāñcarātra tantra, would it not be out of place in this pāda, which aims to refute opposing views? No; the answer has already been given. Even granted that the pāda is directed toward refuting opposing views, the view of those who assert that Pāñcarātra must lack authority simply because it is a tantra is itself opposed to the sūtrakāra, who accepts its authority. It is therefore wholly appropriate to refute that view. Since the earlier Mīmāṃsā has established that the word *vā* can signal a reversal of standpoint, there is no room for a further objection based on that word either.
+
+One might then ask: in the sūtra “And because of contradiction,” just as in the sūtra **विप्रतिषेधाच्चासमञ्जसम्** (“And it is inconsistent because of contradiction”), the word *vipratiṣedha* surely signifies reciprocal contradiction; how can a sūtra with that meaning establish authority? This also is not an objection. The word *vipratiṣedha* certainly refers to contradiction. Here there would be contradiction between a scripture which denies the origination of the individual soul and a statement asserting that origination. The sūtra can therefore be understood as referring to the denial of the soul’s origination, the denial which removes the cause of such contradiction. There is no difficulty.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -970,6 +1468,54 @@ Indeed, even in that system (i.e., the Pāñcharātra), the origination of the j
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **सर्वास्व् अपि संहितास्व्** इति - अनेन विप्रतिषेध-शब्दे विशब्दार्थो विवक्षितः ।
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.4**
+
+He answers, “No,” and continues, “because there also…”. The intention is to introduce the principle that Sāṅkhya and the other systems are authoritative in the portions that do not conflict with the Veda, whereas Śrī Pāñcarātra, none of which conflicts with the Veda, is authoritative in its entirety.
+
+He establishes this by the words “What, then, are these…?”. If [the systems] are intended to teach one and the same reality, then the inquiry concerns a particular object to be known. If they are intended to teach distinct realities, then the inquiry concerns which particular pramāṇa is to be relied upon.
+
+In matters of ritual practice, alternatives are possible according to differences in the qualified performer, time, and result, as in the statements:
+
+> **अतिरात्रं षोडशिनं गृह्णाति ।**
+
+**Translation:** “At the Atirātra he takes the Ṣoḍaśin [cup/rite].”
+
+> **उदिते जुहोति । अनुदिते जुहोति ।**
+
+**Translation:** “He offers after sunrise. He offers before sunrise.”
+
+> **व्रीहिभिर्यजेत । यवैर्यजेत ॥**
+
+**Translation:** “He should sacrifice with rice. He should sacrifice with barley.”
+
+But in the case of an already established real entity, one cannot say that mutually incompatible alternatives are equally possible. This is the intention.
+
+Concerning the phrase “these are [different] knowledges,” the point is: what have you asked about—the intention of the respective authors of the treatises, or the actual nature of reality? If you ask about the intention of the respective authors, then the doctrines indeed terminate in distinct standpoints. Hence the text says “these are knowledges.”
+
+The following statements are included by the introductory word [in the cited passage]:
+
+> **साङ्ख्यस्य वक्ता कपिलः परमर्षिरुदाहृतः ।  
+> हिरण्यगर्भो योगस्य वक्ता नान्यः पुरातनः ॥  
+> उमापतिः पशुपतिः श्रीकण्ठो ब्रह्मणः सुतः ।  
+> उक्तवानिदमव्यग्रं ज्ञानं पाशुपतं शिवः ॥**
+
+**Translation:** “Kapila, the supreme seer, is declared to be the teacher of Sāṅkhya. Hiraṇyagarbha, and no other ancient teacher, is the teacher of Yoga. Umāpati, Paśupati, Śrīkaṇṭha, the son of Brahmā—Śiva—steadfastly taught this Pāśupata knowledge.”
+
+But concerning Pāñcarātra, there is heard both a special teacher and a special qualification of that teacher:
+
+> **पञ्चरात्रस्य कृत्स्नस्य वक्ता नारायणः स्वयम् ॥**
+
+**Translation:** “The teacher of the whole Pāñcarātra is Nārāyaṇa Himself.”
+
+From these statements [the commentator] draws the conclusion with the words “For one who speaks thus…”. He then describes the nature of examining the object with the support of reasoning by the expression beginning “as not consisting of Brahman…”. He makes the point clearer with another statement beginning “Therefore…”.
+
+The two words “mutual limbs” and “one” are explained next.
+
+---
 </details>
 </details>
 
@@ -1072,6 +1618,47 @@ And that loud proclamation of some persons that this system is opposed to the Ve
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **यश् चैष** इति - **सो ऽपी**त्यादिना, **निष्ठाम् अलभमान** इत्य् अस्य परोक्तार्थाभ्युपगमेन परिहार उक्तः ।
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.5**
+
+Up to the word “having become one,” the expression “one” is explained. “One Pāñcarātra” means that unity is intended, since the word occurs in the singular. Alternatively, “having become one” expresses the resulting relation of principal and subsidiary parts, while “one Pāñcarātra” explains the single word “one.”
+
+What is the principal here? What do the subsidiary disciplines teach that is required by that principal? In which aspect is there such a requirement? And how does all of this become one Pāñcarātra? To these questions [the Bhāṣya] answers, “What is meant is this…”.
+
+If so, one may ask, why are those other systems refuted in the *Śārīraka*? The answer is introduced with “And in the Śārīraka…”. Since some statement may appear to teach the authority of all the systems such as Sāṅkhya, [the Bhāṣya] explains its meaning in order to remove that misunderstanding, beginning “Therefore…”. It gives the reason for the stated interpretation with the words “because of this unity of purpose…”.
+
+The passage does not merely refer to the respective āgamas; it also expressly refers to reasoning in the word:
+
+> **यथान्यायम्**
+
+**Translation:** “According to proper reasoning.”
+
+If the passage beginning “Sāṅkhya, Yoga…” had some other meaning, namely that it declared authority even for portions opposed to the Veda, then that very passage would itself become unauthoritative by the rule:
+
+> **विरोधे त्वनपेक्षं स्यात् ॥**
+
+**Translation:** “But where there is contradiction [with Śruti], [Smṛti] is to be disregarded.”
+
+For Sāṅkhya declares, for example, the killing involved in the Agnīṣomīya sacrifice and the like to be *adharma*. This is the intention.
+
+---
+
+**2.2.42.6**
+
+If the cited passage were to establish the authority of works that teach meanings contradictory [to the Veda], the same passage itself would incur unauthoritativeness. Moreover, because of the unity of purport with such statements as:
+
+> **निष्ठा नारायणः ॥**
+
+**Translation:** “Nārāyaṇa is the final foundation/conclusion.”
+
+the passage beginning “Sāṅkhya, Yoga…” can only have the meaning already stated.
+
+One may object: “But non-contradictory material is also possible in Buddhist and similar works. Would that not oblige us to accept such portions of them as well?” No. In those systems, the denial of the Veda’s authority and other matters opposed to the Veda are deliberately taught. In Sāṅkhya and the like, on the other hand, the Veda itself is accepted. Therefore, in their case the non-contradictory portion is accepted. The meaning is exactly as stated above.
+
+---
 </details>
 </details>
 
@@ -1327,6 +1914,504 @@ Therefore He (i.e., the well known) auspicious Lord, Vāsudeva, who is to be kno
 दुष्कृद्-विनाशार्थ-प्रवृत्त-श्रुति-विरुद्धार्थ-प्रतिपादक-प्रमाण-भूत-प्रबन्धान्तर-निन्दित-बुद्धागमादि-साम्य-बुद्धिः श्री-पञ्चरात्र-शास्त्र-समीपं नासादयतीत्य् अर्थः,  
 एवं परोक्ताप्रामाण्य-हेतुर् निराकृतः ।
 </details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.7**
+
+Here the Bhāṣyakāra has excluded equality with the other Tantras on three grounds: because his interpretation conforms to the intention of the sūtrakāra, because Pāñcarātra is wholly free from contradiction with the Veda, and because it accords with the actual wording of the sūtras.
+
+The intention of the sūtrakāra is known from the statements of the *Mokṣadharma*. For in that work the authority of Śrī Pāñcarātra is elaborated in many different ways.
+
+First it is said:
+
+> **गूढं मां प्रश्नविद् राजन् पृच्छसे त्वमिहानघ ।  
+> न ह्येष तर्कया शक्यं वक्तुं वर्षशतैरपि ॥  
+> ऋते देवप्रसादाद् वै राजन् ज्ञानागमेन वा ।  
+> गहनं ह्येतदाख्यानमाख्यातव्यं तवारिहन् ॥**
+
+**Translation:** “O sinless king, skilled in questioning, you ask me here a profound matter. It cannot be explained by mere reasoning even in a hundred years, O king, except through the grace of God or through the acquisition of revealed knowledge. This account is indeed profound; nevertheless it is to be explained to you, O subduer of foes.”
+
+And again:
+
+> **अवाच्यमेतद् वक्तव्यमात्मगुह्यं सनातनम् ॥**
+
+**Translation:** “This eternal secret concerning the Self, though not to be spoken [indiscriminately], is to be spoken [to the qualified hearer].”
+
+By these passages the matter asked about is shown to be a supreme secret, difficult to understand, and not to be communicated to the unqualified.
+
+It is also said:
+
+> **तेनैव प्रथिता ब्रह्ममर्यादा लोकभाविनी ॥**
+
+**Translation:** “By him alone was promulgated the Brahmanical ordinance that sustains the world.”
+
+Because the teaching is thus presented as having been promulgated for the welfare and maintenance of the world, its distinction from external, non-Vedic āgamas is shown.
+
+Again:
+
+> **तत्र प्रशासतो राज्यं धर्मेणामित्रघातिनः ।  
+> नानृता वाक् समभवन् मनो दुष्टं च नाभवत् ॥  
+> संस्थिते तु नृपे तस्मिन् शास्त्रमेतत् सनातनम् ।  
+> अन्तर्धास्यति तत् सत्यमेतद् वः कथितं मया ॥**
+
+**Translation:** “While that destroyer of enemies ruled the kingdom there according to dharma, no false speech arose and no corrupted thought came to be. But when that king has passed away, this eternal śāstra will disappear. This truth has been spoken to you by me.”
+
+Thus a distinctive feature is stated: the scripture manifests in a time when qualified persons are numerous and becomes concealed at a later time. Moreover, by speaking of manifestation and concealment, the text indicates that the body of meanings itself is beginningless, like the meaning of the Veda. This too distinguishes it from external āgamas.
+
+For those external āgamas are remembered as being of recent origin:
+
+> **उत्पद्यन्ते व्यथन्ते च यान्यतो यानि कानिचित् ।  
+> तान्यर्वाक्कालिकतया निष्फलान्यनृतानि च ॥**
+
+**Translation:** “Whatever teachings arise from here and there and later perish are, because they belong to a recent time, fruitless and untrue.”
+
+The place of promulgation too is stated as distinctive:
+
+> **वेदैश्चतुर्भिः सम्मितं कृतं मेरौ महागिरौ ॥**
+
+**Translation:** “It was composed on the great mountain Meru in conformity with the four Vedas.”
+
+Thus the teaching arose on Meru, a place crowded with sages who establish all sacred boundaries and norms.
+
+The character of those sages is described:
+
+> **एकाग्रमनसो दान्ता ऋषयः संयमे रताः ॥**
+
+**Translation:** “The sages were one-pointed in mind, self-controlled, and devoted to restraint.”
+
+And:
+
+> **दिव्यं वर्षसहस्रं वै सर्वे ते मुनयः समम् ॥**
+
+**Translation:** “All those sages [performed their discipline together] for a thousand divine years.”
+
+Further:
+
+> **नारायणानुशिष्टा हि तदा देवी सरस्वती ।  
+> विवेश तानृषीन् सर्वान् लोकानां हितकाम्यया ॥**
+
+**Translation:** “Then the goddess Sarasvatī, instructed by Nārāyaṇa and desiring the welfare of the worlds, entered all those sages.”
+
+And:
+
+> **तैरेकमतिभिर्भूत्वा यत् प्रोक्तं शास्त्रमुत्तमम् ॥**
+
+**Translation:** “That supreme śāstra was proclaimed by them after they had become of one mind.”
+
+Thus the virtues of the sages who promulgated it are shown: their possession of excellent qualities, the greatness of their austerity, their receiving Sarasvatī through Bhagavān’s grace, and the unanimity of many sages.
+
+Again:
+
+> **उशना बृहस्पतिश्चैव यदोत्पन्नौ भविष्यतः ।  
+> तदा प्रवक्ष्यतः शास्त्रं युष्मन्मतिभिरुद्धृतम् ॥**
+
+**Translation:** “When Uśanas and Bṛhaspati shall arise, they will then teach the śāstra that has been extracted through your understanding.”
+
+And:
+
+> **युष्मत्कृतमिदं शास्त्रं प्रजापालो वसुस्ततः ।  
+> बृहस्पतेः सकाशाद् वै प्राप्स्यते द्विजसत्तमाः ॥**
+
+**Translation:** “This śāstra composed by you will afterwards be received by the protector of the people, Vasu, from Bṛhaspati, O best of twice-born sages.”
+
+These passages show that it was embraced by eminent divine seers and received by an eminent disciple.
+
+The statements:
+
+> **वेदैश्चतुर्भिः सम्मितम् ॥**
+
+**Translation:** “It is in conformity with the four Vedas.”
+
+and:
+
+> **इदं महोपनिषदम् ॥**
+
+**Translation:** “This is the great Upaniṣad.”
+
+and:
+
+> **अत्र धर्मार्थकामाः हि मोक्षः पश्चाच्चिकीर्षितः ॥**
+
+**Translation:** “Here dharma, artha, and kāma are indeed taught, while liberation is the final end intended.”
+
+show that it is the essence of all the Vedas and Vedāntas; that, by the method of first making the medicine agreeable—like placing sweetness on the tongue—it teaches the three worldly aims; that liberation alone is its ultimate purpose; and that it is the unsurpassed means of good.
+
+It is further said:
+
+> **सर्वे प्रमाणं हि तथा यथैतच्छास्त्रमुत्तमम् ।  
+> भविष्यति प्रमाणं वै एतन्मदनुशासनम् ॥  
+> अस्मात् प्रवक्ष्यते धर्मान् मनुः स्वायम्भुवः स्वयम् ॥**
+
+**Translation:** “The [authoritative teachings] are indeed valid in accordance with this supreme śāstra. This instruction of Mine shall certainly be authoritative. From this, Svāyambhuva Manu himself will set forth the dharmas.”
+
+[The first pāda of this quotation is somewhat noisy in the transcript; the translation follows the sense presupposed by the commentary.]
+
+By this it is shown that Manu and the others draw upon this teaching; that it serves as an example for the authority of other treatises; that it is directly the command of Bhagavān without an intervening human author; and that Bhagavān Himself establishes its authority by saying, “It shall be authoritative.”
+
+Again, concerning the great king who was established in Pāñcarātra, it is said:
+
+> **तस्य यज्ञो महानासीदश्वमेधो महात्मनः ।  
+> बृहस्पतिरुपाध्यायस्तस्य होता बभूव ह ॥**
+
+**Translation:** “That great-souled king performed a great sacrifice, the Aśvamedha; Bṛhaspati was his preceptor and became the Hotṛ at that sacrifice.”
+
+Because Uparicara, though established in Pāñcarātra, is described as performing the Aśvamedha, the same performer is shown to carry out both Vedic and Pāñcarātra acts.
+
+It is also said:
+
+> **प्रीतस्ततो ह भगवान् देवदेवः पुरातनः ।  
+> साक्षात् तं दर्शयामास अदृश्योऽन्येन केनचित् ॥**
+
+**Translation:** “Then the ancient Bhagavān, the God of gods, being pleased, revealed Himself directly to him, though He was unseen by anyone else.”
+
+**[Conjectural reading:** the transcript has *प्रतिस्ततो*; the context clearly requires *प्रीतस्ततो*.]**
+
+This shows that the Vedic and Pāñcarātra rites have, without any intervening deity, the very same Supreme Deity as their object of worship.
+
+Again:
+
+> **अदृश्येन हृतो भागो देवेन हरिमेधसे ॥**
+
+**Translation:** “The sacrificial portion was taken by the invisible Deity for the Hari-directed sacrifice.”
+
+Because Bhagavān, who was invisible even to Bṛhaspati—the seer of all the deities—was nevertheless seen by Uparicara, a distinction in the qualification of the worshippers is shown.
+
+Through the account of Ekata, Dvita, and Trita, the text also supplies an indicatory mark of purport in the form of *arthavāda*.
+
+Thus it is said:
+
+> **मेरोरुत्तरभागे तु क्षीरोदस्यानुकूलतः ।  
+> स देशो यत्र नस्तप्तं तपः परमदारुणम् ॥**
+
+**Translation:** “On the northern side of Meru, adjoining the Ocean of Milk, lies that region where we practised exceedingly severe austerity.”
+
+And:
+
+> **[प्रकान्तिनः] ते पुरुषाः श्वेतद्वीपनिवासिनः ।  
+> गच्छध्वं तत्र मुनयस्तत्रात्मा मे प्रकाशितः ॥**
+
+**Translation:** “Those resplendent persons dwell in Śvetadvīpa. Go there, O sages; there My Self is manifest.”
+
+**[Transcript uncertain:** the first word is transmitted as *प्रकान्तिनः*; the translation follows the context, which requires a description of the radiant inhabitants of Śvetadvīpa.]**
+
+And:
+
+> **ततो नो दृष्टिविषयस्तदा प्रतिहतो भवेत् ॥**
+
+**Translation:** “Then, at that time, the range of our sight became obstructed.”
+
+And:
+
+> **व्रतावसानेऽस्य शुभान् नरान् न ददृशिमो वयम् ॥**
+
+**Translation:** “Even at the completion of that observance, we did not behold those auspicious men.”
+
+And:
+
+> **बलिः किलोपह्रियते तस्य देवस्य दैर्नरैः ।  
+> वयं तु तेजसा तस्य सहसा नष्टचेतसः ॥**
+
+**Translation:** “An offering, it is said, is presented to that Deity by divine men; but we, overwhelmed by His radiance, suddenly lost consciousness.”
+
+And:
+
+> **पुरुषाणां सहस्रेषु तेषु वै शुद्धयोनिषु ।  
+> अस्मान् न कश्चिन्मनसा चक्षुषा वाप्यपूजयत् ॥**
+
+**Translation:** “Among those thousands of men of pure birth, not one of them honored or even attended to us, either with the mind or with the eye.”
+
+Through these passages several things are shown: the attainability of the region inhabited by persons established in Bhagavān’s dharma; the fact that it is attainable only through great austerity; the difficulty that those devoted to other disciplines have in seeing persons established in that dharma; the fact that those persons become visible only through great austerity; their lack of regard for persons of lesser qualification; and, thereby, the inferiority of those other aspirants and the superiority of those established in Bhagavān’s dharma. Their greatness is further shown by Bhagavān Himself coming and granting them His vision.
+
+It is also said:
+
+> **एकश्च शब्दो विरतः श्रुतोऽस्माभिरुदीरितः ।  
+> आकाशं पूरयन् सर्वं शिक्षाक्षरसमन्वितः ॥**
+
+**Translation:** “We heard a single uttered sound, filling the whole sky and endowed with properly articulated syllables.”
+
+**[Transcript uncertain:** *विरतः* is retained from the transcript; the syntax may conceal an OCR corruption.]**
+
+Because even the hearing of a hymn to Bhagavān is here shown to be attainable through austerity, the excellence of Bhagavān’s dharma is indicated.
+
+Finally:
+
+> **दृष्टा वः पुरुषाः श्वेताः पञ्चेन्द्रियविवर्जिताः ।  
+> दृष्टो भवति देवेश एभिर्दृष्टैर्द्विजोत्तमाः ॥**
+
+**Translation:** “You have seen those white men who are beyond the five senses. By seeing them, O best of twice-born sages, the Lord of the gods has in effect been seen.”
+
+Thus seeing those persons is declared to be equivalent to seeing Bhagavān Himself.
+
+---
+
+**2.2.42.8**
+
+That same exalted status is further taught in the passage:
+
+> **प्राप्य श्वेतं महाद्वीपं नारदो भगवानृषिः ।  
+> ददर्श तानेव नरान् श्वेतांश्चन्द्रप्रभान् शुभान् ॥  
+> पूजयामास शिरसा मनसा तैः सुपूजितः ॥**
+
+**Translation:** “Having reached the great white island, the blessed sage Nārada beheld those very men—white, auspicious, and shining like the moon. He honored them by bowing his head and in his mind, and was himself greatly honored by them.”
+
+**[Conjectural normalization:** the transcript’s *चान्द्रप्रमान् शुमान्* is read according to its evident sense as “moon-bright, auspicious.”]**
+
+And:
+
+> **न ह्येतद् ब्रह्मणां प्राप्तमीदृशं मम दर्शनम् ॥**
+
+**Translation:** “Not even the Brahmās have attained such a vision of Me.”
+
+Thus persons established in Bhagavān’s dharma are shown to be worthy of reverence even from the divine seer and to possess a greatness exceeding even that of Brahmā and others.
+
+It is also said:
+
+> **उवाच मधुरं भूयो गच्छ नारद मा चिरम् ।  
+> इमे ह्यनिन्द्रियाहारा मद्भक्ताश्चन्द्रवर्चसः ।  
+> एकाग्राश्चिन्तयेयुर्मां तेषां विघ्नो भवेदिति ॥**
+
+**Translation:** “He spoke sweetly again: ‘Go, Nārada; do not delay. These devotees of Mine, radiant like the moon, do not subsist upon the objects of the senses. They would meditate on Me with one-pointed minds; [your remaining here] would become an obstacle to them.’”
+
+By saying that even conversation with Nārada would constitute an obstacle for them, their greater proximity [to Bhagavān] even in comparison with Nārada is shown.
+
+Further:
+
+> **अहो हि दुरनुष्ठेयो मोक्षधर्मः सनातनः ।  
+> यं हित्वा देवताः सर्वा हव्यकव्यभुजोऽभवन् ॥  
+> नूनमेकान्तिधर्मोऽयं श्रेष्ठो नारायणप्रियः ।  
+> एकान्तिनो हि पुरुषा गच्छन्ति परमं पदम् ॥  
+> यद्येकान्तिभिराकीर्णं जगत् स्यात् कुरुनन्दन ।  
+> भवेत् कृतयुगप्राप्तिः ॥**
+
+**Translation:** “Ah! The eternal dharma of liberation is indeed difficult to practise. Abandoning it, all the deities became consumers of the sacrificial oblations offered to gods and ancestors. Surely this dharma of the single-minded devotee, dear to Nārāyaṇa, is supreme; for single-minded persons go to the highest state. If the world were filled with such single-minded devotees, O descendant of Kuru, the condition of the Kṛta age would be attained.”
+
+And:
+
+> **एकान्तभावोपगतास्ते भक्ताः पुरुषोत्तमम् ।  
+> ते सहस्रार्चिषं देवं प्रविशन्ति सनातनम् ॥**
+
+**Translation:** “Those devotees who have attained single-minded devotion to Puruṣottama enter the eternal God of a thousand rays.”
+
+Thus Bhagavān’s dharma, characterized by the exclusive devotion of the Kṛta age, is shown to bestow supreme liberation; and through this, the distinctive excellence of its qualified practitioners is also shown.
+
+Likewise:
+
+> **मया सृष्टः पुरा ब्रह्मा मद्यज्ञमयजत् स्वयम् ।  
+> ततस्तस्मै वरान् प्रीतो ददावहमनुत्तमान् ॥  
+> मत्पुत्रत्वं च कल्पादौ लोकाध्यक्षत्वमेव च ।  
+> एष माता पिता चैव युष्माकं च पितामहः ॥  
+> मयाऽनुशिष्टो भविता सर्वभूतवरप्रदः ।  
+> अस्यैव चानुजो रुद्रो ललाटाद् यः समुत्थितः ॥  
+> ब्रह्माऽनुशिष्टो भविता सोऽपि सर्ववरप्रदः ॥**
+
+**Translation:** “Formerly Brahmā was created by Me, and he himself performed My sacrifice. Then, being pleased with him, I granted him unsurpassed boons: that at the beginning of the kalpa he should be My son and the overseer of the worlds. He is indeed your mother, father, and grandsire. Instructed by Me, he will become the granter of boons to all beings. Rudra, his younger one, who arose from his forehead, will likewise be instructed by Brahmā and will become a granter of every boon.”
+
+And:
+
+> **सब्रह्मकाः सरुद्राश्च सेन्द्रा देवाः सहर्षिभिः ।  
+> अर्चयन्ति सुरश्रेष्ठं देवं नारायणं प्रभुम् ॥**
+
+**Translation:** “The gods together with Brahmā and Rudra, with Indra and the seers, worship Nārāyaṇa, the Lord, the supreme God among the gods.”
+
+By these and similar statements it is shown that the very Supreme Deity known from Vedānta is taught here as superior to all.
+
+The opening statement:
+
+> **वेदैश्चतुर्भिः सम्मितम् ॥**
+
+**Translation:** “It is in conformity with the four Vedas.”
+
+and the concluding statement:
+
+> **इदं महोपनिषदम् ॥**
+
+**Translation:** “This is the great Upaniṣad.”
+
+along with repetition and the other indicatory marks of purport, are all exhibited.
+
+Thus, with a view to this many-sided elaboration of the distinctive character of Bhagavān’s śāstra—through the absence of defects in the intention behind it, through the excellence of its place and time, its promulgators, speaker, hearers, the treatise itself, the dharma taught by it, the practitioners of that dharma, its result, and the Deity who is its object—the Bhāṣyakāra used the expression “by an extensive passage.”
+
+The same distinction from Pāśupata and other systems is also seen in the sāttvika *Śrī Varāha Purāṇa*, which was promulgated by Bhagavān and teaches Him. Following the *Mokṣadharma*, it establishes the authority of Pāñcarātra as equal to that of the Veda. Thus, in the sixty-eighth [chapter; **transcript reading: अष्टष्टितमे**], it is said:
+
+> **पौरुषं सूक्तमास्थाय ये यजन्ति द्विजास्तु माम् ।  
+> संहिताजपमास्थाय ते मां पश्यन्ति ब्राह्मणाः ॥  
+> अलाभे वेदमन्त्राणां पञ्चरात्रोदितेन हि ।  
+> मार्गेण मां प्रपद्यन्ते ते मां पश्यन्ति मानवाः ॥  
+> ब्राह्मणक्षत्रियविशां पञ्चरात्रं विधीयते ।  
+> शूद्रादीनां न तत् श्रोत्रपदवीमुपयास्यति ॥  
+> एवं मयोक्तं विप्रेन्द्र पुराकल्पे पुरातनम् ।  
+> पञ्चरात्रं सहस्राणां यदि कश्चिद् ग्रहीष्यति ॥  
+> कर्मक्षये च मां कश्चिद् यदि भक्तो भविष्यति ।  
+> तस्य वेदाः पञ्चरात्रं नित्यं हृदि वदिष्यति ॥  
+> वेदेन पञ्चरात्रेण भक्त्या यज्ञेन तु द्विजाः ।  
+> प्राप्योऽहं नान्यथा प्राप्यो वर्षलक्षैरपि द्विज ॥**
+
+**Translation:** “Those twice-born persons who worship Me by resorting to the Puruṣa-sūkta, and those Brāhmaṇas who resort to the recitation of the Saṃhitā, behold Me. When Vedic mantras are unavailable, human beings approach Me by the path taught in Pāñcarātra, and they behold Me. Pāñcarātra is prescribed for Brāhmaṇas, Kṣatriyas, and Vaiśyas; it is not to enter the path of hearing for Śūdras and the others. Thus, O best of Brāhmaṇas, this ancient Pāñcarātra was taught by Me in a former kalpa. If anyone should grasp [even one] among its thousands [of teachings], and, when his karma is exhausted, should become devoted to Me, the Vedas and Pāñcarātra will ever speak within his heart. By the Veda, by Pāñcarātra, by devotion, and by sacrifice, O twice-born one, I am attainable; in no other way am I attained, even in hundreds of thousands of years.”
+
+**[Conjectural reading:** the final words are badly corrupted in the transcript (*वर्षणक्षैरपि द्विब*); they have been restored contextually as *वर्षलक्षैरपि द्विज*. The immediately preceding phrase *पञ्चरात्रं सहस्राणां यदि कश्चिद् ग्रहीष्यति* is also textually uncertain, and the translation remains deliberately literal.]**
+
+Here, because an alternative between Vedic procedure and Pāñcarātra procedure is stated, equality with the Veda is taught. The qualification of the three Vedic classes—Brāhmaṇa, Kṣatriya, and Vaiśya, who possess Vedic eligibility—is stated, and the ineligibility of others is stated. The Veda and Pāñcarātra are also jointly presented as means to liberation.
+
+Further, by such statements as:
+
+> **त्वं च रुद्र महाबाहो मोहशास्त्राणि कारय ॥**
+
+**Translation:** “And you, O mighty-armed Rudra, compose the scriptures of delusion.”
+
+the other āgamas are said to have been produced for the purpose of delusion. The objections and their answers regarding this have already been explained at length earlier. From this too the distinction of Pāñcarātra from the other āgamas is established.
+
+An objection may be raised: “How can Pāñcarātra be wholly non-contradictory to the Veda, since it teaches the abandonment of the dharma of the three Vedas?”
+
+We reply by comparison with the Smṛtis of Manu and others. How are those Smṛtis regarded as conforming to the Veda even though, in teaching the dharma of the fourth āśrama, they prescribe abandonment of the Agnihotra and other duties enjoined by the three Vedas? Because the fourth āśrama is itself prescribed by direct Śruti passages such as:
+
+> **यदहरेव विरजेत् तदहरेव प्रब्रजेत् ॥**
+
+**Translation:** “On the very day one becomes dispassionate, on that very day one should renounce.”
+
+Therefore the Smṛtis based upon those Śrutis are not opposed to the Veda.
+
+Exactly so in the present case. There is a direct Śruti passage in the underlying tradition of Pāñcarātra, transmitted in the transcript as:
+
+> **किं भोस्त्रयीधर्मेणासंयुक्तमिदं धर्मं जिज्ञासिता? ओं भो, जिज्ञासिते…**
+
+**Translation:** “What, sir, [is the relation] of this dharma to the dharma of the three Vedas? Is this dharma desired to be inquired into? — Om, sir, it is desired to be inquired into…”
+
+**[Transcript uncertain:** this Ekāyana passage is significantly corrupt in the transcript; only the contextual sense needed by the commentary is translated.]**
+
+Because the abandonment of a particular duty enjoined by the three Vedas is thus grounded in direct Śruti, Pāñcarātra statements founded upon it are not opposed to the Veda.
+
+One may ask: “How are the passages just cited themselves Vedic? And how are passages such as ‘On the very day one becomes dispassionate…’ Vedic?” If the answer is that the Jābāla Śruti and similar texts are recited in other regions, then exactly the same reasoning applies here. Just as the Jābāla, Bāṣkala, Mādhyandina, and other branches are established as Vedic because they are studied in other regions by many persons through an unbroken succession, so too [the Ekāyana branch is established].
+
+Its authorlessness follows by the very same reason: it is a text that ought to be remembered and transmitted, yet no human author of it is remembered. Moreover, just as the Taittirīya and other branches possess their own distinctive Kalpasūtras, the Ekāyana branch too possesses a distinctive Kalpasūtra. Its Vedic status is therefore beyond denial.
+
+Moreover, in the *Bhūmavidyā* it is heard:
+
+> **ऋग्वेदं भगवोऽध्येमि यजुर्वेदं सामवेदमाथर्वणं चतुर्थमितिहासपुराणं पञ्चमं वेदानां वेदं पित्र्यं राशिं दैवं निधिं वाकोवाक्यमेकायनं देवविद्यां ब्रह्मविद्यां क्षत्रविद्यां नक्षत्रविद्यां सर्पदेवजनविद्यामेतद् भगवोऽध्येमि ॥**
+
+**Translation:** “Revered sir, I study the Ṛgveda, the Yajurveda, the Sāmaveda, the Atharvaṇa as the fourth, Itihāsa and Purāṇa as the fifth Veda, the Veda of the Vedas, the ancestral lore, calculation, divine lore, treasure-lore, dialectics, Ekāyana, the science of the gods, Brahmavidyā, Kṣatravidyā, the science of the stars, and the lore of serpents and divine beings. All this, revered sir, I study.”
+
+**[The transcript of this well-known list contains several OCR corruptions; the Sanskrit above is normalized only where the intended reading is clear.]**
+
+From this hearing also, Vedic status is established for Ekāyana just as for Ṛgveda and the others.
+
+If one objects that, because Ekāyana is mentioned separately from Ṛgveda and the others, it cannot itself be Vedic, the objection fails. Separate mention is perfectly possible because of excellence, just as *Brahmavidyā* is separately mentioned—by the familiar principle according to which an eminent member may be separately specified even within a wider class.
+
+Here the word *Brahmavidyā* refers to the Upaniṣadic portion of the Veda, not merely to knowledge of Brahman, because [Nārada later] says that he is not a knower of the Self. Likewise, it is improper to ignore the established usage of the word *Ekāyana* and invent another meaning when there is no defeater of that established usage.
+
+As was already quoted:
+
+> **यं वाकेष्वनुवाकेषु निषत्सूपनिषत्सु च ।  
+> गृणन्ति सत्यधर्माणः सत्यं सत्येषु सामसु ॥**
+
+**Translation:** “Him whom those whose dharma is truth praise in the Vedic utterances, anuvākas, secret teachings and Upaniṣads—as the Truth among the true Sāmans.”
+
+From this *Bhārata* statement too its status as Śruti is understood.
+
+Likewise, in the Bhagavacchāstras its Vedic character is repeatedly taught. For example, in the *Śrī Kālottara*:
+
+> **ऋग्वेदं पूर्वदिग्भागे यजुर्वेदं तु दक्षिणे ।  
+> पश्चिमे सामवेदं स्यादथर्व चोत्तरे भवेत् ॥  
+> एकायनीयशाखोत्थमन्त्रान् सर्वासु दिक्षु च ।  
+> पाठयेत् पावनात् पश्चादग्निसंस्कारमारभेत् ॥**
+
+**Translation:** “He should recite the Ṛgveda in the eastern quarter, the Yajurveda in the south, the Sāmaveda in the west, and the Atharva in the north. In all directions he should recite the mantras arising from the Ekāyanīya branch. After the purification he should begin the consecration of the fire.”
+
+**[The compound around *पावनात् पश्चात्* is slightly uncertain in the transcript; the translation follows the evident ritual sequence.]**
+
+And there itself:
+
+> **ततः प्रीतमना नाथः साक्षात् स ब्रह्मसंज्ञितम् ।  
+> वेदमेकायनं ब्रह्म व्याकर्तुमकुतोभयम् ॥  
+> व्याजहार स सद्ब्रह्ममयं प्रणवमादितः ।  
+> तत्कारणत्वाद् वेदानां मूलसंज्ञा सनातनी ॥  
+> ततोऽन्यान्यपि दिव्यानि व्यापकान्युपदिष्टवान् ॥**
+
+**Translation:** “Then the Lord, pleased in mind and fearless, directly set forth for exposition the Brahman called the Ekāyana Veda. First He uttered the Praṇava, which consists of the true Brahman. Because it is the cause of the Vedas, it bears the eternal designation ‘root.’ Thereafter He taught other divine and all-pervading [mantras/teachings] as well.”
+
+There are many such statements in other Saṃhitās also. They are not written here for fear of excessive length.
+
+---
+
+**2.2.42.9**
+
+Likewise, another reason for recognizing a passage as Śruti is that a particular Vedic passage is amplified and explained by statements of Itihāsa and Purāṇa.
+
+For example, passages universally accepted as Śruti include:
+
+> **द्वे विद्ये वेदितव्ये…**
+
+**Translation:** “Two kinds of knowledge are to be known…”
+
+and:
+
+> **यत्तदद्रेश्यमग्राह्यमगोत्रमवर्णमचक्षुःश्रोत्रं तदपाणिपादं नित्यं विभुं सर्वगतं सुसूक्ष्मम्…**
+
+**Translation:** “That which is invisible, ungraspable, without lineage and without color, without eye or ear, without hands or feet, eternal, all-pervading, present everywhere, and exceedingly subtle…”
+
+These are seen to be amplified by passages such as:
+
+> **द्वे ब्रह्मणी वेदितव्ये शब्दब्रह्म परं च यत् ।  
+> शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति ॥**
+
+**Translation:** “Two Brahmans are to be known: the Brahman that is sound and that which is Supreme. One who is thoroughly grounded in the Brahman of sound attains the Supreme Brahman.”
+
+And:
+
+> **यत्तदव्यग्रमजरमचिन्त्यमजमव्ययम् ।  
+> अनिर्देश्यमरूपं च पाणिपादाद्यसंयुतम् ॥  
+> विभुं सर्वगतं नित्यं भूतयोनिमकारणम् ।  
+> व्याप्तं व्याप्यं यतः सर्वं यद् वै पश्यन्ति सूरयः ॥**
+
+**Translation:** “That which is undisturbed, undecaying, inconceivable, unborn and imperishable; indescribable, formless, and without hands, feet, and the like; all-pervading, present everywhere, eternal, the source of beings, itself without a cause; that from which all this is pervaded and made pervaded—this indeed the seers behold.”
+
+**[Transcript uncertain:** a few words in this verse are corrupt, especially the pair rendered “pervaded and made pervaded”; the translation follows the transmitted sense without forcing a stronger reconstruction.]**
+
+For amplification by Itihāsa and Purāṇa establishes a passage’s character as Śruti. In just this way, many statements of the Ekāyana branch are amplified by statements of the Purāṇas and Itihāsas.
+
+For example, there is the Śruti:
+
+> **सर्वज्ञः सर्वदर्शी सर्वेश्वरः सर्वशक्तिः समृद्धिमानेव [अवृद्धिरन्यूनः] आप्तो वशी स्वाधीनोऽनादिरनन्तो व्यपगतनिद्राभयक्रोधतन्द्रिर्व्यपगतेच्छातमःक्लमव्याधिर्निर्दोषो निरधिष्ठो निरवद्यः ॥**
+
+**Translation:** “He is omniscient, all-seeing, Lord of all, possessed of every power, perfectly endowed and lacking nothing, fulfilled, sovereign, independent, beginningless and endless; free from sleep, fear, anger, torpor, [base] desire, darkness, fatigue, and disease; without defect, without dependence upon another support, and faultless.”
+
+**[Transcript uncertain:** the words around *समृद्धिमानेव … अन्यून* are corrupt. The translation gives the meaning required by the surrounding list of perfections.]**
+
+This Śruti is amplified by Bhagavān Parāśara in words such as:
+
+> **सर्वज्ञः सर्वदृक् सर्वशक्तिर्ज्ञानबलर्द्धिमान् ।  
+> अन्यूनश्चाप्यवृद्धिश्च स्वाधीनोऽनादिमान् वशी ॥  
+> क्लमतन्द्रीभयक्रोधकामादिभिरसंयुतः ।  
+> निरवद्यः परः … निरधिष्ठोऽक्षरक्रमः ॥**
+
+**Translation:** “He is omniscient and all-seeing, possessed of every power and endowed with knowledge and strength; lacking nothing, not subject to increase [because already complete], independent, beginningless, and sovereign; untouched by fatigue, torpor, fear, anger, desire, and the like; faultless, supreme … not dependent upon another foundation, imperishable.”
+
+**[Transcript uncertain:** the final pāda is heavily damaged; only the recoverable sense is translated.]**
+
+And:
+
+> **एवमेव महाशब्दो मैत्रेय भगवानिति ॥**
+
+**Translation:** “In precisely this way, O Maitreya, the great word *Bhagavān* [is to be understood].”
+
+Further:
+
+> **परमब्रह्मभूतस्य वासुदेवस्य नान्यगः ।  
+> ज्ञानशक्तिबलैश्वर्यवीर्यतेजांस्यशेषतः ।  
+> भगवच्छब्दवाच्यानि विना हेयैर्गुणादिभिः ॥**
+
+**Translation:** “In Vāsudeva, who is the Supreme Brahman, knowledge, power, strength, lordship, vigor, and splendor exist without remainder; these are what the word *Bhagavān* denotes, together with complete freedom from qualities that are to be rejected.”
+
+By this it is understood that the following kind of Ekāyana statement has been amplified:
+
+> **सर्वज्ञः सर्वदर्शी सर्वेश्वरः सर्वशक्तिः समृद्धिमानेव निर्दोषो निरधिष्ठो निरवद्यः । ये भगवन्तं वासुदेवमेवं विदुस्त एव तं विदुः ॥**
+
+**Translation:** “He is omniscient, all-seeing, Lord of all, possessed of every power, perfectly endowed, without defect, without dependence on another support, and faultless. Those who thus know Bhagavān Vāsudeva—those alone truly know Him.”
+
+In both places one and the same understanding is conveyed: the word *Bhagavān*, whose application is grounded in complete opposition to all defects and possession of auspicious qualities, belongs uniquely to Vāsudeva.
+
+---
+</details>
 </details>
 
 ## परकीये व्याख्याने सूत्राक्षराननुगुणता – तद्विरोधश्च
@@ -1388,6 +2473,17 @@ It has been explained by others (like Śaṅkara) that these four aphorisms rela
 **वेदान्त-न्यायाभिधायीनी**ति - **वेदोपबृंहणाय चे**ति ।  
 अधीत-शाखार्थस्य संशय-विपर्ययादि-निरासको न्यायः,  
 अनधीत-शाखार्थैक-कण्ठ्येनाधीत-शाखार्थ-ज्ञानम् उपबृंहणम् इत्य् अर्थः ।
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+Even if that explanation is felt to be less than natural, its lack of naturalness is outweighed by the impropriety of the rival meaning. Where a meaning is untenable, the seeming naturalness of individual words accomplishes nothing. And that impropriety is recognized from its opposition to the sūtrakāra’s intention. This is why the commentator says “And it contradicts the intention of the sūtrakāra.”
+
+**The intention of the Sūtrakāra and the testimony of the Mahābhārata**
+
+With the words beginning “For thus ...” he explains how the rival explanation contradicts the sūtrakāra’s intention. “Reasoning” (*nyāya*) means that which removes doubt, erroneous apprehension and the like regarding the meaning of one’s own studied Vedic recension. “Elucidation” (*upabṛṃhaṇa*) means revealing the meaning of the recension one has studied in concordance with Vedic recensions that one has not studied. Because the composition of the sūtras and the composition of the *Mahābhārata* serve distinct purposes, there is no room to suggest that one of the two compositions by the sūtrakāra would be redundant. To indicate just this, the qualifying expression “which expounds the reasoning of Vedānta” is employed with reference to the sūtras, and the expression “and for the elucidation of the Veda” is also employed. To show that it would be improper to accept mutually contradictory meanings in the sūtras and the *Bhārata*, words establishing the identity of their author are employed: “The sūtrakāra, having expounded the sūtras, composed the *Bhārata-saṃhitā*.”
+
+“Through a great composition” means “in great detail.” “Having adopted the Pāñcarātra procedure”: the intention is that, if the sūtrakāra had regarded Pāñcarātra as invalid, his presenting its procedure in such great detail would have been inconsistent. What more need be said? The sūtrakāra explicitly declares the holy Pāñcarātra to possess even greater essentiality and authoritative force than the *Bhārata* he himself composed. He introduces this by “This, from the hundred ...”. [Editorial note: The supplied text gives only the opening lemma of the underlying quotation, not the entire verse.]
 </details>
 </details>
 
@@ -1460,6 +2556,11 @@ It has been explained by others (like Śaṅkara) that these four aphorisms rela
 **इदम् अनुत्तमं हितम्** - अपवर्ग-साधनम् इत्य् अर्थः ।  
 **अथर्वाङ्गिरसैः** - अथर्वणा अङ्गिरसा च दृष्टैर् अथर्व-वेद-प्रदेशैः ऋग्-आदि-शब्दैस् तत्-तद्-अर्थो ऽभिप्रेतः ।
 </details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+In that passage, “the churning rod of intelligence” (*mati-manthāna*) means a churning rod consisting of understanding. “Of bipeds” (*dvipadām*) means “of human beings.” “Āraṇyaka” means “Upaniṣad.” “This is *śreyas*” means that it teaches the means of obtaining worldly good. “This is Brahman” means that it teaches Brahman, the highest object of attainment. “This is the unsurpassed *hita*” means that it teaches the means to final release. “Favored by Ṛg, Yajus and Sāman” means that it teaches all the matters set forth by the Ṛgveda, Yajurveda and Sāmaveda. “And likewise by Atharvan and Aṅgiras” means that it teaches what is set forth by the Atharvaveda seen by Atharvan and Aṅgiras. [Editorial note: The source's compound **अथर्वाङ्गिरसैस्तथा** is explained by the commentator in this way; the transmission is somewhat compressed.]
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1511,6 +2612,40 @@ By the terms, 'Sāṅkhya' and 'Yoga', jñānayoga and karmayoga are meant, as s
 
 साङ्ख्य-योग-शब्दौ व्याचष्टे ।  
 **साङ्ख्ये**ति - कर्म-ज्ञान-योगोपेतम् इत्य् अर्थः ।
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.10**
+
+Likewise, there is the Śruti:
+
+> **नासिद्धस्य कृतमस्तीह किञ्चिन्नासंयतेष्विन्द्रियेष्वेव सिद्धिः ।  
+> न संयमोऽस्त्यपरित्यज्य कामान् कामत्यागो नान्तरेणाप्रमादम् ।  
+> अप्रमादो ज्ञानमयो ज्ञानं प्रकृतिसंहितम् ।  
+> प्रकृतौ कर्म सन्दध्यात् तदा नित्यं कृतं भवेत् ॥**
+
+**Translation:** “For one who is not perfected there is nothing here that has truly been accomplished, and there is no perfection while the senses remain uncontrolled. There is no self-restraint without abandoning desires, and no abandonment of desire without vigilance. Vigilance consists in knowledge; knowledge is joined to prakṛti. One should place action in prakṛti; then it becomes permanently accomplished.”
+
+**[Transcript uncertain:** the last two pādas contain OCR corruption, especially *प्रकृतिसंहितम्* and *प्रकृतौ कर्म सन्दध्यात्*. The translation is deliberately close to the surviving wording.]**
+
+This Śruti is amplified in the *Udyogaparvan*:
+
+> **नाकृतात्मा कृतात्मानं जातु विद्याज्जनार्दनम् ।  
+> आत्मनस्तु क्रियोपायो नान्यत्रेन्द्रियनिग्रहात् ॥  
+> इन्द्रियाणामुदीर्णानां कामत्यागोऽप्रमादतः ।  
+> अप्रमादो भैमसेन ज्ञानयोनिरसंशयम् ॥**
+
+**Translation:** “One whose self is unmastered can never know Janārdana, whose Self is perfect. The means for the discipline of oneself is nothing other than restraint of the senses. When the senses surge outward, desire is abandoned through vigilance. Vigilance, O son of Bhīma’s line, is without doubt the source of knowledge.”
+
+Thus, because meanings thought to be contradictory [to the Veda] are shown to have direct Śruti as their source, the distinctiveness of Śrī Pāñcarātra from Sāṅkhya and the other āgamas is established: Pāñcarātra is wholly non-contradictory to Śruti.
+
+---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+Likewise, to show that the sūtrakāra cannot have intended Pāñcarātra to lack validity, because he also says that all should worship Mādhava according to the procedure prescribed by the holy Pāñcarātra, he introduces another passage by “In the Bhīṣma-parvan also ...”. Thus, since in the *Bhārata* of his own composition the sūtrakāra teaches the authority of the holy Pāñcarātra, he could not have had even the slightest intention of teaching its invalidity in this *Śārīraka* scripture. He expresses this with “How, in this way ...”. The epithet “the foremost among knowers of the Veda” is used to indicate the absence of such an intention. The epithet beginning “known through Vedānta ...” indicates that Pāñcarātra is not such [a non-Vedic system]. Otherwise one would have to treat the author’s words as the ramblings of a madman.
 </details>
 </details>
 
@@ -1567,6 +2702,136 @@ But in passages like "The Sāṅkhya, the Yoga, the Pāñcharātra, the Vedas, t
 परिहरति - **नेती**ति ।  
 **यतस् तत्रापी**ति ।  
 साङ्ख्यादीनां वेदाविरुद्धांशे प्रामाण्यम्, कृत्स्नाविरुद्धस्य श्री-पञ्चरात्रस्य कार्त्स्न्येन प्रामाण्यम् इति न्यायम् अवतारयतीत्य् अर्थः ।
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.11**
+
+For this very reason, the claim that “the appearance of a contradictory meaning is caused by defects in the intentions of human authors who entered into the process of composing the treatise” is also untenable. Therefore the conclusion that “the contradictory portion is to be abandoned” cannot stand.
+
+Likewise, the following proposed equality is untenable: “In Sāṅkhya and the other āgamas, contradiction arose through defects in the intellects of later authors of the texts, whereas the four āgamas as originally taught by their first teachers nowhere conflict with the Veda.”
+
+For Bhagavān Vyāsa himself teaches both mutual differences among these systems and differences between their doctrines and the meaning of Śruti.
+
+Concerning the means to liberation it is said:
+
+> **प्रत्यक्षहेतवो योगाः साङ्ख्याः शास्त्रविनिश्चयाः ॥**
+
+**Translation:** “The Yogins ground [their path] in direct realization; the Sāṅkhyas determine [their path] through śāstra.”
+
+And:
+
+> **तुल्यं शौचं तयोर्ह्युक्तं दया भूतेषु चानघ ।  
+> व्रतानां धारणं तुल्यं दर्शनं न समं तयोः ॥**
+
+**Translation:** “Their purity is said to be equal, O sinless one, and so is their compassion toward beings. Their observance of vows is equal; but their vision is not the same.”
+
+And concerning reality it is said:
+
+> **बहवः पुरुषा राजन् साङ्ख्ययोगविचारिणाम् ।  
+> नैत इच्छन्ति पुरुषमेकं कुरुकुलोद्वह ॥**
+
+**Translation:** “O king, many among those who investigate Sāṅkhya and Yoga do not accept this single Puruṣa, O scion of the Kuru line.”
+
+Here a difference in the means is clearly seen: in one case liberation comes through direct realization, in the other through discrimination produced by śāstra. Likewise, failure to accept the Supreme Self as the material cause shows a difference from Vedānta.
+
+Vyāsa is not speaking here merely about the opinions of some recent authors of texts.
+
+---
+
+**2.2.42.12**
+
+An objection is raised. In the *Mokṣadharma* it is said:
+
+> **एवं तत्त्वमिदं कृत्स्नं साङ्ख्यानां विदितात्मनाम् ।  
+> यदुक्तं यतिभिर्मुख्यैः कपिलादिभिरीश्वरैः ॥  
+> यस्मिन् न विभ्रमाः केचिद् दृश्यन्ते मनुजर्षभ ।  
+> गुणाश्च यस्मिन् बहवो दोषहानिश्च केवला ॥**
+
+**Translation:** “Thus this entire doctrine of the Sāṅkhyas who know the Self has been taught by the foremost ascetics, by masters such as Kapila. In it, O best of men, no errors are seen; in it are many excellences and only the removal of defects.”
+
+Thus the doctrine of Kapila and the others is said to be free from error and endowed with excellences.
+
+Likewise, after saying:
+
+> **निष्ठा नारायणः ॥**
+
+**Translation:** “Nārāyaṇa is the final foundation.”
+
+the text says:
+
+> **तमेवं शास्त्रकर्तारः प्रवदन्ति मनीषिणः ॥**
+
+**Translation:** “Thus do the wise authors of the śāstras proclaim Him.”
+
+This states that Nārāyaṇa is taught by Kapila and the other śāstrakāras. Therefore, the objection continues, the divergence from the meaning of Śruti must have been produced only by defects in later teachers.
+
+This does not follow. In the relevant places Bhagavān Vyāsa, speaking through the words of Bhīṣma, states the final conclusion according to his own doctrine. If the contradiction originated only with later teachers, the final conclusion ought instead to have been stated precisely according to the doctrine of Kapila and the other original teachers.
+
+The text first says:
+
+> **प्रत्यक्षहेतवो योगाः साङ्ख्याः शास्त्रविनिश्चयाः ॥**
+
+**Translation:** “The Yogins ground [their path] in direct realization; the Sāṅkhyas make their determination through śāstra.”
+
+Thus each path, as understood by its own adherents, is separately stated to be a means. But the final conclusion is then stated in terms of the two together:
+
+> **उभे चैते मते ज्ञाने नृपते शिष्टसम्मते ।  
+> अनुष्ठिते यथाशास्त्रं नयेतां परमां गतिम् ॥**
+
+**Translation:** “These two doctrines and forms of knowledge, O king, are approved by the learned. When both are practised according to śāstra, they lead to the supreme goal.”
+
+Thus the human end is established by the two when practised in conjunction.
+
+Likewise, after saying:
+
+> **नैत इच्छन्ति…**
+
+**Translation:** “They do not accept this…”
+
+and thereby stating that the Sāṅkhyas and Yogins do not accept the Supreme Self as the material cause, [Vyāsa] begins:
+
+> **बहूनां पुरुषाणां हि यथैका योनिरुच्यते ।  
+> तथा तं पुरुषं विश्वमाख्यास्यामि गुणातिगम् ॥**
+
+**Translation:** “Just as one source is spoken of for many persons, so I shall explain that universal Puruṣa who transcends the guṇas.”
+
+and ultimately states his own conclusion:
+
+> **समासतस्तु तद् व्यासः पुरुषैकात्म्यमुक्तवान् ॥**
+
+**Translation:** “In brief, Vyāsa taught the unity of the many persons through one Self.”
+
+**[Conjectural normalization:** the transcript is corrupt at this point (*त(य)द्वयास … उक्तवान्3*); the translation follows the explanation immediately supplied by the commentator.]**
+
+This is Vyāsa’s own conclusion, not the doctrine of Kapila, Hiraṇyagarbha, and the others.
+
+“Unity of the persons” means that the many persons are connected with one Self. By this it is taught that the Supreme Self, whose body is the universe, is the material cause of all.
+
+For Vyāsa himself explains what is intended by the expression “unity of the persons”:
+
+> **तवान्तरात्मा मम च ये चान्ये देहिसंज्ञिताः ।  
+> सर्वेषां साक्षिभूतोऽसौ न ग्राह्यः केनचित् क्वचित् ॥**
+
+**Translation:** “He is your Inner Self and Mine, and the Inner Self of all others designated as embodied beings. He is the witness of all and is not grasped by anyone anywhere.”
+
+Moreover, the passage had previously spoken of “many persons.” Therefore, because in the stage where the final conclusion is stated there is no attribution of that conclusion to the doctrine of Kapila and the others, a divergence of meaning among the respective āgamas cannot be avoided.
+
+---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+But, one may object, the *Mahābhārata* also speaks highly of Sāṃkhya and the other systems. Therefore the mere fact of praise does not prove that Pāñcarātra should be accepted; otherwise Sāṃkhya and the others too would have to be accepted. If it be said that they are not to be accepted because they are rejected in the present *Śārīraka* text, then the same kind of rejection might apply to Pāñcarātra as well, and it too would be unworthy of acceptance. Hence the sūtrakāra must have intended to deny the authority of Pāñcarātra as well. Such is the intended objection introduced by “But Sāṃkhya too ...”. He answers “No.”
+
+“[It] introduces a rule of reasoning”: the praise of Sāṃkhya and the others in the *Mahābhārata* was given with the intention that their authority is accepted insofar as they are not opposed to the Veda. In the same way, it is necessary to acknowledge the authority of Pāñcarātra in what is not opposed to the Veda. There is, however, this distinction: Sāṃkhya and the other systems teach matters opposed to the Veda as well, and therefore do not possess authority in their entirety. But Pāñcarātra, because it does not teach anything contrary to the Veda anywhere, possesses authority in its entirety. The occasional mistaken appearance of contradiction has already been removed. Accordingly, the sūtrakāra does intend that Sāṃkhya and the others be accepted in certain respects even here.
+
+Now, wishing to express his own understanding in support of what he has said, he unfolds the meaning of the question with the words “What are these ...?”. If the [various disciplines] are proposed as teaching one single reality, there will naturally be a desire to know which reality that is. Therefore the question “What is that one reality?” is asked. “Because alternatives are impossible in the nature of a real thing”: alternatives are observed and are appropriate in action according to differences of qualification, time and result, but not in the case of a thing itself. The very same thing cannot rightly be a donkey to one person and a buffalo to another.
+
+If, however, the [disciplines] are proposed as teaching different realities, there will be a desire to know which distinct valid means of knowledge to accept. Therefore the question is asked, “If only one valid means of knowledge is to be admitted, which one is it?” “Knowledges” means “means of knowledge.” “Different doctrines”: the sense is this—when you ask, “What are these?”, are you questioning the intentions of the authors of the respective works, or are you questioning the true condition of things? If it is the former, then these doctrines are indeed each established separately.
+
+“The expounder of Sāṃkhya”: here the intended statements are such as:
 </details>
 </details>
 
@@ -1685,6 +2950,151 @@ Giving a reply to this, he begins, "O, royal sage, learn these systems of knowle
 इत्य् एतानि वचनानि आरभ्य-शब्दोपात्तानि,  
 "पञ्चरात्रस्य कृत्स्नस्य वक्ता नारायणः स्वयम्" इति वक्तव्य-वक्तृ-विशेषण-द्वयं श्रूयते ।
 </details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.13**
+
+If so, one may ask, how can the statements that Kapila and the other śāstrakāras are free from error and that they teach Nārāyaṇa be reconciled?
+
+The answer is as follows. First ask: how could the statement of freedom from error be limited merely to the later authors? In the expression “by Kapila and the others,” the word “others” itself includes subsequent teachers.
+
+One may say that the word “others” refers only to Hiraṇyagarbha and other original teachers. That will not do. The text says:
+
+> **एवं तत्त्वमिदं कृत्स्नं साङ्ख्यानां विदितात्मनाम् ॥**
+
+**Translation:** “Thus this entire doctrine belongs to the Sāṅkhyas who know the Self.”
+
+then:
+
+> **यदुक्तं कपिलादिभिः ॥**
+
+**Translation:** “That which was taught by Kapila and the others.”
+
+and then:
+
+> **यस्मिन् न विभ्रमाः केचित् ॥**
+
+**Translation:** “In which no errors are found.”
+
+The relative pronoun “in which” refers back to the Sāṅkhya doctrine presently under discussion. Therefore the text asserts freedom from error even for Āsuri, Pañcaśikha, and others. It is consequently impossible to solve the problem merely by imputing error to the later teachers.
+
+It may then be suggested that in the statement:
+
+> **नैत इच्छन्ति ॥**
+
+**Translation:** “They do not accept this.”
+
+only contemporary logicians are intended. That too will not do, because it conflicts with the present-tense reference to those who “accept” or “do not accept” within the described Sāṅkhya-Yoga tradition.
+
+Nor can one say that even at that time there were merely bad dialecticians to whom the passage refers, because of the explicit designation “those who investigate Sāṅkhya and Yoga.”
+
+---
+
+**2.2.42.14**
+
+The expression “those who investigate Sāṅkhya and Yoga” cannot appropriately designate mere sophists. The demonstrative pronoun “these” refers precisely to the investigators of Sāṅkhya and Yoga.
+
+If the statement “they do not accept [this]” concerned only bad dialecticians, then in the final conclusion the identity of the efficient and material cause ought to have been stated as a doctrine taught by Kapila and Hiraṇyagarbha themselves. But it is not so stated.
+
+Therefore one cannot account for the divergence of doctrines by postulating later intermediate teachers.
+
+---
+
+**2.2.42.15**
+
+An objection remains. The scripture says:
+
+> **तमेव शास्त्रकर्तारः प्रवदन्ति ॥**
+
+**Translation:** “The authors of the śāstras proclaim Him alone.”
+
+and:
+
+> **यस्मिन् न विभ्रमाः केचित् ॥**
+
+**Translation:** “In which no errors are found.”
+
+If error is thus excluded in the original teachers by scripture, and if it is also impossible to explain the difference of doctrines as originating with later teachers, how can there be real contradiction of meaning, and how can the sūtrakāra refute it?
+
+We reply: we too ask how this is to be reconciled. Both sets of apparently conflicting statements require interpretation, and there is no difference between us in that respect.
+
+---
+
+**2.2.42.16**
+
+Suppose the following solution is proposed. Even speakers who are free from defects such as error may, on a particular occasion, fail to state matters lying beyond what they presently intend to teach, and they may use emphatic or hyperbolic praise (*ativāda*) in order to encourage the intended teaching—just as the faultless Veda does.
+
+The Veda does not, in a section devoted to the Darśa-Pūrṇamāsa sacrifices, praise the Vājapeya; nor does it, in a section devoted to ritual action, set out Brahman. Moreover, it sometimes speaks hyperbolically in praise of the matter it wishes to enjoin, as in:
+
+> **अक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवति ॥**
+
+**Translation:** “The merit of one who performs the Cāturmāsya sacrifices becomes inexhaustible.”
+
+and:
+
+> **न किरिन्द्र त्वदुत्तरो न ज्यायान् अस्ति वृत्रहन् ॥**
+
+**Translation:** “Surely, O Indra, there is none beyond you and none greater than you, O slayer of Vṛtra.”
+
+It does not follow from such passages that the Veda rejects other rites or other realities. Elsewhere the Veda itself teaches those other rites and other realities.
+
+In the same way, Kapila and the other teachers do not, on a given occasion, state more than what they specifically intend to teach, and they may speak emphatically about that intended matter.
+
+In the Sāṅkhya śāstra, only the discrimination of prakṛti, its products, and the principle of the puruṣa is intended. Therefore matters beyond these are not taught there, and a statement such as:
+
+> **नास्मात् परं किञ्चित् ॥**
+
+**Translation:** “There is nothing beyond this.”
+
+may function as emphatic overstatement.
+
+Likewise in Yoga, what is intended to be taught is Yoga beginning with yama and niyama and extending up to samādhi, together with Īśvara as the object of meditation there—Īśvara who is untouched by the defects of affliction, karma, and the like. Hence His status as material cause is not stated.
+
+It does not follow from this that the teachers of those systems reject Īśvara or reject His being the material cause. For elsewhere, in the dialogue of Kapila and Āsuri, the dialogue of Brahmā and Rudra, and similar works, Kapila, Hiraṇyagarbha, and the others themselves teach Īśvara and teach His status as the material cause of the universe.
+
+Nor do the mere omission of such matters and the occurrence of hyperbolic praise make Sāṅkhya and Yoga unworthy of respect. A very large part of those systems is useful; they can supply matters required for understanding and practising the teaching of Vedānta; and they were composed in conditions free from defects such as an intention to deceive.
+
+A grammar is not to be rejected merely because it does not teach the body of ritual action or Brahmavidyā. The same principle applies here.
+
+Thus there are persons, imagining themselves to be logicians, who through lack of broad learning do not know the real intention of those teachers and take a meaning grasped only at first sight to be the final and philosophically established meaning. Such persons are not capable of being brought under instruction. For their sake it is reasonable that the sūtrakāras, taking the Sāṅkhya āgamas according to their merely apparent meaning, should refute that meaning, since the Mīmāṃsā śāstra is structured through rigorous reasoning.
+
+The Itihāsas and Purāṇas, on the other hand, are principally works of instruction. Therefore it is appropriate for them, setting aside the harshness of dialectical refutation, to teach the meanings of Sāṅkhya and Yoga in a way that does not conflict with Kapila and the others teaching elsewhere that Brahman is the material cause of the world.
+
+The statement:
+
+> **तमेव शास्त्रकर्तारः प्रवदन्ति मनीषिणः ॥**
+
+**Translation:** “The wise authors of the śāstras proclaim Him alone.”
+
+then refers to the fact that in other works Kapila and the others teach the reality of the Supreme Self, His status as material cause of the universe, and so forth; and it gives this as a reason for determining the ultimate conclusion.
+
+Their freedom from error concerns the realities taught apart from such emphatic overstatement. In this way all the relevant statements can be reconciled.
+
+On this proposal, then, Sāṅkhya, Yoga, and Pāśupata would be alike in having authority only in part—that is, in their portions that do not conflict [with the Veda].
+
+---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+> **सांख्यस्य वक्ता कपिलः परमर्षिः स उच्यते ।**
+> **हिरण्यगर्भो योगस्य ... पाशुपतं शिवः ।**
+>
+> “The great sage Kapila is said to be the expounder of Sāṃkhya; Hiraṇyagarbha [is the expounder] of Yoga ... and Śiva [of] the Pāśupata [system].”
+
+[Editorial note: The transmitted middle words **मानं पाशुपतं शिवः** appear disturbed. The ellipsis marks the uncertain intervening wording, not an omitted argument in the translation.]
+
+“Avāntaratapāḥ” means Nārāyaṇa. “Teacher of the Vedas”: in the preceding instances it was said “the expounder” or “he spoke,” but in this case, instead of saying that, the word “teacher” is used. It thereby conveys that the Lord merely acts as teacher of the Veda, not as its author. Since this also indicates that the Veda is not a human composition, the commentator says “having declared the non-human authorship of the Vedas.”
+
+Next, taking the question as one concerning the actual nature of things, the proper answer is that all the systems have one and the same ultimate basis. With the words “To one speaking thus ...” he states what follows from the verse. He then directly adduces the very passage that establishes, as authoritative testimony, that all the systems ultimately rest upon Nārāyaṇa: “And this indeed he says ...”. “Final basis” (*niṣṭhā*) means the ground in which they culminate. The passage up to “is seen” is explained by the passage up to “is understood to be the final basis.” “These are mutually limbs of one another” is the expression to be explained. “Having become united” means united in the relation of principal and subsidiary.
+
+With the words “In this [scripture] ...”, he answers the question: if this is so, how can Sāṃkhya and the others be rejected in the present text? “Not the very nature of Yoga”: the purport is that Yoga, as consisting of *yama*, *niyama*, and the other members, is accepted here also. “And the nature of Paśupati”: the purport is that his essential nature is accepted insofar as he is understood to be a mode of Brahman.
+
+But, one might object, a statement beginning “Sāṃkhya, Yoga ...” explicitly says that Sāṃkhya and the others, just like the Veda and Pāñcarātra, are not to be refuted by reasoning. Since this seems to teach their authority, how can their invalidity be asserted? He replies with “Therefore Sāṃkhya ...” that the same explanation already given applies to this passage too. On examining the true nature of things, the authority of revelation assisted by reasoning establishes that the realities taught in those individual systems are modes of the Blessed Lord. Therefore there is no objection to admitting the existence of those realities themselves.
+
+This is exactly why it was said:
+</details>
 </details>
 
 ## वक्ता नारायणस्स्वयम् इत्यस्याशयाविष्कारः
@@ -1787,6 +3197,25 @@ Hence (he) says this also: "In all these systems, O best of kings, according to 
 
 न्यायानुगृहीत-वस्तु-परामर्श-स्वरूपम् आह - **अब्रह्मात्मकतये**ति ।
 </details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+> **निष्ठा नारायणः प्रभुः ।**
+>
+> “The final basis is the Lord Nārāyaṇa.”
+
+The great seer Vedavyāsa has said, “The final basis is the Lord Nārāyaṇa.” Its meaning is this: the established conclusion of Vedic knowers such as ourselves is that Nārāyaṇa alone is the principal object taught by all the systems, beginning with Sāṃkhya, and the ground in which they terminate. Therefore acceptance of any other [independent ultimate principle] is a fabrication of people of little knowledge. Precisely this supposition of something else is prohibited by the words:
+
+> **निष्ठा नारायणः प्रभुः ।**
+>
+> “The Lord Nārāyaṇa is the ultimate resting place.”
+
+It is also stated elsewhere:
+
+> **सर्वेषामपि तन्त्राणां निष्ठा नारायणः परः ।**
+>
+> “The supreme Nārāyaṇa is the final basis of all the tantras.”
+</details>
 </details>
 
 ## उक्तार्थस्य वचनान्तरेण विशदीकरणम्
@@ -1826,6 +3255,11 @@ Therefore, when Nārāyaṇa, who is to be known from the Vedānta and is the Su
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 ततः किम् इत्य् अत्राह - **अतो वेदान्त** इति ।
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+Furthermore, the statement:
 </details>
 </details>
 
@@ -1883,6 +3317,197 @@ Hence there alone it is said: "The Sāṅkhya-Yoga and the Vedāraṇyaka are me
 **एकी-भूतानी**त्य् अन्तेन - एकं पञ्चरात्रम् इत्यार्थम् एकत्वम् उक्तम्, एक-वचनान्तत्वात् ।  
 यद् वा **एकी-भूतानी**त्य् अनेनाङ्गाङ्गि-भाव-फलितार्थ उक्तः,  
 **एकं पञ्चरात्रम्** इति एक-पद-व्याख्यानम् ।
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
+
+**2.2.42.17**
+
+If so, we reply, because emphatic overstatement arises from a particular intention, and because the mental disposition that produces such a particular intention belongs to the sphere of the three guṇas, and because such overstatement is itself something that can be set aside, both a defect in the causal condition of the utterance and a defeating cognition with respect to that utterance would have to be admitted.
+
+In the Veda, however, there is no speaker [whose mental state could be defective], and there is no stronger independent statement outside it that could defeat it. Therefore neither of those two possibilities arises in the case of the Veda.
+
+In Pāñcarātra, moreover, not even a passage functioning as *arthavāda* is found to be opposed to the Veda. Thus the inequality between Sāṅkhya, Yoga, Pāśupata, and Pāñcarātra is impossible to deny.
+
+As for Pāśupata, even where some portion is non-contradictory it is not to be held in the highest regard by one who seeks liberation, because it does not contain a preponderance of material useful to such a seeker and because it is difficult to remove the opposition found in its principal teaching—an opposition involving confusion regarding higher and lower realities and a mixture with prohibited practices.
+
+Sāṅkhya and Yoga are different. Their failure to state a few matters is not a reason for rejecting them. One may discard only the portions of emphatic overstatement that create a superficial impression of conflict with the Veda, and then respect the useful remainder. Thus they are authoritative while being unauthoritative in part.
+
+Pāñcarātra is different again. It has no omitted portion of the relevant teaching; it contains no emphatic overstatement that produces the illusion of opposition to the Veda; and the matters imagined to be contradictory have been shown to have their basis in actually recited Śruti. Therefore, being wholly non-contradictory to the Veda, Pāñcarātra is authoritative in its entirety, just like the Veda.
+
+Accordingly, the conclusion of this adhikaraṇa exactly as stated by the Bhāṣyakāra is the more coherent one.
+
+---
+
+**2.2.42.18**
+
+Other interpreters explain the sūtra beginning with “knowledge and the rest” in another way.
+
+They say: if all [the four forms] are Vāsudevas because they possess the qualities beginning with knowledge, lordship, power, and so forth, even then the impossibility of origination is not removed. How so?
+
+It would be improper to regard the four—Vāsudeva and the others—as mutually and absolutely distinct, because there is no purpose in postulating a plurality of Lords.
+
+If it is said that they are four Vyūhas of one Lord, then, they argue, their origination is still impossible. Since all are admitted to possess the six divine qualities in full, they are equal; and where there is no superiority or distinction, a cause-and-effect relation cannot be established.
+
+They further say that a fixed number of four is impossible, because the whole universe, from Brahmā down to a blade of grass, is understood as a manifestation (*vyūha*) of Bhagavān.
+
+They then invoke the sūtra:
+
+> **विप्रतिषेधाच्च ॥**
+
+**Translation:** “And because of contradiction.”
+
+They cite statements such as:
+
+> **ज्ञानबलैश्वर्यशक्तिवीर्यतेजांसि गुणाः ॥**
+
+**Translation:** “Knowledge, strength, lordship, power, vigor, and splendor are the [six] qualities.”
+
+and:
+
+> **आत्मान एवैते भगवन्तो वासुदेवाः ॥**
+
+**Translation:** “These very selves are the Bhagavāns, the Vāsudevas.”
+
+They claim that a doctrine of this sort, involving an incoherent relation between qualities and possessors of qualities and also conflict with Śruti, is inconsistent.
+
+But the propriety of the Bhāṣya’s explanation of the word “knowledge and the rest” has already been shown above.
+
+Moreover, just as in such sūtras as:
+
+> **एकं वा संयोगरूपचोदनाख्याविशेषात् ॥**
+
+**Translation:** “Or it is one, because there is no difference in conjunction, form, injunction, and designation.”
+
+the word *vā* indicates the established conclusion, so too here. It is therefore inappropriate to interpret the expression “there is no rejection of that” as meaning merely that “the impossibility of origination is not rejected.”
+
+One may object: “But the pronoun *tad* (‘that’) refers to what is under immediate discussion. What is under discussion is the impossibility of origination, not the authority of Pāñcarātra.” No. If the first two sūtras present the prima facie denial of authority, then the word *vā*, signaling a reversal of position, brings the authority of the text before the mind. That mentally present authority can appropriately be referred to by the pronoun *tad*.
+
+Alternatively, the Pāñcarātra śāstra that is being examined is itself already present to the mind, since something not cognitively present cannot be examined. Therefore the pronoun “that” can refer to the cognitively present śāstra. When the sūtra says “there is no rejection of that,” the resulting meaning is that its authority is not rejected. The Bhāṣya therefore states the resultant sense, and there is no awkwardness whatever.
+
+Nor is an absolute difference among the four intended.
+
+The objection that origination is impossible because, in the case of a single Vyūha, cause and effect would possess no distinguishing superiority is also unsound. Distinguishing features certainly exist, in the form of particular bodily configurations and particular functions associated with each manifestation.
+
+If by a required distinction between cause and effect you mean the distinctive causal efficacy that belongs to each, then that distinction is indeed present. If you demand some further kind of superiority over and above that, no such difference is found even in familiar cases such as clay and pot or gold and ornament. Your proposed inference therefore lacks a universal concomitance and is merely a semblance of reasoning.
+
+One may then ask: “If all the forms possess the six divine qualities in full, what accounts for the orderly differentiation of their functions?” We answer: the freedom of Īśvara itself.
+
+The Lord is eternally omniscient and omnipotent; yet creation, dissolution, and the other cosmic functions occur at particular times. That temporal ordering is due to His freedom. The same principle applies here.
+
+Nor is it coherent to say that the fixed number four is destroyed because the entire universe is a Vyūha of the Lord. Individual selves (*kṣetrajñas*) who are subject to karma cannot themselves be Vyūhas of Īśvara, who is not subject to karma.
+
+If one objects that Nṛsiṃha, Vāmana, and other divine forms already destroy the fixed number four, the answer is no: they belong to the category of Vibhavas.
+
+When the word *vyūha* is used in the broad sense of “a manifestation or portion of Bhagavān,” no restriction to four is intended, and hence no unwanted consequence follows. When the word *vyūha* is used in its technical sense of a particular manifestation delimited by a particular function, the restriction to four is perfectly coherent.
+
+Therefore the attempt to force numerical irregularity arises only from ignorance of the meaning of *vyūha* established in the śāstra.
+
+The alleged contradiction involved in distinguishing quality and possessor of quality is likewise merely an expansion of the critic’s own misunderstanding, because the śāstra does not teach that a quality itself becomes a separate possessor of qualities.
+
+---
+
+**2.2.42.19**
+
+If, in some place, words such as “knowledge” are seen to be in grammatical co-reference with Vāsudeva and the other divine forms, there is no defect there either. Such usage is possible because those forms are characterized essentially by those qualities—just as words such as “knowledge” and “bliss” stand in co-reference with the Supreme Brahman in Śruti.
+
+Otherwise even Śruti passages such as:
+
+> **यः सर्वज्ञः सर्ववित् ॥**
+
+**Translation:** “He who is omniscient and all-knowing.”
+
+and:
+
+> **सत्यं ज्ञानम्… ॥**
+
+**Translation:** “Reality, knowledge…”
+
+would themselves incur unauthoritativeness merely because an apparent contradiction could be imagined at first sight.
+
+The objections concerning censure of the Veda and similar matters have already been answered. Therefore conflict with Śruti has not been established.
+
+Hence the interpretation proposed by those other commentators is untenable.
+
+---
+
+**2.2.42.20**
+
+Still others explain the adhikaraṇa in the following manner.
+
+In the preceding adhikaraṇas, they say, both the argumentative supports of the rival theorists and external āgamas not accepted by the learned were refuted. Here, by contrast, four āgamas accepted by the learned are examined: Sāṅkhya, Yoga, Pāśupata, and Pāñcarātra.
+
+They appeal to statements such as:
+
+> **अलाभे वेदमन्त्राणां पञ्चरात्रोदितेन हि… ॥**
+
+**Translation:** “When Vedic mantras are unavailable, [one proceeds] by the path taught in Pāñcarātra…”
+
+and to the chapter of the *Mahābhārata* that determines the final foundation (*niṣṭhā*), and infer from these that all four systems are accepted by the learned.
+
+They then formulate the prima facie view as follows. Hiraṇyagarbha and the others are by nature omniscient divine beings belonging to the Vedic order and are portions of Īśvara. Therefore the Sāṅkhya, Yoga, and similar āgamas, being rooted in divine knowledge, remain authoritative even where they conflict with the Veda.
+
+The reply, according to these interpreters, is that although those divine promulgators are omniscient and teach reality, other human persons also entered into the composition and transmission of the texts. In such persons ignorance, attachment, aversion, and other defects are possible. Therefore there is room for corruption. Consequently, the portions conforming to the Veda are authoritative, while the portions contradicting the Veda are unauthoritative.
+
+---
+
+**2.2.42.21**
+
+According to this view, the sūtrakāra takes up Pāñcarātra merely as an example in order to establish that all four āgamas must ultimately conform to the Veda.
+
+They construe the sūtra:
+
+> **विज्ञानादिभावे वा तदप्रतिषेधः ॥**
+
+**Translation:** “Or, when [there is] knowledge and the rest, there is no rejection of that.”
+
+as follows: in Saṅkarṣaṇa and the other forms there is merely a differentiation according to the manifestation or non-manifestation of the six qualities beginning with knowledge; there is no real birth. Those forms are the presiding deities of the individual self, mind, and ego.
+
+If so, they say, that doctrine is not rejected, because it contains no contradiction. What is rejected is only what conflicts with Śruti.
+
+They then read:
+
+> **विप्रतिषेधाच्च ॥**
+
+**Translation:** “And because of contradiction.”
+
+as teaching the general maxim: all doctrinal systems must follow the Veda; otherwise the four systems would mutually contradict one another.
+
+This is how they explain it.
+
+---
+
+**2.2.42.22**
+
+Our reply is as follows.
+
+The syntactic force of the sūtra:
+
+> **विप्रतिषेधाच्च ॥**
+
+**Translation:** “And because of express rejection/contradiction.”
+
+is natural only when it is taken to support the non-rejection of Pāñcarātra already stated by the words “there is no rejection of that.”
+
+By contrast, supplying an additional proposition invented from one’s own understanding—“All systems must follow the Veda”—does not enter the mind of those who attend to the straightforward bedding and structure of the text.
+
+The substance of the proposed interpretation must also be examined.
+
+Already in the Smṛti section, the sūtra:
+
+> **नान्यस्मृत्यनवकाशदोषप्रसङ्गात् ॥**
+
+**Translation:** “Because otherwise the defect would arise of leaving no scope for another Smṛti.”
+
+has established the weakness of Sāṅkhya Smṛti where it conflicts with the Smṛtis of Manu and others. How, then, could a fresh doubt arise here that Sāṅkhya and similar Smṛtis might remain authoritative even when they conflict directly with Śruti?
+
+Nor is it coherent to say that Pāñcarātra alone was examined merely as a representative example for all four āgamas. In the case of Sāṅkhya, Vaiśeṣika, Buddhist doctrine, and other systems, the sūtrakāra did not refute one selected position merely as a representative for all the rest. Separate adhikaraṇas were composed there because the arguments requiring refutation were different and the refutations themselves were different.
+
+Likewise here, the origination of the individual self and the like is not taught in all the other āgamas. Therefore one cannot reject the authority of those other systems by means of the impossibility of such origination.
+
+If one replies that the argument from conflict with Śruti rejects them all at once, that also fails. The word *vipratiṣedha* in the sūtra is syntactically connected with the preceding phrase “there is no rejection of that.” It therefore does not establish a general rejection of the strength of all āgamas.
+
+---
 </details>
 </details>
 
@@ -2513,1357 +4138,8 @@ Hence it has been stated: "The Sāṅkhya, the Yoga, the Pāñcharātra, the Ved
 यतः पञ्चरात्रस्य वेद-वेदान्त-तद्-अविरुद्ध-प्रबन्धान्तरार्थ-प्रतिपादकतया कार्त्स्न्येन प्रमाणत्वम्,  
 अत एव, "पञ्चरात्रे ऽपि विरुद्धांशस् त्याज्यः" इति सिद्धान्तो ऽप्य् अनुपपन्नः ॥
 </details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**इति श्री-शारीरक-मीमांसा-भाष्ये उत्पत्त्य्-असम्भवाधिकरणम् ॥ ८ ॥**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-**इति श्रीशारीरकमीमांसाभाष्ये उत्पत्त्यसम्भवाधिकरणम्॥८॥**
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-॥ इति उत्पत्त्य्-असम्भवाधिकरणम् ॥
-</details>
-</details>
-
-## पाञ्चरात्राधिकरणम्
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-**इति श्री-भगवद्-रामानुज-विरचिते शारीरक-मीमांसा-भाष्ये द्वितीयस्याध्यायस्य द्वितीयः पादः ॥ २ ॥**
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>अनुवादाः</summary>
-
-<details><summary>ललित-कृष्णः</summary>
-
-द्वितीय अध्याय का द्वितीय पाद समाप्त।
-</details>
-</details>
-
-<details><summary>मूलम्</summary>
-
-**इति श्रीभगवद्रामानुजविरचिते शारीरकमीमांसाभाष्ये द्वितीयस्याध्यायस्य द्वितीयःपादः॥२॥**
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-इति उत्पत्त्य्-असंभवाधिकरणम् - 8 इति हरित-कुल-तिलक-वाग्विजयि-सूनुना  
-श्री-रङ्गराज-दिव्याज्ञा-लब्ध-वेद-व्यासापर-नामधेयेन  
-श्रीमद्-वरदाचार्य-पाद-सेवा-समधिगत-श्री-भगवद्-रामानुज-विरचित-शारीरक-मीमांसा-भाष्य-हृदयेन  
-श्री-सुदर्शन-सूरिणा विलिखितायां श्रुत-प्रदीपिकायां द्वितीयस्याध्यायस्य द्वितीयः पादः ॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-इति श्री-हारीत-कुल-तिलक-वाग्विजयि-सूनुना  
-श्री-रङ्गराज-दिव्याज्ञा-लब्ध-वेद-व्यासापर-नामधेयेन  
-श्रीमद्-वरदाचार्य-पाद-सेवा-समधिगत-भगवद्-रामानुज-विरचित-शारीरक-मीमांसा-भाष्य-हृदयेन  
-श्री-सुदर्शन-सूरिणा विलिखितायां श्रुत-प्रकाशिकायां द्वितीयस्याध्यायस्य द्वितीयः पादः ॥
-
-श्रीमते वात्स्य-वरदार्य-महादेशिकाय नमः समुदित-सूत्र-संख्या 216 समुदिताधिकरण-संख्या 43
-</details>
 
 <details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
-
-**Śrutaprakāśikā — Pāñcarātra Adhikaraṇa**
-
-**Complete English Translation of the Uploaded Transcript**
-
-**Text translated:** *Śrutaprakāśikā*, Brahma-sūtra 2.2.39–42, the discussion of the authority of Śrī Pāñcarātra.
-
-**Editorial principles**
-
-- The translation is **unabridged**: the argumentative prose, objections, replies, cross-references, and quotations are retained in sequence.
-- For a sūtra, verse, or other quotation/citation actually given in Sanskrit in the transcript, the order is **Sanskrit mūla in Devanāgarī → English translation → continuation of the commentary**.
-- Obvious OCR noise (for example doubled consonants, missing spaces, or malformed punctuation) is normalized where the intended reading is certain. Where the restoration affects the meaning or remains uncertain, it is explicitly marked **[Conjectural reading]** or **[Transcript uncertain]**.
-- The translation intentionally stays close to the Sanskrit and avoids expanding technical expressions beyond what the text itself says.
-
----
-
-**2.2.39.1**
-
-**Sūtra**
-
-> **॥ उत्पत्त्यसम्भवात् ॥**
-
-**Translation:** “Because origination is impossible.”
-
-The internal connection [with the preceding topic] is stated by the words “Kapila and the others.” The expression “it is suspected” gives the purport of the two sūtras presenting the *pūrvapakṣa*; the expression “it is refuted” gives the purport of the two sūtras presenting the established conclusion (*siddhānta*). This is the division.
-
-Is Pāñcarātra, like Sāṅkhya and the other systems, authoritative only in some respect, or is it authoritative in its entirety? Does it conflict with Śruti somewhere, or does it nowhere conflict with Śruti? Is the origination of the individual self and the like intended here, or is it not? Are the words “Saṅkarṣaṇa,” “Pradyumna,” and so forth stated as qualifiers of the words “individual self” and so forth, or are the words “individual self” and so forth stated as qualifiers of “Saṅkarṣaṇa” and the other names?
-
----
-
-**2.2.39.2**
-
-If the words “Saṅkarṣaṇa” and so forth qualify the words “individual self” and so forth, then the origination of the individual self and the like would be intended. Since in that case there would be conflict with Śruti, only the non-conflicting portion would be authoritative, and only that portion of the teaching would be fit to be accepted.
-
-But if the words “individual self” and so forth qualify the words “Saṅkarṣaṇa” and so forth, then the origination of the individual self and the like is not intended. Since there is then no conflict with Śruti anywhere, the text is authoritative in its entirety and is therefore to be accepted in its entirety by those who seek the highest good.
-
-To the question, “How is the objection raised?”, [the Bhāṣya] says, “There, thus…”. The passage beginning “from the Supreme Cause…” is a Pāñcarātra text. Thus [ends the explanation of sūtra] 39.
-
----
-
-**2.2.40.1**
-
-**Sūtra**
-
-> **न च कर्त्तुः करणम् ॥**
-
-**Translation:** “And the instrument cannot originate from the agent.”
-
-The “agent” is the individual self (*jīva*). Thus [sūtra] 40.
-
----
-
-**2.2.41.1**
-
-**Sūtra**
-
-> **विज्ञानादिभावे वा तदप्रतिषेधः ॥**
-
-**Translation:** “Or, when [the expressions are understood as referring to] knowledge and the like, there is no rejection of it.”
-
-[The commentator] shows that this is a sūtra stating the established conclusion. “Because of the word *vā* (‘or’)” means that it is like the usages:
-
-> **अपि वा कर्तृसामान्यात्**
-
-**Translation:** “Or rather, because the agent is common [to both].”
-
-and:
-
-> **एकं वा संयोगरूपचोदनाख्याविशेषात्**
-
-**Translation:** “Or [it is] one, because there is no distinction in conjunction, form, injunction, and designation.”
-
-This is the intention.
-
-The expression “*vijñāna* and the rest” is explained as “knowledge and what begins with it.” From the indicatory force of the mantra referring to Him as one whose very nature is consciousness, and from the statement:
-
-> **भगवान् वासुदेवः परा प्रकृतिः**
-
-**Translation:** “The Blessed Lord Vāsudeva is the supreme nature.”
-
-Vāsudeva is taught as being of the nature of knowledge and as the Supreme Cause. Therefore the term “knowledge and the rest” recalls Bhagavān Vāsudeva Himself.
-
-If instead one construes the expression as “the presence of the qualities knowledge, lordship, and so forth,” then the identity of Saṅkarṣaṇa and the others with Vāsudeva would have to be reached only by implication. A construction that follows the direct wording is preferable even to that. Moreover, in order to indicate the unanimity of the Vedānta passages that teach Brahman—whose nature is knowledge—as the Supreme Cause, [the Bhāṣya] explains the expression as “knowledge and the rest,” with such passages as:
-
-> **सत्यं ज्ञानमनन्तं ब्रह्म ॥**
-
-**Translation:** “Brahman is reality, knowledge, and infinite.”
-
-> **तस्माद् वा एतस्मादात्मन आकाशः सम्भूतः ॥**
-
-**Translation:** “From this very Self, indeed, space came into being.”
-
-> **यतो वा इमानि भूतानि जायन्ते ॥**
-
-**Translation:** “From whom, indeed, these beings are born.”
-
-By the passage beginning with “Saṅkarṣaṇa…,” the sentence-meaning of the sūtra is stated.
-
-But who are Saṅkarṣaṇa and the others? How are they the Supreme Brahman? And how could there be an origination of Brahman? Or how is the authority of this śāstra established? In answer to these questions [the Bhāṣya] says, “What is meant is this…”.
-
-The passage beginning “in the Bhāgavata [teaching]…” is to be understood as follows. The statement beginning with “as something to be performed…” is intended to explain the derivation or significance of the word *āgama*. “By their own designations” means “by the respective names of the Vyūhas, accompanied by the word *namaḥ* and the like.”
-
-The verse means that the scripture is called an *āgama* because, in an ordered succession, it teaches the entities that are to be worshipped. By the statement:
-
-> **चातुरात्म्यमुपास्यते**
-
-**Translation:** “The fourfold Self is worshipped.”
-
-it is shown that the fourfold manifestation beginning with Saṅkarṣaṇa is to be resorted to [as an object of worship].
-
----
-
-**2.2.41.2**
-
-How are Saṅkarṣaṇa and the others the Supreme Brahman? In answer [the Bhāṣya] says, “And that…”. Since the śāstra devoted to the worship of the fourfold Self is seen to be devoted to the worship of the Supreme Brahman called Vāsudeva, it is established that this fourfoldness belongs to Vāsudeva Himself.
-
-One might object: “Why worship Saṅkarṣaṇa and the others? Worship of Vāsudeva is itself the means to the state of liberation. Further, the scripture does not teach only the worship of the fourfold Self; it also teaches the worship of the Vibhavas and so forth.” In response, both in order to exclude the false conclusion that there is no relation [between these teachings] and in order to explain the expression “fourfold Self,” [the Bhāṣya] continues.
-
-In “that indeed…”, the two words *sūkṣma* (“subtle”) and *para* (“supreme”) have one and the same meaning. To the question “What are the Vibhavas and the rest?”, it says, “The Vibhava indeed…”. “The fourfold Vyūha” means “that which is divided into four.”
-
-For the stated meaning it gives an authority by saying, “As in the Pauṣkara [Saṃhitā]…”. The quotation beginning “because…” shows that the Supreme Brahman, called Vāsudeva, is the object to be attained. By the word “and so forth,” one is to understand the other statements in that same context concerning the worship of the Vyūhas and Vibhavas, the fruits of that worship, and so on.
-
-In order to show that there is not merely an absence of contradiction with Śruti, but actual conformity with it, the passage beginning:
-
-> **अजायमान…**
-
-**Translation:** “[He/it is] unborn…”
-
-is cited.
-
-[The Bhāṣya] then explains how co-reference with the words “individual self” and so forth is to be understood by saying, “There…”.
-
-Thus, a favorable contextual indication has been stated for taking Saṅkarṣaṇa and the others as the substantives qualified by the words “individual self” and so forth. Now an unfavorable indication is stated against taking the individual self and the rest as the substantives qualified by the names Saṅkarṣaṇa and so forth.
-
----
-
-**2.2.42.1**
-
-**Sūtra**
-
-> **विप्रतिषेधाच्च ॥**
-
-**Translation:** “And because of [their] express rejection [of that doctrine].”
-
-The word *vipratiṣedha* may mean a special prohibition or a prohibition occurring in various ways. Just as in the expression “one who has been especially ascertained by hearing from us” the prefix *vi-* has the sense “especially,” so too here. Or, just as in the statement “the attainment of welfare for the intellect is expressly rejected by those śāstras,” the word *vipratiṣedha* denotes rejection, so here too it has the sense of prohibition.
-
-Alternatively, *vipratiṣedha* may mean contradiction. With the intention that a statement asserting the origination of the individual self would contradict a śāstra that teaches the denial of the self’s origination, [the Bhāṣya] states the denial of the origination of the self—which would be the ground of that contradiction—by saying, “For it is expressly rejected…”.
-
-By saying “in all the Saṃhitās,” the special force of the prefix *vi-* in the word *vipratiṣedha* is intended.
-
-Suppose, however, that the origination of the individual self is indeed spoken of. Even then there would be no contradiction with Śruti, because origination of the individual self is also seen in Śruti. This is indicated by the phrase “birth, death, and so forth.”
-
-How, then, is that to be understood? [The Bhāṣya] says, “It will be explained.” The intended meaning is that what is called “origination” and “destruction” is the expansion and contraction of knowledge produced by conjunction with a body, which is the locus of the instruments and so forth. This will be explained later.
-
-[The Bhāṣya] concludes with “Therefore…”. Those who concluded that this śāstra was unauthoritative because it allegedly taught the origination of the individual self and the like would in fact have superimposed upon the śāstra, as intended, a meaning that it did not intend, and on that basis pronounced it unauthoritative. Therefore unauthoritativeness is a position to be raised by the *pūrvapakṣin*; it is not to be established as the final conclusion.
-
-For this reason, in order to refute the reason for unauthoritativeness asserted by the opponent—a reason not intended by the sūtra—[the Bhāṣya] restates it. In the passage beginning “And this…”, the words beginning “that too…” answer the phrase “not finding a settled conclusion” by temporarily accepting the meaning proposed by the opponent.
-
-Then, intending to give another meaning, [the Bhāṣya] first teaches that meaning through an illustration, with the words “Or else…”. It then applies the very same point to the matter illustrated by saying, “Thus…”.
-
-How is this understood? It says, “Later, [what is] known from Vedānta…”. It then states that Śrī Pāñcarātra has the nature of making the meaning of the Veda clear, by saying “Likewise…”, that is, “precisely in conformity with what has been stated.”
-
-The expression “without doubt anywhere” refers to a doubt of this form: “Is there or is there not, in branches [of the Veda] that I have not studied, something opposed to the meaning I have heard?” Alternatively, it means: “Among the meanings that have been apprehended, I do not know which is superior.”
-
----
-
-**2.2.42.2**
-
-The following is the verse that comes after the verses beginning “O Blessed Lord, the Vedas have been studied”:
-
-> **वेदान्तेषु यथासारं संगृह्य भगवान् हरिः ।  
-> भक्तानुकम्पया विद्वान् सञ्चिक्षेप यथासुखम् ॥**
-
-**Translation:** “Bhagavān Hari, fully knowing, gathered the essential teaching contained in the Vedāntas and, out of compassion for His devotees, condensed it in an accessible form.”
-
-In the *Mokṣadharma* [it is said]:
-
-> **यं वाकेष्वनुवाकेषु निषत्सूपनिषत्सु च ।  
-> गृणन्ति सत्यधर्माणः सत्यं सत्येषु सामसु ॥**
-
-**Translation:** “Him whom those whose dharma is truth praise in the Vedic utterances, in the anuvākas, in the secret teachings and Upaniṣads—as the Truth among the true Sāmans.”
-
-And concerning the Ekāyana branch there is the statement in the *Pārameśvara*:
-
-> **महतो वेदवृक्षस्य मूलभूतो महानयम् ।  
-> स्कन्धभूता ऋगाद्यास्ते शाखाभूतास्तथा मुने ॥**
-
-**Translation:** “This great [Ekāyana] is the root of the great tree of the Veda. The Ṛg and the others are its trunks, and their branches are the subsidiary branches, O sage.”
-
-And other such passages are to be seen.
-
-An objection may be raised: “Why should this not, like the teaching of the Buddhists and others, have been composed for the purpose of deluding people? If it merely states the meaning of the Veda, then the Vedas themselves should be taught; what need is there to compose another treatise?” Wishing to remove this doubt, and intending the meaning of the statement beginning “Having gathered the essence in the Vedāntas…,” [the Bhāṣya] says, “Therefore that Bhagavān…”.
-
-“Therefore” means: because the meaning of the Veda is difficult to understand. The qualifiers beginning with “Bhagavān” are intended to exclude the suspicion that error, deception, and the like are possible in Him. Since by the word *Bhagavān* one intends one whose nature is wholly auspicious and opposed to every defect, one may ask what proves this. It therefore says, “He who is known through the Veda alone.”
-
-The word “alone” is used with the intention of blocking an inference such as “because He is a person, He must possess that defect,” since such an inference is contradicted by the very pramāṇa that establishes the subject in question.
-
-If one says, “That Brahman is not Vāsudeva,” [the Bhāṣya] answers by saying, “He who is denoted as the Supreme Brahman.” It then expresses the meaning established by the conventional force of the word *Bhagavān* by saying, “free from every defect…”. As a qualifier appropriate to the explanation that follows, it says, “whose will is true.”
-
-The word “devotees” is appropriate because of the statement:
-
-> **शुद्धभावं गतो भक्त्या शास्त्राद् वेद्मि जनार्दनम् ॥**
-
-**Translation:** “Having attained purity of disposition through devotion, I know Janārdana from the śāstra.”
-
-Thus devotion is a cause of correct knowledge of scripture.
-
-The Buddhist and similar śāstras were composed for the destruction of Asuras who, taking shelter in the Veda, oppressed people of sāttvika nature; they were composed for the protection of the sāttvikas in that way, but those teachings themselves are not instruments suitable for the protection [of devotees through true knowledge]. Therefore, since this present treatise was composed for the protection of devotees, there is not even the slightest trace of defect in it. This is the intention.
-
-To exclude the possibility of deception, [the Bhāṣya] uses the expression beginning “boundless…”, referring to the Lord’s boundless knowledge and capacity.
-
-If one objects, “The Vedas alone are sufficient; what need is there for Pāñcarātra?”, it answers by referring to the immeasurable śāstras differentiated as Ṛg, Yajus, Sāman, and Atharvan.
-
-The expression “consisting of injunction, explanatory praise, and mantra” means that everything concerning reality taught here is already taught in the Veda in explanatory passages, mantras, and the like.
-
-If one says, “It can simply be known by extraordinary forms of knowledge; what need is there for this text?”, the reply is introduced with the expression beginning “other than oneself…”. “Faultless” means: the defects found in Pāśupata and similar teachings are not found here.
-
-One may object: “But the Buddhist, Ārhata [Jaina], and similar teachings too were promulgated by Bhagavān. Why could this not be like those?” The answer is as follows. The purpose of an avatāra is both the destruction of the wicked and the protection of the good. In that framework, the promulgation of the Buddhist and similar systems is for the destruction of the wicked, whereas this teaching is for the protection of sādhus such as Nārada and Śāṇḍilya. This is the difference, for Nārada and the others are here the hearers of the teaching.
-
----
-
-**2.2.42.3**
-
-If one says that even the account of Nārada and the others as hearers was invented for deception, that will not do, because it would result in distrust everywhere. One could equally well suspect that the omnipotent Bhagavān proclaimed the Vedas to be authorless and so forth with an intention to deceive.
-
-Moreover, the very meanings taught in the Veda are heard thousands of times throughout Śrī Pāñcarātra. In the Buddhist and similar systems, on the contrary, one actually sees the repudiation of the authority of the Veda and the like.
-
-Further, in authoritative works one hears that the Buddha-āgamas and similar texts are to be abandoned because they conflict with Śruti. Nothing of that kind is said about Śrī Pāñcarātra. On the contrary, it is seen precisely as an elucidation of the essential meaning of Śruti.
-
-Thus, because it is undertaken for the protection of sāttvika persons such as Nārada and Śāṇḍilya; because it teaches many meanings enjoined by the Veda; because authoritative works themselves describe it as having been promulgated to make the meaning of the Veda easier to understand; because it teaches the meaning of Vedānta in a manner appropriate to its character as an elucidation of the Veda; and because excessive suspicion on this point would produce distrust even in the Veda—it follows that the thought of equating Śrī Pāñcarātra with the Buddhist āgamas and the like can never approach this śāstra. Those other āgamas were promulgated for the destruction of the wicked, teach matters opposed to Śruti, and are censured by other authoritative texts. This is the meaning.
-
-In this way the opponent’s alleged reason for denying the authority of Pāñcarātra has been refuted.
-
-Now [the commentator] restates the opponent’s interpretation of the sūtra and criticizes it. “As for the claim…” means that [the opponent must be interpreting] all four sūtras, not merely two sūtras. “Not in accordance with the actual words of the sūtras” means: it does not fit such words of the sūtras as *vā* and *tad-apratiṣedha*.
-
-In such statements as:
-
-> **अपि वा कर्तृसामान्यात् प्रमाणमनुमानं स्यात् ॥**
-
-**Translation:** “Or rather, because of the common agent, inference would be a means of knowledge.”
-
-and:
-
-> **एकं वा संयोगरूपचोदनाख्याविशेषात् ॥**
-
-**Translation:** “Or it is one, because there is no difference in conjunction, form, injunction, and designation.”
-
-the word *vā* is seen to indicate a reversal from the preceding alternative. Likewise, because the word *vipratiṣedha* occurs in proximity to *tad-apratiṣedha* and to the word *vā*, it too is to be understood in the sense of negation. This is the intention.
-
-[The commentator] then establishes that the opponent’s interpretation conflicts with the intention of the author of the sūtras, with the words “For thus…”. If this very meaning has already been stated by the sūtrakāra in the sūtras, one may ask why it is stated again in the *Mahābhārata*. The answer is that the purposes are different.
-
-The expression “which state the reasoning of Vedānta” is connected with the phrase “and for the amplification of the Veda.” The *nyāya* removes doubt, error, and the like concerning the meaning of the branch of the Veda that has been studied. *Upabṛṃhaṇa* (“amplification”) means the understanding of the meaning of the studied branch as being in one voice with the meaning of branches not studied.
-
-In the extensive passage beginning with “the householder…”, the expressions are to be understood thus: “This is *śreyas*” means “what is stated in this śāstra alone is the means to worldly prosperity”; “this is Brahman” means “what is taught here alone is the Supreme Brahman that is to be attained”; and “this is the unsurpassed good” means “this is the means to final release.”
-
-“Atharvāṅgirasa” refers to portions of the Atharvaveda seen by Atharvan and Aṅgiras. By the words “Ṛg” and so forth the corresponding contents of those Vedas are intended.
-
-The expressions “Sāṅkhya” and “Yoga” are then explained. “Sāṅkhya…” means a discipline endowed with karma-yoga and jñāna-yoga.
-
-The [commentator] now raises the objection that the mere fact of being praised in the *Mahābhārata* is inconclusive, with the words “But is it not…?”.
-
----
-
-**2.2.42.4**
-
-He answers, “No,” and continues, “because there also…”. The intention is to introduce the principle that Sāṅkhya and the other systems are authoritative in the portions that do not conflict with the Veda, whereas Śrī Pāñcarātra, none of which conflicts with the Veda, is authoritative in its entirety.
-
-He establishes this by the words “What, then, are these…?”. If [the systems] are intended to teach one and the same reality, then the inquiry concerns a particular object to be known. If they are intended to teach distinct realities, then the inquiry concerns which particular pramāṇa is to be relied upon.
-
-In matters of ritual practice, alternatives are possible according to differences in the qualified performer, time, and result, as in the statements:
-
-> **अतिरात्रं षोडशिनं गृह्णाति ।**
-
-**Translation:** “At the Atirātra he takes the Ṣoḍaśin [cup/rite].”
-
-> **उदिते जुहोति । अनुदिते जुहोति ।**
-
-**Translation:** “He offers after sunrise. He offers before sunrise.”
-
-> **व्रीहिभिर्यजेत । यवैर्यजेत ॥**
-
-**Translation:** “He should sacrifice with rice. He should sacrifice with barley.”
-
-But in the case of an already established real entity, one cannot say that mutually incompatible alternatives are equally possible. This is the intention.
-
-Concerning the phrase “these are [different] knowledges,” the point is: what have you asked about—the intention of the respective authors of the treatises, or the actual nature of reality? If you ask about the intention of the respective authors, then the doctrines indeed terminate in distinct standpoints. Hence the text says “these are knowledges.”
-
-The following statements are included by the introductory word [in the cited passage]:
-
-> **साङ्ख्यस्य वक्ता कपिलः परमर्षिरुदाहृतः ।  
-> हिरण्यगर्भो योगस्य वक्ता नान्यः पुरातनः ॥  
-> उमापतिः पशुपतिः श्रीकण्ठो ब्रह्मणः सुतः ।  
-> उक्तवानिदमव्यग्रं ज्ञानं पाशुपतं शिवः ॥**
-
-**Translation:** “Kapila, the supreme seer, is declared to be the teacher of Sāṅkhya. Hiraṇyagarbha, and no other ancient teacher, is the teacher of Yoga. Umāpati, Paśupati, Śrīkaṇṭha, the son of Brahmā—Śiva—steadfastly taught this Pāśupata knowledge.”
-
-But concerning Pāñcarātra, there is heard both a special teacher and a special qualification of that teacher:
-
-> **पञ्चरात्रस्य कृत्स्नस्य वक्ता नारायणः स्वयम् ॥**
-
-**Translation:** “The teacher of the whole Pāñcarātra is Nārāyaṇa Himself.”
-
-From these statements [the commentator] draws the conclusion with the words “For one who speaks thus…”. He then describes the nature of examining the object with the support of reasoning by the expression beginning “as not consisting of Brahman…”. He makes the point clearer with another statement beginning “Therefore…”.
-
-The two words “mutual limbs” and “one” are explained next.
-
----
-
-**2.2.42.5**
-
-Up to the word “having become one,” the expression “one” is explained. “One Pāñcarātra” means that unity is intended, since the word occurs in the singular. Alternatively, “having become one” expresses the resulting relation of principal and subsidiary parts, while “one Pāñcarātra” explains the single word “one.”
-
-What is the principal here? What do the subsidiary disciplines teach that is required by that principal? In which aspect is there such a requirement? And how does all of this become one Pāñcarātra? To these questions [the Bhāṣya] answers, “What is meant is this…”.
-
-If so, one may ask, why are those other systems refuted in the *Śārīraka*? The answer is introduced with “And in the Śārīraka…”. Since some statement may appear to teach the authority of all the systems such as Sāṅkhya, [the Bhāṣya] explains its meaning in order to remove that misunderstanding, beginning “Therefore…”. It gives the reason for the stated interpretation with the words “because of this unity of purpose…”.
-
-The passage does not merely refer to the respective āgamas; it also expressly refers to reasoning in the word:
-
-> **यथान्यायम्**
-
-**Translation:** “According to proper reasoning.”
-
-If the passage beginning “Sāṅkhya, Yoga…” had some other meaning, namely that it declared authority even for portions opposed to the Veda, then that very passage would itself become unauthoritative by the rule:
-
-> **विरोधे त्वनपेक्षं स्यात् ॥**
-
-**Translation:** “But where there is contradiction [with Śruti], [Smṛti] is to be disregarded.”
-
-For Sāṅkhya declares, for example, the killing involved in the Agnīṣomīya sacrifice and the like to be *adharma*. This is the intention.
-
----
-
-**2.2.42.6**
-
-If the cited passage were to establish the authority of works that teach meanings contradictory [to the Veda], the same passage itself would incur unauthoritativeness. Moreover, because of the unity of purport with such statements as:
-
-> **निष्ठा नारायणः ॥**
-
-**Translation:** “Nārāyaṇa is the final foundation/conclusion.”
-
-the passage beginning “Sāṅkhya, Yoga…” can only have the meaning already stated.
-
-One may object: “But non-contradictory material is also possible in Buddhist and similar works. Would that not oblige us to accept such portions of them as well?” No. In those systems, the denial of the Veda’s authority and other matters opposed to the Veda are deliberately taught. In Sāṅkhya and the like, on the other hand, the Veda itself is accepted. Therefore, in their case the non-contradictory portion is accepted. The meaning is exactly as stated above.
-
----
-
-**2.2.42.7**
-
-Here the Bhāṣyakāra has excluded equality with the other Tantras on three grounds: because his interpretation conforms to the intention of the sūtrakāra, because Pāñcarātra is wholly free from contradiction with the Veda, and because it accords with the actual wording of the sūtras.
-
-The intention of the sūtrakāra is known from the statements of the *Mokṣadharma*. For in that work the authority of Śrī Pāñcarātra is elaborated in many different ways.
-
-First it is said:
-
-> **गूढं मां प्रश्नविद् राजन् पृच्छसे त्वमिहानघ ।  
-> न ह्येष तर्कया शक्यं वक्तुं वर्षशतैरपि ॥  
-> ऋते देवप्रसादाद् वै राजन् ज्ञानागमेन वा ।  
-> गहनं ह्येतदाख्यानमाख्यातव्यं तवारिहन् ॥**
-
-**Translation:** “O sinless king, skilled in questioning, you ask me here a profound matter. It cannot be explained by mere reasoning even in a hundred years, O king, except through the grace of God or through the acquisition of revealed knowledge. This account is indeed profound; nevertheless it is to be explained to you, O subduer of foes.”
-
-And again:
-
-> **अवाच्यमेतद् वक्तव्यमात्मगुह्यं सनातनम् ॥**
-
-**Translation:** “This eternal secret concerning the Self, though not to be spoken [indiscriminately], is to be spoken [to the qualified hearer].”
-
-By these passages the matter asked about is shown to be a supreme secret, difficult to understand, and not to be communicated to the unqualified.
-
-It is also said:
-
-> **तेनैव प्रथिता ब्रह्ममर्यादा लोकभाविनी ॥**
-
-**Translation:** “By him alone was promulgated the Brahmanical ordinance that sustains the world.”
-
-Because the teaching is thus presented as having been promulgated for the welfare and maintenance of the world, its distinction from external, non-Vedic āgamas is shown.
-
-Again:
-
-> **तत्र प्रशासतो राज्यं धर्मेणामित्रघातिनः ।  
-> नानृता वाक् समभवन् मनो दुष्टं च नाभवत् ॥  
-> संस्थिते तु नृपे तस्मिन् शास्त्रमेतत् सनातनम् ।  
-> अन्तर्धास्यति तत् सत्यमेतद् वः कथितं मया ॥**
-
-**Translation:** “While that destroyer of enemies ruled the kingdom there according to dharma, no false speech arose and no corrupted thought came to be. But when that king has passed away, this eternal śāstra will disappear. This truth has been spoken to you by me.”
-
-Thus a distinctive feature is stated: the scripture manifests in a time when qualified persons are numerous and becomes concealed at a later time. Moreover, by speaking of manifestation and concealment, the text indicates that the body of meanings itself is beginningless, like the meaning of the Veda. This too distinguishes it from external āgamas.
-
-For those external āgamas are remembered as being of recent origin:
-
-> **उत्पद्यन्ते व्यथन्ते च यान्यतो यानि कानिचित् ।  
-> तान्यर्वाक्कालिकतया निष्फलान्यनृतानि च ॥**
-
-**Translation:** “Whatever teachings arise from here and there and later perish are, because they belong to a recent time, fruitless and untrue.”
-
-The place of promulgation too is stated as distinctive:
-
-> **वेदैश्चतुर्भिः सम्मितं कृतं मेरौ महागिरौ ॥**
-
-**Translation:** “It was composed on the great mountain Meru in conformity with the four Vedas.”
-
-Thus the teaching arose on Meru, a place crowded with sages who establish all sacred boundaries and norms.
-
-The character of those sages is described:
-
-> **एकाग्रमनसो दान्ता ऋषयः संयमे रताः ॥**
-
-**Translation:** “The sages were one-pointed in mind, self-controlled, and devoted to restraint.”
-
-And:
-
-> **दिव्यं वर्षसहस्रं वै सर्वे ते मुनयः समम् ॥**
-
-**Translation:** “All those sages [performed their discipline together] for a thousand divine years.”
-
-Further:
-
-> **नारायणानुशिष्टा हि तदा देवी सरस्वती ।  
-> विवेश तानृषीन् सर्वान् लोकानां हितकाम्यया ॥**
-
-**Translation:** “Then the goddess Sarasvatī, instructed by Nārāyaṇa and desiring the welfare of the worlds, entered all those sages.”
-
-And:
-
-> **तैरेकमतिभिर्भूत्वा यत् प्रोक्तं शास्त्रमुत्तमम् ॥**
-
-**Translation:** “That supreme śāstra was proclaimed by them after they had become of one mind.”
-
-Thus the virtues of the sages who promulgated it are shown: their possession of excellent qualities, the greatness of their austerity, their receiving Sarasvatī through Bhagavān’s grace, and the unanimity of many sages.
-
-Again:
-
-> **उशना बृहस्पतिश्चैव यदोत्पन्नौ भविष्यतः ।  
-> तदा प्रवक्ष्यतः शास्त्रं युष्मन्मतिभिरुद्धृतम् ॥**
-
-**Translation:** “When Uśanas and Bṛhaspati shall arise, they will then teach the śāstra that has been extracted through your understanding.”
-
-And:
-
-> **युष्मत्कृतमिदं शास्त्रं प्रजापालो वसुस्ततः ।  
-> बृहस्पतेः सकाशाद् वै प्राप्स्यते द्विजसत्तमाः ॥**
-
-**Translation:** “This śāstra composed by you will afterwards be received by the protector of the people, Vasu, from Bṛhaspati, O best of twice-born sages.”
-
-These passages show that it was embraced by eminent divine seers and received by an eminent disciple.
-
-The statements:
-
-> **वेदैश्चतुर्भिः सम्मितम् ॥**
-
-**Translation:** “It is in conformity with the four Vedas.”
-
-and:
-
-> **इदं महोपनिषदम् ॥**
-
-**Translation:** “This is the great Upaniṣad.”
-
-and:
-
-> **अत्र धर्मार्थकामाः हि मोक्षः पश्चाच्चिकीर्षितः ॥**
-
-**Translation:** “Here dharma, artha, and kāma are indeed taught, while liberation is the final end intended.”
-
-show that it is the essence of all the Vedas and Vedāntas; that, by the method of first making the medicine agreeable—like placing sweetness on the tongue—it teaches the three worldly aims; that liberation alone is its ultimate purpose; and that it is the unsurpassed means of good.
-
-It is further said:
-
-> **सर्वे प्रमाणं हि तथा यथैतच्छास्त्रमुत्तमम् ।  
-> भविष्यति प्रमाणं वै एतन्मदनुशासनम् ॥  
-> अस्मात् प्रवक्ष्यते धर्मान् मनुः स्वायम्भुवः स्वयम् ॥**
-
-**Translation:** “The [authoritative teachings] are indeed valid in accordance with this supreme śāstra. This instruction of Mine shall certainly be authoritative. From this, Svāyambhuva Manu himself will set forth the dharmas.”
-
-[The first pāda of this quotation is somewhat noisy in the transcript; the translation follows the sense presupposed by the commentary.]
-
-By this it is shown that Manu and the others draw upon this teaching; that it serves as an example for the authority of other treatises; that it is directly the command of Bhagavān without an intervening human author; and that Bhagavān Himself establishes its authority by saying, “It shall be authoritative.”
-
-Again, concerning the great king who was established in Pāñcarātra, it is said:
-
-> **तस्य यज्ञो महानासीदश्वमेधो महात्मनः ।  
-> बृहस्पतिरुपाध्यायस्तस्य होता बभूव ह ॥**
-
-**Translation:** “That great-souled king performed a great sacrifice, the Aśvamedha; Bṛhaspati was his preceptor and became the Hotṛ at that sacrifice.”
-
-Because Uparicara, though established in Pāñcarātra, is described as performing the Aśvamedha, the same performer is shown to carry out both Vedic and Pāñcarātra acts.
-
-It is also said:
-
-> **प्रीतस्ततो ह भगवान् देवदेवः पुरातनः ।  
-> साक्षात् तं दर्शयामास अदृश्योऽन्येन केनचित् ॥**
-
-**Translation:** “Then the ancient Bhagavān, the God of gods, being pleased, revealed Himself directly to him, though He was unseen by anyone else.”
-
-**[Conjectural reading:** the transcript has *प्रतिस्ततो*; the context clearly requires *प्रीतस्ततो*.]**
-
-This shows that the Vedic and Pāñcarātra rites have, without any intervening deity, the very same Supreme Deity as their object of worship.
-
-Again:
-
-> **अदृश्येन हृतो भागो देवेन हरिमेधसे ॥**
-
-**Translation:** “The sacrificial portion was taken by the invisible Deity for the Hari-directed sacrifice.”
-
-Because Bhagavān, who was invisible even to Bṛhaspati—the seer of all the deities—was nevertheless seen by Uparicara, a distinction in the qualification of the worshippers is shown.
-
-Through the account of Ekata, Dvita, and Trita, the text also supplies an indicatory mark of purport in the form of *arthavāda*.
-
-Thus it is said:
-
-> **मेरोरुत्तरभागे तु क्षीरोदस्यानुकूलतः ।  
-> स देशो यत्र नस्तप्तं तपः परमदारुणम् ॥**
-
-**Translation:** “On the northern side of Meru, adjoining the Ocean of Milk, lies that region where we practised exceedingly severe austerity.”
-
-And:
-
-> **[प्रकान्तिनः] ते पुरुषाः श्वेतद्वीपनिवासिनः ।  
-> गच्छध्वं तत्र मुनयस्तत्रात्मा मे प्रकाशितः ॥**
-
-**Translation:** “Those resplendent persons dwell in Śvetadvīpa. Go there, O sages; there My Self is manifest.”
-
-**[Transcript uncertain:** the first word is transmitted as *प्रकान्तिनः*; the translation follows the context, which requires a description of the radiant inhabitants of Śvetadvīpa.]**
-
-And:
-
-> **ततो नो दृष्टिविषयस्तदा प्रतिहतो भवेत् ॥**
-
-**Translation:** “Then, at that time, the range of our sight became obstructed.”
-
-And:
-
-> **व्रतावसानेऽस्य शुभान् नरान् न ददृशिमो वयम् ॥**
-
-**Translation:** “Even at the completion of that observance, we did not behold those auspicious men.”
-
-And:
-
-> **बलिः किलोपह्रियते तस्य देवस्य दैर्नरैः ।  
-> वयं तु तेजसा तस्य सहसा नष्टचेतसः ॥**
-
-**Translation:** “An offering, it is said, is presented to that Deity by divine men; but we, overwhelmed by His radiance, suddenly lost consciousness.”
-
-And:
-
-> **पुरुषाणां सहस्रेषु तेषु वै शुद्धयोनिषु ।  
-> अस्मान् न कश्चिन्मनसा चक्षुषा वाप्यपूजयत् ॥**
-
-**Translation:** “Among those thousands of men of pure birth, not one of them honored or even attended to us, either with the mind or with the eye.”
-
-Through these passages several things are shown: the attainability of the region inhabited by persons established in Bhagavān’s dharma; the fact that it is attainable only through great austerity; the difficulty that those devoted to other disciplines have in seeing persons established in that dharma; the fact that those persons become visible only through great austerity; their lack of regard for persons of lesser qualification; and, thereby, the inferiority of those other aspirants and the superiority of those established in Bhagavān’s dharma. Their greatness is further shown by Bhagavān Himself coming and granting them His vision.
-
-It is also said:
-
-> **एकश्च शब्दो विरतः श्रुतोऽस्माभिरुदीरितः ।  
-> आकाशं पूरयन् सर्वं शिक्षाक्षरसमन्वितः ॥**
-
-**Translation:** “We heard a single uttered sound, filling the whole sky and endowed with properly articulated syllables.”
-
-**[Transcript uncertain:** *विरतः* is retained from the transcript; the syntax may conceal an OCR corruption.]**
-
-Because even the hearing of a hymn to Bhagavān is here shown to be attainable through austerity, the excellence of Bhagavān’s dharma is indicated.
-
-Finally:
-
-> **दृष्टा वः पुरुषाः श्वेताः पञ्चेन्द्रियविवर्जिताः ।  
-> दृष्टो भवति देवेश एभिर्दृष्टैर्द्विजोत्तमाः ॥**
-
-**Translation:** “You have seen those white men who are beyond the five senses. By seeing them, O best of twice-born sages, the Lord of the gods has in effect been seen.”
-
-Thus seeing those persons is declared to be equivalent to seeing Bhagavān Himself.
-
----
-
-**2.2.42.8**
-
-That same exalted status is further taught in the passage:
-
-> **प्राप्य श्वेतं महाद्वीपं नारदो भगवानृषिः ।  
-> ददर्श तानेव नरान् श्वेतांश्चन्द्रप्रभान् शुभान् ॥  
-> पूजयामास शिरसा मनसा तैः सुपूजितः ॥**
-
-**Translation:** “Having reached the great white island, the blessed sage Nārada beheld those very men—white, auspicious, and shining like the moon. He honored them by bowing his head and in his mind, and was himself greatly honored by them.”
-
-**[Conjectural normalization:** the transcript’s *चान्द्रप्रमान् शुमान्* is read according to its evident sense as “moon-bright, auspicious.”]**
-
-And:
-
-> **न ह्येतद् ब्रह्मणां प्राप्तमीदृशं मम दर्शनम् ॥**
-
-**Translation:** “Not even the Brahmās have attained such a vision of Me.”
-
-Thus persons established in Bhagavān’s dharma are shown to be worthy of reverence even from the divine seer and to possess a greatness exceeding even that of Brahmā and others.
-
-It is also said:
-
-> **उवाच मधुरं भूयो गच्छ नारद मा चिरम् ।  
-> इमे ह्यनिन्द्रियाहारा मद्भक्ताश्चन्द्रवर्चसः ।  
-> एकाग्राश्चिन्तयेयुर्मां तेषां विघ्नो भवेदिति ॥**
-
-**Translation:** “He spoke sweetly again: ‘Go, Nārada; do not delay. These devotees of Mine, radiant like the moon, do not subsist upon the objects of the senses. They would meditate on Me with one-pointed minds; [your remaining here] would become an obstacle to them.’”
-
-By saying that even conversation with Nārada would constitute an obstacle for them, their greater proximity [to Bhagavān] even in comparison with Nārada is shown.
-
-Further:
-
-> **अहो हि दुरनुष्ठेयो मोक्षधर्मः सनातनः ।  
-> यं हित्वा देवताः सर्वा हव्यकव्यभुजोऽभवन् ॥  
-> नूनमेकान्तिधर्मोऽयं श्रेष्ठो नारायणप्रियः ।  
-> एकान्तिनो हि पुरुषा गच्छन्ति परमं पदम् ॥  
-> यद्येकान्तिभिराकीर्णं जगत् स्यात् कुरुनन्दन ।  
-> भवेत् कृतयुगप्राप्तिः ॥**
-
-**Translation:** “Ah! The eternal dharma of liberation is indeed difficult to practise. Abandoning it, all the deities became consumers of the sacrificial oblations offered to gods and ancestors. Surely this dharma of the single-minded devotee, dear to Nārāyaṇa, is supreme; for single-minded persons go to the highest state. If the world were filled with such single-minded devotees, O descendant of Kuru, the condition of the Kṛta age would be attained.”
-
-And:
-
-> **एकान्तभावोपगतास्ते भक्ताः पुरुषोत्तमम् ।  
-> ते सहस्रार्चिषं देवं प्रविशन्ति सनातनम् ॥**
-
-**Translation:** “Those devotees who have attained single-minded devotion to Puruṣottama enter the eternal God of a thousand rays.”
-
-Thus Bhagavān’s dharma, characterized by the exclusive devotion of the Kṛta age, is shown to bestow supreme liberation; and through this, the distinctive excellence of its qualified practitioners is also shown.
-
-Likewise:
-
-> **मया सृष्टः पुरा ब्रह्मा मद्यज्ञमयजत् स्वयम् ।  
-> ततस्तस्मै वरान् प्रीतो ददावहमनुत्तमान् ॥  
-> मत्पुत्रत्वं च कल्पादौ लोकाध्यक्षत्वमेव च ।  
-> एष माता पिता चैव युष्माकं च पितामहः ॥  
-> मयाऽनुशिष्टो भविता सर्वभूतवरप्रदः ।  
-> अस्यैव चानुजो रुद्रो ललाटाद् यः समुत्थितः ॥  
-> ब्रह्माऽनुशिष्टो भविता सोऽपि सर्ववरप्रदः ॥**
-
-**Translation:** “Formerly Brahmā was created by Me, and he himself performed My sacrifice. Then, being pleased with him, I granted him unsurpassed boons: that at the beginning of the kalpa he should be My son and the overseer of the worlds. He is indeed your mother, father, and grandsire. Instructed by Me, he will become the granter of boons to all beings. Rudra, his younger one, who arose from his forehead, will likewise be instructed by Brahmā and will become a granter of every boon.”
-
-And:
-
-> **सब्रह्मकाः सरुद्राश्च सेन्द्रा देवाः सहर्षिभिः ।  
-> अर्चयन्ति सुरश्रेष्ठं देवं नारायणं प्रभुम् ॥**
-
-**Translation:** “The gods together with Brahmā and Rudra, with Indra and the seers, worship Nārāyaṇa, the Lord, the supreme God among the gods.”
-
-By these and similar statements it is shown that the very Supreme Deity known from Vedānta is taught here as superior to all.
-
-The opening statement:
-
-> **वेदैश्चतुर्भिः सम्मितम् ॥**
-
-**Translation:** “It is in conformity with the four Vedas.”
-
-and the concluding statement:
-
-> **इदं महोपनिषदम् ॥**
-
-**Translation:** “This is the great Upaniṣad.”
-
-along with repetition and the other indicatory marks of purport, are all exhibited.
-
-Thus, with a view to this many-sided elaboration of the distinctive character of Bhagavān’s śāstra—through the absence of defects in the intention behind it, through the excellence of its place and time, its promulgators, speaker, hearers, the treatise itself, the dharma taught by it, the practitioners of that dharma, its result, and the Deity who is its object—the Bhāṣyakāra used the expression “by an extensive passage.”
-
-The same distinction from Pāśupata and other systems is also seen in the sāttvika *Śrī Varāha Purāṇa*, which was promulgated by Bhagavān and teaches Him. Following the *Mokṣadharma*, it establishes the authority of Pāñcarātra as equal to that of the Veda. Thus, in the sixty-eighth [chapter; **transcript reading: अष्टष्टितमे**], it is said:
-
-> **पौरुषं सूक्तमास्थाय ये यजन्ति द्विजास्तु माम् ।  
-> संहिताजपमास्थाय ते मां पश्यन्ति ब्राह्मणाः ॥  
-> अलाभे वेदमन्त्राणां पञ्चरात्रोदितेन हि ।  
-> मार्गेण मां प्रपद्यन्ते ते मां पश्यन्ति मानवाः ॥  
-> ब्राह्मणक्षत्रियविशां पञ्चरात्रं विधीयते ।  
-> शूद्रादीनां न तत् श्रोत्रपदवीमुपयास्यति ॥  
-> एवं मयोक्तं विप्रेन्द्र पुराकल्पे पुरातनम् ।  
-> पञ्चरात्रं सहस्राणां यदि कश्चिद् ग्रहीष्यति ॥  
-> कर्मक्षये च मां कश्चिद् यदि भक्तो भविष्यति ।  
-> तस्य वेदाः पञ्चरात्रं नित्यं हृदि वदिष्यति ॥  
-> वेदेन पञ्चरात्रेण भक्त्या यज्ञेन तु द्विजाः ।  
-> प्राप्योऽहं नान्यथा प्राप्यो वर्षलक्षैरपि द्विज ॥**
-
-**Translation:** “Those twice-born persons who worship Me by resorting to the Puruṣa-sūkta, and those Brāhmaṇas who resort to the recitation of the Saṃhitā, behold Me. When Vedic mantras are unavailable, human beings approach Me by the path taught in Pāñcarātra, and they behold Me. Pāñcarātra is prescribed for Brāhmaṇas, Kṣatriyas, and Vaiśyas; it is not to enter the path of hearing for Śūdras and the others. Thus, O best of Brāhmaṇas, this ancient Pāñcarātra was taught by Me in a former kalpa. If anyone should grasp [even one] among its thousands [of teachings], and, when his karma is exhausted, should become devoted to Me, the Vedas and Pāñcarātra will ever speak within his heart. By the Veda, by Pāñcarātra, by devotion, and by sacrifice, O twice-born one, I am attainable; in no other way am I attained, even in hundreds of thousands of years.”
-
-**[Conjectural reading:** the final words are badly corrupted in the transcript (*वर्षणक्षैरपि द्विब*); they have been restored contextually as *वर्षलक्षैरपि द्विज*. The immediately preceding phrase *पञ्चरात्रं सहस्राणां यदि कश्चिद् ग्रहीष्यति* is also textually uncertain, and the translation remains deliberately literal.]**
-
-Here, because an alternative between Vedic procedure and Pāñcarātra procedure is stated, equality with the Veda is taught. The qualification of the three Vedic classes—Brāhmaṇa, Kṣatriya, and Vaiśya, who possess Vedic eligibility—is stated, and the ineligibility of others is stated. The Veda and Pāñcarātra are also jointly presented as means to liberation.
-
-Further, by such statements as:
-
-> **त्वं च रुद्र महाबाहो मोहशास्त्राणि कारय ॥**
-
-**Translation:** “And you, O mighty-armed Rudra, compose the scriptures of delusion.”
-
-the other āgamas are said to have been produced for the purpose of delusion. The objections and their answers regarding this have already been explained at length earlier. From this too the distinction of Pāñcarātra from the other āgamas is established.
-
-An objection may be raised: “How can Pāñcarātra be wholly non-contradictory to the Veda, since it teaches the abandonment of the dharma of the three Vedas?”
-
-We reply by comparison with the Smṛtis of Manu and others. How are those Smṛtis regarded as conforming to the Veda even though, in teaching the dharma of the fourth āśrama, they prescribe abandonment of the Agnihotra and other duties enjoined by the three Vedas? Because the fourth āśrama is itself prescribed by direct Śruti passages such as:
-
-> **यदहरेव विरजेत् तदहरेव प्रब्रजेत् ॥**
-
-**Translation:** “On the very day one becomes dispassionate, on that very day one should renounce.”
-
-Therefore the Smṛtis based upon those Śrutis are not opposed to the Veda.
-
-Exactly so in the present case. There is a direct Śruti passage in the underlying tradition of Pāñcarātra, transmitted in the transcript as:
-
-> **किं भोस्त्रयीधर्मेणासंयुक्तमिदं धर्मं जिज्ञासिता? ओं भो, जिज्ञासिते…**
-
-**Translation:** “What, sir, [is the relation] of this dharma to the dharma of the three Vedas? Is this dharma desired to be inquired into? — Om, sir, it is desired to be inquired into…”
-
-**[Transcript uncertain:** this Ekāyana passage is significantly corrupt in the transcript; only the contextual sense needed by the commentary is translated.]**
-
-Because the abandonment of a particular duty enjoined by the three Vedas is thus grounded in direct Śruti, Pāñcarātra statements founded upon it are not opposed to the Veda.
-
-One may ask: “How are the passages just cited themselves Vedic? And how are passages such as ‘On the very day one becomes dispassionate…’ Vedic?” If the answer is that the Jābāla Śruti and similar texts are recited in other regions, then exactly the same reasoning applies here. Just as the Jābāla, Bāṣkala, Mādhyandina, and other branches are established as Vedic because they are studied in other regions by many persons through an unbroken succession, so too [the Ekāyana branch is established].
-
-Its authorlessness follows by the very same reason: it is a text that ought to be remembered and transmitted, yet no human author of it is remembered. Moreover, just as the Taittirīya and other branches possess their own distinctive Kalpasūtras, the Ekāyana branch too possesses a distinctive Kalpasūtra. Its Vedic status is therefore beyond denial.
-
-Moreover, in the *Bhūmavidyā* it is heard:
-
-> **ऋग्वेदं भगवोऽध्येमि यजुर्वेदं सामवेदमाथर्वणं चतुर्थमितिहासपुराणं पञ्चमं वेदानां वेदं पित्र्यं राशिं दैवं निधिं वाकोवाक्यमेकायनं देवविद्यां ब्रह्मविद्यां क्षत्रविद्यां नक्षत्रविद्यां सर्पदेवजनविद्यामेतद् भगवोऽध्येमि ॥**
-
-**Translation:** “Revered sir, I study the Ṛgveda, the Yajurveda, the Sāmaveda, the Atharvaṇa as the fourth, Itihāsa and Purāṇa as the fifth Veda, the Veda of the Vedas, the ancestral lore, calculation, divine lore, treasure-lore, dialectics, Ekāyana, the science of the gods, Brahmavidyā, Kṣatravidyā, the science of the stars, and the lore of serpents and divine beings. All this, revered sir, I study.”
-
-**[The transcript of this well-known list contains several OCR corruptions; the Sanskrit above is normalized only where the intended reading is clear.]**
-
-From this hearing also, Vedic status is established for Ekāyana just as for Ṛgveda and the others.
-
-If one objects that, because Ekāyana is mentioned separately from Ṛgveda and the others, it cannot itself be Vedic, the objection fails. Separate mention is perfectly possible because of excellence, just as *Brahmavidyā* is separately mentioned—by the familiar principle according to which an eminent member may be separately specified even within a wider class.
-
-Here the word *Brahmavidyā* refers to the Upaniṣadic portion of the Veda, not merely to knowledge of Brahman, because [Nārada later] says that he is not a knower of the Self. Likewise, it is improper to ignore the established usage of the word *Ekāyana* and invent another meaning when there is no defeater of that established usage.
-
-As was already quoted:
-
-> **यं वाकेष्वनुवाकेषु निषत्सूपनिषत्सु च ।  
-> गृणन्ति सत्यधर्माणः सत्यं सत्येषु सामसु ॥**
-
-**Translation:** “Him whom those whose dharma is truth praise in the Vedic utterances, anuvākas, secret teachings and Upaniṣads—as the Truth among the true Sāmans.”
-
-From this *Bhārata* statement too its status as Śruti is understood.
-
-Likewise, in the Bhagavacchāstras its Vedic character is repeatedly taught. For example, in the *Śrī Kālottara*:
-
-> **ऋग्वेदं पूर्वदिग्भागे यजुर्वेदं तु दक्षिणे ।  
-> पश्चिमे सामवेदं स्यादथर्व चोत्तरे भवेत् ॥  
-> एकायनीयशाखोत्थमन्त्रान् सर्वासु दिक्षु च ।  
-> पाठयेत् पावनात् पश्चादग्निसंस्कारमारभेत् ॥**
-
-**Translation:** “He should recite the Ṛgveda in the eastern quarter, the Yajurveda in the south, the Sāmaveda in the west, and the Atharva in the north. In all directions he should recite the mantras arising from the Ekāyanīya branch. After the purification he should begin the consecration of the fire.”
-
-**[The compound around *पावनात् पश्चात्* is slightly uncertain in the transcript; the translation follows the evident ritual sequence.]**
-
-And there itself:
-
-> **ततः प्रीतमना नाथः साक्षात् स ब्रह्मसंज्ञितम् ।  
-> वेदमेकायनं ब्रह्म व्याकर्तुमकुतोभयम् ॥  
-> व्याजहार स सद्ब्रह्ममयं प्रणवमादितः ।  
-> तत्कारणत्वाद् वेदानां मूलसंज्ञा सनातनी ॥  
-> ततोऽन्यान्यपि दिव्यानि व्यापकान्युपदिष्टवान् ॥**
-
-**Translation:** “Then the Lord, pleased in mind and fearless, directly set forth for exposition the Brahman called the Ekāyana Veda. First He uttered the Praṇava, which consists of the true Brahman. Because it is the cause of the Vedas, it bears the eternal designation ‘root.’ Thereafter He taught other divine and all-pervading [mantras/teachings] as well.”
-
-There are many such statements in other Saṃhitās also. They are not written here for fear of excessive length.
-
----
-
-**2.2.42.9**
-
-Likewise, another reason for recognizing a passage as Śruti is that a particular Vedic passage is amplified and explained by statements of Itihāsa and Purāṇa.
-
-For example, passages universally accepted as Śruti include:
-
-> **द्वे विद्ये वेदितव्ये…**
-
-**Translation:** “Two kinds of knowledge are to be known…”
-
-and:
-
-> **यत्तदद्रेश्यमग्राह्यमगोत्रमवर्णमचक्षुःश्रोत्रं तदपाणिपादं नित्यं विभुं सर्वगतं सुसूक्ष्मम्…**
-
-**Translation:** “That which is invisible, ungraspable, without lineage and without color, without eye or ear, without hands or feet, eternal, all-pervading, present everywhere, and exceedingly subtle…”
-
-These are seen to be amplified by passages such as:
-
-> **द्वे ब्रह्मणी वेदितव्ये शब्दब्रह्म परं च यत् ।  
-> शब्दब्रह्मणि निष्णातः परं ब्रह्माधिगच्छति ॥**
-
-**Translation:** “Two Brahmans are to be known: the Brahman that is sound and that which is Supreme. One who is thoroughly grounded in the Brahman of sound attains the Supreme Brahman.”
-
-And:
-
-> **यत्तदव्यग्रमजरमचिन्त्यमजमव्ययम् ।  
-> अनिर्देश्यमरूपं च पाणिपादाद्यसंयुतम् ॥  
-> विभुं सर्वगतं नित्यं भूतयोनिमकारणम् ।  
-> व्याप्तं व्याप्यं यतः सर्वं यद् वै पश्यन्ति सूरयः ॥**
-
-**Translation:** “That which is undisturbed, undecaying, inconceivable, unborn and imperishable; indescribable, formless, and without hands, feet, and the like; all-pervading, present everywhere, eternal, the source of beings, itself without a cause; that from which all this is pervaded and made pervaded—this indeed the seers behold.”
-
-**[Transcript uncertain:** a few words in this verse are corrupt, especially the pair rendered “pervaded and made pervaded”; the translation follows the transmitted sense without forcing a stronger reconstruction.]**
-
-For amplification by Itihāsa and Purāṇa establishes a passage’s character as Śruti. In just this way, many statements of the Ekāyana branch are amplified by statements of the Purāṇas and Itihāsas.
-
-For example, there is the Śruti:
-
-> **सर्वज्ञः सर्वदर्शी सर्वेश्वरः सर्वशक्तिः समृद्धिमानेव [अवृद्धिरन्यूनः] आप्तो वशी स्वाधीनोऽनादिरनन्तो व्यपगतनिद्राभयक्रोधतन्द्रिर्व्यपगतेच्छातमःक्लमव्याधिर्निर्दोषो निरधिष्ठो निरवद्यः ॥**
-
-**Translation:** “He is omniscient, all-seeing, Lord of all, possessed of every power, perfectly endowed and lacking nothing, fulfilled, sovereign, independent, beginningless and endless; free from sleep, fear, anger, torpor, [base] desire, darkness, fatigue, and disease; without defect, without dependence upon another support, and faultless.”
-
-**[Transcript uncertain:** the words around *समृद्धिमानेव … अन्यून* are corrupt. The translation gives the meaning required by the surrounding list of perfections.]**
-
-This Śruti is amplified by Bhagavān Parāśara in words such as:
-
-> **सर्वज्ञः सर्वदृक् सर्वशक्तिर्ज्ञानबलर्द्धिमान् ।  
-> अन्यूनश्चाप्यवृद्धिश्च स्वाधीनोऽनादिमान् वशी ॥  
-> क्लमतन्द्रीभयक्रोधकामादिभिरसंयुतः ।  
-> निरवद्यः परः … निरधिष्ठोऽक्षरक्रमः ॥**
-
-**Translation:** “He is omniscient and all-seeing, possessed of every power and endowed with knowledge and strength; lacking nothing, not subject to increase [because already complete], independent, beginningless, and sovereign; untouched by fatigue, torpor, fear, anger, desire, and the like; faultless, supreme … not dependent upon another foundation, imperishable.”
-
-**[Transcript uncertain:** the final pāda is heavily damaged; only the recoverable sense is translated.]**
-
-And:
-
-> **एवमेव महाशब्दो मैत्रेय भगवानिति ॥**
-
-**Translation:** “In precisely this way, O Maitreya, the great word *Bhagavān* [is to be understood].”
-
-Further:
-
-> **परमब्रह्मभूतस्य वासुदेवस्य नान्यगः ।  
-> ज्ञानशक्तिबलैश्वर्यवीर्यतेजांस्यशेषतः ।  
-> भगवच्छब्दवाच्यानि विना हेयैर्गुणादिभिः ॥**
-
-**Translation:** “In Vāsudeva, who is the Supreme Brahman, knowledge, power, strength, lordship, vigor, and splendor exist without remainder; these are what the word *Bhagavān* denotes, together with complete freedom from qualities that are to be rejected.”
-
-By this it is understood that the following kind of Ekāyana statement has been amplified:
-
-> **सर्वज्ञः सर्वदर्शी सर्वेश्वरः सर्वशक्तिः समृद्धिमानेव निर्दोषो निरधिष्ठो निरवद्यः । ये भगवन्तं वासुदेवमेवं विदुस्त एव तं विदुः ॥**
-
-**Translation:** “He is omniscient, all-seeing, Lord of all, possessed of every power, perfectly endowed, without defect, without dependence on another support, and faultless. Those who thus know Bhagavān Vāsudeva—those alone truly know Him.”
-
-In both places one and the same understanding is conveyed: the word *Bhagavān*, whose application is grounded in complete opposition to all defects and possession of auspicious qualities, belongs uniquely to Vāsudeva.
-
----
-
-**2.2.42.10**
-
-Likewise, there is the Śruti:
-
-> **नासिद्धस्य कृतमस्तीह किञ्चिन्नासंयतेष्विन्द्रियेष्वेव सिद्धिः ।  
-> न संयमोऽस्त्यपरित्यज्य कामान् कामत्यागो नान्तरेणाप्रमादम् ।  
-> अप्रमादो ज्ञानमयो ज्ञानं प्रकृतिसंहितम् ।  
-> प्रकृतौ कर्म सन्दध्यात् तदा नित्यं कृतं भवेत् ॥**
-
-**Translation:** “For one who is not perfected there is nothing here that has truly been accomplished, and there is no perfection while the senses remain uncontrolled. There is no self-restraint without abandoning desires, and no abandonment of desire without vigilance. Vigilance consists in knowledge; knowledge is joined to prakṛti. One should place action in prakṛti; then it becomes permanently accomplished.”
-
-**[Transcript uncertain:** the last two pādas contain OCR corruption, especially *प्रकृतिसंहितम्* and *प्रकृतौ कर्म सन्दध्यात्*. The translation is deliberately close to the surviving wording.]**
-
-This Śruti is amplified in the *Udyogaparvan*:
-
-> **नाकृतात्मा कृतात्मानं जातु विद्याज्जनार्दनम् ।  
-> आत्मनस्तु क्रियोपायो नान्यत्रेन्द्रियनिग्रहात् ॥  
-> इन्द्रियाणामुदीर्णानां कामत्यागोऽप्रमादतः ।  
-> अप्रमादो भैमसेन ज्ञानयोनिरसंशयम् ॥**
-
-**Translation:** “One whose self is unmastered can never know Janārdana, whose Self is perfect. The means for the discipline of oneself is nothing other than restraint of the senses. When the senses surge outward, desire is abandoned through vigilance. Vigilance, O son of Bhīma’s line, is without doubt the source of knowledge.”
-
-Thus, because meanings thought to be contradictory [to the Veda] are shown to have direct Śruti as their source, the distinctiveness of Śrī Pāñcarātra from Sāṅkhya and the other āgamas is established: Pāñcarātra is wholly non-contradictory to Śruti.
-
----
-
-**2.2.42.11**
-
-For this very reason, the claim that “the appearance of a contradictory meaning is caused by defects in the intentions of human authors who entered into the process of composing the treatise” is also untenable. Therefore the conclusion that “the contradictory portion is to be abandoned” cannot stand.
-
-Likewise, the following proposed equality is untenable: “In Sāṅkhya and the other āgamas, contradiction arose through defects in the intellects of later authors of the texts, whereas the four āgamas as originally taught by their first teachers nowhere conflict with the Veda.”
-
-For Bhagavān Vyāsa himself teaches both mutual differences among these systems and differences between their doctrines and the meaning of Śruti.
-
-Concerning the means to liberation it is said:
-
-> **प्रत्यक्षहेतवो योगाः साङ्ख्याः शास्त्रविनिश्चयाः ॥**
-
-**Translation:** “The Yogins ground [their path] in direct realization; the Sāṅkhyas determine [their path] through śāstra.”
-
-And:
-
-> **तुल्यं शौचं तयोर्ह्युक्तं दया भूतेषु चानघ ।  
-> व्रतानां धारणं तुल्यं दर्शनं न समं तयोः ॥**
-
-**Translation:** “Their purity is said to be equal, O sinless one, and so is their compassion toward beings. Their observance of vows is equal; but their vision is not the same.”
-
-And concerning reality it is said:
-
-> **बहवः पुरुषा राजन् साङ्ख्ययोगविचारिणाम् ।  
-> नैत इच्छन्ति पुरुषमेकं कुरुकुलोद्वह ॥**
-
-**Translation:** “O king, many among those who investigate Sāṅkhya and Yoga do not accept this single Puruṣa, O scion of the Kuru line.”
-
-Here a difference in the means is clearly seen: in one case liberation comes through direct realization, in the other through discrimination produced by śāstra. Likewise, failure to accept the Supreme Self as the material cause shows a difference from Vedānta.
-
-Vyāsa is not speaking here merely about the opinions of some recent authors of texts.
-
----
-
-**2.2.42.12**
-
-An objection is raised. In the *Mokṣadharma* it is said:
-
-> **एवं तत्त्वमिदं कृत्स्नं साङ्ख्यानां विदितात्मनाम् ।  
-> यदुक्तं यतिभिर्मुख्यैः कपिलादिभिरीश्वरैः ॥  
-> यस्मिन् न विभ्रमाः केचिद् दृश्यन्ते मनुजर्षभ ।  
-> गुणाश्च यस्मिन् बहवो दोषहानिश्च केवला ॥**
-
-**Translation:** “Thus this entire doctrine of the Sāṅkhyas who know the Self has been taught by the foremost ascetics, by masters such as Kapila. In it, O best of men, no errors are seen; in it are many excellences and only the removal of defects.”
-
-Thus the doctrine of Kapila and the others is said to be free from error and endowed with excellences.
-
-Likewise, after saying:
-
-> **निष्ठा नारायणः ॥**
-
-**Translation:** “Nārāyaṇa is the final foundation.”
-
-the text says:
-
-> **तमेवं शास्त्रकर्तारः प्रवदन्ति मनीषिणः ॥**
-
-**Translation:** “Thus do the wise authors of the śāstras proclaim Him.”
-
-This states that Nārāyaṇa is taught by Kapila and the other śāstrakāras. Therefore, the objection continues, the divergence from the meaning of Śruti must have been produced only by defects in later teachers.
-
-This does not follow. In the relevant places Bhagavān Vyāsa, speaking through the words of Bhīṣma, states the final conclusion according to his own doctrine. If the contradiction originated only with later teachers, the final conclusion ought instead to have been stated precisely according to the doctrine of Kapila and the other original teachers.
-
-The text first says:
-
-> **प्रत्यक्षहेतवो योगाः साङ्ख्याः शास्त्रविनिश्चयाः ॥**
-
-**Translation:** “The Yogins ground [their path] in direct realization; the Sāṅkhyas make their determination through śāstra.”
-
-Thus each path, as understood by its own adherents, is separately stated to be a means. But the final conclusion is then stated in terms of the two together:
-
-> **उभे चैते मते ज्ञाने नृपते शिष्टसम्मते ।  
-> अनुष्ठिते यथाशास्त्रं नयेतां परमां गतिम् ॥**
-
-**Translation:** “These two doctrines and forms of knowledge, O king, are approved by the learned. When both are practised according to śāstra, they lead to the supreme goal.”
-
-Thus the human end is established by the two when practised in conjunction.
-
-Likewise, after saying:
-
-> **नैत इच्छन्ति…**
-
-**Translation:** “They do not accept this…”
-
-and thereby stating that the Sāṅkhyas and Yogins do not accept the Supreme Self as the material cause, [Vyāsa] begins:
-
-> **बहूनां पुरुषाणां हि यथैका योनिरुच्यते ।  
-> तथा तं पुरुषं विश्वमाख्यास्यामि गुणातिगम् ॥**
-
-**Translation:** “Just as one source is spoken of for many persons, so I shall explain that universal Puruṣa who transcends the guṇas.”
-
-and ultimately states his own conclusion:
-
-> **समासतस्तु तद् व्यासः पुरुषैकात्म्यमुक्तवान् ॥**
-
-**Translation:** “In brief, Vyāsa taught the unity of the many persons through one Self.”
-
-**[Conjectural normalization:** the transcript is corrupt at this point (*त(य)द्वयास … उक्तवान्3*); the translation follows the explanation immediately supplied by the commentator.]**
-
-This is Vyāsa’s own conclusion, not the doctrine of Kapila, Hiraṇyagarbha, and the others.
-
-“Unity of the persons” means that the many persons are connected with one Self. By this it is taught that the Supreme Self, whose body is the universe, is the material cause of all.
-
-For Vyāsa himself explains what is intended by the expression “unity of the persons”:
-
-> **तवान्तरात्मा मम च ये चान्ये देहिसंज्ञिताः ।  
-> सर्वेषां साक्षिभूतोऽसौ न ग्राह्यः केनचित् क्वचित् ॥**
-
-**Translation:** “He is your Inner Self and Mine, and the Inner Self of all others designated as embodied beings. He is the witness of all and is not grasped by anyone anywhere.”
-
-Moreover, the passage had previously spoken of “many persons.” Therefore, because in the stage where the final conclusion is stated there is no attribution of that conclusion to the doctrine of Kapila and the others, a divergence of meaning among the respective āgamas cannot be avoided.
-
----
-
-**2.2.42.13**
-
-If so, one may ask, how can the statements that Kapila and the other śāstrakāras are free from error and that they teach Nārāyaṇa be reconciled?
-
-The answer is as follows. First ask: how could the statement of freedom from error be limited merely to the later authors? In the expression “by Kapila and the others,” the word “others” itself includes subsequent teachers.
-
-One may say that the word “others” refers only to Hiraṇyagarbha and other original teachers. That will not do. The text says:
-
-> **एवं तत्त्वमिदं कृत्स्नं साङ्ख्यानां विदितात्मनाम् ॥**
-
-**Translation:** “Thus this entire doctrine belongs to the Sāṅkhyas who know the Self.”
-
-then:
-
-> **यदुक्तं कपिलादिभिः ॥**
-
-**Translation:** “That which was taught by Kapila and the others.”
-
-and then:
-
-> **यस्मिन् न विभ्रमाः केचित् ॥**
-
-**Translation:** “In which no errors are found.”
-
-The relative pronoun “in which” refers back to the Sāṅkhya doctrine presently under discussion. Therefore the text asserts freedom from error even for Āsuri, Pañcaśikha, and others. It is consequently impossible to solve the problem merely by imputing error to the later teachers.
-
-It may then be suggested that in the statement:
-
-> **नैत इच्छन्ति ॥**
-
-**Translation:** “They do not accept this.”
-
-only contemporary logicians are intended. That too will not do, because it conflicts with the present-tense reference to those who “accept” or “do not accept” within the described Sāṅkhya-Yoga tradition.
-
-Nor can one say that even at that time there were merely bad dialecticians to whom the passage refers, because of the explicit designation “those who investigate Sāṅkhya and Yoga.”
-
----
-
-**2.2.42.14**
-
-The expression “those who investigate Sāṅkhya and Yoga” cannot appropriately designate mere sophists. The demonstrative pronoun “these” refers precisely to the investigators of Sāṅkhya and Yoga.
-
-If the statement “they do not accept [this]” concerned only bad dialecticians, then in the final conclusion the identity of the efficient and material cause ought to have been stated as a doctrine taught by Kapila and Hiraṇyagarbha themselves. But it is not so stated.
-
-Therefore one cannot account for the divergence of doctrines by postulating later intermediate teachers.
-
----
-
-**2.2.42.15**
-
-An objection remains. The scripture says:
-
-> **तमेव शास्त्रकर्तारः प्रवदन्ति ॥**
-
-**Translation:** “The authors of the śāstras proclaim Him alone.”
-
-and:
-
-> **यस्मिन् न विभ्रमाः केचित् ॥**
-
-**Translation:** “In which no errors are found.”
-
-If error is thus excluded in the original teachers by scripture, and if it is also impossible to explain the difference of doctrines as originating with later teachers, how can there be real contradiction of meaning, and how can the sūtrakāra refute it?
-
-We reply: we too ask how this is to be reconciled. Both sets of apparently conflicting statements require interpretation, and there is no difference between us in that respect.
-
----
-
-**2.2.42.16**
-
-Suppose the following solution is proposed. Even speakers who are free from defects such as error may, on a particular occasion, fail to state matters lying beyond what they presently intend to teach, and they may use emphatic or hyperbolic praise (*ativāda*) in order to encourage the intended teaching—just as the faultless Veda does.
-
-The Veda does not, in a section devoted to the Darśa-Pūrṇamāsa sacrifices, praise the Vājapeya; nor does it, in a section devoted to ritual action, set out Brahman. Moreover, it sometimes speaks hyperbolically in praise of the matter it wishes to enjoin, as in:
-
-> **अक्षय्यं ह वै चातुर्मास्ययाजिनः सुकृतं भवति ॥**
-
-**Translation:** “The merit of one who performs the Cāturmāsya sacrifices becomes inexhaustible.”
-
-and:
-
-> **न किरिन्द्र त्वदुत्तरो न ज्यायान् अस्ति वृत्रहन् ॥**
-
-**Translation:** “Surely, O Indra, there is none beyond you and none greater than you, O slayer of Vṛtra.”
-
-It does not follow from such passages that the Veda rejects other rites or other realities. Elsewhere the Veda itself teaches those other rites and other realities.
-
-In the same way, Kapila and the other teachers do not, on a given occasion, state more than what they specifically intend to teach, and they may speak emphatically about that intended matter.
-
-In the Sāṅkhya śāstra, only the discrimination of prakṛti, its products, and the principle of the puruṣa is intended. Therefore matters beyond these are not taught there, and a statement such as:
-
-> **नास्मात् परं किञ्चित् ॥**
-
-**Translation:** “There is nothing beyond this.”
-
-may function as emphatic overstatement.
-
-Likewise in Yoga, what is intended to be taught is Yoga beginning with yama and niyama and extending up to samādhi, together with Īśvara as the object of meditation there—Īśvara who is untouched by the defects of affliction, karma, and the like. Hence His status as material cause is not stated.
-
-It does not follow from this that the teachers of those systems reject Īśvara or reject His being the material cause. For elsewhere, in the dialogue of Kapila and Āsuri, the dialogue of Brahmā and Rudra, and similar works, Kapila, Hiraṇyagarbha, and the others themselves teach Īśvara and teach His status as the material cause of the universe.
-
-Nor do the mere omission of such matters and the occurrence of hyperbolic praise make Sāṅkhya and Yoga unworthy of respect. A very large part of those systems is useful; they can supply matters required for understanding and practising the teaching of Vedānta; and they were composed in conditions free from defects such as an intention to deceive.
-
-A grammar is not to be rejected merely because it does not teach the body of ritual action or Brahmavidyā. The same principle applies here.
-
-Thus there are persons, imagining themselves to be logicians, who through lack of broad learning do not know the real intention of those teachers and take a meaning grasped only at first sight to be the final and philosophically established meaning. Such persons are not capable of being brought under instruction. For their sake it is reasonable that the sūtrakāras, taking the Sāṅkhya āgamas according to their merely apparent meaning, should refute that meaning, since the Mīmāṃsā śāstra is structured through rigorous reasoning.
-
-The Itihāsas and Purāṇas, on the other hand, are principally works of instruction. Therefore it is appropriate for them, setting aside the harshness of dialectical refutation, to teach the meanings of Sāṅkhya and Yoga in a way that does not conflict with Kapila and the others teaching elsewhere that Brahman is the material cause of the world.
-
-The statement:
-
-> **तमेव शास्त्रकर्तारः प्रवदन्ति मनीषिणः ॥**
-
-**Translation:** “The wise authors of the śāstras proclaim Him alone.”
-
-then refers to the fact that in other works Kapila and the others teach the reality of the Supreme Self, His status as material cause of the universe, and so forth; and it gives this as a reason for determining the ultimate conclusion.
-
-Their freedom from error concerns the realities taught apart from such emphatic overstatement. In this way all the relevant statements can be reconciled.
-
-On this proposal, then, Sāṅkhya, Yoga, and Pāśupata would be alike in having authority only in part—that is, in their portions that do not conflict [with the Veda].
-
----
-
-**2.2.42.17**
-
-If so, we reply, because emphatic overstatement arises from a particular intention, and because the mental disposition that produces such a particular intention belongs to the sphere of the three guṇas, and because such overstatement is itself something that can be set aside, both a defect in the causal condition of the utterance and a defeating cognition with respect to that utterance would have to be admitted.
-
-In the Veda, however, there is no speaker [whose mental state could be defective], and there is no stronger independent statement outside it that could defeat it. Therefore neither of those two possibilities arises in the case of the Veda.
-
-In Pāñcarātra, moreover, not even a passage functioning as *arthavāda* is found to be opposed to the Veda. Thus the inequality between Sāṅkhya, Yoga, Pāśupata, and Pāñcarātra is impossible to deny.
-
-As for Pāśupata, even where some portion is non-contradictory it is not to be held in the highest regard by one who seeks liberation, because it does not contain a preponderance of material useful to such a seeker and because it is difficult to remove the opposition found in its principal teaching—an opposition involving confusion regarding higher and lower realities and a mixture with prohibited practices.
-
-Sāṅkhya and Yoga are different. Their failure to state a few matters is not a reason for rejecting them. One may discard only the portions of emphatic overstatement that create a superficial impression of conflict with the Veda, and then respect the useful remainder. Thus they are authoritative while being unauthoritative in part.
-
-Pāñcarātra is different again. It has no omitted portion of the relevant teaching; it contains no emphatic overstatement that produces the illusion of opposition to the Veda; and the matters imagined to be contradictory have been shown to have their basis in actually recited Śruti. Therefore, being wholly non-contradictory to the Veda, Pāñcarātra is authoritative in its entirety, just like the Veda.
-
-Accordingly, the conclusion of this adhikaraṇa exactly as stated by the Bhāṣyakāra is the more coherent one.
-
----
-
-**2.2.42.18**
-
-Other interpreters explain the sūtra beginning with “knowledge and the rest” in another way.
-
-They say: if all [the four forms] are Vāsudevas because they possess the qualities beginning with knowledge, lordship, power, and so forth, even then the impossibility of origination is not removed. How so?
-
-It would be improper to regard the four—Vāsudeva and the others—as mutually and absolutely distinct, because there is no purpose in postulating a plurality of Lords.
-
-If it is said that they are four Vyūhas of one Lord, then, they argue, their origination is still impossible. Since all are admitted to possess the six divine qualities in full, they are equal; and where there is no superiority or distinction, a cause-and-effect relation cannot be established.
-
-They further say that a fixed number of four is impossible, because the whole universe, from Brahmā down to a blade of grass, is understood as a manifestation (*vyūha*) of Bhagavān.
-
-They then invoke the sūtra:
-
-> **विप्रतिषेधाच्च ॥**
-
-**Translation:** “And because of contradiction.”
-
-They cite statements such as:
-
-> **ज्ञानबलैश्वर्यशक्तिवीर्यतेजांसि गुणाः ॥**
-
-**Translation:** “Knowledge, strength, lordship, power, vigor, and splendor are the [six] qualities.”
-
-and:
-
-> **आत्मान एवैते भगवन्तो वासुदेवाः ॥**
-
-**Translation:** “These very selves are the Bhagavāns, the Vāsudevas.”
-
-They claim that a doctrine of this sort, involving an incoherent relation between qualities and possessors of qualities and also conflict with Śruti, is inconsistent.
-
-But the propriety of the Bhāṣya’s explanation of the word “knowledge and the rest” has already been shown above.
-
-Moreover, just as in such sūtras as:
-
-> **एकं वा संयोगरूपचोदनाख्याविशेषात् ॥**
-
-**Translation:** “Or it is one, because there is no difference in conjunction, form, injunction, and designation.”
-
-the word *vā* indicates the established conclusion, so too here. It is therefore inappropriate to interpret the expression “there is no rejection of that” as meaning merely that “the impossibility of origination is not rejected.”
-
-One may object: “But the pronoun *tad* (‘that’) refers to what is under immediate discussion. What is under discussion is the impossibility of origination, not the authority of Pāñcarātra.” No. If the first two sūtras present the prima facie denial of authority, then the word *vā*, signaling a reversal of position, brings the authority of the text before the mind. That mentally present authority can appropriately be referred to by the pronoun *tad*.
-
-Alternatively, the Pāñcarātra śāstra that is being examined is itself already present to the mind, since something not cognitively present cannot be examined. Therefore the pronoun “that” can refer to the cognitively present śāstra. When the sūtra says “there is no rejection of that,” the resulting meaning is that its authority is not rejected. The Bhāṣya therefore states the resultant sense, and there is no awkwardness whatever.
-
-Nor is an absolute difference among the four intended.
-
-The objection that origination is impossible because, in the case of a single Vyūha, cause and effect would possess no distinguishing superiority is also unsound. Distinguishing features certainly exist, in the form of particular bodily configurations and particular functions associated with each manifestation.
-
-If by a required distinction between cause and effect you mean the distinctive causal efficacy that belongs to each, then that distinction is indeed present. If you demand some further kind of superiority over and above that, no such difference is found even in familiar cases such as clay and pot or gold and ornament. Your proposed inference therefore lacks a universal concomitance and is merely a semblance of reasoning.
-
-One may then ask: “If all the forms possess the six divine qualities in full, what accounts for the orderly differentiation of their functions?” We answer: the freedom of Īśvara itself.
-
-The Lord is eternally omniscient and omnipotent; yet creation, dissolution, and the other cosmic functions occur at particular times. That temporal ordering is due to His freedom. The same principle applies here.
-
-Nor is it coherent to say that the fixed number four is destroyed because the entire universe is a Vyūha of the Lord. Individual selves (*kṣetrajñas*) who are subject to karma cannot themselves be Vyūhas of Īśvara, who is not subject to karma.
-
-If one objects that Nṛsiṃha, Vāmana, and other divine forms already destroy the fixed number four, the answer is no: they belong to the category of Vibhavas.
-
-When the word *vyūha* is used in the broad sense of “a manifestation or portion of Bhagavān,” no restriction to four is intended, and hence no unwanted consequence follows. When the word *vyūha* is used in its technical sense of a particular manifestation delimited by a particular function, the restriction to four is perfectly coherent.
-
-Therefore the attempt to force numerical irregularity arises only from ignorance of the meaning of *vyūha* established in the śāstra.
-
-The alleged contradiction involved in distinguishing quality and possessor of quality is likewise merely an expansion of the critic’s own misunderstanding, because the śāstra does not teach that a quality itself becomes a separate possessor of qualities.
-
----
-
-**2.2.42.19**
-
-If, in some place, words such as “knowledge” are seen to be in grammatical co-reference with Vāsudeva and the other divine forms, there is no defect there either. Such usage is possible because those forms are characterized essentially by those qualities—just as words such as “knowledge” and “bliss” stand in co-reference with the Supreme Brahman in Śruti.
-
-Otherwise even Śruti passages such as:
-
-> **यः सर्वज्ञः सर्ववित् ॥**
-
-**Translation:** “He who is omniscient and all-knowing.”
-
-and:
-
-> **सत्यं ज्ञानम्… ॥**
-
-**Translation:** “Reality, knowledge…”
-
-would themselves incur unauthoritativeness merely because an apparent contradiction could be imagined at first sight.
-
-The objections concerning censure of the Veda and similar matters have already been answered. Therefore conflict with Śruti has not been established.
-
-Hence the interpretation proposed by those other commentators is untenable.
-
----
-
-**2.2.42.20**
-
-Still others explain the adhikaraṇa in the following manner.
-
-In the preceding adhikaraṇas, they say, both the argumentative supports of the rival theorists and external āgamas not accepted by the learned were refuted. Here, by contrast, four āgamas accepted by the learned are examined: Sāṅkhya, Yoga, Pāśupata, and Pāñcarātra.
-
-They appeal to statements such as:
-
-> **अलाभे वेदमन्त्राणां पञ्चरात्रोदितेन हि… ॥**
-
-**Translation:** “When Vedic mantras are unavailable, [one proceeds] by the path taught in Pāñcarātra…”
-
-and to the chapter of the *Mahābhārata* that determines the final foundation (*niṣṭhā*), and infer from these that all four systems are accepted by the learned.
-
-They then formulate the prima facie view as follows. Hiraṇyagarbha and the others are by nature omniscient divine beings belonging to the Vedic order and are portions of Īśvara. Therefore the Sāṅkhya, Yoga, and similar āgamas, being rooted in divine knowledge, remain authoritative even where they conflict with the Veda.
-
-The reply, according to these interpreters, is that although those divine promulgators are omniscient and teach reality, other human persons also entered into the composition and transmission of the texts. In such persons ignorance, attachment, aversion, and other defects are possible. Therefore there is room for corruption. Consequently, the portions conforming to the Veda are authoritative, while the portions contradicting the Veda are unauthoritative.
-
----
-
-**2.2.42.21**
-
-According to this view, the sūtrakāra takes up Pāñcarātra merely as an example in order to establish that all four āgamas must ultimately conform to the Veda.
-
-They construe the sūtra:
-
-> **विज्ञानादिभावे वा तदप्रतिषेधः ॥**
-
-**Translation:** “Or, when [there is] knowledge and the rest, there is no rejection of that.”
-
-as follows: in Saṅkarṣaṇa and the other forms there is merely a differentiation according to the manifestation or non-manifestation of the six qualities beginning with knowledge; there is no real birth. Those forms are the presiding deities of the individual self, mind, and ego.
-
-If so, they say, that doctrine is not rejected, because it contains no contradiction. What is rejected is only what conflicts with Śruti.
-
-They then read:
-
-> **विप्रतिषेधाच्च ॥**
-
-**Translation:** “And because of contradiction.”
-
-as teaching the general maxim: all doctrinal systems must follow the Veda; otherwise the four systems would mutually contradict one another.
-
-This is how they explain it.
-
----
-
-**2.2.42.22**
-
-Our reply is as follows.
-
-The syntactic force of the sūtra:
-
-> **विप्रतिषेधाच्च ॥**
-
-**Translation:** “And because of express rejection/contradiction.”
-
-is natural only when it is taken to support the non-rejection of Pāñcarātra already stated by the words “there is no rejection of that.”
-
-By contrast, supplying an additional proposition invented from one’s own understanding—“All systems must follow the Veda”—does not enter the mind of those who attend to the straightforward bedding and structure of the text.
-
-The substance of the proposed interpretation must also be examined.
-
-Already in the Smṛti section, the sūtra:
-
-> **नान्यस्मृत्यनवकाशदोषप्रसङ्गात् ॥**
-
-**Translation:** “Because otherwise the defect would arise of leaving no scope for another Smṛti.”
-
-has established the weakness of Sāṅkhya Smṛti where it conflicts with the Smṛtis of Manu and others. How, then, could a fresh doubt arise here that Sāṅkhya and similar Smṛtis might remain authoritative even when they conflict directly with Śruti?
-
-Nor is it coherent to say that Pāñcarātra alone was examined merely as a representative example for all four āgamas. In the case of Sāṅkhya, Vaiśeṣika, Buddhist doctrine, and other systems, the sūtrakāra did not refute one selected position merely as a representative for all the rest. Separate adhikaraṇas were composed there because the arguments requiring refutation were different and the refutations themselves were different.
-
-Likewise here, the origination of the individual self and the like is not taught in all the other āgamas. Therefore one cannot reject the authority of those other systems by means of the impossibility of such origination.
-
-If one replies that the argument from conflict with Śruti rejects them all at once, that also fails. The word *vipratiṣedha* in the sūtra is syntactically connected with the preceding phrase “there is no rejection of that.” It therefore does not establish a general rejection of the strength of all āgamas.
-
----
 
 **2.2.42.23**
 
@@ -3978,6 +4254,63 @@ Therefore, since this passage is intended to distinguish these systems from Suga
 Because Pāñcarātra teaches the meanings of the Veda and Vedānta and of other treatises only insofar as those treatises do not conflict with them, it is authoritative in its entirety. For precisely this reason, the conclusion “even in Pāñcarātra the contradictory portion must be abandoned” is untenable.
 
 ---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+> **न हन्तव्यानि हेतुभिः ।**
+>
+> “[These systems] should not be demolished by reasons,”
+
+teaches that they should not be demolished by reasoning; it does not teach that they must remain untouched even if they are contrary to the Veda. We do not reject Sāṃkhya and the others merely through the force of reasoning. Rather, we set aside those portions of them that contradict the Veda.
+
+Thus, unlike the Sāṃkhya and Vaiśeṣika doctrines, which accept only the dharma taught in Śruti while failing to accept the reality taught in Śruti, and unlike the doctrines of Buddha, Kṣaṇika and Paśupati, which accept neither the reality nor the dharma taught in Śruti and instead embrace realities and practices imagined by themselves, the holy Pāñcarātra teaches reality and dharma as they truly are, in the form established at the end of the three Vedas. Since it is therefore not opposed to Śruti in any respect at all, it deserves at all times to be accepted, like the Veda itself, by seekers of the highest good.
+
+Suppose it is claimed that the passage beginning “Sāṃkhya, Yoga ...” intends that Sāṃkhya and the others are authoritative even in those parts where they teach something contradictory—for instance, that the violence involved in the Jyotiṣṭoma sacrifice and other rites is *adharma*. Then, by the rule expressed in:
+
+> **विरोधे त्वनपेक्ष्यम् ।**
+>
+> “But where there is contradiction, it must be disregarded,”
+
+the passage itself would not qualify as a valid authority. Consequently, to make all the statements mutually consistent, it must be admitted that the passage teaches the authority of those systems only in their non-contradictory portions.
+
+In this way, in the present pāda the authority of the holy Pāñcarātra has been upheld after the refutation of opposing systems, including Sāṃkhya.
+
+But, one may ask, if a pāda is devoted to the rejection of opposing systems, all the opposing systems ought to be refuted in their entirety. Here only the Sāṃkhya and related opposing views have been refuted, not the Yoga and other views as well. Is it then not the sūtrakāra’s intention that Yoga and the others are authoritative, just like Pāñcarātra? In answer to this, the teachers say:
+
+> **योगास्सांख्यव्युदासात् कणचरदमनादक्षपादानुयाताः ।**
+> **बौद्धोन्माथेन लोकायतमुषितधियो जैनभंगात् तदुत्थाः ।**
+> **पत्युस्तन्त्रे पशूनां प्रकटितविहतौ तादृशापष्टुनिष्ठाः ।**
+> **ध्वस्तास्तत्तुल्यतर्कागमशरणतया साकमस्मिन् कुदृग्भिः ॥**
+>
+> “Through the rejection of Sāṃkhya, the Yogins [too are refuted]; through the defeat of Kaṇacara [Kaṇāda], the followers of Akṣapāda [too are refuted]. Through the overthrow of Buddhism, the Lokāyatas whose understanding is impaired [are refuted]; through the breaking of the Jain position, those arising from it [are refuted]. Through the manifest contradiction revealed in the tantra of Paśupati, adherents of similarly unsound systems are overthrown, together with those of false vision who rely upon comparable reasoning and Āgamas.”
+
+“Those arising from that” means those arising from Jainism, namely the Bhāṭṭas. “Those devoted to similarly unsound positions” means those attached to deficient systems, such as that of the Śākyas, comparable to the Pāśupata tantra. “Together with those of false vision” means together with those attached to the systems of Śaṅkara, Bhāskara, Yādavaprakāśa, and others.
+
+[Editorial note: The explanation “those arising from the Jains are the Bhāṭṭas” is retained as it stands in the supplied commentary; this is the commentator’s classification and is not silently altered. The spelling of the metrical quotation is normalized only where its word boundaries were plainly conflated.]
+
+One should also bear in mind that these ācāryas—particularly Yāmunācārya—established in the *Āgamaprāmāṇya* the authority of the Pāñcarātra Āgama in every respect.
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+**इति श्री-शारीरक-मीमांसा-भाष्ये उत्पत्त्य्-असम्भवाधिकरणम् ॥ ८ ॥**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+**इति श्रीशारीरकमीमांसाभाष्ये उत्पत्त्यसम्भवाधिकरणम्॥८॥**
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+॥ इति उत्पत्त्य्-असम्भवाधिकरणम् ॥
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
 
 **2.2.42.27**
 
@@ -3998,6 +4331,69 @@ Because Pāñcarātra teaches the meanings of the Veda and Vedānta and of other
 **[Transcript uncertain:** the compound *श्रीहारीतकुलतिलकमाग्विजयिसूनुना* is corrupt or missing a boundary. The translation preserves only what can be securely recovered from the compound.]**
 
 ---
+</details>
+
+<details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
+
+**Thus ends the Utpattiasaṃbhava Adhikaraṇa.**
+
+**Thus ends the second pāda of the second chapter.**
+
+> **श्रीः । श्रीमते भगवद्रामानुजाय नमः ।**
+>
+> “Śrī! Reverence to the venerable Bhagavad Rāmānuja!”
+
+**The third pāda of the second chapter [begins].**
+
+---
+
+**Textual and editorial notes**
+
+This transcription has many missing spaces, defective conjuncts, and probable recognition errors, particularly in compounds and inherited quotations. The following locations required explicit interpretation rather than merely restoration of word spacing:
+</details>
+</details>
+
+## पाञ्चरात्राधिकरणम्
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+**इति श्री-भगवद्-रामानुज-विरचिते शारीरक-मीमांसा-भाष्ये द्वितीयस्याध्यायस्य द्वितीयः पादः ॥ २ ॥**
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+द्वितीय अध्याय का द्वितीय पाद समाप्त।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**इति श्रीभगवद्रामानुजविरचिते शारीरकमीमांसाभाष्ये द्वितीयस्याध्यायस्य द्वितीयःपादः॥२॥**
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+इति उत्पत्त्य्-असंभवाधिकरणम् - 8 इति हरित-कुल-तिलक-वाग्विजयि-सूनुना  
+श्री-रङ्गराज-दिव्याज्ञा-लब्ध-वेद-व्यासापर-नामधेयेन  
+श्रीमद्-वरदाचार्य-पाद-सेवा-समधिगत-श्री-भगवद्-रामानुज-विरचित-शारीरक-मीमांसा-भाष्य-हृदयेन  
+श्री-सुदर्शन-सूरिणा विलिखितायां श्रुत-प्रदीपिकायां द्वितीयस्याध्यायस्य द्वितीयः पादः ॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+इति श्री-हारीत-कुल-तिलक-वाग्विजयि-सूनुना  
+श्री-रङ्गराज-दिव्याज्ञा-लब्ध-वेद-व्यासापर-नामधेयेन  
+श्रीमद्-वरदाचार्य-पाद-सेवा-समधिगत-भगवद्-रामानुज-विरचित-शारीरक-मीमांसा-भाष्य-हृदयेन  
+श्री-सुदर्शन-सूरिणा विलिखितायां श्रुत-प्रकाशिकायां द्वितीयस्याध्यायस्य द्वितीयः पादः ॥
+
+श्रीमते वात्स्य-वरदार्य-महादेशिकाय नमः समुदित-सूत्र-संख्या 216 समुदिताधिकरण-संख्या 43
+</details>
+
+<details><summary>श्रुतप्रकाशिका - पाञ्चरात्राधिकरणम् (GPT 5.6 Sol.)</summary>
 
 **2.2.42.29**
 
@@ -4033,290 +4429,6 @@ Because Pāñcarātra teaches the meanings of the Veda and Vedānta and of other
 </details>
 
 <details><summary>श्रीभाष्यचन्द्रिका - पाञ्चरात्राधिकरणम् (GPT 6 Sol.)</summary>
-
-**Śrī Bhāṣya Candrikā: The Pāñcarātra (Utpattiasaṃbhava) Adhikaraṇa**
-
-**Complete English Translation**
-
-**Source:** *Śrī Bhāṣya Candrikā Pāñcarātrādhikaraṇa*, supplied Devanāgarī transcript, Brahmasūtra 2.2.39–42, including the conclusion of the second pāda and opening invocation of the third pāda.
-
-**Editorial practice.** This is a continuous translation of the supplied commentary, not a summary. Its sequence, objections, answers, technical distinctions, and concluding quotations are retained. Scriptural, metrical, and explicitly cited Sanskrit passages are supplied in Devanāgarī followed by their English translation. Short words quoted as interpretive lemmata appear in transliteration where this avoids obstructing the continuous reading. Obvious OCR spacing and conjunct errors are silently normalized only in translations; conjectural restorations and uncertain passages are identified in square-bracketed editorial notes. The original text sometimes refers to lemmas from the underlying *Śrībhāṣya* without reproducing those lemmas in full; the translation preserves those references rather than fabricating the missing text.
-
----
-
-**Brahmasūtra 2.2.39 — The Adhikaraṇa on the Impossibility of Origination**
-
-**उत्पत्त्यसंभवाधिकरणम्** — *The topic concerning the impossibility of origination.*
-
-He sets forth the connection [with what precedes] by the words beginning *kapila*. “Commonality of a tantra” means similarity to [the other] tantras. In the earlier topics the lack of validity of all five tantras previously mentioned was established. Therefore, since Pāñcarātra too is not different from them in being a tantra, the objection arises that it too must lack authority. This is the intended connection through an objection. In fact, the words beginning “spoken by the Lord” indicate that such invalidity would be an undesirable conclusion. The meaning is: “In the Pāñcarātra tantra, which makes known that means to the highest final good which was taught by the Lord.” If the whole reading is adopted, the syntactic connection is: “In that Pāñcarātra tantra which makes known the means to the highest final good taught by the Lord.” Taking the first two sūtras to state the prima facie view (*pūrvapakṣa*) and the latter two to state the established conclusion (*siddhānta*), he says that an objection is raised and refuted.
-
-But how is this topic connected with the present pāda? In the preceding topics the authority of other tantras was provisionally proposed and then rejected. Since the purport of this pāda is to refute opposing positions, one ought likewise to propose and reject the authority of the Pāñcarātra tantra. Otherwise, in the earlier discussions too, the absence of authority of those other tantras ought to have been provisionally proposed and then refuted. This topic is therefore entirely out of place. Precisely for this reason, it is said, the interpretation of the sūtra beginning “because of the inconsistency of the Lord” as meaning “the doctrine of the Lord alone is to be accepted because the doctrines of others are inconsistent” is rejected as the interpretation favored by the opponents.
-
-We reply: this pāda is devoted to eliminating opposition to the Veda. In the Sāṃkhya topic and the others, it is exactly the opposition of the respective tantras to the Veda that was rejected; here also that very thing is rejected. To explain: the Sāṃkhya and other tantras, being founded on defective reasoning and therefore weak, stand in opposition to the Veda. The holy Pāñcarātra tantra, on the other hand, is in accord with the Veda and does not stand opposed to it. The apparent perception of a meaning contrary to the Veda is only an error. Thus, the removal of opposition to the Veda is common throughout the pāda, and there is no lack of connection. Alternatively, there is proper connection because the topic refutes the opposing view that Pāñcarātra is invalid.
-
-For this very reason the explanation given by others of the sūtra **महद्दीर्घवत्** — “As in the case of the great and the long” — as intended to ward off an objection to Brahman’s being the cause is inappropriate in this place. In a pāda devoted to refuting other systems, it might be suitable, after all opposing views had been criticized, to state at the end that no defect applies to one’s own doctrine. There is no occasion for such a discussion in the middle. The word *patiḥ* (“the Lord”) must be construed with all three sūtras: “because of the impossibility of the Lord’s superintendence”; “because of the Lord’s enjoyment and the like”; and “because the Lord would be finite or not omniscient.” The sūtrakāra’s intention is that, since Paśupati himself is characterized by inconsistency, his doctrine too is inconsistent. How otherwise could there arise the possibility that one who is established to be omniscient would declare himself to be the original cause and the like, notwithstanding such statements as the Vaiṣṇavas’ “Śambhu is like ...” and:
-
-> **आवां तवांगे संभूतौ ।**
->
-> “We two have arisen from a limb of yours.”
-
-[Editorial note: The fragment beginning **वैष्णवानां यथा शंभुः** is incomplete in the supplied transcript. Its force in this sentence is retained without supplying a conjectural complete quotation.]
-
-He presents the prima facie view with “In this connection, thus ...”. The passage from *param* to *jāyate* is from a Pāñcarātra work. He explains, with the words beginning “Here ...”, the allegation that it teaches a meaning contrary to the Veda.
-
-**Brahmasūtra 2.2.40**
-
-In the preceding sūtra the entirety of the sentence needed by the proponent of the prima facie view was cited. Here only that portion which is required for the present sūtra has been taken. The word to be explained is *kartuḥ* (“from the agent”). By connecting it with the word “origination” introduced earlier and following the consequent syntactic meaning, it has been modified in explanation to *karaṇasya* (“of the instrument”). “Of the mind” is its interpretation. The sense of “from the highest Brahman alone” is that it is Brahman, having *ahaṃkāra* as its body, which is the cause in relation to the mind, and not the individual soul; for this is what the Śruti teaches. This also indicates something more: since *ahaṃkāra* is not produced by mind, the statement “From that arises *ahaṃkāra*, called Aniruddha” also teaches a meaning opposed to the Veda. He sums this up with “Therefore ...”. In the preceding sūtra the ground of invalidity was the assertion of the inconceivable origination of the individual soul; here the ground of invalidity is the assertion of a contradicted proposition, namely that the mind, an evolute of *ahaṃkāra*, arises from the individual soul. This is the distinction.
-
-**Brahmasūtra 2.2.41**
-
-“Because of the word *vā*”: the particle *vā* signifies an alternative. First, the interpretation belonging to the prima facie position was stated; now the interpretation belonging to the established position is given. Thus there is a change of standpoint. This indeed is why, in the earlier Mīmāṃsā as well, the particle *vā* is explained as separating one position from another, as in:
-
-> **अपि वा कर्तृसामान्यात् ।**
->
-> “Or rather, because of the common agent.”
-
-> **एकं वा संयोगरूपचोदनाख्याविशेषात् ।**
->
-> “Or it is one, because there is a particular difference in the form of conjunction and in the designation of the injunction.”
-
-“And *ādi*”: although the word *ādi* is ordinarily always masculine, a derivative formed with the affix *ṇini* from the verbal root **अद् भक्षणे** (“to eat”) is not [restricted in the way assumed in the objection]. It conveys the supreme causal status through the fact of being the destroyer of all. [Editorial note: The transmitted clause concerning the gender and derivative formation is grammatically compressed and appears disturbed; the argument concerning the alternative derivation of *ādi* is clear.]
-
-Here the sūtra says “in the condition of knowledge and the like,” rather than “in the condition of the supreme Brahman,” in order to recall the teaching of that Āgama. For in that Āgama it is said:
-
-> **सर्वे ते चैतन्यस्वरूपिणः ।**
->
-> “All of them have consciousness as their essential nature.”
-
-Thus all, beginning with Vāsudeva, have the nature of knowledge. And by the words:
-
-> **भगवान् वासुदेवः परा प्रकृतिः ।**
->
-> “The Blessed Vāsudeva is the supreme source,”
-
-it teaches that the Supreme Self, qualified by the special bodily form named Vāsudeva, is the highest cause. Accordingly, because the Vedāntas establish that the supreme Brahman alone is of the nature of knowledge and is the highest cause, the status of the supreme Brahman is established also for Vāsudeva and the others, who are described as knowledge and as the highest cause. Their consistency with Vedānta is thereby shown. This is indicative also of further things, namely the state of Brahman as possessed of qualities such as *vīrya* and as the creator and so on. This is precisely why the *Bhāṣya* uses the expression “of Saṃkarṣaṇa, Pradyumna and Aniruddha too.”
-
-There is the doctrine of four *vyūhas* and the doctrine of three *vyūhas*. According to a traditional explanation, because the Vāsudeva who is included among the *vyūhas* is not different in any respect from the supreme Vāsudeva, it is properly a doctrine of three *vyūhas*. In this connection one should contemplate the following verse:
-
-> **षाड्गुण्यात् वासुदेवः पर इति स भवान् मुक्तभोग्यो बलाढ्यात् ।**
-> **बोधात् संकर्षणस्त्वं हरसि वितनुषे शास्त्रमैश्वर्यवीर्यात् ।**
-> **प्रद्युम्नः सर्गधर्मौ नयसि च भगवन् शक्तितेजोऽनिरुद्धः ।**
-> **बिभ्राणः पासि तत्त्वं गमयसि च तथा व्यूह्य रंगाधिराज ॥**
->
-> “O Lord of Raṅga! As Vāsudeva, possessing all six qualities, You are supreme and are enjoyed by the liberated. As Saṃkarṣaṇa, manifesting strength and knowledge, You withdraw [the universe] and propagate the scriptures. As Pradyumna, possessing sovereignty and vigor, You direct creation and dharma. As Aniruddha, bearing power and splendor, You protect and also impart knowledge of reality, thus arranging Yourself into the *vyūhas*.”
-
-The six qualities denoted by the word *Bhagavat* are present in Him; of those qualities, one pair apiece is especially manifest in Saṃkarṣaṇa and the others. The meaning, therefore, is “in the condition of Brahman qualified by such attributes.” Hence it follows that Saṃkarṣaṇa and the others are the presiding deities of the individual soul and the other principles.
-
-Or, in the sūtra, the word “knowledge” may refer to the individual soul, and *ādi* may refer to mind and *ahaṃkāra*. Then the meaning is “in the condition of the individual soul, mind and *ahaṃkāra*, Saṃkarṣaṇa and the others,” that is, “in their condition as presiding deities of the individual soul and so forth.” The purport is this: the word *ādi* has three meanings: “beginning with,” “cause,” and “destroyer.” In expressions such as “all things beginning with ...” and “qualities beginning with accessibility and affectionate concern,” it means “beginning with.” In “Brahman is the primordial source of the entire world,” it means “cause,” according to the etymologies:
-
-> **आदीयते अस्मात्कार्यम् । आदिः कारणम् ।**
->
-> “The effect is taken from this; *ādi* means cause.”
-
-When derived with the *ṇini* affix from **अद् भक्षणे** (“to eat”), it has the meaning “destroyer.” All three meanings are possible here.
-
-On the first interpretation, “knowledge” refers to the Supreme Self qualified by the distinctive attribute of knowledge, while *ādi* refers to Brahman qualified by attributes other than that, such as power. Thus Saṃkarṣaṇa, Pradyumna and Aniruddha indicated by the cited Pāñcarātra passage denote Brahman qualified by knowledge or Brahman qualified by power and the like; they do not denote individual souls. The terms “individual soul,” “mind,” and “*ahaṃkāra*” do not designate those entities themselves, but their presiding deities. In expressions such as “the individual soul is born,” the words “individual soul” and so forth do not designate the substantive, but only the qualifier: their meaning must be understood as “Saṃkarṣaṇa who presides over the individual soul,” and similarly in the other cases. Although the individual soul and the others seem to be presented as the substantives, that appearance must be abandoned because their literal sense is contradicted; for subsequently the origination of the individual soul is denied.
-
-On the second interpretation the meaning is “in the condition of Brahman, well known in the Upaniṣads as knowledge itself and as the cause.” Even in the previously cited passage in question, this causal meaning is indicated by the ablative expressions “from Vāsudeva,” “from Saṃkarṣaṇa,” and “from him.” If the meaning “destroyer” is adopted, Saṃkarṣaṇa is the one who carries out dissolution. Accordingly Saṃkarṣaṇa is declared to be the destroyer who is qualified by knowledge.
-
-Next he repeats the prima facie objection and refutes it expressly with the words beginning “What has been stated is ...”. The sentence beginning “named Vāsudeva” declares that the four *vyūhas*—Vāsudeva and the others—are the supreme Brahman, and also states the cause and purpose of Brahman’s [manifesting in those forms]. Next he shows the validity of the scripture that treats this subject, beginning “Just as ...”. Here, that is, in the scripture under discussion, *cāturātmya* means the four selves, Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha. “It is worshipped as something to be done” means that they are taught as objects of worship. “By their own names” means by the respective names of the *vyūhas*, accompanied by the word *namaḥ* and the like. “That” means the Āgama, and “is said by Brāhmaṇas” means it is so called by those who know Brahman. Among the divisions of this system into Āgama, Mantra, Tantra and Tantrāntara, the derivation of “Āgama” is given in that verse.
-
-With the words beginning “And that ...” he demonstrates, on the basis of textual authority, that worship of the fourfold Self is worship of the supreme Brahman. Since the phrase “the real Brahman named Vāsudeva” teaches Vāsudeva’s status as the supreme Brahman, and since this very Vāsudeva assumes a fourfold form, the fourfold worship of Him is precisely worship of Brahman. Because it is Vāsudeva Himself who becomes fourfold in this manner, the worship of Saṃkarṣaṇa and the others also leads to the attainment of Vāsudeva. This he states with the words beginning “For that ...”.
-
-Then he explains the purpose of the worship of the *vibhavas* (manifest incarnations), *arcā* (consecrated manifestations), and the others described there, beginning “From the worship of the *vibhavas* ...”. Here the view of liberation attained through successive stages (*krama-mukti*) is stated. The expression “the subtle supreme Brahman named Vāsudeva” is employed to indicate that there is no very great difference between the supreme Vāsudeva and the subtle Vāsudeva. Since the question was introduced specifically in relation to the *vyūhas*, the answer too was intended to culminate in that subject, and the *vyūha* is therefore explained after the *vibhava*. “The fourfold *vyūha*” means a division into four. Some also say that among the twelve *vyūhas* beginning with Keśava, groups of three are respectively manifestations of Vāsudeva and the other *vyūhas*. Since the four *vyūhas* are themselves manifestations of the supreme Brahman in the subtle state, and that is relevant to the present matter, the subtle form is explained after the *vyūha*. The word “named Vāsudeva” is supplied on the authority of the passage beginning “From whom ...”.
-
-Now the Śruti too teaches that the supreme Brahman descends in bodily forms freely assumed by His own will. Since this is also consistent with the Śruti, the authority of the [Pāñcarātra] tantra cannot be opposed. He says this with “Therefore ...”. But, if this is so, how can the words for the individual soul and the other principles be used in apposition to Saṃkarṣaṇa and the other forms of Brahman? He answers with the words beginning “There ...”. Moreover, because the individual soul and the others are not themselves Saṃkarṣaṇa and the others, the names “Saṃkarṣaṇa,” and so forth should not be taken as signifying the essential nature of an individual soul and the like. With “Just as ...” he gives an illustration: the relation here is like the co-reference between a body that is governed and the embodied indweller who governs it. Although the account of the origination of the individual soul occurring here could readily have been reconciled in the manner used to reconcile Śruti statements about the origination of the soul, and although the prima facie objector could somehow have been silenced in that way, such is not the meaning of the passage as it stands. Therefore an alternative explanation has been given.
-
-**Brahmasūtra 2.2.42**
-
-“The form of *prakṛti*” means “the essential nature of *prakṛti*.” “In the form of pervasion” is stated because of the derivation of the word *ātman* from the verbal expression *āpnoti* (“it pervades” or “reaches”). The intention is this: how could the very same text which describes [the individual soul] as “in truth without a beginning and without an end,” thereby affirming both its eternity and its reality, also teach its origination? Taking the word *vipratiṣedha* in the sense of negation, he says “it is indeed denied.” By “in all [the texts], in this way ...”, he brings out the significance of the prefix *vi-*.
-
-But if the Pāñcarātra tantra denies the origination of the individual soul, surely this makes its authority all the more impossible. For passages in the Veda such as:
-
-> **प्रजापतिः प्रजा असृजत ।**
->
-> “Prajāpati created the creatures.”
-
-> **तोयेन जीवात् व्यससर्ज भूम्याम् ।**
->
-> “[He] emitted [them] upon the earth through water and from the living being.”
-
-[Editorial note: The second Vedic quotation is reproduced as transmitted; its boundaries and verbal form may be corrupt, and the English rendering is correspondingly tentative.]
-
-teach the production of the individual soul, whereas the Pāñcarātra teaches its contrary, eternity. That the individual soul is non-eternal is also reasonable, given ordinary speech such as “he was born.” Passages such as “it is not born” may refer to the supreme Brahman, since they also speak of unrestricted omniscience, or may refer to something else. In answer to this he says “Birth, death, and so forth ...”. The intention is that conventional expressions about birth and death refer to the soul’s association with and separation from particular bodies, which cause the contraction and expansion of its knowledge. Therefore, since the Śruti itself intends to teach the eternity of the soul, and since the Pāñcarātra likewise denies its origination and the like, there is no teaching in it of a meaning opposed to the Śruti. He concludes with “Therefore ...”: there is no room to suspect invalidity on that account.
-
-But the assertion that Pāñcarātra is authoritative is untenable, because it teaches what contradicts the Veda. Indeed, in Pāñcarātra itself, by the statement beginning “in the Vedas along with their limbs ...”, the Veda is disparaged. For there it is told how Śāṇḍilya did not attain the highest goal of human life even after studying the Vedas with their auxiliaries, and that he therefore studied Pāñcarātra. From this one learns that the highest human end taught in Pāñcarātra is different from that taught by the Veda. It is thus not a valid means of knowledge. This prima facie objection he repeats with “And this also ...”.
-
-He answers with “That too ...”, intending that the statement is a eulogy rooted in [Pāñcarātra’s] clarity of exposition, in accordance with the principle that apparent disparagement [of one thing] may serve to praise [another]. The sense is: certain people, who have not studied the Vedas and have not understood the body of interpretive reasoning that supplements them, make such proclamations, developed out of their fondness for [a text] merely on that account. Alternatively, the sense is that it arises from these very people’s reverence for the authority of the Veda. To establish that the passage has a laudatory intention, he gives illustrations, beginning “Just as ...”. The first illustration is from the ritual portion of the Veda, and the second from the Upaniṣads.
-
-On examining the statement “Then, not finding firm establishment ...”, he gives, beginning “Or rather ...”, a different understanding of the second illustration. With “Precisely so ...”, he brings the meaning established in the illustration into correspondence with what is being illustrated. The syntactic connection is: “Because it declares the reality of the supreme Brahman, it is understood to have been exactly thus with Śāṇḍilya.” The reason for understanding it in that way is the later declaration that the supreme Brahman known through Vedānta is named Vāsudeva.
-
-The purport is as follows. The highest reality taught by the Vedas together with their auxiliaries is precisely the reality taught in the *Bhūmavidyā*. Yet Nārada, who wished for knowledge of the Self, had not understood the highest reality taught by those Vedas; and because he had not obtained that knowledge, he spoke as he did. Exactly so here: the supreme reality called Vāsudeva, taught by the Vedas and their auxiliaries, is what the holy Pāñcarātra also teaches. Śāṇḍilya, however, even after studying the Vedas with their auxiliaries, could not grasp their meaning because the meaning taught by the exceedingly profound Veda is difficult to apprehend. Since he had not attained that meaning, he studied the Pāñcarātra scripture. Thus this is not a teaching contrary to the Veda.
-
-But how is it known that Pāñcarātra makes clear the meaning of the Veda, and that the reality taught by the Veda can thus be easily understood through it? He replies with “Likewise ...”. Since the text says “I do not perceive the way to the highest good free from doubt,” and since the responding verse says “He summarized it so that it could be easily [understood],” it is evident that the purpose of the scripture is easy understanding. And the words “having gathered its essence” clearly show that it is an elucidation [of the Vedic meaning].
-
-One might still ask: the Lord produced the Buddhist Āgama in an incarnation as the Buddha; why could not His creation of this Āgama likewise be intended to delude? In response, he points out that defects such as deception are impossible in the Lord, explains the purpose of His composing Pāñcarātra, and argues that, although the Pāñcarātra is authored by a person, its author cannot suffer from defects such as delusion or inadvertence. It therefore deserves confidence like the Veda, and has authority because it teaches the meaning taught by the Veda. He concludes with “Therefore ...”. “Therefore” means “because the meaning of the Veda is difficult to understand.”
-
-The true position here is this. Since the purpose of divine incarnation is the destruction of the wicked and the protection of the virtuous, the Lord, appearing in incarnations such as the Buddha, composed the Buddhist Āgama for the destruction of the wicked. The very same Lord composed the Pāñcarātra tantra to protect good persons such as Nārada and Śāṇḍilya by instructing them in the truth. For it is Nārada and the others who are the hearers of Pāñcarātra, as the tantra itself says. The account of Nārada and the others being its hearers cannot itself be designed to deceive; otherwise everyone would be left distrusting everything everywhere. Furthermore, disparagement of the authority of the Veda is evident among the Buddhists and others, but not in this work. Moreover, thousands of meanings taught by the Vedas are expounded here, unlike in the others. It is expressly stated that the Vedas alone are the root of Pāñcarātra, and that the Vedas constitute valid authority. Therefore it is not right for those who acknowledge valid means of knowledge to impose a similarity to non-Vedic Āgamas upon this work, which was composed for the purpose of elucidating the Veda.
-
-Next he repeats and refutes the interpretation favored by others, according to which these four sūtras were all formulated in order to teach that, because certain parts of Pāñcarātra do indeed teach things contrary to the Veda, the whole Pāñcarātra is not authoritative: some of it has authority and the remainder does not. Their intention is that, because this pāda aims to refute opposing doctrines, even in the case of Pāñcarātra the four sūtras should teach that certain portions lack authority. What follows is their interpretation.
-
-**The rival interpretation:** Although the authority of the Pāñcarātra Smṛti must be accepted insofar as it accords with Śruti, there are certain portions whose lack of authority must nevertheless be admitted. It is to establish precisely this that the present topic is introduced. To explain: there is one Blessed Lord alone, Vāsudeva, pure, whose nature is knowledge, the ultimate reality. Dividing Himself fourfold, He is established in the forms of the four *vyūhas*, Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha. The one named Vāsudeva is called the Supreme Self; the one named Saṃkarṣaṇa is called the individual soul; Pradyumna is called the mind; and Aniruddha is called *ahaṃkāra*. Of these, Vāsudeva is the supreme source, while Saṃkarṣaṇa and the others are effects. The Bhāgavatas hold that a person who has worshipped the Blessed Supreme Lord in this form for a hundred years through *abhigamana* (approach), *upādāna* (preparation and gathering the materials), *ijyā* (worship), *svādhyāya* (recitation or study), and *yoga* becomes free from afflictions and attains the Lord Himself.
-
-
-The Pāñcarātra teaching as reproduced in this opposing account runs as follows (word divisions regularized):
-
-> **भगवानेवैकः वासुदेवः निरञ्जनज्ञानस्वरूपः परमार्थतत्त्वं स चतुर्धा आत्मानं प्रविभज्य प्रतिष्ठितः वासुदेवसंकर्षणप्रद्युम्नानिरुद्धव्यूहरूपेण । वासुदेवो नाम परमात्मोच्यते । संकर्षणो नाम जीवः । प्रद्युम्नो नाम मनः । अनिरुद्धो नाम अहंकारः । तेषां वासुदेवः परा प्रकृतिः । इतरे संकर्षणादयः कार्यम् । तमित्थंभूतं परमेश्वरं भगवन्तमभिगमनोपादानेज्यास्वाध्याययोगैर्वर्षशतमिष्ट्वा क्षीणक्लेशो भगवन्तमेव प्रतिपद्यते ।**
->
-> “There is one Blessed Vāsudeva alone, stainless and of the nature of knowledge, the highest reality. Dividing Himself fourfold, He abides as the four *vyūhas*, Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha. Vāsudeva is called the Supreme Self; Saṃkarṣaṇa is called the individual soul; Pradyumna the mind; and Aniruddha *ahaṃkāra*. Vāsudeva is their supreme source, and Saṃkarṣaṇa and the others are effects. Whoever worships that Supreme Blessed Lord in this manner for a hundred years through approach, preparation, worship, study and yoga, becomes free of afflictions and reaches the Lord Himself.”
-
-The claim that the Supreme Self is established in four differentiated *vyūhas* is not rejected, because the Supreme Self’s multiplicity is known from the declaration:
-
-> **स एकधा भवति त्रिधा भवति ।**
->
-> “He becomes onefold; He becomes threefold.”
-
-Likewise, the claim that *abhigamana* and the rest constitute worship of the Lord is wholly accepted, since such devotion to the Lord, in the form of *īśvarapraṇidhāna*, is sanctioned by Śruti and Smṛti. What is not consistent, however, is that the individual soul called Saṃkarṣaṇa is produced from Vāsudeva. If that were so, defects such as the impermanence of the individual soul would follow; and, if the soul were impermanent, its attainment of the Lord and the like would be impossible. For this very reason the sūtrakāra denied origination [of the soul] in such sūtras as:
-
-> **नात्मा श्रुतेर्नित्यत्वाच्च ताभ्यः ।**
->
-> “The Self is not [produced], because of the Śruti, and because its eternity is known from those [texts].”
-
-Therefore the statement that the individual soul is produced is inconsistent. Similarly, since instruments such as axes are not seen to arise from agents such as Devadatta, it is also inconsistent to say that the mind, an instrument called Pradyumna [in this account], arises from Saṃkarṣaṇa, the individual soul, who is an agent. Nor is there any Śruti teaching such an origination.
-
-But suppose one says that Vāsudeva, Saṃkarṣaṇa and the rest, all endowed with the six qualities beginning with knowledge, are exclusively forms of the Supreme Self, and are not individual soul and the like. Even then it is impossible to refute the objection concerning the impossibility of origination. For what is being proposed here? Is the proposal that Vāsudeva and the other three are four beings with identical attributes, but without unity of self? Or is it that they are the four *vyūhas* of a single Blessed Lord, with identical attributes? The first alternative is not acceptable, because it entails imagining several Lords, and because plurality is purposeless when the task can be accomplished by one alone. The second alternative too is not acceptable, because origination is impossible: Saṃkarṣaṇa cannot arise from Vāsudeva, Pradyumna from Saṃkarṣaṇa, and Aniruddha from Pradyumna. All four have equal attributes, and no superiority is seen in the products compared with their producers; whereas the admission of such production requires that there be an appropriate superiority or distinctive excess [in the causal relation].
-
-Thus, since it contradicts itself as well as the Veda, Pāñcarātra is not authoritative. In some places it says that knowledge and the other qualities are attributes of Vāsudeva, while in others it describes them as Vāsudeva’s essential nature. Further, by celebrating Śāṇḍilya’s failure to obtain the highest good from the Vedas and his obtaining it from Pāñcarātra, it seems to disparage the Veda. Accordingly Pāñcarātra is not a valid authority. **Thus ends the rival interpretation.**
-
-He rejects it by saying that it does not conform to the very wording of the sūtras: that is, it does not conform to words such as *vā* and *tadapratiṣedhāt* (“because that is not denied”). Indeed, the word *Pāñcarātra* is itself explained by the etymology:
-
-> **पञ्च इतराणि शास्त्राणि रात्रीयन्ते ।**
->
-> “Five other systems are consigned to night [obscured].”
-
-But, one may ask, since Pāñcarātra teaches minor occult practices such as immobilization and bewilderment (*stambhana* and *mohana*), how can it be accepted by those who desire liberation? We reply: just as the section of the Veda prescribing hostile rites (*abhicāra*) and the like is accepted according to the qualifications of the practitioner, so it is here. And, as trust in rites with unseen results, such as those leading to heaven, is supported by trust in rites with visible results, such as the *kārīrī* rite, minor practices with immediately apparent results are taught so that trust in the accomplishment of the promised result of a scripture about liberation may be established. There is therefore no contradiction to its authority.
-
-Moreover, the Sāṃkhyas and Vaiśeṣikas, though accepting the dharma taught by Śruti, did not accept reality as it actually is. The Buddhists, Jains and Pāśupatas, on the other hand, altered both [reality and dharma]. In the Pāñcarātra tantras, the practice and dharma taught are precisely those established in the Vedānta, the end of the three Vedas. Therefore there is no contradiction with the Veda in any respect.
-
-The sense of the passage is as follows. In statements such as “Saṃkarṣaṇa, called the individual soul, is born,” the birth of the deity who presides over the individual soul and the others is what is admitted. Hence there is no occasion for the objections stated in the two sūtras, which rest on a different understanding. Nor do we accept the supposition of many independent Lords. What we accept is a plurality of bodily forms of the one Lord, Vāsudeva. That such manifestations can arise is well known from the Śruti:
-
-> **अजायमानो बहुधा विजायते ।**
->
-> “Though unborn, He is born in many ways.”
-
-Thus the proposed objection has no place. As to the assertion that what is produced must possess some distinction or superiority in relation to the producer, that has already been answered by the manifestation of the specific functions proper to the respective incarnations. Nor is there any mutual contradiction. For our established doctrine accepts that Brahman, whose very nature is knowledge and the other auspicious qualities, is also their possessor; therefore statements expressing either of these are not mutually inconsistent.
-
-Even if some seeming inconsistency existed anywhere, it would not be right to impose a contradiction upon it and then forcibly divert the sūtras to some other meaning in order to prove Pāñcarātra invalid on that basis. The answer to the allegation of disparagement of the Veda has already been given.
-
-But if this topic supports the authority of the Pāñcarātra tantra, would it not be out of place in this pāda, which aims to refute opposing views? No; the answer has already been given. Even granted that the pāda is directed toward refuting opposing views, the view of those who assert that Pāñcarātra must lack authority simply because it is a tantra is itself opposed to the sūtrakāra, who accepts its authority. It is therefore wholly appropriate to refute that view. Since the earlier Mīmāṃsā has established that the word *vā* can signal a reversal of standpoint, there is no room for a further objection based on that word either.
-
-One might then ask: in the sūtra “And because of contradiction,” just as in the sūtra **विप्रतिषेधाच्चासमञ्जसम्** (“And it is inconsistent because of contradiction”), the word *vipratiṣedha* surely signifies reciprocal contradiction; how can a sūtra with that meaning establish authority? This also is not an objection. The word *vipratiṣedha* certainly refers to contradiction. Here there would be contradiction between a scripture which denies the origination of the individual soul and a statement asserting that origination. The sūtra can therefore be understood as referring to the denial of the soul’s origination, the denial which removes the cause of such contradiction. There is no difficulty.
-
-Even if that explanation is felt to be less than natural, its lack of naturalness is outweighed by the impropriety of the rival meaning. Where a meaning is untenable, the seeming naturalness of individual words accomplishes nothing. And that impropriety is recognized from its opposition to the sūtrakāra’s intention. This is why the commentator says “And it contradicts the intention of the sūtrakāra.”
-
-**The intention of the Sūtrakāra and the testimony of the Mahābhārata**
-
-With the words beginning “For thus ...” he explains how the rival explanation contradicts the sūtrakāra’s intention. “Reasoning” (*nyāya*) means that which removes doubt, erroneous apprehension and the like regarding the meaning of one’s own studied Vedic recension. “Elucidation” (*upabṛṃhaṇa*) means revealing the meaning of the recension one has studied in concordance with Vedic recensions that one has not studied. Because the composition of the sūtras and the composition of the *Mahābhārata* serve distinct purposes, there is no room to suggest that one of the two compositions by the sūtrakāra would be redundant. To indicate just this, the qualifying expression “which expounds the reasoning of Vedānta” is employed with reference to the sūtras, and the expression “and for the elucidation of the Veda” is also employed. To show that it would be improper to accept mutually contradictory meanings in the sūtras and the *Bhārata*, words establishing the identity of their author are employed: “The sūtrakāra, having expounded the sūtras, composed the *Bhārata-saṃhitā*.”
-
-“Through a great composition” means “in great detail.” “Having adopted the Pāñcarātra procedure”: the intention is that, if the sūtrakāra had regarded Pāñcarātra as invalid, his presenting its procedure in such great detail would have been inconsistent. What more need be said? The sūtrakāra explicitly declares the holy Pāñcarātra to possess even greater essentiality and authoritative force than the *Bhārata* he himself composed. He introduces this by “This, from the hundred ...”. [Editorial note: The supplied text gives only the opening lemma of the underlying quotation, not the entire verse.]
-
-In that passage, “the churning rod of intelligence” (*mati-manthāna*) means a churning rod consisting of understanding. “Of bipeds” (*dvipadām*) means “of human beings.” “Āraṇyaka” means “Upaniṣad.” “This is *śreyas*” means that it teaches the means of obtaining worldly good. “This is Brahman” means that it teaches Brahman, the highest object of attainment. “This is the unsurpassed *hita*” means that it teaches the means to final release. “Favored by Ṛg, Yajus and Sāman” means that it teaches all the matters set forth by the Ṛgveda, Yajurveda and Sāmaveda. “And likewise by Atharvan and Aṅgiras” means that it teaches what is set forth by the Atharvaveda seen by Atharvan and Aṅgiras. [Editorial note: The source's compound **अथर्वाङ्गिरसैस्तथा** is explained by the commentator in this way; the transmission is somewhat compressed.]
-
-Likewise, to show that the sūtrakāra cannot have intended Pāñcarātra to lack validity, because he also says that all should worship Mādhava according to the procedure prescribed by the holy Pāñcarātra, he introduces another passage by “In the Bhīṣma-parvan also ...”. Thus, since in the *Bhārata* of his own composition the sūtrakāra teaches the authority of the holy Pāñcarātra, he could not have had even the slightest intention of teaching its invalidity in this *Śārīraka* scripture. He expresses this with “How, in this way ...”. The epithet “the foremost among knowers of the Veda” is used to indicate the absence of such an intention. The epithet beginning “known through Vedānta ...” indicates that Pāñcarātra is not such [a non-Vedic system]. Otherwise one would have to treat the author’s words as the ramblings of a madman.
-
-But, one may object, the *Mahābhārata* also speaks highly of Sāṃkhya and the other systems. Therefore the mere fact of praise does not prove that Pāñcarātra should be accepted; otherwise Sāṃkhya and the others too would have to be accepted. If it be said that they are not to be accepted because they are rejected in the present *Śārīraka* text, then the same kind of rejection might apply to Pāñcarātra as well, and it too would be unworthy of acceptance. Hence the sūtrakāra must have intended to deny the authority of Pāñcarātra as well. Such is the intended objection introduced by “But Sāṃkhya too ...”. He answers “No.”
-
-“[It] introduces a rule of reasoning”: the praise of Sāṃkhya and the others in the *Mahābhārata* was given with the intention that their authority is accepted insofar as they are not opposed to the Veda. In the same way, it is necessary to acknowledge the authority of Pāñcarātra in what is not opposed to the Veda. There is, however, this distinction: Sāṃkhya and the other systems teach matters opposed to the Veda as well, and therefore do not possess authority in their entirety. But Pāñcarātra, because it does not teach anything contrary to the Veda anywhere, possesses authority in its entirety. The occasional mistaken appearance of contradiction has already been removed. Accordingly, the sūtrakāra does intend that Sāṃkhya and the others be accepted in certain respects even here.
-
-Now, wishing to express his own understanding in support of what he has said, he unfolds the meaning of the question with the words “What are these ...?”. If the [various disciplines] are proposed as teaching one single reality, there will naturally be a desire to know which reality that is. Therefore the question “What is that one reality?” is asked. “Because alternatives are impossible in the nature of a real thing”: alternatives are observed and are appropriate in action according to differences of qualification, time and result, but not in the case of a thing itself. The very same thing cannot rightly be a donkey to one person and a buffalo to another.
-
-If, however, the [disciplines] are proposed as teaching different realities, there will be a desire to know which distinct valid means of knowledge to accept. Therefore the question is asked, “If only one valid means of knowledge is to be admitted, which one is it?” “Knowledges” means “means of knowledge.” “Different doctrines”: the sense is this—when you ask, “What are these?”, are you questioning the intentions of the authors of the respective works, or are you questioning the true condition of things? If it is the former, then these doctrines are indeed each established separately.
-
-“The expounder of Sāṃkhya”: here the intended statements are such as:
-
-> **सांख्यस्य वक्ता कपिलः परमर्षिः स उच्यते ।**
-> **हिरण्यगर्भो योगस्य ... पाशुपतं शिवः ।**
->
-> “The great sage Kapila is said to be the expounder of Sāṃkhya; Hiraṇyagarbha [is the expounder] of Yoga ... and Śiva [of] the Pāśupata [system].”
-
-[Editorial note: The transmitted middle words **मानं पाशुपतं शिवः** appear disturbed. The ellipsis marks the uncertain intervening wording, not an omitted argument in the translation.]
-
-“Avāntaratapāḥ” means Nārāyaṇa. “Teacher of the Vedas”: in the preceding instances it was said “the expounder” or “he spoke,” but in this case, instead of saying that, the word “teacher” is used. It thereby conveys that the Lord merely acts as teacher of the Veda, not as its author. Since this also indicates that the Veda is not a human composition, the commentator says “having declared the non-human authorship of the Vedas.”
-
-Next, taking the question as one concerning the actual nature of things, the proper answer is that all the systems have one and the same ultimate basis. With the words “To one speaking thus ...” he states what follows from the verse. He then directly adduces the very passage that establishes, as authoritative testimony, that all the systems ultimately rest upon Nārāyaṇa: “And this indeed he says ...”. “Final basis” (*niṣṭhā*) means the ground in which they culminate. The passage up to “is seen” is explained by the passage up to “is understood to be the final basis.” “These are mutually limbs of one another” is the expression to be explained. “Having become united” means united in the relation of principal and subsidiary.
-
-With the words “In this [scripture] ...”, he answers the question: if this is so, how can Sāṃkhya and the others be rejected in the present text? “Not the very nature of Yoga”: the purport is that Yoga, as consisting of *yama*, *niyama*, and the other members, is accepted here also. “And the nature of Paśupati”: the purport is that his essential nature is accepted insofar as he is understood to be a mode of Brahman.
-
-But, one might object, a statement beginning “Sāṃkhya, Yoga ...” explicitly says that Sāṃkhya and the others, just like the Veda and Pāñcarātra, are not to be refuted by reasoning. Since this seems to teach their authority, how can their invalidity be asserted? He replies with “Therefore Sāṃkhya ...” that the same explanation already given applies to this passage too. On examining the true nature of things, the authority of revelation assisted by reasoning establishes that the realities taught in those individual systems are modes of the Blessed Lord. Therefore there is no objection to admitting the existence of those realities themselves.
-
-This is exactly why it was said:
-
-> **निष्ठा नारायणः प्रभुः ।**
->
-> “The final basis is the Lord Nārāyaṇa.”
-
-The great seer Vedavyāsa has said, “The final basis is the Lord Nārāyaṇa.” Its meaning is this: the established conclusion of Vedic knowers such as ourselves is that Nārāyaṇa alone is the principal object taught by all the systems, beginning with Sāṃkhya, and the ground in which they terminate. Therefore acceptance of any other [independent ultimate principle] is a fabrication of people of little knowledge. Precisely this supposition of something else is prohibited by the words:
-
-> **निष्ठा नारायणः प्रभुः ।**
->
-> “The Lord Nārāyaṇa is the ultimate resting place.”
-
-It is also stated elsewhere:
-
-> **सर्वेषामपि तन्त्राणां निष्ठा नारायणः परः ।**
->
-> “The supreme Nārāyaṇa is the final basis of all the tantras.”
-
-Furthermore, the statement:
-
-> **न हन्तव्यानि हेतुभिः ।**
->
-> “[These systems] should not be demolished by reasons,”
-
-teaches that they should not be demolished by reasoning; it does not teach that they must remain untouched even if they are contrary to the Veda. We do not reject Sāṃkhya and the others merely through the force of reasoning. Rather, we set aside those portions of them that contradict the Veda.
-
-Thus, unlike the Sāṃkhya and Vaiśeṣika doctrines, which accept only the dharma taught in Śruti while failing to accept the reality taught in Śruti, and unlike the doctrines of Buddha, Kṣaṇika and Paśupati, which accept neither the reality nor the dharma taught in Śruti and instead embrace realities and practices imagined by themselves, the holy Pāñcarātra teaches reality and dharma as they truly are, in the form established at the end of the three Vedas. Since it is therefore not opposed to Śruti in any respect at all, it deserves at all times to be accepted, like the Veda itself, by seekers of the highest good.
-
-Suppose it is claimed that the passage beginning “Sāṃkhya, Yoga ...” intends that Sāṃkhya and the others are authoritative even in those parts where they teach something contradictory—for instance, that the violence involved in the Jyotiṣṭoma sacrifice and other rites is *adharma*. Then, by the rule expressed in:
-
-> **विरोधे त्वनपेक्ष्यम् ।**
->
-> “But where there is contradiction, it must be disregarded,”
-
-the passage itself would not qualify as a valid authority. Consequently, to make all the statements mutually consistent, it must be admitted that the passage teaches the authority of those systems only in their non-contradictory portions.
-
-In this way, in the present pāda the authority of the holy Pāñcarātra has been upheld after the refutation of opposing systems, including Sāṃkhya.
-
-But, one may ask, if a pāda is devoted to the rejection of opposing systems, all the opposing systems ought to be refuted in their entirety. Here only the Sāṃkhya and related opposing views have been refuted, not the Yoga and other views as well. Is it then not the sūtrakāra’s intention that Yoga and the others are authoritative, just like Pāñcarātra? In answer to this, the teachers say:
-
-> **योगास्सांख्यव्युदासात् कणचरदमनादक्षपादानुयाताः ।**
-> **बौद्धोन्माथेन लोकायतमुषितधियो जैनभंगात् तदुत्थाः ।**
-> **पत्युस्तन्त्रे पशूनां प्रकटितविहतौ तादृशापष्टुनिष्ठाः ।**
-> **ध्वस्तास्तत्तुल्यतर्कागमशरणतया साकमस्मिन् कुदृग्भिः ॥**
->
-> “Through the rejection of Sāṃkhya, the Yogins [too are refuted]; through the defeat of Kaṇacara [Kaṇāda], the followers of Akṣapāda [too are refuted]. Through the overthrow of Buddhism, the Lokāyatas whose understanding is impaired [are refuted]; through the breaking of the Jain position, those arising from it [are refuted]. Through the manifest contradiction revealed in the tantra of Paśupati, adherents of similarly unsound systems are overthrown, together with those of false vision who rely upon comparable reasoning and Āgamas.”
-
-“Those arising from that” means those arising from Jainism, namely the Bhāṭṭas. “Those devoted to similarly unsound positions” means those attached to deficient systems, such as that of the Śākyas, comparable to the Pāśupata tantra. “Together with those of false vision” means together with those attached to the systems of Śaṅkara, Bhāskara, Yādavaprakāśa, and others.
-
-[Editorial note: The explanation “those arising from the Jains are the Bhāṭṭas” is retained as it stands in the supplied commentary; this is the commentator’s classification and is not silently altered. The spelling of the metrical quotation is normalized only where its word boundaries were plainly conflated.]
-
-One should also bear in mind that these ācāryas—particularly Yāmunācārya—established in the *Āgamaprāmāṇya* the authority of the Pāñcarātra Āgama in every respect.
-
-**Thus ends the Utpattiasaṃbhava Adhikaraṇa.**
-
-**Thus ends the second pāda of the second chapter.**
-
-> **श्रीः । श्रीमते भगवद्रामानुजाय नमः ।**
->
-> “Śrī! Reverence to the venerable Bhagavad Rāmānuja!”
-
-**The third pāda of the second chapter [begins].**
-
----
-
-**Textual and editorial notes**
-
-This transcription has many missing spaces, defective conjuncts, and probable recognition errors, particularly in compounds and inherited quotations. The following locations required explicit interpretation rather than merely restoration of word spacing:
 
 1. At 2.2.39, the source gives the incomplete fragment **वैष्णवानां यथा शंभुः** before **आवां तवांगे संभूतौ**. Only the complete, transmitted second fragment was rendered as a standalone quotation; the incomplete first was not reconstructed.
 2. At 2.2.41, the explanation of *ādi* contains the compressed text **अद भक्षणे ... णिनि प्रत्ययान्तः न पुंलिंगः**. The translation follows the contextual contrast among its meanings without silently inventing a morphological argument.

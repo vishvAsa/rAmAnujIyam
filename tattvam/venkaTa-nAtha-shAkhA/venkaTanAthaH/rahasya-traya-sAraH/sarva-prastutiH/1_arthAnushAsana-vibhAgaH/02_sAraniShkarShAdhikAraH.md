@@ -191,6 +191,45 @@ Los **significados** más completos y sutiles de estos mantras **se explican** e
 रहस्यत्रयस्यैव तथात्वमिति निरूपयितु मधिकारान्तर मारभमाणः  
 (सा।सं।) तत्प्रतिपाद्यं सङ्गृह्णाति श्रुतिपथेति।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**The Section on Determining the Essence (*Sāraniṣkarṣādhikāra*)**
+
+**Mūlam**
+
+What runs contrary to the path of śruti ...
+
+**Sāraprakāśikā**
+
+The expression “having obtained the knowledge first imparted by the assembly of gurus” already implied, in agreement with śruti statements such as, “Having examined the worlds acquired by karma, a Brāhmaṇa should attain dispassion; what is uncreated cannot be gained by what is created. To know that, one should approach a guru,” “the lineage of ācāryas is to be known,” and “knowledge learned from the ācārya attains the highest excellence,” that knowledge of reality must be acquired after approaching the succession of teachers. The statement that such a knower becomes a repository of the wealth culminating in liberation says that mokṣa is attained by those who possess such knowledge.
+
+An objection arises: this seems impossible. The truths to be known are limitless, time is short, and obstacles are many. Texts therefore say, “Knowledge of śāstra is vast and difficult, and causes fluctuation of the intellect.” How can anyone accomplish mokṣa? The answer is the teaching: “One should take the essence, like a swan taking milk mixed with water; after receiving instruction one should cease from all other activities.” By receiving instruction in the three mysteries, which contain the most essential portion, one may obtain the required knowledge and, by performing the means, attain mokṣa. Therefore the author distinguishes what must be abandoned as without essence, what has little essence, what is essence, what is more essential, and what is most essential; then he says that even within the most essential there is a supreme portion to be taken. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Thus the existence of reality, means, and human goal has been established in the preceding section. At its end it was stated that the matters a seeker of mokṣa must know are gathered in the three mysteries by extracting the essence of the distinctive doctrines. Now one naturally asks: among the authoritative sources that determine these matters, what is most essential? To show that the three mysteries alone possess that status, a new section begins. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+**Then, the Chapter on the Determination of the Essence (*Sāra-niṣkarṣādhikāra*)**
+
+Śriyai namaḥ.  
+Śrīmate Rāmānujāya namaḥ.  
+Śrīmate Nigamānta Mahādeśikāya namaḥ.  
+Śrīmate Śrīnivāsa Mahādeśikāya namaḥ.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**ततः सारनिष्कर्षाधिकार**
+
+श्रिये नमः।
+श्रीमते रामानुजाय नमः।  
+श्रीमते निगमान्तमहादेशिकाय नमः।  
+श्रीमते श्रीनिवासमहादेशिकाय नमः।
+</details>
 </details>
 
 ## श्रुति-सारः
@@ -563,6 +602,157 @@ que **ha sido custodiado** con gran cuidado por los sabios (es decir) ācāryas 
 उपनिषत्ते,
 अमुदम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+... in śruti itself, the parts that concern enjoyment through prakṛti, enjoyment of the isolated self, and the means that bring these about ...
+
+**Sāraprakāśikā**
+
+The author now states what is to be rejected and what is to be accepted: “contrary to the path of śruti ...” What is contrary to the path of śruti is like poison. In the Veda too, the portions that lead to enjoyments through prakṛti or the isolated self are not wholesome for the seeker of mokṣa. Therefore the noble, fearing death, select here from the ocean of Upaniṣadic nectar the highest essence, protected by the wise.
+
+“Contrary to the path of śruti” means non-performance of the obligatory and occasional duties prescribed in śruti, and performance of what śruti forbids. It is like poison because it quickly produces grave injury. Therefore external systems that teach such practices are to be abandoned. Authorities say, “Through failure to perform what is enjoined and through practice of what is condemned, one falls.” The “enjoyment of prakṛti” includes enjoyment of cattle, children, rulership, heaven, and similar results. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+What teaches such things is contrary to the path of śruti and is injurious to the self. Worldly and heavenly enjoyments are included under “enjoyment of prakṛti.” “Enjoyment of the person” means experience of the self alone—*kaivalya*. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... is unwholesome. Therefore, here, those noble ones who fear death choose from the nectar-ocean of the Upaniṣads the highest essence. [8]
+
+**Sāraprakāśikā**
+
+The enjoyment includes sovereign experience, the state of lordship, heaven, and *kaivalya*. “What leads to it” may mean what reveals it or what causes its attainment, namely the respective means. “Therefore” means for this reason. “Here” means in the matter of the human goal and in the portions teaching its means. “Protected by the wise”: the Upaniṣadic teaching is said to be “secret even from the gods.” Because it creates dispassion toward sound and the other sense-objects and teaches the path of withdrawal, this portion was hidden even from celestial beings. “Those who fear death” means those who fear saṃsāra, for in statements such as “from death he goes to death,” death is interpreted as saṃsāra. Thus they are seekers of mokṣa. “From the ocean of Upaniṣadic nectar”: because the Upaniṣads teach many vidyās by which immortality is attained—“those who proceed by this do not return to the human condition”—they are compared to an ocean of nectar. “The highest essence” ... **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Therefore” means for this reason. “Here” means in saṃsāra. “Protected by the wise” means preserved by earlier ācāryas through instruction only to worthy recipients and similar discipline. **[Text cut in transcript.]**
+
+**Mūlam**
+
+... the highest essence, the noble choose. [8]
+
+**Sāraprakāśikā**
+
+Because the Upaniṣads establish immortality, they are called nectar. Because they teach countless such vidyās, the Upaniṣadic portion is described as an ocean. “The highest essence” means the śāstra that teaches *bharanyāsa*, for authorities say, “Those devoted to meritorious works, the faithful, and even those who know Sāṅkhya and Yoga do not deserve even a ten-millionth part of one who has taken refuge.”
+
+The hierarchy intended is as follows. What is explicitly called “without essence” is the external teaching contrary to the Veda. Within the Veda, the portion leading to prosperity in this world has little essence. The portion leading to prosperity in the next world is “essence.” The portion leading to enjoyment of the self alone is “more essential.” The “ocean of Upaniṣadic nectar” primarily indicates Brahma-upāsanās, which are “most essential.” “The highest essence” indicates the śāstra of *bharanyāsa*, more excellent even than these. The verse beginning “without essence” makes this very clear. Thus only the supreme essence is to be adopted. [9]
+
+**Sāraprakāśikāsaṅgraha**
+
+The teachers select the essence in the form of the three mysteries; that is, they examine it as the authoritative source that makes known the realities and other matters. [8] By the Aṣṭākṣara alone the seeker may know all that must be known; through the single means enjoined in the Carama-śloka all the fruits of all means are secured; and through one utterance of the Dvaya the person becomes one who has accomplished what had to be accomplished. Therefore the three mysteries alone are to be honored, not anything else. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+> *śruti-patha-viparītaṃ kṣvela-kalpaṃ śrutau ca*  
+> *prakṛti-puruṣa-bhoga-prāpakāṃśaṃ na pathyam ...*  
+> **[The remainder of the verse is restored and explained below from the continuation.]**
+
+In this chapter the author discusses which portion of scripture constitutes the true essence for a seeker of liberation and thereby shows the purpose and value of the present work.
+
+**“Contrary to the path of śruti”** means everything opposed to the Vedic path: the views of non-Vedic schools such as Cārvāka, Jain, and Buddhist, as well as the interpretations of the Veda advanced by *kudṛṣṭis* who impose meanings contrary to its actual intention. Such teachings are **“like poison”**. The expression may also include conduct contrary to what śruti commands—for example, neglect of obligatory daily and occasional duties appropriate to one’s *varṇa* and *āśrama*. Such deviation too is harmful like poison.
+
+The second half of the opening verse continues:
+
+> **[Restored reading from the continuation]:** “Therefore the noble ones, afraid of repeated death, search here for the highest essence, hidden and guarded by the wise, in the ocean of nectar that is the Upaniṣads.”
+
+The word **“like poison”** means that these erroneous teachings are harmful to the seeker’s welfare, however attractive they may appear to some. Even the examination of the works of external or perverse schools can become a serious danger when undertaken without firm discrimination.
+
+The words **“even within śruti”** introduce another distinction. The Veda as a whole is authoritative, but not every Vedic portion gives the *mumukṣu* the final object he seeks. One portion produces enjoyment of **prakṛti**—this-worldly prosperity, heaven, Brahmaloka, and other conditioned states. Another gives the enjoyment of the **puruṣa**, namely isolated experience of the individual self (*kaivalya*). Neither, considered as a final end, is wholesome for one who desires the Lord and freedom from all return.
+
+The **prakṛti-enjoyment-producing portion** is the Vedic teaching that yields pleasures here, in heaven, or in Brahmaloka. The **puruṣa-enjoyment-producing portion** is that which yields the isolated experience of one’s own self. For the *mumukṣu* who seeks the supreme end, neither constitutes the final “pathya,” the spiritually health-giving portion.
+
+Who then gathers the truly wholesome part? The **noble ones afraid of death**—that is, seekers who fear not merely physical death but the recurrence of saṃsāra and who long never again to return to birth—search within the śruti itself. There they obtain the **highest essence** from the ocean of nectar called the Upaniṣads, an essence preserved by the wise Pūrvācāryas. That supreme essence is the teaching of *prapatti* and the portion of scripture embodied in the Three Mysteries.
+
+The preceding chapter taught that through some small occasion of merit the Lord’s gracious glance falls upon the soul; *sattva* arises, then association with pure people, attainment of a true teacher, knowledge, surrender, attainment of the Lord, and finally divine service. The present chapter asks a more practical question. Scriptures are immeasurably vast, human life is very short, and obstacles are countless. A discriminating seeker must therefore determine what is most essential and, under a guru, make that his principal object of study.
+
+For this reason the chapter divides teachings into five classes:
+
+1. **asāra** — devoid of true essence;
+2. **alpa-sāra** — possessing only slight or inferior value;
+3. **sāra** — comparatively substantial;
+4. **sāratara** — still more substantial;
+5. **sāratama** — the highest and most essential essence.
+
+Of these, the *sāratama* alone is supremely to be grasped by the *mumukṣu*, and it is precisely this that the Pūrvācāryas carefully collected and preserved.
+
+Among the principal realities that must be known are the true nature of Parabrahman and the means for attaining Him. They cannot be established by perception or inference alone. Consequently śāstra, and above all śruti, becomes the decisive means of knowledge in this context.
+
+Those who reject the Veda altogether—Cārvākas, Jains, Buddhists, and others—cannot therefore be accepted as guides. Nor can those who profess to accept the Veda while imposing upon it meanings contrary to its actual intention: certain Sāṅkhyas, Bhāṭṭas, Prābhākaras, Māyāvādins, followers of Yādavaprakāśa, and other *kudṛṣṭis*. Their systems are meant by the phrase **“contrary to the path of śruti and like poison.”** They produce delusion concerning the highest welfare and are therefore not to be followed.
+
+The imagery is that of the churning of the ocean. Imagine the Veda itself as an unfathomable ocean. Just as the gods, after the ocean was churned, rejected what was harmful and gathered the nectar, so our Pūrvācāryas, themselves “wise ones,” selected from śruti the Upaniṣads, the nectar-like portion that reveals Parabrahman. Then, regarding even the vast Upaniṣadic corpus as another ocean of nectar, they further extracted its highest essence.
+
+The first product of the cosmic churning was the terrible poison from Vāsuki. In the analogy, the poison corresponds to the distorted interpretations of the Veda given by perverse schools. The well-known saying **“The Veda fears the man of little learning, thinking: ‘He will distort me’”** warns that a person with inadequate understanding who sets out to interpret scripture may become dangerous to the world. If a doctrine that misuses Vedic authority is poisonous in this way, then teachings that reject the Veda outright are certainly no better.
+
+The Gītā similarly warns: **“One should not unsettle the understanding of ignorant people attached to action”** (*na buddhi-bhedaṃ janayed ajñānāṃ karma-saṅginām*, 3.26). One who is himself covered by ignorance and has not received proper discipline from a true teacher should not presume to instruct others and thereby increase their confusion. It is already wrong to remain deluded oneself; to delude others is a still greater fault.
+
+Within śruti there are also portions that produce ordinary pleasures in this life. Such results are only **alpa-sāra**, of little essence, because the pleasures are mixed with pain and are unworthy of one who seeks liberation.
+
+Other Vedic portions produce the attainment of Indra’s heaven, Brahmaloka, and other celestial worlds. These pleasures may be more refined and less immediately mixed with ordinary earthly suffering, but they remain impermanent. Scripture declares: **“When their merit is exhausted, they enter the mortal world.”** Because such results are higher than ordinary earthly pleasure they may be called **sāra**, but because they culminate in return to saṃsāra they are still not spiritually wholesome for the *mumukṣu*. These two levels are gathered under the expression “the portion producing enjoyment of prakṛti.”
+
+A further portion of śruti teaches **kaivalya**, isolated experience of the self, to those who desire it. Because this state does not involve a return to the ordinary material world, it is superior to heavenly enjoyment and may be called **sāratara**, “more substantial.” It can also awaken a taste for freedom from saṃsāra. Nevertheless, the bliss of isolated self-experience is not equal to the bliss of liberation consisting in the direct experience and service of Bhagavān. Therefore, for the seeker who wants the Lord, even this is not the final wholesome portion. Hence the verse says that the “portion producing the enjoyment of the puruṣa” too is not the desired end.
+
+The preceding three classes—earthly pleasure, celestial pleasure, and isolated self-experience—may be compared with the various lesser treasures that emerged from the ocean of milk, such as the Pārijāta tree, the wish-fulfilling tree, Kāmadhenu, and other marvels. They have value, but they are not the supreme nectar.
+
+What then is truly **pathya**, spiritually health-giving? It is the Upaniṣadic teaching that reveals the nature of the Supreme Brahman, His auspicious qualities, the means of attaining Him, and the unsurpassed bliss that is the fruit of attaining Him. Just as nectar alone was the object principally sought by the gods, so this teaching is the proper object of the seeker who fears repeated birth.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> *śruti-patha-viparītaṃ kṣvela-kalpaṃ śrutau ca*  
+> *prakṛti-puruṣa-bhoga-prāpakāṃśaṃ na pathyam ...*  
+> **[श्लोक का शेष भाग आगे की व्याख्या के आधार पर पुनर्निर्मित किया गया है।]**
+
+इस अधिकार में लेखक यह विचार करते हैं कि मुमुक्षु के लिए शास्त्र का कौन-सा अंश वास्तविक सार है, और इसी के द्वारा वर्तमान ग्रन्थ का प्रयोजन और महत्त्व प्रकट करते हैं।
+
+**“श्रुति-पथ के विपरीत”** का अर्थ है वैदिक मार्ग के विरुद्ध सब कुछ—जैसे चार्वाक, जैन और बौद्ध आदि अवैदिक दर्शनों के मत, तथा वेद को स्वीकार करने का दावा करते हुए उसके वास्तविक अभिप्राय के विरुद्ध अर्थ आरोपित करने वाले *कुदृष्टियों* की व्याख्याएँ। ऐसी शिक्षाएँ **“विष के समान”** हैं। इसमें श्रुति-विहित आचरण के विरुद्ध व्यवहार भी आ सकता है—जैसे अपने *वर्ण* और *आश्रम* के अनुरूप नित्य और नैमित्तिक कर्तव्यों की उपेक्षा। ऐसा विचलन भी विष के समान हानिकारक है।
+
+आरम्भिक श्लोक का उत्तरार्ध इस प्रकार आगे बढ़ता है:
+
+> **[आगे के पाठ से पुनर्निर्मित अर्थ]:** “अतः पुनः-पुनः मृत्यु से भयभीत आर्यजन यहाँ उपनिषद्-रूप अमृतसागर में, विद्वानों द्वारा सुरक्षित और गूढ़ रूप से रखे गए परम सार की खोज करते हैं।”
+
+**“विष के समान”** का अभिप्राय यह है कि ये मिथ्या शिक्षाएँ साधक के कल्याण के लिए हानिकारक हैं, चाहे वे कुछ लोगों को आकर्षक ही क्यों न लगें। बाह्य या विकृत मतों के ग्रन्थों का अध्ययन भी, यदि दृढ़ विवेक के बिना किया जाए, गंभीर संकट का कारण बन सकता है।
+
+**“श्रुति के भीतर भी”** ये शब्द एक और भेद प्रस्तुत करते हैं। सम्पूर्ण वेद प्रमाण है, किन्तु प्रत्येक वैदिक भाग मुमुक्षु को वही अन्तिम लक्ष्य नहीं देता जिसकी वह खोज करता है। एक भाग **प्रकृति** के भोग—इस लोक की समृद्धि, स्वर्ग, ब्रह्मलोक और अन्य सशर्त अवस्थाएँ—प्रदान करता है। दूसरा भाग **पुरुष** के भोग, अर्थात् केवल अपने आत्मस्वरूप के पृथक् अनुभव (*कैवल्य*) की प्राप्ति कराता है। भगवान् की प्राप्ति और पुनर्जन्म से पूर्ण मुक्ति चाहने वाले के लिए अन्तिम लक्ष्य के रूप में इनमें से कोई भी हितकर नहीं है।
+
+**प्रकृति-भोग-प्रापक अंश** वह वैदिक शिक्षा है जो इहलोक, स्वर्ग अथवा ब्रह्मलोक के सुखों की प्राप्ति कराती है। **पुरुष-भोग-प्रापक अंश** वह है जो अपने आत्मस्वरूप के पृथक् अनुभव की प्राप्ति कराता है। परमपुरुषार्थ चाहने वाले मुमुक्षु के लिए इनमें से कोई भी अन्तिम **पथ्य**, अर्थात् आध्यात्मिक आरोग्य प्रदान करने वाला अंश, नहीं है।
+
+तो वास्तव में पथ्य अंश को कौन ग्रहण करता है? **मृत्यु से भयभीत आर्यजन**—अर्थात् ऐसे साधक जो केवल शारीरिक मृत्यु से नहीं, संसार की पुनरावृत्ति से भयभीत हैं और फिर कभी जन्म न लेने की आकांक्षा रखते हैं—श्रुति के भीतर ही खोज करते हैं। वहाँ वे उपनिषद् नामक अमृतसागर से **परम सार** प्राप्त करते हैं, जिसे ज्ञानी पूर्वाचार्यों ने सुरक्षित रखा है। वही परम सार *प्रपत्ति* का उपदेश और रहस्यत्रय में संकलित शास्त्रीय अंश है।
+
+पूर्वाधिकार में बताया गया था कि किसी छोटे-से पुण्यनिमित्त से भगवान् की कृपादृष्टि जीव पर पड़ती है; सत्त्व की वृद्धि होती है; फिर शुद्ध जनों का संग, सदाचार्य-प्राप्ति, ज्ञान, शरणागति, भगवत्प्राप्ति और अन्ततः दिव्य कैङ्कर्य मिलता है। वर्तमान अधिकार अधिक व्यवहारिक प्रश्न पूछता है। शास्त्र अनन्त-विस्तृत हैं, मनुष्यजीवन अत्यल्प है और विघ्न असंख्य हैं। अतः विवेकी साधक को सर्वाधिक आवश्यक विषय का निर्णय करके गुरु के अधीन उसी को अपने अध्ययन का प्रधान विषय बनाना चाहिए।
+
+इसी कारण यह अधिकार शिक्षाओं को पाँच वर्गों में विभाजित करता है:
+
+1. **असार** — जिसमें वास्तविक सार नहीं;
+2. **अल्पसार** — जिसमें अत्यल्प अथवा निम्न मूल्य है;
+3. **सार** — अपेक्षाकृत महत्त्वपूर्ण;
+4. **सारतर** — उससे भी अधिक महत्त्वपूर्ण;
+5. **सारतम** — सर्वोच्च और सर्वाधिक आवश्यक सार।
+
+इनमें केवल *सारतम* ही मुमुक्षु के लिए परम रूप से ग्रहणीय है, और पूर्वाचार्यों ने उसी को अत्यन्त सावधानी से एकत्र और सुरक्षित रखा।
+
+जानने योग्य मुख्य तत्त्वों में परब्रह्म का वास्तविक स्वरूप और उनकी प्राप्ति का उपाय हैं। केवल प्रत्यक्ष और अनुमान से उनकी स्थापना नहीं की जा सकती। अतः इस प्रसंग में शास्त्र—विशेषतः श्रुति—निर्णायक प्रमाण बनता है।
+
+जो वेद को सर्वथा अस्वीकार करते हैं—चार्वाक, जैन, बौद्ध आदि—उन्हें मार्गदर्शक स्वीकार नहीं किया जा सकता। उसी प्रकार वे लोग भी ग्राह्य नहीं जो वेद को मानने का दावा करते हुए उसके वास्तविक अभिप्राय के विरुद्ध अर्थ आरोपित करते हैं—कुछ सांख्य, भाट्ट, प्राभाकर, मायावादी, यादवप्रकाश के अनुयायी और अन्य *कुदृष्टि*। **“श्रुति-पथ के विपरीत और विष के समान”** वाक्य इन्हीं मतों को सूचित करता है। वे परमकल्याण के विषय में भ्रम उत्पन्न करते हैं, अतः उनका अनुसरण नहीं करना चाहिए।
+
+यहाँ समुद्रमन्थन की उपमा दी गई है। स्वयं वेद को अगाध महासागर समझें। जैसे देवताओं ने समुद्रमन्थन के बाद हानिकारक पदार्थ त्यागकर अमृत को ग्रहण किया, वैसे ही हमारे पूर्वाचार्यों ने—जो स्वयं “ज्ञानी” थे—श्रुति से उपनिषदों को चुना, जो परब्रह्म का प्रकाश करने वाला अमृततुल्य अंश है। फिर उन्होंने इस विस्तृत उपनिषद्-संग्रह को भी अमृतसागर मानकर उससे सर्वोच्च सार का पुनः निष्कर्षण किया।
+
+समुद्रमन्थन से प्रथम निकला पदार्थ वासुकि से उत्पन्न भयंकर विष था। उपमा में वह विष विकृत मतों द्वारा वेद की गलत व्याख्याओं के अनुरूप है। प्रसिद्ध वचन **“वेद अल्पश्रुत पुरुष से डरता है और सोचता है—‘यह मेरा विकृत अर्थ करेगा’”** चेतावनी देता है कि अपर्याप्त ज्ञान वाला व्यक्ति जब शास्त्र-व्याख्या करने बैठता है तो संसार के लिए हानिकारक हो सकता है। यदि वैदिक प्रामाण्य का दुरुपयोग करने वाला मत इस प्रकार विषतुल्य है, तो वेद को पूरी तरह अस्वीकार करने वाले मत उससे श्रेष्ठ तो नहीं ही हैं।
+
+गीता भी चेतावनी देती है: **“कर्म में आसक्त अज्ञानी लोगों की बुद्धि में भेद न उत्पन्न करे”** (*na buddhi-bhedaṃ janayed ajñānāṃ karma-saṅginām*, 3.26)। जो स्वयं अज्ञान से आच्छादित है और सदाचार्य के उचित अनुशासन को प्राप्त नहीं हुआ, उसे दूसरों को उपदेश देने का साहस नहीं करना चाहिए, क्योंकि उससे उनका भ्रम और बढ़ सकता है। स्वयं भ्रमित रहना ही दोष है; दूसरों को भ्रमित करना उससे भी बड़ा दोष है।
+
+श्रुति में ऐसे अंश भी हैं जो इसी जीवन में सामान्य सुख प्रदान करते हैं। ऐसे फल केवल **अल्पसार** हैं, क्योंकि वे सुख दुःख से मिश्रित हैं और मोक्ष की इच्छा रखने वाले के योग्य नहीं।
+
+अन्य वैदिक भाग इन्द्रलोक, ब्रह्मलोक तथा अन्य दिव्य लोकों की प्राप्ति कराते हैं। ये सुख सामान्य सांसारिक दुःख से अपेक्षाकृत सूक्ष्म और कम मिश्रित हो सकते हैं, किन्तु वे अनित्य हैं। शास्त्र कहता है: **“उनका पुण्य क्षीण होने पर वे मर्त्यलोक में प्रवेश करते हैं।”** सांसारिक सुख से श्रेष्ठ होने के कारण इन्हें **सार** कहा जा सकता है, किन्तु संसार में पुनरागमन पर समाप्त होने के कारण मुमुक्षु के लिए ये अभी भी परम पथ्य नहीं हैं। इन दोनों स्तरों को **“प्रकृति-भोग-प्रापक अंश”** के अन्तर्गत रखा गया है।
+
+श्रुति का एक और भाग इच्छुक साधकों को **कैवल्य**, अर्थात् आत्मा का पृथक् अनुभव, सिखाता है। चूँकि इस अवस्था से सामान्य भौतिक संसार में पुनरागमन नहीं होता, यह स्वर्गभोग से श्रेष्ठ है और **सारतर**, “अधिक सारयुक्त,” कहलाता है। यह संसार-मुक्ति की रुचि भी जगा सकता है। फिर भी आत्मा के पृथक् अनुभव का आनन्द भगवद्साक्षात्कार और भगवत्कैङ्कर्यरूप मोक्षानन्द के समान नहीं है। इसलिए भगवान् की इच्छा रखने वाले साधक के लिए यह भी अन्तिम पथ्य नहीं। इसी कारण श्लोक कहता है कि **“पुरुष-भोग-प्रापक अंश”** भी अभिलषित परमलक्ष्य नहीं है।
+
+उपरोक्त तीन वर्ग—इहलौकिक सुख, स्वर्गीय सुख और पृथक् आत्मानुभव—क्षीरसागर से निकली विभिन्न गौण निधियों के समान समझे जा सकते हैं, जैसे पारिजात, कल्पवृक्ष, कामधेनु आदि। इनका कुछ मूल्य है, किन्तु ये परम अमृत नहीं हैं।
+</details>
 </details>
 
 ## रहस्य-त्रय-माहात्म्यम्
@@ -727,6 +917,38 @@ y, si **se conoce**, el significado de todo **se vuelve conocido**;
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 अमुदत्तिल् इऩ्ऩमुदम् रह्स्यत्रयम्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+The term **Ārya** refers to our noble Ācāryas, those far removed from sin and from every blameworthy quality, and therefore supremely worthy of reverence. The fact that this teaching has been guarded by such Pūrvācāryas itself shows its special excellence. Śrībhāṣyakāra speaks of the truth as preserved by the former teachers.
+
+Yet even the Upaniṣads are vast. They too may be treated as an ocean of nectar. From this ocean the Pūrvācāryas extracted the most concentrated essence. Just as Śrī Mahālakṣmī, born from the churning, surpassed all the other treasures of the ocean because She came to the Supreme Person, became supremely dear to Him, and uplifts all the gods, so within the Upaniṣadic ocean the teaching of the **Three Mysteries** is *sāratama*. It makes the individual self especially dear to the Lord and reveals the supreme relationship, means, and goal.
+
+Our Ācāryas discovered and protected this highest essence in the Upaniṣads. The commentary compares their work to drawing aside the yellow garment of Śrīman Nārāyaṇa and revealing the Mahālakṣmī who seems hidden there. Through the lamp of their knowledge the Pūrvācāryas brought the meanings of the Three Mysteries into clear view.
+
+Those who desire purified earthly enjoyment, heaven, isolated self-experience, or other limited ends may seek the corresponding scriptural sections. But the *mumukṣu* who desires the supreme Lord must principally cherish the Three Mysteries.
+
+**Why the Three Mysteries Are the Highest Essence**
+
+The **Tirumantra**, or Mūlamantra, contains within its eight syllables the full teaching necessary for knowing one’s own true nature. A traditional statement says in substance, **“All of this is contained within the eight syllables.”** Its meanings are so comprehensive that one who grasps them understands the self’s essential dependence upon the Lord and the central truths disclosed more diffusely elsewhere.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+तो वास्तविक **पथ्य**, अर्थात् आध्यात्मिक स्वास्थ्य देने वाला विषय, क्या है? वह उपनिषद्-शिक्षा जो परब्रह्म का स्वरूप, उनके कल्याणगुण, उनकी प्राप्ति का उपाय और उनकी प्राप्ति के फलरूप निरतिशय आनन्द का प्रकाश करती है। जैसे देवताओं का प्रधान लक्ष्य अमृत था, वैसे ही पुनर्जन्म से भयभीत साधक का उचित लक्ष्य यही शिक्षा है।
+
+**आर्य** पद हमारे श्रेष्ठ आचार्यों का द्योतक है, जो पाप और प्रत्येक निन्दनीय गुण से दूर हैं और इसलिए परम पूज्य हैं। यह तथ्य कि ऐसी शिक्षा पूर्वाचार्यों द्वारा सुरक्षित रखी गई, उसकी विशेष उत्कृष्टता को स्वयं सिद्ध करता है। श्रीभाष्यकार भी सत्य को पूर्वाचार्य-संरक्षित बतलाते हैं।
+
+फिर भी उपनिषद् अत्यन्त विस्तृत हैं। उन्हें भी अमृतसागर कहा जा सकता है। इस अमृतसागर से पूर्वाचार्यों ने सर्वाधिक सघन सार निकाला। जैसे समुद्रमन्थन से प्रकट श्रीमहालक्ष्मी अन्य सभी रत्नों से श्रेष्ठ हुईं, क्योंकि उन्होंने परमपुरुष को प्राप्त किया, उन्हें परमप्रिय हुईं और समस्त देवताओं का उत्थान करती हैं, उसी प्रकार उपनिषद्-सागर में **रहस्यत्रय** का उपदेश *सारतम* है। वह जीव को भगवान् के विशेष प्रियत्व तक ले जाता है और परम सम्बन्ध, उपाय और उपेय का प्रकाश करता है।
+
+हमारे आचार्यों ने उपनिषदों में इस परम सार को खोजकर सुरक्षित रखा। टीका उनके कार्य की तुलना श्रीमन्नारायण के पीताम्बर को हटाकर मानो उसके भीतर गूढ़ रूप से स्थित महालक्ष्मी को प्रकट करने से करती है। अपने ज्ञानदीप से पूर्वाचार्यों ने रहस्यत्रय के अर्थों को स्पष्ट दृष्टिगोचर किया।
+
+जो व्यक्ति शुद्ध सांसारिक सुख, स्वर्ग, पृथक् आत्मानुभव या अन्य सीमित लक्ष्यों की इच्छा करते हैं, वे उनके अनुरूप शास्त्रीय भागों की खोज कर सकते हैं। किन्तु परमेश्वर की प्राप्ति चाहने वाले मुमुक्षु को प्रधान रूप से रहस्यत्रय का ही आदरपूर्वक ग्रहण करना चाहिए।
+
+**रहस्यत्रय ही परम सार क्यों हैं**
+
+**तिरुमन्त्र**, अर्थात् मूलमन्त्र, अपने आठ अक्षरों में आत्मस्वरूप जानने के लिए आवश्यक सम्पूर्ण शिक्षा को समाहित करता है। एक परम्परागत वचन का भाव है: **“यह सब आठ अक्षरों में समाहित है।”** उसका अर्थ इतना व्यापक है कि उसे समझने वाला जीव भगवान् पर अपनी मूल परतन्त्रता और अन्यत्र विस्तार से व्यक्त मूल तत्त्वों को समझ लेता है।
 </details>
 </details>
 
@@ -903,6 +1125,26 @@ el carama śloka, que **dice** (en su primera mitad)
 सरमच्लोकत्तै
 त्वयत्तिऱ्कुप् पिऩ्ऩे अऩुसन्दिप्पदु मा शुचः ऎऩ्बदिल् नोक्कालाम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+The **Caramaśloka** establishes the single decisive means. The Lord Himself says:
+
+> *sarva-dharmān parityajya mām ekaṃ śaraṇaṃ vraja* —  
+> “Abandoning all other means, take refuge in Me alone.”
+
+By resorting to that one prescribed means, the fruit of all necessary means is secured. Swāmi Deśika later summarizes this teaching in a verse whose sense is: **[Restored reading] “Whatever difficult fruit-producing means a person may grieve over as impossible, for that person I Myself, when he surrenders, am the means that accomplishes all those fruits.”** This is the condensed import of the Caramaśloka.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**चरमश्लोक** एकमात्र निर्णायक उपाय को स्थापित करता है। भगवान् स्वयं कहते हैं:
+
+> *sarva-dharmān parityajya mām ekaṃ śaraṇaṃ vraja* —  
+> “सभी अन्य उपायों का परित्याग कर केवल मेरी शरण में आओ।”
+
+उस एक विहित उपाय को ग्रहण करने से सभी आवश्यक साधनों का फल सिद्ध हो जाता है। स्वामी देशिक आगे एक श्लोक में इस शिक्षा का सार इस अर्थ में देते हैं: **[पुनर्निर्मित पाठ] “जिस कठिन फलदायक साधन को कोई व्यक्ति असम्भव समझकर शोक करे, उस शरणागत के लिए मैं स्वयं उन सब फलों को सिद्ध करने वाला उपाय बनता हूँ।”** यही चरमश्लोक का संक्षिप्त अभिप्राय है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -987,6 +1229,16 @@ incluso si **se pronuncia** sólo una vez.
 अल्लदु विशदज्ञाऩत्तोडु अनुष्ठित्
 तालुम् समुदायज्ञाऩत्तोडु अनुष्ठित्तालुम्, मोक्षसाधनमाऩ
 प्रपत्तिबूर्त्तियैप् पिऩ्ऩे युत्तेत्तु मन्त्रोच्चारणं मट्टुम् सॆय्दालुम्,
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+The **Dvaya-mantra**, according to the Kaṭha and other traditions cited by the commentary, possesses such power that even one proper utterance, with its intended orientation, makes the person *kṛtakṛtya*, one who has done what had to be done, and leads him toward divine service attended by unsurpassed bliss.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+टीका में उद्धृत कठ आदि परम्पराओं के अनुसार **द्वयमन्त्र** में ऐसी शक्ति है कि अभिप्रेत भाव के साथ उसका एक बार भी सम्यक् उच्चारण व्यक्ति को *कृतकृत्य*—अर्थात् जो करना था वह कर चुका—बना देता है और उसे निरतिशय आनन्द सहित दिव्य कैङ्कर्य की ओर ले जाता है।
 </details>
 </details>
 
@@ -1094,6 +1346,32 @@ Por lo tanto, estos tres misterios por sí solos **son** de valor para el que **
 [[P205]]
 
 [[दपूरकवाद|दपूरकवाद]] भगवत्पा[[|द-]][[कैङ्करगळन्नु|कैङ्कर्यगळन्नु]] कॊडुत्तदॆ. हीगॆ [[कठक्रुतियल्लि|कठश्रुतियल्लि]] ऎल्लि हेळिरुत्तदॆ ऎन्दरॆ “[[यस्सकृ दुच्छार शृंसार तारकोभवति|यः सकृदुच्चारः संसारतारको भवति]]” “[[दयद|द्वयद]] ऒन्दुसल उच्चारवु संसारवन्नु दाटिसुवन्थाद्दु आगुवदु. [[C रहस्यत्रयमे”|“रहस्यत्रयमे”]] ऎम्बल्लि “ऎ” ऎम्ब अवधारण[[तात्प रवेनॆन्दरॆ|तात्पर्यवेनॆन्दरॆ]], मुमुक्षुविगॆ मुख्यवागि इवु मूरु मन्त्रगळ रहस्यार्थगळॆल्ला विशदवागि तिळिदरॆ साकु. [[माव|याव]] मन्त्रगळे आगलि उपनिषद्भागगळे आगलि तिळियबेकॆम्ब [[अवश्यकविल्लवॆम्ब|आवश्यकविल्लवॆम्ब]] भाववु. (“[[कृत कृत्य ”|कृतकृत्य”]]नॆन्दरॆ [[भगवत्पा मैगॆ|भगवत्प्राप्तिगॆ]] एनु माडबेको, आ [[कत्रव्यवन्नु|कर्तव्यवन्नु]] माडि पूरैसिदनॆन्दू, इन्नु अदक्कागि इन्याव उपाय, साधनगळन्नु अवलम्बिसतक्कद्दिल्लवॆन्दू अभिप्रायवु.)
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+For these reasons the Three Mysteries themselves are the most worthy objects of a seeker’s reverent attention. Although the Mūlamantra contains only eight syllables, its scope embraces the essential intentions expressed by many other mantras. The statement that “all is within the eight syllables” is meant to show precisely this completeness.
+
+The commentary mentions the Caramaśloka before the Dvaya in this discussion because it is natural first to state the authoritative injunction concerning the act to be undertaken and then to explain the mantra whose recitation and contemplation flow from that surrender.
+
+The power of the Dvaya is described as follows: a single proper utterance can make the reciter *kṛtakṛtya* and grant the path to the unsurpassed bliss and service of Bhagavān. A cited śruti says in substance: **“By uttering it once, one becomes a crosser of saṃsāra.”**
+
+The restrictive particle in the statement **“the Three Mysteries alone”** means that, for the *mumukṣu*, detailed knowledge of the inner meanings of these three is the principal necessity. It is not required that he master every other mantra before he can attain the end. **Kṛtakṛtya** means one who has completed the decisive duty required for attainment of Bhagavān and therefore does not need to seek some further independent salvific means.
+
+This does not mean that the Veda as a whole is useless. Rather, it means that not every portion of it has equal practical necessity for the seeker of liberation. To answer the objection, the text gives another summary:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इन्हीं कारणों से रहस्यत्रय साधक के आदरपूर्ण मनन के सर्वाधिक योग्य विषय हैं। मूलमन्त्र में केवल आठ अक्षर हैं, फिर भी उसके अर्थों का विस्तार अनेक अन्य मन्त्रों में व्यक्त प्रमुख अभिप्रायों को समेटता है। **“सब कुछ आठ अक्षरों में है”** कथन इसी पूर्णता को बताने के लिए है।
+
+इस चर्चा में टीका द्वय से पहले चरमश्लोक का उल्लेख करती है, क्योंकि पहले करने योग्य निर्णायक कर्म की आधिकारिक आज्ञा बताना और उसके बाद उस शरणागति से प्रवाहित होने वाले मन्त्र-जप एवं अनुसंधान का विवेचन करना स्वाभाविक है।
+
+द्वय की शक्ति इस प्रकार वर्णित है: उसका एक सम्यक् उच्चारण साधक को *कृतकृत्य* कर सकता है और भगवान् के निरतिशय आनन्द तथा कैङ्कर्य तक ले जाने वाला मार्ग प्रदान कर सकता है। उद्धृत श्रुति का भाव है: **“एक बार उसका उच्चारण करने से मनुष्य संसार को पार करने वाला बनता है।”**
+
+**“केवल रहस्यत्रय”** में आया नियामक अव्यय यह बताता है कि मुमुक्षु के लिए इन तीनों के अन्तरंग अर्थों का विस्तृत ज्ञान ही प्रधान आवश्यकता है। लक्ष्य की प्राप्ति से पहले हर अन्य मन्त्र में प्रावीण्य अनिवार्य नहीं। **कृतकृत्य** वह है जिसने भगवत्प्राप्ति के लिए आवश्यक निर्णायक कर्तव्य पूरा कर लिया है और जिसे अब किसी अन्य स्वतन्त्र मुक्तिदायक साधन की खोज करने की आवश्यकता नहीं।
+
+इसका अर्थ यह नहीं कि सम्पूर्ण वेद निरुपयोगी है। आशय केवल यह है कि मोक्षार्थी के लिए उसके प्रत्येक भाग की व्यवहारिक आवश्यकता समान नहीं। इसी आपत्ति के उत्तर में ग्रन्थ एक और सार-वचन देता है:
 </details>
 </details>
 
@@ -1241,6 +1519,59 @@ como ambrosía en el océano.
 मम कैङ्कर्यलिप्सुभिः" ऎऩ्ऱु कैङ्कर्यपर्यन्त पलऩुक्काऩ पक्ति प्रपत्ति
 रण्डु तविर वेऱॊऩ्ऱाल् मोक्षम् पॆऱलागादॆऩ स्पष्टवचनमिरुप्पदाल्
 </details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+> **[Restored reading]:**  
+> *asāram alpa-sāraṃ ca sāraṃ sārataraṃ tyajet |*  
+> *bhajet sāratamaṃ śāstre ratnākara ivāmṛtam ||*
+>
+> “One should leave aside what is essenceless, of little essence, merely substantial, and even more substantial; within scripture one should embrace the highest essence, just as one seeks nectar in the ocean of jewels.”
+
+A discriminating person does not deny the ocean because it contains sand, water-creatures, and innumerable stones; he seeks its most precious treasure. In the same way one should identify and embrace the most essential portion of scripture.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> **[पुनर्निर्मित पाठ]:**  
+> *asāram alpa-sāraṃ ca sāraṃ sārataraṃ tyajet |*  
+> *bhajet sāratamaṃ śāstre ratnākara ivāmṛtam ||*
+>
+> “असार, अल्पसार, सार और सारतर को छोड़कर शास्त्र में सारतम का ही ग्रहण करे, जैसे रत्नाकर में अमृत की खोज की जाती है।”
+
+विवेकी व्यक्ति समुद्र को इसलिए अस्वीकार नहीं करता कि उसमें रेत, जलचर और असंख्य पत्थर हैं; वह उसकी सर्वाधिक मूल्यवान् निधि खोजता है। उसी प्रकार शास्त्र का परम आवश्यक अंश पहचानकर ग्रहण करना चाहिए।
+
+शास्त्र स्वयं शास्त्र-प्रमाण की अनिवार्यता सिखाता है। टीका निम्नार्थक वचनों को उद्धृत करती है:
+
+> **“शास्त्र के द्वारा जनार्दन को जानो।”**  
+> **“अतः क्या करना चाहिए और क्या नहीं, इसका निर्णय करने में शास्त्र ही तुम्हारा प्रमाण है।”**  
+> **“जो शब्दब्रह्म में दृढ़तापूर्वक प्रतिष्ठित है, वह परब्रह्म को प्राप्त करता है।”**
+
+पहले वचन का अर्थ है कि शास्त्र के द्वारा मनुष्य शुद्ध होकर *भक्ति* ग्रहण करता है और जनार्दन को जानता अथवा साक्षात् करता है। दूसरा वचन कर्तव्य और निषेध के निर्णय में शास्त्र को मानदण्ड ठहराता है। तीसरा बताता है कि जो “शब्दब्रह्म” अर्थात् वेद में सम्यक् प्रवेश कर उसके अर्थ में दृढ़ होता है, वह परब्रह्म को प्राप्त करता है। महाभारत का भी प्रमाण दिया गया है कि वेद लोकों के प्रमाण हैं, उन्हें त्यागना नहीं चाहिए; शब्दब्रह्म और परब्रह्म दोनों को जानना चाहिए, और जो पहले में प्रतिष्ठित होता है वह दूसरे को प्राप्त करता है।
+
+**शास्त्र** शब्द का मूल अर्थ शासन अथवा उपदेश है; उसमें विधि और निषेध—“यह करना है” और “यह नहीं करना है”—दोनों होते हैं। ऐसे प्रमाणों में वेद और उपनिषद् सर्वोच्च प्रामाण्य रखते हैं। प्रत्यक्ष परब्रह्म का वास्तविक स्वरूप अथवा उन्हें प्राप्त करने वाले अतीन्द्रिय उपाय नहीं दिखा सकता; सामान्य अनुमान और तर्क भी उन्हें स्वतन्त्र रूप से सिद्ध नहीं कर सकते। इसलिए *श्रीभाष्य* शास्त्राधार से रहित केवल तर्क का खण्डन करता है और आग्रह करता है कि युक्ति श्रुति पर आधारित होनी चाहिए। शास्त्र यह भी कहता है कि परमब्रह्म “शब्दब्रह्म” के द्वारा जाना जाता है।
+
+अतः निर्दोष स्रोत से प्राप्त, सामान्य प्रत्यक्ष से परे विषयों का उपदेश करने वाली वैदिक शिक्षा यहाँ मुख्य प्रमाण है। फिर भी, यदि सम्पूर्ण वेद प्रमाण है, तो किसी एक भाग को *सारतम* क्यों माना जाए? इसका उत्तर पुनः मनुष्य की सीमितता और पुरुषार्थों की श्रेणी में निहित है।
+
+एक उद्धृत श्लोक कहता है:
+
+> *ananta-pāraṃ bahu veditavyam alpaś ca kālo bahavaś ca vighnāḥ |*  
+> *yat sāra-bhūtaṃ tad upāsitavyaṃ haṃso yathā kṣīram ivāmbu-miśram ||*
+>
+> **[पुनर्निर्मित पाठ]:** “जानने योग्य विषय अनन्त और विशाल है; काल अल्प है और विघ्न अनेक हैं। अतः सारभूत वस्तु का ही सेवन करना चाहिए, जैसे हंस जलमिश्रित दूध में से दूध ग्रहण करता है।”
+
+शास्त्र **अनन्तपार** है—इतना विशाल कि उसका पार निश्चित नहीं किया जा सकता। जानने योग्य सामग्री विपुल है। इसके विपरीत मनुष्यजीवन अल्प है: बाल्यावस्था, निद्रा, भोजन, यात्रा, जीविका और असंख्य आवश्यकताएँ उसका अधिकांश समय ले लेती हैं। इसके अतिरिक्त, जैसा कहा जाता है, **“परम श्रेय के मार्ग में विघ्न अनेक हैं।”** इसलिए ज्ञानी साधक को सार को ग्रहण करना चाहिए।
+
+इस उपमा में “सार” अन्ततः **निरपेक्ष परम सार**, अर्थात् *सारतम*, के अर्थ में समझना चाहिए, क्योंकि प्रसंग केवल अपेक्षाकृत उत्तम वस्तु खोजने का नहीं, बल्कि सर्वोच्च मुक्तिदायक शिक्षा खोजने का है।
+
+अब ग्रन्थ ठोस रूप से बताता है कि क्या असार और निम्न सार-श्रेणियों में आता है। वह **बाह्य और कुदृष्टि दर्शनों** से आरम्भ करता है। प्रतिलेख में एक परम्परागत गणना के अनुसार अवैदिक और *कुदृष्टि* प्रणालियों की संख्या यहाँ कुल सोलह बताई गई है। उनका परीक्षण प्रशंसा के लिए नहीं, बल्कि यह दिखाने के लिए है कि वे वैदिक सार नहीं हैं।
+
+**असार के रूप में वर्गीकृत दर्शन**
+
+**1. लोकायत अथवा चार्वाक**
+
+परम्परा के अनुसार लोकायत अथवा चार्वाक मत असुरों को मोहित करने के लिए बृहस्पति द्वारा उपदिष्ट माना गया है। इस मत के अनुसार शरीर चार तत्त्वों—पृथ्वी, जल, अग्नि और वायु—के संयोग से बनता है, और उसी शरीर में चेतना वैसे उत्पन्न होती है जैसे मदिरा के किण्वन से मादक शक्ति उत्पन्न होती है। अतः चेतना शरीर से भिन्न किसी नित्य आत्मा का धर्म नहीं; शरीर ही आत्मा है।
+</details>
 </details>
 
 [^f39]: Nāradīya Kalpa 1-9.
@@ -1387,6 +1718,79 @@ y los medios para lograrlo no son capaces de ser entendidos por la percepción s
 मेले नारायणपरमाऩ भागम् नीङ्गलाग देवतान्तरपरभागमुळ्बड मऱ्ऱ शब्दङ्गळैयॆल्लाम् कऴिक्कप्पोगिऩ्ऱवराय् मुदलिल् सारतममे कॊळ्ळ वेण्डुमॆऩ्गिऱार् परमपुरुषार्थमुमिदि.  
 परतत्त्वमाऩ नारायणऩुम् प्रत्यक्षादिप्रमाणत्ताले अऱियवॊण्णादिरुक्क परतत्त्वत्तैयुम् एऩ्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+चार्वाक के अनुसार देही द्वारा अनुभव किए जाने वाले सुख और दुःख ही स्वर्ग और नरक हैं। उनके पीछे किसी अदृश्य नैतिक कारण को मानने की आवश्यकता नहीं; वे स्वभावतः उत्पन्न होते हैं। इसी से प्रसिद्ध धारणा है: **“जब तक जीवित रहो, सुखपूर्वक जीओ।”** कोई प्राणी मृत्यु से बचता नहीं। एक बार शरीर भस्म हो गया, तो वह फिर कैसे लौटेगा?
+
+आयु बढ़ने पर तत्त्वों का सामर्थ्य और अनुपात घटते हैं, इसलिए चेतना भी क्षीण होती है और मृत्यु पर समाप्त हो जाती है। चूँकि यह दर्शन केवल प्रत्यक्ष को प्रमाण मानता है, वह अदृश्य जीवात्मा, परमात्मा, वैकुण्ठ, स्वर्ग, नरक और अन्य अप्रत्यक्ष सत्ताओं को स्वीकार नहीं करता। *लोकायत* नाम की व्याख्या ऐसे मत के रूप में की जाती है जो सामान्य लोक में प्रचलित और प्रत्यक्ष वस्तुओं को ही मानता है। इस दृष्टि में मुक्ति केवल मृत्यु है। किसी शास्त्रीय ज्ञान अथवा विशेष मुक्तिसाधन की आवश्यकता नहीं। यही चार्वाक मत है।
+
+**2. जैन मत**
+
+जैन मत के अनुसार सभी वस्तुओं के विषय में सात प्रकार की भङ्गी (*सप्तभङ्गी*) से कथन किया जा सकता है:
+
+1. *syād asti* — किसी दृष्टि से यह है;
+2. *syān nāsti* — किसी दृष्टि से यह नहीं है;
+3. *syād asti nāsti* — किसी दृष्टि से यह है और नहीं भी है;
+4. *syād avaktavyam* — किसी दृष्टि से यह अवक्तव्य है;
+5. *syād asti cāvaktavyam* — किसी दृष्टि से यह है और अवक्तव्य भी है;
+6. *syān nāsti cāvaktavyam* — किसी दृष्टि से यह नहीं है और अवक्तव्य है;
+7. *syād asti ca nāsti cāvaktavyam* — किसी दृष्टि से यह है, नहीं है, और अवक्तव्य भी है।
+
+इस प्रकार अस्तित्व का कथन किसी दृष्टि से, नास्तित्व का कथन भी किसी दृष्टि से होता है, और वही वस्तु भिन्न काल, दशा या अपेक्षा से अलग-अलग प्रकार से कही जा सकती है। फलतः वे जगत् को नित्य-अनित्य, भिन्न-अभिन्न, सत्-असत्—इन संयुक्त रूपों से वर्णित करते हैं।
+
+वे मानते हैं कि कर्मानुसार शरीर मिलता है और जीवात्मा जिस शरीर में रहता है उतना ही बड़ा होता है। छोटे शरीर में वह संकुचित और बड़े शरीर में विस्तृत होता है—जैसे चींटी के शरीर में छोटा और हाथी के शरीर में बड़ा।
+
+उनका धार्मिक अनुशासन अहिंसा पर विशेष बल देता है। अन्धकार में जीवों को हानि हो सकती है, इसलिए वे सायंकाल का भोजन रात होने से पहले समाप्त कर लेते हैं। कुछ संन्यासी नग्न रहते हैं, इन्द्रियों को संयमित करते हैं, पात्र के स्थान पर हाथ में भोजन लेते हैं, मौन रखते हैं और अपने बाल तक उखाड़ते हैं। ऐसी विरक्ति और आत्मज्ञान से मुक्ति उत्पन्न होती है, ऐसा उनका मत है। मुक्ति आत्मा का भौतिक प्रकृति से सम्बन्ध हटना और सांसारिक अवस्था के ऊपर आरोहण है।
+
+**3–6. चार बौद्ध मत**
+
+यहाँ बौद्ध दर्शनों को चार भागों में बाँटा गया है: **वैभाषिक, सौत्रान्तिक, योगाचार और माध्यमिक**।
+
+**वैभाषिक**
+
+वैभाषिक के अनुसार संसार के बाह्य पदार्थ पृथ्वी, जल, अग्नि और वायु के परमाणुओं के समूह से उत्पन्न होते हैं। बाह्य वस्तुएँ वास्तविक हैं और प्रत्यक्ष तथा अनुमान दोनों से सिद्ध की जा सकती हैं। शरीर, इन्द्रियाँ और उनके विषय इन्हीं परमाणुसंयोजनों से उत्पन्न होते हैं।
+
+जिसे सामान्यतः “आत्मा” कहा जाता है वह अलग नित्य द्रव्य नहीं है। वह ग्रहण-शक्ति रखने वाले ज्ञानों का प्रवाह अथवा सन्तति है। सभी व्यवहार इसी चेतना-धारा से होते हैं। बाह्य पदार्थ और प्रत्येक ज्ञान—दोनों क्षणिक हैं। उन्हें स्थायी मानना बन्धन है; उनकी क्षणिकता का ज्ञान मुक्ति है।
+
+**सौत्रान्तिक**
+
+सौत्रान्तिक वैभाषिक से केवल आंशिक रूप से भिन्न है। वह भी बाह्य पदार्थों को स्वीकार करता है, किन्तु यह नहीं मानता कि वे सीधे प्रत्यक्ष होते हैं। उनका अनुमान ज्ञान से किया जाता है। जब घट ज्ञान उत्पन्न करता है, तो वह अपना आकार ज्ञान में अंकित कर उसी क्षण नष्ट हो जाता है; तत्काल उपस्थित वस्तु ज्ञान है, जबकि बाह्य घट का अस्तित्व उस ज्ञान के कारण के रूप में अनुमानित किया जाता है।
+
+बाह्य पदार्थ और ज्ञान—दोनों क्षणभङ्गुर हैं। निरन्तर बने रहने वाले पदार्थ का आभास क्षणिक ज्ञानों की सतत शृंखला से समझाया जाता है। ज्ञान में भिन्नता उसके पीछे अनुमानित बाह्य कारणों की भिन्नता से सम्बद्ध मानी जाती है।
+
+**योगाचार**
+
+योगाचार बाह्य पदार्थों की स्वतन्त्र वास्तविकता अस्वीकार करता है और केवल विज्ञान अथवा ज्ञान को वास्तविक मानता है। पृथक् द्रव्य रूप ज्ञाता, ज्ञेय-वस्तुएँ और बाह्य माने जाने वाला जगत्—ये सब भ्रान्ति के उत्पाद हैं। सौत्रान्तिक के विपरीत योगाचार ज्ञान की विविधता को बाह्य वस्तुओं की विविधता से नहीं समझाता।
+
+यह विविधता ज्ञानप्रवाह में स्थित **वासना** से उत्पन्न होती है। क्षणिक ज्ञान एक के बाद एक उत्पन्न होते हैं। घट-ज्ञान से उसके पार्श्व और अंगों के ज्ञान उत्पन्न होते हैं, उनसे आगे अन्य ज्ञान—इस प्रकार कारण-शृंखला बनती है। भीतर ही उत्पन्न यह सतत प्रवाह अनुभव को समझाने के लिए पर्याप्त है। ज्ञान का किसी रूप अथवा विषय के साथ प्रकट होना आवश्यक है; सर्वथा निराकार ज्ञान किसी वस्तु को प्रकाशित नहीं कर सकता। इसलिए योगाचार कहता है कि ज्ञान में प्रकट आकारों को समझाने के लिए ज्ञान के बाहर स्वतन्त्र वस्तुओं की कल्पना आवश्यक नहीं।
+
+जब एक ज्ञान को “घट” और दूसरे को “पट” कहा जाता है, तो ये भेद स्वयं ज्ञान के भीतर ही घटित होते हैं। उनके अनुरूप स्वतंत्र बाह्य द्रव्यों की कल्पना अनावश्यक है। अन्ततः केवल विज्ञान वास्तविक है; बाह्य वस्तुओं की अनेकता भ्रान्तिजन्य आभास है।
+
+**माध्यमिक**
+
+माध्यमिक को यहाँ बौद्ध विचार की चरम स्थिति के रूप में प्रस्तुत किया गया है। योगाचार ने बाह्य वस्तुओं को नकारकर ज्ञान को अन्तिम सत्य रखा था; माध्यमिक ज्ञान को भी शून्य कहता है। ज्ञाता, ज्ञान और ज्ञेय—तीनों अन्ततः शून्य हैं।
+
+क्षणिकवाद आदि पूर्व बौद्ध शिक्षाओं को इस दृष्टि से शिष्यों की क्षमता के अनुसार दी गई प्रारम्भिक अवस्थाएँ माना जाता है, जो उन्हें क्रमशः शून्यता के अन्तिम बोध तक पहुँचाती हैं।
+
+माध्यमिक पहले से विद्यमान वस्तु से उत्पत्ति, अविद्यमान से उत्पत्ति, दोनों से उत्पत्ति अथवा किसी से भी नहीं—इन सब विकल्पों का खण्डन करता है। यदि कार्य पहले से विद्यमान है, तो उसे पुनः उत्पन्न करना निरर्थक है। यदि वह सर्वथा अविद्यमान है, तो उसके उत्पन्न होने का कोई आधार नहीं। यदि वह एक साथ विद्यमान और अविद्यमान है, तो विरोध उत्पन्न होता है—एक ही वस्तु दोनों कैसे हो सकती है? यदि वह नष्ट होकर फिर विद्यमान कही जाए, तो उसका पूर्वस्वरूप पहले ही नष्ट हो चुका है। शेष विकल्पों पर भी इसी प्रकार आपत्तियाँ की जाती हैं।
+
+अतः उत्पत्ति, विनाश और अन्य सभी प्रक्रियाएँ भ्रान्ति-आश्रित प्रतीतियाँ बताई जाती हैं। जिन वस्तुओं की कल्पना की गई है वे स्वयं शशशृङ्ग के समान असार हैं, इसलिए सब “शून्य” है। सर्वशून्यता का ज्ञान मुक्ति माना जाता है। इस प्रकार बौद्ध मतों को क्रमशः उस सिद्धान्त की ओर बढ़ते हुए बताया गया है कि सब कुछ शून्य है।
+
+**7–8. न्याय और वैशेषिक**
+
+तार्किक दर्शनों के दो मुख्य प्रकार हैं—गौतम के अनुयायी **नैयायिक** और कणाद के अनुयायी **वैशेषिक**। गौतम को अक्षपाद भी कहा जाता है। कणाद के विषय में परम्परागत कथा है कि वे परमाणुवाद के प्रति इतने आसक्त थे कि मृत्यु के समय परमेश्वर का नाम लेने के स्थान पर “परमाणु, परमाणु, परमाणु” कहते रहे।
+
+दोनों दर्शन मानते हैं कि चार प्रकार के परमाणु—पृथ्वी, जल, अग्नि और वायु—जगत् के उपादान कारण हैं। अनुमान से सिद्ध एक ईश्वर को निमित्त कारण स्वीकार किया जाता है। वर्तमान टीका इस सिद्धान्त के विस्तार को त्रुटिपूर्ण मानती है, यद्यपि यह स्वीकार करती है कि अद्वैत के विपरीत ये दर्शन जीवात्मा और परमात्मा के बीच वास्तविक भेद मानते हैं।
+
+वे जीवात्मा को अणु नहीं मानते; परमात्मा की तरह उसे सर्वव्यापी मानते हैं। उत्पन्न जगत् को वे उसके उपादान कारण से भिन्न मानते हैं और कारण-कार्य के विशिष्टाद्वैत-सिद्धान्त को स्वीकार नहीं करते।
+
+जीवात्मा अनादि कर्म से बँधा है। अपने शास्त्रों में विहित कर्म ईश्वर की प्रसन्नता के लिए करने और उनका ध्यान करने से अन्ततः सुख, दुःख तथा उनसे जुड़े ज्ञानों का नाश होता है। मुक्ति को **इक्कीस प्रकार के दुःखों के नाश** के रूप में परिभाषित किया जाता है।
+
+इन इक्कीस की गणना इस प्रकार है: शरीर; मन सहित छह इन्द्रिय-करण; छह प्रकार के इन्द्रिय-विषय; उनसे सम्बद्ध छह ज्ञान; सुख; और दुःख। सुख को भी हटाए जाने वाले तत्त्वों में गिना जाता है क्योंकि वह दुःख से सम्बद्ध रहता है। इनके पूर्ण निवृत्त होने पर मुक्त दशा पत्थर की जड़ता के समान होती है; सुख-दुःख के अभाव को वे मोक्ष कहते हैं।
+
+न्याय और वैशेषिक पृथक्-पृथक् आत्माओं की सत्ता, अनुमान से सिद्ध ईश्वर को निमित्त कारण मानने, उपासना-मार्ग और अन्तिम मोक्ष की पाषाण-सदृश अवस्था—इन बातों में सहमत हैं। फिर भी कुछ भेद हैं। नैयायिक उपमान को पृथक् प्रमाण मानते हैं, वैशेषिक कम स्वतन्त्र प्रमाण गिनते हैं। नैयायिक कुछ भेदों को स्थूल पदार्थों के स्तर पर उत्पन्न मानते हैं, जबकि वैशेषिक उनका प्रथम आधार परमाणुओं में और फिर उनसे बने बड़े द्रव्यों में मानते हैं।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1461,6 +1865,165 @@ la única autoridad que **debería guiarlo** es Śāstra"
 <details><summary>१९०७ भारद्वाज-श्रीनिवासः - सार-प्रकाशिका (यान्त्रिक-पाठः)</summary>
 
 प्रमाणेष्वेव क्वचित्सारभूतस्याप्युपादेयत्वं सदृष्टान्तमुपपाद्यते।
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+In this matter, the Tirumantra, because it is such that, in accordance with the question “Who am I?”, it enables one to know oneself and all things that must be known; the Carama-śloka, because by saying “Abandoning all dharmas, take refuge in me alone” it establishes that by relying upon this one means the results of all means are accomplished; and the Dvaya, because, according to Kaṭha-śruti and other authorities, even one who has uttered it once becomes one who has accomplished his task—thus the three mysteries are ... **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+Objection: it is not reasonable to say that seekers of mokṣa should take only the most essential teaching, because unless they first knew the diffuse doctrines and determined them to be non-essential, they could not know that this is the most essential. The author therefore establishes with reasons that the most essential teaching to be adopted by the seeker is precisely the three mysteries, beginning, “In these three mysteries ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Because through them alone one obtains knowledge of all that must be known, the fruit of all means through the one means, and accomplishedness through even a single utterance, the three mysteries alone are to be honored. The author confirms this through the Tamil passage beginning “In this ...” The Dvaya begins, “I take refuge at the feet of Śrīman Nārāyaṇa; salutations to Bhagavān Śrīman Nārāyaṇa.” **[Text cut in transcript.]**
+
+**Mūlam**
+
+A seeker of mokṣa should honor them, in accordance with: “One should abandon what is without essence, what has little essence, what is essence, and what is more essential; one should resort to what is most essential in the śāstra, as one seeks a jewel in the ocean.”
+
+**Sāraprakāśikā**
+
+The intended scriptural support is of the form: “He who utters this Dvaya once ... becomes one who has accomplished his task.” Objection: the restrictive statement that the three mysteries alone are to be honored is not reasonable, for if other sound sources also exist they too should be adopted. The author answers by showing that everything else is not to be adopted and brings in the hierarchy of “without essence, little essence, essence, more essential, and most essential.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The Kaṭha tradition is understood in the sense, “Whoever utters this once becomes one who has accomplished what must be done; he becomes fearless.” Objection: if śabda-brahman is the means of knowing realities beyond ordinary perception, why is only this part to be honored, and what are the reasons for disregarding the others? The answer follows. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The supreme human goal and its means cannot be known through perception and the other ordinary pramāṇas. Therefore the śāstra alone is authoritative in these matters, as it is said: “One should know Janārdana from the śāstra; therefore śāstra is your authority in determining what is to be done and not done. One who has become deeply versed in śabda-brahman attains the Supreme Brahman.” Here also it is said: “The śāstra has no end; much is to be known; time is short and obstacles are many. Therefore take what is the essence, like a swan taking milk mixed with water.”
+
+**Sāraprakāśikā**
+
+The verse that teaches, with an illustration, that what is most essential is to be adopted is cited and explained. Objection: why must one restrict oneself to the most essential among the śāstras? The answer is: the supreme human goal and the means to it are inaccessible to perception and other ordinary pramāṇas, so śabda alone remains. Objection: even if so, the cited verse tells one to abandon even what has some essence and to take only the most essential. Elsewhere, however, some portions that are merely “essential” are also said to be useful, with supporting illustrations. How can this be coherent? The answer is that “here” the word “essence” is used in the highest and unrestricted sense. The phrase “what is essence” in the swan illustration therefore indicates what is in fact most essential, because its contextual association does not dislodge that natural sense. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The author gathers the reasons in his own explanatory verse. Having established by elimination that śabda alone is the pramāṇa regarding the supreme goal and means, he explains the verse upon which his own summary is based. **[Text cut in transcript.]**
+
+**Mūlam**
+
+In the verse “one should take what is the essence, as a swan takes milk mixed with water,” the phrase “what is essence” denotes, without limiting condition, the most essential object; thus the word “most essential” is the one to be adopted. External false doctrines are utterly devoid of essence and must be rejected. In the Veda, the section teaching karmas that produce worldly results has very little essence and is not to be adopted by the seeker of mokṣa. **[Reconstructed from OCR corruption.]**
+
+**Sāraprakāśikā**
+
+The intent is that the phrase naturally denotes the most essential without limitation, because no neighboring reference to a lesser human goal dislodges it from that sense. The author now explains the verse “without essence ...” beginning with the false external doctrines. Thus it is established that the highest essence alone must be selected. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Even though the word “essence” is used, only what is most essential is to be adopted. The author's intention is that the rival senses assigned to the terms “without essence,” “little essence,” and so forth can be harmonized with the Vedic path; he therefore explains those senses. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+Scripture itself teaches the indispensability of scriptural authority. The commentary cites statements with the following sense:
+
+> **“Know Janārdana through scripture.”**  
+> **“Therefore scripture is your authority in determining what ought to be done and what ought not to be done.”**  
+> **“One who is firmly grounded in the verbal Brahman reaches the Supreme Brahman.”**
+
+The first means that through śāstra one becomes purified and, adopting *bhakti*, knows or realizes Janārdana. The second establishes śāstra as the norm for duty and prohibition. The third teaches that one who properly enters and understands the Veda, the “verbal Brahman,” reaches Parabrahman. The Mahābhārata is cited as saying that the Vedas are the authority for the worlds and are not to be cast aside; one must know both the verbal Brahman and the Supreme Brahman, and one who is grounded in the former attains the latter.
+
+The term **śāstra** comes from the idea of governing or instructing: it contains injunction and prohibition, “this is to be done” and “this is not to be done.” Among such sources, the Vedas and Upaniṣads are supremely authoritative. Perception cannot reveal the true nature of Parabrahman or the transcendent means of attaining Him; ordinary inference and dialectic cannot independently establish them either. The *Śrībhāṣya* therefore rejects mere reasoning not rooted in scripture and insists that valid reasoning must rest upon śruti. Scripture also says that the Supreme Brahman is known through the “verbal Brahman.”
+
+Thus the Vedic teaching, transmitted by a faultless source and dealing with matters beyond ordinary perception, is the central authority. Still, if the whole Veda is authoritative, why privilege one part as *sāratama*? The answer again lies in human limitation and hierarchy of ends.
+
+A cited verse says:
+
+> *ananta-pāraṃ bahu veditavyam alpaś ca kālo bahavaś ca vighnāḥ |*  
+> *yat sāra-bhūtaṃ tad upāsitavyaṃ haṃso yathā kṣīram ivāmbu-miśram ||*
+>
+> **[Restored reading]:** “What must be known is boundless and vast; time is short and obstacles are many. Therefore one should attend to what is the essence, as a swan takes the milk from milk mixed with water.”
+
+Scripture is **ananta-pāra**, so vast that its far shore cannot be determined. What ought to be learned is abundant. Human life, by contrast, is short: childhood, sleep, eating, travel, earning a livelihood, and countless necessities consume most of it. Furthermore, as the saying goes, **“there are many obstacles to the highest good.”** Therefore a wise seeker must take hold of the essence.
+
+The word “essence” in this comparison is finally to be understood as the **unconditioned highest essence**, *sāratama*, because the context is not merely asking for something relatively good but for the supreme salvific teaching.
+
+The text now proceeds to identify concretely what belongs to the essenceless and lesser levels. It begins with the **external and perverse systems**. The transcript states that a traditional classification counts a number of non-Vedic and *kudṛṣṭi* systems—sixteen in all in the present reckoning. These are examined not to commend them but to show why they do not constitute the Vedic essence.
+
+**The Systems Classified as Essenceless**
+
+**1. Lokāyata or Cārvāka**
+
+The Lokāyata or Cārvāka system is traditionally said to have been taught by Bṛhaspati for the delusion of the asuras. According to it, the body is formed from the combination of four elements—earth, water, fire, and air—and consciousness is generated in that body just as intoxicating power arises from the fermentation of liquor. Consciousness is therefore not the property of an eternal self distinct from the body; the body itself is the self.
+
+The pleasures and pains experienced by that embodied person are, for the Cārvāka, the only heaven and hell. There need be no invisible moral cause behind them; they arise naturally. Hence the famous attitude: **“As long as one lives, one should live happily.”** No living being escapes death. Once the body has been burned to ashes, how could it return again?
+
+As the proportions and capacities of the elements diminish with age, consciousness also weakens and finally ceases at death. Since this school accepts perception alone as a means of valid knowledge, it refuses to admit an invisible individual self, a Supreme Self, Vaikuṇṭha, heaven, hell, and other entities that are not directly perceptible. The name *Lokāyata* is explained as a doctrine that accepts only what is current and evident in the ordinary world. Liberation, on this view, is simply death. No scriptural knowledge or special salvific effort is necessary. This is the Cārvāka position.
+
+**2. The Jain System**
+
+The Jains teach that all things can be expressed through the sevenfold predication (*saptabhaṅgī*):
+
+1. *syād asti* — in some respect, it is;
+2. *syān nāsti* — in some respect, it is not;
+3. *syād asti nāsti* — in some respect, it is and is not;
+4. *syād avaktavyam* — in some respect, it is indescribable;
+5. *syād asti cāvaktavyam* — in some respect, it is and is indescribable;
+6. *syān nāsti cāvaktavyam* — in some respect, it is not and is indescribable;
+7. *syād asti ca nāsti cāvaktavyam* — in some respect, it is, is not, and is indescribable.
+
+Thus affirmation is qualified by standpoint, negation by standpoint, and the same thing may be spoken of differently with reference to different moments, conditions, or respects. The world is consequently described by them in ways that combine permanence and impermanence, difference and non-difference, being and non-being.
+
+They hold that bodies are obtained in accordance with karma and that the individual self is as large as the body it occupies. It contracts in a small body and expands in a large one—for example, being small in the body of an ant and large in the body of an elephant.
+
+Their religious discipline emphasizes non-injury. Because living creatures might be harmed in darkness, they finish the evening meal before night. Certain renunciants go naked, restrain the senses, take food in the hand rather than in vessels, observe silence, and even pluck out their hair. Through such renunciation and through knowledge of the self, liberation is said to arise. Liberation consists in the removal of the self’s connection with material nature and its ascent upward beyond the worldly state.
+
+**3–6. The Four Buddhist Schools**
+
+The Buddhist systems are here divided into four: **Vaibhāṣika, Sautrāntika, Yogācāra, and Mādhyamika**.
+
+**Vaibhāṣika**
+
+The Vaibhāṣika holds that the external objects of the world are produced from aggregates of atoms of earth, water, fire, and air. External objects are real and can be established both by perception and by inference. Bodies, senses, and their objects arise from such atomic combinations.
+
+What is ordinarily called the “self” is not a separate eternal substance. It is the continuum or series of cognitions possessing the capacity to apprehend. All practical activity occurs through this stream of consciousness. Both external objects and individual cognitions are momentary. Bondage is the mistaken belief that they possess permanence; liberation is the knowledge of their momentariness.
+
+**Sautrāntika**
+
+The Sautrāntika differs only partly from the Vaibhāṣika. It likewise accepts external objects, but does not say that they are directly perceived. They are inferred from cognition. When a pot produces cognition, it impresses its form upon the cognition and itself perishes in that very moment; what is immediately present is the cognition, while the existence of the external pot is inferred as its cause.
+
+External objects and cognitions are momentary. The appearance of a continuing object is explained through a succession of momentary cognitions. The variety in cognition is correlated with the variety in the external causes inferred behind it.
+
+**Yogācāra**
+
+The Yogācāra rejects the independent reality of external objects and holds cognition alone to be real. The knowing subject as a separate substance, the known objects, and the world conceived as external are products of error. Unlike the Sautrāntika, the Yogācāra does not explain the diversity of cognition by a diversity of external things.
+
+The diversity arises from **vāsanā**, latent impressions within the stream of cognition itself. Momentary cognitions arise one after another. A pot-cognition gives rise to cognitions of its sides and parts, and these again to further cognitions, forming a causal series. Such an internally generated continuum accounts for experience. Cognition necessarily appears with form or content; a cognition utterly without form could not illuminate an object. Therefore, the Yogācāra says, there is no need to posit objects outside cognition merely to explain the forms appearing within it.
+
+When one cognition is called “pot” and another “cloth,” those distinctions themselves occur within cognition. To invent corresponding independent external substances is unnecessary. Cognition alone is ultimately real; the multiplicity of external things is appearance born of error.
+
+**Mādhyamika**
+
+The Mādhyamika is presented as the culminating Buddhist position. The Yogācāra retained cognition as ultimately real while denying external objects; the Mādhyamika declares even cognition to be empty. Knower, knowing, and known are all ultimately void.
+
+The previous Buddhist teachings of momentariness and related doctrines are explained, from this viewpoint, as provisional stages taught according to the ability of disciples, leading them gradually toward the final understanding of emptiness.
+
+The Mādhyamika argues against production from what already exists, from what does not exist, from both, or from neither. If an effect already exists, producing it again is purposeless. If it is absolutely non-existent, there is no basis from which it could arise. If it is both existent and non-existent, contradiction follows: how can the same thing be both? If it ceases to be and then is said to exist again, its former nature has already been destroyed. Similar objections are applied to the remaining alternatives.
+
+Birth, destruction, and all other processes are therefore declared to be appearances grounded in error. Since the supposed things themselves are no more substantial than a hare’s horn, all is “empty.” Knowing universal emptiness is taken to be liberation. In this way, the Buddhist schools are described as progressively moving toward the doctrine that everything is void.
+
+**7–8. Nyāya and Vaiśeṣika**
+
+The logical schools are of two principal kinds: the **Naiyāyikas**, followers of Gautama, and the **Vaiśeṣikas**, followers of Kaṇāda. Gautama is also called Akṣapāda. Kaṇāda is remembered as so devoted to the doctrine of atoms that, according to a traditional anecdote, at death he uttered “atoms, atoms, atoms” rather than the name of the Supreme Lord.
+
+Both systems teach that four kinds of atoms—earth, water, fire, and air—constitute the material cause of the world. A Lord established through inference is accepted as the efficient cause. The present commentary regards the details of this theory as erroneous, though it notes that these schools, unlike Advaita, do affirm a real distinction between individual souls and the Supreme.
+
+They do not accept the individual self as atomic; they take it, like the Supreme, to be all-pervasive. They also treat the produced world as distinct from its material cause rather than accepting the Viśiṣṭādvaitic understanding of cause and effect.
+
+The individual self is bound through beginningless karma. By performing works enjoined in their scriptures for the pleasure of Īśvara and by meditating upon Him, pleasure, pain, and the cognitions connected with them are finally destroyed. Liberation is defined as the destruction of **twenty-one forms of suffering**.
+
+These twenty-one are counted as: the body; the six faculties including mind; six classes of sense-objects; six corresponding cognitions; pleasure; and pain. Pleasure too is included among the things to be removed because it remains connected with suffering. When all these cease, the liberated state resembles the insensibility of a stone; this absence of pleasure and pain is their mokṣa.
+
+Nyāya and Vaiśeṣika agree on the existence of distinct souls, on an inferred Lord as efficient cause, on the path through worship, and on the stone-like character of final liberation. There are nevertheless some differences. The Naiyāyikas accept comparison (*upamāna*) as an additional means of knowledge, while the Vaiśeṣikas count fewer independent pramāṇas. The Naiyāyikas speak of certain differentiations as arising at the level of gross objects, whereas the Vaiśeṣikas locate them first in the atoms and then in larger substances.
+
+**9. The Pāśupata System**
+
+The Pāśupatas likewise regard atoms as the material cause of the universe and, much like the Naiyāyikas, infer a Lord as the efficient cause. Their distinctive scriptural authority, however, is the Pāśupata teaching said to have been revealed by Rudra. The practices laid down there are held necessary for liberation, which comes through Rudra’s grace by means of worship and meditation.
 </details>
 </details>
 
@@ -1566,6 +2129,76 @@ y "El que **está** bien [^f43] **versado** en los āgamas o vedas **alcanzará*
 इदऩ् अर्थमावदु—अन्तम्-मुडिवु; पारम्-अक्करै इरण्डु मिल्लाददु अनन्तपारम्.  
 अक्करैयुण्डागिल् कडलुक्कु मुडिवुण्डु.  
 अदुबोल् शास्त्रत्तिऱ्कुमाम्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+Liberation is defined as attaining **likeness to Śiva** (*Śiva-sārūpya*); in the liberated state, all become Śiva-like. Their texts prescribe marks and disciplines such as garlands, sacred bands, earrings, a jewel in the hair-knot, ash, the sacred thread, sitting in particular postures for meditation and worship, applying ash, meditating with the praṇava, and wearing Rudra-related emblems. These and similar observances characterize their ascetic path.
+
+**10–11. Sāṅkhya and Yoga**
+
+The Sāṅkhya and Yoga schools teach **mūla-prakṛti** as the material cause of the world. They enumerate twenty-five principles. Seven are both cause and effect: *mahat*, *ahaṅkāra*, and the five subtle elements or *tanmātras*. Sixteen are effects only: the five gross elements—earth, water, fire, air, and ether; the five organs of action—speech, hands, feet, anus, and generative organ; the five organs of knowledge—eye, tongue, nose, skin, and ear; and mind. The twenty-fifth principle is the *puruṣa*, which is neither a product nor a producer in the material chain. There are many such puruṣas.
+
+Mūla-prakṛti is the equilibrium of sattva, rajas, and tamas and becomes the basis of the pleasure and pain experienced by conscious beings. The puruṣa itself is held to be changeless, consciousness alone, without productive activity. Like the logicians, Sāṅkhya regards the self as pervasive rather than atomic. It is inactive, yet agency, enjoyership, and other properties belonging to prakṛti are superimposed upon it through error, while the consciousness belonging to puruṣa appears to be superimposed upon prakṛti.
+
+When prakṛti and puruṣa are associated, the transformations of prakṛti unfold. Sāṅkhya supports its doctrine by its own reading of śruti and by inference. Bondage is the state in which the puruṣa is erroneously taken to be bound up with prakṛti. Liberation is discriminative knowledge of its complete distinctness from prakṛti and consequent freedom from the sufferings associated with matter.
+
+Kapila’s Sāṅkhya and Patañjali’s Yoga are closely related. Kapila’s system is commonly called **nirīśvara Sāṅkhya**, Sāṅkhya without a distinct Lord; Patañjali’s is **seśvara**, accepting a special Lord. The commentary notes the well-known twenty-fivefold analysis derived from Sāṅkhya while distinguishing the Yogic acceptance of Īśvara.
+
+**12–13. Bhāṭṭa and Prābhākara Mīmāṃsā**
+
+The Bhāṭṭas and Prābhākaras differ on some points, but agree in their treatment of the self, the basis of the world, and the efficacy of ritual, and in not assigning to an independent Supreme Lord the causal role accepted in our system.
+
+They hold individual selves to be eternal, all-pervasive, and many, one distinct self in each body. The Veda is authoritative. Saṃsāric bondage comes from the beginningless store of merit and demerit accumulated through prescribed and prohibited action.
+
+Vedic ritual produces an unseen potency called **apūrva**. When action is performed with desire for its fruit, the corresponding *apūrva* produces further worldly experience and return to saṃsāra. When prescribed works are performed without desire for reward, the resulting *apūrva* contributes, according to their theory, to liberation. In this outlook ritual action itself bears the decisive salvific causal function; a separate creator-Lord is not required in the manner our siddhānta teaches.
+
+**14. Māyāvāda or Advaita**
+
+The Māyāvādin, rejecting the Mīmāṃsaka identification of Vedic action as the highest principle, speaks instead of one **nirviśeṣa Brahman**, Brahman without distinctions or attributes, pure consciousness alone. “Without distinctions” means devoid of difference from another of the same class, difference from another class, and internal difference.
+
+This does not, according to them, make Brahman sheer non-being like the horn of a hare; Brahman is said to be pure consciousness. But they do not ultimately accept a real knower distinct from knowledge or real objects known. The experienced world is **mithyā**—neither absolutely real nor absolutely unreal, but “indefinable as either real or unreal.” The commentary rejects this formulation as logically defective.
+
+Brahman itself, covered by beginningless avidyā, appears through delusion as the individual soul and undergoes the sufferings of birth, old age, death, and the rest. Knowledge generated by great sayings such as **“tat tvam asi”** and **“ayam ātmā brahma”** removes this ignorance and yields liberation while living. For the knower, obligatory works are declared unnecessary. Meditation too is not, in their final analysis, what destroys the illusion; just as a false appearance cannot be eliminated merely by another imagination, only immediate knowledge removes ignorance. Thus knowledge alone is held to be the liberating cause.
+
+On this theory beginningless bondage and the removal of ignorance ultimately belong to Brahman itself, because no genuinely distinct self exists. Brahman alone is real and everything else is held to be mithyā.
+
+**15. The Bhāskarīya Doctrine**
+
+The Bhāskarīyas speak not of an unreal avidyā but of a **real limiting adjunct (*upādhi*)**. Brahman, though intrinsically one and without parts, appears differentiated through the conjunction of real adjuncts. The Māyāvādin says multiplicity arises through an unreal ignorance; the Bhāskarīya instead makes the upādhi real.
+
+The upādhi arises in relation to the karma performed by the individual and produces bodily limitation. The relationship between karma, upādhi, embodiment, and renewed karma proceeds beginninglessly like seed and sprout. Because of the adjunct, Brahman appears as distinct individual selves and undergoes saṃsāra.
+
+By performing one’s *varṇāśrama*-duties and engaging in knowledge-based meditation, the upādhi is destroyed. That condition is liberation. The Bhāskarīyas are therefore classed as **bhedābheda-vādins**: the individual is naturally non-different from Brahman yet appears different through the upādhi; non-difference is intrinsic, while difference is adjunct-produced.
+
+**16. The Doctrine of Yādavaprakāśa and the Ekāyana View**
+
+The Māyāvādin had said that the Supreme Self, covered by avidyā or māyā, appears as differentiated and undergoes saṃsāra. The Bhāskarīya had said that Brahman is delimited by real upādhis and thereby appears differentiated. Yādavaprakāśa instead teaches a real expansion or transformation of Brahman itself into the differentiated universe. Thus the world is treated as a manifestation or extension of Brahman. Liberation is the disappearance of the cognition of difference through a combination of action and knowledge.
+
+A passage of the Īśā Upaniṣad is invoked: **“By avidyā one crosses death; by vidyā one attains immortality.”** This is interpreted as assigning a role to ritual action and another to knowledge, so that the two function in relation to one another. The commentary notes, however, that the precise relationship of knowledge and action in this doctrine differs from the way Śrībhāṣyakāra explains the preparatory role of karma and the later arising of *bhakti* or other direct means.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**9. पाशुपत मत**
+
+पाशुपत भी परमाणुओं को जगत् का उपादान कारण मानते हैं और नैयायिकों की भाँति अनुमान से ईश्वर को निमित्त कारण सिद्ध करते हैं। किन्तु उनका विशिष्ट शास्त्रीय आधार रुद्र द्वारा प्रकट माना जाने वाला पाशुपत-शास्त्र है। वहाँ विहित साधन मुक्ति के लिए आवश्यक माने जाते हैं; उपासना और ध्यान द्वारा रुद्र की कृपा से मुक्ति प्राप्त होती है।
+
+मुक्ति को **शिव-सारूप्य**, अर्थात् शिव के समान रूप-स्थिति की प्राप्ति, कहा जाता है; मुक्तावस्था में सब शिवसदृश हो जाते हैं। उनके ग्रन्थ मालाएँ, पवित्र बन्ध, कुण्डल, शिखा में रत्न, भस्म, यज्ञोपवीत, ध्यान और पूजा के लिए विशेष आसन, भस्म-लेपन, प्रणव सहित ध्यान और रुद्रसम्बन्धी चिह्न धारण करना आदि अनुशासन बताते हैं। ऐसे ही आचार उनके तपस्वी मार्ग की विशेषता हैं।
+
+**10–11. सांख्य और योग**
+
+सांख्य और योग दर्शन **मूलप्रकृति** को जगत् का उपादान कारण मानते हैं। वे पच्चीस तत्त्व गिनते हैं। सात तत्त्व कारण और कार्य—दोनों हैं: *महत्*, *अहङ्कार* और पाँच सूक्ष्मभूत अथवा *तन्मात्राएँ*। सोलह केवल कार्य हैं: पाँच स्थूलभूत—पृथ्वी, जल, अग्नि, वायु और आकाश; पाँच कर्मेन्द्रियाँ—वाक्, हाथ, पैर, पायु और उपस्थ; पाँच ज्ञानेन्द्रियाँ—नेत्र, जिह्वा, घ्राण, त्वचा और कर्ण; तथा मन। पच्चीसवाँ तत्त्व *पुरुष* है, जो भौतिक कारण-कार्य-शृंखला में न उत्पाद है, न उत्पादक। ऐसे पुरुष अनेक हैं।
+
+मूलप्रकृति सत्त्व, रजस् और तमस् की साम्यावस्था है और चेतन जीवों द्वारा अनुभव किए जाने वाले सुख-दुःख का आधार बनती है। पुरुष को स्वयं अपरिवर्तनशील, केवल चेतनस्वरूप और उत्पादक क्रिया से रहित माना जाता है। तार्किकों की तरह सांख्य आत्मा को अणु न मानकर व्यापक मानता है। वह निष्क्रिय है, किन्तु प्रकृति के कर्तृत्व, भोक्तृत्व आदि धर्म भ्रान्ति से उस पर आरोपित हो जाते हैं, और पुरुष का चेतनत्व प्रकृति पर आरोपित प्रतीत होता है।
+
+प्रकृति और पुरुष के संयोग होने पर प्रकृति के विकार प्रकट होते हैं। सांख्य अपने सिद्धान्त के समर्थन में श्रुति की अपनी व्याख्या और अनुमान का उपयोग करता है। प्रकृति के साथ पुरुष का मिथ्या बन्धन ही संसार-बन्ध है। प्रकृति से अपनी पूर्ण भिन्नता का विवेकज्ञान और उससे जुड़े दुःखों से मुक्ति ही मोक्ष है।
+
+कपिल का सांख्य और पतञ्जलि का योग परस्पर निकट हैं। कपिल का मत सामान्यतः **निरीश्वर सांख्य**, अर्थात् पृथक् ईश्वर को न मानने वाला सांख्य, कहा जाता है; पतञ्जलि का मत **सेश्वर** है, क्योंकि उसमें विशेष ईश्वर का स्वीकार है। टीका सांख्य से प्राप्त प्रसिद्ध पच्चीस-तत्त्व-विश्लेषण का उल्लेख करती है और साथ ही योग के ईश्वरस्वीकार का भेद बताती है।
+
+**12–13. भाट्ट और प्राभाकर मीमांसा**
+
+भाट्ट और प्राभाकर कुछ विषयों में भिन्न हैं, किन्तु आत्मा, जगत् के आधार, कर्मकाण्ड की सामर्थ्य, और हमारे सिद्धान्त में स्वीकार किए गए स्वतन्त्र परमेश्वर को जगत्कारण न मानने में सामान्यतः सहमत हैं।
 </details>
 </details>
 
@@ -1899,6 +2532,11 @@ lo que siempre es e incondicionalmente valioso.
 “शरैरुग्रैरिवोदीच्यान् उद्धरिष्यन् रसानिव” ऎऩ्गिऱ रघुवंशश्लोकत्तिल् काण्ग.  
 निरुपाधिकसारत्तै इदि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+The **Ekāyana** position takes a single Lord, Nārāyaṇa, as the one ultimate object of attainment and considers Śrī as the foremost of His powers. Because of its claim to follow a single “way” (*eka-ayana*) toward the one Lord it receives that name. Yet, in the classification used here, its doctrinal details are still treated among the *kudṛṣṭi* systems insofar as they depart from the correct Viśiṣṭādvaitic interpretation.
+</details>
 </details>
 
 ### बाह्य-कुदृष्टयः
@@ -2080,6 +2718,80 @@ por lo tanto, **deben ser ignorados**.
 सारदमसप्तम् = सारदममाऩ सॊऱ्कळ्.  
 बाह्येत्यादियाल् असारमॆऩ्गिऱ श्लोकत्तिऱ्कु व्याख्यानं, कुदृष्टिशास्त्रङ्गळॆऩ्बदाल् सांख्यं योगं अद्वैतं मुदलाऩवऱ्ऱैक् कॊळ्ग.
 </details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+The non-Vedic systems beginning with Lokāyata and extending through the Buddhist schools are classed as **bāhya**, external to the Veda. The later systems that appeal to Veda while interpreting it incorrectly are classed as **kudṛṣṭi**, distorted views.
+
+Manu is cited in condemnation of both classes:
+
+> *yā vedabāhyāḥ smṛtayo yāś ca kāś ca kudṛṣṭayaḥ |*  
+> *sarvās tā niṣphalāḥ pretya tamo-niṣṭhā hi tāḥ smṛtāḥ ||*
+>
+> “Whatever doctrines stand outside the Veda, and whatever distorted views there may be, all of them are fruitless after death; they are remembered as established in darkness.”
+
+The point is that these systems do not lead to the supreme welfare of the soul.
+
+**The Viśiṣṭādvaita Siddhānta**
+
+The correct doctrine is explained more fully later in the chapters on the distinctive principles, the five matters to be known, the three realities, and the supremacy of the Supreme Deity; here it is stated in summary.
+
+Reality is not one undifferentiated entity. There are **three tattvas**: **cit**, conscious selves; **acit**, non-conscious reality; and **Īśvara**, the Supreme Lord. Śrī Lakṣmī is included on the divine side within the category of Īśvara for the purpose of this threefold classification. Thus the expression *tattva-traya*, “three realities,” is appropriate.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+वे जीवात्माओं को नित्य, सर्वव्यापी और अनेक मानते हैं—प्रत्येक शरीर में एक भिन्न आत्मा। वेद प्रमाण है। विहित और निषिद्ध कर्मों से अनादि काल से संचित पुण्य-पाप के कारण संसार-बन्ध होता है।
+
+वैदिक कर्म एक अदृश्य शक्ति उत्पन्न करता है जिसे **अपूर्व** कहते हैं। फलाकाङ्क्षा से कर्म करने पर उससे उत्पन्न *अपूर्व* आगे संसारिक अनुभव और पुनर्जन्म कराता है। फल की इच्छा के बिना विहित कर्म करने पर उससे उत्पन्न *अपूर्व*, उनके सिद्धान्त के अनुसार, मोक्ष में सहायक होता है। इस दृष्टि में कर्म स्वयं निर्णायक मुक्तिकारक कारण है; हमारे सिद्धान्त के समान अलग सृष्टिकर्ता परमेश्वर की आवश्यकता नहीं मानी जाती।
+
+**14. मायावाद अथवा अद्वैत**
+
+मायावादी मीमांसक के इस मत को अस्वीकार करता है कि वैदिक कर्म ही सर्वोच्च तत्त्व है, और उसके स्थान पर एक **निर्विशेष ब्रह्म** का प्रतिपादन करता है—भेद और गुणों से रहित, केवल शुद्ध चैतन्य। “निर्विशेष” का अर्थ उनके अनुसार है—सजातीय भेद, विजातीय भेद और स्वगत भेद—तीनों का अभाव।
+
+उनके अनुसार इससे ब्रह्म शशशृङ्ग की तरह सर्वथा असत् नहीं हो जाता; ब्रह्म को शुद्ध चैतन्य माना जाता है। किन्तु वे अन्ततः ज्ञान से भिन्न वास्तविक ज्ञाता और वास्तविक ज्ञेय वस्तुओं को स्वीकार नहीं करते। अनुभवगत जगत् **मिथ्या** है—न पूर्णतः सत्, न पूर्णतः असत्, बल्कि “सत्-असत् दोनों रूपों से अनिर्वचनीय।” टीका इस प्रतिपादन को तर्कदोषयुक्त मानती है।
+
+स्वयं ब्रह्म अनादि अविद्या से आच्छादित होकर भ्रान्ति से जीवात्मा के रूप में दिखाई देता है और जन्म, जरा, मृत्यु आदि दुःख भोगता है। **“तत्त्वमसि”** और **“अयमात्मा ब्रह्म”** जैसे महावाक्यों से उत्पन्न ज्ञान इस अविद्या को हटाकर जीवन्मुक्ति देता है। ज्ञानी के लिए नित्यकर्म भी अनावश्यक घोषित किए जाते हैं। उनकी अन्तिम व्यवस्था में ध्यान भी भ्रम का नाश करने वाला नहीं माना जाता; जैसे एक मिथ्या कल्पना दूसरी कल्पना मात्र से नहीं मिटती, उसी प्रकार केवल अपरोक्ष ज्ञान ही अविद्या हटाता है। इसीलिए ज्ञान ही एकमात्र मुक्तिकारक कारण माना जाता है।
+
+इस मत में अनादि बन्धन और अविद्या का नाश अन्ततः स्वयं ब्रह्म से ही सम्बन्धित हो जाते हैं, क्योंकि वास्तविक रूप से भिन्न जीवात्मा का अस्तित्व नहीं माना जाता। केवल ब्रह्म सत्य है और अन्य सब मिथ्या कहा जाता है।
+
+**15. भास्कर मत**
+
+भास्कर मत अवास्तविक अविद्या के स्थान पर **वास्तविक उपाधि** को मानता है। ब्रह्म अपने स्वरूप में एक और निरवयव होते हुए भी वास्तविक उपाधियों के संयोग से भिन्न-भिन्न दिखाई देता है। मायावादी अनेकता को अवास्तविक अज्ञान से उत्पन्न मानता है; भास्कर मत उसके स्थान पर उपाधि को वास्तविक मानता है।
+
+यह उपाधि जीव द्वारा किए कर्म के सम्बन्ध से उत्पन्न होती है और देहपरिच्छेद कराती है। कर्म, उपाधि, देहधारण और पुनः कर्म का सम्बन्ध बीज और अंकुर की भाँति अनादि चलता रहता है। उपाधि के कारण ब्रह्म भिन्न जीवात्माओं के रूप में दिखाई देता है और संसार भोगता है।
+
+अपने *वर्णाश्रम*-धर्मों का पालन तथा ज्ञानमूलक ध्यान करने से उपाधि नष्ट होती है। वही अवस्था मुक्ति है। इसलिए भास्कर मत **भेदाभेदवाद** के अन्तर्गत रखा जाता है: जीव स्वभावतः ब्रह्म से अभिन्न है, किन्तु उपाधि के कारण भिन्न दिखाई देता है; अभेद स्वाभाविक और भेद उपाधिजन्य है।
+
+**16. यादवप्रकाश का मत और एकायन दृष्टि**
+
+मायावादी ने कहा था कि परमात्मा अविद्या या माया से आच्छादित होकर भिन्न रूपों में दिखाई देता है और संसार भोगता है। भास्कर मत ने कहा कि ब्रह्म वास्तविक उपाधियों से सीमित होकर भिन्न दिखाई देता है। यादवप्रकाश इसके स्थान पर स्वयं ब्रह्म के वास्तविक विस्तार अथवा परिणाम से विविध जगत् की उत्पत्ति मानते हैं। इस प्रकार जगत् ब्रह्म का वास्तविक विस्तार या अभिव्यक्ति माना जाता है। कर्म और ज्ञान के संयुक्त साधन से भेदबुद्धि का लोप होना मुक्ति है।
+
+ईशावास्योपनिषद् का वचन **“अविद्या से मृत्यु को पार करता है; विद्या से अमृतत्व प्राप्त करता है”** यहाँ उद्धृत किया जाता है। इसकी व्याख्या इस प्रकार की जाती है कि कर्म का एक कार्य है और ज्ञान का दूसरा, और दोनों परस्पर सम्बद्ध रूप से काम करते हैं। किन्तु टीका ध्यान दिलाती है कि इस सिद्धान्त में ज्ञान और कर्म का सम्बन्ध श्रीभाष्यकार द्वारा बताई गई कर्म की तैयारी-भूमिका और उसके बाद *भक्ति* अथवा अन्य प्रत्यक्ष उपायों के उदय से भिन्न है।
+
+**एकायन** मत एकमात्र भगवान् नारायण को परम प्राप्य मानता है और श्री को उनकी शक्तियों में प्रधान मानता है। एक प्रभु की ओर जाने वाले एक ही “आयन” अथवा मार्ग का अनुसरण करने का दावा होने से उसे यह नाम मिला। फिर भी यहाँ प्रयुक्त वर्गीकरण में उसके वे सिद्धान्त-विवरण जो यथार्थ विशिष्टाद्वैत-व्याख्या से विचलित हैं, *कुदृष्टि* के अन्तर्गत ही रखे जाते हैं।
+
+लोकायत से लेकर बौद्ध दर्शनों तक के अवैदिक मत **बाह्य** कहलाते हैं—वेद के बाहर के। बाद के वे मत जो वेद का आधार लेते हुए उसका अनुचित अर्थ करते हैं, **कुदृष्टि** कहलाते हैं।
+
+मनु दोनों वर्गों की निन्दा में उद्धृत हैं:
+
+> *yā vedabāhyāḥ smṛtayo yāś ca kāś ca kudṛṣṭayaḥ |*  
+> *sarvās tā niṣphalāḥ pretya tamo-niṣṭhā hi tāḥ smṛtāḥ ||*
+>
+> “जो स्मृतियाँ वेद के बाहर हैं और जो कोई कुदृष्टियाँ हैं, वे सब परलोक में निष्फल हैं; उन्हें तमस् में प्रतिष्ठित कहा गया है।”
+
+अभिप्राय यह है कि ये मत आत्मा के परमकल्याण तक नहीं पहुँचाते।
+
+**विशिष्टाद्वैत सिद्धान्त**
+
+सही सिद्धान्त का अधिक विस्तार से आगे प्रतितन्त्र-तत्त्व, अर्थपञ्चक, तत्त्वत्रय और परदेवता-पारम्य आदि अधिकारों में वर्णन होगा; यहाँ उसका संक्षिप्त कथन है।
+
+सत्य एक अविभक्त निर्विशेष सत्ता नहीं है। **तीन तत्त्व** हैं: **चित्**, चेतन जीव; **अचित्**, अचेतन वास्तविकता; और **ईश्वर**, परमेश्वर। इस त्रिविध वर्गीकरण के प्रयोजन से श्रीलक्ष्मी को दिव्य पक्ष में ईश्वर-तत्त्व में ही सम्मिलित किया जाता है। इसीलिए **तत्त्वत्रय**, अर्थात् “तीन वास्तविकताएँ,” कहना युक्त है।
+
+दिव्यदम्पति श्रीलक्ष्मी और नारायण समस्त चित् और अचित् को अपने शरीर के रूप में धारण करते हैं और सबके अन्तर्यामी आत्मा हैं। वे इन वास्तविक तत्त्वों से नित्यविशिष्ट हैं। इसीलिए हमारा सिद्धान्त **विशिष्टाद्वैत** कहलाता है—एक ब्रह्म अद्वितीय है, किन्तु वास्तविक चित् और अचित् से सदा विशिष्ट रहता है।
+
+श्रीमन्नारायण जगत् की उत्पत्ति, स्थिति और प्रलय के कारण हैं। हमारी परम्परा द्वारा व्याख्यात शास्त्रीय अर्थ में दिव्यदम्पति जगत् के उपादान, निमित्त और सहकारी कारण हैं।
+</details>
 </details>
 
 ### ऐहिक-फलोपायाः
@@ -2129,6 +2841,72 @@ y, por lo tanto, **no se recurrirá**.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 पूर्वभागं = उपनिषत्तुक्कु मुऩ्ऩाऩदु.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The portion teaching other-worldly results, though it may be called “essence” by some because it is superior to purely worldly results, is still not to be adopted because its fruits are rooted in suffering and afflicted by other defects. The portion teaching the self and attainment of the self is “more essential,” yet because even that is subordinate to the supremely excellent experience of the Supreme Self it is not to be adopted as the final teaching. The portion revealing the Supreme Self, his attainment, and the means to him is “most essential” and is to be adopted by the discriminating person. Because the principal distinctive doctrines concerning these are compressed into it ... **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+The question is how the three mysteries alone can be taken, without delay, as the teaching of supreme utility. The answer is that they communicate the meanings and their relations without difficulty. Therefore the three mysteries are more essential even than the Vedānta taken diffusely. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The rival meanings assigned to “without essence” and the other terms, and the reasons those meanings are inadequate, were explained by us in the *Durūhaśikṣā*. Even if the Vedānta section as a whole is most essential, one must still show why the three mysteries alone have a still more concentrated status. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+Śrī Lakṣmī and Nārāyaṇa, the Divine Couple, possess all conscious and non-conscious entities as Their body and are the indwelling Self of all. They remain eternally qualified by these realities. Hence our system is called **Viśiṣṭādvaita**: the one Brahman is non-dual while always qualified by real cit and acit.
+
+Śrīman Nārāyaṇa is the cause of the origination, continuance, and dissolution of the universe. The Divine Couple are, in the scriptural sense explained by our tradition, the material, efficient, and auxiliary cause of the cosmos.
+
+Individual selves are many. They are divided into three broad classes. The **nityas** have from beginningless time remained in the eternal realm solely to render service to the Divine Couple. The **muktas** were once bound, became free from bondage, entered the eternal realm, and now render the same divine service. The **baddhas** are those still passing through birth after birth in the *līlā-vibhūti*.
+
+All selves are servants and *śeṣas* of the Primal Couple, as scripture says that they are **“servants by their very nature.”** Their bondage and karma are beginningless. Through the maturation of merit the soul obtains a human body. At that auspicious opportunity it performs the duties appropriate to *varṇa* and *āśrama*, acquires knowledge, and, according to its qualification, adopts *bhakti* or *prapatti*. Taking refuge in the feet of the Divine Couple, it is freed from all sin and attains liberation.
+
+The individual self is **atomic** in substance, while its attributive consciousness (*dharmabhūtajñāna*) is capable of unlimited expansion. Like the Lord, the self is intrinsically characterized by consciousness, bliss, and purity. Through contact with *prakṛti* and through evil karma its knowledge becomes contracted; through the greatness of surrender and the exhaustion of bondage, that knowledge expands fully. When the body falls away, the relation with material nature ends, a divine and auspicious body suitable to the eternal realm is obtained, and the soul reaches Divine Vaikuṇṭha.
+
+The **nitya-vibhūti** is free from transformation and hence called “eternal.” It is not subject to creation and dissolution. It is composed of pure *sattva*. The **līlā-vibhūti**, by contrast, is constituted by the three guṇas and undergoes creation and dissolution.
+
+The Lord together with Śrī is absolutely opposed to every defect and is the inexhaustible abode of auspicious qualities. He possesses all powers needed to bless us: omnipotence, compassion, accessibility, tender affection, gracious condescension, sovereign freedom, and innumerable others. When scripture uses negative expressions such as “without qualities,” our tradition does not understand them as denying auspicious qualities but as denying limiting, defective, material qualities.
+
+The world, for us, is not an illusion; it is real. Its transformations are real transformations of non-conscious nature under the Lord’s control.
+
+**The Lesser Vedic Ends Reconsidered**
+
+The karmic portion of the Veda that produces fruits enjoyed within this very life possesses only a small amount of essence. Such fruits are perishable and mixed with suffering, and therefore are not to be embraced by the seeker of liberation. The *Viṣṇu Purāṇa* says:
+
+> *yad yat prītikaraṃ puṃsāṃ vastu maitreya jāyate |*  
+> *tad eva duḥkha-vṛkṣasya bījatvam upagacchati ||*
+>
+> “Whatever object arises as pleasing to a person, O Maitreya, that very thing can become the seed of the tree of sorrow.”
+
+Thus wealth, houses, children, and other results acquired through sacrifices may appear delightful for a time, but they can become seeds of later suffering.
+
+The Vedic portions that promise Brahmaloka, Indraloka, and other exalted worlds may be called *sāra* relative to ordinary worldly enjoyment because their pleasures are greater and less coarse. Yet they too are defective and therefore finally unfit for the *mumukṣu*. Their attainment requires difficult sacrifices and disciplines; even when obtained, the result is impermanent. The Gītā says: **“When their merit is exhausted, they enter the mortal world”** and **“From the realm of Brahmā downward, all worlds are subject to return, O Arjuna.”** Thus even attainment of non-Vaikuṇṭha celestial worlds ends in recurrence.
+
+The heavenly worlds also carry the anxiety of eventual fall. A cited statement says in effect: **“Even in heaven, one who fears falling has no true peace.”** This is why the scriptural sections teaching the attainment of Brahmā’s or Indra’s worlds are not finally acceptable to the seeker. The source remarks that only one who lacks discrimination between essence and non-essence could call such a result truly adequate.
+
+The scriptural portion that teaches the nature of the individual self, the attainment of isolated self-experience, and the means to it may be considered **sāratara**, more essential. Nevertheless, for one whose deepest intention is the incomparably greater experience of the Supreme Self, even kaivalya is not to be chosen.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+जीव अनेक हैं। वे तीन व्यापक वर्गों में विभक्त होते हैं। **नित्य** अनादिकाल से नित्यधाम में रहकर केवल दिव्यदम्पति का कैङ्कर्य करते आए हैं। **मुक्त** पहले बद्ध थे, बन्धन से मुक्त होकर नित्यधाम में प्रवेश कर चुके हैं और अब वही दिव्य सेवा करते हैं। **बद्ध** वे हैं जो अभी *लीला-विभूति* में जन्म-जन्मान्तर से घूम रहे हैं।
+
+सभी जीव आदिदम्पति के दास और *शेष* हैं, जैसा शास्त्र कहता है कि वे **“स्वभावतः दास”** हैं। उनका संसार-बन्ध और कर्म अनादि है। पुण्य के परिपाक से जीव मानवशरीर प्राप्त करता है। उस शुभ अवसर पर वह *वर्ण* और *आश्रम* के अनुरूप कर्तव्य करता है, ज्ञान अर्जित करता है, और अपनी योग्यता के अनुसार *भक्ति* या *प्रपत्ति* अपनाता है। दिव्यदम्पति के चरणों में शरण लेकर वह समस्त पाप से मुक्त होकर मोक्ष प्राप्त करता है।
+
+जीवात्मा द्रव्यतः **अणु** है, किन्तु उसका धर्मभूतज्ञान अनन्त विस्तार में समर्थ है। भगवान् की भाँति आत्मा का स्वभाव भी ज्ञान, आनन्द और अमलत्व से युक्त है। *प्रकृति* के संग और दुष्कर्म से उसका ज्ञान संकुचित होता है; शरणागति की महिमा और बन्धन-क्षय से वही ज्ञान पूर्ण विकसित हो जाता है। शरीर छूटने पर प्रकृति से सम्बन्ध समाप्त होता है, नित्यधाम के अनुरूप दिव्यमङ्गल शरीर मिलता है और जीव दिव्य वैकुण्ठ पहुँचता है।
+
+**नित्य-विभूति** परिणाम से रहित होने के कारण “नित्य” कहलाती है। वह सृष्टि और प्रलय के अधीन नहीं और शुद्ध *सत्त्व* से बनी है। इसके विपरीत **लीला-विभूति** तीन गुणों से युक्त है और सृष्टि-प्रलय के चक्र से गुजरती है।
+
+श्रीसमेत भगवान् प्रत्येक दोष के सर्वथा विरोधी और अनन्त कल्याणगुणों के अक्षय आश्रय हैं। हमें अनुग्रहित करने के लिए आवश्यक सभी शक्तियाँ उनमें हैं—सर्वशक्तिमत्ता, करुणा, सुलभता, वात्सल्य, सौशील्य, स्वातन्त्र्य और असंख्य अन्य गुण। शास्त्र जब “निर्गुण” आदि नकारात्मक पदों का प्रयोग करता है, हमारी परम्परा उनका अर्थ कल्याणगुणों का अभाव नहीं, बल्कि सीमित, दोषयुक्त और प्राकृत गुणों का निषेध मानती है।
+
+हमारे मत में जगत् भ्रम नहीं, वास्तविक है। उसके परिवर्तन भगवान् के नियन्त्रण में अचेतन प्रकृति के वास्तविक परिवर्तन हैं।
 </details>
 </details>
 
@@ -2225,6 +3003,24 @@ se basan en la tristeOtras características objetables.
 इव् एऴुम् ऐश्वर्यफलङ्गळिलुण्डु, आत्मप्राप्ति ऎऩ्गिऱ कैवल्यत्तिऱ्कु दुःखमिश्रत्वमिल्लै.  
 अदऱ्कुम् दुःख उदर्कत्वं पिऱ्कालत्तिल् तुक्कत्तैप् पॆऱुवदु उण्डॆऩ्ऱार्गळ् सारदीपिकातिगळिल्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**गौण वैदिक पुरुषार्थों का पुनर्विचार**
+
+वेद का वह कर्मभाग जो इसी जीवन में भोगे जाने वाले फल देता है, केवल थोड़ा सार रखता है। ऐसे फल नश्वर और दुःखमिश्रित हैं, अतः मुमुक्षु के लिए ग्रहणीय नहीं। *विष्णुपुराण* कहता है:
+
+> *yad yat prītikaraṃ puṃsāṃ vastu maitreya jāyate |*  
+> *tad eva duḥkha-vṛkṣasya bījatvam upagacchati ||*
+>
+> “हे मैत्रेय, जो-जो वस्तु मनुष्य को प्रिय लगती है, वही दुःख-वृक्ष का बीज बन सकती है।”
+
+इस प्रकार यज्ञादि से प्राप्त धन, गृह, पुत्र आदि फल कुछ समय प्रसन्नकर प्रतीत हो सकते हैं, किन्तु आगे चलकर दुःख के बीज बन सकते हैं।
+
+वेद के वे अंश जो ब्रह्मलोक, इन्द्रलोक और अन्य उच्च लोकों का फल बताते हैं, सामान्य सांसारिक भोग की अपेक्षा *सार* कहे जा सकते हैं, क्योंकि उनके सुख अधिक और कम स्थूल हैं। फिर भी उनमें दोष है और अन्ततः वे मुमुक्षु के लिए उपयुक्त नहीं। उनकी प्राप्ति के लिए कठिन यज्ञ और अनुशासन चाहिए; प्राप्त होने पर भी फल अनित्य है। गीता कहती है: **“उनका पुण्य क्षीण होने पर वे मर्त्यलोक में प्रवेश करते हैं”** और **“ब्रह्मलोक से नीचे तक सभी लोक पुनरावृत्ति के अधीन हैं, हे अर्जुन।”** अतः वैकुण्ठेतर देव-लोकों की प्राप्ति भी पुनर्जन्म पर समाप्त होती है।
+
+स्वर्गीय लोकों में पतन की आशङ्का भी रहती है। एक उद्धृत वचन का भाव है: **“स्वर्ग में भी जिसे पतन का भय है, उसे वास्तविक शान्ति नहीं।”** इसी कारण ब्रह्मलोक या इन्द्रलोक की प्राप्ति का उपदेश करने वाले शास्त्रीय अंश अन्ततः मुमुक्षु के लिए ग्राह्य नहीं। स्रोत कहता है कि सार और असार का विवेक न रखने वाला ही ऐसे फल को पर्याप्त मान सकता है।
+</details>
 </details>
 
 ### कैवल्य-दम्
@@ -2290,6 +3086,18 @@ que desean el disfrute del ser supremo.
 
 आत्मतत्प्राप्ति साधनमात्रत्तै = जीवात्मावैयुम् अदऩुडैय प्राप्तियाऩ कैवल्यत्तैयुम् अदऱ्कु साधनमाऩ कर्मयोगातिगळैयुम् मट्टुम्.  
 मात्रपदं भक्तियोगत्तै विलक्कुवदऱ्काग सारदरमाय् = ऐश्वर्यत्तैविड उयर्न्ददाय्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+The Gītā’s treatment of the seeker who desires knowledge of the self, the nature of the self, the attainment of that state, and the means thereto is spread through its later chapters. Its statement **“Having reached that abode, they do not return; that is My supreme abode”** is brought into the discussion to distinguish states from which there is no ordinary return. The commentary also discusses, following earlier authorities, the route taken by the soul after death and the position of the region connected with kaivalya in relation to the Virajā and Paramapada. The Virajā is described as lying at the boundary between the eternal and the material realms. **[Restored reading]** The precise geographical language of the transcript is corrupt, but its doctrinal point is that kaivalya, even when spoken of as free from ordinary rebirth, is distinct from the full Bhagavad-anubhava of Paramapada.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+शास्त्र का वह भाग जो जीवात्मा का स्वरूप, पृथक् आत्मानुभव की प्राप्ति और उसका उपाय सिखाता है, **सारतर**, अर्थात् अधिक सारयुक्त, माना जा सकता है। फिर भी जिसका गहनतम अभिप्राय परमात्मा के अतुलनीय रूप से महान् अनुभव की ओर है, उसके लिए कैवल्य भी वरणीय नहीं।
+
+गीता में आत्मज्ञान चाहने वाले साधक, आत्मस्वरूप, उस अवस्था की प्राप्ति और उसके उपाय का विवेचन बाद के अध्यायों में फैला है। **“उस धाम को प्राप्त होकर वे पुनः नहीं लौटते; वही मेरा परम धाम है”** जैसे वचन को ऐसी अवस्थाओं के भेद के लिए चर्चा में लाया जाता है जहाँ सामान्य पुनरागमन नहीं होता। पूर्वाचार्यों का अनुसरण करते हुए टीका मृत्यु के बाद जीव के मार्ग तथा विरजा और परमपद के सम्बन्ध में कैवल्य से जुड़े प्रदेश की स्थिति पर भी विचार करती है। विरजा को नित्य और भौतिक विभूतियों की सीमा पर स्थित कहा गया है। **[पुनर्निर्मित पाठ]** प्रतिलेख की सटीक स्थान-वर्णना भ्रष्ट है, किन्तु उसका सिद्धान्तगत आशय यह है कि कैवल्य को सामान्य पुनर्जन्म से मुक्त कहा जाए तो भी वह परमपद के पूर्ण भगवदनुभव से भिन्न है।
 </details>
 </details>
 
@@ -2382,6 +3190,16 @@ y, por lo tanto, debe preferirse.
 तदुपायङ्गळै पक्तियोगङ्गळैयुम् प्रपत्तियैयुम्.  
 आग रत्नाकरे अमृतमिव = समुद्रत्तिल् अम्रुदम् पोल् उपनिषदमृतं मुऴुमैयुलुम् सारतममायिऱ्ऱु
 ऎल्लाम् सारतममायिऩुम् इदैये ऒरु कडलागक् कॊण्डु इदिलिरुन्दु ऎडुप्पवऱ्ऱिल् मऱ्ऱवऱ्ऱै विट्टु रहस्यत्रयत्तैमट्टुम् कॊळ्वदै कारणत्तुडऩ् तॆरिविक्किऱार्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+Therefore the Three Mysteries remain the supreme object to be accepted. The Vedic portion that reveals the nature of the Supreme Self, the service and unsurpassed bliss that arise from attaining Him, and the means of reaching Him is **sāratama** and is what a discriminating seeker should embrace.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अतः रहस्यत्रय ही परम ग्रहणीय विषय बने रहते हैं। वेद का वह अंश जो परमात्मा का स्वरूप, उन्हें प्राप्त करने से उत्पन्न कैङ्कर्य और निरतिशय आनन्द तथा उनकी प्राप्ति के उपाय को प्रकट करता है, वही **सारतम** है और विवेकी साधक को उसी का ग्रहण करना चाहिए।
 </details>
 </details>
 
@@ -2505,6 +3323,51 @@ y, por lo tanto, para ser más preferido.
 प्रपन्नऩुक्कु इदु सारतमं पोल् भक्तरुक्कु द्वयमनमागाद भक्तिमन्त्रादिकळ् सारतममागैयाले अवरैक् कुऱित्तु अदुवे मिगवुम् सारतममागैयाल् अव्यवस्थैयामे ऎऩ्ऩ—उत्तरमरुळिच्चॆय्गिऱार् आगैयाल् इति.  
 मिगवुम् उपादेयं ऎऩ्बदिले नोक्कु.  
 ऎल्लाम् सारतममे.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Because of this, the three mysteries are the highest essence and must especially be adopted. Therefore it is said: “A wise man should draw the essence from the great śāstras, as the six-footed bee draws honey from many flowers.” In this way the seeker of mokṣa should give very great honor to them.
+
+**Sāraprakāśikā**
+
+The sense is that the three mysteries are the essence even of the Vedānta. The author concludes by citing authority: “from many śāstras ...” Since the three mysteries are themselves contained within the śāstras, the ablative “from the śāstras” indicates extraction of their essence.
+
+As the many disciplines of knowledge are studied successively, it is difficult to gain a simple and clear understanding of Bhagavān's nature, form, qualities, manifestations, and so on. The three mysteries, however, generate an exceptionally clear and easy understanding of them. The eternal associates themselves praise the meaning of the three mysteries as surpassing all other fields of learning. The great teachers, by abiding firmly in the meaning of those mysteries, bring about in us the same greatness. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+Thus “our ācāryas” means the teachers who establish the siddhānta. “Capacity” means power; “that which gives capacity” means what establishes such power in their own line. If the reading is “unique,” it means incomparable. “State” means steadfast disposition, and “they gave” means that they granted it. [9]
+
+Objection: if the most essential portion is guarded by the wise and cannot be known by others, then it ought to be taught only by you, who are experts in distinguishing essence from non-essence. The answer begins by showing the discipline and greatness of those established in that essence. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Thus” means regarding other teachings as without essence. The teachers of our tradition continually contemplate the Aṣṭākṣara praised even by the sleepless gods. They have given us a unique steadfastness that produces the required spiritual capability. The implied completion is “to us.” [9]
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+Here **viveka**, discrimination, means the capacity to examine the true nature and distinction of the individual self and the Supreme Self and, through the instruction of righteous teachers, know what is to be rejected and what is to be accepted. The commentary notes that *viveka* can have another technical meaning among the seven disciplines—purity of food with respect to defects arising from source, preparation, time, association, support, and cause—but that meaning is not intended here.
+
+The Upaniṣads are the principal scriptural portion that is both acceptable and supremely essential because they reveal the nature of the Supreme, His attainment, and the means. Within the Upaniṣadic teaching, however, the **Three Mysteries** are still more concentrated. Like a small mirror capable of reflecting a very large object, they clearly summarize the teachings distinctive to our siddhānta concerning **tattva** and **hita**.
+
+**Tattva**, in the immediate context, is the knowledge that the individual self belongs exclusively as *śeṣa* to Lakṣmī-Nārāyaṇa—who are the cause, protector, and Master of all—and, except for the derivative relation to the Bhagavatas acknowledged by the tradition, to no independent other. **Hita** is the dedication of oneself at Their lotus feet, the placing of the self and its entire burden under Their protection. **Puruṣārtha** is rendering every kind of service to Lakṣmī-Nārāyaṇa. When the Three Mysteries summarize the first two, the third follows naturally: once the effective means is adopted, attainment of the goal necessarily follows. Hence the commentary says that *tattva* and *hita* are explicitly gathered, while *puruṣārtha* is implicitly secured.
+
+A verse is then cited:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यहाँ **विवेक** का अर्थ है जीवात्मा और परमात्मा के वास्तविक स्वरूप तथा उनके भेद का परीक्षण करने की क्षमता और सताचार्यों के उपदेश से यह जानना कि क्या त्याज्य है और क्या ग्राह्य। टीका यह भी बताती है कि सात साधन-अङ्गों में *विवेक* का एक अन्य पारिभाषिक अर्थ होता है—भोजन की शुद्धि, जिसमें जाति, आश्रय, निमित्त, काल, संसर्ग आदि से उत्पन्न दोषों का विचार किया जाता है—किन्तु यहाँ वह अर्थ अभिप्रेत नहीं।
+
+उपनिषद् शास्त्र का वह प्रधान अंश हैं जो ग्रहणीय भी है और परम आवश्यक भी, क्योंकि वे परमात्मा का स्वरूप, उनकी प्राप्ति और उसका उपाय प्रकट करते हैं। फिर भी उपनिषद्-शिक्षा के भीतर **रहस्यत्रय** और अधिक सघन सार हैं। जैसे छोटा दर्पण बहुत बड़ी वस्तु को भी प्रतिबिम्बित कर सकता है, वैसे ही वे हमारे सिद्धान्त के विशिष्ट **तत्त्व** और **हित** का स्पष्ट सार प्रस्तुत करते हैं।
+
+वर्तमान प्रसंग में **तत्त्व** का अर्थ है यह ज्ञान कि जीवात्मा केवल लक्ष्मी-नारायण का *शेष* है—जो सबके कारण, रक्षक और स्वामी हैं—और परम्परा द्वारा स्वीकृत भागवतों से व्युत्पन्न पवित्र सम्बन्ध को छोड़कर किसी अन्य स्वतन्त्र सत्ता का नहीं। **हित** है उनके चरणकमलों में आत्मसमर्पण—स्वयं को और अपने सम्पूर्ण भार को उनके संरक्षण में रखना। **पुरुषार्थ** है लक्ष्मी-नारायण के लिए सर्वप्रकार का कैङ्कर्य। जब रहस्यत्रय पहले दो को समेट लेते हैं, तो तीसरा स्वाभाविक रूप से सिद्ध हो जाता है: सिद्धोपाय ग्रहण होने पर लक्ष्य की प्राप्ति अवश्य होती है। इसलिए टीका कहती है कि *तत्त्व* और *हित* प्रत्यक्ष रूप से संकलित हैं, जबकि *पुरुषार्थ* तदनन्तर स्वतः सुनिश्चित है।
+
+इसके बाद एक श्लोक उद्धृत है:
 </details>
 </details>
 
@@ -2840,6 +3703,42 @@ Estos tres misterios (mantrās).
 इप्पडि असारत्तै विट्टदुबोल् अल्प सारादिकळैयुम् विट्टु सारतमङ्गळै मात्तिरम् कॊण्डु अवऱ्ऱिऩिऩ्ऱे तऩक्कु उपादेयमावदै मट्टुम् कॊळ्ळ वेण्डुमॆऩ्ऱुम् करुत्तुरैप्पर्.  
 सर्वतः ऎऩ्बदऱ्किणङ्ग अनन्यशरणत्वादितत्त्वपरमाऩ
 </details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+> *bahubhyaś ca mahadbhyaś ca śāstrebhyo matimān naraḥ |*  
+> *sarvataḥ sāram ādadyāt puṣpebhya iva ṣaṭpadaḥ ||*
+>
+> “A discerning person should take the essence from many, from the great, and from the scriptures—from every source—just as a bee takes nectar from flowers.”
+
+The intelligent person capable of distinguishing essence from non-essence should gather the essential teaching from many conversations, from great Bhagavatas, and from scriptural sources, especially the Upaniṣads that set forth this highest portion. Just as the bee does not carry away the whole flower but takes its nectar, the seeker should gather the most valuable purport.
+
+The verse is connected with Bhīṣma’s instruction to Yudhiṣṭhira. The source also recalls a traditional list in which seemingly humble beings or persons become teachers because one may learn a decisive lesson from each. The names preserved in the transcript correspond to **Piṅgalā, the kurara bird, the serpent, the bee or deer, the arrow-maker, and the maiden**. **[Restored reading]** The exact list is damaged, but the stated point is clear: even from a small or unexpected source a wise person extracts an excellent lesson.
+
+Some explain the words “from many and from the great” as qualifying “scriptures,” so that the sense becomes “from many scriptures and from great scriptures.” Others take them independently: one learns through personal study of texts, through discussion with many knowledgeable persons, and above all through instruction from great Ācāryas. The commentary accepts the broader practical purport: study, worthy conversation, and the teacher’s instruction all help one grasp the essence.
+
+Yet for the seeker of liberation the Three Mysteries are more worthy of acceptance than all other teachings. The chapter therefore gathers its conclusion in a Tamil verse.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> *bahubhyaś ca mahadbhyaś ca śāstrebhyo matimān naraḥ |*  
+> *sarvataḥ sāram ādadyāt puṣpebhya iva ṣaṭpadaḥ ||*
+>
+> “बुद्धिमान् मनुष्य अनेक स्रोतों से, महान् व्यक्तियों से और शास्त्रों से—सब ओर से सार ग्रहण करे, जैसे भ्रमर पुष्पों से मधु ग्रहण करता है।”
+
+जो विवेकी व्यक्ति सार और असार में भेद कर सकता है, वह अनेक सत्सम्भाषणों, महान् भागवतों और शास्त्रीय स्रोतों—विशेषतः परम सार का प्रतिपादन करने वाले उपनिषदों—से आवश्यक तत्त्व ग्रहण करे। जैसे भ्रमर सम्पूर्ण पुष्प उठा नहीं ले जाता, केवल मधु लेता है, वैसे ही साधक को सर्वाधिक मूल्यवान् तात्पर्य ग्रहण करना चाहिए।
+
+यह श्लोक भीष्म द्वारा युधिष्ठिर को दिए उपदेश से जोड़ा गया है। स्रोत एक परम्परागत सूची का भी स्मरण करता है जिसमें देखने में साधारण जीव या व्यक्ति भी गुरु बन जाते हैं, क्योंकि प्रत्येक से कोई निर्णायक शिक्षा ली जा सकती है। प्रतिलेख में सुरक्षित नाम **पिङ्गला, कुरर-पक्षी, सर्प, भ्रमर अथवा मृग, बाण बनाने वाला और कुमारी** से मेल खाते हैं। **[पुनर्निर्मित पाठ]** ठीक सूची क्षतिग्रस्त है, किन्तु प्रतिपादित सिद्धान्त स्पष्ट है—ज्ञानी मनुष्य छोटे अथवा अप्रत्याशित स्रोत से भी उत्कृष्ट शिक्षा ग्रहण करता है।
+
+कुछ लोग **“अनेक से और महान् से”** इन शब्दों को **“शास्त्रों”** का विशेषण मानते हैं, जिससे अर्थ होगा “अनेक शास्त्रों और महान् शास्त्रों से।” अन्य लोग उन्हें स्वतन्त्र लेते हैं: व्यक्ति स्वयं ग्रन्थ पढ़कर, अनेक ज्ञानियों से चर्चा करके और सबसे बढ़कर महान् आचार्यों से उपदेश लेकर सीखता है। टीका व्यापक व्यवहारिक अभिप्राय स्वीकार करती है—अध्ययन, सत्सम्भाषण और आचार्योपदेश—तीनों सारग्रहण में सहायक हैं।
+
+फिर भी मुमुक्षु के लिए रहस्यत्रय अन्य सभी शिक्षाओं से अधिक ग्रहणीय हैं। इसलिए यह अधिकार एक तमिल पाशुर में अपना निष्कर्ष समेटता है।
+
+**तमिल सार: रहस्यत्रय के बिना अष्टादश विद्याएँ**
+
+> **टीका-व्याख्या से अनूदित तमिल सार-पाशुर:** “यदि ‘इतना पर्याप्त नहीं; और भी सीखें’ ऐसी इच्छा से संसार की प्रसिद्ध अठारह विद्याएँ सम्पूर्ण रूप से हमारे पास आ जाएँ, फिर भी निद्रारहित देवताओं द्वारा प्रशंसित उन तीन के बिना—अष्टाक्षर मन्त्र और अन्य दो रहस्यों के बिना—वे अठारह केवल बोझ और संख्या-पूर्ति बनकर रह जाएँगी। हमारे निपुण आचार्यों ने हमें इन तीन को पहचानकर धारण करने की अद्वितीय दशा प्रदान की है।”
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (त॰प॰)</summary>
@@ -3016,6 +3915,76 @@ y el Dos '(a saber) el dvayam y el 'carama śloka'
 पदिऩॆट्टु वित्यास्तानङ्गळावऩ — नालुवेदङ्गळ्, सिक्षै, व्यागरणम्, सन्दस् (वृत्तम्), निरुक्तम्, ज्योदिषम्, कल्पम् ऎऩ्गिऱ आऱु अङ्गङ्गळ्, मीमांसै, न्यायशास्त्रम्, पुराणम्, धर्मसास्त्तिरम्, आयुर्वेदम्, तनुर्वेदम्, कान्दर्वम्, अर्थशास्त्रम् ऎऩ्बवै.  
 नम्मासिरियर्गळ् इवैयॆल्लाम् तमक्कु वन्दिरुन्दुम् ऎट्टुम् इरण्डुमे मुक्यमॆऩ्ऱु ऎण्णि नम्मैयुम् पार्त्तु उऩक्कु विशेष आस्त्तैयिरुप्पदाल् अदैक् कण्डु इरङ्गि ऎल्ला वित्यास्तानङ्गळुम् उऩ्ऩैच् चूऴुम्बडि वन्दालुम्, उऩ्ऩुडैय अऱिवाऩदु अवऱ्ऱैच् चूऴ्वदाल् अवै उऩ्ऩिडत्तिल् सेर्न्दिरुन्दालुम् पडिप्पु अदिगम् ऎऩ्बदैक् काट्टुवदऱ्काऩ ऎण्णिक्कै तविर मोक्षबलऩुक्कु अदऩाल् आगक् कूडियदु ऒऩ्ऱुमिल्लै, ऎट्टुम् इरण्डुम् ऎण्णिऩाल् पोदुम्.  
 इरण्डु टऩ् ऎट्टैक् कूट्टुवदु च्रममायिरुक्कुमागिल्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+**Tamil Summary: The Eighteen Sciences Without the Three Mysteries**
+
+> **Tamil summary verse — translated from the commentary’s explanation:** “Suppose, from the desire to say ‘these are not enough; let us learn still more,’ all eighteen celebrated sciences of the world were to come to us in their entirety. Without the three that the sleepless gods praise—the eight-syllabled Mantra and the other two—those eighteen would amount only to a burden and a complete count. Our skillful Ācāryas have bestowed upon us the unique state of discerning and holding these three.”
+
+**Meaning.** A person may feel that the branches of learning already acquired are insufficient and, driven by the desire to learn more and more, seek mastery of the **eighteen sciences**. Even if all eighteen are obtained completely, without the essential knowledge they may be only **a burden**—a full numerical list without the highest spiritual fruit.
+
+The traditional eighteen are counted as the four Vedas; the six Vedāṅgas—Śikṣā, Vyākaraṇa, Chandas, Nirukta, Jyotiṣa, and Kalpa; Mīmāṃsā; Nyāya; Dharmaśāstra; Purāṇa; and the four Upavedas—Āyurveda, Dhanurveda, Gāndharvaveda, and Arthaśāstra. If the Upavedas are not counted separately, one speaks instead of fourteen sciences; hence both expressions occur in traditional usage.
+
+By contrast, the **“three praised by the sleepless ones”** are the Mūlamantra of eight syllables, praised by the gods who are “unblinking,” together with the Dvaya-mantra and the Caramaśloka. The wording can be construed in more than one way, but the primary meaning is these three distinct treasures. Our Ācāryas, the founders and teachers of our siddhānta, have through their own insight and instruction bestowed upon us the capacity to select this incomparable state of essential knowledge without even glancing toward what is spiritually fruitless.
+
+This criticism of broad learning is not directed against scripture itself. It concerns a person who has no power to examine meanings, cannot distinguish essence from non-essence, or learns without living according to what has been understood. For one who does possess discriminative insight, the earlier rule **“take the essence from everywhere”** remains valid. Scriptural learning without realization and practice is compared to a useless appendage or burden.
+
+Two verses express the point:
+
+> *tat karma yan na bandhāya sā vidyā yā vimuktaye |*  
+> *āyāsāyāparaṃ karma vidyānyā śilpa-naipuṇam ||*
+>
+> “That alone is true action which does not bind; that alone is knowledge which leads to liberation. Other action produces only toil; other learning merely gives skill in an art.”
+
+And:
+
+> *caturvedy api yo vipro vāsudevaṃ na vindati |*  
+> *veda-bhāra-bharākrāntaḥ sa vai brāhmaṇa-gardabhaḥ ||*
+>
+> “Even a brāhmaṇa who has mastered the four Vedas, if he does not attain Vāsudeva, is merely crushed beneath the burden of the Vedas; he is like a brāhmaṇa-donkey carrying that load.”
+
+The first means that the action truly worthy of the name is that which leads away from bondage, and the knowledge truly excellent is that which contributes to liberation. All other labor, when severed from the supreme end, becomes mere exertion; all other learning becomes proficiency in a craft rather than the realization of the great human purpose. The second says that even enormous Vedic learning is spiritually barren if Vāsudeva is not known.
+
+The Mūlamantra, the Dvaya-mantra, the Caramaśloka, their profound harmony of meaning, and their contemplative practice are declared throughout scripture to be the most concentrated essence and to yield the supreme human end. Their greatness is praised by the nityasūris and the gods. More importantly for us, the great Pūrvācāryas—Nammāḻvār, Nāthamuni, Śrībhāṣyakāra, and others—have themselves embraced them as supremely worthy. Their acceptance by these great Bhagavatas adds still further glory. Through books and direct instruction they have graciously given us the capacity to receive this incomparable essence.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**अर्थ।** मनुष्य को ऐसा लग सकता है कि पहले सीखी विद्याएँ पर्याप्त नहीं, और अधिक जानना चाहिए; इस इच्छा से वह **अष्टादश विद्याओं** में प्रावीण्य चाहता है। यदि सभी अठारह पूर्ण रूप से भी मिल जाएँ, किन्तु सारभूत ज्ञान न हो, तो वे केवल **बोझ** बन सकती हैं—संपूर्ण गणना भर, परम आध्यात्मिक फल से रिक्त।
+
+परम्परागत अठारह विद्याओं की गणना इस प्रकार है: चार वेद; छह वेदाङ्ग—शिक्षा, व्याकरण, छन्दस्, निरुक्त, ज्योतिष और कल्प; मीमांसा; न्याय; धर्मशास्त्र; पुराण; और चार उपवेद—आयुर्वेद, धनुर्वेद, गान्धर्ववेद तथा अर्थशास्त्र। यदि उपवेद पृथक् न गिने जाएँ, तो चौदह विद्याएँ कही जाती हैं; इसलिए परम्परा में दोनों संख्याएँ मिलती हैं।
+
+इसके विपरीत **“निद्रारहित देवों द्वारा प्रशंसित तीन”** हैं आठाक्षरी मूलमन्त्र—जिसकी प्रशंसा “अनिमिष” देवगण करते हैं—और उसके साथ द्वयमन्त्र तथा चरमश्लोक। वाक्य का व्याकरण एक से अधिक प्रकार से सम्भव है, किन्तु मुख्य अर्थ यही तीन पृथक् निधियाँ हैं। हमारे आचार्यों—हमारे सिद्धान्त के प्रवर्तक और उपदेशक—ने अपने ज्ञान और उपदेश से हमें वह सामर्थ्य प्रदान की है कि हम आध्यात्मिक रूप से निष्फल वस्तुओं की ओर देखे बिना इस अनुपम सारावस्था को चुन सकें।
+
+यह व्यापक विद्या की आलोचना शास्त्र के विरुद्ध नहीं है। इसका लक्ष्य वह व्यक्ति है जो अर्थ का परीक्षण नहीं कर सकता, सार-असार का विवेक नहीं करता, अथवा जो समझा है उसके अनुसार जीवन नहीं जीता। विवेकयुक्त व्यक्ति के लिए पूर्व नियम—**“सब स्थानों से सार ग्रहण करो”**—वैध है। अनुभूति और आचरण से रहित शास्त्रज्ञान को निरुपयोगी उपाङ्ग अथवा बोझ की उपमा दी गई है।
+
+दो श्लोक इस अभिप्राय को प्रकट करते हैं:
+
+> *tat karma yan na bandhāya sā vidyā yā vimuktaye |*  
+> *āyāsāyāparaṃ karma vidyānyā śilpa-naipuṇam ||*
+>
+> “वही वास्तविक कर्म है जो बन्धन का कारण न बने; वही विद्या है जो मुक्ति की ओर ले जाए। अन्य कर्म केवल परिश्रम है और अन्य विद्या केवल किसी कला में निपुणता।”
+
+और:
+
+> *caturvedy api yo vipro vāsudevaṃ na vindati |*  
+> *veda-bhāra-bharākrāntaḥ sa vai brāhmaṇa-gardabhaḥ ||*
+>
+> “जो ब्राह्मण चारों वेदों में पारंगत होकर भी वासुदेव को प्राप्त नहीं करता, वह वेद-भार से दबा हुआ ब्राह्मण-गर्दभ के समान है।”
+
+पहले श्लोक का अर्थ है कि वही कर्म वास्तव में कर्म कहलाने योग्य है जो बन्धन से दूर ले जाए और वही ज्ञान श्रेष्ठ है जो मुक्ति में सहायक हो। परम लक्ष्य से विच्छिन्न अन्य परिश्रम केवल श्रम रह जाता है; अन्य विद्या महान् पुरुषार्थ की सिद्धि के स्थान पर केवल कौशल बन जाती है। दूसरा श्लोक कहता है कि वासुदेव का ज्ञान न होने पर विपुल वैदिक अध्ययन भी आध्यात्मिक फल से रिक्त है।
+
+मूलमन्त्र, द्वयमन्त्र, चरमश्लोक, उनके अर्थों का गम्भीर सामंजस्य और उनका अनुसंधान—इन सबको शास्त्रों में सर्वाधिक सघन सार और परमपुरुषार्थदायक कहा गया है। नित्यसूरि और देवता उनकी महिमा का गान करते हैं। हमारे लिए इससे भी महत्त्वपूर्ण यह है कि महान् पूर्वाचार्य—नम्माळ्वार, नाथमुनि, श्रीभाष्यकार आदि—स्वयं उन्हें परमग्रहणीय मान चुके हैं। इन महान् भागवतों द्वारा उनका स्वीकार उनकी महिमा को और बढ़ाता है। ग्रन्थ और प्रत्यक्ष उपदेश के द्वारा उन्होंने कृपापूर्वक हमें इस अनुपम सार को ग्रहण करने की क्षमता दी है।
+
+इस प्रकार रहस्यत्रय ही वास्तविक सारभूत सम्पदा हैं; उनके लक्ष्य से असम्बद्ध अन्य विद्या आध्यात्मिक रूप से निष्फल है।
+
+**अधिकार का अन्तिम संस्कृत सार**
+
+अब लेखक उन व्यक्तियों की महिमा बताते हैं जो इन तीन रहस्यों में दृढ़ हैं, और एक सम्भावित प्रश्न का उत्तर देते हैं: क्या सम्पूर्ण आध्यात्मिक साहित्य का विस्तारपूर्वक ज्ञान न होते हुए भी रहस्यत्रय का ज्ञान और अनुष्ठान पर्याप्त है? और क्या केवल एक रहस्य में स्थित होना पर्याप्त है या तीनों में स्थित होना आवश्यक है? उत्तर यह है कि तीनों अपने-अपने कार्य में आवश्यक हैं और उनके अर्थों में दृढ़ता ही आवश्यक सिद्धि है।
+
+प्रतिलेख में श्लोक के कई पाठ भ्रष्ट हैं। उसकी पुनःप्राप्त संरचना इस प्रकार है:
 </details>
 </details>
 
@@ -3435,235 +4404,8 @@ será el líder de todos nuestros anfitriones.
 मोक्षमावदु ज्ञाऩत्तिऱ्कु संपूर्णमाऩ विगासम् अदु पिऱगु निलैत्तिरुप्पदाल् अदुवे आत्माविऩ् सत्तैयागिऱदु अस्ति ब्रह्मेति चेद्वेद सन्तमेनं ततो विदुः ऎऩ्ऱु ब्रह्मज्ञानसत्तैयैये आत्माविऩ् सत्तैयाग वेदम् ओदिऱ्ऱु इङ्गु जप पदत्ताले एऱ्कऩवे आचार्यरिडत्तिल् उपदेश कालत्तिल् क्रहित्तदैये मीण्डुम् प्रपत्तियऩुष्टिक्कुम्बोदु सॊल्वदाम् ऎऩ्ऱऱिविक्कप्पडुम् मोक्षगालत्तिल् सत्ताः तिरुमन्त्रार्त्त क्रहण कालत्तिल् पिऱवि; मत्य कालत्तिल् ज्ञानत्तिऩ् तॊडर्चि ऎदऩाल्; मोक्षत्तिऱ्काऩ सकृज्जपं इदऱ्कुक् कारणमागादे ऎऩ्ऩ.  
 सकलं कालं द्वयेन क्षिपन् ऎऩ्ऱार्.
 </details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य श्रीमद्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु श्रीमद्रहस्यत्रयसारे  
-सारनिष्कर्षाधिकारः द्वितीयः ॥  
-श्रीमते निगमान्तमहादेशिकाय नमः ॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य श्रीमद्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु श्रीमद्रहस्यत्रयसारे  
-सारनिष्कर्षाधिकारः द्वितीयः ॥  
-श्रीमते निगमान्तमहादेशिकाय नमः ॥
-</details>
-
-<details><summary>४२तमाहोबिल-यतिः</summary>
-
-इति श्रीमदहोबिलमठास्थाने द्विचत्वारिंशत्पट्टे मूर्द्धाभिषिक्तस्य  
-निरवधिकगुरुभक्तिभरितस्य श्रीलक्ष्मीनृसिंहदिव्यपादुकासेवक  
-श्रीवण्शठकोप श्री श्रीरङ्गशठकोपयतीन्द्रस्य कृतौ  
-श्री सारबोधिन्याख्यायां व्याख्यायां  
-सारनिष्कर्षाधिकारः द्वितीयः ॥
-</details>
-
-<details><summary>१७५५ श्रीनिवासः - सार-दीपिका (यान्त्रिक-पाठः)</summary>
-
-इति सारदीपिकायां सारनिष्कर्षाधिकारो द्वितीय:
-</details>
-
-<details><summary>१७५० गोपाल-देशिकः - सारास्वादिनी (यान्त्रिक-पाठः)</summary>
-
-इति सारास्वादिन्यां सारनिष्कर्षाधिकारो द्वितीयः
-</details>
-
-<details><summary>१९०७ भारद्वाज-श्रीनिवासः - सार-प्रकाशिका (यान्त्रिक-पाठः)</summary>
-
-(सा।प्र।) तत्वहित पुरुषार्थानां विशिष्य प्रतिपादकत्वाद्रहस्यत्रयं सारमित्यर्थ इति भावः ॥१०॥  
-इतिसार प्रकाशिकायां सारनिष्कर्षाधिकारो द्वितीयः ॥
-</details>
-
-<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी (यान्त्रिक-पाठः)</summary>
-
-सः, श्रीमहाभाग ॥  
-(सा।वि।) वतः ।  
-नो, नाथः।  
-अस्माकं स्वामी ।  
-न केवलं स एव स्वामी।  
-तत्परिजनोप्यस्माकं
-स्वामीत्यर्थः ॥९॥  
-इति सारविवरिण्यां सारनिष्कर्षाधिकारो द्वितीयः ॥
-</details>
-
-<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः (यान्त्रिक-पाठः)</summary>
-
-सार:, रहस्यत्रयं सः, नः ॥।  
-(सा।स।) यूथस्य नाथ :.  
-इति सारप्रकाशिकासङ्ग्रहे सारनिष्कर्षाधिकारो द्वितीयः
-</details>
-
-<details><summary>विजय-राघवः (क) [यान्त्रिकम्]</summary>
-
-श्रीमते निगमान्तमहादेशिकाय नमः । श्रीमद्रहस्यत्रयसारद ऎरडनेदाद सारनिष्कर्षाधिकारक्कॆ तिरुनारायणपुरं विजयराघवाचार्य-कृत [[आचार हृदयान्वेषिणी|आचार्यहृदयान्वेषिणी]] ऎम्ब कन्नड अर्थ-[[तात्सरगळु|तात्पर्यगळु]] समाप्तवादुवु.
-
-</details>
-
-<details><summary>श्रीधरः (त)</summary>
-
-वेदङ्गळिऩ् मेल् भागमाऩ उपनिषत्तुक्कळिल्, मूल मन्त्रमाऩ अष्टाक्षरम् प्रकाशिक्किऱदु। विवेकम् कॊण्ड ऒरुवऩ् इन्द अष्टाक्षरम् मूलमागत् तऩदु उण्मैयाऩ तऩ्मैयै अऱिन्दालो, तऩदु वाऴ्नाळ् मुऴुवदुम् त्वय मन्त्रत्तैक् कूऱियबडि इरुन्दालो, ऒरुमुऱै मट्टुमे कूऱिऩालुम् वाऴ्विऩ् मिग उयर्न्द पुरुषार्त्तत्तै अळिक्कवल्ल त्वयत्तैक् इव्विदम् कूऱिऩालुम्, तऩदु लीलैक्कागवे तेरोट्टियाग निऩ्ऱवऩुम्, वेदङ्गळ् अऩैत्तिऱ्कुम् मगुडम् पोऩ्ऱवऩुम् आगिय कण्णऩ् तऩदु करुणै कारणमाग उपदेशित्त सरमच्लोकत्तिऩ् मीदु महाविच्वासम् उळ्ळवऩुम् आगिय ऒरुवऩ्, नमदु कूट्टम् अऩैत्तिऱ्कुम् स्वामि पोऩ्ऱवऩ् आवाऩ्।
-</details>
-
-<details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
-
-संसार तसैयिल् कारणमिऩ्ऱि इयऱ्कैयाग ञाऩविगासम् वारादागैयाल् द्वयमर्थानुसन्धानेन सह सदैवं वक्ता ऎऩ्गिऱ नियमऩप्पडि यावज्जीवं द्वयत्तै आवृत्ति सॆय्दु कॊण्डिरुक्कवेण्डुम् अदिल् श्रुति स्मृत्यादि सर्व प्रमाणार्थत्तैयुम् मुदलिल् अडक्कि क्रहित्तिरुप्पदाल् अदॆल्लाम् इप्पॊऴुदु निऩैविल् वरुमॆऩ्ऱबडि.
-
-इदऩाल् भगवद्विषयं नीङ्गलाग वेऱुविदम् पोदुबोक्कलागादॆऩ्ऱदायिऱ्ऱु मूलमन्त्रत्तिल् अऱियप्पॆऱ्ऱदै त्वयत्तिले अनुसन्दिप्पदालुम् सन्ध्याकालेषु जप्तव्यम् सततञ्चात्मशुद्धये ऎऩ्ऱाऱ्पोले
-
-मूलमन्त्रजपविधि इरुप्पदालुम् इरु मन्त्रङ्गळुम् यावज्जीवं अनुसन्दिक्कप्पडलाम्.  
-चरम रहस्यं प्रपत्त्यनुष्ठानत्तिऱ्कुमुऩ्ऩे विधिकार्यमुण्डॆऩ्बदऱ्कागवेयागैयाल् प्रपत्त्यनुष्ठानत्तिऱ्कुप् पिऱगु अदु वेण्डामे ऎऩ्बदऱ्कु उत्तरं वेदेत्यादि.  
-प्रपत्तियै यनुष्टित्तवऩुक्कु यावज्जीवं विच्वासत्तॊडर्चि वेण्डुम् ऎऩ्ऩवागुमो ऎऩ्ऱु सोगिक्कलागादॆऩ्ऱऱिविक्क, ऎम्बॆरुमाऩ् प्रपत्तिविधियोडु निऱ्कामल् परमदययिऩाले मा शुचः ऎऩ्ऱुम् अरुळियिरुप्पदाल् अदननुसन्धानत्तिऱ्काग चरमरहस्यं वेण्डुमॆऩ्ऱदायिऱ्ऱु.  
-इदु प्रपत्त्यनुष्ठानत्तिऱ्कुप् पिऩ्बेयागैयाल् इदऱ्काग चरमरहस्यत्तै मूऩ्ऱावदाग अनुसन्दिक्किऱार्गळ्.  
-प्रपत्त्यनुष्ठानत्तिऱ्कु मुऩ्बु सोगिक्कवेण्डुम् इल्लैयेल् अनदिगारियावाऩ्.  
-पिऩ्ऩे सोगिक्कामलिरुक्कवेण्डुम् सोगित्ताल् प्रपत्ति विफलमाम्.  
-सारज्ञः = सारदममान रहस्यङ्गळिऩ् सारमॆल्लामऱिन्दवऩ्.  
-सारनिष्कर्षादिगारम् मुऱ्ऱुम्.
-</details>
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
-
-**The Section on Determining the Essence (*Sāraniṣkarṣādhikāra*)**
-
-**Mūlam**
-
-What runs contrary to the path of śruti ...
-
-**Sāraprakāśikā**
-
-The expression “having obtained the knowledge first imparted by the assembly of gurus” already implied, in agreement with śruti statements such as, “Having examined the worlds acquired by karma, a Brāhmaṇa should attain dispassion; what is uncreated cannot be gained by what is created. To know that, one should approach a guru,” “the lineage of ācāryas is to be known,” and “knowledge learned from the ācārya attains the highest excellence,” that knowledge of reality must be acquired after approaching the succession of teachers. The statement that such a knower becomes a repository of the wealth culminating in liberation says that mokṣa is attained by those who possess such knowledge.
-
-An objection arises: this seems impossible. The truths to be known are limitless, time is short, and obstacles are many. Texts therefore say, “Knowledge of śāstra is vast and difficult, and causes fluctuation of the intellect.” How can anyone accomplish mokṣa? The answer is the teaching: “One should take the essence, like a swan taking milk mixed with water; after receiving instruction one should cease from all other activities.” By receiving instruction in the three mysteries, which contain the most essential portion, one may obtain the required knowledge and, by performing the means, attain mokṣa. Therefore the author distinguishes what must be abandoned as without essence, what has little essence, what is essence, what is more essential, and what is most essential; then he says that even within the most essential there is a supreme portion to be taken. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Thus the existence of reality, means, and human goal has been established in the preceding section. At its end it was stated that the matters a seeker of mokṣa must know are gathered in the three mysteries by extracting the essence of the distinctive doctrines. Now one naturally asks: among the authoritative sources that determine these matters, what is most essential? To show that the three mysteries alone possess that status, a new section begins. **[Text cut in transcript.]**
-
-**Mūlam**
-
-... in śruti itself, the parts that concern enjoyment through prakṛti, enjoyment of the isolated self, and the means that bring these about ...
-
-**Sāraprakāśikā**
-
-The author now states what is to be rejected and what is to be accepted: “contrary to the path of śruti ...” What is contrary to the path of śruti is like poison. In the Veda too, the portions that lead to enjoyments through prakṛti or the isolated self are not wholesome for the seeker of mokṣa. Therefore the noble, fearing death, select here from the ocean of Upaniṣadic nectar the highest essence, protected by the wise.
-
-“Contrary to the path of śruti” means non-performance of the obligatory and occasional duties prescribed in śruti, and performance of what śruti forbids. It is like poison because it quickly produces grave injury. Therefore external systems that teach such practices are to be abandoned. Authorities say, “Through failure to perform what is enjoined and through practice of what is condemned, one falls.” The “enjoyment of prakṛti” includes enjoyment of cattle, children, rulership, heaven, and similar results. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-What teaches such things is contrary to the path of śruti and is injurious to the self. Worldly and heavenly enjoyments are included under “enjoyment of prakṛti.” “Enjoyment of the person” means experience of the self alone—*kaivalya*. **[Text cut in transcript.]**
-
-**Mūlam**
-
-... is unwholesome. Therefore, here, those noble ones who fear death choose from the nectar-ocean of the Upaniṣads the highest essence. [8]
-
-**Sāraprakāśikā**
-
-The enjoyment includes sovereign experience, the state of lordship, heaven, and *kaivalya*. “What leads to it” may mean what reveals it or what causes its attainment, namely the respective means. “Therefore” means for this reason. “Here” means in the matter of the human goal and in the portions teaching its means. “Protected by the wise”: the Upaniṣadic teaching is said to be “secret even from the gods.” Because it creates dispassion toward sound and the other sense-objects and teaches the path of withdrawal, this portion was hidden even from celestial beings. “Those who fear death” means those who fear saṃsāra, for in statements such as “from death he goes to death,” death is interpreted as saṃsāra. Thus they are seekers of mokṣa. “From the ocean of Upaniṣadic nectar”: because the Upaniṣads teach many vidyās by which immortality is attained—“those who proceed by this do not return to the human condition”—they are compared to an ocean of nectar. “The highest essence” ... **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“Therefore” means for this reason. “Here” means in saṃsāra. “Protected by the wise” means preserved by earlier ācāryas through instruction only to worthy recipients and similar discipline. **[Text cut in transcript.]**
-
-**Mūlam**
-
-... the highest essence, the noble choose. [8]
-
-**Sāraprakāśikā**
-
-Because the Upaniṣads establish immortality, they are called nectar. Because they teach countless such vidyās, the Upaniṣadic portion is described as an ocean. “The highest essence” means the śāstra that teaches *bharanyāsa*, for authorities say, “Those devoted to meritorious works, the faithful, and even those who know Sāṅkhya and Yoga do not deserve even a ten-millionth part of one who has taken refuge.”
-
-The hierarchy intended is as follows. What is explicitly called “without essence” is the external teaching contrary to the Veda. Within the Veda, the portion leading to prosperity in this world has little essence. The portion leading to prosperity in the next world is “essence.” The portion leading to enjoyment of the self alone is “more essential.” The “ocean of Upaniṣadic nectar” primarily indicates Brahma-upāsanās, which are “most essential.” “The highest essence” indicates the śāstra of *bharanyāsa*, more excellent even than these. The verse beginning “without essence” makes this very clear. Thus only the supreme essence is to be adopted. [9]
-
-**Sāraprakāśikāsaṅgraha**
-
-The teachers select the essence in the form of the three mysteries; that is, they examine it as the authoritative source that makes known the realities and other matters. [8] By the Aṣṭākṣara alone the seeker may know all that must be known; through the single means enjoined in the Carama-śloka all the fruits of all means are secured; and through one utterance of the Dvaya the person becomes one who has accomplished what had to be accomplished. Therefore the three mysteries alone are to be honored, not anything else. **[Text cut in transcript.]**
-
-**Mūlam**
-
-In this matter, the Tirumantra, because it is such that, in accordance with the question “Who am I?”, it enables one to know oneself and all things that must be known; the Carama-śloka, because by saying “Abandoning all dharmas, take refuge in me alone” it establishes that by relying upon this one means the results of all means are accomplished; and the Dvaya, because, according to Kaṭha-śruti and other authorities, even one who has uttered it once becomes one who has accomplished his task—thus the three mysteries are ... **[Text cut in transcript.]**
-
-**Sāraprakāśikā**
-
-Objection: it is not reasonable to say that seekers of mokṣa should take only the most essential teaching, because unless they first knew the diffuse doctrines and determined them to be non-essential, they could not know that this is the most essential. The author therefore establishes with reasons that the most essential teaching to be adopted by the seeker is precisely the three mysteries, beginning, “In these three mysteries ...” **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Because through them alone one obtains knowledge of all that must be known, the fruit of all means through the one means, and accomplishedness through even a single utterance, the three mysteries alone are to be honored. The author confirms this through the Tamil passage beginning “In this ...” The Dvaya begins, “I take refuge at the feet of Śrīman Nārāyaṇa; salutations to Bhagavān Śrīman Nārāyaṇa.” **[Text cut in transcript.]**
-
-**Mūlam**
-
-A seeker of mokṣa should honor them, in accordance with: “One should abandon what is without essence, what has little essence, what is essence, and what is more essential; one should resort to what is most essential in the śāstra, as one seeks a jewel in the ocean.”
-
-**Sāraprakāśikā**
-
-The intended scriptural support is of the form: “He who utters this Dvaya once ... becomes one who has accomplished his task.” Objection: the restrictive statement that the three mysteries alone are to be honored is not reasonable, for if other sound sources also exist they too should be adopted. The author answers by showing that everything else is not to be adopted and brings in the hierarchy of “without essence, little essence, essence, more essential, and most essential.” **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The Kaṭha tradition is understood in the sense, “Whoever utters this once becomes one who has accomplished what must be done; he becomes fearless.” Objection: if śabda-brahman is the means of knowing realities beyond ordinary perception, why is only this part to be honored, and what are the reasons for disregarding the others? The answer follows. **[Text cut in transcript.]**
-
-**Mūlam**
-
-The supreme human goal and its means cannot be known through perception and the other ordinary pramāṇas. Therefore the śāstra alone is authoritative in these matters, as it is said: “One should know Janārdana from the śāstra; therefore śāstra is your authority in determining what is to be done and not done. One who has become deeply versed in śabda-brahman attains the Supreme Brahman.” Here also it is said: “The śāstra has no end; much is to be known; time is short and obstacles are many. Therefore take what is the essence, like a swan taking milk mixed with water.”
-
-**Sāraprakāśikā**
-
-The verse that teaches, with an illustration, that what is most essential is to be adopted is cited and explained. Objection: why must one restrict oneself to the most essential among the śāstras? The answer is: the supreme human goal and the means to it are inaccessible to perception and other ordinary pramāṇas, so śabda alone remains. Objection: even if so, the cited verse tells one to abandon even what has some essence and to take only the most essential. Elsewhere, however, some portions that are merely “essential” are also said to be useful, with supporting illustrations. How can this be coherent? The answer is that “here” the word “essence” is used in the highest and unrestricted sense. The phrase “what is essence” in the swan illustration therefore indicates what is in fact most essential, because its contextual association does not dislodge that natural sense. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The author gathers the reasons in his own explanatory verse. Having established by elimination that śabda alone is the pramāṇa regarding the supreme goal and means, he explains the verse upon which his own summary is based. **[Text cut in transcript.]**
-
-**Mūlam**
-
-In the verse “one should take what is the essence, as a swan takes milk mixed with water,” the phrase “what is essence” denotes, without limiting condition, the most essential object; thus the word “most essential” is the one to be adopted. External false doctrines are utterly devoid of essence and must be rejected. In the Veda, the section teaching karmas that produce worldly results has very little essence and is not to be adopted by the seeker of mokṣa. **[Reconstructed from OCR corruption.]**
-
-**Sāraprakāśikā**
-
-The intent is that the phrase naturally denotes the most essential without limitation, because no neighboring reference to a lesser human goal dislodges it from that sense. The author now explains the verse “without essence ...” beginning with the false external doctrines. Thus it is established that the highest essence alone must be selected. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Even though the word “essence” is used, only what is most essential is to be adopted. The author's intention is that the rival senses assigned to the terms “without essence,” “little essence,” and so forth can be harmonized with the Vedic path; he therefore explains those senses. **[Text cut in transcript.]**
-
-**Mūlam**
-
-The portion teaching other-worldly results, though it may be called “essence” by some because it is superior to purely worldly results, is still not to be adopted because its fruits are rooted in suffering and afflicted by other defects. The portion teaching the self and attainment of the self is “more essential,” yet because even that is subordinate to the supremely excellent experience of the Supreme Self it is not to be adopted as the final teaching. The portion revealing the Supreme Self, his attainment, and the means to him is “most essential” and is to be adopted by the discriminating person. Because the principal distinctive doctrines concerning these are compressed into it ... **[Text cut in transcript.]**
-
-**Sāraprakāśikā**
-
-The question is how the three mysteries alone can be taken, without delay, as the teaching of supreme utility. The answer is that they communicate the meanings and their relations without difficulty. Therefore the three mysteries are more essential even than the Vedānta taken diffusely. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The rival meanings assigned to “without essence” and the other terms, and the reasons those meanings are inadequate, were explained by us in the *Durūhaśikṣā*. Even if the Vedānta section as a whole is most essential, one must still show why the three mysteries alone have a still more concentrated status. **[Text cut in transcript.]**
-
-**Mūlam**
-
-Because of this, the three mysteries are the highest essence and must especially be adopted. Therefore it is said: “A wise man should draw the essence from the great śāstras, as the six-footed bee draws honey from many flowers.” In this way the seeker of mokṣa should give very great honor to them.
-
-**Sāraprakāśikā**
-
-The sense is that the three mysteries are the essence even of the Vedānta. The author concludes by citing authority: “from many śāstras ...” Since the three mysteries are themselves contained within the śāstras, the ablative “from the śāstras” indicates extraction of their essence.
-
-As the many disciplines of knowledge are studied successively, it is difficult to gain a simple and clear understanding of Bhagavān's nature, form, qualities, manifestations, and so on. The three mysteries, however, generate an exceptionally clear and easy understanding of them. The eternal associates themselves praise the meaning of the three mysteries as surpassing all other fields of learning. The great teachers, by abiding firmly in the meaning of those mysteries, bring about in us the same greatness. **[Text cut in transcript.]**
-
-**Sāraprakāśikā**
-
-Thus “our ācāryas” means the teachers who establish the siddhānta. “Capacity” means power; “that which gives capacity” means what establishes such power in their own line. If the reading is “unique,” it means incomparable. “State” means steadfast disposition, and “they gave” means that they granted it. [9]
-
-Objection: if the most essential portion is guarded by the wise and cannot be known by others, then it ought to be taught only by you, who are experts in distinguishing essence from non-essence. The answer begins by showing the discipline and greatness of those established in that essence. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“Thus” means regarding other teachings as without essence. The teachers of our tradition continually contemplate the Aṣṭākṣara praised even by the sleepless gods. They have given us a unique steadfastness that produces the required spiritual capability. The implied completion is “to us.” [9]
 
 **Mūlam**
 
@@ -3704,369 +4446,9 @@ The additional expression means “adorned by that.” “Knower of the essence�
 **Sāraprakāśikāsaṅgraha**
 
 Because the Carama-śloka itself is an outpouring of Bhagavān's compassion, it generates firm confidence. The “essence” is the three mysteries; “he is our ...” **[Text cut in transcript.]**
-
-**Mūlam**
-
-He is the lord of our whole group. [9]
-
-Thus ends the composition of Śrī Veṅkaṭanātha, the lion among poets and logicians and master of every discipline. Salutations to Śrī Nigamānta Mahādeśika.
 </details>
 
 <details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
-
-**Then, the Chapter on the Determination of the Essence (*Sāra-niṣkarṣādhikāra*)**
-
-Śriyai namaḥ.  
-Śrīmate Rāmānujāya namaḥ.  
-Śrīmate Nigamānta Mahādeśikāya namaḥ.  
-Śrīmate Śrīnivāsa Mahādeśikāya namaḥ.
-
-> *śruti-patha-viparītaṃ kṣvela-kalpaṃ śrutau ca*  
-> *prakṛti-puruṣa-bhoga-prāpakāṃśaṃ na pathyam ...*  
-> **[The remainder of the verse is restored and explained below from the continuation.]**
-
-In this chapter the author discusses which portion of scripture constitutes the true essence for a seeker of liberation and thereby shows the purpose and value of the present work.
-
-**“Contrary to the path of śruti”** means everything opposed to the Vedic path: the views of non-Vedic schools such as Cārvāka, Jain, and Buddhist, as well as the interpretations of the Veda advanced by *kudṛṣṭis* who impose meanings contrary to its actual intention. Such teachings are **“like poison”**. The expression may also include conduct contrary to what śruti commands—for example, neglect of obligatory daily and occasional duties appropriate to one’s *varṇa* and *āśrama*. Such deviation too is harmful like poison.
-
-The second half of the opening verse continues:
-
-> **[Restored reading from the continuation]:** “Therefore the noble ones, afraid of repeated death, search here for the highest essence, hidden and guarded by the wise, in the ocean of nectar that is the Upaniṣads.”
-
-The word **“like poison”** means that these erroneous teachings are harmful to the seeker’s welfare, however attractive they may appear to some. Even the examination of the works of external or perverse schools can become a serious danger when undertaken without firm discrimination.
-
-The words **“even within śruti”** introduce another distinction. The Veda as a whole is authoritative, but not every Vedic portion gives the *mumukṣu* the final object he seeks. One portion produces enjoyment of **prakṛti**—this-worldly prosperity, heaven, Brahmaloka, and other conditioned states. Another gives the enjoyment of the **puruṣa**, namely isolated experience of the individual self (*kaivalya*). Neither, considered as a final end, is wholesome for one who desires the Lord and freedom from all return.
-
-The **prakṛti-enjoyment-producing portion** is the Vedic teaching that yields pleasures here, in heaven, or in Brahmaloka. The **puruṣa-enjoyment-producing portion** is that which yields the isolated experience of one’s own self. For the *mumukṣu* who seeks the supreme end, neither constitutes the final “pathya,” the spiritually health-giving portion.
-
-Who then gathers the truly wholesome part? The **noble ones afraid of death**—that is, seekers who fear not merely physical death but the recurrence of saṃsāra and who long never again to return to birth—search within the śruti itself. There they obtain the **highest essence** from the ocean of nectar called the Upaniṣads, an essence preserved by the wise Pūrvācāryas. That supreme essence is the teaching of *prapatti* and the portion of scripture embodied in the Three Mysteries.
-
-The preceding chapter taught that through some small occasion of merit the Lord’s gracious glance falls upon the soul; *sattva* arises, then association with pure people, attainment of a true teacher, knowledge, surrender, attainment of the Lord, and finally divine service. The present chapter asks a more practical question. Scriptures are immeasurably vast, human life is very short, and obstacles are countless. A discriminating seeker must therefore determine what is most essential and, under a guru, make that his principal object of study.
-
-For this reason the chapter divides teachings into five classes:
-
-1. **asāra** — devoid of true essence;
-2. **alpa-sāra** — possessing only slight or inferior value;
-3. **sāra** — comparatively substantial;
-4. **sāratara** — still more substantial;
-5. **sāratama** — the highest and most essential essence.
-
-Of these, the *sāratama* alone is supremely to be grasped by the *mumukṣu*, and it is precisely this that the Pūrvācāryas carefully collected and preserved.
-
-Among the principal realities that must be known are the true nature of Parabrahman and the means for attaining Him. They cannot be established by perception or inference alone. Consequently śāstra, and above all śruti, becomes the decisive means of knowledge in this context.
-
-Those who reject the Veda altogether—Cārvākas, Jains, Buddhists, and others—cannot therefore be accepted as guides. Nor can those who profess to accept the Veda while imposing upon it meanings contrary to its actual intention: certain Sāṅkhyas, Bhāṭṭas, Prābhākaras, Māyāvādins, followers of Yādavaprakāśa, and other *kudṛṣṭis*. Their systems are meant by the phrase **“contrary to the path of śruti and like poison.”** They produce delusion concerning the highest welfare and are therefore not to be followed.
-
-The imagery is that of the churning of the ocean. Imagine the Veda itself as an unfathomable ocean. Just as the gods, after the ocean was churned, rejected what was harmful and gathered the nectar, so our Pūrvācāryas, themselves “wise ones,” selected from śruti the Upaniṣads, the nectar-like portion that reveals Parabrahman. Then, regarding even the vast Upaniṣadic corpus as another ocean of nectar, they further extracted its highest essence.
-
-The first product of the cosmic churning was the terrible poison from Vāsuki. In the analogy, the poison corresponds to the distorted interpretations of the Veda given by perverse schools. The well-known saying **“The Veda fears the man of little learning, thinking: ‘He will distort me’”** warns that a person with inadequate understanding who sets out to interpret scripture may become dangerous to the world. If a doctrine that misuses Vedic authority is poisonous in this way, then teachings that reject the Veda outright are certainly no better.
-
-The Gītā similarly warns: **“One should not unsettle the understanding of ignorant people attached to action”** (*na buddhi-bhedaṃ janayed ajñānāṃ karma-saṅginām*, 3.26). One who is himself covered by ignorance and has not received proper discipline from a true teacher should not presume to instruct others and thereby increase their confusion. It is already wrong to remain deluded oneself; to delude others is a still greater fault.
-
-Within śruti there are also portions that produce ordinary pleasures in this life. Such results are only **alpa-sāra**, of little essence, because the pleasures are mixed with pain and are unworthy of one who seeks liberation.
-
-Other Vedic portions produce the attainment of Indra’s heaven, Brahmaloka, and other celestial worlds. These pleasures may be more refined and less immediately mixed with ordinary earthly suffering, but they remain impermanent. Scripture declares: **“When their merit is exhausted, they enter the mortal world.”** Because such results are higher than ordinary earthly pleasure they may be called **sāra**, but because they culminate in return to saṃsāra they are still not spiritually wholesome for the *mumukṣu*. These two levels are gathered under the expression “the portion producing enjoyment of prakṛti.”
-
-A further portion of śruti teaches **kaivalya**, isolated experience of the self, to those who desire it. Because this state does not involve a return to the ordinary material world, it is superior to heavenly enjoyment and may be called **sāratara**, “more substantial.” It can also awaken a taste for freedom from saṃsāra. Nevertheless, the bliss of isolated self-experience is not equal to the bliss of liberation consisting in the direct experience and service of Bhagavān. Therefore, for the seeker who wants the Lord, even this is not the final wholesome portion. Hence the verse says that the “portion producing the enjoyment of the puruṣa” too is not the desired end.
-
-The preceding three classes—earthly pleasure, celestial pleasure, and isolated self-experience—may be compared with the various lesser treasures that emerged from the ocean of milk, such as the Pārijāta tree, the wish-fulfilling tree, Kāmadhenu, and other marvels. They have value, but they are not the supreme nectar.
-
-What then is truly **pathya**, spiritually health-giving? It is the Upaniṣadic teaching that reveals the nature of the Supreme Brahman, His auspicious qualities, the means of attaining Him, and the unsurpassed bliss that is the fruit of attaining Him. Just as nectar alone was the object principally sought by the gods, so this teaching is the proper object of the seeker who fears repeated birth.
-
-The term **Ārya** refers to our noble Ācāryas, those far removed from sin and from every blameworthy quality, and therefore supremely worthy of reverence. The fact that this teaching has been guarded by such Pūrvācāryas itself shows its special excellence. Śrībhāṣyakāra speaks of the truth as preserved by the former teachers.
-
-Yet even the Upaniṣads are vast. They too may be treated as an ocean of nectar. From this ocean the Pūrvācāryas extracted the most concentrated essence. Just as Śrī Mahālakṣmī, born from the churning, surpassed all the other treasures of the ocean because She came to the Supreme Person, became supremely dear to Him, and uplifts all the gods, so within the Upaniṣadic ocean the teaching of the **Three Mysteries** is *sāratama*. It makes the individual self especially dear to the Lord and reveals the supreme relationship, means, and goal.
-
-Our Ācāryas discovered and protected this highest essence in the Upaniṣads. The commentary compares their work to drawing aside the yellow garment of Śrīman Nārāyaṇa and revealing the Mahālakṣmī who seems hidden there. Through the lamp of their knowledge the Pūrvācāryas brought the meanings of the Three Mysteries into clear view.
-
-Those who desire purified earthly enjoyment, heaven, isolated self-experience, or other limited ends may seek the corresponding scriptural sections. But the *mumukṣu* who desires the supreme Lord must principally cherish the Three Mysteries.
-
-**Why the Three Mysteries Are the Highest Essence**
-
-The **Tirumantra**, or Mūlamantra, contains within its eight syllables the full teaching necessary for knowing one’s own true nature. A traditional statement says in substance, **“All of this is contained within the eight syllables.”** Its meanings are so comprehensive that one who grasps them understands the self’s essential dependence upon the Lord and the central truths disclosed more diffusely elsewhere.
-
-The **Caramaśloka** establishes the single decisive means. The Lord Himself says:
-
-> *sarva-dharmān parityajya mām ekaṃ śaraṇaṃ vraja* —  
-> “Abandoning all other means, take refuge in Me alone.”
-
-By resorting to that one prescribed means, the fruit of all necessary means is secured. Swāmi Deśika later summarizes this teaching in a verse whose sense is: **[Restored reading] “Whatever difficult fruit-producing means a person may grieve over as impossible, for that person I Myself, when he surrenders, am the means that accomplishes all those fruits.”** This is the condensed import of the Caramaśloka.
-
-The **Dvaya-mantra**, according to the Kaṭha and other traditions cited by the commentary, possesses such power that even one proper utterance, with its intended orientation, makes the person *kṛtakṛtya*, one who has done what had to be done, and leads him toward divine service attended by unsurpassed bliss.
-
-For these reasons the Three Mysteries themselves are the most worthy objects of a seeker’s reverent attention. Although the Mūlamantra contains only eight syllables, its scope embraces the essential intentions expressed by many other mantras. The statement that “all is within the eight syllables” is meant to show precisely this completeness.
-
-The commentary mentions the Caramaśloka before the Dvaya in this discussion because it is natural first to state the authoritative injunction concerning the act to be undertaken and then to explain the mantra whose recitation and contemplation flow from that surrender.
-
-The power of the Dvaya is described as follows: a single proper utterance can make the reciter *kṛtakṛtya* and grant the path to the unsurpassed bliss and service of Bhagavān. A cited śruti says in substance: **“By uttering it once, one becomes a crosser of saṃsāra.”**
-
-The restrictive particle in the statement **“the Three Mysteries alone”** means that, for the *mumukṣu*, detailed knowledge of the inner meanings of these three is the principal necessity. It is not required that he master every other mantra before he can attain the end. **Kṛtakṛtya** means one who has completed the decisive duty required for attainment of Bhagavān and therefore does not need to seek some further independent salvific means.
-
-This does not mean that the Veda as a whole is useless. Rather, it means that not every portion of it has equal practical necessity for the seeker of liberation. To answer the objection, the text gives another summary:
-
-> **[Restored reading]:**  
-> *asāram alpa-sāraṃ ca sāraṃ sārataraṃ tyajet |*  
-> *bhajet sāratamaṃ śāstre ratnākara ivāmṛtam ||*
->
-> “One should leave aside what is essenceless, of little essence, merely substantial, and even more substantial; within scripture one should embrace the highest essence, just as one seeks nectar in the ocean of jewels.”
-
-A discriminating person does not deny the ocean because it contains sand, water-creatures, and innumerable stones; he seeks its most precious treasure. In the same way one should identify and embrace the most essential portion of scripture.
-
-Scripture itself teaches the indispensability of scriptural authority. The commentary cites statements with the following sense:
-
-> **“Know Janārdana through scripture.”**  
-> **“Therefore scripture is your authority in determining what ought to be done and what ought not to be done.”**  
-> **“One who is firmly grounded in the verbal Brahman reaches the Supreme Brahman.”**
-
-The first means that through śāstra one becomes purified and, adopting *bhakti*, knows or realizes Janārdana. The second establishes śāstra as the norm for duty and prohibition. The third teaches that one who properly enters and understands the Veda, the “verbal Brahman,” reaches Parabrahman. The Mahābhārata is cited as saying that the Vedas are the authority for the worlds and are not to be cast aside; one must know both the verbal Brahman and the Supreme Brahman, and one who is grounded in the former attains the latter.
-
-The term **śāstra** comes from the idea of governing or instructing: it contains injunction and prohibition, “this is to be done” and “this is not to be done.” Among such sources, the Vedas and Upaniṣads are supremely authoritative. Perception cannot reveal the true nature of Parabrahman or the transcendent means of attaining Him; ordinary inference and dialectic cannot independently establish them either. The *Śrībhāṣya* therefore rejects mere reasoning not rooted in scripture and insists that valid reasoning must rest upon śruti. Scripture also says that the Supreme Brahman is known through the “verbal Brahman.”
-
-Thus the Vedic teaching, transmitted by a faultless source and dealing with matters beyond ordinary perception, is the central authority. Still, if the whole Veda is authoritative, why privilege one part as *sāratama*? The answer again lies in human limitation and hierarchy of ends.
-
-A cited verse says:
-
-> *ananta-pāraṃ bahu veditavyam alpaś ca kālo bahavaś ca vighnāḥ |*  
-> *yat sāra-bhūtaṃ tad upāsitavyaṃ haṃso yathā kṣīram ivāmbu-miśram ||*
->
-> **[Restored reading]:** “What must be known is boundless and vast; time is short and obstacles are many. Therefore one should attend to what is the essence, as a swan takes the milk from milk mixed with water.”
-
-Scripture is **ananta-pāra**, so vast that its far shore cannot be determined. What ought to be learned is abundant. Human life, by contrast, is short: childhood, sleep, eating, travel, earning a livelihood, and countless necessities consume most of it. Furthermore, as the saying goes, **“there are many obstacles to the highest good.”** Therefore a wise seeker must take hold of the essence.
-
-The word “essence” in this comparison is finally to be understood as the **unconditioned highest essence**, *sāratama*, because the context is not merely asking for something relatively good but for the supreme salvific teaching.
-
-The text now proceeds to identify concretely what belongs to the essenceless and lesser levels. It begins with the **external and perverse systems**. The transcript states that a traditional classification counts a number of non-Vedic and *kudṛṣṭi* systems—sixteen in all in the present reckoning. These are examined not to commend them but to show why they do not constitute the Vedic essence.
-
-**The Systems Classified as Essenceless**
-
-**1. Lokāyata or Cārvāka**
-
-The Lokāyata or Cārvāka system is traditionally said to have been taught by Bṛhaspati for the delusion of the asuras. According to it, the body is formed from the combination of four elements—earth, water, fire, and air—and consciousness is generated in that body just as intoxicating power arises from the fermentation of liquor. Consciousness is therefore not the property of an eternal self distinct from the body; the body itself is the self.
-
-The pleasures and pains experienced by that embodied person are, for the Cārvāka, the only heaven and hell. There need be no invisible moral cause behind them; they arise naturally. Hence the famous attitude: **“As long as one lives, one should live happily.”** No living being escapes death. Once the body has been burned to ashes, how could it return again?
-
-As the proportions and capacities of the elements diminish with age, consciousness also weakens and finally ceases at death. Since this school accepts perception alone as a means of valid knowledge, it refuses to admit an invisible individual self, a Supreme Self, Vaikuṇṭha, heaven, hell, and other entities that are not directly perceptible. The name *Lokāyata* is explained as a doctrine that accepts only what is current and evident in the ordinary world. Liberation, on this view, is simply death. No scriptural knowledge or special salvific effort is necessary. This is the Cārvāka position.
-
-**2. The Jain System**
-
-The Jains teach that all things can be expressed through the sevenfold predication (*saptabhaṅgī*):
-
-1. *syād asti* — in some respect, it is;
-2. *syān nāsti* — in some respect, it is not;
-3. *syād asti nāsti* — in some respect, it is and is not;
-4. *syād avaktavyam* — in some respect, it is indescribable;
-5. *syād asti cāvaktavyam* — in some respect, it is and is indescribable;
-6. *syān nāsti cāvaktavyam* — in some respect, it is not and is indescribable;
-7. *syād asti ca nāsti cāvaktavyam* — in some respect, it is, is not, and is indescribable.
-
-Thus affirmation is qualified by standpoint, negation by standpoint, and the same thing may be spoken of differently with reference to different moments, conditions, or respects. The world is consequently described by them in ways that combine permanence and impermanence, difference and non-difference, being and non-being.
-
-They hold that bodies are obtained in accordance with karma and that the individual self is as large as the body it occupies. It contracts in a small body and expands in a large one—for example, being small in the body of an ant and large in the body of an elephant.
-
-Their religious discipline emphasizes non-injury. Because living creatures might be harmed in darkness, they finish the evening meal before night. Certain renunciants go naked, restrain the senses, take food in the hand rather than in vessels, observe silence, and even pluck out their hair. Through such renunciation and through knowledge of the self, liberation is said to arise. Liberation consists in the removal of the self’s connection with material nature and its ascent upward beyond the worldly state.
-
-**3–6. The Four Buddhist Schools**
-
-The Buddhist systems are here divided into four: **Vaibhāṣika, Sautrāntika, Yogācāra, and Mādhyamika**.
-
-**Vaibhāṣika**
-
-The Vaibhāṣika holds that the external objects of the world are produced from aggregates of atoms of earth, water, fire, and air. External objects are real and can be established both by perception and by inference. Bodies, senses, and their objects arise from such atomic combinations.
-
-What is ordinarily called the “self” is not a separate eternal substance. It is the continuum or series of cognitions possessing the capacity to apprehend. All practical activity occurs through this stream of consciousness. Both external objects and individual cognitions are momentary. Bondage is the mistaken belief that they possess permanence; liberation is the knowledge of their momentariness.
-
-**Sautrāntika**
-
-The Sautrāntika differs only partly from the Vaibhāṣika. It likewise accepts external objects, but does not say that they are directly perceived. They are inferred from cognition. When a pot produces cognition, it impresses its form upon the cognition and itself perishes in that very moment; what is immediately present is the cognition, while the existence of the external pot is inferred as its cause.
-
-External objects and cognitions are momentary. The appearance of a continuing object is explained through a succession of momentary cognitions. The variety in cognition is correlated with the variety in the external causes inferred behind it.
-
-**Yogācāra**
-
-The Yogācāra rejects the independent reality of external objects and holds cognition alone to be real. The knowing subject as a separate substance, the known objects, and the world conceived as external are products of error. Unlike the Sautrāntika, the Yogācāra does not explain the diversity of cognition by a diversity of external things.
-
-The diversity arises from **vāsanā**, latent impressions within the stream of cognition itself. Momentary cognitions arise one after another. A pot-cognition gives rise to cognitions of its sides and parts, and these again to further cognitions, forming a causal series. Such an internally generated continuum accounts for experience. Cognition necessarily appears with form or content; a cognition utterly without form could not illuminate an object. Therefore, the Yogācāra says, there is no need to posit objects outside cognition merely to explain the forms appearing within it.
-
-When one cognition is called “pot” and another “cloth,” those distinctions themselves occur within cognition. To invent corresponding independent external substances is unnecessary. Cognition alone is ultimately real; the multiplicity of external things is appearance born of error.
-
-**Mādhyamika**
-
-The Mādhyamika is presented as the culminating Buddhist position. The Yogācāra retained cognition as ultimately real while denying external objects; the Mādhyamika declares even cognition to be empty. Knower, knowing, and known are all ultimately void.
-
-The previous Buddhist teachings of momentariness and related doctrines are explained, from this viewpoint, as provisional stages taught according to the ability of disciples, leading them gradually toward the final understanding of emptiness.
-
-The Mādhyamika argues against production from what already exists, from what does not exist, from both, or from neither. If an effect already exists, producing it again is purposeless. If it is absolutely non-existent, there is no basis from which it could arise. If it is both existent and non-existent, contradiction follows: how can the same thing be both? If it ceases to be and then is said to exist again, its former nature has already been destroyed. Similar objections are applied to the remaining alternatives.
-
-Birth, destruction, and all other processes are therefore declared to be appearances grounded in error. Since the supposed things themselves are no more substantial than a hare’s horn, all is “empty.” Knowing universal emptiness is taken to be liberation. In this way, the Buddhist schools are described as progressively moving toward the doctrine that everything is void.
-
-**7–8. Nyāya and Vaiśeṣika**
-
-The logical schools are of two principal kinds: the **Naiyāyikas**, followers of Gautama, and the **Vaiśeṣikas**, followers of Kaṇāda. Gautama is also called Akṣapāda. Kaṇāda is remembered as so devoted to the doctrine of atoms that, according to a traditional anecdote, at death he uttered “atoms, atoms, atoms” rather than the name of the Supreme Lord.
-
-Both systems teach that four kinds of atoms—earth, water, fire, and air—constitute the material cause of the world. A Lord established through inference is accepted as the efficient cause. The present commentary regards the details of this theory as erroneous, though it notes that these schools, unlike Advaita, do affirm a real distinction between individual souls and the Supreme.
-
-They do not accept the individual self as atomic; they take it, like the Supreme, to be all-pervasive. They also treat the produced world as distinct from its material cause rather than accepting the Viśiṣṭādvaitic understanding of cause and effect.
-
-The individual self is bound through beginningless karma. By performing works enjoined in their scriptures for the pleasure of Īśvara and by meditating upon Him, pleasure, pain, and the cognitions connected with them are finally destroyed. Liberation is defined as the destruction of **twenty-one forms of suffering**.
-
-These twenty-one are counted as: the body; the six faculties including mind; six classes of sense-objects; six corresponding cognitions; pleasure; and pain. Pleasure too is included among the things to be removed because it remains connected with suffering. When all these cease, the liberated state resembles the insensibility of a stone; this absence of pleasure and pain is their mokṣa.
-
-Nyāya and Vaiśeṣika agree on the existence of distinct souls, on an inferred Lord as efficient cause, on the path through worship, and on the stone-like character of final liberation. There are nevertheless some differences. The Naiyāyikas accept comparison (*upamāna*) as an additional means of knowledge, while the Vaiśeṣikas count fewer independent pramāṇas. The Naiyāyikas speak of certain differentiations as arising at the level of gross objects, whereas the Vaiśeṣikas locate them first in the atoms and then in larger substances.
-
-**9. The Pāśupata System**
-
-The Pāśupatas likewise regard atoms as the material cause of the universe and, much like the Naiyāyikas, infer a Lord as the efficient cause. Their distinctive scriptural authority, however, is the Pāśupata teaching said to have been revealed by Rudra. The practices laid down there are held necessary for liberation, which comes through Rudra’s grace by means of worship and meditation.
-
-Liberation is defined as attaining **likeness to Śiva** (*Śiva-sārūpya*); in the liberated state, all become Śiva-like. Their texts prescribe marks and disciplines such as garlands, sacred bands, earrings, a jewel in the hair-knot, ash, the sacred thread, sitting in particular postures for meditation and worship, applying ash, meditating with the praṇava, and wearing Rudra-related emblems. These and similar observances characterize their ascetic path.
-
-**10–11. Sāṅkhya and Yoga**
-
-The Sāṅkhya and Yoga schools teach **mūla-prakṛti** as the material cause of the world. They enumerate twenty-five principles. Seven are both cause and effect: *mahat*, *ahaṅkāra*, and the five subtle elements or *tanmātras*. Sixteen are effects only: the five gross elements—earth, water, fire, air, and ether; the five organs of action—speech, hands, feet, anus, and generative organ; the five organs of knowledge—eye, tongue, nose, skin, and ear; and mind. The twenty-fifth principle is the *puruṣa*, which is neither a product nor a producer in the material chain. There are many such puruṣas.
-
-Mūla-prakṛti is the equilibrium of sattva, rajas, and tamas and becomes the basis of the pleasure and pain experienced by conscious beings. The puruṣa itself is held to be changeless, consciousness alone, without productive activity. Like the logicians, Sāṅkhya regards the self as pervasive rather than atomic. It is inactive, yet agency, enjoyership, and other properties belonging to prakṛti are superimposed upon it through error, while the consciousness belonging to puruṣa appears to be superimposed upon prakṛti.
-
-When prakṛti and puruṣa are associated, the transformations of prakṛti unfold. Sāṅkhya supports its doctrine by its own reading of śruti and by inference. Bondage is the state in which the puruṣa is erroneously taken to be bound up with prakṛti. Liberation is discriminative knowledge of its complete distinctness from prakṛti and consequent freedom from the sufferings associated with matter.
-
-Kapila’s Sāṅkhya and Patañjali’s Yoga are closely related. Kapila’s system is commonly called **nirīśvara Sāṅkhya**, Sāṅkhya without a distinct Lord; Patañjali’s is **seśvara**, accepting a special Lord. The commentary notes the well-known twenty-fivefold analysis derived from Sāṅkhya while distinguishing the Yogic acceptance of Īśvara.
-
-**12–13. Bhāṭṭa and Prābhākara Mīmāṃsā**
-
-The Bhāṭṭas and Prābhākaras differ on some points, but agree in their treatment of the self, the basis of the world, and the efficacy of ritual, and in not assigning to an independent Supreme Lord the causal role accepted in our system.
-
-They hold individual selves to be eternal, all-pervasive, and many, one distinct self in each body. The Veda is authoritative. Saṃsāric bondage comes from the beginningless store of merit and demerit accumulated through prescribed and prohibited action.
-
-Vedic ritual produces an unseen potency called **apūrva**. When action is performed with desire for its fruit, the corresponding *apūrva* produces further worldly experience and return to saṃsāra. When prescribed works are performed without desire for reward, the resulting *apūrva* contributes, according to their theory, to liberation. In this outlook ritual action itself bears the decisive salvific causal function; a separate creator-Lord is not required in the manner our siddhānta teaches.
-
-**14. Māyāvāda or Advaita**
-
-The Māyāvādin, rejecting the Mīmāṃsaka identification of Vedic action as the highest principle, speaks instead of one **nirviśeṣa Brahman**, Brahman without distinctions or attributes, pure consciousness alone. “Without distinctions” means devoid of difference from another of the same class, difference from another class, and internal difference.
-
-This does not, according to them, make Brahman sheer non-being like the horn of a hare; Brahman is said to be pure consciousness. But they do not ultimately accept a real knower distinct from knowledge or real objects known. The experienced world is **mithyā**—neither absolutely real nor absolutely unreal, but “indefinable as either real or unreal.” The commentary rejects this formulation as logically defective.
-
-Brahman itself, covered by beginningless avidyā, appears through delusion as the individual soul and undergoes the sufferings of birth, old age, death, and the rest. Knowledge generated by great sayings such as **“tat tvam asi”** and **“ayam ātmā brahma”** removes this ignorance and yields liberation while living. For the knower, obligatory works are declared unnecessary. Meditation too is not, in their final analysis, what destroys the illusion; just as a false appearance cannot be eliminated merely by another imagination, only immediate knowledge removes ignorance. Thus knowledge alone is held to be the liberating cause.
-
-On this theory beginningless bondage and the removal of ignorance ultimately belong to Brahman itself, because no genuinely distinct self exists. Brahman alone is real and everything else is held to be mithyā.
-
-**15. The Bhāskarīya Doctrine**
-
-The Bhāskarīyas speak not of an unreal avidyā but of a **real limiting adjunct (*upādhi*)**. Brahman, though intrinsically one and without parts, appears differentiated through the conjunction of real adjuncts. The Māyāvādin says multiplicity arises through an unreal ignorance; the Bhāskarīya instead makes the upādhi real.
-
-The upādhi arises in relation to the karma performed by the individual and produces bodily limitation. The relationship between karma, upādhi, embodiment, and renewed karma proceeds beginninglessly like seed and sprout. Because of the adjunct, Brahman appears as distinct individual selves and undergoes saṃsāra.
-
-By performing one’s *varṇāśrama*-duties and engaging in knowledge-based meditation, the upādhi is destroyed. That condition is liberation. The Bhāskarīyas are therefore classed as **bhedābheda-vādins**: the individual is naturally non-different from Brahman yet appears different through the upādhi; non-difference is intrinsic, while difference is adjunct-produced.
-
-**16. The Doctrine of Yādavaprakāśa and the Ekāyana View**
-
-The Māyāvādin had said that the Supreme Self, covered by avidyā or māyā, appears as differentiated and undergoes saṃsāra. The Bhāskarīya had said that Brahman is delimited by real upādhis and thereby appears differentiated. Yādavaprakāśa instead teaches a real expansion or transformation of Brahman itself into the differentiated universe. Thus the world is treated as a manifestation or extension of Brahman. Liberation is the disappearance of the cognition of difference through a combination of action and knowledge.
-
-A passage of the Īśā Upaniṣad is invoked: **“By avidyā one crosses death; by vidyā one attains immortality.”** This is interpreted as assigning a role to ritual action and another to knowledge, so that the two function in relation to one another. The commentary notes, however, that the precise relationship of knowledge and action in this doctrine differs from the way Śrībhāṣyakāra explains the preparatory role of karma and the later arising of *bhakti* or other direct means.
-
-The **Ekāyana** position takes a single Lord, Nārāyaṇa, as the one ultimate object of attainment and considers Śrī as the foremost of His powers. Because of its claim to follow a single “way” (*eka-ayana*) toward the one Lord it receives that name. Yet, in the classification used here, its doctrinal details are still treated among the *kudṛṣṭi* systems insofar as they depart from the correct Viśiṣṭādvaitic interpretation.
-
-The non-Vedic systems beginning with Lokāyata and extending through the Buddhist schools are classed as **bāhya**, external to the Veda. The later systems that appeal to Veda while interpreting it incorrectly are classed as **kudṛṣṭi**, distorted views.
-
-Manu is cited in condemnation of both classes:
-
-> *yā vedabāhyāḥ smṛtayo yāś ca kāś ca kudṛṣṭayaḥ |*  
-> *sarvās tā niṣphalāḥ pretya tamo-niṣṭhā hi tāḥ smṛtāḥ ||*
->
-> “Whatever doctrines stand outside the Veda, and whatever distorted views there may be, all of them are fruitless after death; they are remembered as established in darkness.”
-
-The point is that these systems do not lead to the supreme welfare of the soul.
-
-**The Viśiṣṭādvaita Siddhānta**
-
-The correct doctrine is explained more fully later in the chapters on the distinctive principles, the five matters to be known, the three realities, and the supremacy of the Supreme Deity; here it is stated in summary.
-
-Reality is not one undifferentiated entity. There are **three tattvas**: **cit**, conscious selves; **acit**, non-conscious reality; and **Īśvara**, the Supreme Lord. Śrī Lakṣmī is included on the divine side within the category of Īśvara for the purpose of this threefold classification. Thus the expression *tattva-traya*, “three realities,” is appropriate.
-
-Śrī Lakṣmī and Nārāyaṇa, the Divine Couple, possess all conscious and non-conscious entities as Their body and are the indwelling Self of all. They remain eternally qualified by these realities. Hence our system is called **Viśiṣṭādvaita**: the one Brahman is non-dual while always qualified by real cit and acit.
-
-Śrīman Nārāyaṇa is the cause of the origination, continuance, and dissolution of the universe. The Divine Couple are, in the scriptural sense explained by our tradition, the material, efficient, and auxiliary cause of the cosmos.
-
-Individual selves are many. They are divided into three broad classes. The **nityas** have from beginningless time remained in the eternal realm solely to render service to the Divine Couple. The **muktas** were once bound, became free from bondage, entered the eternal realm, and now render the same divine service. The **baddhas** are those still passing through birth after birth in the *līlā-vibhūti*.
-
-All selves are servants and *śeṣas* of the Primal Couple, as scripture says that they are **“servants by their very nature.”** Their bondage and karma are beginningless. Through the maturation of merit the soul obtains a human body. At that auspicious opportunity it performs the duties appropriate to *varṇa* and *āśrama*, acquires knowledge, and, according to its qualification, adopts *bhakti* or *prapatti*. Taking refuge in the feet of the Divine Couple, it is freed from all sin and attains liberation.
-
-The individual self is **atomic** in substance, while its attributive consciousness (*dharmabhūtajñāna*) is capable of unlimited expansion. Like the Lord, the self is intrinsically characterized by consciousness, bliss, and purity. Through contact with *prakṛti* and through evil karma its knowledge becomes contracted; through the greatness of surrender and the exhaustion of bondage, that knowledge expands fully. When the body falls away, the relation with material nature ends, a divine and auspicious body suitable to the eternal realm is obtained, and the soul reaches Divine Vaikuṇṭha.
-
-The **nitya-vibhūti** is free from transformation and hence called “eternal.” It is not subject to creation and dissolution. It is composed of pure *sattva*. The **līlā-vibhūti**, by contrast, is constituted by the three guṇas and undergoes creation and dissolution.
-
-The Lord together with Śrī is absolutely opposed to every defect and is the inexhaustible abode of auspicious qualities. He possesses all powers needed to bless us: omnipotence, compassion, accessibility, tender affection, gracious condescension, sovereign freedom, and innumerable others. When scripture uses negative expressions such as “without qualities,” our tradition does not understand them as denying auspicious qualities but as denying limiting, defective, material qualities.
-
-The world, for us, is not an illusion; it is real. Its transformations are real transformations of non-conscious nature under the Lord’s control.
-
-**The Lesser Vedic Ends Reconsidered**
-
-The karmic portion of the Veda that produces fruits enjoyed within this very life possesses only a small amount of essence. Such fruits are perishable and mixed with suffering, and therefore are not to be embraced by the seeker of liberation. The *Viṣṇu Purāṇa* says:
-
-> *yad yat prītikaraṃ puṃsāṃ vastu maitreya jāyate |*  
-> *tad eva duḥkha-vṛkṣasya bījatvam upagacchati ||*
->
-> “Whatever object arises as pleasing to a person, O Maitreya, that very thing can become the seed of the tree of sorrow.”
-
-Thus wealth, houses, children, and other results acquired through sacrifices may appear delightful for a time, but they can become seeds of later suffering.
-
-The Vedic portions that promise Brahmaloka, Indraloka, and other exalted worlds may be called *sāra* relative to ordinary worldly enjoyment because their pleasures are greater and less coarse. Yet they too are defective and therefore finally unfit for the *mumukṣu*. Their attainment requires difficult sacrifices and disciplines; even when obtained, the result is impermanent. The Gītā says: **“When their merit is exhausted, they enter the mortal world”** and **“From the realm of Brahmā downward, all worlds are subject to return, O Arjuna.”** Thus even attainment of non-Vaikuṇṭha celestial worlds ends in recurrence.
-
-The heavenly worlds also carry the anxiety of eventual fall. A cited statement says in effect: **“Even in heaven, one who fears falling has no true peace.”** This is why the scriptural sections teaching the attainment of Brahmā’s or Indra’s worlds are not finally acceptable to the seeker. The source remarks that only one who lacks discrimination between essence and non-essence could call such a result truly adequate.
-
-The scriptural portion that teaches the nature of the individual self, the attainment of isolated self-experience, and the means to it may be considered **sāratara**, more essential. Nevertheless, for one whose deepest intention is the incomparably greater experience of the Supreme Self, even kaivalya is not to be chosen.
-
-The Gītā’s treatment of the seeker who desires knowledge of the self, the nature of the self, the attainment of that state, and the means thereto is spread through its later chapters. Its statement **“Having reached that abode, they do not return; that is My supreme abode”** is brought into the discussion to distinguish states from which there is no ordinary return. The commentary also discusses, following earlier authorities, the route taken by the soul after death and the position of the region connected with kaivalya in relation to the Virajā and Paramapada. The Virajā is described as lying at the boundary between the eternal and the material realms. **[Restored reading]** The precise geographical language of the transcript is corrupt, but its doctrinal point is that kaivalya, even when spoken of as free from ordinary rebirth, is distinct from the full Bhagavad-anubhava of Paramapada.
-
-Therefore the Three Mysteries remain the supreme object to be accepted. The Vedic portion that reveals the nature of the Supreme Self, the service and unsurpassed bliss that arise from attaining Him, and the means of reaching Him is **sāratama** and is what a discriminating seeker should embrace.
-
-Here **viveka**, discrimination, means the capacity to examine the true nature and distinction of the individual self and the Supreme Self and, through the instruction of righteous teachers, know what is to be rejected and what is to be accepted. The commentary notes that *viveka* can have another technical meaning among the seven disciplines—purity of food with respect to defects arising from source, preparation, time, association, support, and cause—but that meaning is not intended here.
-
-The Upaniṣads are the principal scriptural portion that is both acceptable and supremely essential because they reveal the nature of the Supreme, His attainment, and the means. Within the Upaniṣadic teaching, however, the **Three Mysteries** are still more concentrated. Like a small mirror capable of reflecting a very large object, they clearly summarize the teachings distinctive to our siddhānta concerning **tattva** and **hita**.
-
-**Tattva**, in the immediate context, is the knowledge that the individual self belongs exclusively as *śeṣa* to Lakṣmī-Nārāyaṇa—who are the cause, protector, and Master of all—and, except for the derivative relation to the Bhagavatas acknowledged by the tradition, to no independent other. **Hita** is the dedication of oneself at Their lotus feet, the placing of the self and its entire burden under Their protection. **Puruṣārtha** is rendering every kind of service to Lakṣmī-Nārāyaṇa. When the Three Mysteries summarize the first two, the third follows naturally: once the effective means is adopted, attainment of the goal necessarily follows. Hence the commentary says that *tattva* and *hita* are explicitly gathered, while *puruṣārtha* is implicitly secured.
-
-A verse is then cited:
-
-> *bahubhyaś ca mahadbhyaś ca śāstrebhyo matimān naraḥ |*  
-> *sarvataḥ sāram ādadyāt puṣpebhya iva ṣaṭpadaḥ ||*
->
-> “A discerning person should take the essence from many, from the great, and from the scriptures—from every source—just as a bee takes nectar from flowers.”
-
-The intelligent person capable of distinguishing essence from non-essence should gather the essential teaching from many conversations, from great Bhagavatas, and from scriptural sources, especially the Upaniṣads that set forth this highest portion. Just as the bee does not carry away the whole flower but takes its nectar, the seeker should gather the most valuable purport.
-
-The verse is connected with Bhīṣma’s instruction to Yudhiṣṭhira. The source also recalls a traditional list in which seemingly humble beings or persons become teachers because one may learn a decisive lesson from each. The names preserved in the transcript correspond to **Piṅgalā, the kurara bird, the serpent, the bee or deer, the arrow-maker, and the maiden**. **[Restored reading]** The exact list is damaged, but the stated point is clear: even from a small or unexpected source a wise person extracts an excellent lesson.
-
-Some explain the words “from many and from the great” as qualifying “scriptures,” so that the sense becomes “from many scriptures and from great scriptures.” Others take them independently: one learns through personal study of texts, through discussion with many knowledgeable persons, and above all through instruction from great Ācāryas. The commentary accepts the broader practical purport: study, worthy conversation, and the teacher’s instruction all help one grasp the essence.
-
-Yet for the seeker of liberation the Three Mysteries are more worthy of acceptance than all other teachings. The chapter therefore gathers its conclusion in a Tamil verse.
-
-**Tamil Summary: The Eighteen Sciences Without the Three Mysteries**
-
-> **Tamil summary verse — translated from the commentary’s explanation:** “Suppose, from the desire to say ‘these are not enough; let us learn still more,’ all eighteen celebrated sciences of the world were to come to us in their entirety. Without the three that the sleepless gods praise—the eight-syllabled Mantra and the other two—those eighteen would amount only to a burden and a complete count. Our skillful Ācāryas have bestowed upon us the unique state of discerning and holding these three.”
-
-**Meaning.** A person may feel that the branches of learning already acquired are insufficient and, driven by the desire to learn more and more, seek mastery of the **eighteen sciences**. Even if all eighteen are obtained completely, without the essential knowledge they may be only **a burden**—a full numerical list without the highest spiritual fruit.
-
-The traditional eighteen are counted as the four Vedas; the six Vedāṅgas—Śikṣā, Vyākaraṇa, Chandas, Nirukta, Jyotiṣa, and Kalpa; Mīmāṃsā; Nyāya; Dharmaśāstra; Purāṇa; and the four Upavedas—Āyurveda, Dhanurveda, Gāndharvaveda, and Arthaśāstra. If the Upavedas are not counted separately, one speaks instead of fourteen sciences; hence both expressions occur in traditional usage.
-
-By contrast, the **“three praised by the sleepless ones”** are the Mūlamantra of eight syllables, praised by the gods who are “unblinking,” together with the Dvaya-mantra and the Caramaśloka. The wording can be construed in more than one way, but the primary meaning is these three distinct treasures. Our Ācāryas, the founders and teachers of our siddhānta, have through their own insight and instruction bestowed upon us the capacity to select this incomparable state of essential knowledge without even glancing toward what is spiritually fruitless.
-
-This criticism of broad learning is not directed against scripture itself. It concerns a person who has no power to examine meanings, cannot distinguish essence from non-essence, or learns without living according to what has been understood. For one who does possess discriminative insight, the earlier rule **“take the essence from everywhere”** remains valid. Scriptural learning without realization and practice is compared to a useless appendage or burden.
-
-Two verses express the point:
-
-> *tat karma yan na bandhāya sā vidyā yā vimuktaye |*  
-> *āyāsāyāparaṃ karma vidyānyā śilpa-naipuṇam ||*
->
-> “That alone is true action which does not bind; that alone is knowledge which leads to liberation. Other action produces only toil; other learning merely gives skill in an art.”
-
-And:
-
-> *caturvedy api yo vipro vāsudevaṃ na vindati |*  
-> *veda-bhāra-bharākrāntaḥ sa vai brāhmaṇa-gardabhaḥ ||*
->
-> “Even a brāhmaṇa who has mastered the four Vedas, if he does not attain Vāsudeva, is merely crushed beneath the burden of the Vedas; he is like a brāhmaṇa-donkey carrying that load.”
-
-The first means that the action truly worthy of the name is that which leads away from bondage, and the knowledge truly excellent is that which contributes to liberation. All other labor, when severed from the supreme end, becomes mere exertion; all other learning becomes proficiency in a craft rather than the realization of the great human purpose. The second says that even enormous Vedic learning is spiritually barren if Vāsudeva is not known.
-
-The Mūlamantra, the Dvaya-mantra, the Caramaśloka, their profound harmony of meaning, and their contemplative practice are declared throughout scripture to be the most concentrated essence and to yield the supreme human end. Their greatness is praised by the nityasūris and the gods. More importantly for us, the great Pūrvācāryas—Nammāḻvār, Nāthamuni, Śrībhāṣyakāra, and others—have themselves embraced them as supremely worthy. Their acceptance by these great Bhagavatas adds still further glory. Through books and direct instruction they have graciously given us the capacity to receive this incomparable essence.
 
 Thus the Three Mysteries are the truly substantial wealth; other learning, when disconnected from their goal, is spiritually fruitless.
 
@@ -4161,388 +4543,9 @@ A person who has truly grasped the profound harmony and greatness of all three M
 > “Among thousands of people, some rare one strives for perfection; and among those who strive and become perfected, some rare one knows Me in truth.”
 
 If there exists such a great person who knows the inner harmony of the Three Mysteries, the author says that he regards **that person and his spiritual family—his disciples and their disciples—as his own *nāthas*, his masters**.
-
-The use of the word *nātha* and the inclusion of the disciples and grand-disciples also allows a deeper suggestion. Swami Nigamānta Mahādeśika appears to have in mind **Nāthamuni, Āḷavandār or Yāmunācārya, and Yatirāja Śrī Rāmānuja**. These great teachers were among the foremost exponents of the essence and sweetness of the Three Mysteries. The final three hymns of the *Guruparamparāsāra* likewise show the author’s profound reverence toward these three Ācāryas.
-
-The author elsewhere says:
-
-> **[Restored reading]:** *nāthena muninā tena bhaveyaṃ nāthavān aham* —  
-> “Through that sage Nātha, may I become one who truly possesses a master.”
-
-Thus it is reasonable to think that the phrase about the *nātha* with his spiritual retinue deliberately resonates with Nāthamuni.
-
-The closing gloss makes the interpretation explicit: **“If there is anyone in the world who has grasped the essence of these three, he is Nātha—Śrī Nāthamuni; ‘with his retinue’ means together with his disciple Yāmuneya and his disciple’s disciple Śrībhāṣyakāra.”** The author’s extraordinary reverence for all three is thereby manifested.
-
-It would have been enough merely to call them “masters,” but the deliberate addition of **“with the retinue” (*sayūdha*)** reveals that the lineage itself is being honored.
-
-**Śrīmate Nigamānta Mahādeśikāya namaḥ.**
-
-Thus end the Kannada *artha-tātparyas* called **Ācāryahṛdayānveṣiṇī**, composed by Tirunārāyaṇapuram Vijayarāghava Śarma, on the second chapter of the *Śrīmad Rahasyatrayasāra*, the **Sāra-niṣkarṣādhikāra**.
 </details>
 
 <details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
-
-**ततः सारनिष्कर्षाधिकार**
-
-श्रिये नमः।
-श्रीमते रामानुजाय नमः।  
-श्रीमते निगमान्तमहादेशिकाय नमः।  
-श्रीमते श्रीनिवासमहादेशिकाय नमः।
-
-> *śruti-patha-viparītaṃ kṣvela-kalpaṃ śrutau ca*  
-> *prakṛti-puruṣa-bhoga-prāpakāṃśaṃ na pathyam ...*  
-> **[श्लोक का शेष भाग आगे की व्याख्या के आधार पर पुनर्निर्मित किया गया है।]**
-
-इस अधिकार में लेखक यह विचार करते हैं कि मुमुक्षु के लिए शास्त्र का कौन-सा अंश वास्तविक सार है, और इसी के द्वारा वर्तमान ग्रन्थ का प्रयोजन और महत्त्व प्रकट करते हैं।
-
-**“श्रुति-पथ के विपरीत”** का अर्थ है वैदिक मार्ग के विरुद्ध सब कुछ—जैसे चार्वाक, जैन और बौद्ध आदि अवैदिक दर्शनों के मत, तथा वेद को स्वीकार करने का दावा करते हुए उसके वास्तविक अभिप्राय के विरुद्ध अर्थ आरोपित करने वाले *कुदृष्टियों* की व्याख्याएँ। ऐसी शिक्षाएँ **“विष के समान”** हैं। इसमें श्रुति-विहित आचरण के विरुद्ध व्यवहार भी आ सकता है—जैसे अपने *वर्ण* और *आश्रम* के अनुरूप नित्य और नैमित्तिक कर्तव्यों की उपेक्षा। ऐसा विचलन भी विष के समान हानिकारक है।
-
-आरम्भिक श्लोक का उत्तरार्ध इस प्रकार आगे बढ़ता है:
-
-> **[आगे के पाठ से पुनर्निर्मित अर्थ]:** “अतः पुनः-पुनः मृत्यु से भयभीत आर्यजन यहाँ उपनिषद्-रूप अमृतसागर में, विद्वानों द्वारा सुरक्षित और गूढ़ रूप से रखे गए परम सार की खोज करते हैं।”
-
-**“विष के समान”** का अभिप्राय यह है कि ये मिथ्या शिक्षाएँ साधक के कल्याण के लिए हानिकारक हैं, चाहे वे कुछ लोगों को आकर्षक ही क्यों न लगें। बाह्य या विकृत मतों के ग्रन्थों का अध्ययन भी, यदि दृढ़ विवेक के बिना किया जाए, गंभीर संकट का कारण बन सकता है।
-
-**“श्रुति के भीतर भी”** ये शब्द एक और भेद प्रस्तुत करते हैं। सम्पूर्ण वेद प्रमाण है, किन्तु प्रत्येक वैदिक भाग मुमुक्षु को वही अन्तिम लक्ष्य नहीं देता जिसकी वह खोज करता है। एक भाग **प्रकृति** के भोग—इस लोक की समृद्धि, स्वर्ग, ब्रह्मलोक और अन्य सशर्त अवस्थाएँ—प्रदान करता है। दूसरा भाग **पुरुष** के भोग, अर्थात् केवल अपने आत्मस्वरूप के पृथक् अनुभव (*कैवल्य*) की प्राप्ति कराता है। भगवान् की प्राप्ति और पुनर्जन्म से पूर्ण मुक्ति चाहने वाले के लिए अन्तिम लक्ष्य के रूप में इनमें से कोई भी हितकर नहीं है।
-
-**प्रकृति-भोग-प्रापक अंश** वह वैदिक शिक्षा है जो इहलोक, स्वर्ग अथवा ब्रह्मलोक के सुखों की प्राप्ति कराती है। **पुरुष-भोग-प्रापक अंश** वह है जो अपने आत्मस्वरूप के पृथक् अनुभव की प्राप्ति कराता है। परमपुरुषार्थ चाहने वाले मुमुक्षु के लिए इनमें से कोई भी अन्तिम **पथ्य**, अर्थात् आध्यात्मिक आरोग्य प्रदान करने वाला अंश, नहीं है।
-
-तो वास्तव में पथ्य अंश को कौन ग्रहण करता है? **मृत्यु से भयभीत आर्यजन**—अर्थात् ऐसे साधक जो केवल शारीरिक मृत्यु से नहीं, संसार की पुनरावृत्ति से भयभीत हैं और फिर कभी जन्म न लेने की आकांक्षा रखते हैं—श्रुति के भीतर ही खोज करते हैं। वहाँ वे उपनिषद् नामक अमृतसागर से **परम सार** प्राप्त करते हैं, जिसे ज्ञानी पूर्वाचार्यों ने सुरक्षित रखा है। वही परम सार *प्रपत्ति* का उपदेश और रहस्यत्रय में संकलित शास्त्रीय अंश है।
-
-पूर्वाधिकार में बताया गया था कि किसी छोटे-से पुण्यनिमित्त से भगवान् की कृपादृष्टि जीव पर पड़ती है; सत्त्व की वृद्धि होती है; फिर शुद्ध जनों का संग, सदाचार्य-प्राप्ति, ज्ञान, शरणागति, भगवत्प्राप्ति और अन्ततः दिव्य कैङ्कर्य मिलता है। वर्तमान अधिकार अधिक व्यवहारिक प्रश्न पूछता है। शास्त्र अनन्त-विस्तृत हैं, मनुष्यजीवन अत्यल्प है और विघ्न असंख्य हैं। अतः विवेकी साधक को सर्वाधिक आवश्यक विषय का निर्णय करके गुरु के अधीन उसी को अपने अध्ययन का प्रधान विषय बनाना चाहिए।
-
-इसी कारण यह अधिकार शिक्षाओं को पाँच वर्गों में विभाजित करता है:
-
-1. **असार** — जिसमें वास्तविक सार नहीं;
-2. **अल्पसार** — जिसमें अत्यल्प अथवा निम्न मूल्य है;
-3. **सार** — अपेक्षाकृत महत्त्वपूर्ण;
-4. **सारतर** — उससे भी अधिक महत्त्वपूर्ण;
-5. **सारतम** — सर्वोच्च और सर्वाधिक आवश्यक सार।
-
-इनमें केवल *सारतम* ही मुमुक्षु के लिए परम रूप से ग्रहणीय है, और पूर्वाचार्यों ने उसी को अत्यन्त सावधानी से एकत्र और सुरक्षित रखा।
-
-जानने योग्य मुख्य तत्त्वों में परब्रह्म का वास्तविक स्वरूप और उनकी प्राप्ति का उपाय हैं। केवल प्रत्यक्ष और अनुमान से उनकी स्थापना नहीं की जा सकती। अतः इस प्रसंग में शास्त्र—विशेषतः श्रुति—निर्णायक प्रमाण बनता है।
-
-जो वेद को सर्वथा अस्वीकार करते हैं—चार्वाक, जैन, बौद्ध आदि—उन्हें मार्गदर्शक स्वीकार नहीं किया जा सकता। उसी प्रकार वे लोग भी ग्राह्य नहीं जो वेद को मानने का दावा करते हुए उसके वास्तविक अभिप्राय के विरुद्ध अर्थ आरोपित करते हैं—कुछ सांख्य, भाट्ट, प्राभाकर, मायावादी, यादवप्रकाश के अनुयायी और अन्य *कुदृष्टि*। **“श्रुति-पथ के विपरीत और विष के समान”** वाक्य इन्हीं मतों को सूचित करता है। वे परमकल्याण के विषय में भ्रम उत्पन्न करते हैं, अतः उनका अनुसरण नहीं करना चाहिए।
-
-यहाँ समुद्रमन्थन की उपमा दी गई है। स्वयं वेद को अगाध महासागर समझें। जैसे देवताओं ने समुद्रमन्थन के बाद हानिकारक पदार्थ त्यागकर अमृत को ग्रहण किया, वैसे ही हमारे पूर्वाचार्यों ने—जो स्वयं “ज्ञानी” थे—श्रुति से उपनिषदों को चुना, जो परब्रह्म का प्रकाश करने वाला अमृततुल्य अंश है। फिर उन्होंने इस विस्तृत उपनिषद्-संग्रह को भी अमृतसागर मानकर उससे सर्वोच्च सार का पुनः निष्कर्षण किया।
-
-समुद्रमन्थन से प्रथम निकला पदार्थ वासुकि से उत्पन्न भयंकर विष था। उपमा में वह विष विकृत मतों द्वारा वेद की गलत व्याख्याओं के अनुरूप है। प्रसिद्ध वचन **“वेद अल्पश्रुत पुरुष से डरता है और सोचता है—‘यह मेरा विकृत अर्थ करेगा’”** चेतावनी देता है कि अपर्याप्त ज्ञान वाला व्यक्ति जब शास्त्र-व्याख्या करने बैठता है तो संसार के लिए हानिकारक हो सकता है। यदि वैदिक प्रामाण्य का दुरुपयोग करने वाला मत इस प्रकार विषतुल्य है, तो वेद को पूरी तरह अस्वीकार करने वाले मत उससे श्रेष्ठ तो नहीं ही हैं।
-
-गीता भी चेतावनी देती है: **“कर्म में आसक्त अज्ञानी लोगों की बुद्धि में भेद न उत्पन्न करे”** (*na buddhi-bhedaṃ janayed ajñānāṃ karma-saṅginām*, 3.26)। जो स्वयं अज्ञान से आच्छादित है और सदाचार्य के उचित अनुशासन को प्राप्त नहीं हुआ, उसे दूसरों को उपदेश देने का साहस नहीं करना चाहिए, क्योंकि उससे उनका भ्रम और बढ़ सकता है। स्वयं भ्रमित रहना ही दोष है; दूसरों को भ्रमित करना उससे भी बड़ा दोष है।
-
-श्रुति में ऐसे अंश भी हैं जो इसी जीवन में सामान्य सुख प्रदान करते हैं। ऐसे फल केवल **अल्पसार** हैं, क्योंकि वे सुख दुःख से मिश्रित हैं और मोक्ष की इच्छा रखने वाले के योग्य नहीं।
-
-अन्य वैदिक भाग इन्द्रलोक, ब्रह्मलोक तथा अन्य दिव्य लोकों की प्राप्ति कराते हैं। ये सुख सामान्य सांसारिक दुःख से अपेक्षाकृत सूक्ष्म और कम मिश्रित हो सकते हैं, किन्तु वे अनित्य हैं। शास्त्र कहता है: **“उनका पुण्य क्षीण होने पर वे मर्त्यलोक में प्रवेश करते हैं।”** सांसारिक सुख से श्रेष्ठ होने के कारण इन्हें **सार** कहा जा सकता है, किन्तु संसार में पुनरागमन पर समाप्त होने के कारण मुमुक्षु के लिए ये अभी भी परम पथ्य नहीं हैं। इन दोनों स्तरों को **“प्रकृति-भोग-प्रापक अंश”** के अन्तर्गत रखा गया है।
-
-श्रुति का एक और भाग इच्छुक साधकों को **कैवल्य**, अर्थात् आत्मा का पृथक् अनुभव, सिखाता है। चूँकि इस अवस्था से सामान्य भौतिक संसार में पुनरागमन नहीं होता, यह स्वर्गभोग से श्रेष्ठ है और **सारतर**, “अधिक सारयुक्त,” कहलाता है। यह संसार-मुक्ति की रुचि भी जगा सकता है। फिर भी आत्मा के पृथक् अनुभव का आनन्द भगवद्साक्षात्कार और भगवत्कैङ्कर्यरूप मोक्षानन्द के समान नहीं है। इसलिए भगवान् की इच्छा रखने वाले साधक के लिए यह भी अन्तिम पथ्य नहीं। इसी कारण श्लोक कहता है कि **“पुरुष-भोग-प्रापक अंश”** भी अभिलषित परमलक्ष्य नहीं है।
-
-उपरोक्त तीन वर्ग—इहलौकिक सुख, स्वर्गीय सुख और पृथक् आत्मानुभव—क्षीरसागर से निकली विभिन्न गौण निधियों के समान समझे जा सकते हैं, जैसे पारिजात, कल्पवृक्ष, कामधेनु आदि। इनका कुछ मूल्य है, किन्तु ये परम अमृत नहीं हैं।
-
-तो वास्तविक **पथ्य**, अर्थात् आध्यात्मिक स्वास्थ्य देने वाला विषय, क्या है? वह उपनिषद्-शिक्षा जो परब्रह्म का स्वरूप, उनके कल्याणगुण, उनकी प्राप्ति का उपाय और उनकी प्राप्ति के फलरूप निरतिशय आनन्द का प्रकाश करती है। जैसे देवताओं का प्रधान लक्ष्य अमृत था, वैसे ही पुनर्जन्म से भयभीत साधक का उचित लक्ष्य यही शिक्षा है।
-
-**आर्य** पद हमारे श्रेष्ठ आचार्यों का द्योतक है, जो पाप और प्रत्येक निन्दनीय गुण से दूर हैं और इसलिए परम पूज्य हैं। यह तथ्य कि ऐसी शिक्षा पूर्वाचार्यों द्वारा सुरक्षित रखी गई, उसकी विशेष उत्कृष्टता को स्वयं सिद्ध करता है। श्रीभाष्यकार भी सत्य को पूर्वाचार्य-संरक्षित बतलाते हैं।
-
-फिर भी उपनिषद् अत्यन्त विस्तृत हैं। उन्हें भी अमृतसागर कहा जा सकता है। इस अमृतसागर से पूर्वाचार्यों ने सर्वाधिक सघन सार निकाला। जैसे समुद्रमन्थन से प्रकट श्रीमहालक्ष्मी अन्य सभी रत्नों से श्रेष्ठ हुईं, क्योंकि उन्होंने परमपुरुष को प्राप्त किया, उन्हें परमप्रिय हुईं और समस्त देवताओं का उत्थान करती हैं, उसी प्रकार उपनिषद्-सागर में **रहस्यत्रय** का उपदेश *सारतम* है। वह जीव को भगवान् के विशेष प्रियत्व तक ले जाता है और परम सम्बन्ध, उपाय और उपेय का प्रकाश करता है।
-
-हमारे आचार्यों ने उपनिषदों में इस परम सार को खोजकर सुरक्षित रखा। टीका उनके कार्य की तुलना श्रीमन्नारायण के पीताम्बर को हटाकर मानो उसके भीतर गूढ़ रूप से स्थित महालक्ष्मी को प्रकट करने से करती है। अपने ज्ञानदीप से पूर्वाचार्यों ने रहस्यत्रय के अर्थों को स्पष्ट दृष्टिगोचर किया।
-
-जो व्यक्ति शुद्ध सांसारिक सुख, स्वर्ग, पृथक् आत्मानुभव या अन्य सीमित लक्ष्यों की इच्छा करते हैं, वे उनके अनुरूप शास्त्रीय भागों की खोज कर सकते हैं। किन्तु परमेश्वर की प्राप्ति चाहने वाले मुमुक्षु को प्रधान रूप से रहस्यत्रय का ही आदरपूर्वक ग्रहण करना चाहिए।
-
-**रहस्यत्रय ही परम सार क्यों हैं**
-
-**तिरुमन्त्र**, अर्थात् मूलमन्त्र, अपने आठ अक्षरों में आत्मस्वरूप जानने के लिए आवश्यक सम्पूर्ण शिक्षा को समाहित करता है। एक परम्परागत वचन का भाव है: **“यह सब आठ अक्षरों में समाहित है।”** उसका अर्थ इतना व्यापक है कि उसे समझने वाला जीव भगवान् पर अपनी मूल परतन्त्रता और अन्यत्र विस्तार से व्यक्त मूल तत्त्वों को समझ लेता है।
-
-**चरमश्लोक** एकमात्र निर्णायक उपाय को स्थापित करता है। भगवान् स्वयं कहते हैं:
-
-> *sarva-dharmān parityajya mām ekaṃ śaraṇaṃ vraja* —  
-> “सभी अन्य उपायों का परित्याग कर केवल मेरी शरण में आओ।”
-
-उस एक विहित उपाय को ग्रहण करने से सभी आवश्यक साधनों का फल सिद्ध हो जाता है। स्वामी देशिक आगे एक श्लोक में इस शिक्षा का सार इस अर्थ में देते हैं: **[पुनर्निर्मित पाठ] “जिस कठिन फलदायक साधन को कोई व्यक्ति असम्भव समझकर शोक करे, उस शरणागत के लिए मैं स्वयं उन सब फलों को सिद्ध करने वाला उपाय बनता हूँ।”** यही चरमश्लोक का संक्षिप्त अभिप्राय है।
-
-टीका में उद्धृत कठ आदि परम्पराओं के अनुसार **द्वयमन्त्र** में ऐसी शक्ति है कि अभिप्रेत भाव के साथ उसका एक बार भी सम्यक् उच्चारण व्यक्ति को *कृतकृत्य*—अर्थात् जो करना था वह कर चुका—बना देता है और उसे निरतिशय आनन्द सहित दिव्य कैङ्कर्य की ओर ले जाता है।
-
-इन्हीं कारणों से रहस्यत्रय साधक के आदरपूर्ण मनन के सर्वाधिक योग्य विषय हैं। मूलमन्त्र में केवल आठ अक्षर हैं, फिर भी उसके अर्थों का विस्तार अनेक अन्य मन्त्रों में व्यक्त प्रमुख अभिप्रायों को समेटता है। **“सब कुछ आठ अक्षरों में है”** कथन इसी पूर्णता को बताने के लिए है।
-
-इस चर्चा में टीका द्वय से पहले चरमश्लोक का उल्लेख करती है, क्योंकि पहले करने योग्य निर्णायक कर्म की आधिकारिक आज्ञा बताना और उसके बाद उस शरणागति से प्रवाहित होने वाले मन्त्र-जप एवं अनुसंधान का विवेचन करना स्वाभाविक है।
-
-द्वय की शक्ति इस प्रकार वर्णित है: उसका एक सम्यक् उच्चारण साधक को *कृतकृत्य* कर सकता है और भगवान् के निरतिशय आनन्द तथा कैङ्कर्य तक ले जाने वाला मार्ग प्रदान कर सकता है। उद्धृत श्रुति का भाव है: **“एक बार उसका उच्चारण करने से मनुष्य संसार को पार करने वाला बनता है।”**
-
-**“केवल रहस्यत्रय”** में आया नियामक अव्यय यह बताता है कि मुमुक्षु के लिए इन तीनों के अन्तरंग अर्थों का विस्तृत ज्ञान ही प्रधान आवश्यकता है। लक्ष्य की प्राप्ति से पहले हर अन्य मन्त्र में प्रावीण्य अनिवार्य नहीं। **कृतकृत्य** वह है जिसने भगवत्प्राप्ति के लिए आवश्यक निर्णायक कर्तव्य पूरा कर लिया है और जिसे अब किसी अन्य स्वतन्त्र मुक्तिदायक साधन की खोज करने की आवश्यकता नहीं।
-
-इसका अर्थ यह नहीं कि सम्पूर्ण वेद निरुपयोगी है। आशय केवल यह है कि मोक्षार्थी के लिए उसके प्रत्येक भाग की व्यवहारिक आवश्यकता समान नहीं। इसी आपत्ति के उत्तर में ग्रन्थ एक और सार-वचन देता है:
-
-> **[पुनर्निर्मित पाठ]:**  
-> *asāram alpa-sāraṃ ca sāraṃ sārataraṃ tyajet |*  
-> *bhajet sāratamaṃ śāstre ratnākara ivāmṛtam ||*
->
-> “असार, अल्पसार, सार और सारतर को छोड़कर शास्त्र में सारतम का ही ग्रहण करे, जैसे रत्नाकर में अमृत की खोज की जाती है।”
-
-विवेकी व्यक्ति समुद्र को इसलिए अस्वीकार नहीं करता कि उसमें रेत, जलचर और असंख्य पत्थर हैं; वह उसकी सर्वाधिक मूल्यवान् निधि खोजता है। उसी प्रकार शास्त्र का परम आवश्यक अंश पहचानकर ग्रहण करना चाहिए।
-
-शास्त्र स्वयं शास्त्र-प्रमाण की अनिवार्यता सिखाता है। टीका निम्नार्थक वचनों को उद्धृत करती है:
-
-> **“शास्त्र के द्वारा जनार्दन को जानो।”**  
-> **“अतः क्या करना चाहिए और क्या नहीं, इसका निर्णय करने में शास्त्र ही तुम्हारा प्रमाण है।”**  
-> **“जो शब्दब्रह्म में दृढ़तापूर्वक प्रतिष्ठित है, वह परब्रह्म को प्राप्त करता है।”**
-
-पहले वचन का अर्थ है कि शास्त्र के द्वारा मनुष्य शुद्ध होकर *भक्ति* ग्रहण करता है और जनार्दन को जानता अथवा साक्षात् करता है। दूसरा वचन कर्तव्य और निषेध के निर्णय में शास्त्र को मानदण्ड ठहराता है। तीसरा बताता है कि जो “शब्दब्रह्म” अर्थात् वेद में सम्यक् प्रवेश कर उसके अर्थ में दृढ़ होता है, वह परब्रह्म को प्राप्त करता है। महाभारत का भी प्रमाण दिया गया है कि वेद लोकों के प्रमाण हैं, उन्हें त्यागना नहीं चाहिए; शब्दब्रह्म और परब्रह्म दोनों को जानना चाहिए, और जो पहले में प्रतिष्ठित होता है वह दूसरे को प्राप्त करता है।
-
-**शास्त्र** शब्द का मूल अर्थ शासन अथवा उपदेश है; उसमें विधि और निषेध—“यह करना है” और “यह नहीं करना है”—दोनों होते हैं। ऐसे प्रमाणों में वेद और उपनिषद् सर्वोच्च प्रामाण्य रखते हैं। प्रत्यक्ष परब्रह्म का वास्तविक स्वरूप अथवा उन्हें प्राप्त करने वाले अतीन्द्रिय उपाय नहीं दिखा सकता; सामान्य अनुमान और तर्क भी उन्हें स्वतन्त्र रूप से सिद्ध नहीं कर सकते। इसलिए *श्रीभाष्य* शास्त्राधार से रहित केवल तर्क का खण्डन करता है और आग्रह करता है कि युक्ति श्रुति पर आधारित होनी चाहिए। शास्त्र यह भी कहता है कि परमब्रह्म “शब्दब्रह्म” के द्वारा जाना जाता है।
-
-अतः निर्दोष स्रोत से प्राप्त, सामान्य प्रत्यक्ष से परे विषयों का उपदेश करने वाली वैदिक शिक्षा यहाँ मुख्य प्रमाण है। फिर भी, यदि सम्पूर्ण वेद प्रमाण है, तो किसी एक भाग को *सारतम* क्यों माना जाए? इसका उत्तर पुनः मनुष्य की सीमितता और पुरुषार्थों की श्रेणी में निहित है।
-
-एक उद्धृत श्लोक कहता है:
-
-> *ananta-pāraṃ bahu veditavyam alpaś ca kālo bahavaś ca vighnāḥ |*  
-> *yat sāra-bhūtaṃ tad upāsitavyaṃ haṃso yathā kṣīram ivāmbu-miśram ||*
->
-> **[पुनर्निर्मित पाठ]:** “जानने योग्य विषय अनन्त और विशाल है; काल अल्प है और विघ्न अनेक हैं। अतः सारभूत वस्तु का ही सेवन करना चाहिए, जैसे हंस जलमिश्रित दूध में से दूध ग्रहण करता है।”
-
-शास्त्र **अनन्तपार** है—इतना विशाल कि उसका पार निश्चित नहीं किया जा सकता। जानने योग्य सामग्री विपुल है। इसके विपरीत मनुष्यजीवन अल्प है: बाल्यावस्था, निद्रा, भोजन, यात्रा, जीविका और असंख्य आवश्यकताएँ उसका अधिकांश समय ले लेती हैं। इसके अतिरिक्त, जैसा कहा जाता है, **“परम श्रेय के मार्ग में विघ्न अनेक हैं।”** इसलिए ज्ञानी साधक को सार को ग्रहण करना चाहिए।
-
-इस उपमा में “सार” अन्ततः **निरपेक्ष परम सार**, अर्थात् *सारतम*, के अर्थ में समझना चाहिए, क्योंकि प्रसंग केवल अपेक्षाकृत उत्तम वस्तु खोजने का नहीं, बल्कि सर्वोच्च मुक्तिदायक शिक्षा खोजने का है।
-
-अब ग्रन्थ ठोस रूप से बताता है कि क्या असार और निम्न सार-श्रेणियों में आता है। वह **बाह्य और कुदृष्टि दर्शनों** से आरम्भ करता है। प्रतिलेख में एक परम्परागत गणना के अनुसार अवैदिक और *कुदृष्टि* प्रणालियों की संख्या यहाँ कुल सोलह बताई गई है। उनका परीक्षण प्रशंसा के लिए नहीं, बल्कि यह दिखाने के लिए है कि वे वैदिक सार नहीं हैं।
-
-**असार के रूप में वर्गीकृत दर्शन**
-
-**1. लोकायत अथवा चार्वाक**
-
-परम्परा के अनुसार लोकायत अथवा चार्वाक मत असुरों को मोहित करने के लिए बृहस्पति द्वारा उपदिष्ट माना गया है। इस मत के अनुसार शरीर चार तत्त्वों—पृथ्वी, जल, अग्नि और वायु—के संयोग से बनता है, और उसी शरीर में चेतना वैसे उत्पन्न होती है जैसे मदिरा के किण्वन से मादक शक्ति उत्पन्न होती है। अतः चेतना शरीर से भिन्न किसी नित्य आत्मा का धर्म नहीं; शरीर ही आत्मा है।
-
-चार्वाक के अनुसार देही द्वारा अनुभव किए जाने वाले सुख और दुःख ही स्वर्ग और नरक हैं। उनके पीछे किसी अदृश्य नैतिक कारण को मानने की आवश्यकता नहीं; वे स्वभावतः उत्पन्न होते हैं। इसी से प्रसिद्ध धारणा है: **“जब तक जीवित रहो, सुखपूर्वक जीओ।”** कोई प्राणी मृत्यु से बचता नहीं। एक बार शरीर भस्म हो गया, तो वह फिर कैसे लौटेगा?
-
-आयु बढ़ने पर तत्त्वों का सामर्थ्य और अनुपात घटते हैं, इसलिए चेतना भी क्षीण होती है और मृत्यु पर समाप्त हो जाती है। चूँकि यह दर्शन केवल प्रत्यक्ष को प्रमाण मानता है, वह अदृश्य जीवात्मा, परमात्मा, वैकुण्ठ, स्वर्ग, नरक और अन्य अप्रत्यक्ष सत्ताओं को स्वीकार नहीं करता। *लोकायत* नाम की व्याख्या ऐसे मत के रूप में की जाती है जो सामान्य लोक में प्रचलित और प्रत्यक्ष वस्तुओं को ही मानता है। इस दृष्टि में मुक्ति केवल मृत्यु है। किसी शास्त्रीय ज्ञान अथवा विशेष मुक्तिसाधन की आवश्यकता नहीं। यही चार्वाक मत है।
-
-**2. जैन मत**
-
-जैन मत के अनुसार सभी वस्तुओं के विषय में सात प्रकार की भङ्गी (*सप्तभङ्गी*) से कथन किया जा सकता है:
-
-1. *syād asti* — किसी दृष्टि से यह है;
-2. *syān nāsti* — किसी दृष्टि से यह नहीं है;
-3. *syād asti nāsti* — किसी दृष्टि से यह है और नहीं भी है;
-4. *syād avaktavyam* — किसी दृष्टि से यह अवक्तव्य है;
-5. *syād asti cāvaktavyam* — किसी दृष्टि से यह है और अवक्तव्य भी है;
-6. *syān nāsti cāvaktavyam* — किसी दृष्टि से यह नहीं है और अवक्तव्य है;
-7. *syād asti ca nāsti cāvaktavyam* — किसी दृष्टि से यह है, नहीं है, और अवक्तव्य भी है।
-
-इस प्रकार अस्तित्व का कथन किसी दृष्टि से, नास्तित्व का कथन भी किसी दृष्टि से होता है, और वही वस्तु भिन्न काल, दशा या अपेक्षा से अलग-अलग प्रकार से कही जा सकती है। फलतः वे जगत् को नित्य-अनित्य, भिन्न-अभिन्न, सत्-असत्—इन संयुक्त रूपों से वर्णित करते हैं।
-
-वे मानते हैं कि कर्मानुसार शरीर मिलता है और जीवात्मा जिस शरीर में रहता है उतना ही बड़ा होता है। छोटे शरीर में वह संकुचित और बड़े शरीर में विस्तृत होता है—जैसे चींटी के शरीर में छोटा और हाथी के शरीर में बड़ा।
-
-उनका धार्मिक अनुशासन अहिंसा पर विशेष बल देता है। अन्धकार में जीवों को हानि हो सकती है, इसलिए वे सायंकाल का भोजन रात होने से पहले समाप्त कर लेते हैं। कुछ संन्यासी नग्न रहते हैं, इन्द्रियों को संयमित करते हैं, पात्र के स्थान पर हाथ में भोजन लेते हैं, मौन रखते हैं और अपने बाल तक उखाड़ते हैं। ऐसी विरक्ति और आत्मज्ञान से मुक्ति उत्पन्न होती है, ऐसा उनका मत है। मुक्ति आत्मा का भौतिक प्रकृति से सम्बन्ध हटना और सांसारिक अवस्था के ऊपर आरोहण है।
-
-**3–6. चार बौद्ध मत**
-
-यहाँ बौद्ध दर्शनों को चार भागों में बाँटा गया है: **वैभाषिक, सौत्रान्तिक, योगाचार और माध्यमिक**।
-
-**वैभाषिक**
-
-वैभाषिक के अनुसार संसार के बाह्य पदार्थ पृथ्वी, जल, अग्नि और वायु के परमाणुओं के समूह से उत्पन्न होते हैं। बाह्य वस्तुएँ वास्तविक हैं और प्रत्यक्ष तथा अनुमान दोनों से सिद्ध की जा सकती हैं। शरीर, इन्द्रियाँ और उनके विषय इन्हीं परमाणुसंयोजनों से उत्पन्न होते हैं।
-
-जिसे सामान्यतः “आत्मा” कहा जाता है वह अलग नित्य द्रव्य नहीं है। वह ग्रहण-शक्ति रखने वाले ज्ञानों का प्रवाह अथवा सन्तति है। सभी व्यवहार इसी चेतना-धारा से होते हैं। बाह्य पदार्थ और प्रत्येक ज्ञान—दोनों क्षणिक हैं। उन्हें स्थायी मानना बन्धन है; उनकी क्षणिकता का ज्ञान मुक्ति है।
-
-**सौत्रान्तिक**
-
-सौत्रान्तिक वैभाषिक से केवल आंशिक रूप से भिन्न है। वह भी बाह्य पदार्थों को स्वीकार करता है, किन्तु यह नहीं मानता कि वे सीधे प्रत्यक्ष होते हैं। उनका अनुमान ज्ञान से किया जाता है। जब घट ज्ञान उत्पन्न करता है, तो वह अपना आकार ज्ञान में अंकित कर उसी क्षण नष्ट हो जाता है; तत्काल उपस्थित वस्तु ज्ञान है, जबकि बाह्य घट का अस्तित्व उस ज्ञान के कारण के रूप में अनुमानित किया जाता है।
-
-बाह्य पदार्थ और ज्ञान—दोनों क्षणभङ्गुर हैं। निरन्तर बने रहने वाले पदार्थ का आभास क्षणिक ज्ञानों की सतत शृंखला से समझाया जाता है। ज्ञान में भिन्नता उसके पीछे अनुमानित बाह्य कारणों की भिन्नता से सम्बद्ध मानी जाती है।
-
-**योगाचार**
-
-योगाचार बाह्य पदार्थों की स्वतन्त्र वास्तविकता अस्वीकार करता है और केवल विज्ञान अथवा ज्ञान को वास्तविक मानता है। पृथक् द्रव्य रूप ज्ञाता, ज्ञेय-वस्तुएँ और बाह्य माने जाने वाला जगत्—ये सब भ्रान्ति के उत्पाद हैं। सौत्रान्तिक के विपरीत योगाचार ज्ञान की विविधता को बाह्य वस्तुओं की विविधता से नहीं समझाता।
-
-यह विविधता ज्ञानप्रवाह में स्थित **वासना** से उत्पन्न होती है। क्षणिक ज्ञान एक के बाद एक उत्पन्न होते हैं। घट-ज्ञान से उसके पार्श्व और अंगों के ज्ञान उत्पन्न होते हैं, उनसे आगे अन्य ज्ञान—इस प्रकार कारण-शृंखला बनती है। भीतर ही उत्पन्न यह सतत प्रवाह अनुभव को समझाने के लिए पर्याप्त है। ज्ञान का किसी रूप अथवा विषय के साथ प्रकट होना आवश्यक है; सर्वथा निराकार ज्ञान किसी वस्तु को प्रकाशित नहीं कर सकता। इसलिए योगाचार कहता है कि ज्ञान में प्रकट आकारों को समझाने के लिए ज्ञान के बाहर स्वतन्त्र वस्तुओं की कल्पना आवश्यक नहीं।
-
-जब एक ज्ञान को “घट” और दूसरे को “पट” कहा जाता है, तो ये भेद स्वयं ज्ञान के भीतर ही घटित होते हैं। उनके अनुरूप स्वतंत्र बाह्य द्रव्यों की कल्पना अनावश्यक है। अन्ततः केवल विज्ञान वास्तविक है; बाह्य वस्तुओं की अनेकता भ्रान्तिजन्य आभास है।
-
-**माध्यमिक**
-
-माध्यमिक को यहाँ बौद्ध विचार की चरम स्थिति के रूप में प्रस्तुत किया गया है। योगाचार ने बाह्य वस्तुओं को नकारकर ज्ञान को अन्तिम सत्य रखा था; माध्यमिक ज्ञान को भी शून्य कहता है। ज्ञाता, ज्ञान और ज्ञेय—तीनों अन्ततः शून्य हैं।
-
-क्षणिकवाद आदि पूर्व बौद्ध शिक्षाओं को इस दृष्टि से शिष्यों की क्षमता के अनुसार दी गई प्रारम्भिक अवस्थाएँ माना जाता है, जो उन्हें क्रमशः शून्यता के अन्तिम बोध तक पहुँचाती हैं।
-
-माध्यमिक पहले से विद्यमान वस्तु से उत्पत्ति, अविद्यमान से उत्पत्ति, दोनों से उत्पत्ति अथवा किसी से भी नहीं—इन सब विकल्पों का खण्डन करता है। यदि कार्य पहले से विद्यमान है, तो उसे पुनः उत्पन्न करना निरर्थक है। यदि वह सर्वथा अविद्यमान है, तो उसके उत्पन्न होने का कोई आधार नहीं। यदि वह एक साथ विद्यमान और अविद्यमान है, तो विरोध उत्पन्न होता है—एक ही वस्तु दोनों कैसे हो सकती है? यदि वह नष्ट होकर फिर विद्यमान कही जाए, तो उसका पूर्वस्वरूप पहले ही नष्ट हो चुका है। शेष विकल्पों पर भी इसी प्रकार आपत्तियाँ की जाती हैं।
-
-अतः उत्पत्ति, विनाश और अन्य सभी प्रक्रियाएँ भ्रान्ति-आश्रित प्रतीतियाँ बताई जाती हैं। जिन वस्तुओं की कल्पना की गई है वे स्वयं शशशृङ्ग के समान असार हैं, इसलिए सब “शून्य” है। सर्वशून्यता का ज्ञान मुक्ति माना जाता है। इस प्रकार बौद्ध मतों को क्रमशः उस सिद्धान्त की ओर बढ़ते हुए बताया गया है कि सब कुछ शून्य है।
-
-**7–8. न्याय और वैशेषिक**
-
-तार्किक दर्शनों के दो मुख्य प्रकार हैं—गौतम के अनुयायी **नैयायिक** और कणाद के अनुयायी **वैशेषिक**। गौतम को अक्षपाद भी कहा जाता है। कणाद के विषय में परम्परागत कथा है कि वे परमाणुवाद के प्रति इतने आसक्त थे कि मृत्यु के समय परमेश्वर का नाम लेने के स्थान पर “परमाणु, परमाणु, परमाणु” कहते रहे।
-
-दोनों दर्शन मानते हैं कि चार प्रकार के परमाणु—पृथ्वी, जल, अग्नि और वायु—जगत् के उपादान कारण हैं। अनुमान से सिद्ध एक ईश्वर को निमित्त कारण स्वीकार किया जाता है। वर्तमान टीका इस सिद्धान्त के विस्तार को त्रुटिपूर्ण मानती है, यद्यपि यह स्वीकार करती है कि अद्वैत के विपरीत ये दर्शन जीवात्मा और परमात्मा के बीच वास्तविक भेद मानते हैं।
-
-वे जीवात्मा को अणु नहीं मानते; परमात्मा की तरह उसे सर्वव्यापी मानते हैं। उत्पन्न जगत् को वे उसके उपादान कारण से भिन्न मानते हैं और कारण-कार्य के विशिष्टाद्वैत-सिद्धान्त को स्वीकार नहीं करते।
-
-जीवात्मा अनादि कर्म से बँधा है। अपने शास्त्रों में विहित कर्म ईश्वर की प्रसन्नता के लिए करने और उनका ध्यान करने से अन्ततः सुख, दुःख तथा उनसे जुड़े ज्ञानों का नाश होता है। मुक्ति को **इक्कीस प्रकार के दुःखों के नाश** के रूप में परिभाषित किया जाता है।
-
-इन इक्कीस की गणना इस प्रकार है: शरीर; मन सहित छह इन्द्रिय-करण; छह प्रकार के इन्द्रिय-विषय; उनसे सम्बद्ध छह ज्ञान; सुख; और दुःख। सुख को भी हटाए जाने वाले तत्त्वों में गिना जाता है क्योंकि वह दुःख से सम्बद्ध रहता है। इनके पूर्ण निवृत्त होने पर मुक्त दशा पत्थर की जड़ता के समान होती है; सुख-दुःख के अभाव को वे मोक्ष कहते हैं।
-
-न्याय और वैशेषिक पृथक्-पृथक् आत्माओं की सत्ता, अनुमान से सिद्ध ईश्वर को निमित्त कारण मानने, उपासना-मार्ग और अन्तिम मोक्ष की पाषाण-सदृश अवस्था—इन बातों में सहमत हैं। फिर भी कुछ भेद हैं। नैयायिक उपमान को पृथक् प्रमाण मानते हैं, वैशेषिक कम स्वतन्त्र प्रमाण गिनते हैं। नैयायिक कुछ भेदों को स्थूल पदार्थों के स्तर पर उत्पन्न मानते हैं, जबकि वैशेषिक उनका प्रथम आधार परमाणुओं में और फिर उनसे बने बड़े द्रव्यों में मानते हैं।
-
-**9. पाशुपत मत**
-
-पाशुपत भी परमाणुओं को जगत् का उपादान कारण मानते हैं और नैयायिकों की भाँति अनुमान से ईश्वर को निमित्त कारण सिद्ध करते हैं। किन्तु उनका विशिष्ट शास्त्रीय आधार रुद्र द्वारा प्रकट माना जाने वाला पाशुपत-शास्त्र है। वहाँ विहित साधन मुक्ति के लिए आवश्यक माने जाते हैं; उपासना और ध्यान द्वारा रुद्र की कृपा से मुक्ति प्राप्त होती है।
-
-मुक्ति को **शिव-सारूप्य**, अर्थात् शिव के समान रूप-स्थिति की प्राप्ति, कहा जाता है; मुक्तावस्था में सब शिवसदृश हो जाते हैं। उनके ग्रन्थ मालाएँ, पवित्र बन्ध, कुण्डल, शिखा में रत्न, भस्म, यज्ञोपवीत, ध्यान और पूजा के लिए विशेष आसन, भस्म-लेपन, प्रणव सहित ध्यान और रुद्रसम्बन्धी चिह्न धारण करना आदि अनुशासन बताते हैं। ऐसे ही आचार उनके तपस्वी मार्ग की विशेषता हैं।
-
-**10–11. सांख्य और योग**
-
-सांख्य और योग दर्शन **मूलप्रकृति** को जगत् का उपादान कारण मानते हैं। वे पच्चीस तत्त्व गिनते हैं। सात तत्त्व कारण और कार्य—दोनों हैं: *महत्*, *अहङ्कार* और पाँच सूक्ष्मभूत अथवा *तन्मात्राएँ*। सोलह केवल कार्य हैं: पाँच स्थूलभूत—पृथ्वी, जल, अग्नि, वायु और आकाश; पाँच कर्मेन्द्रियाँ—वाक्, हाथ, पैर, पायु और उपस्थ; पाँच ज्ञानेन्द्रियाँ—नेत्र, जिह्वा, घ्राण, त्वचा और कर्ण; तथा मन। पच्चीसवाँ तत्त्व *पुरुष* है, जो भौतिक कारण-कार्य-शृंखला में न उत्पाद है, न उत्पादक। ऐसे पुरुष अनेक हैं।
-
-मूलप्रकृति सत्त्व, रजस् और तमस् की साम्यावस्था है और चेतन जीवों द्वारा अनुभव किए जाने वाले सुख-दुःख का आधार बनती है। पुरुष को स्वयं अपरिवर्तनशील, केवल चेतनस्वरूप और उत्पादक क्रिया से रहित माना जाता है। तार्किकों की तरह सांख्य आत्मा को अणु न मानकर व्यापक मानता है। वह निष्क्रिय है, किन्तु प्रकृति के कर्तृत्व, भोक्तृत्व आदि धर्म भ्रान्ति से उस पर आरोपित हो जाते हैं, और पुरुष का चेतनत्व प्रकृति पर आरोपित प्रतीत होता है।
-
-प्रकृति और पुरुष के संयोग होने पर प्रकृति के विकार प्रकट होते हैं। सांख्य अपने सिद्धान्त के समर्थन में श्रुति की अपनी व्याख्या और अनुमान का उपयोग करता है। प्रकृति के साथ पुरुष का मिथ्या बन्धन ही संसार-बन्ध है। प्रकृति से अपनी पूर्ण भिन्नता का विवेकज्ञान और उससे जुड़े दुःखों से मुक्ति ही मोक्ष है।
-
-कपिल का सांख्य और पतञ्जलि का योग परस्पर निकट हैं। कपिल का मत सामान्यतः **निरीश्वर सांख्य**, अर्थात् पृथक् ईश्वर को न मानने वाला सांख्य, कहा जाता है; पतञ्जलि का मत **सेश्वर** है, क्योंकि उसमें विशेष ईश्वर का स्वीकार है। टीका सांख्य से प्राप्त प्रसिद्ध पच्चीस-तत्त्व-विश्लेषण का उल्लेख करती है और साथ ही योग के ईश्वरस्वीकार का भेद बताती है।
-
-**12–13. भाट्ट और प्राभाकर मीमांसा**
-
-भाट्ट और प्राभाकर कुछ विषयों में भिन्न हैं, किन्तु आत्मा, जगत् के आधार, कर्मकाण्ड की सामर्थ्य, और हमारे सिद्धान्त में स्वीकार किए गए स्वतन्त्र परमेश्वर को जगत्कारण न मानने में सामान्यतः सहमत हैं।
-
-वे जीवात्माओं को नित्य, सर्वव्यापी और अनेक मानते हैं—प्रत्येक शरीर में एक भिन्न आत्मा। वेद प्रमाण है। विहित और निषिद्ध कर्मों से अनादि काल से संचित पुण्य-पाप के कारण संसार-बन्ध होता है।
-
-वैदिक कर्म एक अदृश्य शक्ति उत्पन्न करता है जिसे **अपूर्व** कहते हैं। फलाकाङ्क्षा से कर्म करने पर उससे उत्पन्न *अपूर्व* आगे संसारिक अनुभव और पुनर्जन्म कराता है। फल की इच्छा के बिना विहित कर्म करने पर उससे उत्पन्न *अपूर्व*, उनके सिद्धान्त के अनुसार, मोक्ष में सहायक होता है। इस दृष्टि में कर्म स्वयं निर्णायक मुक्तिकारक कारण है; हमारे सिद्धान्त के समान अलग सृष्टिकर्ता परमेश्वर की आवश्यकता नहीं मानी जाती।
-
-**14. मायावाद अथवा अद्वैत**
-
-मायावादी मीमांसक के इस मत को अस्वीकार करता है कि वैदिक कर्म ही सर्वोच्च तत्त्व है, और उसके स्थान पर एक **निर्विशेष ब्रह्म** का प्रतिपादन करता है—भेद और गुणों से रहित, केवल शुद्ध चैतन्य। “निर्विशेष” का अर्थ उनके अनुसार है—सजातीय भेद, विजातीय भेद और स्वगत भेद—तीनों का अभाव।
-
-उनके अनुसार इससे ब्रह्म शशशृङ्ग की तरह सर्वथा असत् नहीं हो जाता; ब्रह्म को शुद्ध चैतन्य माना जाता है। किन्तु वे अन्ततः ज्ञान से भिन्न वास्तविक ज्ञाता और वास्तविक ज्ञेय वस्तुओं को स्वीकार नहीं करते। अनुभवगत जगत् **मिथ्या** है—न पूर्णतः सत्, न पूर्णतः असत्, बल्कि “सत्-असत् दोनों रूपों से अनिर्वचनीय।” टीका इस प्रतिपादन को तर्कदोषयुक्त मानती है।
-
-स्वयं ब्रह्म अनादि अविद्या से आच्छादित होकर भ्रान्ति से जीवात्मा के रूप में दिखाई देता है और जन्म, जरा, मृत्यु आदि दुःख भोगता है। **“तत्त्वमसि”** और **“अयमात्मा ब्रह्म”** जैसे महावाक्यों से उत्पन्न ज्ञान इस अविद्या को हटाकर जीवन्मुक्ति देता है। ज्ञानी के लिए नित्यकर्म भी अनावश्यक घोषित किए जाते हैं। उनकी अन्तिम व्यवस्था में ध्यान भी भ्रम का नाश करने वाला नहीं माना जाता; जैसे एक मिथ्या कल्पना दूसरी कल्पना मात्र से नहीं मिटती, उसी प्रकार केवल अपरोक्ष ज्ञान ही अविद्या हटाता है। इसीलिए ज्ञान ही एकमात्र मुक्तिकारक कारण माना जाता है।
-
-इस मत में अनादि बन्धन और अविद्या का नाश अन्ततः स्वयं ब्रह्म से ही सम्बन्धित हो जाते हैं, क्योंकि वास्तविक रूप से भिन्न जीवात्मा का अस्तित्व नहीं माना जाता। केवल ब्रह्म सत्य है और अन्य सब मिथ्या कहा जाता है।
-
-**15. भास्कर मत**
-
-भास्कर मत अवास्तविक अविद्या के स्थान पर **वास्तविक उपाधि** को मानता है। ब्रह्म अपने स्वरूप में एक और निरवयव होते हुए भी वास्तविक उपाधियों के संयोग से भिन्न-भिन्न दिखाई देता है। मायावादी अनेकता को अवास्तविक अज्ञान से उत्पन्न मानता है; भास्कर मत उसके स्थान पर उपाधि को वास्तविक मानता है।
-
-यह उपाधि जीव द्वारा किए कर्म के सम्बन्ध से उत्पन्न होती है और देहपरिच्छेद कराती है। कर्म, उपाधि, देहधारण और पुनः कर्म का सम्बन्ध बीज और अंकुर की भाँति अनादि चलता रहता है। उपाधि के कारण ब्रह्म भिन्न जीवात्माओं के रूप में दिखाई देता है और संसार भोगता है।
-
-अपने *वर्णाश्रम*-धर्मों का पालन तथा ज्ञानमूलक ध्यान करने से उपाधि नष्ट होती है। वही अवस्था मुक्ति है। इसलिए भास्कर मत **भेदाभेदवाद** के अन्तर्गत रखा जाता है: जीव स्वभावतः ब्रह्म से अभिन्न है, किन्तु उपाधि के कारण भिन्न दिखाई देता है; अभेद स्वाभाविक और भेद उपाधिजन्य है।
-
-**16. यादवप्रकाश का मत और एकायन दृष्टि**
-
-मायावादी ने कहा था कि परमात्मा अविद्या या माया से आच्छादित होकर भिन्न रूपों में दिखाई देता है और संसार भोगता है। भास्कर मत ने कहा कि ब्रह्म वास्तविक उपाधियों से सीमित होकर भिन्न दिखाई देता है। यादवप्रकाश इसके स्थान पर स्वयं ब्रह्म के वास्तविक विस्तार अथवा परिणाम से विविध जगत् की उत्पत्ति मानते हैं। इस प्रकार जगत् ब्रह्म का वास्तविक विस्तार या अभिव्यक्ति माना जाता है। कर्म और ज्ञान के संयुक्त साधन से भेदबुद्धि का लोप होना मुक्ति है।
-
-ईशावास्योपनिषद् का वचन **“अविद्या से मृत्यु को पार करता है; विद्या से अमृतत्व प्राप्त करता है”** यहाँ उद्धृत किया जाता है। इसकी व्याख्या इस प्रकार की जाती है कि कर्म का एक कार्य है और ज्ञान का दूसरा, और दोनों परस्पर सम्बद्ध रूप से काम करते हैं। किन्तु टीका ध्यान दिलाती है कि इस सिद्धान्त में ज्ञान और कर्म का सम्बन्ध श्रीभाष्यकार द्वारा बताई गई कर्म की तैयारी-भूमिका और उसके बाद *भक्ति* अथवा अन्य प्रत्यक्ष उपायों के उदय से भिन्न है।
-
-**एकायन** मत एकमात्र भगवान् नारायण को परम प्राप्य मानता है और श्री को उनकी शक्तियों में प्रधान मानता है। एक प्रभु की ओर जाने वाले एक ही “आयन” अथवा मार्ग का अनुसरण करने का दावा होने से उसे यह नाम मिला। फिर भी यहाँ प्रयुक्त वर्गीकरण में उसके वे सिद्धान्त-विवरण जो यथार्थ विशिष्टाद्वैत-व्याख्या से विचलित हैं, *कुदृष्टि* के अन्तर्गत ही रखे जाते हैं।
-
-लोकायत से लेकर बौद्ध दर्शनों तक के अवैदिक मत **बाह्य** कहलाते हैं—वेद के बाहर के। बाद के वे मत जो वेद का आधार लेते हुए उसका अनुचित अर्थ करते हैं, **कुदृष्टि** कहलाते हैं।
-
-मनु दोनों वर्गों की निन्दा में उद्धृत हैं:
-
-> *yā vedabāhyāḥ smṛtayo yāś ca kāś ca kudṛṣṭayaḥ |*  
-> *sarvās tā niṣphalāḥ pretya tamo-niṣṭhā hi tāḥ smṛtāḥ ||*
->
-> “जो स्मृतियाँ वेद के बाहर हैं और जो कोई कुदृष्टियाँ हैं, वे सब परलोक में निष्फल हैं; उन्हें तमस् में प्रतिष्ठित कहा गया है।”
-
-अभिप्राय यह है कि ये मत आत्मा के परमकल्याण तक नहीं पहुँचाते।
-
-**विशिष्टाद्वैत सिद्धान्त**
-
-सही सिद्धान्त का अधिक विस्तार से आगे प्रतितन्त्र-तत्त्व, अर्थपञ्चक, तत्त्वत्रय और परदेवता-पारम्य आदि अधिकारों में वर्णन होगा; यहाँ उसका संक्षिप्त कथन है।
-
-सत्य एक अविभक्त निर्विशेष सत्ता नहीं है। **तीन तत्त्व** हैं: **चित्**, चेतन जीव; **अचित्**, अचेतन वास्तविकता; और **ईश्वर**, परमेश्वर। इस त्रिविध वर्गीकरण के प्रयोजन से श्रीलक्ष्मी को दिव्य पक्ष में ईश्वर-तत्त्व में ही सम्मिलित किया जाता है। इसीलिए **तत्त्वत्रय**, अर्थात् “तीन वास्तविकताएँ,” कहना युक्त है।
-
-दिव्यदम्पति श्रीलक्ष्मी और नारायण समस्त चित् और अचित् को अपने शरीर के रूप में धारण करते हैं और सबके अन्तर्यामी आत्मा हैं। वे इन वास्तविक तत्त्वों से नित्यविशिष्ट हैं। इसीलिए हमारा सिद्धान्त **विशिष्टाद्वैत** कहलाता है—एक ब्रह्म अद्वितीय है, किन्तु वास्तविक चित् और अचित् से सदा विशिष्ट रहता है।
-
-श्रीमन्नारायण जगत् की उत्पत्ति, स्थिति और प्रलय के कारण हैं। हमारी परम्परा द्वारा व्याख्यात शास्त्रीय अर्थ में दिव्यदम्पति जगत् के उपादान, निमित्त और सहकारी कारण हैं।
-
-जीव अनेक हैं। वे तीन व्यापक वर्गों में विभक्त होते हैं। **नित्य** अनादिकाल से नित्यधाम में रहकर केवल दिव्यदम्पति का कैङ्कर्य करते आए हैं। **मुक्त** पहले बद्ध थे, बन्धन से मुक्त होकर नित्यधाम में प्रवेश कर चुके हैं और अब वही दिव्य सेवा करते हैं। **बद्ध** वे हैं जो अभी *लीला-विभूति* में जन्म-जन्मान्तर से घूम रहे हैं।
-
-सभी जीव आदिदम्पति के दास और *शेष* हैं, जैसा शास्त्र कहता है कि वे **“स्वभावतः दास”** हैं। उनका संसार-बन्ध और कर्म अनादि है। पुण्य के परिपाक से जीव मानवशरीर प्राप्त करता है। उस शुभ अवसर पर वह *वर्ण* और *आश्रम* के अनुरूप कर्तव्य करता है, ज्ञान अर्जित करता है, और अपनी योग्यता के अनुसार *भक्ति* या *प्रपत्ति* अपनाता है। दिव्यदम्पति के चरणों में शरण लेकर वह समस्त पाप से मुक्त होकर मोक्ष प्राप्त करता है।
-
-जीवात्मा द्रव्यतः **अणु** है, किन्तु उसका धर्मभूतज्ञान अनन्त विस्तार में समर्थ है। भगवान् की भाँति आत्मा का स्वभाव भी ज्ञान, आनन्द और अमलत्व से युक्त है। *प्रकृति* के संग और दुष्कर्म से उसका ज्ञान संकुचित होता है; शरणागति की महिमा और बन्धन-क्षय से वही ज्ञान पूर्ण विकसित हो जाता है। शरीर छूटने पर प्रकृति से सम्बन्ध समाप्त होता है, नित्यधाम के अनुरूप दिव्यमङ्गल शरीर मिलता है और जीव दिव्य वैकुण्ठ पहुँचता है।
-
-**नित्य-विभूति** परिणाम से रहित होने के कारण “नित्य” कहलाती है। वह सृष्टि और प्रलय के अधीन नहीं और शुद्ध *सत्त्व* से बनी है। इसके विपरीत **लीला-विभूति** तीन गुणों से युक्त है और सृष्टि-प्रलय के चक्र से गुजरती है।
-
-श्रीसमेत भगवान् प्रत्येक दोष के सर्वथा विरोधी और अनन्त कल्याणगुणों के अक्षय आश्रय हैं। हमें अनुग्रहित करने के लिए आवश्यक सभी शक्तियाँ उनमें हैं—सर्वशक्तिमत्ता, करुणा, सुलभता, वात्सल्य, सौशील्य, स्वातन्त्र्य और असंख्य अन्य गुण। शास्त्र जब “निर्गुण” आदि नकारात्मक पदों का प्रयोग करता है, हमारी परम्परा उनका अर्थ कल्याणगुणों का अभाव नहीं, बल्कि सीमित, दोषयुक्त और प्राकृत गुणों का निषेध मानती है।
-
-हमारे मत में जगत् भ्रम नहीं, वास्तविक है। उसके परिवर्तन भगवान् के नियन्त्रण में अचेतन प्रकृति के वास्तविक परिवर्तन हैं।
-
-**गौण वैदिक पुरुषार्थों का पुनर्विचार**
-
-वेद का वह कर्मभाग जो इसी जीवन में भोगे जाने वाले फल देता है, केवल थोड़ा सार रखता है। ऐसे फल नश्वर और दुःखमिश्रित हैं, अतः मुमुक्षु के लिए ग्रहणीय नहीं। *विष्णुपुराण* कहता है:
-
-> *yad yat prītikaraṃ puṃsāṃ vastu maitreya jāyate |*  
-> *tad eva duḥkha-vṛkṣasya bījatvam upagacchati ||*
->
-> “हे मैत्रेय, जो-जो वस्तु मनुष्य को प्रिय लगती है, वही दुःख-वृक्ष का बीज बन सकती है।”
-
-इस प्रकार यज्ञादि से प्राप्त धन, गृह, पुत्र आदि फल कुछ समय प्रसन्नकर प्रतीत हो सकते हैं, किन्तु आगे चलकर दुःख के बीज बन सकते हैं।
-
-वेद के वे अंश जो ब्रह्मलोक, इन्द्रलोक और अन्य उच्च लोकों का फल बताते हैं, सामान्य सांसारिक भोग की अपेक्षा *सार* कहे जा सकते हैं, क्योंकि उनके सुख अधिक और कम स्थूल हैं। फिर भी उनमें दोष है और अन्ततः वे मुमुक्षु के लिए उपयुक्त नहीं। उनकी प्राप्ति के लिए कठिन यज्ञ और अनुशासन चाहिए; प्राप्त होने पर भी फल अनित्य है। गीता कहती है: **“उनका पुण्य क्षीण होने पर वे मर्त्यलोक में प्रवेश करते हैं”** और **“ब्रह्मलोक से नीचे तक सभी लोक पुनरावृत्ति के अधीन हैं, हे अर्जुन।”** अतः वैकुण्ठेतर देव-लोकों की प्राप्ति भी पुनर्जन्म पर समाप्त होती है।
-
-स्वर्गीय लोकों में पतन की आशङ्का भी रहती है। एक उद्धृत वचन का भाव है: **“स्वर्ग में भी जिसे पतन का भय है, उसे वास्तविक शान्ति नहीं।”** इसी कारण ब्रह्मलोक या इन्द्रलोक की प्राप्ति का उपदेश करने वाले शास्त्रीय अंश अन्ततः मुमुक्षु के लिए ग्राह्य नहीं। स्रोत कहता है कि सार और असार का विवेक न रखने वाला ही ऐसे फल को पर्याप्त मान सकता है।
-
-शास्त्र का वह भाग जो जीवात्मा का स्वरूप, पृथक् आत्मानुभव की प्राप्ति और उसका उपाय सिखाता है, **सारतर**, अर्थात् अधिक सारयुक्त, माना जा सकता है। फिर भी जिसका गहनतम अभिप्राय परमात्मा के अतुलनीय रूप से महान् अनुभव की ओर है, उसके लिए कैवल्य भी वरणीय नहीं।
-
-गीता में आत्मज्ञान चाहने वाले साधक, आत्मस्वरूप, उस अवस्था की प्राप्ति और उसके उपाय का विवेचन बाद के अध्यायों में फैला है। **“उस धाम को प्राप्त होकर वे पुनः नहीं लौटते; वही मेरा परम धाम है”** जैसे वचन को ऐसी अवस्थाओं के भेद के लिए चर्चा में लाया जाता है जहाँ सामान्य पुनरागमन नहीं होता। पूर्वाचार्यों का अनुसरण करते हुए टीका मृत्यु के बाद जीव के मार्ग तथा विरजा और परमपद के सम्बन्ध में कैवल्य से जुड़े प्रदेश की स्थिति पर भी विचार करती है। विरजा को नित्य और भौतिक विभूतियों की सीमा पर स्थित कहा गया है। **[पुनर्निर्मित पाठ]** प्रतिलेख की सटीक स्थान-वर्णना भ्रष्ट है, किन्तु उसका सिद्धान्तगत आशय यह है कि कैवल्य को सामान्य पुनर्जन्म से मुक्त कहा जाए तो भी वह परमपद के पूर्ण भगवदनुभव से भिन्न है।
-
-अतः रहस्यत्रय ही परम ग्रहणीय विषय बने रहते हैं। वेद का वह अंश जो परमात्मा का स्वरूप, उन्हें प्राप्त करने से उत्पन्न कैङ्कर्य और निरतिशय आनन्द तथा उनकी प्राप्ति के उपाय को प्रकट करता है, वही **सारतम** है और विवेकी साधक को उसी का ग्रहण करना चाहिए।
-
-यहाँ **विवेक** का अर्थ है जीवात्मा और परमात्मा के वास्तविक स्वरूप तथा उनके भेद का परीक्षण करने की क्षमता और सताचार्यों के उपदेश से यह जानना कि क्या त्याज्य है और क्या ग्राह्य। टीका यह भी बताती है कि सात साधन-अङ्गों में *विवेक* का एक अन्य पारिभाषिक अर्थ होता है—भोजन की शुद्धि, जिसमें जाति, आश्रय, निमित्त, काल, संसर्ग आदि से उत्पन्न दोषों का विचार किया जाता है—किन्तु यहाँ वह अर्थ अभिप्रेत नहीं।
-
-उपनिषद् शास्त्र का वह प्रधान अंश हैं जो ग्रहणीय भी है और परम आवश्यक भी, क्योंकि वे परमात्मा का स्वरूप, उनकी प्राप्ति और उसका उपाय प्रकट करते हैं। फिर भी उपनिषद्-शिक्षा के भीतर **रहस्यत्रय** और अधिक सघन सार हैं। जैसे छोटा दर्पण बहुत बड़ी वस्तु को भी प्रतिबिम्बित कर सकता है, वैसे ही वे हमारे सिद्धान्त के विशिष्ट **तत्त्व** और **हित** का स्पष्ट सार प्रस्तुत करते हैं।
-
-वर्तमान प्रसंग में **तत्त्व** का अर्थ है यह ज्ञान कि जीवात्मा केवल लक्ष्मी-नारायण का *शेष* है—जो सबके कारण, रक्षक और स्वामी हैं—और परम्परा द्वारा स्वीकृत भागवतों से व्युत्पन्न पवित्र सम्बन्ध को छोड़कर किसी अन्य स्वतन्त्र सत्ता का नहीं। **हित** है उनके चरणकमलों में आत्मसमर्पण—स्वयं को और अपने सम्पूर्ण भार को उनके संरक्षण में रखना। **पुरुषार्थ** है लक्ष्मी-नारायण के लिए सर्वप्रकार का कैङ्कर्य। जब रहस्यत्रय पहले दो को समेट लेते हैं, तो तीसरा स्वाभाविक रूप से सिद्ध हो जाता है: सिद्धोपाय ग्रहण होने पर लक्ष्य की प्राप्ति अवश्य होती है। इसलिए टीका कहती है कि *तत्त्व* और *हित* प्रत्यक्ष रूप से संकलित हैं, जबकि *पुरुषार्थ* तदनन्तर स्वतः सुनिश्चित है।
-
-इसके बाद एक श्लोक उद्धृत है:
-
-> *bahubhyaś ca mahadbhyaś ca śāstrebhyo matimān naraḥ |*  
-> *sarvataḥ sāram ādadyāt puṣpebhya iva ṣaṭpadaḥ ||*
->
-> “बुद्धिमान् मनुष्य अनेक स्रोतों से, महान् व्यक्तियों से और शास्त्रों से—सब ओर से सार ग्रहण करे, जैसे भ्रमर पुष्पों से मधु ग्रहण करता है।”
-
-जो विवेकी व्यक्ति सार और असार में भेद कर सकता है, वह अनेक सत्सम्भाषणों, महान् भागवतों और शास्त्रीय स्रोतों—विशेषतः परम सार का प्रतिपादन करने वाले उपनिषदों—से आवश्यक तत्त्व ग्रहण करे। जैसे भ्रमर सम्पूर्ण पुष्प उठा नहीं ले जाता, केवल मधु लेता है, वैसे ही साधक को सर्वाधिक मूल्यवान् तात्पर्य ग्रहण करना चाहिए।
-
-यह श्लोक भीष्म द्वारा युधिष्ठिर को दिए उपदेश से जोड़ा गया है। स्रोत एक परम्परागत सूची का भी स्मरण करता है जिसमें देखने में साधारण जीव या व्यक्ति भी गुरु बन जाते हैं, क्योंकि प्रत्येक से कोई निर्णायक शिक्षा ली जा सकती है। प्रतिलेख में सुरक्षित नाम **पिङ्गला, कुरर-पक्षी, सर्प, भ्रमर अथवा मृग, बाण बनाने वाला और कुमारी** से मेल खाते हैं। **[पुनर्निर्मित पाठ]** ठीक सूची क्षतिग्रस्त है, किन्तु प्रतिपादित सिद्धान्त स्पष्ट है—ज्ञानी मनुष्य छोटे अथवा अप्रत्याशित स्रोत से भी उत्कृष्ट शिक्षा ग्रहण करता है।
-
-कुछ लोग **“अनेक से और महान् से”** इन शब्दों को **“शास्त्रों”** का विशेषण मानते हैं, जिससे अर्थ होगा “अनेक शास्त्रों और महान् शास्त्रों से।” अन्य लोग उन्हें स्वतन्त्र लेते हैं: व्यक्ति स्वयं ग्रन्थ पढ़कर, अनेक ज्ञानियों से चर्चा करके और सबसे बढ़कर महान् आचार्यों से उपदेश लेकर सीखता है। टीका व्यापक व्यवहारिक अभिप्राय स्वीकार करती है—अध्ययन, सत्सम्भाषण और आचार्योपदेश—तीनों सारग्रहण में सहायक हैं।
-
-फिर भी मुमुक्षु के लिए रहस्यत्रय अन्य सभी शिक्षाओं से अधिक ग्रहणीय हैं। इसलिए यह अधिकार एक तमिल पाशुर में अपना निष्कर्ष समेटता है।
-
-**तमिल सार: रहस्यत्रय के बिना अष्टादश विद्याएँ**
-
-> **टीका-व्याख्या से अनूदित तमिल सार-पाशुर:** “यदि ‘इतना पर्याप्त नहीं; और भी सीखें’ ऐसी इच्छा से संसार की प्रसिद्ध अठारह विद्याएँ सम्पूर्ण रूप से हमारे पास आ जाएँ, फिर भी निद्रारहित देवताओं द्वारा प्रशंसित उन तीन के बिना—अष्टाक्षर मन्त्र और अन्य दो रहस्यों के बिना—वे अठारह केवल बोझ और संख्या-पूर्ति बनकर रह जाएँगी। हमारे निपुण आचार्यों ने हमें इन तीन को पहचानकर धारण करने की अद्वितीय दशा प्रदान की है।”
-
-**अर्थ।** मनुष्य को ऐसा लग सकता है कि पहले सीखी विद्याएँ पर्याप्त नहीं, और अधिक जानना चाहिए; इस इच्छा से वह **अष्टादश विद्याओं** में प्रावीण्य चाहता है। यदि सभी अठारह पूर्ण रूप से भी मिल जाएँ, किन्तु सारभूत ज्ञान न हो, तो वे केवल **बोझ** बन सकती हैं—संपूर्ण गणना भर, परम आध्यात्मिक फल से रिक्त।
-
-परम्परागत अठारह विद्याओं की गणना इस प्रकार है: चार वेद; छह वेदाङ्ग—शिक्षा, व्याकरण, छन्दस्, निरुक्त, ज्योतिष और कल्प; मीमांसा; न्याय; धर्मशास्त्र; पुराण; और चार उपवेद—आयुर्वेद, धनुर्वेद, गान्धर्ववेद तथा अर्थशास्त्र। यदि उपवेद पृथक् न गिने जाएँ, तो चौदह विद्याएँ कही जाती हैं; इसलिए परम्परा में दोनों संख्याएँ मिलती हैं।
-
-इसके विपरीत **“निद्रारहित देवों द्वारा प्रशंसित तीन”** हैं आठाक्षरी मूलमन्त्र—जिसकी प्रशंसा “अनिमिष” देवगण करते हैं—और उसके साथ द्वयमन्त्र तथा चरमश्लोक। वाक्य का व्याकरण एक से अधिक प्रकार से सम्भव है, किन्तु मुख्य अर्थ यही तीन पृथक् निधियाँ हैं। हमारे आचार्यों—हमारे सिद्धान्त के प्रवर्तक और उपदेशक—ने अपने ज्ञान और उपदेश से हमें वह सामर्थ्य प्रदान की है कि हम आध्यात्मिक रूप से निष्फल वस्तुओं की ओर देखे बिना इस अनुपम सारावस्था को चुन सकें।
-
-यह व्यापक विद्या की आलोचना शास्त्र के विरुद्ध नहीं है। इसका लक्ष्य वह व्यक्ति है जो अर्थ का परीक्षण नहीं कर सकता, सार-असार का विवेक नहीं करता, अथवा जो समझा है उसके अनुसार जीवन नहीं जीता। विवेकयुक्त व्यक्ति के लिए पूर्व नियम—**“सब स्थानों से सार ग्रहण करो”**—वैध है। अनुभूति और आचरण से रहित शास्त्रज्ञान को निरुपयोगी उपाङ्ग अथवा बोझ की उपमा दी गई है।
-
-दो श्लोक इस अभिप्राय को प्रकट करते हैं:
-
-> *tat karma yan na bandhāya sā vidyā yā vimuktaye |*  
-> *āyāsāyāparaṃ karma vidyānyā śilpa-naipuṇam ||*
->
-> “वही वास्तविक कर्म है जो बन्धन का कारण न बने; वही विद्या है जो मुक्ति की ओर ले जाए। अन्य कर्म केवल परिश्रम है और अन्य विद्या केवल किसी कला में निपुणता।”
-
-और:
-
-> *caturvedy api yo vipro vāsudevaṃ na vindati |*  
-> *veda-bhāra-bharākrāntaḥ sa vai brāhmaṇa-gardabhaḥ ||*
->
-> “जो ब्राह्मण चारों वेदों में पारंगत होकर भी वासुदेव को प्राप्त नहीं करता, वह वेद-भार से दबा हुआ ब्राह्मण-गर्दभ के समान है।”
-
-पहले श्लोक का अर्थ है कि वही कर्म वास्तव में कर्म कहलाने योग्य है जो बन्धन से दूर ले जाए और वही ज्ञान श्रेष्ठ है जो मुक्ति में सहायक हो। परम लक्ष्य से विच्छिन्न अन्य परिश्रम केवल श्रम रह जाता है; अन्य विद्या महान् पुरुषार्थ की सिद्धि के स्थान पर केवल कौशल बन जाती है। दूसरा श्लोक कहता है कि वासुदेव का ज्ञान न होने पर विपुल वैदिक अध्ययन भी आध्यात्मिक फल से रिक्त है।
-
-मूलमन्त्र, द्वयमन्त्र, चरमश्लोक, उनके अर्थों का गम्भीर सामंजस्य और उनका अनुसंधान—इन सबको शास्त्रों में सर्वाधिक सघन सार और परमपुरुषार्थदायक कहा गया है। नित्यसूरि और देवता उनकी महिमा का गान करते हैं। हमारे लिए इससे भी महत्त्वपूर्ण यह है कि महान् पूर्वाचार्य—नम्माळ्वार, नाथमुनि, श्रीभाष्यकार आदि—स्वयं उन्हें परमग्रहणीय मान चुके हैं। इन महान् भागवतों द्वारा उनका स्वीकार उनकी महिमा को और बढ़ाता है। ग्रन्थ और प्रत्यक्ष उपदेश के द्वारा उन्होंने कृपापूर्वक हमें इस अनुपम सार को ग्रहण करने की क्षमता दी है।
-
-इस प्रकार रहस्यत्रय ही वास्तविक सारभूत सम्पदा हैं; उनके लक्ष्य से असम्बद्ध अन्य विद्या आध्यात्मिक रूप से निष्फल है।
-
-**अधिकार का अन्तिम संस्कृत सार**
-
-अब लेखक उन व्यक्तियों की महिमा बताते हैं जो इन तीन रहस्यों में दृढ़ हैं, और एक सम्भावित प्रश्न का उत्तर देते हैं: क्या सम्पूर्ण आध्यात्मिक साहित्य का विस्तारपूर्वक ज्ञान न होते हुए भी रहस्यत्रय का ज्ञान और अनुष्ठान पर्याप्त है? और क्या केवल एक रहस्य में स्थित होना पर्याप्त है या तीनों में स्थित होना आवश्यक है? उत्तर यह है कि तीनों अपने-अपने कार्य में आवश्यक हैं और उनके अर्थों में दृढ़ता ही आवश्यक सिद्धि है।
-
-प्रतिलेख में श्लोक के कई पाठ भ्रष्ट हैं। उसकी पुनःप्राप्त संरचना इस प्रकार है:
 
 > **[पुनर्निर्मित पाठ]:**  
 > *śākhānām upari sthitena manunā mūlena labdhātmatā*  
@@ -4629,6 +4632,126 @@ Thus end the Kannada *artha-tātparyas* called **Ācāryahṛdayānveṣiṇī**
 > “सहस्रों मनुष्यों में कोई विरल व्यक्ति सिद्धि के लिए प्रयत्न करता है; और प्रयत्नशील सिद्धों में कोई विरल व्यक्ति मुझे तत्त्वतः जानता है।”
 
 यदि ऐसा कोई महापुरुष है जो रहस्यत्रय के अन्तरंग सामंजस्य को जानता है, तो लेखक कहते हैं कि वे **उस व्यक्ति और उसकी आध्यात्मिक परम्परा—उसके शिष्य और उनके शिष्य—को अपने *नाथ*, अपने स्वामी मानते हैं**।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य श्रीमद्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु श्रीमद्रहस्यत्रयसारे  
+सारनिष्कर्षाधिकारः द्वितीयः ॥  
+श्रीमते निगमान्तमहादेशिकाय नमः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इति श्रीकवितार्किकसिंहस्य सर्वतन्त्रस्वतन्त्रस्य श्रीमद्वेङ्कटनाथस्य वेदान्ताचार्यस्य कृतिषु श्रीमद्रहस्यत्रयसारे  
+सारनिष्कर्षाधिकारः द्वितीयः ॥  
+श्रीमते निगमान्तमहादेशिकाय नमः ॥
+</details>
+
+<details><summary>४२तमाहोबिल-यतिः</summary>
+
+इति श्रीमदहोबिलमठास्थाने द्विचत्वारिंशत्पट्टे मूर्द्धाभिषिक्तस्य  
+निरवधिकगुरुभक्तिभरितस्य श्रीलक्ष्मीनृसिंहदिव्यपादुकासेवक  
+श्रीवण्शठकोप श्री श्रीरङ्गशठकोपयतीन्द्रस्य कृतौ  
+श्री सारबोधिन्याख्यायां व्याख्यायां  
+सारनिष्कर्षाधिकारः द्वितीयः ॥
+</details>
+
+<details><summary>१७५५ श्रीनिवासः - सार-दीपिका (यान्त्रिक-पाठः)</summary>
+
+इति सारदीपिकायां सारनिष्कर्षाधिकारो द्वितीय:
+</details>
+
+<details><summary>१७५० गोपाल-देशिकः - सारास्वादिनी (यान्त्रिक-पाठः)</summary>
+
+इति सारास्वादिन्यां सारनिष्कर्षाधिकारो द्वितीयः
+</details>
+
+<details><summary>१९०७ भारद्वाज-श्रीनिवासः - सार-प्रकाशिका (यान्त्रिक-पाठः)</summary>
+
+(सा।प्र।) तत्वहित पुरुषार्थानां विशिष्य प्रतिपादकत्वाद्रहस्यत्रयं सारमित्यर्थ इति भावः ॥१०॥  
+इतिसार प्रकाशिकायां सारनिष्कर्षाधिकारो द्वितीयः ॥
+</details>
+
+<details><summary>श्रीशैल-श्रीनिवासः - सार-विवरणी (यान्त्रिक-पाठः)</summary>
+
+सः, श्रीमहाभाग ॥  
+(सा।वि।) वतः ।  
+नो, नाथः।  
+अस्माकं स्वामी ।  
+न केवलं स एव स्वामी।  
+तत्परिजनोप्यस्माकं
+स्वामीत्यर्थः ॥९॥  
+इति सारविवरिण्यां सारनिष्कर्षाधिकारो द्वितीयः ॥
+</details>
+
+<details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+सार:, रहस्यत्रयं सः, नः ॥।  
+(सा।स।) यूथस्य नाथ :.  
+इति सारप्रकाशिकासङ्ग्रहे सारनिष्कर्षाधिकारो द्वितीयः
+</details>
+
+<details><summary>विजय-राघवः (क) [यान्त्रिकम्]</summary>
+
+श्रीमते निगमान्तमहादेशिकाय नमः । श्रीमद्रहस्यत्रयसारद ऎरडनेदाद सारनिष्कर्षाधिकारक्कॆ तिरुनारायणपुरं विजयराघवाचार्य-कृत [[आचार हृदयान्वेषिणी|आचार्यहृदयान्वेषिणी]] ऎम्ब कन्नड अर्थ-[[तात्सरगळु|तात्पर्यगळु]] समाप्तवादुवु.
+
+</details>
+
+<details><summary>श्रीधरः (त)</summary>
+
+वेदङ्गळिऩ् मेल् भागमाऩ उपनिषत्तुक्कळिल्, मूल मन्त्रमाऩ अष्टाक्षरम् प्रकाशिक्किऱदु। विवेकम् कॊण्ड ऒरुवऩ् इन्द अष्टाक्षरम् मूलमागत् तऩदु उण्मैयाऩ तऩ्मैयै अऱिन्दालो, तऩदु वाऴ्नाळ् मुऴुवदुम् त्वय मन्त्रत्तैक् कूऱियबडि इरुन्दालो, ऒरुमुऱै मट्टुमे कूऱिऩालुम् वाऴ्विऩ् मिग उयर्न्द पुरुषार्त्तत्तै अळिक्कवल्ल त्वयत्तैक् इव्विदम् कूऱिऩालुम्, तऩदु लीलैक्कागवे तेरोट्टियाग निऩ्ऱवऩुम्, वेदङ्गळ् अऩैत्तिऱ्कुम् मगुडम् पोऩ्ऱवऩुम् आगिय कण्णऩ् तऩदु करुणै कारणमाग उपदेशित्त सरमच्लोकत्तिऩ् मीदु महाविच्वासम् उळ्ळवऩुम् आगिय ऒरुवऩ्, नमदु कूट्टम् अऩैत्तिऱ्कुम् स्वामि पोऩ्ऱवऩ् आवाऩ्।
+</details>
+
+<details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
+
+संसार तसैयिल् कारणमिऩ्ऱि इयऱ्कैयाग ञाऩविगासम् वारादागैयाल् द्वयमर्थानुसन्धानेन सह सदैवं वक्ता ऎऩ्गिऱ नियमऩप्पडि यावज्जीवं द्वयत्तै आवृत्ति सॆय्दु कॊण्डिरुक्कवेण्डुम् अदिल् श्रुति स्मृत्यादि सर्व प्रमाणार्थत्तैयुम् मुदलिल् अडक्कि क्रहित्तिरुप्पदाल् अदॆल्लाम् इप्पॊऴुदु निऩैविल् वरुमॆऩ्ऱबडि.
+
+इदऩाल् भगवद्विषयं नीङ्गलाग वेऱुविदम् पोदुबोक्कलागादॆऩ्ऱदायिऱ्ऱु मूलमन्त्रत्तिल् अऱियप्पॆऱ्ऱदै त्वयत्तिले अनुसन्दिप्पदालुम् सन्ध्याकालेषु जप्तव्यम् सततञ्चात्मशुद्धये ऎऩ्ऱाऱ्पोले
+
+मूलमन्त्रजपविधि इरुप्पदालुम् इरु मन्त्रङ्गळुम् यावज्जीवं अनुसन्दिक्कप्पडलाम्.  
+चरम रहस्यं प्रपत्त्यनुष्ठानत्तिऱ्कुमुऩ्ऩे विधिकार्यमुण्डॆऩ्बदऱ्कागवेयागैयाल् प्रपत्त्यनुष्ठानत्तिऱ्कुप् पिऱगु अदु वेण्डामे ऎऩ्बदऱ्कु उत्तरं वेदेत्यादि.  
+प्रपत्तियै यनुष्टित्तवऩुक्कु यावज्जीवं विच्वासत्तॊडर्चि वेण्डुम् ऎऩ्ऩवागुमो ऎऩ्ऱु सोगिक्कलागादॆऩ्ऱऱिविक्क, ऎम्बॆरुमाऩ् प्रपत्तिविधियोडु निऱ्कामल् परमदययिऩाले मा शुचः ऎऩ्ऱुम् अरुळियिरुप्पदाल् अदननुसन्धानत्तिऱ्काग चरमरहस्यं वेण्डुमॆऩ्ऱदायिऱ्ऱु.  
+इदु प्रपत्त्यनुष्ठानत्तिऱ्कुप् पिऩ्बेयागैयाल् इदऱ्काग चरमरहस्यत्तै मूऩ्ऱावदाग अनुसन्दिक्किऱार्गळ्.  
+प्रपत्त्यनुष्ठानत्तिऱ्कु मुऩ्बु सोगिक्कवेण्डुम् इल्लैयेल् अनदिगारियावाऩ्.  
+पिऩ्ऩे सोगिक्कामलिरुक्कवेण्डुम् सोगित्ताल् प्रपत्ति विफलमाम्.  
+सारज्ञः = सारदममान रहस्यङ्गळिऩ् सारमॆल्लामऱिन्दवऩ्.  
+सारनिष्कर्षादिगारम् मुऱ्ऱुम्.
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+He is the lord of our whole group. [9]
+
+Thus ends the composition of Śrī Veṅkaṭanātha, the lion among poets and logicians and master of every discipline. Salutations to Śrī Nigamānta Mahādeśika.
+</details>
+
+<details><summary>विजय-राघवः (GPT 5.6 Sol.)</summary>
+
+The use of the word *nātha* and the inclusion of the disciples and grand-disciples also allows a deeper suggestion. Swami Nigamānta Mahādeśika appears to have in mind **Nāthamuni, Āḷavandār or Yāmunācārya, and Yatirāja Śrī Rāmānuja**. These great teachers were among the foremost exponents of the essence and sweetness of the Three Mysteries. The final three hymns of the *Guruparamparāsāra* likewise show the author’s profound reverence toward these three Ācāryas.
+
+The author elsewhere says:
+
+> **[Restored reading]:** *nāthena muninā tena bhaveyaṃ nāthavān aham* —  
+> “Through that sage Nātha, may I become one who truly possesses a master.”
+
+Thus it is reasonable to think that the phrase about the *nātha* with his spiritual retinue deliberately resonates with Nāthamuni.
+
+The closing gloss makes the interpretation explicit: **“If there is anyone in the world who has grasped the essence of these three, he is Nātha—Śrī Nāthamuni; ‘with his retinue’ means together with his disciple Yāmuneya and his disciple’s disciple Śrībhāṣyakāra.”** The author’s extraordinary reverence for all three is thereby manifested.
+
+It would have been enough merely to call them “masters,” but the deliberate addition of **“with the retinue” (*sayūdha*)** reveals that the lineage itself is being honored.
+
+**Śrīmate Nigamānta Mahādeśikāya namaḥ.**
+
+Thus end the Kannada *artha-tātparyas* called **Ācāryahṛdayānveṣiṇī**, composed by Tirunārāyaṇapuram Vijayarāghava Śarma, on the second chapter of the *Śrīmad Rahasyatrayasāra*, the **Sāra-niṣkarṣādhikāra**.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
 
 *नाथ* शब्द और शिष्य-प्रशिष्य के समावेश से एक गहरा संकेत भी निकलता है। स्वामी निगमान्त महादेशिक के मन में **नाथमुनि, आळवन्दार अथवा यामुनाचार्य, और यतिराज श्रीरामानुज** होने का संकेत दिखाई देता है। ये महान् आचार्य रहस्यत्रय के सार और माधुर्य के प्रधान प्रतिपादकों में थे। *गुरुपरम्परासार* के अन्तिम तीन पाशुर भी इन तीनों आचार्यों के प्रति लेखक की गहन श्रद्धा प्रदर्शित करते हैं।
 
@@ -4647,5 +4770,4 @@ Thus end the Kannada *artha-tātparyas* called **Ācāryahṛdayānveṣiṇī**
 
 इस प्रकार तिरुनारायणपुरम् विजय राघव शर्मा द्वारा रचित **आचार्यहृदयान्वेषिणी** नामक कन्नड़ *अर्थ-तात्पर्य* में *श्रीमद्रहस्यत्रयसार* के द्वितीय अधिकार, **सारनिष्कर्षाधिकार**, का समापन होता है।
 </details>
-
 </details>

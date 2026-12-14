@@ -24,6 +24,11 @@ page162
 Página 162 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+९. उपायविभागाधिकारः ((मुक्ति की) प्राप्ति के उपायों का वर्गीकरण)
+</details>
+
 <details><summary>मूलम्</summary>
 
 ॥ श्रीः ॥  
@@ -136,6 +141,40 @@ Página 162
 सोपित्विविध:, भक्ति: प्रपत्तिश्चेति - तत्रोभयत्र प्रवेशस्सुकृत भेदेनभवति - तत्रापि मूलकारणं भगवाने
 वेति सङ्गृह्याह।  
 उपाय इति।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Ninth Adhikāra — Upāya-vibhāgādhikāra**
+**The Section on the Division of the Means**
+
+**Śrīyai namaḥ. Śrīnivāsāya namaḥ. Śrīmate Rāmānujāya namaḥ. Śrīmate Nigamānta Mahādeśikāya namaḥ.**
+
+**Opening kārikā**
+
+**Sanskrit mūlam [the printed reading is damaged in places; normalized from the legible text]:**
+
+> उपायस्य प्राप्तेरुपनिषदधीतः स भगवान्  
+> प्रपत्त्यै तस्योक्तेः प्रपदननिधिध्यासनगती ।  
+> तदारोहः पुंसः सुकृतपरिपाकेन महता  
+> निदानं तत्रापि स्वयमखिलनिर्माणनिपुणः ॥ २२ ॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**नवम अधिकार — उपायविभागाधिकार**
+**उपायों के विभाग का अधिकार**
+
+**श्रियै नमः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः।**
+
+**आरम्भिक कारिका**
+
+**संस्कृत मूल [मुद्रित पाठ कुछ स्थानों पर क्षत है; पठनीय अंशों के आधार पर सामान्यीकृत]:**
+
+> उपायस्य प्राप्तेरुपनिषदधीतः स भगवान्  
+> प्रपत्त्यै तस्योक्तेः प्रपदननिधिध्यासनगती ।  
+> तदारोहः पुंसः सुकृतपरिपाकेन महता  
+> निदानं तत्रापि स्वयमखिलनिर्माणनिपुणः ॥ २२ ॥
 </details>
 
 </details>
@@ -300,6 +339,11 @@ and, even for this, Bhagavān, who has the ability to create everything, is Hims
 अदागि अनादि चित्र प्रवाह रूपवाद कर्म, अविद्यारूप चक्रदल्लि सुत्तुत्तिरुव बद्ध जीविगॆ यादृच्छिकादि सुकृत परंपरा मूलवागि सदाचार्य प्राप्तियु एर्पट्टु भक्ति प्रपत्तिगळल्लॊंदन्नु अनुष्ठिसुव महाभाग्यवु दॊरकुत्तदॆ ऎंदर्थ.  
 **तत्रापि**- भक्ति प्रपत्तिगळल्लॊंदन्नु अनुष्ठिसुवुदरल्लू, अदक्कॆ कारणवाद सुकृत परिपाकदल्लियू, **अखिल निर्माण निपुणः**-समस्त चेतना चेतनात्मक जगत्सृष्टि स्थिति संहार मोक्षप्रद लीलॆयल्लि निपुणनाद भगवंतनु सिद्धोपायनागि **स्वयं निदानम्**-ताने कारणभूतनु, अंदरॆ स्वप्राप्तिगॆ ताने कारण भूतनादंतॆ, भक्ति प्रपत्तिरूप उपायानुष्ठानक्कॆ प्रतिबंधकगळाद सकलपापगळन्नू तॊलगिसि कारण भूतनागिद्दानॆंदर्थ.  
 इदरिंद मोक्षक्कॆ भगवंतने अव्यवहितनाद सिद्धोपायनु, अवन वशीकरणार्थवागि साध्यगळाद भक्ति प्रपत्तिगळु व्यवहितोपायगळु, ऎंदु निगमिसल्पट्टितु.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+उपनिषदों में भगवान् को स्वयं ही अपनी प्राप्ति का उपाय घोषित किया गया है। उनकी कृपा जीतने के लिए भक्ति तथा प्रपत्ति के मार्ग निर्दिष्ट किए गए हैं। इन मार्गों का ग्रहण (पूर्वकृत) सत्कर्मों के महान् परिपाक का फल है, और इसके लिए भी, समस्त की सृष्टि करने में समर्थ भगवान् ही स्वयं कारण हैं।
 </details>
 
 <details><summary>मूलम् (सं॰प॰)</summary>
@@ -499,6 +543,334 @@ and, even for this, Bhagavān, who has the ability to create everything, is Hims
 सिद्धान्तत्तिले
 अत्रुष्टमॆऩ्ऱु जीवात्म कुणत्तै यिसैयामल् भगवत् प्रीतिये
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Upāya-vibhāgādhikāra — The Chapter on the Division of the Means**
+
+Homage to Śrī.
+
+Homage to Śrī Rāmānuja.
+
+Homage to Śrī Nigamānta Mahādeśika.
+
+**Sāraprakāśikā**
+
+In beginning the preceding discussion it was said that *mumukṣutva*, the desire for liberation, arises. A doubt was then raised about the distinction of qualifications. Because texts such as “whatever desire one desires…” indicate that prapatti can be practiced by all, whereas bhakti is known to require ability, and because both restricted qualification and qualification extending to those without such ability are established by authority, the preceding chapter justified the distinction among eligible persons. But even a distinction of adhikāra that has been justified is not firmly understood unless the divisions among the upāyas themselves are known. Therefore the means are now classified.
+
+**Sāraprakāśikāsaṅgraha**
+
+Once the nature of the upāyas has been divided and clearly understood, the two kinds of seekers of liberation qualified for them are easily known. Therefore this chapter begins the exposition of the division of the means. **[Text cut.]**
+
+**Mūlam**
+
+“The Upaniṣads teach that Bhagavān Himself is the means for attaining Himself. For obtaining His favor, two paths are taught: surrender (*prapadana*) and sustained meditation (*nididhyāsana*). A person’s ascent by that means occurs through the great maturation of good deeds; and even there, the cause is He Himself, skilled in bringing forth all things.” ॥23॥ **[The transcript elsewhere numbers the same verse as 22.]**
+
+**Sāraprakāśikā**
+
+In this chapter the means is first divided according to whether it is already established (*siddha*) or is something to be accomplished (*sādhya*). The authority for this distinction and the primacy of the *siddhopāya* are then stated in the verse beginning “The means for His own attainment….”
+
+The construction is: “That Bhagavān is taught by the Upaniṣads as the means for attaining Himself. For His favor, the two paths of surrender and meditation are taught. A person’s ascent by that path takes place through the great maturation of good deeds; and even in that maturation He Himself, skilled in all production, is the cause.”
+
+The pronoun “that” points to Bhagavān, well known from Upaniṣadic passages such as “that Puruṣa of the Upaniṣads,” “from whom these beings are born, by whom, once born, they live,” “from Nārāyaṇa indeed these arise,” and “into Nārāyaṇa they dissolve.” Such Bhagavān is the upāya for the fruit that consists in His own attainment.
+
+This is what the Upaniṣads teach in statements such as “He is the bridge to immortality,” “the supreme bridge to immortality,” and “He is attained by the one whom He chooses.”
+
+An objection follows. If Bhagavān Himself is the upāya, and if He is independent and without need of anything else, then injunctions to bhakti and prapatti—such as “one should meditate upon the Self alone as the world,” “one should meditate upon the Self with Om,” “with Brahman I yoke myself to the greatness—Om,” and “desiring liberation, I take refuge”—would become purposeless.
+
+Therefore the verse says “for His favor.” For the purpose of obtaining Bhagavān’s gracious favor, surrender and *nididhyāsana* are the two paths. They are the two routes, prapadana and sustained contemplation, indicated by texts such as “the one free of grief sees the greatness of the Lord through the grace of the Creator.” Bhagavān cannot be attained merely by rites conceived as independently efficacious. The term *nididhyāsana* also includes karma-yoga and jñāna-yoga as its causal auxiliaries.
+
+If Bhagavān is the ultimate upāya, another difficulty is raised. Since Bhagavān, the two practices, and His capacity to be propitiated are beginningless in principle, and since the Veda has always made them knowable, should not all selves have embraced the means from beginningless time and therefore have been eternally liberated?
+
+The answer is that ascent occurs only after obstacles have disappeared, as is taught by statements such as: “When all the desires lodged in the heart are released, then the mortal becomes immortal”; “after many births, the man of knowledge takes refuge in Me”; “such a great soul who knows ‘Vāsudeva is all’ is very rare”; “among thousands of men scarcely one strives for perfection, and among those perfected scarcely one knows Me in truth”; and “by a great store of merit you have purchased this boat of a body; hurry across the ocean of suffering before it breaks.” Hence the verse says, “A person’s ascent occurs through the great maturation of good deeds.” “Ascent” means ascent to Vaikuṇṭha by means of the prescribed upāya, or entrance upon that upāya itself.
+
+One may object that this makes Bhagavān’s saving activity dependent upon beginningless and unrecognized merit and seems to conflict with the Bhāṣyakāra’s teaching that He protects solely through His own mercy, as in statements describing the destruction of every obstacle and attainment of supreme bhakti, knowledge, and devotion by His grace alone. Yet the same Bhāṣyakāra establishes bhakti and the other practices as means in the Bhāṣya and elsewhere; even the *Gadya* speaks of “in some manner” and of recourse to Dvaya. Earlier ācāryas likewise use analogies in which a tiny contribution stands in relation to a royal gift. The doctrine of causeless grace must therefore be understood as denying any *independent* or proportionate cause outside Him, not as denying the entire order of divinely produced qualifications and practices.
+
+Because even all unrecognized good deeds are themselves dependent upon Bhagavān, His protection remains independent in the relevant sense. Hence the verse adds, “Even there, He Himself is the cause.” “There” means even in the maturation of good deeds. The authority is such a text as: “He causes to perform good action the one whom He wishes to raise to these worlds.”
+
+“He Himself” means Mukunda Himself. To show that Bhagavān is the cause even of the maturation of merit, the verse says “skilled in bringing forth all things.” Scripture establishes Him as the cause of everything: “smaller than the small, greater than the great, the Self is lodged in the cave of the creature”; “the passionless one sees Him through the Creator’s grace”; “from Him the seven vital powers arise,” and so forth. Thus even the preparation that makes the sādhya-upāya possible ultimately has Bhagavān for its cause. ॥23॥
+
+To establish the distinction among qualified persons, a division among *sādhya-upāyas* must now be made. Yet knowledge of an upāya characterized as something to be accomplished presupposes knowledge of the already-established upāya. Bhagavān’s nature has already been specially described in the chapter on the three realities; here His character as upāya is therefore stated with scriptural proof before the sādhya-upāyas are divided. Since classifying the sādhya-upāyas requires a precise account of the forms of karma-yoga and the others, these are next defined. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The chapter begins by summarizing what is to be taught: in order to explain the nature of the means by dividing and distinguishing it, the author states that Bhagavān Himself is taught by the Upaniṣads as the means for His own attainment.
+
+If so, one may object, everyone should be liberated and there would arise the fault of partiality. The answer is: because beginningless offenses have produced His restraining disposition, prapadana and nididhyāsana are prescribed as means for pacifying that restraint and obtaining His favor. Those without them therefore do not attain liberation, and there is consequently no fault of inequality.
+
+What regulates which of the two is obtained? “A person’s ascent occurs through the great maturation of good deeds.” If so, would not the maturation of merit itself become the principal upāya? No. “Even there, He Himself is the cause.” Relying upon the beginningless chain of latent dispositions, Bhagavān Himself brings about the maturation of the good deed. The principal upāya is therefore He alone. ॥22॥ **[Verse-number discrepancy preserved from the source.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Translation:** Bhagavān, taught by the Upaniṣads, is the already-established means for attaining the goal. For gaining His gracious favor, scripture teaches the two courses of *prapadana* (self-surrender) and *nididhyāsana* (sustained contemplative worship). A person's entrance into either of these comes through a great maturation of merit; and even there, the ultimate cause is He Himself, who is supremely skilled in fashioning all things.
+
+**Introduction**
+
+In the preceding adhikāra it was established that the mumukṣus are of two kinds and that they are respectively the followers of prapatti with an intervening means (*sad-vāraka-prapatti-niṣṭha*) and direct prapatti (*advāraka-prapatti-niṣṭha*). Once one has spoken in this way of prapatti with and without an intervening means as two disciplines producing mokṣa, it becomes necessary to divide and examine those means carefully. Accordingly, this adhikāra explains that *upāya* is of two kinds, *siddhopāya* and *sādhyopāya*; that the siddhopāya is Śrīyaḥpati, the Lord of Śrī, who is all-powerful, foremost, and tender toward those who take refuge; that the sādhyopāyas by which this Protector of the surrendered is made gracious toward the seeker are bhakti, which is prapatti with an intervening discipline, and bhara-nyāsa, which is direct prapatti; that entrance into either of these two follows from the maturation of merit; and that the first cause even of such maturation is the Lord Himself, the primordial cause of the entire universe.
+
+The first pāda of the kārikā establishes the Lord as the *siddhopāya*. The term *Bhagavān* indicates that this is already well known. He is opposed to all that is blameworthy and is the repository of all auspicious qualities, and He has openly undertaken the vow of protecting those who seek refuge.
+
+The tradition cites declarations such as the following.
+
+**Sanskrit mūlam — Rāmāyaṇa [normalized]:**
+
+> अनृतं नोक्तपूर्वं मे न च वक्ष्ये कदाचन ।
+
+**Translation:** I have never before spoken an untruth, nor shall I ever speak one.
+
+**Sanskrit mūlam — Rāmāyaṇa [normalized from the damaged quotation]:**
+
+> अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम् ।  
+> न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः ॥
+
+**Translation:** I may abandon even my own life, or you, O Sītā, together with Lakṣmaṇa; but I will not abandon a promise once solemnly made—especially one made to Brāhmaṇas.
+
+**Sanskrit mūlam:**
+
+> मित्रभावेन सम्प्राप्तं न त्यजेयं कथंचन ।
+
+**Translation:** One who has approached me in the spirit of friendship I will never abandon in any way.
+
+**Sanskrit mūlam:**
+
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ।
+
+**Translation:** I grant fearlessness from all beings; this is my vow.
+
+**Sanskrit mūlam — Bhagavad-gītā 18.66:**
+
+> सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥
+
+**Translation:** I shall release you from all sins; do not grieve.
+
+Such statements make His self-assumed commitment to protection well known. The word *Bhagavān* is therefore appropriate to one possessed of the qualities required by the title *śaraṇāgata-vatsala*, one who has tender love for those who surrender.
+
+That He is the siddhopāya is not merely inferred; it is taught in the Upaniṣads. Hence the kārikā says that He is *upaniṣad-adhīta*, “read in the Upaniṣads.” Among the cited texts are:
+
+**Sanskrit mūlam:**
+
+> अमृतस्यैष सेतुः ।
+
+**Translation:** He is the bridge to immortality.
+
+**Sanskrit mūlam:**
+
+> यमेवैष वृणुते तेन लभ्यः ।
+
+**Translation:** He is attained by that very one whom He chooses.
+
+**Sanskrit mūlam [reading normalized]:**
+
+> धातुः प्रसादान्महिमानमात्मनः ।
+
+**Translation:** Through the grace of the Creator one beholds the greatness of the Self.
+
+The point is that when the bondage produced by all karma is destroyed by His favor and He is directly realized, the result is the bliss of release. Thus these and similar Upaniṣadic sentences teach that the Supreme Lord Himself is the siddhopāya.
+
+Yet a question arises. If this established means is omnipotent, an ocean of compassion, and firmly vowed to protect conscious beings, why does He not simply bestow His grace upon all embodied selves? The answer is that the individual has, through beginningless births, become subject to the senses and has repeatedly transgressed the scriptural injunctions and prohibitions. He has thereby become the recipient of the Lord's displeasure, yet has not performed what is required to appease that displeasure and make Him gracious.
+
+Hence the text cites:
+
+**Sanskrit mūlam [normalized]:**
+
+> तावदार्तिस्तथा वाञ्छा तावन्मोहस्तथा सुखम् ।  
+> यावन्न याति शरणं त्वामशेषाघनाशनम् ॥
+
+**Translation:** Distress lasts until then; desire lasts until then; delusion and the lack of true happiness last until then—until one takes refuge in You, the destroyer of every sin.
+
+For the sake of winning the Lord's graciousness, therefore, a person must perform one of the two sādhyopāyas, *prapadana* or *nididhyāsana*. In the variant reading *gatī*, the word *gati* also means “means.” Scripture teaches both courses. Examples cited for contemplative worship and surrender include the following.
+
+**Sanskrit mūlam [normalized]:**
+
+> ॐ इत्यात्मानं ध्यायथ ।
+
+**Translation:** Meditate upon the Supreme Self with “Oṃ.”
+
+**Sanskrit mūlam [normalized]:**
+
+> ॐ इत्यात्मानं युञ्जीत ।
+
+**Translation:** With “Oṃ,” one should yoke, that is, offer and concentrate, the self upon the Supreme Self.
+
+**Sanskrit mūlam:**
+
+> तमेवाद्यं पुरुषं प्रपद्येत ।
+
+**Translation:** One should take refuge in that primordial Person alone.
+
+**Sanskrit mūlam:**
+
+> तमेव शरणं व्रजेत् ।
+
+**Translation:** One should go to Him alone as refuge.
+
+**Sanskrit mūlam — Muṇḍaka Upaniṣad 2.2.8:**
+
+> क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥
+
+**Translation:** When that Supreme who is both higher and lower is seen, his karmas are destroyed.
+
+**Sanskrit mūlam:**
+
+> तमेवं विदित्वातिमृत्युमेति ।
+
+**Translation:** Knowing Him thus, one crosses beyond death.
+
+**Sanskrit mūlam — Śvetāśvatara Upaniṣad 6.18 [relevant phrase]:**
+
+> मुमुक्षुर्वै शरणमहं प्रपद्ये ।
+
+**Translation:** Desiring liberation, I indeed take refuge.
+
+**Sanskrit mūlam — Bhagavad-gītā 18.58:**
+
+> मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि ॥
+
+**Translation:** Fixing your mind on Me, you shall cross all difficulties through My grace.
+
+From such texts it is established that the individual must perform either bhakti or prapatti. If the Lord alone is the siddhopāya, and if His causeless compassion is sufficient, why are these sādhyopāyas required at all? They are required so that the Lord is not open to the faults of partiality and cruelty. By adopting the means ordained by Him, the soul becomes a proper recipient of the grace that was always present in Him.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**हिन्दी अनुवाद:** उपनिषदों में प्रतिपादित भगवान् ही प्राप्य की प्राप्ति के लिए सिद्ध उपाय हैं। उनकी प्रसन्नता प्राप्त करने के लिए शास्त्र प्रपदन अर्थात् आत्मसमर्पण और निदिध्यासन अर्थात् निरन्तर ध्यानात्मक उपासना—इन दो गतियों को बताता है। मनुष्य का इनमें से किसी एक में आरोहण महान् सुकृत-परिपाक से होता है; और उस सुकृत-परिपाक का भी मूल कारण वही सर्वनिर्माणनिपुण भगवान् हैं।
+
+**अवतारिका**
+
+पूर्व अधिकार में कहा गया कि मुमुक्षु अधिकारी दो प्रकार के हैं और वे क्रमशः सद्वारक-प्रपत्ति-निष्ठ तथा अद्वारक-प्रपत्ति-निष्ठ हैं। जब मोक्षसाधन के रूप में सद्वारक और अद्वारक प्रपत्ति—ये दो भेद कहे जा चुके, तब अब उन उपायों को पृथक् करके उनका विचार करना आवश्यक है। इसी हेतु इस अधिकार में बताया जाता है कि उपाय दो प्रकार के हैं—सिद्धोपाय और साध्योपाय। सिद्धोपाय हैं श्रीपति—शरणागतवत्सल, सर्वशक्तिमान् और प्रधानभूत परमेश्वर। उस शरणागतवत्सल भगवान् को अपने प्रति अनुकूल बनाने वाले साध्योपाय दो हैं—सद्वारक प्रपत्ति के रूप में भक्ति-मार्ग और अद्वारक प्रपत्ति के रूप में भरण्यास। इन दोनों में से किसी एक में प्रवेश सुकृत के परिपाक से होता है; और उस परिपाक का मूल कारण भी समस्त जगत् के आदिकारण भगवान् ही हैं।
+
+कारिका के प्रथम पाद से सिद्धोपाय परमेश्वर का प्रतिपादन किया गया है। *भगवान्* पद यह सूचित करता है कि उनका सिद्धोपायत्व सुप्रसिद्ध है। वे समस्त हेय के विरोधी, समस्त कल्याणगुणों के निधि तथा शरणागत-रक्षा की प्रतिज्ञा धारण करने वाले हैं।
+
+इस विषय में परम्परा निम्न वचनों को उद्धृत करती है।
+
+**संस्कृत मूल — रामायण [सामान्यीकृत]:**
+
+> अनृतं नोक्तपूर्वं मे न च वक्ष्ये कदाचन ।
+
+**हिन्दी अनुवाद:** मैंने पहले कभी असत्य नहीं कहा और न कभी कहूँगा।
+
+**संस्कृत मूल — रामायण [क्षत उद्धरण के आधार पर सामान्यीकृत]:**
+
+> अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम् ।  
+> न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः ॥
+
+**हिन्दी अनुवाद:** मैं अपने प्राण भी छोड़ सकता हूँ, अथवा हे सीते, तुम्हें लक्ष्मण सहित भी त्याग सकता हूँ; किन्तु विशेषतः ब्राह्मणों के प्रति की हुई प्रतिज्ञा को नहीं त्यागूँगा।
+
+**संस्कृत मूल:**
+
+> मित्रभावेन सम्प्राप्तं न त्यजेयं कथंचन ।
+
+**हिन्दी अनुवाद:** जो मित्रभाव से मेरी शरण आया है, उसे मैं किसी भी प्रकार त्यागूँगा नहीं।
+
+**संस्कृत मूल:**
+
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ।
+
+**हिन्दी अनुवाद:** मैं उसे समस्त भूतों से अभय देता हूँ; यही मेरा व्रत है।
+
+**संस्कृत मूल — भगवद्गीता १८.६६:**
+
+> सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥
+
+**हिन्दी अनुवाद:** मैं तुम्हें समस्त पापों से मुक्त कर दूँगा; शोक मत करो।
+
+ऐसे अनेक वचनों से यह प्रसिद्ध है कि भगवान् ने स्वयं रक्षक बनने की दीक्षा धारण की है। *शरणागतवत्सल* उपाधि के अनुकूल समस्त कल्याणगुण उनमें विद्यमान हैं; इसलिए उनके लिए *भगवान्* पद प्रयुक्त है।
+
+उनका सिद्धोपायत्व केवल अनुमान नहीं, उपनिषदों में प्रत्यक्ष प्रतिपादित है; इसीलिए कारिका में उन्हें *उपनिषदधीत* कहा गया। उद्धृत प्रमाणों में निम्न वचन हैं।
+
+**संस्कृत मूल:**
+
+> अमृतस्यैष सेतुः ।
+
+**हिन्दी अनुवाद:** यही अमृतत्व तक पहुँचाने वाला सेतु है।
+
+**संस्कृत मूल:**
+
+> यमेवैष वृणुते तेन लभ्यः ।
+
+**हिन्दी अनुवाद:** यह उसी को प्राप्त होता है जिसे यह स्वयं चुनता है।
+
+**संस्कृत मूल [सामान्यीकृत पाठ]:**
+
+> धातुः प्रसादान्महिमानमात्मनः ।
+
+**हिन्दी अनुवाद:** धाता की कृपा से आत्मा की महिमा का दर्शन होता है।
+
+तात्पर्य यह है कि समस्त कर्मबन्ध भगवान् की प्रसन्नता से छिन्न होने पर और उनका साक्षात्कार होने पर जीव मोक्षसुख को प्राप्त करता है। अतः ऐसे उपनिषद्वाक्य परमेश्वर को ही सिद्धोपाय सिद्ध करते हैं।
+
+अब प्रश्न है—यदि यह सिद्धोपाय सर्वशक्तिमान्, करुणासागर और चेतनों की रक्षा में दृढ़प्रतिज्ञ हैं, तो वे सब जीवों पर स्वयं ही कृपा क्यों नहीं कर देते? कारण यह है कि जीव अनादि जन्मों से इन्द्रियों का वशवर्ती होकर शास्त्रविहित विधि-निषेधों का उल्लंघन करता आया है। इससे वह भगवन्निग्रह का पात्र बना, पर उसने उस निग्रह को शान्त कर भगवान् को प्रसन्न करने का उपाय नहीं किया।
+
+इसलिए कहा गया है:
+
+**संस्कृत मूल [सामान्यीकृत]:**
+
+> तावदार्तिस्तथा वाञ्छा तावन्मोहस्तथा सुखम् ।  
+> यावन्न याति शरणं त्वामशेषाघनाशनम् ॥
+
+**हिन्दी अनुवाद:** दुःख तब तक है, इच्छा तब तक है, मोह और सच्चे सुख का अभाव तब तक है—जब तक मनुष्य समस्त पापों का नाश करने वाले तुम्हारी शरण नहीं जाता।
+
+भगवान् की प्रसन्नता के लिए मनुष्य को दो साध्योपायों में से किसी एक का अनुष्ठान करना चाहिए—प्रपदन अथवा निदिध्यासन। *गती* पाठ में भी *गति* का अर्थ उपाय ही है। शास्त्र दोनों मार्गों को बताता है। ध्यान और शरणागति के प्रमाणों में निम्न वचन उद्धृत हैं।
+
+**संस्कृत मूल [सामान्यीकृत]:**
+
+> ॐ इत्यात्मानं ध्यायथ ।
+
+**हिन्दी अनुवाद:** “ॐ” इस प्रकार परमात्मा का ध्यान करो।
+
+**संस्कृत मूल [सामान्यीकृत]:**
+
+> ॐ इत्यात्मानं युञ्जीत ।
+
+**हिन्दी अनुवाद:** “ॐ” के द्वारा अपने आत्मा को परमात्मा में संयोजित अथवा समर्पित करे।
+
+**संस्कृत मूल:**
+
+> तमेवाद्यं पुरुषं प्रपद्येत ।
+
+**हिन्दी अनुवाद:** उसी आदिपुरुष की शरण ग्रहण करे।
+
+**संस्कृत मूल:**
+
+> तमेव शरणं व्रजेत् ।
+
+**हिन्दी अनुवाद:** उसी को शरण के रूप में प्राप्त हो।
+
+**संस्कृत मूल — मुण्डकोपनिषद् २.२.८:**
+
+> क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥
+
+**हिन्दी अनुवाद:** उस परावर परमात्मा के दर्शन होने पर उसके कर्म क्षीण हो जाते हैं।
+
+**संस्कृत मूल:**
+
+> तमेवं विदित्वातिमृत्युमेति ।
+
+**हिन्दी अनुवाद:** उसे इस प्रकार जानकर मनुष्य मृत्यु से परे जाता है।
+
+**संस्कृत मूल — श्वेताश्वतरोपनिषद् ६.१८ [सम्बद्ध अंश]:**
+
+> मुमुक्षुर्वै शरणमहं प्रपद्ये ।
+
+**हिन्दी अनुवाद:** मोक्ष की इच्छा रखने वाला मैं उसकी शरण ग्रहण करता हूँ।
+
+**संस्कृत मूल — भगवद्गीता १८.५८:**
+
+> मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि ॥
+
+**हिन्दी अनुवाद:** मुझमें चित्त रखने पर मेरी कृपा से तुम समस्त दुर्गम बाधाओं को पार कर जाओगे।
+
+इन प्रमाणों से सिद्ध है कि जीव को भक्ति अथवा प्रपत्ति में से किसी एक का अनुष्ठान करना चाहिए। यदि भगवान् ही सिद्धोपाय हैं और उनकी निर्हेतुक कृपा पर्याप्त है, तो साध्योपाय की आवश्यकता क्यों? इसलिए कि परमेश्वर पर वैषम्य अथवा नैर्घृण्य का दोष न आए। उनके द्वारा विहित उपाय को ग्रहण करने पर जीव उनकी अनादि कृपा का उपयुक्त पात्र बनता है।
+
+यहाँ *निदिध्यासन* पद से कर्मयोग और ज्ञानयोग सहित ब्रह्मविद्यारूप उपासना कही गई है। कुछ व्याख्याकार *गति* का अर्थ ज्ञान लेते हैं। आगे इसी अधिकार में साध्योपाय को ज्ञानविशेष सिद्ध किया जाएगा, इसलिए यह अर्थ भी अनुचित नहीं। इससे यह भी सिद्ध होता है कि ज्ञानरूप न होने वाला केवल कर्मयोग स्वतन्त्र साक्षात् मोक्षोपाय नहीं, यद्यपि वह आवश्यक सहकारी है।
+
+भक्ति और प्रपत्ति का प्रधान प्रयोजन प्राप्ति के प्रतिबन्ध को दूर करके भगवान् की कृपा को साधक के विषय में फलदायी बनाना है। इसलिए वे भगवत्प्रसन्नता के उपाय हैं। भगवान् की प्राप्ति के लिए प्रधान उपाय भगवान् स्वयं हैं—यही मुख्य सिद्धान्त है।
+
+एक और प्रश्न है—जब श्रीपति चेतनरक्षा में प्रतिज्ञाबद्ध हैं और उनके द्वारा दिखाए गए ये दो मार्ग भी उपलब्ध हैं, तब सभी जीव इनमें प्रवेश क्यों नहीं करते? क्योंकि ऐसे प्रवेश के लिए महान् सुकृत का परिपाक आवश्यक है। श्रीराम के विषय में कहा गया है कि “किसी प्रकार किया हुआ थोड़ा-सा भी उपकार उन्हें प्रसन्न कर देता है।” कभी-कभी किसी अल्प, आकस्मिक सुकृत के परिपाक से भगवान् की कृपादृष्टि, सात्त्विक संगति, सदाचार्य की प्राप्ति और अन्ततः साध्योपाय का अनुष्ठान सम्भव होता है। उस सुकृत का भी मूल कारण भगवान् ही हैं।
+
+सृष्टि से पूर्व समस्त जीव सूक्ष्म दशा में थे और उनके पास क्रियाशील शरीर-इन्द्रिय नहीं थे। परमकृपा से भगवान् ने शरीर और करण प्रदान किए, शास्त्र के विधि-निषेध-वाक्यों द्वारा अपनी आज्ञाएँ ज्ञात कराईं और प्रत्येक काल में सत्पुरुषों को पृथ्वी पर रखकर उन आज्ञाओं का उपदेश कराया। साध्योपाय का अनुष्ठान सम्भव होना भी उन्हीं के दिए शरीर-करण पर निर्भर है। इसलिए उन्हें *अखिलनिर्माणनिपुण* कहा गया। वही शरीर-करण-संघात पूर्वकर्मानुसार सुख-दुःख का अनुभव भी कराता है और परमात्मप्राप्ति के अनुकूल साधन भी देता है। उचित समय पर भगवान् अपनी कृपादृष्टि, सात्त्विक संगति, सदाचार्य-प्राप्ति, सिद्धोपाय का ज्ञान और किसी एक साध्योपाय में प्रवेश कराकर जीव को अपने तक पहुँचाते हैं। इसलिए श्रीपति ही मोक्षप्राप्ति के प्रधान कारण हैं।
+</details>
+
 </details>
 
 ## उपायोपेयौ 
@@ -574,6 +946,11 @@ is a special kind of expansion of knowledge.
 ई उपासनात्मक ज्ञानदिंद प्रापिसल्पडुव उपेय रूपवाद ज्ञानवु जीवात्मनिगॆ मुक्ति दशॆयल्लि विकासवागि प्राप्यवाद स्वस्वरूपाविर्भाव विशिष्ट परमात्म स्वरूप गुण विग्रह विभूति विशिष्टवाद परब्रह्म विषयवाददु.  
 इवन्नु आचार्यरु **इवट्रिल्** ऎंदारंभिसि विवरिसुत्तारॆ.  
 अदागि ई ऎरडु विध ज्ञानगळल्लि उपायात्मक ज्ञानविकास विशेषवु-भक्ति प्रपत्ति रूपवादद्दु.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+उनके (अर्थात् मुमुक्षुओं के) द्वारा ग्रहण किया जाने वाला उपाय एक विशिष्ट प्रकार का ज्ञान-विकास है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -692,6 +1069,16 @@ is a special kind of expansion of knowledge.
 इवर्गळुक्कु प्रपदननिदिध्यासनगती ऎऩ्ऱु सॊल्लप्पट्ट
 उपायनिष्ठर्गळुक्कु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**उपाय और उपेय का स्वरूप**
+
+सद्वारक और अद्वारक—इन दोनों प्रकार के साधकों का कर्तव्य उपाय क्या है? *कर्तव्य* शब्द से यहाँ केवल साध्योपाय ग्रहण होता है। वह ज्ञान के विकास का एक विशिष्ट रूप है। “ज्ञान से मोक्ष” इस शास्त्रीय सिद्धान्त का यही अभिप्राय है।
+
+और इस साध्योपाय से प्राप्त होने वाला उपेय क्या है? वह भी ज्ञान के विकास का एक विशिष्ट रूप है। किन्तु उपायभूत ज्ञान और उपेयरूप ज्ञान एक नहीं हैं; उनमें स्पष्ट भेद है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -742,6 +1129,11 @@ The upeya or object of attainment which can be realised by this means is another
 <details><summary>विजय-राघवः (क)</summary>
 
 **इत्ताले साध्यमाय् प्राप्ति-रूपमान उपेयमावदु?** - ई साध्योपायदिन्दले साधिसबहुदाद प्राप्ति-रूपवाद उपेयवु यावुदु? अदू ऒन्दु ज्ञान-विकासवे. हीगॆ साध्योपायवू उपेयवू ऎरडू ज्ञान-विकास-विशेषवॆन्दु हेळल्पट्टितु हागादरॆ ऎरडू ऒन्दॆयो ऎन्दरॆ अवॆरडक्कू तुम्बा वैलक्षण उण्टॆन्दु तिळिसुत्तारॆ.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस उपाय द्वारा जो उपेय अथवा प्राप्तव्य वस्तु प्राप्त की जा सकती है, वह दूसरे प्रकार का विशिष्ट ज्ञान-विकास है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -825,6 +1217,24 @@ The upeya or object of attainment which can be realised by this means is another
 उण्डुपण्णप्पडुवदाय् ऒरु = उपायमागच् चॊऩ्ऩ ज्ञानत्तैविड
 वेऱाऩ; विशेष पदत्तिऩुडैय अर्थत्तै विवरिक्किऱार् इवऱ्ऱिल् इति.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Here *nididhyāsana* denotes the Brahmavidyā-form meditation that includes the disciplines of karma-yoga and jñāna-yoga. Some commentators take *gati* as denoting knowledge. Since the present adhikāra itself will establish that the sādhyopāya is a special form of knowledge, that interpretation is not objectionable. It also follows that karma-yoga, which is action rather than knowledge, is not by itself the immediate saving means, though it is an indispensable auxiliary.
+
+The principal function of bhakti and prapatti is to remove the obstruction to attainment and to cause the Lord's favor to become effective for the aspirant. They are therefore means to His graciousness. The Lord Himself alone is the primary means to the attainment of the Lord; this is the central siddhānta.
+
+A further question arises: if Śrīyaḥpati is thus pledged to protect and the two paths shown by Him are available, why does not every conscious being enter one of them? Because such entrance requires the ripening of a great merit. As it is said of Rāma, “By even some single service rendered somehow, He becomes pleased.” Even a small, accidental merit may mature into the Lord's gracious glance, sattvic association, approach to a true ācārya, and finally the performance of a sādhyopāya. And the Lord Himself is the root cause even of that merit.
+
+Before creation all conscious beings were in the subtle condition, without operative bodies and senses. Out of supreme compassion He supplied bodies and organs, made His commands known through the injunctions and prohibitions of scripture, and arranged for saintly persons to be present upon the earth in every age to teach those commands. The possession of body and organs, which is itself given by the Lord, makes the performance of a sādhyopāya possible. Therefore He is *akhila-nirmāṇa-nipuṇa*, “skilled in the fashioning of all.” With extraordinary skill He makes the same body-and-organ complex serve two functions: according to prior karma it enables the experience of pleasure and pain, and at the same time it provides the instruments needed for attaining the Lord. Thus, through His gracious glance at the proper time, sattvic companionship, the attainment of a true ācārya, knowledge of the siddhopāya, and adoption of one of the sādhyopāyas, He Himself brings the soul to Himself. Śrīyaḥpati is therefore the principal cause of mokṣa-attainment.
+
+**The Nature of Upāya and Upeya**
+
+What is the means that these two classes—the sad-vāraka and advāraka followers—must perform? Since the question asks for what is *kartavya*, “to be done,” it concerns the sādhyopāya. It is a particular expansion or manifestation of knowledge. The scriptural statement “mokṣa is through knowledge” points to this fact.
+
+What, then, is the attainable goal produced by such a means? That too is a particular expansion of knowledge. Yet the knowledge constituting the means and the knowledge constituting the goal are not identical. Their differences are now explained.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -906,6 +1316,11 @@ which define His essential nature or substance ( svarūpa),
 along with the qualities Associated invariably with the respective vidyā or form of meditation. 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इनमें से जो विशिष्ट ज्ञान-विकास उपाय है, उसे ज्ञान के करणों (इन्द्रियों आदि साधनों) की सहायता की अपेक्षा रहती है और वह शास्त्रों में विहित है। उसका विषय वे ब्रह्म हैं, जो सदा पाँच धर्मों—सत्यम्, ज्ञानम्, अनन्तम्, आनन्दम्, अमलत्वम्—से युक्त हैं, जो उनके स्वरूप (द्रव्य) को परिभाषित करते हैं, तथा उन गुणों से भी युक्त हैं जो अपनी-अपनी विद्या अथवा उपासना-रूप के साथ अनिवार्य रूप से सम्बद्ध रहते हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इवऱ्ऱिलुपाय मागिऱ ज्ञानविकासविशेषम् करणसापेक्षमुमाय् शास्त्रविहितमुमाय् सत्यत्वादिगळाऩ स्वरूपनिरूपकधर्मङ्गळञ्जोडे कूडिऩ अव्वो विद्याविशेष प्रति नियतगुणादि नियतब्रह्मविषयमुमायिरुक्कुम्.  
@@ -973,6 +1388,54 @@ along with the qualities Associated invariably with the respective vidyā or for
 **उपेय माहिर ज्ञान विकास विशेषम्** उपाय ज्ञानक्किंत बेरॆ ऎंदु निरूपिसुत्तारॆ.  
 अदागि उपेय ज्ञानविकास विशेषवु-उपायानुष्ठानदिंद हॊंदल्पडुव ज्ञानविकास विशेषवु.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+For these two kinds of seekers, the common form of the means is a particular expansion of knowledge; and the attainment that is the goal is likewise a particular expansion of knowledge. Of these, the expansion of knowledge that constitutes the *upāya* is dependent upon instruments and conditions and is prescribed by scripture. **[Text cut.]**
+
+**Sāraprakāśikā**
+
+The similarity in form between that which is to be attained and that which brings about attainment is taught by statements such as: “What is the form of the means to mokṣa? It is the two-syllabled word *bhakti*,” and the like. Hence the text says, “For these, the common means….” “These” means those established respectively in mediated and direct prapatti.
+
+If both the knowledge that is the upāya and the knowledge that is the upeya have Brahman and His qualities as their object, why should both not equally be upāyas, or equally be upeyas? The distinction is therefore stated by describing the special characteristics of the two forms of knowledge. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“These” means the one who possesses other means and the one who possesses none (*sakiñcana* and *akiñcana*). In prapatti, qualities such as Bhagavān’s *vātsalya* are contemplated; in the several vidyās, the particular attributes assigned to each are contemplated. **[Text cut.]**
+
+**Mūlam**
+
+The knowledge that is the upāya has as its object Brahman as delimited by the five attributes that define His essential nature—truth, knowledge, infinitude, bliss, and freedom from defect—together with the particular qualities specifically prescribed in the respective vidyās. The special expansion of knowledge that is the goal, however, is independent of external instruments, belongs naturally to the liberated self, and has as its object Brahman in His fullness together with all His qualities, manifestations, and glories. **[Reconstructed from the highly corrupt transcript with the commentaries.]**
+
+**Sāraprakāśikā**
+
+In each vidyā Brahman is made the object of contemplation as qualified by truth, knowledge, infinitude, bliss, purity, and certain additional attributes taught specifically in that vidyā. Consequently the knowledge functioning as an upāya has a delimited object, is enjoined, and depends upon instruments and conditions.
+
+The knowledge that is the upeya differs in mode: it is independent of instruments, is not an act to be produced by injunction, arises naturally in the liberated condition, and takes Brahman as its object without such restriction—Brahman complete with His qualities, vibhūtis, and the rest. Because of these differences in mode, the fault that was alleged does not arise. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The expression “specifically assigned” refers to such attributes as *saṃyadvāmatva* and the other qualities taught in particular contemplations. “Natural” is used because, although the mumukṣu also possesses knowledge while practicing the upāya, that knowledge is regulated by scripture and is therefore called “scripturally prescribed.” In the state of attainment, however, knowledge is not regulated by a particular injunction; only its intrinsic expansion, service-nature, dependence, and related features are fixed by the self’s nature. Hence it is called “naturally obtained.”
+
+A further objection is now considered. **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The special manifestation of knowledge that functions as the *upāya* depends upon the internal organ and senses; it is enjoined by scripture; and its object is Brahman endowed with the essential defining characteristics such as truth, knowledge, infinitude, bliss, and freedom from impurity, together with those auspicious qualities and the divine auspicious form that are specifically prescribed in the particular Brahmavidyā being practiced.
+
+The special manifestation of knowledge that constitutes the *upeya*, by contrast, is independent of the mind and senses; it arises naturally when the obstruction has been removed; and it has as its object the fully manifest Brahman, complete with all auspicious qualities, both vibhūtis, divine form, majesty, and everything else belonging to Him.
+
+Thus the knowledge of the means and the knowledge of the goal differ in three respects. First, the former requires mind and senses, whereas the latter does not. Second, the former must be produced in the mode enjoined by scripture, whereas the latter does not stand in need of a new injunction: when the obstruction is destroyed it manifests by itself. Third, the former takes Brahman under the limited configuration specified in the particular vidyā being practiced, while the latter directly experiences the plenitude of Brahman in the entirety of His auspicious nature.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+उपायभूत ज्ञानविशेष मन और इन्द्रियों पर आश्रित है, शास्त्रविहित है और उसका विषय वह ब्रह्म है जो सत्यत्व, ज्ञानत्व, अनन्तत्व, आनन्दत्व और अमलत्व जैसे स्वरूपनिरूपक धर्मों से तथा उस-उस ब्रह्मविद्या में विशेषतः विहित कल्याणगुण और दिव्यमङ्गलविग्रह से युक्त है।
+</details>
+
 </details>
 
 ### उपेयः
@@ -1050,6 +1513,11 @@ and has for its object Brahman perfect with all qualities and glorious possessio
 ब्रह्मवन्नू अवन गुणविभूत्यादि विशेषणगळॆल्लवन्नू साक्षात्करिसुत्तदॆ ऎंदर्थ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जो उपेय (प्राप्तव्य) एक विशिष्ट प्रकार का ज्ञान-विकास है, उसे ज्ञान के किसी करण की अपेक्षा नहीं रहती। वह जीवात्मा का स्वाभाविक उत्तराधिकार (सहज सम्पत्ति) है और उसका विषय वे ब्रह्म हैं जो समस्त गुणों तथा दिव्य विभूतियों से परिपूर्ण हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपेयमागिऱ ज्ञानविकासविशेषम् करणनिरपेक्षमुमाय् स्वभावप्राप्तमुमाय् गुणविभूत्यादिगळॆल्लात्तालुम् परि-पूर्णब्रह्मविषयमुमायिरुक्कुम्.  
@@ -1092,6 +1560,47 @@ and has for its object Brahman perfect with all qualities and glorious possessio
 ज्ञानविकास दासत्व पारतन्त्र्यादिमात्र नियमितेति स्वभावप्राप्तमुमाय् इत्युक्तिः ननु ॥।  
 (सा।सं।) कतिपयगुण विषयादुपायात्सर्व गुणविषयोपेयलाभेतत्क्रतु न्यायविरोध इत्यत्राह।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The spontaneous manifestation of the liberated soul's knowledge is illustrated by a statement from the Viṣṇudharma.
+
+**Sanskrit mūlam [normalized from the damaged print]:**
+
+> यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः ।  
+> दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥
+
+**Translation:** Just as the radiance of a jewel is not newly produced when its dirt is washed away, so knowledge is not newly produced in the self when its defects are removed.
+
+The light was there already; impurity merely covered its manifestation. Likewise, when the defect born of connection with prakṛti disappears, the soul's knowledge does not have to be manufactured anew—it manifests naturally.
+
+The distinction can also be put this way: the upāya-knowledge has Brahman as its object under the five essential defining attributes and the specifically enjoined qualities of the relevant vidyā. Upeya-knowledge, however, has as its object the complete Brahman endowed with all auspicious qualities, both realms, sovereignty, divine form, and every perfection.
+
+The author therefore gives a kārikā in order to settle the point precisely.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+उपेयभूत ज्ञानविशेष मन और इन्द्रियों से निरपेक्ष है, आवरण हटने पर स्वभावतः प्रकट होता है और उसका विषय समस्त कल्याणगुण, उभयविभूति, दिव्यरूप, ऐश्वर्य आदि से परिपूर्ण ब्रह्म है।
+
+इस प्रकार उपायज्ञान और उपेयज्ञान में तीन प्रमुख भेद हैं। प्रथम, उपायज्ञान को मन-इन्द्रिय की अपेक्षा है, उपेयज्ञान को नहीं। द्वितीय, उपायज्ञान शास्त्रविहित रूप से उत्पन्न होना चाहिए, जबकि उपेयज्ञान के लिए कोई नवीन विधि नहीं चाहिए; अवरोध हटने पर वह स्वयं प्रकट होता है। तृतीय, उपायज्ञान उस विशेष विद्या में विहित गुणरूप सीमा में ब्रह्म को ग्रहण करता है, जबकि उपेयज्ञान परिपूर्ण ब्रह्म का समग्र अनुभव करता है।
+
+मुक्तदशा में ज्ञान के स्वाभाविक आविर्भाव को विष्णुधर्म के इस वचन से समझाया गया है।
+
+**संस्कृत मूल [क्षत मुद्रण के आधार पर सामान्यीकृत]:**
+
+> यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः ।  
+> दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥
+
+**हिन्दी अनुवाद:** जैसे मणि का मल धो देने पर उसकी ज्योति नई उत्पन्न नहीं की जाती, वैसे ही आत्मा के दोष हट जाने पर ज्ञान नया उत्पन्न नहीं किया जाता।
+
+प्रकाश पहले से विद्यमान था; मल ने केवल उसकी अभिव्यक्ति रोकी थी। इसी प्रकार प्रकृतिसम्बन्धजन्य दोष हटते ही आत्मज्ञान नया बनाया नहीं जाता, वह स्वतः प्रकट होता है।
+
+उपायज्ञान सत्यत्व आदि पाँच स्वरूपनिरूपक धर्म और सम्बद्ध विद्या में विहित विशिष्ट गुणों सहित ब्रह्म का विषय होता है; उपेयज्ञान समस्त कल्याणगुण, रूप, उभयविभूति, ऐश्वर्य आदि सहित परिपूर्ण ब्रह्म का विषय होता है।
+
+इस विषय को निश्चित करने के लिए एक कारिका दी गई है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1194,6 +1703,11 @@ it does not exclude other qualities (and forms ).
 आग “सर्वंहपश्यः पश्यति, निरंजनः परमं साम्यमुपैति, सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा” इत्यादि श्रुति विरोधवु दुष्परिहरवागुत्तदॆ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'तत्क्रतु' का सिद्धान्त (तत्क्रतु न्याय—जिसका तात्पर्य यह है कि मनुष्य जिस रूप अथवा रीति से और जिन गुणों के साथ ईश्वर का ध्यान करता है, उसी रूप में और उन्हीं गुणों के साथ वह उन्हें प्राप्त करता है; यद्यपि किसी विद्या में भगवान् की सेवा विशेष रूप से विहित नहीं होती, तथापि मुक्ति के पश्चात् वह प्राप्त होगी) केवल इतना कहता है कि जिन गुणों (तथा रूपों) का ध्यान किया जाता है, वे प्राप्ति में सम्मिलित रहेंगे—किन्तु वह अन्य गुणों (तथा रूपों) का निषेध नहीं करता।
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपासितगुणादेर्या प्राप्तावप्यबहिष्क्रिया ।  
@@ -1273,6 +1787,82 @@ it does not exclude other qualities (and forms ).
 उपायत्वमावदु—कारणत्वम् तमेव विद्वान् अमृत इह भवति नान्यः पन्थाः ऎऩ्ऱ वाक्यत्ताल्.  
 इव्वुलगिल्
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The special form contemplated in the upāsanā is not excluded from the attained experience; that inclusion is what is to be understood through the *tat-kratu* principle. But the principle does not require exclusion of every other mode or attribute. **[Reconstructed from commentary; source line is severely corrupt.]**
+
+**Sāraprakāśikā**
+
+One might object that if the knowledge serving as upāya and the knowledge constituting the goal differ in this way, the *tat-kratu-nyāya*—the rule that one becomes according to one’s contemplation—would be contradicted. Therefore the text says, “the contemplated [form] is not excluded.”
+
+In “As a person’s resolve is in this world, so he becomes after departing from here,” the force of the expression is that the qualities actually contemplated are necessarily included in attainment. The *tat-kratu* principle has precisely this much force. It does not mean that the attained Brahman must possess only the attributes explicitly included in a given contemplation, in a manner contradicting revealed texts such as “he enjoys all desires together with the omniscient Brahman” and “stainless, he attains supreme sameness.”
+
+It may then be asked: if scripture already teaches that in liberation one experiences Brahman together with all auspicious attributes, why should there ever arise a doubt that only contemplated attributes are obtained, and what purpose remains for the *tat-kratu* rule in Vedānta? The answer is that certain texts speak, for example, of ākāśa or prāṇa as though each were the cause of all. If one accepted such statements literally as establishing mere insentient entities as the universal cause, then—because the causal reality is itself prescribed as the object of meditation, and because what is meditated is necessarily attained—one would incur the unacceptable conclusion that an insentient entity is the supreme human goal. The *tat-kratu* rule therefore serves, among other things, to signal the interpretive principle by which such passages are understood as referring to Brahman through those designations, and not to mere insentient matter. Thus the rule is not purposeless.
+
+Another question follows: if Bhagavad-experience itself is the fruit, why does the Mūla-mantra and related teaching present *kainkarya* as the fruit? **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+If the upāya has as its object only certain attributes while the attained state includes all attributes, does this not violate the *tat-kratu* rule? The answer is “the contemplated [form] is not excluded.” The qualities and other factors that function as specifications in the contemplation—including, by “and so forth,” such things as a prescribed seat or setting—are indeed included in the eventual Brahman-experience. This inclusion is what is meant by the principle that the result corresponds to the upāsanā. The rule does not mean that all attributes other than those expressly contemplated are excluded.
+
+Thus there is no room for the objection. “So indeed,” says the scripture; it does not say “only so and in no other way.” **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Sanskrit mūlam [page damaged; cautious normalization]:**
+
+> उपासितगुणादेः प्राप्यत्वेऽप्यबहिष्क्रिया ।  
+> सा तत्तन्नयग्राह्या नाकारान्तरवर्जनम् ॥ २३ ॥
+
+**Translation:** Even in the state of attainment, the qualities and other features under which Brahman was meditated upon are not excluded. The relevant scriptural reasoning is to be understood as establishing their continued presence, not as excluding His other modes and attributes.
+
+The Upaniṣadic statement, “As a person purposes in this world, so does he become after departing from here,” does not mean that the attained Brahman is restricted only to those qualities contemplated in the particular meditation. Rather, it means that the qualities under which Brahman was meditated upon are certainly not absent in the attained state. One must not infer that His other auspicious attributes are absent.
+
+If one were to say that the Lord possesses for each liberated soul only the attributes specifically contemplated by that soul, one would have to admit that fully endowed Brahman appears differently and incompletely to different liberated persons. That would amount to a contraction of knowledge even in release and would contradict the Upaniṣadic and sūtra teachings that one's own nature becomes fully manifest. It would also conflict with such texts as the following.
+
+**Sanskrit mūlam — Taittirīya Upaniṣad 2.1.1:**
+
+> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ॥
+
+**Translation:** He enjoys all desirable things together with the all-knowing Brahman.
+
+**Sanskrit mūlam [normalized]:**
+
+> निरञ्जनः परमं साम्यमुपैति ।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**संस्कृत मूल [पृष्ठ क्षत; सावधानीपूर्वक सामान्यीकृत]:**
+
+> उपासितगुणादेः प्राप्यत्वेऽप्यबहिष्क्रिया ।  
+> सा तत्तन्नयग्राह्या नाकारान्तरवर्जनम् ॥ २३ ॥
+
+**हिन्दी अनुवाद:** जिन गुणों आदि से ब्रह्म की उपासना की गई है, प्राप्तिदशा में भी उनका बहिष्कार नहीं होता। सम्बद्ध शास्त्रीय न्याय का अर्थ उनकी उपस्थिति ग्रहण करना है, भगवान् के अन्य रूपों और गुणों को निषिद्ध मानना नहीं।
+
+“मनुष्य इस लोक में जैसी उपासना करता है, यहाँ से जाने पर वैसा ही होता है”—इस श्रुतिवाक्य का अर्थ यह नहीं कि प्राप्त ब्रह्म केवल उन्हीं गुणों तक सीमित है जिनका उस विशेष उपासना में ध्यान किया गया। अर्थ इतना है कि जिन गुणों का ध्यान किया गया वे प्राप्तिदशा में अनुपस्थित नहीं होते। इससे अन्य कल्याणगुणों का निषेध नहीं होता।
+
+यदि कहा जाए कि प्रत्येक मुक्त को भगवान् केवल उन्हीं गुणों के साथ दिखाई देते हैं जिनका उसने ध्यान किया था, तो एक ही परिपूर्ण ब्रह्म भिन्न-भिन्न मुक्तों को अपूर्ण रूप से दिखाई देगा; इससे मुक्तदशा में भी ज्ञानसङ्कोच मानना पड़ेगा। यह आत्मस्वरूप के पूर्ण आविर्भाव को बताने वाले श्रुति-सूत्र-वचनों के विरुद्ध होगा और निम्न वचनों से भी विरोध करेगा।
+
+**संस्कृत मूल — तैत्तिरीयोपनिषद् २.१.१:**
+
+> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ॥
+
+**हिन्दी अनुवाद:** वह सर्वज्ञ ब्रह्म के साथ समस्त काम्य आनन्दों का अनुभव करता है।
+
+**संस्कृत मूल [सामान्यीकृत]:**
+
+> निरञ्जनः परमं साम्यमुपैति ।
+
+**हिन्दी अनुवाद:** निर्मल होकर वह परम साम्य को प्राप्त होता है।
+
+अतः जिन गुणों से उपासना की गई है वे प्राप्तिदशा में भी विद्यमान और अनुभूत रहते हैं; किन्तु इससे अन्य कल्याणगुणों अथवा उनके अनुभव का निषेध नहीं होता।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1319,6 +1909,13 @@ as it is the overflow of the experience (of Bhagavān ) which is attained.
 
 प्राप्तिरूपवाद उपेयवु ज्ञान विकास विशेषवॆंदू “नित्यकिंकरो भवानि” ऎंदु गद्यदल्लि हेळिरुवुदु हेगॆ ऎंबुदक्कॆ समाधानवागि, **प्राप्तिरूपमान इव्वनुभवत्तिनुडैय** ऎंदारंभिसि आचार्यरु अनुग्रहिसुत्तारॆ.  
 अदागि ई प्राप्ति रूपवाद ज्ञान विकास विशेषवु निरतिशय भोग्यवस्त्वनुभववाद्दरिंद, कैंकर्य पर्यंत परिणमिसि कॊंडल्लदॆ इरुवुदिल्लवाद्दरिंद कैंकर्यवू भक्ति प्रपत्ति रूप उपाय ज्ञान साध्यवागि उपेयवागुत्तदॆ.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् की सेवा भी उपेय (प्राप्तव्य) है, क्योंकि वह उस (भगवद्-) अनुभव का उद्रेक (उमड़ाव) है जो प्राप्त किया जाता है।
+
+भगवान् ही उपाय और उपेय दोनों हैं
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1378,6 +1975,46 @@ as it is the overflow of the experience (of Bhagavān ) which is attained.
 “तथेतःप्रेत्ये, त्येवहिश्रुतिः
 नतु, तथैवेत:प्रेत्येति भावः। ईश्वर स्याधिकारि द्वय विषये प्युपायत्वाकार भेद ॥।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+*Kainkarya* is the overflow (*parivāha*) of this limitless divine experience and is itself the upeya. **[Reconstructed from the transcript.]**
+
+**Sāraprakāśikā**
+
+A further objection is raised. If *kainkarya* is also a human goal, and if it is the activity of a *śeṣa* that produces excellence for the *śeṣin*, how can it simultaneously be spoken of as connected with the fruit of the upāya? The response is that *kainkarya* is the overflow of the fruit itself. Even if one failed to understand this, *kainkarya* would still have to be admitted as the supreme human goal. Otherwise every ordinary worldly activity, since in an ultimate ontological sense it occurs within Bhagavān’s cosmic play and therefore contributes to the manifestation of the Lord’s sovereignty, would become a supreme goal even for the bound soul. That absurdity would remove any reason for anyone to undertake a means to mokṣa. Therefore it must be the *experienced, conscious kainkarya* arising from liberated Bhagavad-experience that is the supreme human end. This does not contradict describing the human goal as knowledge, because the service flows from and expresses that knowledge.
+
+Accordingly the text says that *kainkarya* is the overflow of the experience.
+
+Another objection: if both upāya and upeya are forms of knowledge of Brahman, then Bhagavān, being the object of that knowledge and therefore distinct from the cognitive state, how can He Himself be called upāya and upeya? Although He is distinct from knowledge as its object, scripture calls Him a “bridge” because He brings the self to the special destination, and other texts establish Him as intrinsically and unsurpassably enjoyable. Moreover, other upāyas give their fruits only through His bestowal. On these grounds He is properly placed in the position both of means and of goal. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The result is the inclusion of the contemplated form, not the exclusion of every other form; hence the objection does not arise. This is precisely the intent of the revealed rule.
+
+The Lord’s way of being upāya differs according to the two kinds of qualified persons, and this difference is explained next. **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Translation:** Free from stain, he attains supreme similarity.
+
+Accordingly, whatever qualities of Brahman were meditated upon remain present and are experienced at attainment; but it does not follow that His other auspicious qualities are absent, nor that the liberated one fails to experience them.
+
+**Bhagavān as Both Upāya and Upeya**
+
+Even though the attained state consists in the full experience of Brahman, kainkarya is also taught as the principal fruit. How does service fit into the manifestation of knowledge that constitutes the goal? The answer is that the full experience of Brahman becomes a continuous current. The joy produced by that experience overflows to such a degree that the liberated self cannot remain without serving the Supreme Person. Thus the very special manifestation of knowledge naturally issues in kainkarya. Service is therefore also the upeya. This is why the author of the Śrībhāṣya says in the Śaraṇāgati-gadya that the supreme fruit is eternal kainkarya.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**भगवान् का उपायत्व और उपेयत्व**
+
+पूर्ण ब्रह्मानुभव ही प्राप्ति का स्वरूप होने पर भी कैङ्कर्य को मुख्य फल कहा गया है। इसका कारण यह है कि परिपूर्ण ब्रह्मानुभव निरन्तर प्रवाह बन जाता है। उस अनुभव से उत्पन्न आनन्द इतना अधिक होता है कि मुक्तजीव परमपुरुष की सेवा किए बिना रह नहीं सकता। अतः वही ज्ञानविकास कैङ्कर्यरूप में परिणत होता है। इस प्रकार कैङ्कर्य भी उपेय है। इसी कारण श्रीभाष्यकार ने शरणागतिगद्य में नित्यकैङ्कर्य को मुख्य फल कहा है।
+</details>
+
 </details>
 
 ### भगवान्
@@ -1477,6 +2114,11 @@ because He is Himself the object that is to be enjoyed.
 अंदरॆ सर्वपापेभ्यो मोक्षयिष्यामि ऎंब संकल्पवू, कैंकर्य प्रति संबंधित्ववू लक्ष्मीनारायणरिब्बरल्लियू अन्वयिसुत्तदॆ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+ईश्वर उस ज्ञान के विषय हैं जो उपाय है, और उस ज्ञान के भी विषय हैं जो प्राप्ति (उपेय) है। वे उपाय हैं, क्योंकि वे (अभिलषित) फल के दाता हैं; और इसी प्रकार वे उपेय हैं, क्योंकि वे स्वयं ही वह विषय हैं जिसका भोग (अनुभव) किया जाना है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इव्वुपायरूपमायुम् प्राप्तिरूपमायुमिरुक्किऱ ज्ञानत्तुक्कु विषयमाय्क् कॊण्डु फलप्रदत्वभोग्यत्वादिवेषत्ताले ईश्वरऩुक्कु उपायत्वमुम् उपेयत्वमुम्.
@@ -1508,6 +2150,36 @@ because He is Himself the object that is to be enjoyed.
 इव्वुपाय रूपमायिति.  
 नन्वेवं भक्तिप्रपत्त्यो रुपायत्वेभगवतोयज्ञाद्याराध्य देवतान्तर साधारण फल प्रदत्वादि व्यतिरेकेणोपकारा भावा दुपायत्वोप देशोनिमित्तस्स्या दित्यत्र भक्ते प्रपन्ने चोपकारकत्वप्रकार विशेषमाह.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The knowledge that is both the means and the attained experience has Bhagavān as its object. Because He grants the fruit and because He is the unsurpassed object of enjoyment, He has upāya-hood and upeya-hood in the principal sense. In the case of one established in prapatti, His being upāya takes the form of occupying the place of another means. **[Reconstructed from the corrupt mixed-script source.]**
+
+**Sāraprakāśikā**
+
+If one tried to say that the upāya-hood and upeya-hood belong principally to knowledge itself simply because knowledge is favorable to attainment and enjoyment, that would be untenable. The favorable character of the knowledge that is the goal depends entirely upon Bhagavān, who is its object. Hence, in the primary and highest sense, it is Bhagavān Himself who is both upāya and upeya. This is what the text intends.
+
+But if Bhagavān is upāya in relation both to bhakti and to prapatti, one may ask what special assistance He gives beyond the ordinary fruit-bestowing function that He has even in sacrifices directed to other deities. If there were no distinctive mode of assistance, the teaching that He is the upāya would seem unmotivated. Therefore the text explains separately the special manner in which He aids the bhakta and the prapanna.
+
+For the prapanna, Bhagavān’s “occupying the place of another means” means this: when a person is incapable of performing something known from scripture as a means to the desired fruit, he stands before Bhagavān and, by the mere thought, “I have no ability to perform this; by Your grace alone grant me its fruit, and let the burden of bringing this attainment about be Yours,” places the Lord Himself in the position of that unperformable means. **[Text cut at page break.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The text establishes this by saying, “In the case of this Lord….” “Occupation of the place of the means” means that, for the *akiñcana*, Bhagavān stands in the position otherwise occupied by bhakti. **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The Lord is both means and end in the following senses. As the object of the knowledge constituting the sādhyopāya, He is the one who grants the fruit; in this aspect He has *upāyatva*. As the object of the knowledge constituting attainment, He is the supreme enjoyand, and through that enjoyment the stream of kainkarya arises; in this aspect He has *upeyatva*.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+भगवान् दोनों प्रकार से उपाय और उपेय हैं। साध्योपायरूप ज्ञान के विषय होकर वे फलदाता हैं—इससे उनका उपायत्व है। प्राप्तिरूप ज्ञान के विषय होकर वे परम भोग्य हैं, और उनके भोग से कैङ्कर्य का प्रवाह उत्पन्न होता है—इससे उनका उपेयत्व है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1569,6 +2241,11 @@ Iśvara takes the place of other upāyas.
 प्रपन्ननिगॆ भगवंतने उपायवॆंब मातिगॆ इदे अर्थवे विनह, प्रपन्ननु याव प्रार्थनॆयन्नू माडदे भगवंतने उपायवागुत्तानॆंब अर्थवल्ल.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिस मुमुक्षु ने प्रपत्ति को एकमात्र एवं स्वतन्त्र साधन के रूप में ग्रहण किया है, उसके विषय में ईश्वर ही अन्य उपायों का स्थान ग्रहण कर लेते हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इव्वीश्वरऩुडैय उपायत्वम् अद्वारकप्रपत्तिनिष्ठऩ्बक्कल् उपायान्तरस्थाननिवेशत्ताले विशिष्टमायिरुक्कुम्.
@@ -1621,6 +2298,17 @@ Iśvara takes the place of other upāyas.
 इप्पडि पुरुषसूक्तत्तिल् सॊऩ्ऩदु पोल् विधिक्कप्पट्टुळ्ळ कुणविशेषादिकळोडु कूडिय परमपुरुषज्ञान मुडैयवऩ् मुक्तऩागिऱाऩ् वेऱु वऴियिल्लै ऎऩ्ऱु सॊल्लप्पट्टुळ्ळदु.  
 धनवान् सुखी धनमुळ्ळवऩ् सुखप्पडुगिऱाऩॆऩ्ऱाल् सुखत्तिऱ्कु धनम् कारणमॆऩ्ऱु तॆरिगिऱदु पोल् विद्वान् अमृतः = विद्यैयुळ्ळवऩ् मोक्षमडैगिऱाऩ् ऎऩ्ऱाल् मोक्षत्तिऱ्कु विद्यै उपायमॆऩ्ऱु सिद्धित्तु विडुम्, मेले 'नान्यः पन्थाः ऎऩ्गिऱ वाक्यत्ताल् मुऩ्वाक्यत्तिल् उपायमागच् चॊल्लप्पट्ट विद्यै तविर वेऱु उपायमिल्लैयॆऩ्ऱु तॆळिवागिऱदु. इप्पडि विद्या विषयमाय्क्कॊण्डे ईश्वरऩ् उपायमागलाम्. ईश्वरऩ् उपायमॆऩ्ऱु पॊदुवागच् चॊऩ्ऩालुम् इदैये कॊळ्ग. इप्पडि ईश्वरऩ् विद्याविषयमाय्क्कॊण्डु प्रसाद विशिष्टऩागिऱाऩ्; अप्पोदु मोक्षसङ्कल्प मुडैयवऩागिऱाऩ्. सङ्कल्पित्तवुडऩे मोक्षमागैयाल् सङ्कल्प विशिष्टऩुक्कुक् कारणत्वम्. अदे उपायत्वम्. इदैये फलप्रदत्व वेषत्ताले ऎऩ्ऱरुळिऩार्. ईश्वरऩुक्कु उपेयत्वम् स्वर्गादिदेशङ्गळुक्कुप् पोले अनुभाव्यत्वरूपम्. अनुभवत्तिऱ्कु उपेयत्वम् आत्मावुडऩ् आधार आधेयभाव सम्बन्धमे. अनुभवरूप कामिल्लैयागिल् अवऩ् उपेयमागाऩ्. अव्वाऱे विद्यारूप उपायमिल्लैयागिल् अवऩ् उपेयऩागाऩ्. इप्पडि ईश्वरऩुक्कु सिद्धोपायत्वम् ऎल्लार् विषयत्तिलुमागिल् भक्तिनिष्ठनुक्कुम् अवऩ् उपायमागिऱपडियाल् भक्तनुक्कु भक्ति उपायम्. प्रपन्ननुक्कु ईश्वरने ऎऩ्ऱु पिरित्तुच् चॊल्वदिऩ् करुत्तॆऩ्ऩ ऎऩ्ऩ, अदै विळक्कुगिऱार्. इव्वीश्वरेति सद्वारक प्रपत्ति निष्ठनुक्कु भक्ति उपायम् - मोक्षसाधनम्. फलप्रदनाय्क्कॊण्डु मट्टुम् ईश्वरऩ् उपायम्. अद्वारक प्रपत्ति निष्ठनुक्कु प्रपत्ति परन्यासरूपमागैयाले ताऩ् सॆय्यवेण्डुम् भक्त्यादि रूप भरत्तै इवऩ् भगवाऩिडम् समर्प्पिक्किऱाऩ्. अदावदु नी फल प्रदनावदु पोल् भक्ति स्थानत्तिलुमिरुक्कवेण्डुमॆऩ्गिऱाऩ्. अप्पोदु इवऩिडम् भक्तियै ऎदिर्पार्क्कामल् ताऩे भक्तिक्कु (पदिलाग) प्रतिनिधियाग निऱ्किऱ पडियाले अन्द उपायत्वमुम् अवऩुक्कुच् चेरुगिऱदु. इदैयरुळिच् चॆय्गिऱार् उपायान्तरस्थान निवेशत्ताले विशिष्टमायिरुक्कुमॆऩ्ऱु. निवेशेन विशिष्टम् ऎऩ्ऱु वडमॊऴियिल् ऎऴुदुगिऱपडियाल् अङ्गुप् पोल् निवेशत्ताले ऎऩ्ऱु तृतीया विभक्ति. विशिष्टम् ऎऩ्बदऱ्कु युक्तम् ऎऩ्ऱु पॊरुळाऩाल् निवेश युक्त मॆऩ्ऱदाम्. निविष्टमॆऩ्ऱतायिऱ्ऱु. इऩि विशेषण विशिष्टमॆऩ्ऱाऱ्पोले विशेषणम् = व्यावर्तकम्. विशिष्टम् = व्यावर्त्यम् ऎऩ्ऱ पॊरुळ् कॊण्डाल् उपायान्तर
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The Lord's upāyatva applies equally to both classes, the direct prapanna and the one who follows prapatti through bhakti. In the case of the direct prapanna He stands in the very place of bhakti-yoga, without dependence upon some other saving discipline, and grants the fruit. Direct prapatti does not use bhakti-yoga as an intervening means; rather, the Lord Himself occupies that place and quickly grants release.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+भगवान् का उपायत्व अद्वारक और सद्वारक दोनों प्रपन्नों के लिए समान है। अद्वारक प्रपन्न के विषय में वे भक्ति-योग के स्थान पर स्वयं खड़े होकर, अन्य किसी मोक्षोपाय की अपेक्षा किए बिना, फल प्रदान करते हैं। इस मार्ग में प्रपत्ति भक्ति-योग को माध्यम नहीं बनाती; भगवान् स्वयं उस स्थान को ग्रहण कर शीघ्र मोक्ष देते हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1704,6 +2392,11 @@ which has been adopted as an upāya is so complete as to bear fruit.
 वैशिष्ट्यांशदल्लि स्वल्प भेद अष्टे.  
 इदरिंद अंगवागियादरू प्रपत्तियन्नु माडदे मुक्तियु लभिसलारदु.  
 “तमेव चाद्यं पुरुषं प्रपद्ये यतः प्रवृत्तिः प्रसृता पुराणी”, “स्वीकरणं शरणागतिरेव” ऎंब गीतॆ, तदनुसारवाद भगवद्रामानुजर श्री सूक्तिगळिंद सर्व मुमुक्षुगळिगू प्रपत्तियु अवश्यवॆंदु, मेलॆ हेळिद रीतियल्लि इब्बरल्लियू उपायवु विशिष्टवादद्दु ऎंदु अनुग्रहिसल्पट्टितु,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अन्यों के विषय में भी (अर्थात् जो भक्ति ग्रहण करते हैं), जिन ईश्वर की कृपा भक्ति के सहायक साधन के रूप में की गई प्रपत्ति द्वारा जीत ली गई है, वे बीच में हस्तक्षेप करते हैं और—कर्मयोग के आरम्भ तथा (विहित) उपासना की पूर्णता के बीच की उन अवस्थाओं में, जहाँ (अनुष्ठेय) कर्म-कर्तव्य उनके लिए अत्यन्त कठिन होते हैं, उन कर्म-कर्तव्यों का स्थान ग्रहण करके—पापों के निवारण तथा उस सत्त्व की अभिव्यक्ति को सम्पन्न करते हैं, जो उन (कर्मों) के सम्पादन से हो सकती थी। वे यह भी सुनिश्चित करते हैं कि जो उपासना अथवा आराधना उपाय के रूप में ग्रहण की गई है, वह फल देने योग्य पूर्ण हो जाए।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1817,6 +2510,42 @@ which has been adopted as an upāya is so complete as to bear fruit.
 त्तुक् कॊडुप्पदऱ्कुत् ताऩे अवऱ्ऱैच् चॆय्दाऩ्.  
 आगैयाल् भक्ति मूल
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+For the other qualified person, from the beginning of karma-yoga up to the completion of upāsanā, at those intermediate points that are exceedingly difficult for him, the Lord Himself enters and stands as the necessary support. Through those very acts He causes the removal of sin, the blossoming of sattva, and the other required conditions, and brings the upāsanā that is the means all the way to its fruit. **[Reconstructed from damaged text.]**
+
+**Sāraprakāśikā**
+
+For the prapanna, merely contemplating, “I have no power to perform it; grant me its fruit solely through Your grace, and the burden of securing this attainment is Yours,” is sufficient even when an exceedingly great fruit is sought. For the bhakti-niṣṭha, by contrast, Bhagavān acts even within the extremely difficult disciplines that generate and complete bhakti. Thus Bhagavān is not merely the giver of mokṣa after bhakti has independently arisen; He is also the one who enables the very means that produces the bhakti which serves as the means to mokṣa. In this sense He is the upāya even there.
+
+The expression means that He becomes supremely useful precisely at the points that are otherwise exceedingly difficult—the places occupied by the demanding auxiliaries of bhakti.
+
+Having displayed the sādhya-upāya in general, the text now begins to define its particular forms, first karma-yoga. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The “difficult points” include such scripturally prescribed acts as purificatory iṣṭis, vows, and related observances intended to remove sins that obstruct the rise and completion of bhakti. Bhagavān “enters” these in the sense that He Himself stands within them as their effective support. For the bhakti-niṣṭha His upāya-hood thus consists in enabling and completing the means; for the prapatti-niṣṭha He Himself is directly placed in the position of the means. **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Nor should it be thought that in the case of the sad-vāraka prapanna the Lord, though called siddhopāya, has nothing to do because bhakti-yoga is the sādhyopāya. There too He remains indispensable. Throughout the long sequence of duties extending from karma-yoga and jñāna-yoga to the completion of meditation, whenever the aspirant confronts tasks beyond his power, the Lord—made favorable through prapatti—stands in the place of the means, removes the sins that would have arisen from failure to perform those difficult duties, produces an increase of sattva and ever greater expansions of knowledge, brings the upāsanā to completion, and thereby causes the sādhyopāya called bhakti to bear its fruit. Thus He is siddhopāya in both cases. In the direct path He occupies the place of bhakti itself and grants mokṣa swiftly; in the path of bhakti He supports and perfects every otherwise-difficult auxiliary until the meditation bears fruit.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+सद्वारक प्रपन्न के विषय में भी यह न समझा जाए कि भक्ति-योग ही साध्योपाय होने से सिद्धोपाय भगवान् निष्क्रिय हो जाते हैं। वहाँ भी वे अनिवार्य हैं। कर्मयोग, ज्ञानयोग और उपासना की पूर्णता तक चलने वाले दीर्घ क्रम में जहाँ-जहाँ अत्यन्त कठिन कर्तव्य आते हैं, प्रपत्ति से वशीकृत भगवान् स्वयं उपायस्थान में खड़े होकर उन कठिन कर्तव्यों के असम्पादन से होने वाले पाप को दूर करते हैं, सत्त्वोन्मेष और उत्तर-उत्तर ज्ञानविकास उत्पन्न करते हैं, उपासना को पूर्ण करते हैं और भक्ति नामक साध्योपाय को फल तक पहुँचाते हैं। इस प्रकार दोनों मार्गों में वे सिद्धोपाय ही हैं। अद्वारक मार्ग में वे भक्ति के स्थान पर स्वयं खड़े होकर शीघ्र मोक्ष देते हैं; सद्वारक मार्ग में भक्ति के समस्त कठिन अङ्गों को समर्थ बनाकर फलित करते हैं।
+
+सत्त्वोन्मेषादि में *आदि* पद से क्रमशः बढ़ने वाले ज्ञानविकासों का ग्रहण है।
+
+**कर्मयोग**
+
+अब उपासना के अङ्गभूत साधनों में पहले कर्मयोग का वर्णन होता है। कर्मयोग क्या है?
+</details>
+
 </details>
 
 ## कर्म-योगः
@@ -1972,6 +2701,11 @@ they have to be performed without any desire for those fruits.
 [^mk_274_1]: दैवमेवापरे यज्ञं योगिनः पर्युपासते। ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोप जुह्वति॥ भ. गीतॆ (4-25)
 
 कॆलवु योगिगळु भगवदाराधन रूपवाद यज्ञवन्नु अनुष्ठिसुत्तारॆ. मत्तॆ कॆलवरु अग्नियल्लि होम रूपवाद यागगळन्नु अनुष्ठिसुत्तारॆ. ब्रह्माग्नौ-ब्रह्मरूपवाद अग्नियल्लि, यज्ञं होम रूपवाद यागवन्नु, यज्ञेनैव-हविस्सु, स्रुक्, स्रुवादि यज्ञ साधनगळिंद, उपजुह्वति-होम माडुत्तारॆंदर्थ. “ब्रह्मार्पणं ब्रह्महविः” ऎंब न्यायदिंद, याग होमगळल्लि सर्वरू ब्रह्ममयवॆंब निष्ठॆयन्नु अवलंबिसुत्तारॆंदर्थ.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+कर्मयोग का अर्थ है—जीवात्मा तथा परमात्मा के यथार्थ स्वरूप के विषय में शास्त्रों से प्राप्त ज्ञान के फलस्वरूप कुछ विशिष्ट प्रकार के कर्मों अथवा अनुष्ठानों एवं कर्तव्यों का सम्पादन। ये अनुष्ठान एवं कर्तव्य इस प्रकार हैं—(1) नित्यकर्म, अर्थात् वे नियमित कर्तव्य जिन्हें अनिवार्य रूप से करना होता है (जैसे प्रतिदिन की सन्ध्यावन्दना), (2) नैमित्तिककर्म, अर्थात् वे अनुष्ठान जिन्हें विशिष्ट अवसरों पर अनिवार्य रूप से करना होता है (जैसे सूर्य अथवा चन्द्र के ग्रहण पर), तथा (3) वे काम्य कर्म जो वैकल्पिक हैं और जिन्हें अपनी सामर्थ्य के भीतर चुना गया है। यद्यपि ये काम्य अनुष्ठान स्वर्ग जैसे कुछ विशिष्ट फलों की प्राप्ति के लिए विहित हैं, तथापि इन्हें उन फलों की किसी अभिलाषा के बिना करना होता है। ये समस्त अनुष्ठान एवं कर्तव्य—(1), (2) और (3)—कर्मयोगी को नियमित रूप से तथा विहित नियमों के अनुसार करने होते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2150,6 +2884,46 @@ they have to be performed without any desire for those fruits.
 ऎन्दक् कर्मयोगमुम् भगवत् प्रीति
 कारणमागैयाल् आरादनमाय् यज्ञमागलाम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Karma-yoga in this context is a particular form of action performed after scriptural knowledge of the true nature of the individual self and the Supreme Self has arisen: it consists of prescribed obligatory and occasional acts, together with permitted forms of desired action where applicable, undertaken according to their rules, to the extent one is capable, and without attachment to their fruits or a false sense of independent agency. **[Reconstructed from mixed Tamil-Sanskrit transcript.]**
+
+**Sāraprakāśikā**
+
+The Gītā says, “He who sees action in inaction and inaction in action is wise among men; he is integrated and has performed all action.” The term “inaction” can denote knowledge. Just as in the Upaniṣadic expression “knowledge and ignorance together,” the word *vidyā*, although primarily denoting knowledge, can by association include the action that supports the liberating knowledge, so too here the relevant karmas are characterized by the predominance of knowledge.
+
+Statements such as “whose undertakings are all free from desire and purposive craving” and “abandoning attachment to the fruits of action” show that these acts are to be performed while contemplating the true nature of the self and relinquishing attachment to fruit and the notion of autonomous agency. Tapas, pilgrimage, gifts, sacrifice, service, and the other forms of karma-yoga are to be regarded as worship of Bhagavān. Since this karma, dominated by knowledge, is a cause of jñāna-yoga and bhakti-yoga, its nature is now stated by the words “Here karma-yoga is….”
+
+It is universally accepted that karma-yoga is not, in its ordinary form, an immediate cause of mokṣa. One may therefore question even its mediate causal status through bhakti. The response is developed by explaining how the several scripturally taught actions become auxiliaries to contemplative practice. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Its upāya-status is direct only in the qualified sense explained below. “According to rule” means performed with precisely the temporal, procedural, and other restrictions with which scripture has enjoined the act. **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The term “and so forth” in the expression concerning the rise of sattva includes the successive enlargements of knowledge that follow from it.
+
+**Karma-yoga**
+
+The discussion now turns first to the disciplines auxiliary to upāsanā. What is karma-yoga?
+
+Once scriptural teaching has produced correct knowledge of the real nature of the individual self and the Supreme Self, karma-yoga is the disciplined performance, in the manner laid down by scripture, of such actions as are within one's capacity—together with daily (*nitya*) and occasional (*naimittika*) duties, and even optional (*kāmya*) acts when they are done without attachment to their fruits, without the notion of autonomous agency or possessiveness, and with the proper resolve regarding their performance.
+
+Scripturally enjoined actions are broadly of three kinds: kāmya, nitya, and naimittika. A mumukṣu has no need for kāmya actions as means to their ordinary results such as heaven. Yet if such an act is performed without desire for its specific fruit, no fault arises; and if it is not performed, there is likewise no omission-fault. Hence it is not intrinsically required for the mumukṣu. Nitya acts, however, must be performed regularly, because omission produces *pratyavāya*. Naimittika acts are to be performed when their respective occasions arise. Nitya and naimittika duties are therefore never to be abandoned. The expression “together with nitya and naimittika acts” is intended especially to emphasize their obligatory character.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+शास्त्र से जीव और परमात्मा के यथार्थ स्वरूप का ज्ञान हो जाने पर, अपनी शक्ति के अनुसार, शास्त्रविहित नियम से कर्मों का ऐसा अनुष्ठान करना जिसमें फलसङ्ग, स्वतन्त्र कर्तृत्वाभिमान और ममता न हो—और इसके साथ नित्य तथा नैमित्तिक कर्मों का पालन किया जाए; काम्य कर्म भी यदि फलाभिसन्धि रहित होकर किए जाएँ तो उसी में सम्मिलित हैं—इसे कर्मयोग कहते हैं।
+
+शास्त्रविहित कर्म तीन प्रकार के हैं—काम्य, नित्य और नैमित्तिक। मुमुक्षु को स्वर्ग आदि लौकिक फल के लिए काम्य कर्म की आवश्यकता नहीं। यदि वह काम्य कर्म फलाभिसन्धि छोड़कर करे तो दोष नहीं; न करे तो भी प्रत्यवाय नहीं। इसलिए वह मुमुक्षु के लिए अनिवार्य नहीं। नित्य कर्म प्रतिदिन करने ही चाहिए, क्योंकि उनके त्याग से प्रत्यवाय होता है। नैमित्तिक कर्म अपने-अपने निमित्त के उपस्थित होने पर करने चाहिए। अतः नित्य और नैमित्तिक कर्म कभी त्याज्य नहीं। “नित्यनैमित्तिक कर्मों सहित” कहने का विशेष प्रयोजन उनकी अनिवार्यता स्पष्ट करना है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2223,6 +2997,11 @@ giving in charity, and sacrifices.
 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस कर्मयोग के कई उपभेद हैं, जिनका वर्णन 'कुछ लोग देवताओं की उपासना के स्वरूप वाले अनुष्ठान अथवा यज्ञ करते हैं' (भगवद्गीता 4.25) इस प्रकार आरम्भ होने वाले श्लोकों में किया गया है। इनमें देवताओं का अर्चन, तप का अनुष्ठान, तीर्थस्थानों की यात्रा, दान, तथा यज्ञ जैसी वस्तुएँ सम्मिलित हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 अदिलवान्तरभेदङ्गळ् “दैवमेवापरे यज्ञं”(गीता 4-25) ऎऩ्ऱु तुडङ्गिच् चॊल्लप्पट्ट देवार्चनतपस्तीर्थदानयज्ञादिगळ्.  
@@ -2273,6 +3052,52 @@ giving in charity, and sacrifices.
 
 इन्द अर्च्चऩैयै
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Its subordinate forms include worship of deities, tapas, pilgrimage to sacred places, giving, sacrifice, and the other disciplines taught beginning with statements such as “others offer sacrifice to the gods.” **[Text cut.]**
+
+**Sāraprakāśikā**
+
+Bhakti-yoga is the continuous stream of remembrance, transformed into the character of love, produced by repeatedly remembering—according to scriptural prescription—Bhagavān as qualified by the distinctive attributes taught in the relevant vidyā. Karma-yoga supports that bhakti in various ways. Just as acts such as *avahanana* prepare the material instrument required for sacrifice, practices such as tapas and pilgrimage can function like preliminary rites by preparing the body and mind.
+
+One might therefore think that karma-yoga is merely a remote auxiliary and cannot itself be called a special sādhya-upāya. But, just as prapatti may be a cause of mokṣa both directly and through bhakti, karma performed with abandonment of attachment to fruit and independent agency is also spoken of in direct relation to Brahman: “He who performs action, abandoning attachment and placing it in Brahman, is not stained by sin, just as a lotus leaf is not wetted by water”; “Brahman is the offering, Brahman the oblation, offered by Brahman into the fire that is Brahman; Brahman alone is to be reached by the one absorbed in action as Brahman.” Such texts show that the action itself, when transformed by the proper cognition, participates in the liberating process. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Tapas” includes fasting and similar observances. “Tīrtha” means pilgrimage to sacred places. The remaining terms are giving, sacrifice, and related rites. **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Among the distinct forms of karma-yoga are worship of the gods, austerity, pilgrimage to sacred waters, gifts, sacrifice, and related practices. The Bhagavad-gītā speaks of these beginning with:
+
+**Sanskrit mūlam — Bhagavad-gītā 4.25:**
+
+> दैवमेवापरे यज्ञं योगिनः पर्युपासते ।  
+> ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोपजुह्वति ॥
+
+**Translation:** Some yogins worship sacrifice directed to the gods; others offer sacrifice itself by sacrifice into the fire that is Brahman.
+
+The succeeding verses speak of some sacrificing the senses in the fires of restraint, others sacrificing sense-objects into the fires of the senses, and still others practicing various disciplines. The series is gathered together by the later statement that “many kinds of sacrifices are spread before Brahman.” In the *Gītārtha-saṅgraha* the same purport is condensed in the statement that karma-yoga consists of austerity, pilgrimage, gift, sacrifice, and the like.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+कर्मयोग के भेदों में देवपूजा, तप, तीर्थयात्रा, दान, यज्ञ आदि सम्मिलित हैं। गीता में कहा गया है:
+
+**संस्कृत मूल — भगवद्गीता ४.२५:**
+
+> दैवमेवापरे यज्ञं योगिनः पर्युपासते ।  
+> ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोपजुह्वति ॥
+
+**हिन्दी अनुवाद:** कुछ योगी देवयज्ञ का अनुष्ठान करते हैं; अन्य यज्ञरूप साधनों से यज्ञ को ब्रह्मरूप अग्नि में अर्पित करते हैं।
+
+आगे के श्लोकों में कुछ को इन्द्रियों को संयमरूप अग्नि में होम करते, कुछ को विषयों को इन्द्रियरूप अग्नि में होम करते, और अन्य अनेक प्रकार के यज्ञ करते बताया गया है। अन्ततः कहा गया है कि ब्रह्म के सम्मुख अनेक प्रकार के यज्ञ विस्तृत हैं। *गीतार्थसंग्रह* में इसी तात्पर्य को तप, तीर्थ, दान, यज्ञ आदि के रूप में कर्मयोग कहा गया है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2427,6 +3252,11 @@ with the help of yogic auxiliaries like yama (self-restraint), niyama (observanc
 इवनन्नु नोडि ज्ञान योगाधिकारियल्लदवनू, कर्म योगवन्नु अनुष्ठिसदे ज्ञानयोगवन्नु मात्र अनुष्ठिसि, आत्मावलोकन योगवन्नु अनुष्ठिसलु प्रयत्नपट्टु, कर्मयोगानुष्ठानविल्लद्दरिंद मृदितांतः कषायनागदॆ अंदरॆ चित्तकालुष्य शांतियन्नु हॊंददॆ, आत्म साक्षात्कारवन्नु पडॆयदॆ नष्टनागुत्तानॆ अदक्कागि शिष्टतया व्यपदेश्यनू कर्म योगवन्नु अनुष्ठिसिये, आत्मावलोकन योगवन्नु आरंभिसबेकॆंबुदु तात्पर्य.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिस प्रकार, अधिकार के भेदों के अनुसार, प्रपत्ति या तो भक्ति के माध्यम से अथवा स्वयं साक्षात्, भक्ति के हस्तक्षेप के बिना, मुक्ति-प्राप्ति का साधन बन जाती है, उसी प्रकार कर्मयोग भी, या तो ज्ञानयोग के माध्यम से अथवा उसके बिना, यम (संयम), नियम (अनुष्ठानों का पालन) और प्राणायाम (श्वास का नियन्त्रण) जैसे योगांगों की सहायता से, अपनी आत्मा के दर्शन का साधन बन जाता है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 अधिकारिभेदत्ताले प्रपत्तिताऩे भक्तियै यिडैयिट्टु मिडैयिडादेयुम् मोक्षहेतुवाऩाऱ्पोले इक्कर्मयोगम् ज्ञानयोगतैयिट्टुमिडैयिडादेयुम् सपरिकरमाऩ योगत्तैक्कॊण्डु आत्मावलोकनसाधनमाम्.
@@ -2554,6 +3384,176 @@ with the help of yogic auxiliaries like yama (self-restraint), niyama (observanc
 ज्ञान योगमावदु ऎऩ्ऱु.  
 इन्द ज्ञानयोगम् परमात्म विषयक
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+According to differences of qualification, just as prapatti can become a cause of mokṣa either with an intervening discipline or without one, so karma-yoga and jñāna-yoga can function with or without an intervening stage, together with their respective auxiliaries. **[Text damaged; sense reconstructed from the commentary.]**
+
+**Sāraprakāśikā**
+
+Because scripture sometimes speaks of properly performed karma as a cause of mokṣa, both its mediate operation through jñāna-yoga and bhakti-yoga and its more immediate contribution must be explained. The Gītā itself presents karma-yoga as a means to the vision of the self that is useful for jñāna-yoga and bhakti-yoga: “The childish, not the wise, speak of Sāṅkhya and Yoga as distinct; one who is properly established in even one obtains the fruit of both”; “the state attained by the Sāṅkhyas is also reached by the Yogins”; and related texts. Through purification of the mind and yoga practice furnished with restraints, observances, and other auxiliaries, karma-yoga can enter directly into and support bhakti.
+
+Where a person lacks capacity for the more demanding causes, a limited form of karma-yoga, empowered by Bhagavān’s grace obtained through prapatti, may also produce the vision of the self through jñāna-yoga. This accords with statements such as: “When impurity has been ripened away by actions, knowledge arises; actions ripen impurity, but knowledge is the supreme goal”; and “all action in its entirety, O Pārtha, culminates in knowledge.” Therefore karma-yoga can reasonably be classified among the special sādhya-upāyas in this qualified and ordered sense.
+
+The text accordingly says, “according to differences of qualification….” The self-realization described as “the purified state of the self attained by those whose minds have been conquered through jñāna-yoga” becomes an intermediate support for bhakti-yoga. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Together with its auxiliaries” means with the form of mental restraint supported by yama, niyama, and the other limbs of yoga. Through these it becomes favorably disposed toward the realization of the self. **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Karma-yoga may serve self-realization either through jñāna-yoga or, for another class of aspirants, directly through the eight-limbed discipline of yoga. This is comparable to prapatti, which can operate through bhakti-yoga or, for another adhikārin, directly. The text deliberately says “for different adhikārins,” because it is not asserting that the very same person must necessarily pass through both arrangements.
+
+The eightfold yoga mentioned here includes yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, and samādhi. Through it karma-yoga can itself become a direct means to vision of the self; for another, karma-yoga first produces the fitness for jñāna-yoga and jñāna-yoga then leads to self-realization.
+
+The Bhagavad-gītā teaches this distinction. It says:
+
+**Sanskrit mūlam — Bhagavad-gītā 5.2:**
+
+> संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।  
+> तयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥
+
+**Translation:** Renunciation of action and karma-yoga both produce the highest good; but of the two, karma-yoga is superior to renunciation of action.
+
+It further says:
+
+**Sanskrit mūlam — Bhagavad-gītā 5.4–5:**
+
+> सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।  
+> एकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ॥
+
+**Translation:** Children, not the wise, speak of Sāṃkhya and Yoga as separate. One who is properly established in either gains the fruit of both.
+
+And again:
+
+**Sanskrit mūlam — Bhagavad-gītā 5.6:**
+
+> संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।  
+> योगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति ॥
+
+**Translation:** But renunciation, O mighty-armed one, is difficult to attain without yoga; the sage joined to yoga reaches Brahman before long.
+
+Thus jñāna-yoga is difficult without the prior support of karma-yoga and may require a long time, while karma-yoga, for a qualified aspirant, can itself readily bring about self-realization.
+
+That karma-yoga can directly bear such fruit is also taught by:
+
+**Sanskrit mūlam — Bhagavad-gītā 18.46:**
+
+> यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् ।  
+> स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥
+
+**Translation:** From whom all beings proceed and by whom all this is pervaded—worshiping Him through one's own duty, a person attains perfection.
+
+Here “perfection” is the direct realization of one's own self, which serves as an auxiliary to Brahman-experience.
+
+The Gītā also describes the vision produced by such discipline:
+
+**Sanskrit mūlam — Bhagavad-gītā 6.29:**
+
+> सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।  
+> ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥
+
+**Translation:** The self disciplined by yoga, seeing equally everywhere, beholds the Self in all beings and all beings in the Self.
+
+By seeing that all individual selves, in their essential nature apart from prakṛti, are of the same conscious kind, one attains direct knowledge of the self. Numerous statements establish karma-yoga as an aid to such realization:
+
+**Sanskrit mūlam [traditional verse, normalized]:**
+
+> क्षयान्ति कर्मभिः पापे ततो ज्ञानं प्रवर्तते ।
+
+**Translation:** When sin has been destroyed by the performance of duties, knowledge then arises.
+
+**Sanskrit mūlam [normalized]:**
+
+> क्षयः पापस्य कर्माणि ज्ञानं तु परमा गतिः ।
+
+**Translation:** Actions bring about the destruction of sin; knowledge, however, is the supreme course.
+
+**Sanskrit mūlam — Bhagavad-gītā 4.33:**
+
+> सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते ॥
+
+**Translation:** Every action without exception, O Pārtha, finds its culmination in knowledge.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+कर्मयोग किसी अधिकारी के लिए ज्ञानयोग के माध्यम से आत्मसाक्षात्कार का साधन है, और दूसरे अधिकारी के लिए अष्टाङ्गयोग के माध्यम से सीधे आत्मसाक्षात्कार का कारण बन सकता है। यह उसी प्रकार है जैसे प्रपत्ति किसी के लिए भक्ति-योग के माध्यम से और किसी के लिए प्रत्यक्ष रूप से मोक्ष का साधन बनती है। यहाँ “भिन्न अधिकारियों” का उल्लेख जानबूझकर किया गया है, क्योंकि यह नहीं कहा जा रहा कि एक ही व्यक्ति को दोनों क्रमों से गुजरना अनिवार्य है।
+
+यह अष्टाङ्गयोग यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि से युक्त है। इसके द्वारा कर्मयोग स्वयं आत्मदर्शन का प्रत्यक्ष साधन बन सकता है; दूसरे के लिए कर्मयोग पहले ज्ञानयोग की योग्यता उत्पन्न करता है और ज्ञानयोग आत्मसाक्षात्कार तक पहुँचाता है।
+
+गीता इस भेद को बताती है:
+
+**संस्कृत मूल — भगवद्गीता ५.२:**
+
+> संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।  
+> तयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥
+
+**हिन्दी अनुवाद:** कर्मसंन्यास और कर्मयोग दोनों परम कल्याणकारी हैं; किन्तु कर्मसंन्यास की अपेक्षा कर्मयोग श्रेष्ठ है।
+
+फिर कहा गया है:
+
+**संस्कृत मूल — भगवद्गीता ५.४–५:**
+
+> सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।  
+> एकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ॥
+
+**हिन्दी अनुवाद:** बालबुद्धि लोग सांख्य और योग को पृथक् कहते हैं, पण्डित नहीं। इनमें से किसी एक में सम्यक् स्थित पुरुष दोनों का फल प्राप्त करता है।
+
+और:
+
+**संस्कृत मूल — भगवद्गीता ५.६:**
+
+> संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।  
+> योगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति ॥
+
+**हिन्दी अनुवाद:** हे महाबाहो, योग के बिना संन्यास कठिन है; योगयुक्त मुनि शीघ्र ब्रह्म को प्राप्त करता है।
+
+अतः कर्मयोग के पूर्वसहयोग के बिना ज्ञानयोग अत्यन्त कठिन और दीर्घकालसाध्य हो सकता है, जबकि योग्य अधिकारी के लिए कर्मयोग स्वयं भी सरलतापूर्वक आत्मसाक्षात्कार तक पहुँचा सकता है।
+
+कर्मयोग सीधे फल दे सकता है, इसका प्रमाण भी गीता में है:
+
+**संस्कृत मूल — भगवद्गीता १८.४६:**
+
+> यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् ।  
+> स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥
+
+**हिन्दी अनुवाद:** जिससे समस्त भूतों की प्रवृत्ति होती है और जिससे यह सब व्याप्त है, अपने कर्म द्वारा उसकी पूजा करके मनुष्य सिद्धि प्राप्त करता है।
+
+यहाँ सिद्धि अपने आत्मस्वरूप का साक्षात्कार है, जो परब्रह्मानुभव का सहकारी है।
+
+गीता योगजन्य दृष्टि को भी बताती है:
+
+**संस्कृत मूल — भगवद्गीता ६.२९:**
+
+> सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।  
+> ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥
+
+**हिन्दी अनुवाद:** योगयुक्त और सर्वत्र समदर्शी पुरुष आत्मा को समस्त भूतों में तथा समस्त भूतों को आत्मा में देखता है।
+
+प्रकृतिसम्बन्ध से रहित स्वभावदशा में समस्त जीवों का चेतनस्वरूप एक समान है—इस प्रकार देखने से आत्मसाक्षात्कार होता है। कर्मयोग इस साक्षात्कार का सहकारी है, इसके लिए कई प्रमाण उद्धृत हैं:
+
+**संस्कृत मूल [परम्परागत वचन, सामान्यीकृत]:**
+
+> क्षयान्ति कर्मभिः पापे ततो ज्ञानं प्रवर्तते ।
+
+**हिन्दी अनुवाद:** कर्मानुष्ठान से पाप क्षीण होने पर ज्ञान की प्रवृत्ति होती है।
+
+**संस्कृत मूल [सामान्यीकृत]:**
+
+> क्षयः पापस्य कर्माणि ज्ञानं तु परमा गतिः ।
+
+**हिन्दी अनुवाद:** कर्म पाप का क्षय करते हैं; ज्ञान परम गति है।
+
+**संस्कृत मूल — भगवद्गीता ४.३३:**
+
+> सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते ॥
+</details>
+
 </details>
 
 ## ज्ञान-योगः
@@ -2672,6 +3672,11 @@ because it is supported and controlled by Him and serves His purposes.
 ऎंदु कर्मयोगगळन्नु अनुष्ठिसलु सहकारियाद चित्त शुद्धियन्नुंटु माडलु हेळिरुत्तदॆये विनह, भगवध्यानवे ज्ञानयोगवॆंदल्ल.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+ज्ञानयोग है—कर्मयोग द्वारा अपने मन को जीत लेने वाले पुरुष के द्वारा, अपने उस स्वरूप का—अर्थात् जड़ द्रव्य (शरीर, इन्द्रियों आदि) से भिन्न आत्मा का—निरन्तर एवं अविच्छिन्न चिन्तन; वह स्वरूप, जो ईश्वर के साथ अपने शरीर-रूप सम्बन्ध के कारण उनका प्रकार (मोड) है। आत्मा ईश्वर का शरीर है (जैसा पहले बताया जा चुका है), क्योंकि वह उनके द्वारा धारित एवं नियन्त्रित है और उनके प्रयोजनों की सेवा करती है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञानयोगमावदु— कर्मयोगत्ताल् अन्तःकरणजयम् पिऱन्दवऩुक्कु प्रकृत्यादि-विलक्षणमाय् ईश्वरऩैप्पऱ्ऱ आधेयत्वविधेयत्वशेषत्वङ्गळाले शरीरतया प्रकारमाऩ तऩ्स्वरूपत्तै निरन्तरचिन्तनम् पण्णुगै. 
@@ -2762,6 +3767,74 @@ because it is supported and controlled by Him and serves His purposes.
 इऩि केट्कलाम्-कर्मयोगारम्बत्तिऱ्कु मुऩ्ऩमे
 भगवत् शेषत्वम् अऱियप्पॆऱ्ऱु स्वतन्त्रात्म प्रमम् नीङ्गवेण्डि
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Jñāna-yoga is this: after mastery of the inner organ has been obtained through karma-yoga, one continuously contemplates one’s own self as distinct from prakṛti and the rest, as supported and ruled by the Supreme, as His *śeṣa*, and as constituting His body and therefore existing as His mode. This uninterrupted contemplation of one’s true nature is the means to direct realization of the self. **[Reconstructed from the mixed-script line.]**
+
+**Sāraprakāśikā**
+
+The jñāna-yoga that serves as a cause of bhakti-yoga is now precisely defined by the passage beginning “Jñāna-yoga is….” It consists in uninterrupted contemplation of the nature of one’s own self in the manner to be further explained. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Through that contemplation, the practice becomes favorable to and productive of direct realization of one’s own self. This is its function. **[Text cut.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+And the Upaniṣadic statement:
+
+**Sanskrit mūlam — Īśā Upaniṣad 11:**
+
+> अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते ॥
+
+**Translation:** Crossing death through avidyā [here, prescribed action], one attains immortality through vidyā [knowledge].
+
+Thus obligatory action purifies the inner organ and destroys the sin that obstructs knowledge; jñāna-yoga then leads to the next stage.
+
+**Jñāna-yoga**
+
+What is jñāna-yoga? When karma-yoga has produced mastery over the inner organ—that is, mastery over mind and senses—the aspirant repeatedly contemplates the true nature of the individual self. That self is different from prakṛti and its products; it is the body of the Lord and therefore a mode and attribute of Him; it is supported by Him, controlled by Him, and exists wholly for Him as His śeṣa.
+
+The first result of karma-yoga is control of the inner organ. Control of the mind implies the control of all the senses. This is the purport of the Gītā's teaching that the wisdom of the one whose senses are brought under control becomes firmly established.
+
+The contemplation proper to jñāna-yoga is continuous reflection on one's own self. When the object of contemplation is the Supreme Lord, that is bhakti-yoga rather than jñāna-yoga. In contemplating the self one reflects, first, that it is altogether different from prakṛti—the body, senses, and other material constituents—and that it is pure, conscious, blissful, and free from intrinsic impurity. In this way one removes the false notion that the self is an independent material entity.
+
+Second, one reflects that the self is the body of the Supreme Lord and therefore His mode or qualifying attribute. The manner in which every individual self is the Lord's body was already explained at length in the Pradhāna-pratitantra-adhikāra. The self is eternally supported by the Lord, ruled by Him, and exists solely for His purpose. This is expressed through the notions of *ādheyatva*, *vidheyatva*, and *śeṣatva*.
+
+Yāmunācārya gives this same teaching in the *Gītārtha-saṅgraha*: jñāna-yoga is the steady placing of the mind, purified and brought under mastery, upon one's own pure self. In the preceding discussion, karma-yoga was said to remove the faults born of rajas and tamas and thereby produce an increase of sattva; now the way in which jñāna-yoga leads onward to bhakti-yoga is explained.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**हिन्दी अनुवाद:** हे पार्थ, समस्त कर्म ज्ञान में ही परिसमाप्त होते हैं।
+
+और उपनिषद् कहती है:
+
+**संस्कृत मूल — ईशोपनिषद् ११:**
+
+> अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते ॥
+
+**हिन्दी अनुवाद:** अविद्या अर्थात् यहाँ शास्त्रविहित कर्म के द्वारा मृत्यु को पार करके विद्या अर्थात् ज्ञान से अमृतत्व को प्राप्त करता है।
+
+इस प्रकार नित्यकर्म अन्तःकरण को शुद्ध करते और ज्ञान के प्रतिबन्धक पाप का विनाश करते हैं; उसके पश्चात् ज्ञानयोग आगे ले जाता है।
+
+**ज्ञानयोग**
+
+ज्ञानयोग क्या है? कर्मयोग से अन्तःकरणजय—अर्थात् मन और इन्द्रियों पर नियन्त्रण—उत्पन्न हो जाने पर साधक अपने आत्मा के सत्य स्वरूप का निरन्तर चिन्तन करता है। वह आत्मा प्रकृति और उसके विकारों से भिन्न है; परमेश्वर का शरीर होने से उनका प्रकार और विशेषण है; उन्हीं से धृत, उन्हीं से नियन्त्रित और उन्हीं के प्रयोजन के लिए स्थित शेष है।
+
+कर्मयोग का प्रथम फल अन्तःकरण का निग्रह है। मन का निग्रह होने पर इन्द्रियों का निग्रह भी सिद्ध मानना चाहिए। गीता का “वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता” इसी अर्थ को बताता है।
+
+ज्ञानयोग में अपने स्वरूप का निरन्तर चिन्तन होता है। जब ध्यान का विषय परमेश्वर हो जाता है तब वह भक्ति-योग है, ज्ञानयोग नहीं। आत्मचिन्तन में पहले यह विचार करना चाहिए कि मैं प्रकृति, शरीर, इन्द्रिय आदि से सर्वथा भिन्न, शुद्ध, ज्ञानस्वरूप, आनन्दरूप और अमल हूँ। इससे देहात्मबुद्धि तथा स्वतंत्रात्मबुद्धि का क्षय होता है।
+
+दूसरे, यह चिन्तन करना चाहिए कि मैं परमेश्वर का शरीर और इसलिए उनका प्रकार अथवा विशेषण हूँ। जीव का सर्वेश्वर-शरीरत्व प्रधानप्रतितन्त्राधिकार में विस्तार से समझाया जा चुका है। जीव सदा भगवान् से धृत, उनसे नियन्त्रित और उनके प्रयोजन के लिए स्थित है; यही आधेयत्व, विधेयत्व और शेषत्व का अभिप्राय है।
+
+यामुनाचार्य *गीतार्थसंग्रह* में यही कहते हैं कि ज्ञानयोग मन को जीतकर शुद्ध आत्मस्वरूप में स्थिर करना है। पहले बताया गया कि कर्मयोग रजस्-तमस् से उत्पन्न दोषों को मिटाकर सत्त्वोन्मेष उत्पन्न करता है; अब यह दिखाया जाता है कि ज्ञानयोग भक्ति-योग का अधिकारी कैसे बनाता है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2823,6 +3896,11 @@ just as the cloth within which a gem is tied up is first to be seen
 before the gem itself can be seen.  
 In this way the vision of one's self  
 serves as a qualification for the practice of bhakti yoga.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यदि किसी पुरुष ने कर्मयोग तथा ज्ञानयोग से पूर्वित योग के अभ्यास द्वारा अपनी आत्मा का दर्शन (आत्मावलोकन) प्राप्त करने में सफलता पा ली है, और यदि वह इस दर्शन के आनन्द के भोग में स्थायी रूप से आकृष्ट होने के उस जाल से बच निकलता है—जो आनन्द इतना महान् है कि समस्त विषय-सुखों के प्रति विरक्ति उत्पन्न कर देता है—तब वह भक्तियोग का अभ्यास आरम्भ करता है, जो भगवद्-अनुभव-रूप परम लक्ष्य की प्राप्ति का साक्षात् साधन है। भक्तियोग का अभ्यास करते समय अभिलाषी भगवान् का, अपनी उस आत्मा के अन्तरात्मा अथवा अन्तर्यामी के रूप में चिन्तन करता है, जो उनका (भगवान् का) शरीर है। उसने अपनी शुद्ध आत्मा का जो दर्शन पहले ही प्राप्त कर लिया है, वह तब उपयोगी होता है, क्योंकि उसी के माध्यम से वह उसके अन्तरात्मा तक पहुँचता है—ठीक वैसे ही जैसे जिस वस्त्र में कोई रत्न बँधा हो, उसे रत्न के दर्शन से पूर्व देखना पड़ता है। इस प्रकार अपनी आत्मा का दर्शन भक्तियोग के अभ्यास के लिए एक योग्यता (अधिकार) का कार्य करता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3030,6 +4108,52 @@ serves as a qualification for the practice of bhakti yoga.
 अङ्गुच् चिऱिय रत्नम् पॆरिय शीलैयाल् मऱैक्कप्पडुगिऱदु पोल् अणुवाऩ जीवऩाल् विबुवाऩ परमात्मा मऱैक्कप्पडविल्लैये यॆऩ्ऩिल्, विबुवाऩ परमात्माविल् जीवात्मा ऎऩ्गिऱ उपाधियाल् अळविडप्पट्ट (जीवात्मोबहितमाऩ) प्रदेशमे उपासिक्कप्पडवेण्डियिरुप्पदाल् अच्चिऱिय प्रदेशत्तिऱ्कु जीवात्म स्वरूपम् आवारगमॆऩ्ऱु कॊळ्ळलाम्.  
 मुडिवाग जीवात्म अन्तर्यामियाग परमात्मावै त्यानिक्क वेण्डियिरुप्पदाल् इव्विरण्डु वस्तुवुम् वॆव्वेऱागविरुन्दालुम् ऒऩ्ऱोडु ऒऩ्ऱैच् चेर्त्तुक् काणवेण्डियबोदु ऒऩ्ऱिऩुडैय तर्सनम् वेऱॊऩ्ऱिऩ् तर्स नत्तिऱ्कुक् कारणमॆऩ्ऩक् कुऱैयिल्लै.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+When, through these limbs of karma-yoga and through yoga-practice, realization of the self has arisen, if the seeker does not become trapped in the enjoyment of the self—which is still a limited, objective pleasure—he then enters bhakti-yoga, the upāya for the supreme human goal consisting in Bhagavad-experience. It is like seeing the jewel lying within once the covering has been removed. **[Reconstructed from the damaged transcript.]**
+
+**Sāraprakāśikā**
+
+What use does realization of one’s own self have in bhakti-yoga, whose object is Bhagavān? The text explains its usefulness by first giving an illustration. Just as an inner jewel becomes visible only after the covering that conceals it has been removed, the purified apprehension of the self prepares the mind for the higher contemplation of Bhagavān. **[Text cut.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Through yoga” means through the special restraint of mind described above. When direct self-realization has arisen in a manner favorable to the higher discipline, the person thereby enters the class qualified for bhakti-yoga. **[Text cut.]**
+
+**Mūlam**
+
+Just as, on seeing the wrapping that contains a jewel, one becomes intent upon seeing the jewel itself, so too, for the purpose of beholding Him, the vision of the individual self - which is His body - stands at the threshold of qualification as something useful for the vision of the Supreme Self. **[Reconstructed from the mixed Tamil-Sanskrit transcript.]**
+
+**Sāraprakāśikā**
+
+The expression *kiḻiccīrai* denotes a fine cloth-knot containing a jewel. Just as seeing the delicate wrapping that encloses a great jewel produces dispassion toward everything other than the jewel, generates an intense desire for the jewel, and sets one in motion toward the means of obtaining it, so too the vision of the self, in those of superior spiritual fortune, produces dispassion toward all experience other than that of the Supreme Self, generates desire for the experience of Bhagavān, and causes one to undertake bhakti-yoga.
+
+Alternatively, after describing in general the sādhya-upāya that is of the nature of knowledge, the author wishes to exhibit bhakti-yoga as its particular and principal form. He therefore first stated, in order, the nature of karma-yoga and jñāna-yoga, which are causes of bhakti-yoga. Thus the passage beginning with the definition of karma-yoga and extending to the statement that one thereby reaches the threshold of eligibility for bhakti-yoga shows that realization of the individual self serves to produce the required qualification. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The expression *kiḻiccīrai* means the cloth-knot or wrapping sealed around a jewel. The illustration is that the sight of the covering points beyond itself to the jewel concealed within. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+By karma-yoga and jñāna-yoga, through the form of yoga appropriate to the aspirant, direct realization of the self arises. From that realization comes detachment from the pleasures of external objects. The happiness of self-realization itself is so attractive that it withdraws the mind from such lesser enjoyments. Yet if the aspirant were to remain absorbed merely in that joy, he could become attached to kaivalya, the isolated enjoyment of the self. Therefore self-realization must become a means to a still higher aspiration: the experience of the Supreme Person, the highest puruṣārtha.
+
+The text uses an illustration. Suppose a precious jewel is tied inside a bundle. Seeing the bundle itself first becomes the means by which one discovers the incomparable gem hidden within; once the gem is known, attention is drawn away from all lesser objects toward it. In the same way, the direct vision of the individual self—which is the body of the indwelling Lord—becomes useful for realizing the Antaryāmin who abides within it. The sight of the self raises the aspirant into the class qualified for bhakti-yoga.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+कर्मयोग और ज्ञानयोग से उपयुक्त योगमार्ग द्वारा आत्मसाक्षात्कार होने पर बाह्य विषयसुखों में वैराग्य उत्पन्न होता है। आत्मानुभव का सुख स्वयं इतना आकर्षक है कि निम्नतर भोगों से मन हट जाता है। किन्तु यदि साधक उसी आत्मानन्द में ठहर जाए तो कैवल्य में आसक्ति सम्भव है। इसलिए आत्मसाक्षात्कार को परमपुरुष के अनुभव—परम पुरुषार्थ—की ओर ले जाना चाहिए।
+
+इसके लिए ग्रन्थ में एक दृष्टान्त दिया गया है। वस्त्र की गाँठ के भीतर कोई अनमोल रत्न बँधा हो तो पहले गाँठ को पहचानना भीतर के रत्न को पाने का साधन बनता है; रत्न का ज्ञान हो जाने पर अन्य वस्तुओं से विरक्ति और उस रत्न को पाने की तीव्र इच्छा उत्पन्न होती है। उसी प्रकार जीवात्मा, जो अन्तर्यामी परमात्मा का शरीर है, उसके साक्षात्कार से भीतर स्थित अन्तर्यामी के साक्षात्कार की योग्यता उत्पन्न होती है। इस आत्मदर्शन से साधक भक्ति-योग के अधिकार में चढ़ता है।
+
+इसलिए आत्मावलोकन भगवान्-साक्षात्कार के प्रतिकूल विषयों में वैराग्य और परमात्मा में विशेष आदर उत्पन्न करता है। इसी अर्थ में वह भक्ति-योग का प्रवेशद्वार है।
+</details>
+
 </details>
 
 ## भक्ति-योगः
@@ -3110,6 +4234,11 @@ and who does not exist for the fulfilment of the purposes of any one else.
 ऎंब कारिकॆयल्लि हेळिरुवंतॆ, भगवत्स्वरूप रूप विभवादि वेदनवु ध्यानदल्लि पर्यवसान हॊंदुत्तदॆ.  
 आ ध्यानवु निरंतर स्मृति रूपवादद्दु.  
 आ निरंतर स्मृतियु साक्षात्कार तुल्यवु मत्तु भक्तिरूपापन्न ज्ञानवु.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भक्तियोग वह विशिष्ट उपासना-रूप है जो अनुपम प्रेम के स्वरूप वाला है और जिसका विषय भगवान् का स्वरूप तथा तत्सम्बन्धी (रूप, गुण आदि) है—वे भगवान्, जो किसी अन्य पर आश्रित नहीं, किसी अन्य के अधिकार के अधीन नहीं, और किसी अन्य के प्रयोजनों की सिद्धि के लिए विद्यमान नहीं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3232,6 +4361,55 @@ and who does not exist for the fulfilment of the purposes of any one else.
 कारेदि, प्रत्यक्षम् पोले इन्द स्मृति विशदमायिरुप्पदाले तर्स
 नमॆऩ्ऱदु. 'एवं वर्तयन् यावदायुषं' ऎऩ्गिऱ वचनार्दत्तै यऱिविक्किऱार्. परम पदम्......
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Thus realization of the self, while producing detachment from what is opposed to God-realization, generates special eagerness for the Lord who is the indwelling Self of that self. This is why the author says that self-realization serves as an entry into bhakti-yoga.
+
+The *Gītārtha-saṅgraha* also says that karma-yoga, jñāna-yoga and bhakti-yoga are all called “yoga” because each produces its result through concentrated inward discipline. The bhakti spoken of in that context includes the steady meditative state explained below; the wording is not intended to erase the distinctions among the stages.
+
+**Bhakti-yoga**
+
+What is bhakti-yoga? It is a special meditation consisting in unsurpassed love for Bhagavān, who is dependent on none, subject to none, and the śeṣin of all without Himself being the śeṣa of another; it has as its object His essential nature, qualities, divine auspicious form, and the rest.
+
+The term “unsurpassed” shows that the love involved is greater than the delight in self-realization taught in jñāna-yoga. The words “a special meditation” distinguish bhakti-yoga from occasional acts of praise, salutation, and the like. The meditation has as its object the Lord with His essential nature, auspicious qualities, divine form, vibhūtis, sovereignty, and the rest.
+
+Yāmunācārya states the same in the *Gītārtha-saṅgraha*: bhakti-yoga is the stable condition of meditation upon the Lord, with deep love and with an undivided mind that does not move toward other objects.
+
+**Sanskrit mūlam [traditional definition]:**
+
+> प्रीतिपूर्वमनुध्यानं भक्तिरित्यभिधीयते ।
+
+**Translation:** Repeated meditation preceded by love is called bhakti.
+
+Three descriptions are given of the Lord who is the object of bhakti. He is *ananya-niṣṭha*, resting upon no other support; *ananyādhīna*, subject to no other; and *ananya-śeṣa*, not existing for another as a subordinate. These meanings are also conveyed by the three portions of the Mūla-mantra. From *Nārāyaṇa* one understands that He is the support of all and Himself needs no support. From *namaḥ* one understands that all seek Him as their refuge while He is not dependent on another. From the praṇava one understands that all beings are His śeṣas and He is not the śeṣa of another.
+
+These descriptions of Bhagavān do not imply that the bhakti-yogin has no dependence or subordinate duties toward anyone else in an ordinary social sense. For example, the Mūla-mantra is itself to be recited as an auxiliary of the obligatory Sandhyā-vandana. Thus nitya duties remain obligatory for a bhakti-yogin; the point concerns the Lord's ontological independence and supremacy.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+*गीतार्थसंग्रह* में कर्मयोग, ज्ञानयोग और भक्ति-योग तीनों को “योग” कहा गया है, क्योंकि वे एकाग्र अन्तःकरणरूप योग के द्वारा फल देते हैं। वहाँ का प्रयोग आगे प्रतिपादित भक्ति-योग की स्थिर ध्यानावस्था को समाहित करता है; इससे विभिन्न चरणों का भेद नष्ट नहीं होता।
+
+**भक्तियोग**
+
+भक्ति-योग क्या है? वह भगवान् के प्रति निरतिशय प्रेमरूप विशेष ध्यान है। भगवान् किसी अन्य आश्रय पर स्थित नहीं, किसी अन्य के अधीन नहीं और किसी अन्य के शेष नहीं; वे सर्वशेषी हैं। ध्यान का विषय उनका स्वरूप, गुण, दिव्यमङ्गलविग्रह और अन्य ऐश्वर्य हैं।
+
+*निरतिशय* शब्द बताता है कि यह प्रेम ज्ञानयोगजन्य आत्मानुभव के आनन्द से भी श्रेष्ठ है। *ध्यानविशेष* कहने से स्तुति, नमस्कार आदि आकस्मिक क्रियाओं से इसका भेद स्पष्ट होता है। इस ध्यान का विषय भगवान् अपने स्वरूप, कल्याणगुण, दिव्यरूप, विभूति, ऐश्वर्य आदि सहित हैं।
+
+यामुनाचार्य *गीतार्थसंग्रह* में यही कहते हैं—परमेश्वर में गहन प्रेमपूर्वक, अन्य विषयों में न जाने वाले एकान्तचित्त से स्थिर ध्यान ही भक्ति-योग है।
+
+**संस्कृत मूल [परम्परागत परिभाषा]:**
+
+> प्रीतिपूर्वमनुध्यानं भक्तिरित्यभिधीयते ।
+
+**हिन्दी अनुवाद:** प्रेमपूर्वक बार-बार किया गया ध्यान भक्ति कहलाता है।
+
+भक्तिविषय भगवान् के तीन विशेषण बताए गए हैं—*अनन्यनिष्ठ*, अर्थात् किसी अन्य आधार पर स्थित नहीं; *अनन्याधीन*, अर्थात् किसी अन्य के अधीन नहीं; और *अनन्यशेष*, अर्थात् किसी अन्य के लिए शेषभूत नहीं। मूलमन्त्र के तीन पद भी इन्हीं अर्थों को प्रकट करते हैं। *नारायण* पद से वे सबके आधार और स्वयं निराधार हैं; *नमः* से वे सबकी गति हैं पर स्वयं किसी अन्य के अधीन नहीं; प्रणव से सब उनके शेष हैं और वे किसी अन्य के शेष नहीं।
+
+इन विशेषणों का अर्थ यह नहीं कि भक्ति-योगी को लौकिक या शास्त्रीय कर्तव्यों में किसी के प्रति कोई अधीनता नहीं रहती। उदाहरणतः मूलमन्त्रजप संध्यावन्दन का अङ्ग होकर भी किया जाता है। अतः भक्ति-योगी के लिए नित्यकर्म आवश्यक ही हैं; यहाँ भगवान् की तात्त्विक स्वतंत्रता और सर्वशेषित्व का प्रतिपादन है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3327,6 +4505,11 @@ and terminates in the remembrance of the last moment.
 यः प्रयाति स मद्-भावं याति नास्त्य् अत्र संशयः ॥ 
 
 (गी. ८-५, ६) ऎम्बी गीता-श्लोकगळल्लि यारु नन्नन्नु स्मरिसुत्ता देहवन्नु बिडुत्तारो अवरु नन्न भाववन्ने हॊन्दुवरु, अदरल्लि संशयविल्लवॆन्दु हेळिरुवदरिन्द अन्तिम-प्रत्ययावधिवरिविगू ध्यान-विशेषवु आवश्यकवॆन्दु हेळल्पट्टितु.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भक्ति ज्ञान की एक अविच्छिन्न धारा के रूप में है, जो निरन्तर बहती हुई तैल-धारा के समान अखण्ड स्मृति के स्वरूप वाली है; उसमें प्रत्यक्ष (चाक्षुष) अनुभव के समान स्पष्टता होती है; वह परमपद की यात्रा के दिन-पर्यन्त प्रतिदिन अभ्यास किए जाने से उत्तरोत्तर बलवती होती जाती है, और अन्तिम क्षण की स्मृति में परिणत होती है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3426,6 +4609,80 @@ and terminates in the remembrance of the last moment.
 
 आदरॆ श्रुतियल्लि ई भक्ति-योगदिन्दले मोक्षवॆन्दु, **नान्यः पन्था विद्यते अयनाय**, भक्ति-योगक्कॆ अङ्गवाद प्रपत्तियिन्दल्लदॆ बेरॆ मार्गदिन्द मोक्षविल्लवु ऎन्दु हेळिरुवाग वर्णाश्रम-धर्मगळाद नित्य-नैमित्तिक-कर्मानुष्ठानवेनु, आवश्यकवे, इल्लवे बिडतक्कद्दॆ, ऎम्ब चर्चेयल्लि, शारीरक-सूत्रगळाद, **विहितत्वाच् चाश्रम-कर्मापि, सहकारित्वेन च, अनभिभवं च दर्शयति,** ऎम्बवुगळल्लि वर्णाश्रम-धर्मगळू कूड अङ्गत्वेन ब्रह्म-विद्यॆगॆ आवश्यकवॆन्दू भक्ति-योगियु इवुगळन्नु त्यजिसतक्कद्दल्लवॆन्दू, **"धर्मेण पापम् अपनुदति"** ऎम्ब श्रुत्यनुसार, पापगळु तॊलगुवदरिन्द सत्त्व-वृद्धिगॆ सहकारियॆन्दू हेळल्पट्टितु. ई अभिप्रायगळन्नु मुन्दिन वाक्यदिंद तिळिसुत्तारॆ.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Bhakti-yoga is this: a distinctive state of unsurpassed love whose object is Bhagavān - the One who depends on none, to whom all others belong as śeṣas, and whose essential nature, qualities, forms, manifestations, and lordly excellences are contemplated as taught by scripture. **[Reconstructed from the damaged transcript.]**
+
+That bhakti takes the form of an uninterrupted current of remembrance, like a stream of oil; it possesses a clarity comparable to direct perception; it is to be cultivated continuously until the journey to the Supreme Abode, growing day by day through repeated practice, and continuing as a special stream of cognition up to the final cognition at death. **[Reconstructed from the damaged continuation.]**
+
+**Sāraprakāśikā**
+
+This is the meditation enjoined by such statements as, “The Self is to be meditated upon,” and “One should meditate upon the Self with *Om*.” The comparison to a stream of oil indicates uninterrupted continuity. The words describing it as “unsurpassed love” are intended in the sense of texts such as, “This Self is not attained by discourse,” and, “He is attainable only by undivided devotion,” together with the traditional definition, “Loving and repeated contemplation is called bhakti.”
+
+The statement that it has clarity equal to direct perception is made with such scriptural passages in mind as “The Self is to be seen” and “when the higher and the lower are seen.” The words “until the journey to the Supreme Abode” refer to the injunction to keep this meditation in operation throughout life and at the time of departure: one is to meditate upon the imperishable until the end of the journey. **[Reconstructed from the partially corrupt quotations.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The special meditation of bhakti is to be like an uninterrupted stream of oil—continuous, without the breaks characteristic of a stream of water. It is to become an unbroken succession of remembrance, allowing no alien remembrance to intervene. It is also to acquire a vividness equal to direct perception: the Lord's essential nature, divine auspicious form, qualities and majesty should stand forth in meditation as though He were visibly present before the eyes.
+
+This meditation must be practiced every day until the day of departure for the supreme abode. Through repeated practice it grows in intensity. Its increasing excellence may be explained either by the progressive removal of sin—“through dharma one casts off sin”—or by the ever more abundant bliss of worship itself. It is to be performed daily for the rest of life, as the relevant śruti indicates.
+
+The practice continues up to the final cognition at death. The word “special” in “special succession of knowledge” indicates that this is no ordinary thought-stream but a loving, intensified continuity of awareness.
+
+The necessity of continuing until the final thought is taught in the Gītā:
+
+**Sanskrit mūlam — Bhagavad-gītā 8.6:**
+
+> यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् ।  
+> तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥
+
+**Translation:** Whatever state one remembers when one abandons the body at the end, that very state one attains, O Kaunteya, having always been formed by that state.
+
+And:
+
+**Sanskrit mūlam — Bhagavad-gītā 8.5:**
+
+> अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् ।  
+> यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥
+
+**Translation:** He who departs, abandoning the body while remembering Me alone at the final time, attains My state; there is no doubt about this.
+
+Accordingly, the special meditation called bhakti is to be maintained until the last cognition.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यह भक्ति-ध्यान तैलधारा के समान अविच्छिन्न होना चाहिए—जलधारा के समान टूट-टूटकर नहीं। वह निरन्तर स्मृतिसन्तति बन जाए और बीच में किसी अन्य स्मृति को प्रवेश न करने दे। उसमें प्रत्यक्षदर्शन के तुल्य विशदता भी हो; भगवान् का स्वरूप, दिव्यमङ्गलविग्रह, गुण और ऐश्वर्य ऐसे स्पष्ट हों मानो वे आँखों के सामने उपस्थित हों।
+
+इस ध्यान का प्रतिदिन, परमपद-प्रयाण के दिन तक अभ्यास करना चाहिए। अभ्यास से उसका उत्कर्ष बढ़ता है। यह उत्कर्ष या तो पापक्षय के कारण समझा जा सकता है—“धर्म से पाप को दूर करता है”—या भजनानन्द के क्रमशः अधिक प्रबल होने से। श्रुति के अनुसार इसे जीवनभर प्रतिदिन करना चाहिए।
+
+यह साधना अन्तिम प्रत्यय तक चलती है। “ज्ञानसन्ततिविशेष” में *विशेष* पद बताता है कि यह साधारण विचारप्रवाह नहीं, अपितु प्रेमयुक्त, अत्यन्त दृढ़ और अखण्ड ज्ञानसन्तति है।
+
+अन्तिम स्मृति तक इस अभ्यास की आवश्यकता गीता में कही गई है:
+
+**संस्कृत मूल — भगवद्गीता ८.६:**
+
+> यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् ।  
+> तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥
+
+**हिन्दी अनुवाद:** हे कौन्तेय, मनुष्य अन्तकाल में जिस भाव का स्मरण करते हुए शरीर त्यागता है, उसी भाव को प्राप्त होता है, क्योंकि वह सदा उसी भाव से भावित रहा है।
+
+और:
+
+**संस्कृत मूल — भगवद्गीता ८.५:**
+
+> अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् ।  
+> यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥
+
+**हिन्दी अनुवाद:** जो अन्तकाल में केवल मेरा स्मरण करते हुए शरीर त्यागकर प्रस्थान करता है, वह मेरे भाव को प्राप्त होता है; इसमें कोई संशय नहीं।
+
+अतः भक्ति नामक यह विशेष ध्यान अन्तिम प्रत्यय तक बनाए रखना चाहिए।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3515,6 +4772,11 @@ so necessary for the expansion of knowledge.
 धर्मानुष्ठानवु विद्यॆगॆ सहकारियू आगुत्तदॆ ऎंब बुद्धियु भक्तनिगॆ विशेषवागिरुत्तदॆयॆंबुदु इल्लिय तत्ववॆंबी विषयगळन्नु करूरु स्वामिगळु तम्म ग्रंथदल्लि अनुग्रहिसिरुत्तारॆ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अपने वर्ण तथा आश्रम के अनुष्ठानों एवं कर्तव्यों का सम्पादन उसका (भक्तियोग का) अंग (सहायक) है, क्योंकि वह उन पापों को दूर करता है जो रजस् और तमस् को उत्पन्न करते हैं—जो पाप, खरपतवार की भाँति, उस सत्त्व की वृद्धि में विघ्न डालते हैं, जो ज्ञान-विकास के लिए अत्यन्त आवश्यक है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदुक्कु वर्णाश्रमधर्मङ्गळ् ज्ञानविकासहेतुवाऩ सत्त्वविवृद्धिक्कुक् कळैयाऩ रजस्तमस्सुक्कळुक्कु मूलमाऩ पापङ्गळैक् कऴित्तुक्कॊण्डु इतिकर्तव्यतैयायिरुक्कुम्.
@@ -3573,6 +4835,82 @@ so necessary for the expansion of knowledge.
 प्रत्ययार्त्तम् ऎऩ्गिऱ च्लोकत्तिऱ्कु अर्थमावदु— मोक्षस्य—मोक्षमॆऩ्गिऱ पलऩ्विषयत्तिल् प्रत्ययार्थ—नम्बिक्कै वरुवदऱ्काग सिद्धयः—ऐच्वर्यादि पलऩ्गळुम् संप्रकीर्तिताः—कूऱप्पट्टऩ ऎऩ्ऱदाम्.  
 अदावदु योगम् सॆय्गिऱवऩुक्कु पिऩ्ऩालेयळिक्क वेण्डिय पलऩिरुक्क
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Thus it is to be practised every day, without interruption, increasing through repeated observance, and extending to the final cognition. The duties of varṇa and āśrama, by promoting the growth of sattva - the condition favorable to the expansion of knowledge - remove the roots of rajas and tamas and therefore remain obligatory. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+“Journey” means the departure from this body, and “limit” means the end-point. The daily performance of dharma is taught because it removes the sins that obstruct the increase of bhakti. This is the purport of the Bhāṣyakāra's appeal to the teaching, “By dharma one casts off sin.” Hence “growing day by day” means that bhakti is strengthened by daily observance.
+
+The phrase “up to the final cognition” recalls the Gītā's declaration: “Whatever state one remembers when abandoning the body, that state alone one attains, O son of Kuntī.” The general expressions here reach their specific sense through the rule by which a general term is determined by its appropriate particular application. The traditional verse is intended: “Knowledge comes to rest in meditation; meditation comes to rest in constant remembrance; and that remembrance assumes the character of direct vision, whereby one attains the goal.”
+
+One may ask whether the obligatory and occasional duties, which have already been established as auxiliaries to the bhakti-yoga produced through karma-yoga and jñāna-yoga, operate only through an unseen result. Since the removal of an obstacle to an effect is itself an assistance to that effect, the author explains that they also have an immediately intelligible function: they remove the sins produced by rajas and tamas, which obstruct the increase of sattva required for the intensified practice of bhakti. Thus the statement that they are to be performed throughout life means that they are to be performed every day. **[Text cut in transcript.]**
+
+**Mūlam**
+
+By removing the causes rooted in rajas and tamas and thereby increasing sattva, these duties must continue to be performed. As for this bhakti-yoga, scripture also declares other accomplishments in order to establish confidence in its efficacy for mokṣa: “The siddhis are proclaimed for the sake of certainty concerning mokṣa.” **[Reconstructed from the damaged text.]**
+
+**Sāraprakāśikā**
+
+Since the daily performance of karma can directly contribute to the progressive increase of bhakti, there is no need to imagine that its help occurs only through an invisible causal mechanism. Its ancillary role is the removal of sins caused by rajas and tamas, which obstruct the increase of sattva, while sattva is the immediate condition for the increasingly intense practice of bhakti.
+
+Because a dull-minded person might doubt whether bhakti-yoga, defined in this manner and not commonly seen among ordinary saṃsārins, is truly a means to mokṣa, scripture mentions secondary fruits in order to establish confidence in its efficacy, just as it speaks of confirmatory results in connection with Jyotiṣṭoma and other rites. The author therefore adduces scriptural evidence both for such fruits and for the superior excellence of the mumukṣu whose bhakti is supremely dear to Bhagavān. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Confirmatory” means that these accomplishments are mentioned in order to remove the doubt, “Does mokṣa really arise from this bhakti-yoga or not?” The “siddhis” include aṇimā and the other extraordinary powers. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+---
+
+**Continuation — Upāya-vibhāgādhikāra**
+
+**The obligatory duties of the bhakti-yogin**
+
+Even one who has entered bhakti-yoga is not thereby released from the nitya and naimittika duties prescribed for his varṇa and āśrama. The statement that the special succession of knowledge constituting bhakti is the means to liberation does not authorize abandonment of those duties. The śāstra teaches that the prescribed āśrama-karmas cooperate with Brahma-vidyā and are not to be discarded. Their utility lies especially in removing the sins and the predominance of rajas and tamas which obstruct the increase of sattva. Just as weeds must be removed for a cultivated plant to flourish, the causes that oppose the rise of sattva must be removed if the clarity of knowledge required for bhakti is to grow. Thus the bhakti-yogin performs the prescribed nitya and naimittika rites, not as independent means to mokṣa, but as auxiliaries that support the expansion and steadiness of the knowledge involved in bhakti.
+
+Yāmunācārya expresses this mutual relation of the yogas and of obligatory worship in the *Gītārtha-saṅgraha*.
+
+**Sanskrit mūlam — *Gītārtha-saṅgraha* [reading restored where the scan is damaged]:**
+
+> भक्तियोगः परैकान्त्यप्रीत्याध्यानादिषु स्थितिः ।  
+> त्रयाणामपि योगानां त्रिभिरन्योन्यसङ्गमः ।  
+> नित्यनैमित्तिकानां च पराराधनरूपिणाम् ॥
+
+**Translation:** Bhakti-yoga is the abiding state of loving meditation upon the Supreme with exclusive devotion. The three yogas are mutually connected; and the nitya and naimittika duties, being forms of worship of the Supreme, stand as auxiliaries to them.
+
+The point is that karma-yoga, jñāna-yoga, and bhakti-yoga do not stand as wholly unrelated disciplines. The earlier disciplines purify and prepare the aspirant for the later one, while the daily and occasional duties continue in the form of service to the Lord. Their performance assists the growth of sattva and the removal of the rājasic and tāmasic impediments that obscure knowledge.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+---
+
+**क्रमशः — उपायविभागाधिकार**
+
+**भक्तियोगी के नित्य-नैमित्तिक कर्तव्य**
+
+भक्तियोग में प्रवृत्त हो जाने पर भी साधक अपने वर्ण और आश्रम के लिए विहित नित्य तथा नैमित्तिक कर्मों से मुक्त नहीं हो जाता। भक्ति रूप विशेष ज्ञानसन्तति को मोक्षोपाय कहा गया है, इसका अर्थ यह नहीं कि वर्णाश्रमधर्म का परित्याग कर दिया जाए। शास्त्र स्पष्ट करता है कि आश्रमधर्मरूप कर्म ब्रह्मविद्या के सहकारी हैं और त्याज्य नहीं हैं। इनका मुख्य प्रयोजन उन पापों तथा रजस्-तमस् की प्रधानता को दूर करना है जो सत्त्ववृद्धि और ज्ञानविकास के प्रतिकूल हैं। जैसे खेती में पौधे के बढ़ने के लिए खरपतवार हटाना आवश्यक है, वैसे ही भक्ति के लिए अपेक्षित निर्मल ज्ञान के विकास हेतु रजस् और तमस् के कारणों का निवारण आवश्यक है। अतः भक्तियोगी नित्य-नैमित्तिक कर्मों का अनुष्ठान स्वतन्त्र मोक्षोपाय समझकर नहीं, अपितु भक्ति के ज्ञानविकास और स्थैर्य के सहकारी अङ्ग के रूप में करता है।
+
+यामुनाचार्य *गीतार्थसंग्रह* में तीनों योगों के पारस्परिक सम्बन्ध और नित्य-नैमित्तिक कर्मों के इस स्थान को बताते हैं।
+
+**संस्कृत मूल — *गीतार्थसंग्रह* [जहाँ प्रति दूषित है वहाँ पाठ प्रसङ्गानुसार पुनर्स्थापित]:**
+
+> भक्तियोगः परैकान्त्यप्रीत्याध्यानादिषु स्थितिः ।  
+> त्रयाणामपि योगानां त्रिभिरन्योन्यसङ्गमः ।  
+> नित्यनैमित्तिकानां च पराराधनरूपिणाम् ॥
+
+**हिन्दी अनुवाद:** भक्तियोग परमेश्वर के प्रति अनन्य प्रेमपूर्वक ध्यान आदि में स्थिर रहने की अवस्था है। तीनों योग परस्पर जुड़े हुए हैं; और नित्य-नैमित्तिक कर्म परमेश्वराराधनरूप होकर इनके सहायक हैं।
+
+अर्थ यह है कि कर्मयोग, ज्ञानयोग और भक्तियोग एक-दूसरे से सर्वथा पृथक् साधन नहीं हैं। पूर्ववर्ती साधन उत्तरवर्ती साधन के लिए अन्तःकरण को शुद्ध और योग्य बनाते हैं; साथ ही नित्य-नैमित्तिक कर्म भगवदाराधनरूप होकर बने रहते हैं। इनके द्वारा सत्त्व की वृद्धि और ज्ञान को ढकने वाले रजस्-तमस् का क्षय होता है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3685,6 +5023,13 @@ which says: "Four kinds of persons worship me etc.”
 ऎलै अर्जुन, पुण्य शालिजनरु नाल्कु विध, अवरु नन्नन्नु पूजिसुत्तारॆ, अवरु यारॆंदरॆ आर्त:-कळॆदुहोद ऐश्वर्यवन्नु तिरुगियू बेकॆंदु हंबलिसुववनु, जिज्ञासु :- आत्मानुभवसुखदल्लि आसॆयुळ्ळवनु, अर्थार्थी:-नूतन ऐश्वर्यक्कॆ आसॆपडुववनु. ज्ञानी :-भगवंतनाद नन्नन्ने बेकॆंदु आसॆपडुववनु,
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यह भक्तियोग, साधक की विशिष्ट अभिलाषा के अनुसार, (इस लोक अथवा स्वर्ग में) ऐश्वर्य तथा अन्य फलों (जैसे कैवल्य) की प्राप्ति का भी साधन है। यह दुर्बलमति जनों के विश्वास को दृढ़ करने के लिए है, जैसा श्लोक में कहा गया है—
+
+'भक्तियोग से उत्पन्न होने वाले लौकिक लाभ भी बताए गए हैं। वे मुक्ति-प्राप्ति में विश्वास उत्पन्न करते हैं (क्योंकि इन लौकिक लाभों के उदाहरण से शास्त्र-कथित बात की पुष्टि हो जाती है)।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 इब् भक्तियोगन्दाऩे “प्रत्ययार्थं च मोक्षस्य सिद्धयस्संप्रकीर्तिताः”(सात्त्वत-संहितै.) ऎऩ्गिऱ पडिये  
@@ -3749,6 +5094,21 @@ which says: "Four kinds of persons worship me etc.”
 
 उण्डागिऱदु – ऎऩ्ऱु कूऱियदु। इन्द वरियाऩदु पक्तियोगत्तिऩ् मीदु ताऴ्न्दवर्गळुक्कु नम्बिक्कै उण्डाक्कुवदऱ्काग उळ्ळदु। इदऩै कीदैयुम् (७-१६) - सदुर्विदा पजन्दे माम् – नाऩ्गुविदमाऩ मऩिदर्गळ् ऎऩ्ऩै वणङ्गुगिऩ्ऱऩर् – ऎऩ्ऱदु काण्ग।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Bhakti-yoga can produce different fruits according to desire**
+
+The same general discipline of devotion can, according to the aspirant's desire, serve as the means to results other than mokṣa also. This is taught in the Gītā. The attainment of visible worldly prosperity through the prescribed means gives the aspirant confidence that the unseen result promised by śāstra—mokṣa—too will certainly follow from the prescribed discipline. Powers such as aṇimā and other forms of aiśvarya likewise arise according to the corresponding desire. Thus there is not a different bhakti in its basic structure for every fruit; the differentiation comes from the desired end and the object contemplated.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**कामना-भेद से वही भक्तियोग भिन्न-भिन्न फल देता है**
+
+भक्ति की सामान्य साधना, साधक की कामना के भेद से, मोक्ष के अतिरिक्त अन्य फलों का साधन भी हो सकती है। गीता में यही कहा गया है। जब शास्त्रविहित साधन से इसी लोक में ऐश्वर्य आदि फल प्राप्त होते दिखाई देते हैं, तब साधक में यह विश्वास दृढ़ होता है कि शास्त्र द्वारा प्रतिज्ञात अदृष्ट फल—मोक्ष—भी विधिपूर्वक साधन करने से अवश्य सिद्ध होगा। अणिमा आदि ऐश्वर्य भी उनकी कामना के अनुसार प्राप्त होते हैं। अतः प्रत्येक फल के लिए मूलतः कोई सर्वथा भिन्न भक्ति नहीं है; भेद मुख्यतः अभिलषित फल और ध्यानविषय की दृष्टि से होता है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3823,6 +5183,13 @@ The superiority of the Jnāni which is stated there in the words,
 [^mk_280_3]: भारत शांतिपर्व 350-33-35. नन्नवरु नाल्कु विधवादवरु. अवरॆल्लरू भक्तरॆंदे शास्त्रगळल्लि हेळल्पट्टिवॆ. अवरुगळ मध्यॆ एकांतिगळु नन्नल्ले साधनत्वबुद्धि निश्चयवुळ्ळवरु, अवरुगळु अनन्यदेवताः-प्राप्यदेवतॆयू, उपायसाधना देवतॆयू ऒंदे ऎंदु तिळिदवरु. अवरिगॆ नाने गतियु-बाकियवरु ऐश्वर्य कैवल्य प्राप्यनंतर देवतांतरगळन्नू भजिसतक्कवरु. एकांतिगळु हागल्ल. निराशिः कर्मकारिणां- फल संगादिरहित कर्ममाडुववरिगॆ, अहमेवगतिः-नाने प्राप्यनु. बाकि मूरु भक्तरु फलदल्लि आसॆयुळ्ळवरु. सर्वेच्यवन धर्माणः-अवरिगॆ आ फलगळु स्वल्पकालानंतर नशिसिहोगुत्तवॆ, (धर्म-फल) प्रतिबुद्धनु- अंदरॆ ज्ञानियु मोक्षवन्नु पडॆयुत्तानॆ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यही भाव गीता (7.16) के उस श्लोक में व्यक्त है, जो कहता है—'चार प्रकार के मनुष्य मेरी उपासना करते हैं', इत्यादि।
+
+वहाँ ज्ञानी की जो श्रेष्ठता इन शब्दों में कही गई है—'इनमें ज्ञानी श्रेष्ठ है, क्योंकि वह सदा भगवान् के साथ रहना चाहता है और अनन्यरूप से केवल उन्हीं में अनुरक्त है'—उसका वर्णन स्वयं भगवान् इस प्रकार करते हैं—
+</details>
+
 <details><summary>मूलम्</summary>
 
 अव्विडत्तिल् “तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते”(गीता 7-17.) ऎऩ्ऱु तुडङ्गिच् चॊऩ्ऩ ज्ञानियिऩुडैय एऱ्ऱत्तै  
@@ -3877,6 +5244,29 @@ The superiority of the Jnāni which is stated there in the words,
 इप्पडियाऩ उपायङ्गळुक्कु मोक्षार्त्तमाऩ सॆयलैप्पोल् अपेक्षित्ताल् ऐच्वर्यत्तैप्पलमाक्कियदु मुण्डु.  
 कामनाबेदत्ताले = आनुषङ्गिगमाग वरुम् अणिमादिगळैप् पोलऩ्ऱि ऐच्वर्यादिगळ् वेणुमॆऩ्ऱु अपेक्षित्तुच् चॆय्ददाले यॆऩ्ऱबडि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Sanskrit mūlam — Bhagavad-gītā 7.16–17:**
+
+> चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन ।  
+> आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ ॥  
+> तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**संस्कृत मूल — भगवद्गीता ७.१६–१७:**
+
+> चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन ।  
+> आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ ॥  
+> तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
+
+**हिन्दी अनुवाद:** हे अर्जुन, चार प्रकार के सुकृती जन मेरा भजन करते हैं—आर्त, जिज्ञासु, अर्थार्थी और ज्ञानी। हे भरतश्रेष्ठ, उनमें ज्ञानी नित्ययुक्त और एकभक्ति होने के कारण विशेष रूप से श्रेष्ठ है।
+
+*आर्त* दुःख-निवारण और खोए हुए ऐश्वर्य की पुनःप्राप्ति चाहता है; *जिज्ञासु* प्रकृति से पृथक् आत्मस्वरूप को जानना चाहता है; *अर्थार्थी* धन, ऐश्वर्य आदि चाहता है; और *ज्ञानी* भगवान् को ही चाहता है, क्योंकि वह भगवान् को स्वामी और अपने को उनका शेष जानता है। पहले तीन किसी पृथक् फल की अपेक्षा रखते हैं; ज्ञानी के लिए भगवान् स्वयं फल हैं। इसलिए वह *नित्ययुक्त* और *एकभक्त* कहा गया है। उसका भगवान् से सम्बन्ध किसी अन्य फल की प्राप्ति के बाद समाप्त नहीं होता।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3929,6 +5319,11 @@ The superiority of the Jnāni which is stated there in the words,
 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'चार प्रकार के मनुष्य मेरे जन हैं। वे सब भक्त हैं। इनमें जो केवल मेरी ही अनन्य उपासना करते हैं, वे श्रेष्ठ हैं, क्योंकि वे अन्य देवताओं की शरण में नहीं जाते। वे विहित अनुष्ठानों एवं कर्तव्यों को उनके फलों की चिन्ता किए बिना सम्पन्न करते हैं और केवल मुझे ही प्राप्त करना चाहते हैं। अन्य तीन प्रकार के भक्त उन लौकिक फलों की अभिलाषा करते हैं जिनका अन्त है, और वे स्खलन के अधीन हैं। जो बुद्धिमान् मनुष्य अनन्य एवं एकनिष्ठ भक्ति से मेरी उपासना करता है, वह मोक्ष प्राप्त करता है।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 “चतुर्विधा मम जना भक्ता एव हि ते स्मृताः ।  
@@ -3979,6 +5374,29 @@ The superiority of the Jnāni which is stated there in the words,
 ते चैव—अवर्गळे अनन्यदेवताः—इतरदेवदासम्बन्ध मऱ्ऱवर्गळ्.  
 मोक्षम् तविर वेऱाय् ताम् कोलिऩ ऐच्वर्य कैवल्यङ्गळुक्कु अवऩ् तविर वेऱु ऒरुवरै उपायमागक् कॊळ्ळामैयाले
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+For the sake of giving certainty, scripture shows that this devotion can also lead to lordly attainments and similar results. In the passage that speaks of four kinds of devotees - “Four kinds of virtuous persons worship Me” - Bhagavān begins, “Of them the jñānin, ever steadfast and devoted to the One, excels,” and explicitly reveals the superiority of the jñānin. Again it is said: “Four kinds are remembered as My devotees; among them the single-minded are the best, for they have no other deity. I alone am their goal; they act without desire for the fruits of karma. The others who are called devotees are intent upon desired fruits and are therefore regarded otherwise; all are subject to falling, but the awakened one alone becomes fit for mokṣa.” **[Several words of the quoted passage are corrupt in the transcript; translation follows the recoverable sense.]**
+
+**Sāraprakāśikā**
+
+The expression “his superiority” refers to the superiority of the jñānin among the four classes of devotees. **[Text severely cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“There” means among the four classes. The construction is: there Bhagavān Himself manifested the superiority of the jñānin. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Translation:** Four kinds of virtuous people worship Me, O Arjuna: the distressed, the seeker of knowledge, the seeker of wealth, and the knower, O best of the Bharatas. Among them the knower, ever steadfast and devoted to Me alone, is distinguished.
+
+The *ārta* seeks relief from distress and the restoration of prosperity; the *jijñāsu* seeks knowledge of the self, freed from prakṛti; the *arthārthin* seeks forms of prosperity and lordship; and the *jñānin* seeks Bhagavān Himself, knowing Him as the Lord and himself as His śeṣa. The first three are concerned, in differing ways, with a desired result; the jñānin is exclusively fixed on the Lord. Therefore the Gītā calls him *nitya-yukta* and *eka-bhakta*—always joined to the Lord and devoted to Him alone. His devotion does not cease when a separate fruit is obtained, because the Lord Himself is the desired fruit.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4129,6 +5547,20 @@ The superiority of the Jnāni which is stated there in the words,
 
 (सा।सं। अहमेवगतिः, अहमेव फलभतः - इत्थमपपादितं भक्तियोगमेव नामान्तरेणोप संहरति॥॥॥।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The same distinction is supported in the teaching attributed here to the *Anugītā*: the other devotees act with reference to desired fruits, whereas the enlightened devotee has no separate refuge or goal apart from Bhagavān and, being awakened to the truth, becomes fit for mokṣa. [The scan is damaged in this citation; the sense has been restored from the accompanying Kannada explanation.]
+
+The *ārta* and the *arthārthin* return to saṃsāra after the enjoyment of the fruits they seek and therefore are spoken of as liable to *cyavana*, a falling away from the attained condition. The *jijñāsu* may obtain the isolated enjoyment of the self, and though that state does not involve a return to saṃsāra in the same manner, it lacks the unsurpassed fullness of Brahman-experience. Hence even that is not the supreme end celebrated here. The jñānin who seeks the Lord Himself is consequently declared superior among the four.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+स्रोत में उद्धृत *अनुगीता* का वचन भी यही भेद पुष्ट करता है: अन्य भक्तों की प्रवृत्ति किसी फल की अपेक्षा से होती है, परन्तु तत्त्वबुद्धि को प्राप्त ज्ञानी भगवान् के अतिरिक्त अन्य गति या अन्य आराध्य को नहीं मानता और मोक्ष का अधिकारी होता है। [इस उद्धरण का मुद्रित पाठ अत्यन्त दूषित है; यहाँ अर्थ कन्नड व्याख्या से पुनर्स्थापित किया गया है।]
+
+आर्त और अर्थार्थी अपने इच्छित फलों का भोग कर पुनः संसार में लौटते हैं; इसलिए उनमें *च्यवनधर्मत्व* कहा गया है। जिज्ञासु कैवल्यरूप आत्मानुभव प्राप्त कर सकता है; वह साधारण अर्थ में पुनरावृत्तिरूप पतन न भी हो, तो भी वह परिपूर्ण ब्रह्मानुभव से वंचित है। इसलिए वह भी यहाँ परम फल नहीं है। जो ज्ञानी भगवान् को ही फल मानता है, उसी को चारों में श्रेष्ठ कहा गया है।
+</details>
 </details>
 
 ### भक्ति--पर-भक्ती
@@ -4196,6 +5628,11 @@ Bhakti yoga which has thus been prescribed as the means of obtaining mokṣa  ha
 [^mk_280_2]: प्रियोहि ज्ञानिनोऽत्यर्थं अहंसचममप्रियः । ऎंबुदु (उत्तरार्ध गीतॆ 7-17)
 
 आ नाल्वरल्लि भगवदनुभववन्नु आसॆ पडुव ज्ञानियादवनु, नित्ययुक्तः-नन्नॊडनॆ नित्ययोग(संबंध)वन्नु आसॆपडुववनागि (आशंसायां भूतवच्च इतिक्तः) अंदरॆ ऐश्वर्य कैवल्यार्थिगळु उपासन कालदल्लि मात्र भगवंतनन्नु ध्यान माडि अवनॊडनॆ संबंधवन्नु अपेक्षिसुत्तारॆ. फलानुभवदशॆयल्लिल्ल. हागल्लदॆ ज्ञानियु उपासनाकालदल्लियू फलदशॆयल्लियू भगवंतनॊडनॆ नित्य संबंधवन्नु अपेक्षिसुत्तानॆ. एकभक्तिः-नन्नल्ले प्रीतियुळ्ळवनु बेरॆ यावुदरल्लियू आसॆ इल्लदवनु अंदरॆ प्रयोजनांतर विमुखनु. विशिष्यते-उत्कृष्टनु आ ज्ञानिगॆ नानु अत्यंत प्रियनु. आद्दरिंद अवनु ननगू प्रियनु.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रकार जो भक्तियोग मोक्ष-प्राप्ति के साधन के रूप में विहित है, उसे परभक्ति कहा गया है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4335,6 +5772,21 @@ Bhakti yoga which has thus been prescribed as the means of obtaining mokṣa  ha
 मेगूड ऎम्बॆरुमाऩिडत्तिल् सहजमागप् पलरुक्कु प्रीति वरुवदुण्डु.  
 महनीयविषये प्रीतिः भक्ति:- पॆरियविडत्तिल् सिऱियवऩुक्कुळ्ळ प्रीतिये पक्ति
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Parabhakti, parajñāna, and paramabhakti**
+
+Since the devotion of the mokṣa-seeking jñānin is superior to devotion directed to lesser fruits, it is called **parabhakti**. The terms **parajñāna** and **paramabhakti**, however, designate two further states produced in the course of that bhakti-yoga. Bhakti remains the means; parajñāna and paramabhakti are progressive fruits and intensifications arising from it. The *Śaraṇāgati-gadya* likewise prays for the manifestation of parabhakti, parajñāna, and paramabhakti, showing that these names mark distinct stages.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**परभक्ति, परज्ञान और परमभक्ति**
+
+मोक्षकामी ज्ञानी की भक्ति निम्नतर फलों के लिए की जाने वाली भक्ति से श्रेष्ठ होने के कारण **परभक्ति** कहलाती है। **परज्ञान** और **परमभक्ति** उस भक्तियोग से क्रमशः उत्पन्न होने वाली दो आगे की अवस्थाएँ हैं। भक्ति स्वयं साधन रहती है; परज्ञान और परमभक्ति उसी साधना के परिपाक में प्राप्त फल और तीव्रतर अवस्थाएँ हैं। *शरणागतिगद्य* में भी परभक्ति, परज्ञान और परमभक्ति की प्रार्थना की गई है; अतः ये तीन पृथक्-पृथक् अवस्थाओं का निर्देश करते हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4403,6 +5855,15 @@ because it generates an eager desire to know Iśvara with perfect clearness.
 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+सात्त्विक जनों (तथा शास्त्रों) के सान्निध्य से उत्पन्न होने वाला और परभक्ति को जन्म देने वाला भगवत्-प्रेम भी भक्ति कहलाता है, क्योंकि वह ईश्वर को पूर्ण स्पष्टता से जानने की उत्कट अभिलाषा उत्पन्न करता है।
+
+कहा गया है—
+
+'भगवान् तथा अपने गुरुओं के प्रति भक्ति के कारण, मैंने आध्यात्मिक शुद्धि प्राप्त की है और शास्त्रों की सहायता से जनार्दन को जाना है।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदिऩुडैय हेतुवाय् सात्त्विकपरिशीलनादिगळाले वन्द भगवद्विषयत्तिल् प्रीतिविशेषम् सर्वेश्वरऩैत् तॆळियवऱियवेणुमॆऩ्ऩुम् अभिनिवेशत्तुक्कुक् कारणमाय् भक्तियॆऩ्ऱु पेर् पॆऱ्ऱिरुक्कुम्. 
@@ -4432,6 +5893,31 @@ because it generates an eager desire to know Iśvara with perfect clearness.
 अथ परज्ञानपरमभक्तिशब्द विषयांश्च विविच्य दर्शयति, इत्ताले
 इत्यादिना
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Thus this bhakti-yoga, which is the means to mokṣa, is called *parabhakti*. Its first stage consists in a special love directed toward Bhagavān, arising from the cultivation of sattva and from the disciplines described above. That love becomes the cause of an intense fixation upon Him. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+A question may arise from the statement that bhakti produces the fully developed experience that culminates in kainkarya. The answer is that the bhakti-yoga which is the means to mokṣa is itself *parabhakti*. *Parajñāna* and *paramabhakti*, although they are special states of knowledge occurring successively and, in the latter case, near the time of release from the body, are fruits of the bhakti-yoga that has the form of parabhakti. The later stages therefore do not conflict with the fact that each earlier form of kainkarya itself conduces to the next; none destroys the fruit-producing character of bhakti-yoga.
+
+Another objection is this: after knowledge has arisen, scripture says that Bhagavān is known through bhakti; yet bhakti toward Bhagavān seems possible only after He has already been known, which would involve mutual dependence. The answer is that the initial regard for Bhagavān, generated by association with the good and similar causes - as taught in statements praising the power of *satsaṅga* - is sufficient for the scriptural teaching that He is to be known through bhakti. Thus the passage beginning “from its first stage” explains the development. Having now defined bhakti-yoga together with its causes and auxiliaries, the author presents it as worship of Bhagavān. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The expression “thus” refers to this special love for Bhagavān. The name *bhakti* is applied because this love is the basis from which the more intense state proceeds. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**परभक्ति का स्वरूप**
+
+परभक्ति साधारण भगवद्प्रीति मात्र नहीं है। सात्त्विक पुरुषों के संसर्ग, श्रवण, मनन आदि से जो सामान्य अनुराग उत्पन्न होता है, वह सत्यज्ञान में रुचि उत्पन्न करता है और साधक को कर्मयोग, ज्ञानयोग तथा अन्ततः भक्तियोग की ओर ले जाता है। परभक्ति वह तीव्र प्रेममय ध्यान है जिसमें यह आग्रह उत्पन्न हो जाता है—“मुझे उन्हें जानना ही है; मुझे उनका प्रत्यक्ष दर्शन होना ही चाहिए।” अतः इसका लक्षण केवल प्रियता नहीं, भगवान् के साक्षात्कार की असह्य उत्कण्ठा है।
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -4540,6 +6026,51 @@ obtained from the śāstras which leads to karma yoga and the like).
 
 इत्ताले शुद्धभावङ्गत इत्यादिना
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+This love acquires the name *bhakti* because it becomes a cause of intense absorption. Hence, in accordance with the statement, “Having attained purity of disposition through bhakti, one beholds Janārdana,” the knowledge of reality produced by scripture, together with karma-yoga and the other disciplines, gives rise to parabhakti. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+In order to make the primacy of Bhagavān clear, the commentary first repeats what has already been stated and then explains the successive results called parajñāna and paramabhakti by reference to the traditional definition: “Parabhakti is the intense longing for direct perception of Him who has not yet been seen. Parajñāna is the exceedingly clear direct perception of that very Lord. Paramabhakti is the fear of being separated from Him again.” By showing through Śrī Śaṭhakopa how bondage is removed through the arising of parajñāna and paramabhakti, the text concludes the definition of bhakti-yoga, another name for parabhakti. This is the purpose of the passage beginning, “Hence, having attained purity of disposition through bhakti ...” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The passage now distinguishes the referents of the terms *parajñāna* and *paramabhakti* and displays them separately. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The nature of parabhakti**
+
+Parabhakti is not merely the ordinary affection for Bhagavān that first arises through association with sāttvika persons and through hearing and reflection. Ordinary devotion creates taste for true knowledge and inclines one toward karma-yoga, jñāna-yoga, and finally the meditative discipline of bhakti. Parabhakti, by contrast, is that intense loving meditation in which there arises an insistent longing: “I must know Him; I must see Him directly.” Thus its distinguishing feature is not simple liking but an irresistible orientation toward direct realization of the Lord.
+
+The commentary cites a traditional statement to show that Bhagavān becomes known through a mind purified by righteous conduct and devotion.
+
+**Sanskrit mūlam [citation in the source; damaged portions restored contextually]:**
+
+> शुद्धभावं गतो भक्त्या शास्त्राद् वेद जनार्दनम् ।
+
+**Translation:** Having attained purity of disposition, through devotion and through the śāstra one comes to know Janārdana.
+
+The accompanying explanation says that one who does not regard prakṛti and its enjoyments as the supreme good, but practices dharma as worship of the Supreme, purifies the mind through karma-yoga and jñāna-yoga and thereby becomes capable of the bhakti that yields direct realization.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+व्याख्या एक परम्परागत प्रमाण से बताती है कि शुद्ध अन्तःकरण तथा भक्तिपूर्वक शास्त्रानुसरण से भगवान् का ज्ञान होता है।
+
+**संस्कृत मूल [स्रोत में उद्धृत; दूषित स्थान प्रसङ्गानुसार पुनर्स्थापित]:**
+
+> शुद्धभावं गतो भक्त्या शास्त्राद् वेद जनार्दनम् ।
+
+**हिन्दी अनुवाद:** शुद्ध भाव को प्राप्त होकर, भक्तिपूर्वक शास्त्र के द्वारा जनार्दन को जाना जाता है।
+
+व्याख्या का आशय है कि जो प्रकृति और उसके भोगों को परम पुरुषार्थ नहीं मानता, और धर्म को परमपुरुष की आराधना मानकर करता है, उसका मन कर्मयोग और ज्ञानयोग से शुद्ध होता है और वह भगवत्साक्षात्कार कराने वाले भक्तियोग का अधिकारी बनता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4601,6 +6132,13 @@ an eager desire and determination to see the Lord
 <details><summary>विजय-राघवः (क)</summary>
 
 **शास्त्र-जन्य** - शास्त्रदिन्दुण्टाद तत्त्व-ज्ञान कर्म-योग मुन्ताद, मुन्ताद ऎम्बुवदरिन्द ज्ञान-योगवू हेळल्पट्टितु, **परम्परॆयाले** - क्रमवागि अनुष्ठिसुवदरिन्द, **पिरन्द परभक्तियानदु** - हुट्टिद भक्ति-योगवन्नॆम्बुवदु, **साक्षात्करिक्कवेणुमेन्रु, अभिनिवेशत्तैयुण्डाक्कि** - साक्षात्करिसबेकॆम्बभिलाषॆयन्नुण्टुमाडि, 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अतएव परभक्ति क्रमशः उस सत्य के ज्ञान से उत्पन्न होती है जो शास्त्रों से प्राप्त होता है और कर्मयोग आदि की ओर ले जाता है।
+
+वह (परभक्ति), अपने क्रम में, भगवान् को देखने की उत्कट अभिलाषा तथा दृढ़ संकल्प उत्पन्न करती है—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4682,6 +6220,17 @@ an eager desire and determination to see the Lord
 कीदै.  
 11.4.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Parabhakti therefore produces the fierce desire for sākṣātkāra. Arjuna's prayer to behold the divine form is cited as an illustration:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+परभक्ति प्रत्यक्ष-दर्शन की तीव्र अभिलाषा उत्पन्न करती है। इसका उदाहरण अर्जुन की प्रार्थना है:
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4743,6 +6292,11 @@ be pleased to show Thy whole self 1"
 [^mk_281_3]: , 4), पु. ति. नो.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'हे प्रभो, जो ज्ञान आदि गुणों के आवास हैं! कृपा करके अपना सम्पूर्ण स्वरूप दिखाइए!'
+</details>
+
 <details><summary>मूलम्</summary>
 
 “योगेश्वर ततो मे त्वं दर्शयात्मानमव्ययम्”(गीता 11-4.) 
@@ -4762,6 +6316,27 @@ be pleased to show Thy whole self 1"
 स्वम् नीर् आत्मानं - तऩ्ऩै अव्ययं कुऱैवऱ मे दर्शयऎऩक्कुक् काट्टियरुळ
 वेणुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Sanskrit mūlam — Bhagavad-gītā 11.4:**
+
+> मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो ।  
+> योगेश्वर ततो मे त्वं दर्शयात्मानमव्ययम् ॥
+
+**Translation:** O Lord, if You think that I am capable of beholding it, then, O Lord of Yoga, show me Your imperishable form.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**संस्कृत मूल — भगवद्गीता ११.४:**
+
+> मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो ।  
+> योगेश्वर ततो मे त्वं दर्शयात्मानमव्ययम् ॥
+
+**हिन्दी अनुवाद:** हे प्रभो, यदि आप मानते हैं कि मेरे द्वारा उसका दर्शन किया जाना सम्भव है, तो हे योगेश्वर, आप मुझे अपना अविनाशी स्वरूप दिखाइए।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4890,6 +6465,11 @@ be pleased to show Thy whole self 1"
 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'ऐसी कृपा कीजिए कि मैं आपको देख सकूँ।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ""ऒरु नाळ् काणवाराये""(तिरुवा. 6-9-4.)
@@ -4905,6 +6485,24 @@ be pleased to show Thy whole self 1"
 ऒरुनाळ्, एकस्मिन्दिने.  
 काणवाराये, यथादृष्टो भवेस्तथानागच्छसि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The same longing is voiced by Nammāḻvār.
+
+**Tamil mūlam — *Tiruvāymoḻi* 8.1.1:**
+
+> தேவிமார் ஆவார் திருமகள் பூமி ஏவ மற்று அமரர் ஆட்செய்வார்  
+> மேவிய உலகம் மூன்று அவை ஆட்சி வேண்டு வேண்டு உருவம் நின் உருவம்  
+> பாவியேன் தன்னை அடுகின்ற கமலக் கண்ணது ஓர் பவள வாய் மணியே  
+> ஆவியே அமுதே அலை கடல் கடைந்த அப்பனே காணுமாறு அருளாய்.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+नम्माळ्वार भी इसी उत्कण्ठा को प्रकट करते हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4940,6 +6538,11 @@ and makes the man cry out as above ~~follows~~-
 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'किसी दिन मैं आपको देखूँ!'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऎऩ्ऱु विलपिक्कुम् बडि पण्णि 
@@ -4950,6 +6553,7 @@ and makes the man cry out as above ~~follows~~-
 विलपिक्कुम्बडि, कूप्पिडुम्बडि सन्तत मऩ्ऱिये तत्काल विशेषनियत माऩ परिपूर्ण
 कल्पसाक्षात्कार हून्तैयॆऩ्गै।
 </details>
+
 </details>
 
 ### पर-ज्ञानम्
@@ -5013,6 +6617,36 @@ with a perfect visual perception of himself for the time being.
 परिपूर्णेत्यत्र परिपूर्ण कल्पेत्यर्थः.  
 परिपूर्णानुभवस्य देशविशेषगमनसाध्यत्वादितिव्याचक्षते.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+From this parabhakti there arises the intense desire, “May I directly behold Him.” It causes one to lament in the manner of the Āḻvār's cries, “Grant that I may see You,” and “Why do You not come so that I may behold You even for a single day?” Then, through the extraordinary grace of Bhagavān that comes in response to this alone, there arises a direct perception of Him that is complete and unlike ordinary perception. This direct realization is called *parajñāna*. **[Reconstructed from the damaged transcript.]**
+
+**Sāraprakāśikā**
+
+“Grant that I may see” means, “Bestow Your grace so that the sight of You may become possible for me.” “Why do You not come that I may see You one day?” expresses the lament, “Why do You not come so that at least once I may behold You?” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The reference is to parabhakti. From it arises the intense fixation, “I must directly behold Him,” causing lamentation and prayer. Bhagavān then produces the direct vision. Here parabhakti is meditation possessing a clarity comparable to direct perception; immediately after the intense resolve “I shall behold Him directly,” the actual direct perception that occurs is *parajñāna*. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Translation:** Śrī and Bhūmi are Your divine queens; the other immortals perform service at Your command. The three worlds are the realm over which You rule, and every form desired by Your devotees is Your form. O jewel with lotus eyes and coral-red mouth that overwhelms this sinner! O my life, my nectar, Father who churned the billowing ocean—grant me the means to behold You.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**तमिल मूल — *திருவாய்மொழி* 8.1.1:**
+
+> தேவிமார் ஆவார் திருமகள் பூமி ஏவ மற்று அமரர் ஆட்செய்வார்  
+> மேவிய உலகம் மூன்று அவை ஆட்சி வேண்டு வேண்டு உருவம் நின் உருவம்  
+> பாவியேன் தன்னை அடுகின்ற கமலக் கண்ணது ஓர் பவள வாய் மணியே  
+> ஆவியே அமுதே அலை கடல் கடைந்த அப்பனே காணுமாறு அருளாய்.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5057,6 +6691,11 @@ This visual perception is called parajñāna.
 
 **इस्साक्षात्कारम्** इत्यादि – ई साक्षात्कारवे परज्ञान.  
 “परज्ञानं तु तस्यैव साक्षात्कारः परिस्फुटः” परज्ञानवु आ भगवंतन परिस्फुटवाद साक्षात्कारवॆंदु हेळल्पट्टिदॆ.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+केवल इसी उत्कट अभिलाषा से वह भगवान् की कृपा जीत लेता है, जो उसे कुछ काल के लिए अपने पूर्ण चाक्षुष (प्रत्यक्ष) दर्शन का पुरस्कार देते हैं। इस चाक्षुष दर्शन को परज्ञान कहते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5134,6 +6773,7 @@ This visual perception is called parajñāna.
 आऴ्वार्बासुरत्तिल्, 'मुऩिये. नाऩ्मुगऩे' ऎऩ्ऱ मुडिवाऩ तिरुवाय्
 मॊऴियिल् कुऱिक्कप्पॆऱ्ऱदु.
 </details>
+
 </details>
 
 ### परम-भक्तिः 
@@ -5222,6 +6862,11 @@ This (excessive and unsurpassed love for the Lord) is called parama bhakti.
 अदर प्रकारवन्नु “इदु (1) मुनियेनान्मुहनिरप्पडिये” ऎंदारंभिसि निरूपिसुत्तारॆ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् के स्वरूप के इस पूर्ण दर्शन से भगवान् के प्रति एक अत्यधिक एवं अनुपम प्रेम उत्पन्न होता है, जो किसी सरोवर को देखकर अत्यन्त तृषित मनुष्य द्वारा अनुभव की जाने वाली व्याकुलता के समान है। भगवान् के प्रति इस अत्यधिक एवं अनुपम प्रेम को परमभक्ति कहते हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इप्पडि निरतिशयभोग्यमाऩ भगवत्स्वरूपत्तै साक्षात्करित्तवाऱे पॆरुविडाय्प्पट्टवऩ् तटाकत्तैक्कण्डाप्पोले पिऱन्द प्रीत्यतिशयम् परमभक्ति । 
@@ -5245,6 +6890,59 @@ This (excessive and unsurpassed love for the Lord) is called parama bhakti.
 
 अळवु कडन्द तागम् कॊण्डवऩ् नीर्निलैयैक् कण्डाल् ऎत्तऩै मगिऴ्वु कॊळ्ळुवाऩ्? इदु पोऩ्ऱु, ऎम्बॆरुमाऩै कण्डवऩ् अवऩ् मीदु अळवु कडन्द प्रियम् कॊळ्गिऱाऩ्। इदुवे परमभक्ति ऎऩप्पडुम्।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+When the unsurpassedly delightful nature and qualities of Bhagavān have thus been directly realized, a special love arises, like the intense eagerness of a man parched with thirst on seeing a reservoir. This is called *paramabhakti*. It produces an experience that cannot be abandoned and such irresistible longing that the devotee, as it were, binds the Lord with an inviolable oath invoking Śrī and calls Him to himself. **[Reconstructed from the damaged Tamil-Sanskrit transcript.]**
+
+**Sāraprakāśikā**
+
+“Impossible to reject” means “not to be transgressed.” “Having placed Him under the divine oath” means making an oath with Śrī as witness or object. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The conclusion is that *paramabhakti* is the special love directed toward the unsurpassed and vast bliss found in Brahman once Brahman has been directly realized; it is the cause of an intense fixation upon the uninterrupted continuation of that direct vision. “This” therefore refers to this paramabhakti. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The commentary explains the pāsuram word by word. Śrī and Bhūmi are His consorts; the nityasūris stand ready to serve His command; the three worlds are under His rule; all the divine forms assumed according to the needs of devotees are His. His lotus-eyes, coral mouth, gem-like beauty, life-giving presence, nectar-like enjoyability, and the compassion displayed in the churning of the Milk Ocean intensify the āḻvār's longing until it becomes the cry: “Grant me sight of You.” This is the character of parabhakti: the desire for direct vision becomes impossible to suppress.
+
+Another pāsuram is brought in to show the same longing continuing until the body itself seems unable to endure delay.
+
+**Tamil mūlam — *Tiruvāymoḻi* 6.9.4 [reading restored from the cited verse]:**
+
+> [The scan quotes the pāsuram beginning with the body growing frail and the prayer for a single day of vision. The exact reading is damaged in this copy; the translation below follows the commentary's explicit explanation.]
+
+**Translation:** “This body is becoming weak and its limbs are failing. O Lord who granted me Your sacred feet, the devas who dwell in heaven may go on serving You; but grant me at least one day on which I may behold You directly.”
+
+[**Textual note:** The printed Kannada transcription of this *Tiruvāymoḻi* citation is badly damaged. I have therefore preserved the source's meaning but marked the mūlam as uncertain rather than silently inventing a Tamil reading.]
+
+**The nature of parajñāna**
+
+When this intense longing of parabhakti is met by the Lord's grace, He manifests Himself to the devotee. The direct and exceedingly vivid realization of Bhagavān that then arises is called **parajñāna**. It is a sākṣātkāra granted by divine favor in response to the devotee's longing. Yet this manifestation is still suited to the aspirant's present stage; it comes when the Lord grants it and is not yet the unbroken, permanent experience belonging to the liberated state.
+
+For that reason the commentary distinguishes this vision from the final, utterly complete Brahman-experience of mokṣa. It is truly direct and extraordinarily full, and therefore may be called a “complete vision” relative to the aspirant's former meditative state; nevertheless it is not yet the uninterrupted and all-comprehensive experience of the liberated soul.
+
+**The nature of paramabhakti**
+
+From parajñāna arises a still more intense state. Having directly seen Bhagavān, the devotee can no longer bear even a momentary interruption of that sight. The fear of losing the experience and the burning desire that it never cease is called **paramabhakti**. In this condition the aspirant's longing becomes so extreme that separation is intolerable.
+
+The source illustrates this condition by the language of the Āḻvārs: after having once tasted direct experience, they cry out for the Lord to appear again and refuse to be consoled by anything less. The Lord, who has already bound Himself by compassion to protect such a devotee, is thereby urged to consummate the devotee's longing. The devotee in turn, unable to endure delay, places even the Lord's own promises, His relationship with Śrī, and His compassion before Him as grounds for immediate grace.
+
+A summary verse gives the three stages:
+
+**Sanskrit mūlam [reading restored from the printed citation]:**
+
+> परभक्तिः पुरादृष्टप्रत्यक्षाभिनिवेशनम् ।  
+> परज्ञानं तु तस्यैव साक्षात्कारः परिस्फुटः ।  
+> पुनस्तद्विश्लेषभीरुत्वं परमाभक्तिरुच्यते ॥
+
+**Translation:** Parabhakti is the intense longing for direct perception of Him who has not previously been seen. Parajñāna is the exceedingly clear direct realization of that very Lord. Paramabhakti is the subsequent terror of separation from Him.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5389,6 +7087,11 @@ after quenching his great thirst for union.
 आश्चर्यवाद नृत्यवन्नु माडुववने, वामना पापियाद नन्न कण्णने, निन्न कण्णु, कै कालुगळॆल्ला परिशुद्धवाद कॆंपाद पुष्पदंतॆ विकसितवागिवॆ. निन्न शरीरवु श्यामलवर्णदिंद कूडिदॆ. नीनु नडॆदु बंदरॆ विकसितवाद तामरॆ हूवुगळिंद कूडिद तटाकवे नडॆदु बरुवंतिदॆ. अंथह निन्नन्नु प्रत्यक्षवागि नोडुवंतॆ ऒंदु दिवस बा.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+परमभक्ति भगवान् का बिना किसी सीमा के अनुभव करने की उत्कट अभिलाषा तथा दृढ़ संकल्प उत्पन्न करती है, क्योंकि भक्त यह अनुभव करता है कि भगवान् के इस अनुभव के बिना और अधिक जीवित रहना असम्भव है, जैसा तिरुवाय्मोऴि (10.10-1) में वर्णित है (जहाँ आळ्वार यह पुकार उठते हैं कि अब वे भगवान् को अपने से जाने नहीं देंगे), और यह कि उसे भगवान् के साथ एकत्व प्राप्त करना ही होगा; और वह यह सब एक ऐसी शपथ के साथ घोषित करता है जिसकी भगवान् उपेक्षा नहीं कर सकते। यह भगवान् में भी उसे तत्काल मोक्ष देने की अत्यधिक उत्कण्ठा उत्पन्न करती है और मिलन की उसकी महती तृषा को शान्त करके उसे मोक्ष प्राप्त कराती है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदु ""मुनिये नाऩ्मुगऩ्""(तिरुवा. 10-10-1) +इऱ्पडिये सङ्कोचमऱ अनुभवित्तल्लदु धरिक्कवॊण्णाद अभिनिवेशत्तै उण्डाक्कि मऱुक्कवॊण्णाद तिरुवाणैयिट्टु वळैत्तुक्कूप्पिडुगैयाले इवऩुक्कुक्कडुग प्राप्तियैक्कॊडुक्कुम्बडि सर्वेश्वरऩुक्कु त्वरातिशयत्तै उण्डाक्कि इवऩैयवावऱ्ऱु वीडु पॆऱप्पण्णुम्.  
@@ -5472,6 +7175,72 @@ after quenching his great thirst for union.
 यिट्टाल् अदै अवऩ् मऱुक्कत् तुणियाऩ्. अप्पडि आणैयिट्टु वळैत्तु =
 विडामल् सूऴ्न्दु कूप्पिडुगैयाले = कूप्पिट्टुक् कदऱुगैयाले. ईश्वरऩु क्कु मोक्षमळिक्क त्वरैयै युण्डाक्कुवदाम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+It creates in the Lord an urgency to grant the devotee immediate union with Him; and, removing all remaining desire, it causes that devotee to obtain the final release. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+“To make him obtain release free from desire” means that Bhagavān does not leave him in a state of mere longing, but brings about the cessation of bondage together with the experience of Himself and the kainkarya that culminates that experience. Having thus described bhakti-yoga together with its fruit, the text now proceeds, under the appropriate heading, to prapatti as the other means. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Here “release” is the state that provides uninterrupted direct experience. Prapatti is prescribed precisely for those who are not qualified for this kind of bhakti. The statement “either by supreme bhakti or by prapatti” places prapatti in the position occupied by parabhakti. For a bhakta, all the later states after parabhakti arise in their proper sequence; for a prapanna they arise as fruits of prapatti according to the resolve made at the time of surrender. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+When paramabhakti has arisen, the Lord does not leave the devotee to languish. The devotee's longing is itself a form of irresistible appeal to the One who has vowed to protect those who seek Him. The Lord therefore fulfils the devotee's desire by granting the consummate experience of Himself and the ensuing kainkarya.
+
+The sequence taught so far may therefore be summarized without collapsing its stages. By a minute and beginningless accumulation of merit, the Lord first casts His gracious glance upon the jīva. That produces contact with sāttvika persons and awakens ordinary devotion. Such devotion leads to knowledge and to desire for liberation. Through karma-yoga and jñāna-yoga the aspirant becomes purified and fit for the meditation called bhakti-yoga. The maturity of that bhakti is parabhakti; by the Lord's grace it yields parajñāna, the direct vision of Him; and from that vision arises paramabhakti, the unbearable longing never again to be separated. The Lord finally brings that longing to completion in full Brahman-experience and eternal kainkarya.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**हिन्दी अनुवाद:** श्री और भूमिदेवी आपकी देवियाँ हैं; अन्य अमर आपके आदेश से सेवा करते हैं। तीनों लोक आपके शासन में हैं और भक्त जिस-जिस रूप की इच्छा करें वे सभी आपके ही रूप हैं। हे कमलनयन और प्रवाल-सदृश अधरों वाले मणि, जो इस पापी को व्याकुल करते हैं! हे मेरे प्राण, अमृत, तरङ्गित समुद्र को मथने वाले पिता—मुझे आपका दर्शन होने की कृपा कीजिए।
+
+व्याख्या पाशुर के पदों को विस्तार से समझाती है। श्री और भूमिदेवी उनकी पत्नियाँ हैं; नित्यसूरि उनके आदेश पर सेवा में तत्पर हैं; तीनों लोक उनके शासन में हैं; भक्तों की अपेक्षा के अनुसार ग्रहण किए हुए सभी दिव्य रूप उन्हीं के हैं। उनके कमलनयन, प्रवाल-जैसे अधर, मणि-जैसी कान्ति, जीवनदाता स्वरूप, अमृत-जैसी भोग्यता और क्षीरसागर-मन्थन में प्रकट करुणा—इन सबका स्मरण आळ्वार की उत्कण्ठा को इतना प्रबल करता है कि वे पुकार उठते हैं—“मुझे दर्शन दीजिए।” यही परभक्ति का स्वरूप है।
+
+एक अन्य पाशुर द्वारा यही बताया गया है कि यह उत्कण्ठा इतनी बढ़ जाती है कि शरीर भी विलम्ब सहन करने में असमर्थ प्रतीत होता है।
+
+**तमिल मूल — *திருவாய்மொழி* 6.9.4 [इस प्रति में पाठ बहुत दूषित]:**
+
+> [इस उद्धरण की तमिल पंक्तियाँ कन्नड लिप्यन्तरण में अत्यन्त विकृत हैं; अतः बिना प्रमाण के पूर्ण पाठ गढ़ा नहीं गया है।]
+
+**हिन्दी अनुवाद:** “यह शरीर दुर्बल हो रहा है और अवयव शिथिल पड़ रहे हैं। हे स्वामी, जिन्होंने मुझे अपने चरण दिए, स्वर्गवासी देवता आपकी सेवा करते रहें; पर मुझे कम से कम एक ऐसा दिन दीजिए जब मैं आपको प्रत्यक्ष देख सकूँ।”
+
+[**पाठ-सूचना:** यहाँ अर्थ मूल कन्नड व्याख्या के स्पष्ट आशय के अनुसार दिया गया है और दूषित पाठ को चुपचाप सुधारने के बदले चिह्नित किया गया है।]
+
+**परज्ञान का स्वरूप**
+
+जब परभक्ति की यह तीव्र उत्कण्ठा भगवान् की कृपा से फलित होती है, तब वे स्वयं अपना स्वरूप साधक पर प्रकट करते हैं। भगवान् का जो अत्यन्त विशद प्रत्यक्षानुभव तब उत्पन्न होता है, वही **परज्ञान** कहलाता है। यह साधक की उत्कण्ठा के उत्तर में कृपापूर्वक प्रदान किया गया साक्षात्कार है। फिर भी यह अभी साधक की वर्तमान अवस्था के अनुरूप समयविशेष में दिया गया दर्शन है; मुक्तावस्था का अखण्ड और नित्य अनुभव अभी नहीं है।
+
+इसीलिए व्याख्या इस दर्शन को मोक्ष में प्राप्त होने वाले सर्वथा परिपूर्ण ब्रह्मानुभव से भिन्न करती है। यह वास्तविक साक्षात्कार है और पूर्ववर्ती ध्यान की अपेक्षा अत्यन्त पूर्ण भी है; परन्तु मुक्तात्मा के निरन्तर, सर्वाङ्गपूर्ण अनुभव के तुल्य अभी नहीं है।
+
+**परमभक्ति का स्वरूप**
+
+परज्ञान से एक और तीव्र अवस्था उत्पन्न होती है। भगवान् को प्रत्यक्ष देख लेने के बाद भक्त उस दर्शन के क्षणमात्र-विच्छेद को भी सह नहीं सकता। प्राप्त अनुभव फिर कहीं छूट न जाए—यह भय और उसे निरन्तर बनाए रखने की असह्य आकांक्षा **परमभक्ति** कहलाती है। इस अवस्था में भगवद्वियोग असह्य हो जाता है।
+
+आळ्वारों के वचनों द्वारा इस दशा को दिखाया गया है। एक बार प्रत्यक्षानुभव का आस्वाद पाकर वे फिर भगवान् को सामने प्रकट होने के लिए पुकारते हैं और उससे कम किसी वस्तु से सान्त्वना स्वीकार नहीं करते। भगवान् स्वयं ऐसे भक्त की रक्षा का व्रत धारण किए हुए हैं; अतः भक्त अपनी उत्कट इच्छा में भगवान् की प्रतिज्ञा, श्री के साथ उनका सम्बन्ध और उनकी करुणा तक को उनके समक्ष रखकर शीघ्र अनुग्रह की याचना करता है।
+
+तीनों अवस्थाओं का सार एक श्लोक में दिया गया है:
+
+**संस्कृत मूल [मुद्रित उद्धरण से पाठ पुनर्स्थापित]:**
+
+> परभक्तिः पुरादृष्टप्रत्यक्षाभिनिवेशनम् ।  
+> परज्ञानं तु तस्यैव साक्षात्कारः परिस्फुटः ।  
+> पुनस्तद्विश्लेषभीरुत्वं परमाभक्तिरुच्यते ॥
+
+**हिन्दी अनुवाद:** जिस भगवान् का पहले प्रत्यक्ष दर्शन नहीं हुआ, उनके प्रत्यक्ष दर्शन की तीव्र अभिलाषा परभक्ति है। उसी भगवान् का अत्यन्त स्पष्ट साक्षात्कार परज्ञान है। उसके बाद उनसे वियोग का भय परमभक्ति कहलाता है।
+
+परमभक्ति के उत्पन्न होने पर भगवान् भक्त को दीर्घकाल तक विरह में नहीं रखते। जो अपने आश्रित की रक्षा के लिए प्रतिज्ञाबद्ध है, उसके समक्ष भक्त की यह असह्य उत्कण्ठा स्वयं एक अपरिहार्य पुकार बन जाती है। अतः भगवान् उसके मनोरथ को पूर्ण कर परिपूर्ण ब्रह्मानुभव और तत्सम्बन्धी नित्यकैंकर्य प्रदान करते हैं।
+
+अब तक बताई गई क्रमशः प्रक्रिया इस प्रकार है। जीव के सूक्ष्म, अनादि सुकृत के कारण भगवान् जन्मकाल से ही उस पर कृपादृष्टि डालते हैं। उससे सात्त्विक पुरुषों का संसर्ग प्राप्त होता है और सामान्य भगवद्भक्ति जागृत होती है। वह भक्ति तत्त्वज्ञान तथा मोक्षेच्छा उत्पन्न करती है। कर्मयोग और ज्ञानयोग से शुद्ध होकर साधक भक्तियोगरूप ध्यान का अधिकारी बनता है। उस भक्ति की परिपक्वता परभक्ति है; भगवान् की कृपा से उससे परज्ञानरूप प्रत्यक्ष दर्शन होता है; और उस दर्शन से परमभक्ति—वियोग-असहिष्णु निरन्तर दर्शनाकाङ्क्षा—उत्पन्न होती है। अन्ततः भगवान् ही इस उत्कण्ठा को पूर्ण ब्रह्मानुभव और नित्यकैंकर्य में परिणत करते हैं।
+</details>
+
 </details>
 
 ## प्रपत्तिः पर-भक्ति-स्थाने
@@ -5646,6 +7415,41 @@ and are therefore extremely impatient,
 संसारत्तिल्
 अडिच्चूट्टाल् इङ्गु इरुक्कवागादबडिक्काऩ अदिग अच्चमुमाम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+For those excluded from bhakti-yoga; for members of the three higher varṇas who are deficient either in the requisite knowledge, in the power to perform the discipline, or in both; and for those whose intense urgency for release does not permit them to tolerate delay - when, recognizing their own limitations because they have no other recourse, they take prapatti itself as the means to mokṣa, that prapatti, which is capable of yielding every fruit, is prescribed in the place of parabhakti. Accordingly, in the independent prapatti-niṣṭhā the favorable states that follow prapatti correspond, according to the devotee's resolve, to the successive states beginning with parabhakti in the upāsaka. **[Reconstructed from the mixed and partly corrupt transcript.]**
+
+**Sāraprakāśikā**
+
+The author now shows the extreme difference between bhakti-yoga and prapatti. “Those excluded from bhakti-yoga” means those other than its qualified practitioners. A person qualified for bhakti-yoga must possess the appropriate varṇa and āśrama, knowledge, capacity for performance, and the ability to tolerate the delay involved. In prapatti, however, every conscious being can be qualified, without distinction of male or female, even when lacking knowledge sufficient for the elaborate discipline, lacking the physical or ritual capacity for its performance, or being unable to endure delay. Because the two means are prescribed for such differing classes of qualified persons, their distinctness is established. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The text also says that the later states arise for the prapanna as fruits of prapatti in accordance with his resolve. *Tīvra-saṃvega* is a special state of mind incapable of enduring delay. The reference to “recognizing their own measure” excludes those who actually possess the complete qualification for the demanding discipline. Even among the three varṇas one person may know bhakti but lack the capacity to perform it, another may have capacity but lack the requisite knowledge, while one who possesses both may nevertheless be incapable of tolerating delay. These are distinct forms of qualification for prapatti. “Corresponding to” means that, according to the resolve made at surrender, the favorable post-prapatti states may correspond to the stages found in the path of bhakti. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Continuation — Upāya-vibhāgādhikāra**
+
+**Prapatti as the means for those who are ineligible for, or incapable of, bhakti-yoga**
+
+After explaining the successive states produced through bhakti-yoga, the text now considers persons for whom that discipline is not practicable. For those who lack the requisite eligibility or capacity for bhakti-yoga, **prapatti itself is prescribed as the means**.
+
+The intention is this. Bhakti-yoga, which culminates in parabhakti, parajñāna, and paramabhakti, is a demanding discipline requiring the qualifications laid down by śāstra. Those who possess the prescribed competence may enter it. But one must not conclude that those outside that competence have no means to mokṣa. Śāstra teaches another, easier means—prapatti, or direct surrender.
+
+The persons for whom bhakti-yoga is said here not to be the appropriate practicable means are:
+
+1. women;
+2. members of the three twice-born varṇas who lack the required knowledge;
+3. members of those three varṇas who lack the capacity for the discipline;
+4. those who lack both the requisite knowledge and capacity;
+5. intensely eager seekers of mokṣa who cannot endure the delay involved in the prolonged discipline of bhakti-yoga; and
+6. Śūdras and those placed by the traditional śāstric scheme beyond the four-varṇa structure.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5708,6 +7512,13 @@ it has been prescribed in the place of parābhakti for those who know their limi
 मुमुक्षुणा यत्सांख्येन योगेन नचभक्तितः ।  
 शेनतेनाप्यते तत्तन्न्यासेनैव महामुने ॥” ऎंदु (साधनांतरगळिंद साधिसलसाध्यवाद अभीष्टवू मोक्षदल्लि आसॆयुळ्ळवनु कर्म योग ज्ञान योगांगकवाद भक्तियिंद साधिसलु असाध्यवाद मोक्षवन्नू, न्यासदिंदले-अंदरॆ प्रपत्तियिंदले साधिसबहुदु) चोदितवागिदॆ.  
 ई प्रपत्तियन्नु अनुष्ठिसिदवनिगॆ, उपासकनुक्कु परभक्तिक्कु मेल्वरुं इत्यादि, उपासकनिगॆ परभक्तिगॆ नंतर उंटागुव परज्ञान परम भक्तिरूप अवस्थॆगळु, ई स्वतंत्र प्रपत्ति निष्ठनु प्रपत्ति कालदल्लि माडुव संकल्पानुसार, ई प्रपत्तिगॆ फलवागि उंटागुत्तवॆ अंदरॆ प्रपत्त्यनंतर उंटागुव परभक्त्याद्यवस्थॆगळु प्रपत्तिय फलवागिरुत्तवॆ **प्रपत्ति ताने परभक्ति स्थानत्तिले चोदित्तैयाहैयाल्** ऎंदु हेळिरुव वाक्यदिंद भक्तिय हागॆ प्रपत्तियू साक्षान्मोक्ष साधनवागि भगवत्प्रसादक्कॆ द्वारवॆंबुदु तथ्य.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जो मनुष्य प्रपत्ति को साक्षात् एवं स्वतन्त्र साधन के रूप में अपनाता है, उसके लिए प्रपत्ति परभक्ति का स्थान ग्रहण कर लेती है।
+
+चूँकि भक्तियोग उनके लिए उपयुक्त नहीं है जो तीन उच्च वर्णों में नहीं आते, और इसी प्रकार उन तीन वर्णों के उन जनों के लिए भी नहीं जो ज्ञान अथवा सामर्थ्य, अथवा दोनों से रहित हैं, और चूँकि वह उनके लिए भी उपयुक्त नहीं जो अपने फल (अर्थात् मोक्ष) की प्राप्ति में किसी विलम्ब को सह नहीं सकते और इसीलिए अत्यन्त अधीर हैं—अतएव उनके लिए प्रपत्ति मोक्ष के एकमात्र एवं स्वतन्त्र साधन के रूप में विहित है। चूँकि वह समस्त अभिलषित वस्तुओं की प्राप्ति का साधन होगी, अतएव जो अपनी सीमाओं को जानते हैं, उनके लिए वह परभक्ति के स्थान पर विहित की गई है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5775,6 +7586,14 @@ it has been prescribed in the place of parābhakti for those who know their limi
 सादिप्पदऱ्काग पक्तियै विट्टु.  
 चोदितैयागैयाले—विधिक्कप्पट्टिरुप्प ताले.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+[**Translator's note:** This is a translation of the historical śāstric categories and claims employed by the source; it is not an independent social judgment added to the text.]
+
+For all such persons, the means taught is **prapadana**, that is, independent prapatti. Śāstra provides prapatti in the place in which bhakti-yoga cannot be undertaken. Hence there is no doubt, says the commentary, that it is genuinely an upāya.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5876,6 +7695,11 @@ These states are to be considered as part of the fruits of prapatti.
 हीगॆ सर्वेश्वरनन्नु हॊन्दुव उपायगळु ऎरडॆन्दू, अदरल्लि भक्ति-योगवु स्वल्प गुरुतरवाद उपायवॆन्दू अदु स्वल्प-काल विळम्बदिन्द फल-प्राप्तियागुवनॆन्दू हेळल्पट्टितु; प्रपत्तियु सुलभोपायवॆन्दू, क्षिप्र-फल-दायकवॆन्दू उपदेशिसल्पट्टितु. एवॆरडक्कू फलदल्लेनू व्यत्यासविल्लवॆन्दु मुन्दॆ तिळिसुत्तारॆ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिस प्रकार विद्याओं का अभ्यास करने वाले मनुष्य के विषय में परभक्ति के पश्चात् प्राप्ति की कुछ अवस्थाएँ (जैसे परज्ञान) आती हैं, उसी प्रकार इस प्रपत्ति के पश्चात् भी, जो मनुष्य इसे स्वतन्त्र उपाय के रूप में अपनाता है, उसकी अभिलाषा के अनुसार कुछ अनुकूल फल अथवा अवस्थाएँ आएँगी। इन अवस्थाओं को प्रपत्ति के फलों का ही अंश समझना चाहिए।
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपासकऩुक्कु परभक्तिक्कु मेल् वरुम् अवस्थैगळ् पोले इस्स्वतन्त्रप्रपत्तिनिष्ठऩुडैय कोलुदलुक्कीडाग इप्प्रपत्तिक्कु मेल् वरुम् अनुकूलावस्थैगळ् इदिऩ् फलमायिरुक्कुम्.
@@ -5925,6 +7749,40 @@ These states are to be considered as part of the fruits of prapatti.
 पक्ति निष्टऩुक्कु मेल् वरुम् अवस्त्तैकळ् परज्ञान परमभक्तिगळुम् अदऱ्कु मुऩ्ऩै आनुषङ्गिगमाऩ भगवत् भागवद कैङ्कर्य उपयोगि सम्रुत्तिगळुम्.  
 कोलुदलुक्कीडाग.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The *Ahirbudhnya-saṃhitā* is cited in support:
+
+**Sanskrit mūlam — *Ahirbudhnya-saṃhitā* 37.25 ff. [reading restored from the printed transcription]:**
+
+> यद्येन कामकामेन न साध्यं साधनान्तरैः ।  
+> मुमुक्षुणा यत् सांख्येन योगेन न च भक्तितः ।  
+> प्राप्यते परमं धाम यतो नावर्तते यतिः ।  
+> तेन तेनाप्यते तत्तन्न्यासेनैव महामुने ॥
+
+**Translation:** O great sage, whatever desired end cannot be accomplished by other means; and whatever supreme abode, from which the ascetic does not return, cannot be reached by the seeker of liberation through Sāṅkhya, Yoga, or bhakti—that, and each such end, is attained by that person through **nyāsa alone**.
+
+The point of the quotation is that nyāsa or prapatti is capable of yielding the ends for which other demanding disciplines are unavailable or ineffective for the particular aspirant. It is therefore praised as an exceedingly eminent means.
+
+Another authority is quoted:
+
+**Sanskrit mūlam [source attribution not clearly legible in this copy; reading restored contextually]:**
+
+> भक्त्या परमया वापि प्रपत्त्या वा महामते ।  
+> प्राप्योऽहं नान्यथा प्राप्यो मम कैङ्कर्यलिप्सुभिः ॥
+
+**Translation:** O greatly wise one, I am attainable either through supreme bhakti or through prapatti. By those who desire My kainkarya, I am not attainable in any other way.
+
+Thus Bhagavān Himself is represented as providing two alternatives for those who desire His service: the prolonged path of supreme bhakti and the direct path of prapatti.
+
+The source notes that the *Rāmāyaṇa*, the *Tiruvāymoḻi*, and the three Rahasyas likewise repeatedly display surrender in this sense—as the means by which one places oneself under the protection of the Lord.
+
+**On the eligibility of women and others for upāsanā**
+
+The commentary remarks that the question whether women possess direct eligibility for the Vedic upāsanā constituting bhakti-yoga has been debated. It notes that the śruti speaks of Gārgī and other women possessing high spiritual knowledge, and that some teachers have therefore admitted a form of such discipline for exceptionally qualified women. The practical rule followed in the source, however, is that this difficult upāsanā is not necessary for women because śāstra has supplied a more accessible path through service to the husband together with prapatti.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6006,6 +7864,13 @@ as they secure the same final goal or fruit.
 हागादरॆ भक्ति प्रपत्तिगळु ऒंदे रूपवे ऎंबुदु पुनश्शंकॆ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रकार प्रपत्ति तथा भक्ति, अपने-अपने अधिकारियों के विषय में, विकल्परूप कही जाती हैं, क्योंकि वे एक ही अन्तिम लक्ष्य अथवा फल की प्राप्ति कराती हैं।
+
+भक्ति प्रपत्ति से भिन्न है
+</details>
+
 <details><summary>मूलम्</summary>
 
 इप्पडि प्रपत्तिक्कुम् भक्तिक्कुम् अधिकारिविशेषत्तैप्पऱ्ऱि तुल्यफलत्व मुण्डागैयाले विकल्पमागक्कडवदु. 
@@ -6076,6 +7941,32 @@ as they secure the same final goal or fruit.
 अदावदु वॆव्वेऱु क्रियैयैच् चॊल्लुम् सॊल् ऎऩ्ऱतागुम्.  
 ऎल्ला पक्तियोगमुम् तर्सऩसमाऩागार प्रीतिरूपापन्नत्याऩमेयागैयाल् अदै विधिक्किऱ पजनादि सॊल्लुक्कु वेऱु पॊरुळिल्लै.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The reason offered is that a householder woman bears the burdens of pregnancy, childbirth, care of children, household duties, and related obligations; consequently the elaborate sequence of daily rites and prolonged contemplative disciplines expected in the other path is said not to be required of her. The source therefore presents faithful service and surrender as the easier route to liberation.
+
+A traditional verse is cited:
+
+**Sanskrit mūlam [partially damaged in the scan; retained to the extent securely recoverable]:**
+
+> भर्तृशुश्रूषया नारी लभते स्वर्गमुत्तमम् ।  
+> …
+
+**Translation:** A woman, through devoted service to her husband, obtains the highest blessed state.
+
+The commentary takes “the highest heaven” in this context as indicating mokṣa rather than a merely temporary celestial reward.
+
+Another Smṛti statement is quoted to stress that outward austerities are not a substitute for the duty specially enjoined for her:
+
+**Sanskrit mūlam [damaged; contextually restored only where secure]:**
+
+> व्रतोपवासनिरता या नारी … ।  
+> … नानुवर्तेत सा तु … गतिर् भवेत् ॥
+
+**Translation:** Even if a woman is devoted to vows and fasts and outwardly appears highly disciplined, if she fails to follow the duty enjoined in relation to her husband, those austerities do not by themselves bring the good end intended by śāstra.
+</details>
+
 </details>
 
 ### भेदः
@@ -6241,6 +8132,28 @@ That the two are different from each other is evident from the adhikaraṇa or s
 तथानाम गुणप्रकरणभेदाश्च भक्तिविद्यातोस्या स्सिद्धा इतिहि “नानाशब्दादि भेदा”दिति सूत्रकृदसूत्र यत्.  
 तथा “मुमुक्षुर्वै. ब्रह्मणोमहिमान” मित्यादिना ...
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The favorable states that arise after prapatti are of this character. Thus prapatti and bhakti, although equal in their principal fruit, are alternatives because they belong to different classes of qualified persons. Their difference is established by the Brahma-sūtra principle expressed in the aphorism “Because of the difference of names and the rest.” **[Reconstructed from the damaged text.]**
+
+**Sāraprakāśikā**
+
+One might object that, if the distinction were real, the Sūtrakāra should have stated it explicitly. The author therefore confirms, with the assent of the sūtras, that alternative means can be distinguished where they have an equal principal fruit but are governed by different qualifications. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“According to the resolve at the time of prapatti” is to be supplied. By saying this, the text indicates that a prapanna who, at the time of surrender, did not include the later states beyond paramabhakti in his requested fruit need not possess them in the same manner; this removes the doubt that prapatti could never stand as an alternative to paramabhakti. Equality concerns the principal fruit. Where a special resolve includes the later states as well, those too may arise, and so the alternative is reasonable.
+
+The mistaken doubt that prapatti is not a Brahma-vidyā because it is of a different form is removed by the reference to the sūtra “Because of difference of names and the rest.” Just as the words enjoining the Bhūmā-, Vaiśvānara-, and other vidyās differ, so the enjoining expressions for the two disciplines establish distinct vidyās by the principle of the *Śabdāntarādhikaraṇa*. Their names, qualities, contexts, and other marks are likewise different. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+[**Textual note:** Several words of these two Smṛti citations are illegible in this scan. I have not invented a complete Sanskrit text; the translation follows the Kannada explanation where the quotation is damaged.]
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6286,6 +8199,13 @@ That there is option (to choose any of them) is also evident from the section :
 <details><summary>विजय-राघवः (क)</summary>
 
 "**विकल्पः** - यावुदादरू ऒन्दे मोक्ष-साधनवागुत्तदॆ एकॆन्दरॆ, **अविशिष्ट फलत्वात्** - हागॆ ऒन्दन्ने अनुष्ठिसुवदरिन्द फलदल्लेनू विशेषवागलि ऎन्दरॆ व्यत्यासवागलि तोरिबारदिरुवदरिन्द ऎल्ला विद्यॆगळन्नू अवलम्बिसबेकॆम्ब आवश्यकतॆयिल्लवु ऎम्बर्थवु" ऎम्बी अधिकरणदल्लि मुमुक्षुविगॆ, **विकल्पमुम् सिद्धं** - विकल्पवू सिद्धवु ऎन्दरॆ उपासनॆयन्नागलि, प्रपदनवन्नागलि अवलम्बिसबहुदु.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+ये दोनों परस्पर भिन्न हैं—यह इस अधिकरण (प्रकरण) से स्पष्ट है—'ब्रह्मविद्याएँ भिन्न हैं, क्योंकि उनके नाम आदि भिन्न हैं' (ब्रह्मसूत्र 3.3.56)।
+
+इनमें से किसी को भी चुनने का विकल्प है—यह भी इस प्रकरण से स्पष्ट है—'विकल्प है (किसी को भी ग्रहण करने का), क्योंकि परिणाम अथवा (अन्तिम) फल एक ही है' (ब्रह्मसूत्र 3.3.57)।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6355,6 +8275,53 @@ That there is option (to choose any of them) is also evident from the section :
 मन्त्रङ्गळ् विकल्पमाग विधिक्कप्पट्टदाल् मन्त्रत्तिऩुडैय अर्थमाऩ भगवत्कुणम् विक्रहम् मुदलाऩवऱ्ऱिऩ् अनुसन्धानङ्गळुक्कुम् विकल्पमॆऩ्ऱु सॊऩ्ऩदेयाम्.  
 सकृदेव प्रपन्नाय ऎऩ्ऱु तऩ् विषयमाग श्रीरामऩुम् मामेकं शरणं व्रज ऎऩ्ऱु तऩ्ऩै श्रीकृष्णऩुम् सॊऩ्ऩविडत्तिल् स्वरस
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The alternative is further established by the adhikaraṇa whose conclusion is, “There is option because the fruit is distinguished in this way.” The particular forms of nyāsa-vidyā taught in the different Vedic branches and in the Saṃhitās of the Bhagavad-śāstra are to be understood through the particular mantras and related prescriptions found there. **[Reconstructed from corrupt text.]**
+
+**Sāraprakāśikā**
+
+A further question arises. If several mantras such as those beginning “O all-victorious Lord! O Śrīman Nārāyaṇa!” were all to be independently obligatory, undesirable multiplication would result, and the presence of many such mantras in the Vedāntas would become purposeless. The answer is that the act of *bharanyāsa* taught in the various śrutis and in Pāñcarātra is one in its essential auxiliaries, such as the resolve to act favorably; nevertheless the one to whom surrender is made is presented under distinct configurations of qualities and forms in the respective Vedic branches and Saṃhitās, such as the Ahirbudhnya. These differences of the object of surrender establish formal varieties of the act, and the several mantras are connected with those particular varieties. They are therefore not useless. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The sūtra speaking of an option where there is a distinguished fruit embraces prapatti in a general way alongside bhakti; there is therefore no objection. This also removes the doubt that prapatti cannot be different from bhakti merely because it includes contemplation of three aspects similar to those found in bhakti. Where means with the same fruit are mutually alternative, the principle that an auxiliary follows the principal fruit applies. Just as distinct upāsanās having equal fruits are optional, bhakti and prapatti too are optional in accordance with that principle. And just as upāsanā has subordinate varieties because the Lord meditated upon is qualified by different attributes, prapatti has subordinate varieties because the One surrendered to is presented under differing attributes through the Śaraṇya and other mantras. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The same principle is then extended by the source to Śūdras and others who are held to lack eligibility for the Vedic upāsanā. By taking refuge in an exalted Bhagavata, serving him, receiving the grace of the guru, receiving the Vaiṣṇava marks, and being surrendered by the teacher to the Supreme, such a person may reach mokṣa. Because this path does not demand the long and difficult discipline of Vedic upāsanā, Vyāsa's expression praising the “good Śūdra” is understood here as pointing to the accessibility of this easier path.
+
+**The fruits that arise after independent prapatti**
+
+Prapatti itself occupies, for the independent prapanna, the place that parabhakti occupies in the bhakti-yogin's sequence. Thereafter states analogous in function to the higher developments of the bhakti-path arise through the Lord's grace. In the prapanna these appear especially as increasingly intense love for Bhagavān and His devotees, delight in kainkarya, confidence in divine protection, and longing for the final attainment.
+
+For an intensely eager prapanna who seeks no delay, the promised fruit is attained at the end of the present body. The bhakti-yogin, by contrast, may have to remain until the relevant prārabdha and the long discipline have completed their course. Thus each aspirant must discern his or her actual eligibility and capacity and then enter the appropriate means taught by śāstra.
+
+Although bhakti and prapatti have the **same final fruit**, the former is described as a *guru-upāya*, a weighty and difficult means, whereas the latter is a *laghu-upāya*, a light and readily practicable means. This difference concerns the mode of practice and the delay involved, not a difference in the final mokṣa.
+
+**Bhakti and prapatti are distinct alternatives with the same fruit**
+
+The commentary next answers the objection: if both culminate in the same mokṣa, are they really two distinct means? Yes. Śāstra itself treats distinct vidyās separately even when they have one and the same result. The *Brahma-sūtras* are invoked:
+
+**Sanskrit mūlam — *Brahma-sūtra* 3.3.56:**
+
+> नानाशब्दादिभेदात् ॥
+
+**Translation:** They are distinct because of differences in terminology and the like.
+
+**Sanskrit mūlam — *Brahma-sūtra* 3.3.57:**
+
+> विकल्पोऽविशिष्टफलत्वात् ॥
+
+**Translation:** There is an option, because the fruit is not different.
+
+Just as the various Brahma-vidyās taught in different śākhās are individually distinct because their injunctions, names, forms, and subsidiary features differ, while any one of them may be adopted because the result is the same, so bhakti-yoga and nyāsa-vidyā are distinct disciplines while sharing mokṣa as their final fruit. The eligible aspirant therefore follows the one suitable to his condition; one need not perform both as independent means.
+</details>
+
 </details>
 
 ## प्रपत्ति-भेदाः
@@ -6460,6 +8427,11 @@ there are, in Nyāsa Vidyā also, differences stated in the different branches o
 तैत्तिरीय, श्वेताश्वतरादि वेद शाखा भेदगळल्लियू **भगवच्छास्त्र संहिता भेदंगळिलुम्**-पांचरात्र संबंधिगळाद लक्ष्मीतंत्र, अहिर्बुध्न्यादि संहितॆगळल्लियू शॊल्लुंन्यास विद्यॆयिल्-प्रतिपाद्यवाद न्यास विद्यॆयल्लि **मंत्रादि विशेषंगळ् कंडु कॊळ्ळदु**-मंत्र कृत भेदगळन्नु तिळियुवुदु आदि शब्ददिंद गुण विग्रह परिग्रह.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यह देखा जा सकता है कि जैसे उपासनाओं में मन्त्र आदि (अंगों) में भेद रहते हैं, वैसे ही न्यासविद्या में भी वेद की भिन्न-भिन्न शाखाओं तथा आगमों की भिन्न-भिन्न संहिताओं में भेद कहे गए हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपासनत्तिल् विशेषङ्गळ् पोले शाखाभेदङ्गळिलुम् भगवच्छास्त्रसंहिताभेदङ्गळिलुञ्चॊल्लुम् न्यासविद्यैयिल् मन्त्रादिविशेषङ्गळ् कण्डुगॊळ्वदु.
@@ -6530,6 +8502,16 @@ there are, in Nyāsa Vidyā also, differences stated in the different branches o
 माग कुणविक्रहादिगळ् वेऱायिरुन्दालुम् प्रपत्ति वेऱु ऎऩ्ऱु यारुम् सॊल्वदिल्लै.  
 उपासनमार्गङ्गळ् अहं ब्रह्मास्मि ऎऩ्ऱु आत्म परमात्म स्वरूपङ्गळै प्रदानमाक्कियवै.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**One nyāsa-vidyā appearing through different mantras and forms**
+
+An objection is then raised from another side. Prapatti is taught in different Vedic branches and in different Pañcarātra saṃhitās with variations of mantra and procedure. Does this produce many fundamentally different nyāsa-vidyās?
+
+No. The variations are comparable to the differences found among presentations of an upāsanā. One recension may employ a mantra beginning with a reading resembling **“वसुरण्यो विभूरसि”** [the exact printed reading is uncertain in this copy], while another employs the Dvaya-mantra. There may likewise be differences in subsidiary actions. Yet wherever the essential act is the self-surrender constituted by the prescribed limbs, it is one **nyāsa-vidyā** in substance. Differences of mantra do not destroy the unity of the vidyā.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6607,6 +8589,13 @@ owing to the excess of one or other of these differences.
 अंदरॆ स्वनिष्ठ, उक्तिनिष्ठ, आचार्यनिष्ठ ऎंबवु यथाधिकार फलप्रदगळु.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जैसे नमस्कार तीन रूपों में विभक्त है—वाचिक, मानसिक तथा कायिक—वैसे ही प्रपत्ति भी, इन भेदों में से किसी एक की अधिकता के कारण, भिन्न-भिन्न प्रकार की कही जाती है।
+
+कुछ लोगों ने यह कहा है कि जैसे नमस्कार तब पूर्ण होता है जब तीनों—वाचिक, मानसिक तथा कायिक—संयुक्त होते हैं, वैसे ही प्रपत्ति भी तब पूर्ण होती है जब वाचिक तथा कायिक क्रियाएँ मानसिक अवस्थाओं अथवा ज्ञान के साथ संयुक्त होती हैं। उनके इस कथन को इस अर्थ में समझना चाहिए कि मानसिक प्रपत्ति ही पूर्ण एवं परिपूर्ण है, और वाचिक तथा कायिक क्रियाएँ, मानो, उस मानसिक प्रपत्ति (ज्ञान) का उद्रेक (उमड़ाव) हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 नमस्कारम् वाचिकम् मानसम् कायिकम् ऎऩ्ऱु पिरिन्दाप्पोले प्रपत्तियिलु मोरॊऩ्ऱै मुऩ्ऩिट्टु इव्विभागङ्गळ् सॊल्लप्पट्टदु.  
@@ -6676,6 +8665,22 @@ owing to the excess of one or other of these differences.
 श्रीबाञ्जरात्र रक्षैयिल् 'यद्यप्यनन्यप्रयोजनस्यापि तत्रतत्रोपयुक्तन्यासविद्याभेदात्... गुणविभूत्यादिकं नाना भवति' ऎऩ्गिऱ वाक्यम् योग प्रगरणत्तिलिरुप्पदाले अङ्गुळ्ळ न्यासवित्याबदम् सर्वोपाधिविनिर्मुक्तं क्षेत्रज्ञे ब्रह्मणि न्यसेत्' ऎऩ्ऱु विधिक्कप्पट्ट योगरूप न्यासत्तिऱ्कु अङ्गमाऩ मन्त्रबेदत्तैच् चॊल्लुवदाम्. अङ्गे प्रपत्ति पेदम् सॊल्लुवदऱ्कु प्रसक्तियिल्लै. अङ्गेये अडुत्त वाक्यत्तिल् तत्तद्विद्यौदितरूपादिविशेषविशिष्टे ऎऩ्गिऱ वाक्यत्ताल् मन्त्रबेदत्ताल् रूपादिबेदमिरुन्दालुम् योग स्वरूपम् अविशिष्ट मॆऩ्गिऱार्. अदु पोल् इङ्गुम् मन्त्रादि पेदमिरुन्दालुम् प्रपत्ति स्वरूपम् अविशिष्ट मॆऩ्बदे तगुम्. सत्वित्या तहरवित्यादि पेदम् पोले यऩ्ऱि, प्रकृतवाक्यम् एकोबासनत्तिल् अनेक विशेषङ्गळ् पोले एकप्रपत्तियिल् मन्त्रादि विशेषङ्गळैच् चॊल्वदे स्वरसमागुम्. अदनालेये मेले नमस्कारम् ऎऩ्गिऱ वाक्यमुम् प्रपत्ति पेदमिल्लामैयैच् चॊल्लवन्ददु.
 प्रपत्तियै मानसम् वासिगम् कायिगमॆऩ्ऱु पिरित्तिरुप्पदाल् अन्दन्द करणत्तिऩाल् वरुम् क्रियै वॆव्वेऱाऩदाल् प्रपत्तियै विधिक्किऱ वाक्यमे मूऩ्ऱु विदमाऩ प्रपत्तिगळै विधिक्कवेण्डुमागैयाल् तिस्र आहुतीर्जुहोति ऎऩ्गिऱ विडत्तिल् मूऩ्ऱु ऎऩ्गिऱ सङ्ग्यैयिऩाल् कर्मबेदम् पोले इङ्गुम् मुक्करणबेदत्ताले प्रपत्ति पेदम् सॊल्ल वेण्डुमॆऩ्ऩ, इदऱ्कु उत्तरम् अरुळिच्चॆय्गिऱार् नमस्कारमिति. नमस्कारमाऩदु—मानसम् वासिगम् कायिगम् ऎऩ्ऱु मूऩ्ऱु विदमाग प्रसिद्धम्. मानसनमस्कारमावदु—नमस्करिक्कप्पडुगिऱवऩैत् तऩक्कु मेम्बट्टवऩाग निऩैत्तिरुक्कै. इव्वर्दत्तैच् चॊल्लुम् नमः इत्यादि सप्त प्रयोगम् वासिगम्. कायिगमावदु—अञ्जलि-प्रणिबदनादि नमः ऎऩ्गिऱ पदत्तिऱ्कु इम्मूऩ्ऱैयुम् अर्थङ्गळागक् कॊळ्वदाम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+These special varieties are to be understood accordingly. Just as salutation is divided into verbal, bodily, and mental forms, descriptions of prapatti in such forms are made according to whichever external expression is placed in the foreground. **[Reconstructed from context.]**
+
+**Sāraprakāśikā**
+
+“Are to be understood” is the sense. One might object that this would conflict with the words of teachers who speak of prapatti as divided into verbal, bodily, and mental forms. The answer is that the verbal and bodily acts were so described only because they indicate and complete the mental prapatti; they are not separate independent means. Under this understanding there is no conflict in purport. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The verbal, bodily, and similar descriptions do not constitute distinct kinds of prapatti. They arise merely from placing one or another expression in the foreground. The three forms therefore do not contradict the fact that prapatti itself is fundamentally mental. **[Text cut in transcript.]**
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6793,6 +8798,11 @@ when verbal and bodily actions are absent~~).
 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+हम पहले ही कह चुके हैं कि ये सब, इन्हें अपनाने वालों के अधिकार के अनुसार, अभिलषित फल को उत्पन्न करने वाले हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इवै मूऩ्ऱुम् पॊरुन्दिऩ-पोदु पूर्णनमस्कारमाऩाऱ्पोले पूर्णप्रपत्तियागक् कडवदॆऩ्ऱवर्गळ् पासुरङ्गळुक्कुम् वाचिककायिकङ्गळाऩ व्यापारविशेषङ्गळ् परीवाहमाम्बडियाऩ मानसप्रपत्तियिऩुडैय पूर्तियिले तात्पर्यमागक् कडवदु.  
@@ -6897,6 +8907,47 @@ when verbal and bodily actions are absent~~).
 कायिगङ्गळे इङ्गु विवक्षिक्कप्पट्टिरुप्पदाल् परसमर्बणबरमन्द्
 रोच्चारणमागादु इदु.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Just as a salutation is complete when its three modes are united, so too the statements of the teachers that describe prapatti through verbal and bodily acts are to be understood as outflows or expressions of the mental prapatti that constitutes the act in its proper fullness. In every case the fruit follows according to the actual qualification and intention. We have already explained this point.
+
+“Standing faithfully in the station in which one has been placed ...” **[The next verse begins; transcript crosses the page break.]**
+
+**Sāraprakāśikā**
+
+Even in the illustration of salutation, each of the three modes may separately generate pleasure; nevertheless, in the principal case, someone who lacks understanding of the full *bharanyāsa* and is unable to perform it cannot infer that the external modes alone are independent producers of the fruit. Scriptural statements and the teachings of the ācāryas show that these are related as expressions of the complete act. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The purport of those who speak of three modes is therefore that prapatti is itself a particular mental vidyā. If one asks how a verbal declaration can nevertheless be connected with the fruit, the answer is that even where words are uttered, the operative surrender is mental; the verbal formulation merely makes the inner resolve clear and communicates that resolve to Bhagavān. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+The statement concerning separate external forms is fulfilled even if it merely refers to a complete act of surrender and does not make each one an independent means.
+
+The text now says that those who understand how the karmas, knowledge, and bhakti appropriate to their respective varṇas and āśramas function as ways of pleasing Bhagavān thereby become true brāhmaṇas in the sense celebrated by scripture and tradition. Thus texts say that one who sees reality, worships Nārāyaṇa - the eternal Vāsudeva, source of the universe - is known as a brāhmaṇa. The verse beginning “Standing in the station in which one has been placed” is to this effect. “The station in which one has been placed” means the qualification that, in each person, has become fixed in the form of brahmacarya or another āśrama together with the corresponding varṇa. “Standing” means remaining in it as something obligatory. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Thus all statements of verbal and other modes finally point to prapatti as mental. Having explained in this way the upāya-status of karma-yoga and the rest, the author gathers the teaching on qualification into a verse beginning “Standing in the station ...” The verse concerns the performance of obligatory, occasional, and permitted desired actions according to the conditions of one's varṇa and āśrama. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Mental, verbal, and bodily forms of prapatti**
+
+Prapatti is fundamentally a special manifestation of knowledge and resolve. It is therefore natural to say that its primary form is mental. Nevertheless scripture and the teachers also speak of **verbal**, **bodily**, and **mental** prapatti. The commentary explains this through the analogy of *namaskāra*.
+
+Namaskāra is essentially the cognition and acknowledgment, “I am subordinate and lower before the one whom I salute.” That cognition is mental. Yet the same namaskāra may manifest verbally through the utterance **“नमो नमः”**—“obeisance, obeisance”—and bodily through prostration. The verbal and bodily acts are genuine namaskāra because they proceed from, embody, and express the inner cognition.
+
+So too with prapatti. Its core is the inner apprehension of one's absolute dependence and the entrusting of oneself to the Lord. But it may be expressed verbally through the Dvaya and other surrender-statements, and bodily through acts that manifest the same self-offering. Ukti-niṣṭhā, ācārya-niṣṭhā, and Bhagavata-saṃśraya are therefore not excluded merely because an observable act of speech or body is involved: their efficacy rests on the surrender-consciousness embodied through those modes.
+
+Some earlier teachers speak of a “complete” namaskāra or “complete” prapatti when mind, speech, and body all concur. This must not be misread as saying that a single authorized mode is fruitless unless all three are physically present. Rather, when all three concur, the inward act receives a fuller outward expression. Just as saying *namaḥ* alone before a venerable person, or bowing bodily before him, can truly function as namaskāra, so the forms of prapatti taught for different qualified persons can each be efficacious.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7069,6 +9120,19 @@ in accordance with the competency of those who adopt them.
 कीऴे परीवाहप्रस्तावमिल्लामल् प्रपत्ति उक्ति ऎऩ्गिऱ प्रस्तावत्तिल् सक्तासक्त अदिगारि पेदत्तैच् चॊऩ्ऩदु इदऱ्कुम् सॊऩ्ऩदेयागुम्.  
 उक्ति निष्टैयिल् समुदाय ज्ञानमॆऩ्बदु सुनिच्चिदमागैयाल् अदै प्रदानमाग ऎडुत्तुच् चॊऩ्ऩोम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The source recalls the evidence already cited for **ukti-niṣṭhā**, such as the illustration of the child saying “bhavati bhikṣāṃ dehi,” and the statement concerning one who merely bears the designation of śaraṇāgata; likewise for **ācārya-niṣṭhā**, the prescription:
+
+**Sanskrit mūlam:**
+
+> पुत्रः प्रेष्यस्तथा शिष्य इत्येवं च निवेदयेत् ।
+
+**Translation:** He should likewise offer [to the Lord] the son, the servant, and the disciple, each as such.
+
+These authorities are invoked to establish that the forms assigned according to different qualifications are capable of yielding the complete fruit. The conjunction of mental, verbal, and bodily expression may make the act more fully manifest, but the teachers did not intend to say that only their simultaneous conjunction has saving efficacy.
+</details>
 </details>
 
 ## उपसंहारः
@@ -7156,6 +9220,11 @@ and who cannot endure delay in attaining mokṣa .
 **नल्हुमुळ् कण्णुडैयार्**-स्व स्वरूपदल्लि स्नेहवुळ्ळ आत्मावलोकनवन्नुळ्ळवरु: **ऒन्रिय**-स्वीकरिसिद, **पत्तियुम्**-भक्तियोगवन्नू, **ऒन्रुमिलाविरैवार्कु**-कर्मयोगादिगळल्लि ऒंदरल्लियू अधिकारविल्लदवरू, विळंबाक्षमरू आदवरिगॆ **अरुळाल्**-उपायांतर निष्ठाजन्य कृपॆयिंद **अन्रुपयंतरुं**-भगवत्प्रसादवन्नुंटुमाडि इवनु इच्छिसिद कालदल्ले फलवन्नु कॊडुव **आरुं**-उपायवन्नू, अंदरॆ प्रपत्तियन्नू, **अरिंदवर्** - तिळिदवरु.  
 **अंदणर्** - ब्राह्मणोत्तमरु.  
 ब्रह्मज्ञानिगळु ऎंदर्थ.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वे ही (यथार्थ) ब्राह्मण हैं जो निम्नलिखित को जानते हैं—(1) अपनी अवस्था (अर्थात् वर्ण, आश्रम आदि) के अनुरूप कर्मयोग; (2) ज्ञानयोग, जो अपने कल्याणकारी फलों के कारण तीव्र बुद्धि से ग्रहण किया जाता है; (3) भक्तियोग, जो आनन्दमय अन्तर्दृष्टि वालों द्वारा ग्रहण किया जाता है; तथा (4) प्रपत्ति, जो (अन्य तीन के लिए) योग्यताओं से रहित तथा मोक्ष-प्राप्ति में विलम्ब न सह सकने वाले जनों को भगवत्कृपा से तत्काल फल प्रदान करती है।
 </details>
 
 <details><summary>मूलम् (त॰प॰)</summary>
@@ -7310,6 +9379,63 @@ and who cannot endure delay in attaining mokṣa .
 ज्ञानमुम्—ज्ञानयोगत्तैयुम्, नल्गुम्—अदिगारत्तिऱ्कुत् तक्कप्पडि अन्द इरु योगङ्गळाले विरुम्बप्पट्ट.  
 उळ्गण्—उळ्ळिरुक्कुम् जीवात्म विषयमाऩ साक्षात्कारत्तै, उडैयार्—अडैन्दवर्गळ्, ऒऩ्ऱिय—अन्द आत्मसाक्षात्कारम् पूर्णपुरुषार्थमागादॆऩ्ऱु तॆळिन्दु परमात्मावैप्
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+“... the action appropriate to that station, together with the knowledge sought out as good by straight and discriminating understanding, and the bhakti bestowed by those who possess the inward eye ...” **[Verse text partially damaged.]**
+
+**Sāraprakāśikā**
+
+“Karma” means the karma-yoga consisting of tapas, pilgrimage, and the other practices appropriate to one's own varṇa and āśrama. *Mati* means understanding or intellect; “by straight understanding” means by subtle and correct discrimination. “Sought out as good” means examined as to what is wholesome and unwholesome and then accepted as the proper course. “Knowledge” means the jñāna-yoga described in the verse, “Karma-yoga consists of tapas, pilgrimage, gift, sacrifice, and similar service; jñāna-yoga is the pure establishment in the self by those whose inner faculty has been mastered.”
+
+“Bestowing” means loving or favoring. “The inward eye” means knowledge; hence “those who possess the inward eye that bestows” are those whose knowledge has assumed the form of love. “United bhakti” means the bhakti that has become one-pointed and accepted as one's own, in accordance with the definition, “Bhakti is loving repeated contemplation.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The karma-yoga meant here is that consisting of the prescribed duties of one's varṇa and āśrama. “By straight understanding” means through discriminating intelligence. “Sought as good” means sought out and accepted as the proper course. Jñāna-yoga is that described in the verse defining karma-yoga and jñāna-yoga, and “bestowing” refers to the bhakti-yoga that arises from them. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“... and, for those who hurry and possess none of these, He by His grace gives the fruit that very day.” **[Verse continuation reconstructed from the transcript.]**
+
+**Sāraprakāśikā**
+
+“Possessing none” means lacking even one of the complete, fully equipped disciplines of karma-yoga, jñāna-yoga, and bhakti-yoga. “Those who hurry” are those who cannot endure delay. “That day” means at the time fixed by the surrenderer's resolve. “The means that gives the fruit” is *bharanyāsa*, which is taught as removing every obstacle: “Whatever desired object cannot be achieved by other means, whatever a seeker of mokṣa cannot attain by Sāṅkhya, Yoga, or bhakti, that is attained by nyāsa alone, O great sage. By it the supreme abode is attained, from which the ascetic does not return; by it alone the Supreme Self, the Puruṣottama, is reached.”
+
+Those who know this are the true brāhmaṇas, in the sense of the traditional statement that even persons not born as Śūdras but devoted to Bhagavān are remembered as *vipras* and Bhāgavatas by virtue of their qualities. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+For those who lack the three disciplines and whose desire for mokṣa is intense, Bhagavān, moved by compassion, grants the fruit at the time specified in their own resolve when they petition Him, “You alone become my means.” Those who understand this mode of His fruit-giving are the true knowers. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The concluding Tamil verse of the Upāya-vibhāgādhikāra**
+
+The chapter is gathered into a Tamil verse. It distinguishes the demanding disciplines of karma, jñāna, and bhakti from the direct surrender that quickly bears fruit for one who is unable to pursue them or unwilling to endure delay.
+
+**Tamil mūlam:**
+
+> நின்ற நிலைக்கு உறநிற்கும் கருமமும் நேர்மதியால்  
+> நன்று என நாடிய ஞானமும் நல்கும் உள்கண் உடையார்  
+> ஒன்றிய பத்தியும் ஒன்றும் இலா விரைவார்க்கு அருளால்  
+> அன்று பயன் தரும் ஆறும் அறிந்தவர் அந்தணரே
+
+**Translation:** Those who understand the karma that firmly accords with the state in which one stands; the jñāna sought as good through rightly directed understanding; the bhakti joined with the inner vision that these bestow; and, for those who possess none of these and hasten without tolerating delay, the way that by grace gives its fruit at once—those who know all these are the true knowers of the Veda.
+
+The commentary explains each member. “The karma suited to the state in which one stands” means karma-yoga constituted by the nitya and naimittika duties appropriate to one's varṇa and āśrama—tapas, pilgrimage, gifts, sacrifice, and the like—performed in the manner prescribed. “Jñāna sought through right understanding” means the difficult jñāna-yoga pursued with subtle understanding, mastery of the senses, and abiding attention to the self. A supporting definition is recalled:
+
+**Sanskrit mūlam [as cited in the commentary]:**
+
+> तपस्तीर्थदानयज्ञादि सेवनम् ।  
+> ज्ञानयोगो जितचित्तस्य सन्तः परिशुद्धात्मनिष्ठितिः ॥
+
+**Translation:** Karma-yoga consists in the performance of austerity, pilgrimage, gifts, sacrifice, and the like. Jñāna-yoga is the purified one's firm abiding in the self after the mind has been mastered.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
@@ -7436,6 +9562,13 @@ who is the Saviour of all, (i.e.) they prefer śaraṇāgati),
 अंग प्रपत्ति रूपवागियू स्वतंत्र प्रपत्ति रूपवागियू बळसुत्तारॆंदर्थ.
 
 इति श्रीमद्रहस्यत्रयसारद उपायविभागाधिकारक्कॆ सारचंद्रिका व्याख्यानवु समाप्त.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+कर्म, ज्ञान, उपासना (भक्ति) तथा इसी प्रकार शरणागति—ये वेदों में मोक्ष-प्राप्ति के लिए विहित उत्तम मार्ग हैं (ब्रह्मसूत्र के व्याख्याकार, जैसे सुदर्शन भट्ट, यह इंगित करते हैं कि नामों का यह भेद विशेष रूप से 'न्यास' पर लागू होता है, क्योंकि वह 'चिन्तन करना', 'ध्यान करना' तथा 'अर्चन करना'—जो अन्य विद्याओं के सम्बन्ध में प्रयुक्त होते हैं और एक ही अर्थ रखते हैं—इन शब्दों से भिन्न शब्द है, जबकि 'न्यास' का अर्थ सर्वथा भिन्न है); इनमें से कुछ अप्रत्यक्ष एवं सहायक साधन हैं (अर्थात् कर्म तथा ज्ञान), जबकि अन्य—भक्ति तथा शरणागति—मुक्ति के साक्षात् एवं स्वतन्त्र उपाय हैं।
+
+इनमें से कुछ (अर्थात् कर्म तथा ज्ञान) का केवल एक ही रूप है (अप्रत्यक्ष एवं सहायक साधन होने का); भक्ति का भी केवल एक ही रूप है (मुक्ति के साक्षात् एवं स्वतन्त्र साधन होने का); जबकि शरणागति अथवा प्रपत्ति के दो रूप हैं—भक्ति की ओर ले जाने वाले अप्रत्यक्ष एवं सहायक साधन होने का, तथा मुक्ति-प्राप्ति के साक्षात् एवं स्वतन्त्र साधन अथवा उपाय होने का भी। बुद्धिमान् जन (जो शास्त्रों को जानते हैं), इन उपायों के इस एकविध अथवा द्विविध स्वभाव के कारण उनमें विद्यमान भेद को भलीभाँति समझकर, सर्वरक्षक सारथि (श्रीकृष्ण) के अन्तिम वचनों (चरमश्लोक) में आनन्दित होते हैं (अर्थात् वे शरणागति को ही श्रेष्ठ मानते हैं)।
 </details>
 
 <details><summary>मूलम् (सं॰प॰)</summary>
@@ -7639,6 +9772,94 @@ who is the Saviour of all, (i.e.) they prefer śaraṇāgati),
 इव्वळवु तॆळिन्द पिऱगुम् पक्तिक्कु सञ्जिद कर्म नासगत्वमेयुळ्ळदु प्रपत्तिक्कु इरु महिमैयुम् ऎऩ्ऱु फलमूलमाग उपायविवेकम् सॆय्गिऱवर्गळ् प्रपत्तियिलेये यिऴिवार्गळॆऩ्ऱबडि.  
 उपायविबागादिगारम् मुऱ्ऱुम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+“... those who know this are indeed the brāhmaṇas.” [16]
+
+Karma, knowledge, upāsanā, and the act of seeking refuge are established as good paths in the procedure for attaining liberation. Some operate through an intervening means and one operates directly. The wise delight in the concluding words of the Charioteer who is Himself the refuge, having understood the distinct greatness of these paths and the differing forms in which one or two structures of mediation are combined in them. **[Verse reconstructed from the damaged mixed-script transcript.]**
+
+**Sāraprakāśikā**
+
+The restrictive particle in the preceding verse means: “they are the true brāhmaṇas - not others.” [16]
+
+The author now says that a correct understanding of the respective means and their objects produces an intense desire for *bharanyāsa*. Thus begins the passage “Karma, knowledge, and upāsanā ...” The wise understand karma-yoga, jñāna-yoga, bhakti-yoga, and the taking of refuge as the good paths taught for release. The first three are arranged with intervening stages, whereas surrender can function without such an intervening discipline. Their structures and greatness therefore differ. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+This division and explanation of the means is given in order to turn the *akiñcana* - the one without another adequate means - toward prapatti through freedom from reliance on other means. **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+The construction is: the wise delight in the final words of the Charioteer who is the refuge. “In the procedure for liberation” refers to śāstric passages teaching mediate means such as: “Brāhmaṇas seek to know Him through Vedic recitation, sacrifice, gift, and austerity”; “He who knows knowledge and ignorance together crosses death through ignorance and attains immortality through knowledge”; “Even though he sacrificed many sacrifices ... relying on knowledge”; and “Janaka and others attained perfection through action alone.” It also includes texts that teach a direct means, such as “Having known Him, one is freed from the mouth of death,” “The knower of Brahman attains the Highest,” and “Desiring liberation, I take refuge.”
+
+“Karma” means karma-yoga; “knowledge,” jñāna-yoga; “upāsanā,” bhakti-yoga; and “seeking refuge,” prapatti. These are “established” because they stand as the means taught by scripture; they are “good paths,” proper roads to mokṣa. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“... endowed with distinct greatness through the conjunction of one or two forms.” **[Continuation of the verse.]**
+
+**Sāraprakāśikā**
+
+The two relevant “forms” are: (1) being a means to another means, and (2) being a means to the final goal. In karma-yoga and jñāna-yoga there is greatness insofar as they serve as means to bhakti, which is itself the immediate means. Bhakti-yoga has the distinct greatness of being a means directly to the final human goal. Bharanyāsa has both forms: it can produce the final goal and can also produce another required means such as bhakti. Hence it is endowed with a special greatness arising from the conjunction of both structures.
+
+Thus one should understand the mutual differences among these means and their progressively increasing power. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Karma and knowledge” possess the greatness derived from one structure, namely functioning through an intervening means. Bhakti has an independent character through its direct relation to the goal. Prapatti possesses both forms and therefore both independence and greatness. “These” means these several upāyas. After discerning that bhakti and the preceding disciplines are heavy, demanding, and unsuited to one's own qualification, while prapatti has the opposite characteristics, the wise choose accordingly. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“... they delight in the final words of the Charioteer who is the refuge.”
+
+Thus ends the Ninth Section, the *Upāya-vibhāga-adhikāra* (Section on the Division of the Means), in the *Śrīmad Rahasya Traya Sāra* composed by Śrī Veṅkaṭanātha, the Lion among Poets and Dialecticians and independent master of every discipline.
+
+Salutations to Śrī Nigamānta Mahādeśika.
+
+**Sāraprakāśikāsaṅgraha**
+
+“The wise” means those endowed with the comprehensive discernment that recognizes such matters as inability to tolerate delay. “The final words of the Charioteer who is the refuge” means the Carama-śloka. In those words they delight. Thus the verse beginning “Karma and knowledge” gathers these meanings. [13]
+
+Thus ends the Ninth Section, the *Upāya-vibhāga-adhikāra*, in the *Śrī Sāraprakāśikāsaṅgraha*.
+
+---
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+“The bhakti joined with inner vision” is not mere praise, salutation, or episodic affection, but the sustained loving meditation defined by the teachers as **prīti-rūpam anu-dhyānaṃ bhaktir ity abhidhīyate**—“continuous meditation having the form of love is called bhakti.” Since śāstra teaches that form as the direct means, mere laudatory devotion is not by itself the bhakti-yoga intended here, though it may mature into it.
+
+“For those who possess none of these and hasten” means those who cannot competently pursue karma-, jñāna-, and bhakti-yoga as the prolonged means and who cannot tolerate delay in attaining mokṣa. For them the Lord's grace provides prapatti, which gives the promised fruit at the appropriate time—especially, for the intensely eager prapanna, at the fall of the present body.
+
+The closing expression “those who know these are the brāhmaṇas” is explained not as a merely hereditary claim but in the laudatory sense of one who has grasped the great Vedic truth: the nature of the Lord and the self, the available disciplines, their respective qualifications, and the means appropriate to oneself. A traditional saying is recalled to the effect that a Bhagavata is spiritually venerable irrespective of ordinary social designation. The central point is that genuine discernment of the means and one's qualification for it is a mark of true Vedic understanding.
+
+The *Ahirbudhnya-saṃhitā* statement already cited—declaring that the supreme abode unattainable through other disciplines for a particular aspirant is attained by nyāsa—is again understood here as confirming the direct efficacy of prapatti. The word “by grace” in the Tamil verse also indicates that the Lord Himself, standing behind the means, is the giver of mokṣa.
+
+**Why prapatti is praised more highly as a practical means**
+
+A further question is raised. Śāstra frequently presents the prolonged sequence beginning with karma-yoga and culminating in bhakti-yoga as an exalted means. Why, then, do the pūrvācāryas so often take refuge specifically in prapatti and praise it as especially eminent?
+
+The answer is not that karma-, jñāna-, and bhakti-yoga are false or fruitless. Rather, their functional structures differ. Karma-yoga and jñāna-yoga are **indirect** (*sad-vāraka*) aids: they prepare for bhakti-yoga. Bhakti-yoga is itself a **direct** (*advāraka*) discipline directed toward the final attainment. Prapatti has a still broader role: it may function **indirectly**, as an auxiliary enabling one to enter or complete bhakti-yoga, and it may also function **directly and independently** as the immediate surrender-means. It thus possesses two modes where the others possess one.
+
+The chapter's concluding Sanskrit kārikā states this distinction:
+
+**Sanskrit mūlam [restored from the printed Maṇipravāḷa transcription]:**
+
+> कर्म ज्ञानम् उपासनं शरणव्रज्या इति चावस्थितान्  
+> सन्मार्गान् अपवर्गसाधनविधौ सद्वारकाद्वारकान् ।  
+> एकद्व्याकृतियोगसम्भृतपृथग्भावानुभावानिमान्  
+> सम्यक् प्रेक्ष्य शरण्यसारथिगिरामन्ते रमन्ते बुधाः ॥
+
+**Translation:** Karma, jñāna, upāsanā, and going for refuge—these are the true paths established in the scriptural teaching of the means to liberation, some operating through an intervening means and some directly. Having rightly discerned these—their onefold or twofold modes, and the distinct efficacy arising from those modes—the wise delight in the final words of the Charioteer who is the Refuge of all.
+
+The “final words of the Charioteer” are the Bhagavad-gītā's final teaching of surrender. The wise, having examined the structures of the several disciplines, recognize in that final instruction the special practical greatness of prapatti.
+
+Karma-yoga has one mode: it aids mokṣa **through** bhakti-yoga. Jñāna-yoga likewise has one mode: it is an auxiliary to bhakti-yoga. Bhakti-yoga has one relevant mode as a sādhya-upāya: it is a direct discipline. Prapatti alone has both: as an **aṅga-prapatti** it may serve bhakti-yoga, and as **svatantra-prapatti** it independently functions as the direct surrender-means. Because of this twofold applicability, the pūrvācāryas discerned its distinctive excellence and especially cherished the final surrender-teaching of Śrī Kṛṣṇa, the universal protector who became Arjuna's charioteer.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7718,1188 +9939,7 @@ who is the Saviour of all, (i.e.) they prefer śaraṇāgati),
 इति श्रीसारप्रकाशिकासङ्ग्रहे उपायविभागाधिकारो नवमः ।
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
-
-**Upāya-vibhāgādhikāra — The Chapter on the Division of the Means**
-
-Homage to Śrī.
-
-Homage to Śrī Rāmānuja.
-
-Homage to Śrī Nigamānta Mahādeśika.
-
-**Sāraprakāśikā**
-
-In beginning the preceding discussion it was said that *mumukṣutva*, the desire for liberation, arises. A doubt was then raised about the distinction of qualifications. Because texts such as “whatever desire one desires…” indicate that prapatti can be practiced by all, whereas bhakti is known to require ability, and because both restricted qualification and qualification extending to those without such ability are established by authority, the preceding chapter justified the distinction among eligible persons. But even a distinction of adhikāra that has been justified is not firmly understood unless the divisions among the upāyas themselves are known. Therefore the means are now classified.
-
-**Sāraprakāśikāsaṅgraha**
-
-Once the nature of the upāyas has been divided and clearly understood, the two kinds of seekers of liberation qualified for them are easily known. Therefore this chapter begins the exposition of the division of the means. **[Text cut.]**
-
-**Mūlam**
-
-“The Upaniṣads teach that Bhagavān Himself is the means for attaining Himself. For obtaining His favor, two paths are taught: surrender (*prapadana*) and sustained meditation (*nididhyāsana*). A person’s ascent by that means occurs through the great maturation of good deeds; and even there, the cause is He Himself, skilled in bringing forth all things.” ॥23॥ **[The transcript elsewhere numbers the same verse as 22.]**
-
-**Sāraprakāśikā**
-
-In this chapter the means is first divided according to whether it is already established (*siddha*) or is something to be accomplished (*sādhya*). The authority for this distinction and the primacy of the *siddhopāya* are then stated in the verse beginning “The means for His own attainment….”
-
-The construction is: “That Bhagavān is taught by the Upaniṣads as the means for attaining Himself. For His favor, the two paths of surrender and meditation are taught. A person’s ascent by that path takes place through the great maturation of good deeds; and even in that maturation He Himself, skilled in all production, is the cause.”
-
-The pronoun “that” points to Bhagavān, well known from Upaniṣadic passages such as “that Puruṣa of the Upaniṣads,” “from whom these beings are born, by whom, once born, they live,” “from Nārāyaṇa indeed these arise,” and “into Nārāyaṇa they dissolve.” Such Bhagavān is the upāya for the fruit that consists in His own attainment.
-
-This is what the Upaniṣads teach in statements such as “He is the bridge to immortality,” “the supreme bridge to immortality,” and “He is attained by the one whom He chooses.”
-
-An objection follows. If Bhagavān Himself is the upāya, and if He is independent and without need of anything else, then injunctions to bhakti and prapatti—such as “one should meditate upon the Self alone as the world,” “one should meditate upon the Self with Om,” “with Brahman I yoke myself to the greatness—Om,” and “desiring liberation, I take refuge”—would become purposeless.
-
-Therefore the verse says “for His favor.” For the purpose of obtaining Bhagavān’s gracious favor, surrender and *nididhyāsana* are the two paths. They are the two routes, prapadana and sustained contemplation, indicated by texts such as “the one free of grief sees the greatness of the Lord through the grace of the Creator.” Bhagavān cannot be attained merely by rites conceived as independently efficacious. The term *nididhyāsana* also includes karma-yoga and jñāna-yoga as its causal auxiliaries.
-
-If Bhagavān is the ultimate upāya, another difficulty is raised. Since Bhagavān, the two practices, and His capacity to be propitiated are beginningless in principle, and since the Veda has always made them knowable, should not all selves have embraced the means from beginningless time and therefore have been eternally liberated?
-
-The answer is that ascent occurs only after obstacles have disappeared, as is taught by statements such as: “When all the desires lodged in the heart are released, then the mortal becomes immortal”; “after many births, the man of knowledge takes refuge in Me”; “such a great soul who knows ‘Vāsudeva is all’ is very rare”; “among thousands of men scarcely one strives for perfection, and among those perfected scarcely one knows Me in truth”; and “by a great store of merit you have purchased this boat of a body; hurry across the ocean of suffering before it breaks.” Hence the verse says, “A person’s ascent occurs through the great maturation of good deeds.” “Ascent” means ascent to Vaikuṇṭha by means of the prescribed upāya, or entrance upon that upāya itself.
-
-One may object that this makes Bhagavān’s saving activity dependent upon beginningless and unrecognized merit and seems to conflict with the Bhāṣyakāra’s teaching that He protects solely through His own mercy, as in statements describing the destruction of every obstacle and attainment of supreme bhakti, knowledge, and devotion by His grace alone. Yet the same Bhāṣyakāra establishes bhakti and the other practices as means in the Bhāṣya and elsewhere; even the *Gadya* speaks of “in some manner” and of recourse to Dvaya. Earlier ācāryas likewise use analogies in which a tiny contribution stands in relation to a royal gift. The doctrine of causeless grace must therefore be understood as denying any *independent* or proportionate cause outside Him, not as denying the entire order of divinely produced qualifications and practices.
-
-Because even all unrecognized good deeds are themselves dependent upon Bhagavān, His protection remains independent in the relevant sense. Hence the verse adds, “Even there, He Himself is the cause.” “There” means even in the maturation of good deeds. The authority is such a text as: “He causes to perform good action the one whom He wishes to raise to these worlds.”
-
-“He Himself” means Mukunda Himself. To show that Bhagavān is the cause even of the maturation of merit, the verse says “skilled in bringing forth all things.” Scripture establishes Him as the cause of everything: “smaller than the small, greater than the great, the Self is lodged in the cave of the creature”; “the passionless one sees Him through the Creator’s grace”; “from Him the seven vital powers arise,” and so forth. Thus even the preparation that makes the sādhya-upāya possible ultimately has Bhagavān for its cause. ॥23॥
-
-To establish the distinction among qualified persons, a division among *sādhya-upāyas* must now be made. Yet knowledge of an upāya characterized as something to be accomplished presupposes knowledge of the already-established upāya. Bhagavān’s nature has already been specially described in the chapter on the three realities; here His character as upāya is therefore stated with scriptural proof before the sādhya-upāyas are divided. Since classifying the sādhya-upāyas requires a precise account of the forms of karma-yoga and the others, these are next defined. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The chapter begins by summarizing what is to be taught: in order to explain the nature of the means by dividing and distinguishing it, the author states that Bhagavān Himself is taught by the Upaniṣads as the means for His own attainment.
-
-If so, one may object, everyone should be liberated and there would arise the fault of partiality. The answer is: because beginningless offenses have produced His restraining disposition, prapadana and nididhyāsana are prescribed as means for pacifying that restraint and obtaining His favor. Those without them therefore do not attain liberation, and there is consequently no fault of inequality.
-
-What regulates which of the two is obtained? “A person’s ascent occurs through the great maturation of good deeds.” If so, would not the maturation of merit itself become the principal upāya? No. “Even there, He Himself is the cause.” Relying upon the beginningless chain of latent dispositions, Bhagavān Himself brings about the maturation of the good deed. The principal upāya is therefore He alone. ॥22॥ **[Verse-number discrepancy preserved from the source.]**
-
-**Mūlam**
-
-For these two kinds of seekers, the common form of the means is a particular expansion of knowledge; and the attainment that is the goal is likewise a particular expansion of knowledge. Of these, the expansion of knowledge that constitutes the *upāya* is dependent upon instruments and conditions and is prescribed by scripture. **[Text cut.]**
-
-**Sāraprakāśikā**
-
-The similarity in form between that which is to be attained and that which brings about attainment is taught by statements such as: “What is the form of the means to mokṣa? It is the two-syllabled word *bhakti*,” and the like. Hence the text says, “For these, the common means….” “These” means those established respectively in mediated and direct prapatti.
-
-If both the knowledge that is the upāya and the knowledge that is the upeya have Brahman and His qualities as their object, why should both not equally be upāyas, or equally be upeyas? The distinction is therefore stated by describing the special characteristics of the two forms of knowledge. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“These” means the one who possesses other means and the one who possesses none (*sakiñcana* and *akiñcana*). In prapatti, qualities such as Bhagavān’s *vātsalya* are contemplated; in the several vidyās, the particular attributes assigned to each are contemplated. **[Text cut.]**
-
-**Mūlam**
-
-The knowledge that is the upāya has as its object Brahman as delimited by the five attributes that define His essential nature—truth, knowledge, infinitude, bliss, and freedom from defect—together with the particular qualities specifically prescribed in the respective vidyās. The special expansion of knowledge that is the goal, however, is independent of external instruments, belongs naturally to the liberated self, and has as its object Brahman in His fullness together with all His qualities, manifestations, and glories. **[Reconstructed from the highly corrupt transcript with the commentaries.]**
-
-**Sāraprakāśikā**
-
-In each vidyā Brahman is made the object of contemplation as qualified by truth, knowledge, infinitude, bliss, purity, and certain additional attributes taught specifically in that vidyā. Consequently the knowledge functioning as an upāya has a delimited object, is enjoined, and depends upon instruments and conditions.
-
-The knowledge that is the upeya differs in mode: it is independent of instruments, is not an act to be produced by injunction, arises naturally in the liberated condition, and takes Brahman as its object without such restriction—Brahman complete with His qualities, vibhūtis, and the rest. Because of these differences in mode, the fault that was alleged does not arise. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The expression “specifically assigned” refers to such attributes as *saṃyadvāmatva* and the other qualities taught in particular contemplations. “Natural” is used because, although the mumukṣu also possesses knowledge while practicing the upāya, that knowledge is regulated by scripture and is therefore called “scripturally prescribed.” In the state of attainment, however, knowledge is not regulated by a particular injunction; only its intrinsic expansion, service-nature, dependence, and related features are fixed by the self’s nature. Hence it is called “naturally obtained.”
-
-A further objection is now considered. **[Text cut.]**
-
-**Mūlam**
-
-The special form contemplated in the upāsanā is not excluded from the attained experience; that inclusion is what is to be understood through the *tat-kratu* principle. But the principle does not require exclusion of every other mode or attribute. **[Reconstructed from commentary; source line is severely corrupt.]**
-
-**Sāraprakāśikā**
-
-One might object that if the knowledge serving as upāya and the knowledge constituting the goal differ in this way, the *tat-kratu-nyāya*—the rule that one becomes according to one’s contemplation—would be contradicted. Therefore the text says, “the contemplated [form] is not excluded.”
-
-In “As a person’s resolve is in this world, so he becomes after departing from here,” the force of the expression is that the qualities actually contemplated are necessarily included in attainment. The *tat-kratu* principle has precisely this much force. It does not mean that the attained Brahman must possess only the attributes explicitly included in a given contemplation, in a manner contradicting revealed texts such as “he enjoys all desires together with the omniscient Brahman” and “stainless, he attains supreme sameness.”
-
-It may then be asked: if scripture already teaches that in liberation one experiences Brahman together with all auspicious attributes, why should there ever arise a doubt that only contemplated attributes are obtained, and what purpose remains for the *tat-kratu* rule in Vedānta? The answer is that certain texts speak, for example, of ākāśa or prāṇa as though each were the cause of all. If one accepted such statements literally as establishing mere insentient entities as the universal cause, then—because the causal reality is itself prescribed as the object of meditation, and because what is meditated is necessarily attained—one would incur the unacceptable conclusion that an insentient entity is the supreme human goal. The *tat-kratu* rule therefore serves, among other things, to signal the interpretive principle by which such passages are understood as referring to Brahman through those designations, and not to mere insentient matter. Thus the rule is not purposeless.
-
-Another question follows: if Bhagavad-experience itself is the fruit, why does the Mūla-mantra and related teaching present *kainkarya* as the fruit? **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-If the upāya has as its object only certain attributes while the attained state includes all attributes, does this not violate the *tat-kratu* rule? The answer is “the contemplated [form] is not excluded.” The qualities and other factors that function as specifications in the contemplation—including, by “and so forth,” such things as a prescribed seat or setting—are indeed included in the eventual Brahman-experience. This inclusion is what is meant by the principle that the result corresponds to the upāsanā. The rule does not mean that all attributes other than those expressly contemplated are excluded.
-
-Thus there is no room for the objection. “So indeed,” says the scripture; it does not say “only so and in no other way.” **[Text cut.]**
-
-**Mūlam**
-
-*Kainkarya* is the overflow (*parivāha*) of this limitless divine experience and is itself the upeya. **[Reconstructed from the transcript.]**
-
-**Sāraprakāśikā**
-
-A further objection is raised. If *kainkarya* is also a human goal, and if it is the activity of a *śeṣa* that produces excellence for the *śeṣin*, how can it simultaneously be spoken of as connected with the fruit of the upāya? The response is that *kainkarya* is the overflow of the fruit itself. Even if one failed to understand this, *kainkarya* would still have to be admitted as the supreme human goal. Otherwise every ordinary worldly activity, since in an ultimate ontological sense it occurs within Bhagavān’s cosmic play and therefore contributes to the manifestation of the Lord’s sovereignty, would become a supreme goal even for the bound soul. That absurdity would remove any reason for anyone to undertake a means to mokṣa. Therefore it must be the *experienced, conscious kainkarya* arising from liberated Bhagavad-experience that is the supreme human end. This does not contradict describing the human goal as knowledge, because the service flows from and expresses that knowledge.
-
-Accordingly the text says that *kainkarya* is the overflow of the experience.
-
-Another objection: if both upāya and upeya are forms of knowledge of Brahman, then Bhagavān, being the object of that knowledge and therefore distinct from the cognitive state, how can He Himself be called upāya and upeya? Although He is distinct from knowledge as its object, scripture calls Him a “bridge” because He brings the self to the special destination, and other texts establish Him as intrinsically and unsurpassably enjoyable. Moreover, other upāyas give their fruits only through His bestowal. On these grounds He is properly placed in the position both of means and of goal. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The result is the inclusion of the contemplated form, not the exclusion of every other form; hence the objection does not arise. This is precisely the intent of the revealed rule.
-
-The Lord’s way of being upāya differs according to the two kinds of qualified persons, and this difference is explained next. **[Text cut.]**
-
-**Mūlam**
-
-The knowledge that is both the means and the attained experience has Bhagavān as its object. Because He grants the fruit and because He is the unsurpassed object of enjoyment, He has upāya-hood and upeya-hood in the principal sense. In the case of one established in prapatti, His being upāya takes the form of occupying the place of another means. **[Reconstructed from the corrupt mixed-script source.]**
-
-**Sāraprakāśikā**
-
-If one tried to say that the upāya-hood and upeya-hood belong principally to knowledge itself simply because knowledge is favorable to attainment and enjoyment, that would be untenable. The favorable character of the knowledge that is the goal depends entirely upon Bhagavān, who is its object. Hence, in the primary and highest sense, it is Bhagavān Himself who is both upāya and upeya. This is what the text intends.
-
-But if Bhagavān is upāya in relation both to bhakti and to prapatti, one may ask what special assistance He gives beyond the ordinary fruit-bestowing function that He has even in sacrifices directed to other deities. If there were no distinctive mode of assistance, the teaching that He is the upāya would seem unmotivated. Therefore the text explains separately the special manner in which He aids the bhakta and the prapanna.
-
-For the prapanna, Bhagavān’s “occupying the place of another means” means this: when a person is incapable of performing something known from scripture as a means to the desired fruit, he stands before Bhagavān and, by the mere thought, “I have no ability to perform this; by Your grace alone grant me its fruit, and let the burden of bringing this attainment about be Yours,” places the Lord Himself in the position of that unperformable means. **[Text cut at page break.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The text establishes this by saying, “In the case of this Lord….” “Occupation of the place of the means” means that, for the *akiñcana*, Bhagavān stands in the position otherwise occupied by bhakti. **[Text cut.]**
-
-**Mūlam**
-
-For the other qualified person, from the beginning of karma-yoga up to the completion of upāsanā, at those intermediate points that are exceedingly difficult for him, the Lord Himself enters and stands as the necessary support. Through those very acts He causes the removal of sin, the blossoming of sattva, and the other required conditions, and brings the upāsanā that is the means all the way to its fruit. **[Reconstructed from damaged text.]**
-
-**Sāraprakāśikā**
-
-For the prapanna, merely contemplating, “I have no power to perform it; grant me its fruit solely through Your grace, and the burden of securing this attainment is Yours,” is sufficient even when an exceedingly great fruit is sought. For the bhakti-niṣṭha, by contrast, Bhagavān acts even within the extremely difficult disciplines that generate and complete bhakti. Thus Bhagavān is not merely the giver of mokṣa after bhakti has independently arisen; He is also the one who enables the very means that produces the bhakti which serves as the means to mokṣa. In this sense He is the upāya even there.
-
-The expression means that He becomes supremely useful precisely at the points that are otherwise exceedingly difficult—the places occupied by the demanding auxiliaries of bhakti.
-
-Having displayed the sādhya-upāya in general, the text now begins to define its particular forms, first karma-yoga. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The “difficult points” include such scripturally prescribed acts as purificatory iṣṭis, vows, and related observances intended to remove sins that obstruct the rise and completion of bhakti. Bhagavān “enters” these in the sense that He Himself stands within them as their effective support. For the bhakti-niṣṭha His upāya-hood thus consists in enabling and completing the means; for the prapatti-niṣṭha He Himself is directly placed in the position of the means. **[Text cut.]**
-
-**Mūlam**
-
-Karma-yoga in this context is a particular form of action performed after scriptural knowledge of the true nature of the individual self and the Supreme Self has arisen: it consists of prescribed obligatory and occasional acts, together with permitted forms of desired action where applicable, undertaken according to their rules, to the extent one is capable, and without attachment to their fruits or a false sense of independent agency. **[Reconstructed from mixed Tamil-Sanskrit transcript.]**
-
-**Sāraprakāśikā**
-
-The Gītā says, “He who sees action in inaction and inaction in action is wise among men; he is integrated and has performed all action.” The term “inaction” can denote knowledge. Just as in the Upaniṣadic expression “knowledge and ignorance together,” the word *vidyā*, although primarily denoting knowledge, can by association include the action that supports the liberating knowledge, so too here the relevant karmas are characterized by the predominance of knowledge.
-
-Statements such as “whose undertakings are all free from desire and purposive craving” and “abandoning attachment to the fruits of action” show that these acts are to be performed while contemplating the true nature of the self and relinquishing attachment to fruit and the notion of autonomous agency. Tapas, pilgrimage, gifts, sacrifice, service, and the other forms of karma-yoga are to be regarded as worship of Bhagavān. Since this karma, dominated by knowledge, is a cause of jñāna-yoga and bhakti-yoga, its nature is now stated by the words “Here karma-yoga is….”
-
-It is universally accepted that karma-yoga is not, in its ordinary form, an immediate cause of mokṣa. One may therefore question even its mediate causal status through bhakti. The response is developed by explaining how the several scripturally taught actions become auxiliaries to contemplative practice. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Its upāya-status is direct only in the qualified sense explained below. “According to rule” means performed with precisely the temporal, procedural, and other restrictions with which scripture has enjoined the act. **[Text cut.]**
-
-**Mūlam**
-
-Its subordinate forms include worship of deities, tapas, pilgrimage to sacred places, giving, sacrifice, and the other disciplines taught beginning with statements such as “others offer sacrifice to the gods.” **[Text cut.]**
-
-**Sāraprakāśikā**
-
-Bhakti-yoga is the continuous stream of remembrance, transformed into the character of love, produced by repeatedly remembering—according to scriptural prescription—Bhagavān as qualified by the distinctive attributes taught in the relevant vidyā. Karma-yoga supports that bhakti in various ways. Just as acts such as *avahanana* prepare the material instrument required for sacrifice, practices such as tapas and pilgrimage can function like preliminary rites by preparing the body and mind.
-
-One might therefore think that karma-yoga is merely a remote auxiliary and cannot itself be called a special sādhya-upāya. But, just as prapatti may be a cause of mokṣa both directly and through bhakti, karma performed with abandonment of attachment to fruit and independent agency is also spoken of in direct relation to Brahman: “He who performs action, abandoning attachment and placing it in Brahman, is not stained by sin, just as a lotus leaf is not wetted by water”; “Brahman is the offering, Brahman the oblation, offered by Brahman into the fire that is Brahman; Brahman alone is to be reached by the one absorbed in action as Brahman.” Such texts show that the action itself, when transformed by the proper cognition, participates in the liberating process. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“Tapas” includes fasting and similar observances. “Tīrtha” means pilgrimage to sacred places. The remaining terms are giving, sacrifice, and related rites. **[Text cut.]**
-
-**Mūlam**
-
-According to differences of qualification, just as prapatti can become a cause of mokṣa either with an intervening discipline or without one, so karma-yoga and jñāna-yoga can function with or without an intervening stage, together with their respective auxiliaries. **[Text damaged; sense reconstructed from the commentary.]**
-
-**Sāraprakāśikā**
-
-Because scripture sometimes speaks of properly performed karma as a cause of mokṣa, both its mediate operation through jñāna-yoga and bhakti-yoga and its more immediate contribution must be explained. The Gītā itself presents karma-yoga as a means to the vision of the self that is useful for jñāna-yoga and bhakti-yoga: “The childish, not the wise, speak of Sāṅkhya and Yoga as distinct; one who is properly established in even one obtains the fruit of both”; “the state attained by the Sāṅkhyas is also reached by the Yogins”; and related texts. Through purification of the mind and yoga practice furnished with restraints, observances, and other auxiliaries, karma-yoga can enter directly into and support bhakti.
-
-Where a person lacks capacity for the more demanding causes, a limited form of karma-yoga, empowered by Bhagavān’s grace obtained through prapatti, may also produce the vision of the self through jñāna-yoga. This accords with statements such as: “When impurity has been ripened away by actions, knowledge arises; actions ripen impurity, but knowledge is the supreme goal”; and “all action in its entirety, O Pārtha, culminates in knowledge.” Therefore karma-yoga can reasonably be classified among the special sādhya-upāyas in this qualified and ordered sense.
-
-The text accordingly says, “according to differences of qualification….” The self-realization described as “the purified state of the self attained by those whose minds have been conquered through jñāna-yoga” becomes an intermediate support for bhakti-yoga. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“Together with its auxiliaries” means with the form of mental restraint supported by yama, niyama, and the other limbs of yoga. Through these it becomes favorably disposed toward the realization of the self. **[Text cut.]**
-
-**Mūlam**
-
-Jñāna-yoga is this: after mastery of the inner organ has been obtained through karma-yoga, one continuously contemplates one’s own self as distinct from prakṛti and the rest, as supported and ruled by the Supreme, as His *śeṣa*, and as constituting His body and therefore existing as His mode. This uninterrupted contemplation of one’s true nature is the means to direct realization of the self. **[Reconstructed from the mixed-script line.]**
-
-**Sāraprakāśikā**
-
-The jñāna-yoga that serves as a cause of bhakti-yoga is now precisely defined by the passage beginning “Jñāna-yoga is….” It consists in uninterrupted contemplation of the nature of one’s own self in the manner to be further explained. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Through that contemplation, the practice becomes favorable to and productive of direct realization of one’s own self. This is its function. **[Text cut.]**
-
-**Mūlam**
-
-When, through these limbs of karma-yoga and through yoga-practice, realization of the self has arisen, if the seeker does not become trapped in the enjoyment of the self—which is still a limited, objective pleasure—he then enters bhakti-yoga, the upāya for the supreme human goal consisting in Bhagavad-experience. It is like seeing the jewel lying within once the covering has been removed. **[Reconstructed from the damaged transcript.]**
-
-**Sāraprakāśikā**
-
-What use does realization of one’s own self have in bhakti-yoga, whose object is Bhagavān? The text explains its usefulness by first giving an illustration. Just as an inner jewel becomes visible only after the covering that conceals it has been removed, the purified apprehension of the self prepares the mind for the higher contemplation of Bhagavān. **[Text cut.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“Through yoga” means through the special restraint of mind described above. When direct self-realization has arisen in a manner favorable to the higher discipline, the person thereby enters the class qualified for bhakti-yoga. **[Text cut.]**
-
-**Mūlam**
-
-Just as, on seeing the wrapping that contains a jewel, one becomes intent upon seeing the jewel itself, so too, for the purpose of beholding Him, the vision of the individual self - which is His body - stands at the threshold of qualification as something useful for the vision of the Supreme Self. **[Reconstructed from the mixed Tamil-Sanskrit transcript.]**
-
-**Sāraprakāśikā**
-
-The expression *kiḻiccīrai* denotes a fine cloth-knot containing a jewel. Just as seeing the delicate wrapping that encloses a great jewel produces dispassion toward everything other than the jewel, generates an intense desire for the jewel, and sets one in motion toward the means of obtaining it, so too the vision of the self, in those of superior spiritual fortune, produces dispassion toward all experience other than that of the Supreme Self, generates desire for the experience of Bhagavān, and causes one to undertake bhakti-yoga.
-
-Alternatively, after describing in general the sādhya-upāya that is of the nature of knowledge, the author wishes to exhibit bhakti-yoga as its particular and principal form. He therefore first stated, in order, the nature of karma-yoga and jñāna-yoga, which are causes of bhakti-yoga. Thus the passage beginning with the definition of karma-yoga and extending to the statement that one thereby reaches the threshold of eligibility for bhakti-yoga shows that realization of the individual self serves to produce the required qualification. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The expression *kiḻiccīrai* means the cloth-knot or wrapping sealed around a jewel. The illustration is that the sight of the covering points beyond itself to the jewel concealed within. **[Text cut in transcript.]**
-
-**Mūlam**
-
-Bhakti-yoga is this: a distinctive state of unsurpassed love whose object is Bhagavān - the One who depends on none, to whom all others belong as śeṣas, and whose essential nature, qualities, forms, manifestations, and lordly excellences are contemplated as taught by scripture. **[Reconstructed from the damaged transcript.]**
-
-That bhakti takes the form of an uninterrupted current of remembrance, like a stream of oil; it possesses a clarity comparable to direct perception; it is to be cultivated continuously until the journey to the Supreme Abode, growing day by day through repeated practice, and continuing as a special stream of cognition up to the final cognition at death. **[Reconstructed from the damaged continuation.]**
-
-**Sāraprakāśikā**
-
-This is the meditation enjoined by such statements as, “The Self is to be meditated upon,” and “One should meditate upon the Self with *Om*.” The comparison to a stream of oil indicates uninterrupted continuity. The words describing it as “unsurpassed love” are intended in the sense of texts such as, “This Self is not attained by discourse,” and, “He is attainable only by undivided devotion,” together with the traditional definition, “Loving and repeated contemplation is called bhakti.”
-
-The statement that it has clarity equal to direct perception is made with such scriptural passages in mind as “The Self is to be seen” and “when the higher and the lower are seen.” The words “until the journey to the Supreme Abode” refer to the injunction to keep this meditation in operation throughout life and at the time of departure: one is to meditate upon the imperishable until the end of the journey. **[Reconstructed from the partially corrupt quotations.]**
-
-**Mūlam**
-
-Thus it is to be practised every day, without interruption, increasing through repeated observance, and extending to the final cognition. The duties of varṇa and āśrama, by promoting the growth of sattva - the condition favorable to the expansion of knowledge - remove the roots of rajas and tamas and therefore remain obligatory. **[Reconstructed from context.]**
-
-**Sāraprakāśikā**
-
-“Journey” means the departure from this body, and “limit” means the end-point. The daily performance of dharma is taught because it removes the sins that obstruct the increase of bhakti. This is the purport of the Bhāṣyakāra's appeal to the teaching, “By dharma one casts off sin.” Hence “growing day by day” means that bhakti is strengthened by daily observance.
-
-The phrase “up to the final cognition” recalls the Gītā's declaration: “Whatever state one remembers when abandoning the body, that state alone one attains, O son of Kuntī.” The general expressions here reach their specific sense through the rule by which a general term is determined by its appropriate particular application. The traditional verse is intended: “Knowledge comes to rest in meditation; meditation comes to rest in constant remembrance; and that remembrance assumes the character of direct vision, whereby one attains the goal.”
-
-One may ask whether the obligatory and occasional duties, which have already been established as auxiliaries to the bhakti-yoga produced through karma-yoga and jñāna-yoga, operate only through an unseen result. Since the removal of an obstacle to an effect is itself an assistance to that effect, the author explains that they also have an immediately intelligible function: they remove the sins produced by rajas and tamas, which obstruct the increase of sattva required for the intensified practice of bhakti. Thus the statement that they are to be performed throughout life means that they are to be performed every day. **[Text cut in transcript.]**
-
-**Mūlam**
-
-By removing the causes rooted in rajas and tamas and thereby increasing sattva, these duties must continue to be performed. As for this bhakti-yoga, scripture also declares other accomplishments in order to establish confidence in its efficacy for mokṣa: “The siddhis are proclaimed for the sake of certainty concerning mokṣa.” **[Reconstructed from the damaged text.]**
-
-**Sāraprakāśikā**
-
-Since the daily performance of karma can directly contribute to the progressive increase of bhakti, there is no need to imagine that its help occurs only through an invisible causal mechanism. Its ancillary role is the removal of sins caused by rajas and tamas, which obstruct the increase of sattva, while sattva is the immediate condition for the increasingly intense practice of bhakti.
-
-Because a dull-minded person might doubt whether bhakti-yoga, defined in this manner and not commonly seen among ordinary saṃsārins, is truly a means to mokṣa, scripture mentions secondary fruits in order to establish confidence in its efficacy, just as it speaks of confirmatory results in connection with Jyotiṣṭoma and other rites. The author therefore adduces scriptural evidence both for such fruits and for the superior excellence of the mumukṣu whose bhakti is supremely dear to Bhagavān. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“Confirmatory” means that these accomplishments are mentioned in order to remove the doubt, “Does mokṣa really arise from this bhakti-yoga or not?” The “siddhis” include aṇimā and the other extraordinary powers. **[Text cut in transcript.]**
-
-**Mūlam**
-
-For the sake of giving certainty, scripture shows that this devotion can also lead to lordly attainments and similar results. In the passage that speaks of four kinds of devotees - “Four kinds of virtuous persons worship Me” - Bhagavān begins, “Of them the jñānin, ever steadfast and devoted to the One, excels,” and explicitly reveals the superiority of the jñānin. Again it is said: “Four kinds are remembered as My devotees; among them the single-minded are the best, for they have no other deity. I alone am their goal; they act without desire for the fruits of karma. The others who are called devotees are intent upon desired fruits and are therefore regarded otherwise; all are subject to falling, but the awakened one alone becomes fit for mokṣa.” **[Several words of the quoted passage are corrupt in the transcript; translation follows the recoverable sense.]**
-
-**Sāraprakāśikā**
-
-The expression “his superiority” refers to the superiority of the jñānin among the four classes of devotees. **[Text severely cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“There” means among the four classes. The construction is: there Bhagavān Himself manifested the superiority of the jñānin. **[Text cut in transcript.]**
-
-**Mūlam**
-
-Thus this bhakti-yoga, which is the means to mokṣa, is called *parabhakti*. Its first stage consists in a special love directed toward Bhagavān, arising from the cultivation of sattva and from the disciplines described above. That love becomes the cause of an intense fixation upon Him. **[Text cut in transcript.]**
-
-**Sāraprakāśikā**
-
-A question may arise from the statement that bhakti produces the fully developed experience that culminates in kainkarya. The answer is that the bhakti-yoga which is the means to mokṣa is itself *parabhakti*. *Parajñāna* and *paramabhakti*, although they are special states of knowledge occurring successively and, in the latter case, near the time of release from the body, are fruits of the bhakti-yoga that has the form of parabhakti. The later stages therefore do not conflict with the fact that each earlier form of kainkarya itself conduces to the next; none destroys the fruit-producing character of bhakti-yoga.
-
-Another objection is this: after knowledge has arisen, scripture says that Bhagavān is known through bhakti; yet bhakti toward Bhagavān seems possible only after He has already been known, which would involve mutual dependence. The answer is that the initial regard for Bhagavān, generated by association with the good and similar causes - as taught in statements praising the power of *satsaṅga* - is sufficient for the scriptural teaching that He is to be known through bhakti. Thus the passage beginning “from its first stage” explains the development. Having now defined bhakti-yoga together with its causes and auxiliaries, the author presents it as worship of Bhagavān. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The expression “thus” refers to this special love for Bhagavān. The name *bhakti* is applied because this love is the basis from which the more intense state proceeds. **[Text cut in transcript.]**
-
-**Mūlam**
-
-This love acquires the name *bhakti* because it becomes a cause of intense absorption. Hence, in accordance with the statement, “Having attained purity of disposition through bhakti, one beholds Janārdana,” the knowledge of reality produced by scripture, together with karma-yoga and the other disciplines, gives rise to parabhakti. **[Text cut in transcript.]**
-
-**Sāraprakāśikā**
-
-In order to make the primacy of Bhagavān clear, the commentary first repeats what has already been stated and then explains the successive results called parajñāna and paramabhakti by reference to the traditional definition: “Parabhakti is the intense longing for direct perception of Him who has not yet been seen. Parajñāna is the exceedingly clear direct perception of that very Lord. Paramabhakti is the fear of being separated from Him again.” By showing through Śrī Śaṭhakopa how bondage is removed through the arising of parajñāna and paramabhakti, the text concludes the definition of bhakti-yoga, another name for parabhakti. This is the purpose of the passage beginning, “Hence, having attained purity of disposition through bhakti ...” **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The passage now distinguishes the referents of the terms *parajñāna* and *paramabhakti* and displays them separately. **[Text cut in transcript.]**
-
-**Mūlam**
-
-From this parabhakti there arises the intense desire, “May I directly behold Him.” It causes one to lament in the manner of the Āḻvār's cries, “Grant that I may see You,” and “Why do You not come so that I may behold You even for a single day?” Then, through the extraordinary grace of Bhagavān that comes in response to this alone, there arises a direct perception of Him that is complete and unlike ordinary perception. This direct realization is called *parajñāna*. **[Reconstructed from the damaged transcript.]**
-
-**Sāraprakāśikā**
-
-“Grant that I may see” means, “Bestow Your grace so that the sight of You may become possible for me.” “Why do You not come that I may see You one day?” expresses the lament, “Why do You not come so that at least once I may behold You?” **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The reference is to parabhakti. From it arises the intense fixation, “I must directly behold Him,” causing lamentation and prayer. Bhagavān then produces the direct vision. Here parabhakti is meditation possessing a clarity comparable to direct perception; immediately after the intense resolve “I shall behold Him directly,” the actual direct perception that occurs is *parajñāna*. **[Text cut in transcript.]**
-
-**Mūlam**
-
-When the unsurpassedly delightful nature and qualities of Bhagavān have thus been directly realized, a special love arises, like the intense eagerness of a man parched with thirst on seeing a reservoir. This is called *paramabhakti*. It produces an experience that cannot be abandoned and such irresistible longing that the devotee, as it were, binds the Lord with an inviolable oath invoking Śrī and calls Him to himself. **[Reconstructed from the damaged Tamil-Sanskrit transcript.]**
-
-**Sāraprakāśikā**
-
-“Impossible to reject” means “not to be transgressed.” “Having placed Him under the divine oath” means making an oath with Śrī as witness or object. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The conclusion is that *paramabhakti* is the special love directed toward the unsurpassed and vast bliss found in Brahman once Brahman has been directly realized; it is the cause of an intense fixation upon the uninterrupted continuation of that direct vision. “This” therefore refers to this paramabhakti. **[Text cut in transcript.]**
-
-**Mūlam**
-
-It creates in the Lord an urgency to grant the devotee immediate union with Him; and, removing all remaining desire, it causes that devotee to obtain the final release. **[Reconstructed from context.]**
-
-**Sāraprakāśikā**
-
-“To make him obtain release free from desire” means that Bhagavān does not leave him in a state of mere longing, but brings about the cessation of bondage together with the experience of Himself and the kainkarya that culminates that experience. Having thus described bhakti-yoga together with its fruit, the text now proceeds, under the appropriate heading, to prapatti as the other means. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Here “release” is the state that provides uninterrupted direct experience. Prapatti is prescribed precisely for those who are not qualified for this kind of bhakti. The statement “either by supreme bhakti or by prapatti” places prapatti in the position occupied by parabhakti. For a bhakta, all the later states after parabhakti arise in their proper sequence; for a prapanna they arise as fruits of prapatti according to the resolve made at the time of surrender. **[Text cut in transcript.]**
-
-**Mūlam**
-
-For those excluded from bhakti-yoga; for members of the three higher varṇas who are deficient either in the requisite knowledge, in the power to perform the discipline, or in both; and for those whose intense urgency for release does not permit them to tolerate delay - when, recognizing their own limitations because they have no other recourse, they take prapatti itself as the means to mokṣa, that prapatti, which is capable of yielding every fruit, is prescribed in the place of parabhakti. Accordingly, in the independent prapatti-niṣṭhā the favorable states that follow prapatti correspond, according to the devotee's resolve, to the successive states beginning with parabhakti in the upāsaka. **[Reconstructed from the mixed and partly corrupt transcript.]**
-
-**Sāraprakāśikā**
-
-The author now shows the extreme difference between bhakti-yoga and prapatti. “Those excluded from bhakti-yoga” means those other than its qualified practitioners. A person qualified for bhakti-yoga must possess the appropriate varṇa and āśrama, knowledge, capacity for performance, and the ability to tolerate the delay involved. In prapatti, however, every conscious being can be qualified, without distinction of male or female, even when lacking knowledge sufficient for the elaborate discipline, lacking the physical or ritual capacity for its performance, or being unable to endure delay. Because the two means are prescribed for such differing classes of qualified persons, their distinctness is established. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The text also says that the later states arise for the prapanna as fruits of prapatti in accordance with his resolve. *Tīvra-saṃvega* is a special state of mind incapable of enduring delay. The reference to “recognizing their own measure” excludes those who actually possess the complete qualification for the demanding discipline. Even among the three varṇas one person may know bhakti but lack the capacity to perform it, another may have capacity but lack the requisite knowledge, while one who possesses both may nevertheless be incapable of tolerating delay. These are distinct forms of qualification for prapatti. “Corresponding to” means that, according to the resolve made at surrender, the favorable post-prapatti states may correspond to the stages found in the path of bhakti. **[Text cut in transcript.]**
-
-**Mūlam**
-
-The favorable states that arise after prapatti are of this character. Thus prapatti and bhakti, although equal in their principal fruit, are alternatives because they belong to different classes of qualified persons. Their difference is established by the Brahma-sūtra principle expressed in the aphorism “Because of the difference of names and the rest.” **[Reconstructed from the damaged text.]**
-
-**Sāraprakāśikā**
-
-One might object that, if the distinction were real, the Sūtrakāra should have stated it explicitly. The author therefore confirms, with the assent of the sūtras, that alternative means can be distinguished where they have an equal principal fruit but are governed by different qualifications. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“According to the resolve at the time of prapatti” is to be supplied. By saying this, the text indicates that a prapanna who, at the time of surrender, did not include the later states beyond paramabhakti in his requested fruit need not possess them in the same manner; this removes the doubt that prapatti could never stand as an alternative to paramabhakti. Equality concerns the principal fruit. Where a special resolve includes the later states as well, those too may arise, and so the alternative is reasonable.
-
-The mistaken doubt that prapatti is not a Brahma-vidyā because it is of a different form is removed by the reference to the sūtra “Because of difference of names and the rest.” Just as the words enjoining the Bhūmā-, Vaiśvānara-, and other vidyās differ, so the enjoining expressions for the two disciplines establish distinct vidyās by the principle of the *Śabdāntarādhikaraṇa*. Their names, qualities, contexts, and other marks are likewise different. **[Text cut in transcript.]**
-
-**Mūlam**
-
-The alternative is further established by the adhikaraṇa whose conclusion is, “There is option because the fruit is distinguished in this way.” The particular forms of nyāsa-vidyā taught in the different Vedic branches and in the Saṃhitās of the Bhagavad-śāstra are to be understood through the particular mantras and related prescriptions found there. **[Reconstructed from corrupt text.]**
-
-**Sāraprakāśikā**
-
-A further question arises. If several mantras such as those beginning “O all-victorious Lord! O Śrīman Nārāyaṇa!” were all to be independently obligatory, undesirable multiplication would result, and the presence of many such mantras in the Vedāntas would become purposeless. The answer is that the act of *bharanyāsa* taught in the various śrutis and in Pāñcarātra is one in its essential auxiliaries, such as the resolve to act favorably; nevertheless the one to whom surrender is made is presented under distinct configurations of qualities and forms in the respective Vedic branches and Saṃhitās, such as the Ahirbudhnya. These differences of the object of surrender establish formal varieties of the act, and the several mantras are connected with those particular varieties. They are therefore not useless. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The sūtra speaking of an option where there is a distinguished fruit embraces prapatti in a general way alongside bhakti; there is therefore no objection. This also removes the doubt that prapatti cannot be different from bhakti merely because it includes contemplation of three aspects similar to those found in bhakti. Where means with the same fruit are mutually alternative, the principle that an auxiliary follows the principal fruit applies. Just as distinct upāsanās having equal fruits are optional, bhakti and prapatti too are optional in accordance with that principle. And just as upāsanā has subordinate varieties because the Lord meditated upon is qualified by different attributes, prapatti has subordinate varieties because the One surrendered to is presented under differing attributes through the Śaraṇya and other mantras. **[Text cut in transcript.]**
-
-**Mūlam**
-
-These special varieties are to be understood accordingly. Just as salutation is divided into verbal, bodily, and mental forms, descriptions of prapatti in such forms are made according to whichever external expression is placed in the foreground. **[Reconstructed from context.]**
-
-**Sāraprakāśikā**
-
-“Are to be understood” is the sense. One might object that this would conflict with the words of teachers who speak of prapatti as divided into verbal, bodily, and mental forms. The answer is that the verbal and bodily acts were so described only because they indicate and complete the mental prapatti; they are not separate independent means. Under this understanding there is no conflict in purport. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The verbal, bodily, and similar descriptions do not constitute distinct kinds of prapatti. They arise merely from placing one or another expression in the foreground. The three forms therefore do not contradict the fact that prapatti itself is fundamentally mental. **[Text cut in transcript.]**
-
-**Mūlam**
-
-Just as a salutation is complete when its three modes are united, so too the statements of the teachers that describe prapatti through verbal and bodily acts are to be understood as outflows or expressions of the mental prapatti that constitutes the act in its proper fullness. In every case the fruit follows according to the actual qualification and intention. We have already explained this point.
-
-“Standing faithfully in the station in which one has been placed ...” **[The next verse begins; transcript crosses the page break.]**
-
-**Sāraprakāśikā**
-
-Even in the illustration of salutation, each of the three modes may separately generate pleasure; nevertheless, in the principal case, someone who lacks understanding of the full *bharanyāsa* and is unable to perform it cannot infer that the external modes alone are independent producers of the fruit. Scriptural statements and the teachings of the ācāryas show that these are related as expressions of the complete act. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The purport of those who speak of three modes is therefore that prapatti is itself a particular mental vidyā. If one asks how a verbal declaration can nevertheless be connected with the fruit, the answer is that even where words are uttered, the operative surrender is mental; the verbal formulation merely makes the inner resolve clear and communicates that resolve to Bhagavān. **[Text cut in transcript.]**
-
-**Sāraprakāśikā**
-
-The statement concerning separate external forms is fulfilled even if it merely refers to a complete act of surrender and does not make each one an independent means.
-
-The text now says that those who understand how the karmas, knowledge, and bhakti appropriate to their respective varṇas and āśramas function as ways of pleasing Bhagavān thereby become true brāhmaṇas in the sense celebrated by scripture and tradition. Thus texts say that one who sees reality, worships Nārāyaṇa - the eternal Vāsudeva, source of the universe - is known as a brāhmaṇa. The verse beginning “Standing in the station in which one has been placed” is to this effect. “The station in which one has been placed” means the qualification that, in each person, has become fixed in the form of brahmacarya or another āśrama together with the corresponding varṇa. “Standing” means remaining in it as something obligatory. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Thus all statements of verbal and other modes finally point to prapatti as mental. Having explained in this way the upāya-status of karma-yoga and the rest, the author gathers the teaching on qualification into a verse beginning “Standing in the station ...” The verse concerns the performance of obligatory, occasional, and permitted desired actions according to the conditions of one's varṇa and āśrama. **[Text cut in transcript.]**
-
-**Mūlam**
-
-“... the action appropriate to that station, together with the knowledge sought out as good by straight and discriminating understanding, and the bhakti bestowed by those who possess the inward eye ...” **[Verse text partially damaged.]**
-
-**Sāraprakāśikā**
-
-“Karma” means the karma-yoga consisting of tapas, pilgrimage, and the other practices appropriate to one's own varṇa and āśrama. *Mati* means understanding or intellect; “by straight understanding” means by subtle and correct discrimination. “Sought out as good” means examined as to what is wholesome and unwholesome and then accepted as the proper course. “Knowledge” means the jñāna-yoga described in the verse, “Karma-yoga consists of tapas, pilgrimage, gift, sacrifice, and similar service; jñāna-yoga is the pure establishment in the self by those whose inner faculty has been mastered.”
-
-“Bestowing” means loving or favoring. “The inward eye” means knowledge; hence “those who possess the inward eye that bestows” are those whose knowledge has assumed the form of love. “United bhakti” means the bhakti that has become one-pointed and accepted as one's own, in accordance with the definition, “Bhakti is loving repeated contemplation.” **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The karma-yoga meant here is that consisting of the prescribed duties of one's varṇa and āśrama. “By straight understanding” means through discriminating intelligence. “Sought as good” means sought out and accepted as the proper course. Jñāna-yoga is that described in the verse defining karma-yoga and jñāna-yoga, and “bestowing” refers to the bhakti-yoga that arises from them. **[Text cut in transcript.]**
-
-**Mūlam**
-
-“... and, for those who hurry and possess none of these, He by His grace gives the fruit that very day.” **[Verse continuation reconstructed from the transcript.]**
-
-**Sāraprakāśikā**
-
-“Possessing none” means lacking even one of the complete, fully equipped disciplines of karma-yoga, jñāna-yoga, and bhakti-yoga. “Those who hurry” are those who cannot endure delay. “That day” means at the time fixed by the surrenderer's resolve. “The means that gives the fruit” is *bharanyāsa*, which is taught as removing every obstacle: “Whatever desired object cannot be achieved by other means, whatever a seeker of mokṣa cannot attain by Sāṅkhya, Yoga, or bhakti, that is attained by nyāsa alone, O great sage. By it the supreme abode is attained, from which the ascetic does not return; by it alone the Supreme Self, the Puruṣottama, is reached.”
-
-Those who know this are the true brāhmaṇas, in the sense of the traditional statement that even persons not born as Śūdras but devoted to Bhagavān are remembered as *vipras* and Bhāgavatas by virtue of their qualities. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-For those who lack the three disciplines and whose desire for mokṣa is intense, Bhagavān, moved by compassion, grants the fruit at the time specified in their own resolve when they petition Him, “You alone become my means.” Those who understand this mode of His fruit-giving are the true knowers. **[Text cut in transcript.]**
-
-**Mūlam**
-
-“... those who know this are indeed the brāhmaṇas.” [16]
-
-Karma, knowledge, upāsanā, and the act of seeking refuge are established as good paths in the procedure for attaining liberation. Some operate through an intervening means and one operates directly. The wise delight in the concluding words of the Charioteer who is Himself the refuge, having understood the distinct greatness of these paths and the differing forms in which one or two structures of mediation are combined in them. **[Verse reconstructed from the damaged mixed-script transcript.]**
-
-**Sāraprakāśikā**
-
-The restrictive particle in the preceding verse means: “they are the true brāhmaṇas - not others.” [16]
-
-The author now says that a correct understanding of the respective means and their objects produces an intense desire for *bharanyāsa*. Thus begins the passage “Karma, knowledge, and upāsanā ...” The wise understand karma-yoga, jñāna-yoga, bhakti-yoga, and the taking of refuge as the good paths taught for release. The first three are arranged with intervening stages, whereas surrender can function without such an intervening discipline. Their structures and greatness therefore differ. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-This division and explanation of the means is given in order to turn the *akiñcana* - the one without another adequate means - toward prapatti through freedom from reliance on other means. **[Text cut in transcript.]**
-
-**Sāraprakāśikā**
-
-The construction is: the wise delight in the final words of the Charioteer who is the refuge. “In the procedure for liberation” refers to śāstric passages teaching mediate means such as: “Brāhmaṇas seek to know Him through Vedic recitation, sacrifice, gift, and austerity”; “He who knows knowledge and ignorance together crosses death through ignorance and attains immortality through knowledge”; “Even though he sacrificed many sacrifices ... relying on knowledge”; and “Janaka and others attained perfection through action alone.” It also includes texts that teach a direct means, such as “Having known Him, one is freed from the mouth of death,” “The knower of Brahman attains the Highest,” and “Desiring liberation, I take refuge.”
-
-“Karma” means karma-yoga; “knowledge,” jñāna-yoga; “upāsanā,” bhakti-yoga; and “seeking refuge,” prapatti. These are “established” because they stand as the means taught by scripture; they are “good paths,” proper roads to mokṣa. **[Text cut in transcript.]**
-
-**Mūlam**
-
-“... endowed with distinct greatness through the conjunction of one or two forms.” **[Continuation of the verse.]**
-
-**Sāraprakāśikā**
-
-The two relevant “forms” are: (1) being a means to another means, and (2) being a means to the final goal. In karma-yoga and jñāna-yoga there is greatness insofar as they serve as means to bhakti, which is itself the immediate means. Bhakti-yoga has the distinct greatness of being a means directly to the final human goal. Bharanyāsa has both forms: it can produce the final goal and can also produce another required means such as bhakti. Hence it is endowed with a special greatness arising from the conjunction of both structures.
-
-Thus one should understand the mutual differences among these means and their progressively increasing power. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“Karma and knowledge” possess the greatness derived from one structure, namely functioning through an intervening means. Bhakti has an independent character through its direct relation to the goal. Prapatti possesses both forms and therefore both independence and greatness. “These” means these several upāyas. After discerning that bhakti and the preceding disciplines are heavy, demanding, and unsuited to one's own qualification, while prapatti has the opposite characteristics, the wise choose accordingly. **[Text cut in transcript.]**
-
-**Mūlam**
-
-“... they delight in the final words of the Charioteer who is the refuge.”
-
-Thus ends the Ninth Section, the *Upāya-vibhāga-adhikāra* (Section on the Division of the Means), in the *Śrīmad Rahasya Traya Sāra* composed by Śrī Veṅkaṭanātha, the Lion among Poets and Dialecticians and independent master of every discipline.
-
-Salutations to Śrī Nigamānta Mahādeśika.
-
-**Sāraprakāśikāsaṅgraha**
-
-“The wise” means those endowed with the comprehensive discernment that recognizes such matters as inability to tolerate delay. “The final words of the Charioteer who is the refuge” means the Carama-śloka. In those words they delight. Thus the verse beginning “Karma and knowledge” gathers these meanings. [13]
-
-Thus ends the Ninth Section, the *Upāya-vibhāga-adhikāra*, in the *Śrī Sāraprakāśikāsaṅgraha*.
-
----
-</details>
-
 <details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
-
-**Ninth Adhikāra — Upāya-vibhāgādhikāra**
-**The Section on the Division of the Means**
-
-**Śrīyai namaḥ. Śrīnivāsāya namaḥ. Śrīmate Rāmānujāya namaḥ. Śrīmate Nigamānta Mahādeśikāya namaḥ.**
-
-**Opening kārikā**
-
-**Sanskrit mūlam [the printed reading is damaged in places; normalized from the legible text]:**
-
-> उपायस्य प्राप्तेरुपनिषदधीतः स भगवान्  
-> प्रपत्त्यै तस्योक्तेः प्रपदननिधिध्यासनगती ।  
-> तदारोहः पुंसः सुकृतपरिपाकेन महता  
-> निदानं तत्रापि स्वयमखिलनिर्माणनिपुणः ॥ २२ ॥
-
-**Translation:** Bhagavān, taught by the Upaniṣads, is the already-established means for attaining the goal. For gaining His gracious favor, scripture teaches the two courses of *prapadana* (self-surrender) and *nididhyāsana* (sustained contemplative worship). A person's entrance into either of these comes through a great maturation of merit; and even there, the ultimate cause is He Himself, who is supremely skilled in fashioning all things.
-
-**Introduction**
-
-In the preceding adhikāra it was established that the mumukṣus are of two kinds and that they are respectively the followers of prapatti with an intervening means (*sad-vāraka-prapatti-niṣṭha*) and direct prapatti (*advāraka-prapatti-niṣṭha*). Once one has spoken in this way of prapatti with and without an intervening means as two disciplines producing mokṣa, it becomes necessary to divide and examine those means carefully. Accordingly, this adhikāra explains that *upāya* is of two kinds, *siddhopāya* and *sādhyopāya*; that the siddhopāya is Śrīyaḥpati, the Lord of Śrī, who is all-powerful, foremost, and tender toward those who take refuge; that the sādhyopāyas by which this Protector of the surrendered is made gracious toward the seeker are bhakti, which is prapatti with an intervening discipline, and bhara-nyāsa, which is direct prapatti; that entrance into either of these two follows from the maturation of merit; and that the first cause even of such maturation is the Lord Himself, the primordial cause of the entire universe.
-
-The first pāda of the kārikā establishes the Lord as the *siddhopāya*. The term *Bhagavān* indicates that this is already well known. He is opposed to all that is blameworthy and is the repository of all auspicious qualities, and He has openly undertaken the vow of protecting those who seek refuge.
-
-The tradition cites declarations such as the following.
-
-**Sanskrit mūlam — Rāmāyaṇa [normalized]:**
-
-> अनृतं नोक्तपूर्वं मे न च वक्ष्ये कदाचन ।
-
-**Translation:** I have never before spoken an untruth, nor shall I ever speak one.
-
-**Sanskrit mūlam — Rāmāyaṇa [normalized from the damaged quotation]:**
-
-> अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम् ।  
-> न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः ॥
-
-**Translation:** I may abandon even my own life, or you, O Sītā, together with Lakṣmaṇa; but I will not abandon a promise once solemnly made—especially one made to Brāhmaṇas.
-
-**Sanskrit mūlam:**
-
-> मित्रभावेन सम्प्राप्तं न त्यजेयं कथंचन ।
-
-**Translation:** One who has approached me in the spirit of friendship I will never abandon in any way.
-
-**Sanskrit mūlam:**
-
-> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ।
-
-**Translation:** I grant fearlessness from all beings; this is my vow.
-
-**Sanskrit mūlam — Bhagavad-gītā 18.66:**
-
-> सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥
-
-**Translation:** I shall release you from all sins; do not grieve.
-
-Such statements make His self-assumed commitment to protection well known. The word *Bhagavān* is therefore appropriate to one possessed of the qualities required by the title *śaraṇāgata-vatsala*, one who has tender love for those who surrender.
-
-That He is the siddhopāya is not merely inferred; it is taught in the Upaniṣads. Hence the kārikā says that He is *upaniṣad-adhīta*, “read in the Upaniṣads.” Among the cited texts are:
-
-**Sanskrit mūlam:**
-
-> अमृतस्यैष सेतुः ।
-
-**Translation:** He is the bridge to immortality.
-
-**Sanskrit mūlam:**
-
-> यमेवैष वृणुते तेन लभ्यः ।
-
-**Translation:** He is attained by that very one whom He chooses.
-
-**Sanskrit mūlam [reading normalized]:**
-
-> धातुः प्रसादान्महिमानमात्मनः ।
-
-**Translation:** Through the grace of the Creator one beholds the greatness of the Self.
-
-The point is that when the bondage produced by all karma is destroyed by His favor and He is directly realized, the result is the bliss of release. Thus these and similar Upaniṣadic sentences teach that the Supreme Lord Himself is the siddhopāya.
-
-Yet a question arises. If this established means is omnipotent, an ocean of compassion, and firmly vowed to protect conscious beings, why does He not simply bestow His grace upon all embodied selves? The answer is that the individual has, through beginningless births, become subject to the senses and has repeatedly transgressed the scriptural injunctions and prohibitions. He has thereby become the recipient of the Lord's displeasure, yet has not performed what is required to appease that displeasure and make Him gracious.
-
-Hence the text cites:
-
-**Sanskrit mūlam [normalized]:**
-
-> तावदार्तिस्तथा वाञ्छा तावन्मोहस्तथा सुखम् ।  
-> यावन्न याति शरणं त्वामशेषाघनाशनम् ॥
-
-**Translation:** Distress lasts until then; desire lasts until then; delusion and the lack of true happiness last until then—until one takes refuge in You, the destroyer of every sin.
-
-For the sake of winning the Lord's graciousness, therefore, a person must perform one of the two sādhyopāyas, *prapadana* or *nididhyāsana*. In the variant reading *gatī*, the word *gati* also means “means.” Scripture teaches both courses. Examples cited for contemplative worship and surrender include the following.
-
-**Sanskrit mūlam [normalized]:**
-
-> ॐ इत्यात्मानं ध्यायथ ।
-
-**Translation:** Meditate upon the Supreme Self with “Oṃ.”
-
-**Sanskrit mūlam [normalized]:**
-
-> ॐ इत्यात्मानं युञ्जीत ।
-
-**Translation:** With “Oṃ,” one should yoke, that is, offer and concentrate, the self upon the Supreme Self.
-
-**Sanskrit mūlam:**
-
-> तमेवाद्यं पुरुषं प्रपद्येत ।
-
-**Translation:** One should take refuge in that primordial Person alone.
-
-**Sanskrit mūlam:**
-
-> तमेव शरणं व्रजेत् ।
-
-**Translation:** One should go to Him alone as refuge.
-
-**Sanskrit mūlam — Muṇḍaka Upaniṣad 2.2.8:**
-
-> क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥
-
-**Translation:** When that Supreme who is both higher and lower is seen, his karmas are destroyed.
-
-**Sanskrit mūlam:**
-
-> तमेवं विदित्वातिमृत्युमेति ।
-
-**Translation:** Knowing Him thus, one crosses beyond death.
-
-**Sanskrit mūlam — Śvetāśvatara Upaniṣad 6.18 [relevant phrase]:**
-
-> मुमुक्षुर्वै शरणमहं प्रपद्ये ।
-
-**Translation:** Desiring liberation, I indeed take refuge.
-
-**Sanskrit mūlam — Bhagavad-gītā 18.58:**
-
-> मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि ॥
-
-**Translation:** Fixing your mind on Me, you shall cross all difficulties through My grace.
-
-From such texts it is established that the individual must perform either bhakti or prapatti. If the Lord alone is the siddhopāya, and if His causeless compassion is sufficient, why are these sādhyopāyas required at all? They are required so that the Lord is not open to the faults of partiality and cruelty. By adopting the means ordained by Him, the soul becomes a proper recipient of the grace that was always present in Him.
-
-Here *nididhyāsana* denotes the Brahmavidyā-form meditation that includes the disciplines of karma-yoga and jñāna-yoga. Some commentators take *gati* as denoting knowledge. Since the present adhikāra itself will establish that the sādhyopāya is a special form of knowledge, that interpretation is not objectionable. It also follows that karma-yoga, which is action rather than knowledge, is not by itself the immediate saving means, though it is an indispensable auxiliary.
-
-The principal function of bhakti and prapatti is to remove the obstruction to attainment and to cause the Lord's favor to become effective for the aspirant. They are therefore means to His graciousness. The Lord Himself alone is the primary means to the attainment of the Lord; this is the central siddhānta.
-
-A further question arises: if Śrīyaḥpati is thus pledged to protect and the two paths shown by Him are available, why does not every conscious being enter one of them? Because such entrance requires the ripening of a great merit. As it is said of Rāma, “By even some single service rendered somehow, He becomes pleased.” Even a small, accidental merit may mature into the Lord's gracious glance, sattvic association, approach to a true ācārya, and finally the performance of a sādhyopāya. And the Lord Himself is the root cause even of that merit.
-
-Before creation all conscious beings were in the subtle condition, without operative bodies and senses. Out of supreme compassion He supplied bodies and organs, made His commands known through the injunctions and prohibitions of scripture, and arranged for saintly persons to be present upon the earth in every age to teach those commands. The possession of body and organs, which is itself given by the Lord, makes the performance of a sādhyopāya possible. Therefore He is *akhila-nirmāṇa-nipuṇa*, “skilled in the fashioning of all.” With extraordinary skill He makes the same body-and-organ complex serve two functions: according to prior karma it enables the experience of pleasure and pain, and at the same time it provides the instruments needed for attaining the Lord. Thus, through His gracious glance at the proper time, sattvic companionship, the attainment of a true ācārya, knowledge of the siddhopāya, and adoption of one of the sādhyopāyas, He Himself brings the soul to Himself. Śrīyaḥpati is therefore the principal cause of mokṣa-attainment.
-
-**The Nature of Upāya and Upeya**
-
-What is the means that these two classes—the sad-vāraka and advāraka followers—must perform? Since the question asks for what is *kartavya*, “to be done,” it concerns the sādhyopāya. It is a particular expansion or manifestation of knowledge. The scriptural statement “mokṣa is through knowledge” points to this fact.
-
-What, then, is the attainable goal produced by such a means? That too is a particular expansion of knowledge. Yet the knowledge constituting the means and the knowledge constituting the goal are not identical. Their differences are now explained.
-
-The special manifestation of knowledge that functions as the *upāya* depends upon the internal organ and senses; it is enjoined by scripture; and its object is Brahman endowed with the essential defining characteristics such as truth, knowledge, infinitude, bliss, and freedom from impurity, together with those auspicious qualities and the divine auspicious form that are specifically prescribed in the particular Brahmavidyā being practiced.
-
-The special manifestation of knowledge that constitutes the *upeya*, by contrast, is independent of the mind and senses; it arises naturally when the obstruction has been removed; and it has as its object the fully manifest Brahman, complete with all auspicious qualities, both vibhūtis, divine form, majesty, and everything else belonging to Him.
-
-Thus the knowledge of the means and the knowledge of the goal differ in three respects. First, the former requires mind and senses, whereas the latter does not. Second, the former must be produced in the mode enjoined by scripture, whereas the latter does not stand in need of a new injunction: when the obstruction is destroyed it manifests by itself. Third, the former takes Brahman under the limited configuration specified in the particular vidyā being practiced, while the latter directly experiences the plenitude of Brahman in the entirety of His auspicious nature.
-
-The spontaneous manifestation of the liberated soul's knowledge is illustrated by a statement from the Viṣṇudharma.
-
-**Sanskrit mūlam [normalized from the damaged print]:**
-
-> यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः ।  
-> दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥
-
-**Translation:** Just as the radiance of a jewel is not newly produced when its dirt is washed away, so knowledge is not newly produced in the self when its defects are removed.
-
-The light was there already; impurity merely covered its manifestation. Likewise, when the defect born of connection with prakṛti disappears, the soul's knowledge does not have to be manufactured anew—it manifests naturally.
-
-The distinction can also be put this way: the upāya-knowledge has Brahman as its object under the five essential defining attributes and the specifically enjoined qualities of the relevant vidyā. Upeya-knowledge, however, has as its object the complete Brahman endowed with all auspicious qualities, both realms, sovereignty, divine form, and every perfection.
-
-The author therefore gives a kārikā in order to settle the point precisely.
-
-**Sanskrit mūlam [page damaged; cautious normalization]:**
-
-> उपासितगुणादेः प्राप्यत्वेऽप्यबहिष्क्रिया ।  
-> सा तत्तन्नयग्राह्या नाकारान्तरवर्जनम् ॥ २३ ॥
-
-**Translation:** Even in the state of attainment, the qualities and other features under which Brahman was meditated upon are not excluded. The relevant scriptural reasoning is to be understood as establishing their continued presence, not as excluding His other modes and attributes.
-
-The Upaniṣadic statement, “As a person purposes in this world, so does he become after departing from here,” does not mean that the attained Brahman is restricted only to those qualities contemplated in the particular meditation. Rather, it means that the qualities under which Brahman was meditated upon are certainly not absent in the attained state. One must not infer that His other auspicious attributes are absent.
-
-If one were to say that the Lord possesses for each liberated soul only the attributes specifically contemplated by that soul, one would have to admit that fully endowed Brahman appears differently and incompletely to different liberated persons. That would amount to a contraction of knowledge even in release and would contradict the Upaniṣadic and sūtra teachings that one's own nature becomes fully manifest. It would also conflict with such texts as the following.
-
-**Sanskrit mūlam — Taittirīya Upaniṣad 2.1.1:**
-
-> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ॥
-
-**Translation:** He enjoys all desirable things together with the all-knowing Brahman.
-
-**Sanskrit mūlam [normalized]:**
-
-> निरञ्जनः परमं साम्यमुपैति ।
-
-**Translation:** Free from stain, he attains supreme similarity.
-
-Accordingly, whatever qualities of Brahman were meditated upon remain present and are experienced at attainment; but it does not follow that His other auspicious qualities are absent, nor that the liberated one fails to experience them.
-
-**Bhagavān as Both Upāya and Upeya**
-
-Even though the attained state consists in the full experience of Brahman, kainkarya is also taught as the principal fruit. How does service fit into the manifestation of knowledge that constitutes the goal? The answer is that the full experience of Brahman becomes a continuous current. The joy produced by that experience overflows to such a degree that the liberated self cannot remain without serving the Supreme Person. Thus the very special manifestation of knowledge naturally issues in kainkarya. Service is therefore also the upeya. This is why the author of the Śrībhāṣya says in the Śaraṇāgati-gadya that the supreme fruit is eternal kainkarya.
-
-The Lord is both means and end in the following senses. As the object of the knowledge constituting the sādhyopāya, He is the one who grants the fruit; in this aspect He has *upāyatva*. As the object of the knowledge constituting attainment, He is the supreme enjoyand, and through that enjoyment the stream of kainkarya arises; in this aspect He has *upeyatva*.
-
-The Lord's upāyatva applies equally to both classes, the direct prapanna and the one who follows prapatti through bhakti. In the case of the direct prapanna He stands in the very place of bhakti-yoga, without dependence upon some other saving discipline, and grants the fruit. Direct prapatti does not use bhakti-yoga as an intervening means; rather, the Lord Himself occupies that place and quickly grants release.
-
-Nor should it be thought that in the case of the sad-vāraka prapanna the Lord, though called siddhopāya, has nothing to do because bhakti-yoga is the sādhyopāya. There too He remains indispensable. Throughout the long sequence of duties extending from karma-yoga and jñāna-yoga to the completion of meditation, whenever the aspirant confronts tasks beyond his power, the Lord—made favorable through prapatti—stands in the place of the means, removes the sins that would have arisen from failure to perform those difficult duties, produces an increase of sattva and ever greater expansions of knowledge, brings the upāsanā to completion, and thereby causes the sādhyopāya called bhakti to bear its fruit. Thus He is siddhopāya in both cases. In the direct path He occupies the place of bhakti itself and grants mokṣa swiftly; in the path of bhakti He supports and perfects every otherwise-difficult auxiliary until the meditation bears fruit.
-
-The term “and so forth” in the expression concerning the rise of sattva includes the successive enlargements of knowledge that follow from it.
-
-**Karma-yoga**
-
-The discussion now turns first to the disciplines auxiliary to upāsanā. What is karma-yoga?
-
-Once scriptural teaching has produced correct knowledge of the real nature of the individual self and the Supreme Self, karma-yoga is the disciplined performance, in the manner laid down by scripture, of such actions as are within one's capacity—together with daily (*nitya*) and occasional (*naimittika*) duties, and even optional (*kāmya*) acts when they are done without attachment to their fruits, without the notion of autonomous agency or possessiveness, and with the proper resolve regarding their performance.
-
-Scripturally enjoined actions are broadly of three kinds: kāmya, nitya, and naimittika. A mumukṣu has no need for kāmya actions as means to their ordinary results such as heaven. Yet if such an act is performed without desire for its specific fruit, no fault arises; and if it is not performed, there is likewise no omission-fault. Hence it is not intrinsically required for the mumukṣu. Nitya acts, however, must be performed regularly, because omission produces *pratyavāya*. Naimittika acts are to be performed when their respective occasions arise. Nitya and naimittika duties are therefore never to be abandoned. The expression “together with nitya and naimittika acts” is intended especially to emphasize their obligatory character.
-
-Among the distinct forms of karma-yoga are worship of the gods, austerity, pilgrimage to sacred waters, gifts, sacrifice, and related practices. The Bhagavad-gītā speaks of these beginning with:
-
-**Sanskrit mūlam — Bhagavad-gītā 4.25:**
-
-> दैवमेवापरे यज्ञं योगिनः पर्युपासते ।  
-> ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोपजुह्वति ॥
-
-**Translation:** Some yogins worship sacrifice directed to the gods; others offer sacrifice itself by sacrifice into the fire that is Brahman.
-
-The succeeding verses speak of some sacrificing the senses in the fires of restraint, others sacrificing sense-objects into the fires of the senses, and still others practicing various disciplines. The series is gathered together by the later statement that “many kinds of sacrifices are spread before Brahman.” In the *Gītārtha-saṅgraha* the same purport is condensed in the statement that karma-yoga consists of austerity, pilgrimage, gift, sacrifice, and the like.
-
-Karma-yoga may serve self-realization either through jñāna-yoga or, for another class of aspirants, directly through the eight-limbed discipline of yoga. This is comparable to prapatti, which can operate through bhakti-yoga or, for another adhikārin, directly. The text deliberately says “for different adhikārins,” because it is not asserting that the very same person must necessarily pass through both arrangements.
-
-The eightfold yoga mentioned here includes yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, and samādhi. Through it karma-yoga can itself become a direct means to vision of the self; for another, karma-yoga first produces the fitness for jñāna-yoga and jñāna-yoga then leads to self-realization.
-
-The Bhagavad-gītā teaches this distinction. It says:
-
-**Sanskrit mūlam — Bhagavad-gītā 5.2:**
-
-> संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।  
-> तयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥
-
-**Translation:** Renunciation of action and karma-yoga both produce the highest good; but of the two, karma-yoga is superior to renunciation of action.
-
-It further says:
-
-**Sanskrit mūlam — Bhagavad-gītā 5.4–5:**
-
-> सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।  
-> एकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ॥
-
-**Translation:** Children, not the wise, speak of Sāṃkhya and Yoga as separate. One who is properly established in either gains the fruit of both.
-
-And again:
-
-**Sanskrit mūlam — Bhagavad-gītā 5.6:**
-
-> संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।  
-> योगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति ॥
-
-**Translation:** But renunciation, O mighty-armed one, is difficult to attain without yoga; the sage joined to yoga reaches Brahman before long.
-
-Thus jñāna-yoga is difficult without the prior support of karma-yoga and may require a long time, while karma-yoga, for a qualified aspirant, can itself readily bring about self-realization.
-
-That karma-yoga can directly bear such fruit is also taught by:
-
-**Sanskrit mūlam — Bhagavad-gītā 18.46:**
-
-> यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् ।  
-> स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥
-
-**Translation:** From whom all beings proceed and by whom all this is pervaded—worshiping Him through one's own duty, a person attains perfection.
-
-Here “perfection” is the direct realization of one's own self, which serves as an auxiliary to Brahman-experience.
-
-The Gītā also describes the vision produced by such discipline:
-
-**Sanskrit mūlam — Bhagavad-gītā 6.29:**
-
-> सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।  
-> ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥
-
-**Translation:** The self disciplined by yoga, seeing equally everywhere, beholds the Self in all beings and all beings in the Self.
-
-By seeing that all individual selves, in their essential nature apart from prakṛti, are of the same conscious kind, one attains direct knowledge of the self. Numerous statements establish karma-yoga as an aid to such realization:
-
-**Sanskrit mūlam [traditional verse, normalized]:**
-
-> क्षयान्ति कर्मभिः पापे ततो ज्ञानं प्रवर्तते ।
-
-**Translation:** When sin has been destroyed by the performance of duties, knowledge then arises.
-
-**Sanskrit mūlam [normalized]:**
-
-> क्षयः पापस्य कर्माणि ज्ञानं तु परमा गतिः ।
-
-**Translation:** Actions bring about the destruction of sin; knowledge, however, is the supreme course.
-
-**Sanskrit mūlam — Bhagavad-gītā 4.33:**
-
-> सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते ॥
-
-**Translation:** Every action without exception, O Pārtha, finds its culmination in knowledge.
-
-And the Upaniṣadic statement:
-
-**Sanskrit mūlam — Īśā Upaniṣad 11:**
-
-> अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते ॥
-
-**Translation:** Crossing death through avidyā [here, prescribed action], one attains immortality through vidyā [knowledge].
-
-Thus obligatory action purifies the inner organ and destroys the sin that obstructs knowledge; jñāna-yoga then leads to the next stage.
-
-**Jñāna-yoga**
-
-What is jñāna-yoga? When karma-yoga has produced mastery over the inner organ—that is, mastery over mind and senses—the aspirant repeatedly contemplates the true nature of the individual self. That self is different from prakṛti and its products; it is the body of the Lord and therefore a mode and attribute of Him; it is supported by Him, controlled by Him, and exists wholly for Him as His śeṣa.
-
-The first result of karma-yoga is control of the inner organ. Control of the mind implies the control of all the senses. This is the purport of the Gītā's teaching that the wisdom of the one whose senses are brought under control becomes firmly established.
-
-The contemplation proper to jñāna-yoga is continuous reflection on one's own self. When the object of contemplation is the Supreme Lord, that is bhakti-yoga rather than jñāna-yoga. In contemplating the self one reflects, first, that it is altogether different from prakṛti—the body, senses, and other material constituents—and that it is pure, conscious, blissful, and free from intrinsic impurity. In this way one removes the false notion that the self is an independent material entity.
-
-Second, one reflects that the self is the body of the Supreme Lord and therefore His mode or qualifying attribute. The manner in which every individual self is the Lord's body was already explained at length in the Pradhāna-pratitantra-adhikāra. The self is eternally supported by the Lord, ruled by Him, and exists solely for His purpose. This is expressed through the notions of *ādheyatva*, *vidheyatva*, and *śeṣatva*.
-
-Yāmunācārya gives this same teaching in the *Gītārtha-saṅgraha*: jñāna-yoga is the steady placing of the mind, purified and brought under mastery, upon one's own pure self. In the preceding discussion, karma-yoga was said to remove the faults born of rajas and tamas and thereby produce an increase of sattva; now the way in which jñāna-yoga leads onward to bhakti-yoga is explained.
-
-By karma-yoga and jñāna-yoga, through the form of yoga appropriate to the aspirant, direct realization of the self arises. From that realization comes detachment from the pleasures of external objects. The happiness of self-realization itself is so attractive that it withdraws the mind from such lesser enjoyments. Yet if the aspirant were to remain absorbed merely in that joy, he could become attached to kaivalya, the isolated enjoyment of the self. Therefore self-realization must become a means to a still higher aspiration: the experience of the Supreme Person, the highest puruṣārtha.
-
-The text uses an illustration. Suppose a precious jewel is tied inside a bundle. Seeing the bundle itself first becomes the means by which one discovers the incomparable gem hidden within; once the gem is known, attention is drawn away from all lesser objects toward it. In the same way, the direct vision of the individual self—which is the body of the indwelling Lord—becomes useful for realizing the Antaryāmin who abides within it. The sight of the self raises the aspirant into the class qualified for bhakti-yoga.
-
-Thus realization of the self, while producing detachment from what is opposed to God-realization, generates special eagerness for the Lord who is the indwelling Self of that self. This is why the author says that self-realization serves as an entry into bhakti-yoga.
-
-The *Gītārtha-saṅgraha* also says that karma-yoga, jñāna-yoga and bhakti-yoga are all called “yoga” because each produces its result through concentrated inward discipline. The bhakti spoken of in that context includes the steady meditative state explained below; the wording is not intended to erase the distinctions among the stages.
-
-**Bhakti-yoga**
-
-What is bhakti-yoga? It is a special meditation consisting in unsurpassed love for Bhagavān, who is dependent on none, subject to none, and the śeṣin of all without Himself being the śeṣa of another; it has as its object His essential nature, qualities, divine auspicious form, and the rest.
-
-The term “unsurpassed” shows that the love involved is greater than the delight in self-realization taught in jñāna-yoga. The words “a special meditation” distinguish bhakti-yoga from occasional acts of praise, salutation, and the like. The meditation has as its object the Lord with His essential nature, auspicious qualities, divine form, vibhūtis, sovereignty, and the rest.
-
-Yāmunācārya states the same in the *Gītārtha-saṅgraha*: bhakti-yoga is the stable condition of meditation upon the Lord, with deep love and with an undivided mind that does not move toward other objects.
-
-**Sanskrit mūlam [traditional definition]:**
-
-> प्रीतिपूर्वमनुध्यानं भक्तिरित्यभिधीयते ।
-
-**Translation:** Repeated meditation preceded by love is called bhakti.
-
-Three descriptions are given of the Lord who is the object of bhakti. He is *ananya-niṣṭha*, resting upon no other support; *ananyādhīna*, subject to no other; and *ananya-śeṣa*, not existing for another as a subordinate. These meanings are also conveyed by the three portions of the Mūla-mantra. From *Nārāyaṇa* one understands that He is the support of all and Himself needs no support. From *namaḥ* one understands that all seek Him as their refuge while He is not dependent on another. From the praṇava one understands that all beings are His śeṣas and He is not the śeṣa of another.
-
-These descriptions of Bhagavān do not imply that the bhakti-yogin has no dependence or subordinate duties toward anyone else in an ordinary social sense. For example, the Mūla-mantra is itself to be recited as an auxiliary of the obligatory Sandhyā-vandana. Thus nitya duties remain obligatory for a bhakti-yogin; the point concerns the Lord's ontological independence and supremacy.
-
-The special meditation of bhakti is to be like an uninterrupted stream of oil—continuous, without the breaks characteristic of a stream of water. It is to become an unbroken succession of remembrance, allowing no alien remembrance to intervene. It is also to acquire a vividness equal to direct perception: the Lord's essential nature, divine auspicious form, qualities and majesty should stand forth in meditation as though He were visibly present before the eyes.
-
-This meditation must be practiced every day until the day of departure for the supreme abode. Through repeated practice it grows in intensity. Its increasing excellence may be explained either by the progressive removal of sin—“through dharma one casts off sin”—or by the ever more abundant bliss of worship itself. It is to be performed daily for the rest of life, as the relevant śruti indicates.
-
-The practice continues up to the final cognition at death. The word “special” in “special succession of knowledge” indicates that this is no ordinary thought-stream but a loving, intensified continuity of awareness.
-
-The necessity of continuing until the final thought is taught in the Gītā:
-
-**Sanskrit mūlam — Bhagavad-gītā 8.6:**
-
-> यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् ।  
-> तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥
-
-**Translation:** Whatever state one remembers when one abandons the body at the end, that very state one attains, O Kaunteya, having always been formed by that state.
-
-And:
-
-**Sanskrit mūlam — Bhagavad-gītā 8.5:**
-
-> अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् ।  
-> यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥
-
-**Translation:** He who departs, abandoning the body while remembering Me alone at the final time, attains My state; there is no doubt about this.
-
-Accordingly, the special meditation called bhakti is to be maintained until the last cognition.
-
----
-
-**Continuation — Upāya-vibhāgādhikāra**
-
-**The obligatory duties of the bhakti-yogin**
-
-Even one who has entered bhakti-yoga is not thereby released from the nitya and naimittika duties prescribed for his varṇa and āśrama. The statement that the special succession of knowledge constituting bhakti is the means to liberation does not authorize abandonment of those duties. The śāstra teaches that the prescribed āśrama-karmas cooperate with Brahma-vidyā and are not to be discarded. Their utility lies especially in removing the sins and the predominance of rajas and tamas which obstruct the increase of sattva. Just as weeds must be removed for a cultivated plant to flourish, the causes that oppose the rise of sattva must be removed if the clarity of knowledge required for bhakti is to grow. Thus the bhakti-yogin performs the prescribed nitya and naimittika rites, not as independent means to mokṣa, but as auxiliaries that support the expansion and steadiness of the knowledge involved in bhakti.
-
-Yāmunācārya expresses this mutual relation of the yogas and of obligatory worship in the *Gītārtha-saṅgraha*.
-
-**Sanskrit mūlam — *Gītārtha-saṅgraha* [reading restored where the scan is damaged]:**
-
-> भक्तियोगः परैकान्त्यप्रीत्याध्यानादिषु स्थितिः ।  
-> त्रयाणामपि योगानां त्रिभिरन्योन्यसङ्गमः ।  
-> नित्यनैमित्तिकानां च पराराधनरूपिणाम् ॥
-
-**Translation:** Bhakti-yoga is the abiding state of loving meditation upon the Supreme with exclusive devotion. The three yogas are mutually connected; and the nitya and naimittika duties, being forms of worship of the Supreme, stand as auxiliaries to them.
-
-The point is that karma-yoga, jñāna-yoga, and bhakti-yoga do not stand as wholly unrelated disciplines. The earlier disciplines purify and prepare the aspirant for the later one, while the daily and occasional duties continue in the form of service to the Lord. Their performance assists the growth of sattva and the removal of the rājasic and tāmasic impediments that obscure knowledge.
-
-**Bhakti-yoga can produce different fruits according to desire**
-
-The same general discipline of devotion can, according to the aspirant's desire, serve as the means to results other than mokṣa also. This is taught in the Gītā. The attainment of visible worldly prosperity through the prescribed means gives the aspirant confidence that the unseen result promised by śāstra—mokṣa—too will certainly follow from the prescribed discipline. Powers such as aṇimā and other forms of aiśvarya likewise arise according to the corresponding desire. Thus there is not a different bhakti in its basic structure for every fruit; the differentiation comes from the desired end and the object contemplated.
-
-**Sanskrit mūlam — Bhagavad-gītā 7.16–17:**
-
-> चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन ।  
-> आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ ॥  
-> तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
-
-**Translation:** Four kinds of virtuous people worship Me, O Arjuna: the distressed, the seeker of knowledge, the seeker of wealth, and the knower, O best of the Bharatas. Among them the knower, ever steadfast and devoted to Me alone, is distinguished.
-
-The *ārta* seeks relief from distress and the restoration of prosperity; the *jijñāsu* seeks knowledge of the self, freed from prakṛti; the *arthārthin* seeks forms of prosperity and lordship; and the *jñānin* seeks Bhagavān Himself, knowing Him as the Lord and himself as His śeṣa. The first three are concerned, in differing ways, with a desired result; the jñānin is exclusively fixed on the Lord. Therefore the Gītā calls him *nitya-yukta* and *eka-bhakta*—always joined to the Lord and devoted to Him alone. His devotion does not cease when a separate fruit is obtained, because the Lord Himself is the desired fruit.
-
-The same distinction is supported in the teaching attributed here to the *Anugītā*: the other devotees act with reference to desired fruits, whereas the enlightened devotee has no separate refuge or goal apart from Bhagavān and, being awakened to the truth, becomes fit for mokṣa. [The scan is damaged in this citation; the sense has been restored from the accompanying Kannada explanation.]
-
-The *ārta* and the *arthārthin* return to saṃsāra after the enjoyment of the fruits they seek and therefore are spoken of as liable to *cyavana*, a falling away from the attained condition. The *jijñāsu* may obtain the isolated enjoyment of the self, and though that state does not involve a return to saṃsāra in the same manner, it lacks the unsurpassed fullness of Brahman-experience. Hence even that is not the supreme end celebrated here. The jñānin who seeks the Lord Himself is consequently declared superior among the four.
-
-**Parabhakti, parajñāna, and paramabhakti**
-
-Since the devotion of the mokṣa-seeking jñānin is superior to devotion directed to lesser fruits, it is called **parabhakti**. The terms **parajñāna** and **paramabhakti**, however, designate two further states produced in the course of that bhakti-yoga. Bhakti remains the means; parajñāna and paramabhakti are progressive fruits and intensifications arising from it. The *Śaraṇāgati-gadya* likewise prays for the manifestation of parabhakti, parajñāna, and paramabhakti, showing that these names mark distinct stages.
-
-**The nature of parabhakti**
-
-Parabhakti is not merely the ordinary affection for Bhagavān that first arises through association with sāttvika persons and through hearing and reflection. Ordinary devotion creates taste for true knowledge and inclines one toward karma-yoga, jñāna-yoga, and finally the meditative discipline of bhakti. Parabhakti, by contrast, is that intense loving meditation in which there arises an insistent longing: “I must know Him; I must see Him directly.” Thus its distinguishing feature is not simple liking but an irresistible orientation toward direct realization of the Lord.
-
-The commentary cites a traditional statement to show that Bhagavān becomes known through a mind purified by righteous conduct and devotion.
-
-**Sanskrit mūlam [citation in the source; damaged portions restored contextually]:**
-
-> शुद्धभावं गतो भक्त्या शास्त्राद् वेद जनार्दनम् ।
-
-**Translation:** Having attained purity of disposition, through devotion and through the śāstra one comes to know Janārdana.
-
-The accompanying explanation says that one who does not regard prakṛti and its enjoyments as the supreme good, but practices dharma as worship of the Supreme, purifies the mind through karma-yoga and jñāna-yoga and thereby becomes capable of the bhakti that yields direct realization.
-
-Parabhakti therefore produces the fierce desire for sākṣātkāra. Arjuna's prayer to behold the divine form is cited as an illustration:
-
-**Sanskrit mūlam — Bhagavad-gītā 11.4:**
-
-> मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो ।  
-> योगेश्वर ततो मे त्वं दर्शयात्मानमव्ययम् ॥
-
-**Translation:** O Lord, if You think that I am capable of beholding it, then, O Lord of Yoga, show me Your imperishable form.
-
-The same longing is voiced by Nammāḻvār.
-
-**Tamil mūlam — *Tiruvāymoḻi* 8.1.1:**
-
-> தேவிமார் ஆவார் திருமகள் பூமி ஏவ மற்று அமரர் ஆட்செய்வார்  
-> மேவிய உலகம் மூன்று அவை ஆட்சி வேண்டு வேண்டு உருவம் நின் உருவம்  
-> பாவியேன் தன்னை அடுகின்ற கமலக் கண்ணது ஓர் பவள வாய் மணியே  
-> ஆவியே அமுதே அலை கடல் கடைந்த அப்பனே காணுமாறு அருளாய்.
-
-**Translation:** Śrī and Bhūmi are Your divine queens; the other immortals perform service at Your command. The three worlds are the realm over which You rule, and every form desired by Your devotees is Your form. O jewel with lotus eyes and coral-red mouth that overwhelms this sinner! O my life, my nectar, Father who churned the billowing ocean—grant me the means to behold You.
-
-The commentary explains the pāsuram word by word. Śrī and Bhūmi are His consorts; the nityasūris stand ready to serve His command; the three worlds are under His rule; all the divine forms assumed according to the needs of devotees are His. His lotus-eyes, coral mouth, gem-like beauty, life-giving presence, nectar-like enjoyability, and the compassion displayed in the churning of the Milk Ocean intensify the āḻvār's longing until it becomes the cry: “Grant me sight of You.” This is the character of parabhakti: the desire for direct vision becomes impossible to suppress.
-
-Another pāsuram is brought in to show the same longing continuing until the body itself seems unable to endure delay.
-
-**Tamil mūlam — *Tiruvāymoḻi* 6.9.4 [reading restored from the cited verse]:**
-
-> [The scan quotes the pāsuram beginning with the body growing frail and the prayer for a single day of vision. The exact reading is damaged in this copy; the translation below follows the commentary's explicit explanation.]
-
-**Translation:** “This body is becoming weak and its limbs are failing. O Lord who granted me Your sacred feet, the devas who dwell in heaven may go on serving You; but grant me at least one day on which I may behold You directly.”
-
-[**Textual note:** The printed Kannada transcription of this *Tiruvāymoḻi* citation is badly damaged. I have therefore preserved the source's meaning but marked the mūlam as uncertain rather than silently inventing a Tamil reading.]
-
-**The nature of parajñāna**
-
-When this intense longing of parabhakti is met by the Lord's grace, He manifests Himself to the devotee. The direct and exceedingly vivid realization of Bhagavān that then arises is called **parajñāna**. It is a sākṣātkāra granted by divine favor in response to the devotee's longing. Yet this manifestation is still suited to the aspirant's present stage; it comes when the Lord grants it and is not yet the unbroken, permanent experience belonging to the liberated state.
-
-For that reason the commentary distinguishes this vision from the final, utterly complete Brahman-experience of mokṣa. It is truly direct and extraordinarily full, and therefore may be called a “complete vision” relative to the aspirant's former meditative state; nevertheless it is not yet the uninterrupted and all-comprehensive experience of the liberated soul.
-
-**The nature of paramabhakti**
-
-From parajñāna arises a still more intense state. Having directly seen Bhagavān, the devotee can no longer bear even a momentary interruption of that sight. The fear of losing the experience and the burning desire that it never cease is called **paramabhakti**. In this condition the aspirant's longing becomes so extreme that separation is intolerable.
-
-The source illustrates this condition by the language of the Āḻvārs: after having once tasted direct experience, they cry out for the Lord to appear again and refuse to be consoled by anything less. The Lord, who has already bound Himself by compassion to protect such a devotee, is thereby urged to consummate the devotee's longing. The devotee in turn, unable to endure delay, places even the Lord's own promises, His relationship with Śrī, and His compassion before Him as grounds for immediate grace.
-
-A summary verse gives the three stages:
-
-**Sanskrit mūlam [reading restored from the printed citation]:**
-
-> परभक्तिः पुरादृष्टप्रत्यक्षाभिनिवेशनम् ।  
-> परज्ञानं तु तस्यैव साक्षात्कारः परिस्फुटः ।  
-> पुनस्तद्विश्लेषभीरुत्वं परमाभक्तिरुच्यते ॥
-
-**Translation:** Parabhakti is the intense longing for direct perception of Him who has not previously been seen. Parajñāna is the exceedingly clear direct realization of that very Lord. Paramabhakti is the subsequent terror of separation from Him.
-
-When paramabhakti has arisen, the Lord does not leave the devotee to languish. The devotee's longing is itself a form of irresistible appeal to the One who has vowed to protect those who seek Him. The Lord therefore fulfils the devotee's desire by granting the consummate experience of Himself and the ensuing kainkarya.
-
-The sequence taught so far may therefore be summarized without collapsing its stages. By a minute and beginningless accumulation of merit, the Lord first casts His gracious glance upon the jīva. That produces contact with sāttvika persons and awakens ordinary devotion. Such devotion leads to knowledge and to desire for liberation. Through karma-yoga and jñāna-yoga the aspirant becomes purified and fit for the meditation called bhakti-yoga. The maturity of that bhakti is parabhakti; by the Lord's grace it yields parajñāna, the direct vision of Him; and from that vision arises paramabhakti, the unbearable longing never again to be separated. The Lord finally brings that longing to completion in full Brahman-experience and eternal kainkarya.
-
-**Continuation — Upāya-vibhāgādhikāra**
-
-**Prapatti as the means for those who are ineligible for, or incapable of, bhakti-yoga**
-
-After explaining the successive states produced through bhakti-yoga, the text now considers persons for whom that discipline is not practicable. For those who lack the requisite eligibility or capacity for bhakti-yoga, **prapatti itself is prescribed as the means**.
-
-The intention is this. Bhakti-yoga, which culminates in parabhakti, parajñāna, and paramabhakti, is a demanding discipline requiring the qualifications laid down by śāstra. Those who possess the prescribed competence may enter it. But one must not conclude that those outside that competence have no means to mokṣa. Śāstra teaches another, easier means—prapatti, or direct surrender.
-
-The persons for whom bhakti-yoga is said here not to be the appropriate practicable means are:
-
-1. women;
-2. members of the three twice-born varṇas who lack the required knowledge;
-3. members of those three varṇas who lack the capacity for the discipline;
-4. those who lack both the requisite knowledge and capacity;
-5. intensely eager seekers of mokṣa who cannot endure the delay involved in the prolonged discipline of bhakti-yoga; and
-6. Śūdras and those placed by the traditional śāstric scheme beyond the four-varṇa structure.
-
-[**Translator's note:** This is a translation of the historical śāstric categories and claims employed by the source; it is not an independent social judgment added to the text.]
-
-For all such persons, the means taught is **prapadana**, that is, independent prapatti. Śāstra provides prapatti in the place in which bhakti-yoga cannot be undertaken. Hence there is no doubt, says the commentary, that it is genuinely an upāya.
-
-The *Ahirbudhnya-saṃhitā* is cited in support:
-
-**Sanskrit mūlam — *Ahirbudhnya-saṃhitā* 37.25 ff. [reading restored from the printed transcription]:**
-
-> यद्येन कामकामेन न साध्यं साधनान्तरैः ।  
-> मुमुक्षुणा यत् सांख्येन योगेन न च भक्तितः ।  
-> प्राप्यते परमं धाम यतो नावर्तते यतिः ।  
-> तेन तेनाप्यते तत्तन्न्यासेनैव महामुने ॥
-
-**Translation:** O great sage, whatever desired end cannot be accomplished by other means; and whatever supreme abode, from which the ascetic does not return, cannot be reached by the seeker of liberation through Sāṅkhya, Yoga, or bhakti—that, and each such end, is attained by that person through **nyāsa alone**.
-
-The point of the quotation is that nyāsa or prapatti is capable of yielding the ends for which other demanding disciplines are unavailable or ineffective for the particular aspirant. It is therefore praised as an exceedingly eminent means.
-
-Another authority is quoted:
-
-**Sanskrit mūlam [source attribution not clearly legible in this copy; reading restored contextually]:**
-
-> भक्त्या परमया वापि प्रपत्त्या वा महामते ।  
-> प्राप्योऽहं नान्यथा प्राप्यो मम कैङ्कर्यलिप्सुभिः ॥
-
-**Translation:** O greatly wise one, I am attainable either through supreme bhakti or through prapatti. By those who desire My kainkarya, I am not attainable in any other way.
-
-Thus Bhagavān Himself is represented as providing two alternatives for those who desire His service: the prolonged path of supreme bhakti and the direct path of prapatti.
-
-The source notes that the *Rāmāyaṇa*, the *Tiruvāymoḻi*, and the three Rahasyas likewise repeatedly display surrender in this sense—as the means by which one places oneself under the protection of the Lord.
-
-**On the eligibility of women and others for upāsanā**
-
-The commentary remarks that the question whether women possess direct eligibility for the Vedic upāsanā constituting bhakti-yoga has been debated. It notes that the śruti speaks of Gārgī and other women possessing high spiritual knowledge, and that some teachers have therefore admitted a form of such discipline for exceptionally qualified women. The practical rule followed in the source, however, is that this difficult upāsanā is not necessary for women because śāstra has supplied a more accessible path through service to the husband together with prapatti.
-
-The reason offered is that a householder woman bears the burdens of pregnancy, childbirth, care of children, household duties, and related obligations; consequently the elaborate sequence of daily rites and prolonged contemplative disciplines expected in the other path is said not to be required of her. The source therefore presents faithful service and surrender as the easier route to liberation.
-
-A traditional verse is cited:
-
-**Sanskrit mūlam [partially damaged in the scan; retained to the extent securely recoverable]:**
-
-> भर्तृशुश्रूषया नारी लभते स्वर्गमुत्तमम् ।  
-> …
-
-**Translation:** A woman, through devoted service to her husband, obtains the highest blessed state.
-
-The commentary takes “the highest heaven” in this context as indicating mokṣa rather than a merely temporary celestial reward.
-
-Another Smṛti statement is quoted to stress that outward austerities are not a substitute for the duty specially enjoined for her:
-
-**Sanskrit mūlam [damaged; contextually restored only where secure]:**
-
-> व्रतोपवासनिरता या नारी … ।  
-> … नानुवर्तेत सा तु … गतिर् भवेत् ॥
-
-**Translation:** Even if a woman is devoted to vows and fasts and outwardly appears highly disciplined, if she fails to follow the duty enjoined in relation to her husband, those austerities do not by themselves bring the good end intended by śāstra.
-
-[**Textual note:** Several words of these two Smṛti citations are illegible in this scan. I have not invented a complete Sanskrit text; the translation follows the Kannada explanation where the quotation is damaged.]
-
-The same principle is then extended by the source to Śūdras and others who are held to lack eligibility for the Vedic upāsanā. By taking refuge in an exalted Bhagavata, serving him, receiving the grace of the guru, receiving the Vaiṣṇava marks, and being surrendered by the teacher to the Supreme, such a person may reach mokṣa. Because this path does not demand the long and difficult discipline of Vedic upāsanā, Vyāsa's expression praising the “good Śūdra” is understood here as pointing to the accessibility of this easier path.
-
-**The fruits that arise after independent prapatti**
-
-Prapatti itself occupies, for the independent prapanna, the place that parabhakti occupies in the bhakti-yogin's sequence. Thereafter states analogous in function to the higher developments of the bhakti-path arise through the Lord's grace. In the prapanna these appear especially as increasingly intense love for Bhagavān and His devotees, delight in kainkarya, confidence in divine protection, and longing for the final attainment.
-
-For an intensely eager prapanna who seeks no delay, the promised fruit is attained at the end of the present body. The bhakti-yogin, by contrast, may have to remain until the relevant prārabdha and the long discipline have completed their course. Thus each aspirant must discern his or her actual eligibility and capacity and then enter the appropriate means taught by śāstra.
-
-Although bhakti and prapatti have the **same final fruit**, the former is described as a *guru-upāya*, a weighty and difficult means, whereas the latter is a *laghu-upāya*, a light and readily practicable means. This difference concerns the mode of practice and the delay involved, not a difference in the final mokṣa.
-
-**Bhakti and prapatti are distinct alternatives with the same fruit**
-
-The commentary next answers the objection: if both culminate in the same mokṣa, are they really two distinct means? Yes. Śāstra itself treats distinct vidyās separately even when they have one and the same result. The *Brahma-sūtras* are invoked:
-
-**Sanskrit mūlam — *Brahma-sūtra* 3.3.56:**
-
-> नानाशब्दादिभेदात् ॥
-
-**Translation:** They are distinct because of differences in terminology and the like.
-
-**Sanskrit mūlam — *Brahma-sūtra* 3.3.57:**
-
-> विकल्पोऽविशिष्टफलत्वात् ॥
-
-**Translation:** There is an option, because the fruit is not different.
-
-Just as the various Brahma-vidyās taught in different śākhās are individually distinct because their injunctions, names, forms, and subsidiary features differ, while any one of them may be adopted because the result is the same, so bhakti-yoga and nyāsa-vidyā are distinct disciplines while sharing mokṣa as their final fruit. The eligible aspirant therefore follows the one suitable to his condition; one need not perform both as independent means.
-
-**One nyāsa-vidyā appearing through different mantras and forms**
-
-An objection is then raised from another side. Prapatti is taught in different Vedic branches and in different Pañcarātra saṃhitās with variations of mantra and procedure. Does this produce many fundamentally different nyāsa-vidyās?
-
-No. The variations are comparable to the differences found among presentations of an upāsanā. One recension may employ a mantra beginning with a reading resembling **“वसुरण्यो विभूरसि”** [the exact printed reading is uncertain in this copy], while another employs the Dvaya-mantra. There may likewise be differences in subsidiary actions. Yet wherever the essential act is the self-surrender constituted by the prescribed limbs, it is one **nyāsa-vidyā** in substance. Differences of mantra do not destroy the unity of the vidyā.
-
-**Mental, verbal, and bodily forms of prapatti**
-
-Prapatti is fundamentally a special manifestation of knowledge and resolve. It is therefore natural to say that its primary form is mental. Nevertheless scripture and the teachers also speak of **verbal**, **bodily**, and **mental** prapatti. The commentary explains this through the analogy of *namaskāra*.
-
-Namaskāra is essentially the cognition and acknowledgment, “I am subordinate and lower before the one whom I salute.” That cognition is mental. Yet the same namaskāra may manifest verbally through the utterance **“नमो नमः”**—“obeisance, obeisance”—and bodily through prostration. The verbal and bodily acts are genuine namaskāra because they proceed from, embody, and express the inner cognition.
-
-So too with prapatti. Its core is the inner apprehension of one's absolute dependence and the entrusting of oneself to the Lord. But it may be expressed verbally through the Dvaya and other surrender-statements, and bodily through acts that manifest the same self-offering. Ukti-niṣṭhā, ācārya-niṣṭhā, and Bhagavata-saṃśraya are therefore not excluded merely because an observable act of speech or body is involved: their efficacy rests on the surrender-consciousness embodied through those modes.
-
-Some earlier teachers speak of a “complete” namaskāra or “complete” prapatti when mind, speech, and body all concur. This must not be misread as saying that a single authorized mode is fruitless unless all three are physically present. Rather, when all three concur, the inward act receives a fuller outward expression. Just as saying *namaḥ* alone before a venerable person, or bowing bodily before him, can truly function as namaskāra, so the forms of prapatti taught for different qualified persons can each be efficacious.
-
-The source recalls the evidence already cited for **ukti-niṣṭhā**, such as the illustration of the child saying “bhavati bhikṣāṃ dehi,” and the statement concerning one who merely bears the designation of śaraṇāgata; likewise for **ācārya-niṣṭhā**, the prescription:
-
-**Sanskrit mūlam:**
-
-> पुत्रः प्रेष्यस्तथा शिष्य इत्येवं च निवेदयेत् ।
-
-**Translation:** He should likewise offer [to the Lord] the son, the servant, and the disciple, each as such.
-
-These authorities are invoked to establish that the forms assigned according to different qualifications are capable of yielding the complete fruit. The conjunction of mental, verbal, and bodily expression may make the act more fully manifest, but the teachers did not intend to say that only their simultaneous conjunction has saving efficacy.
-
-**The concluding Tamil verse of the Upāya-vibhāgādhikāra**
-
-The chapter is gathered into a Tamil verse. It distinguishes the demanding disciplines of karma, jñāna, and bhakti from the direct surrender that quickly bears fruit for one who is unable to pursue them or unwilling to endure delay.
-
-**Tamil mūlam:**
-
-> நின்ற நிலைக்கு உறநிற்கும் கருமமும் நேர்மதியால்  
-> நன்று என நாடிய ஞானமும் நல்கும் உள்கண் உடையார்  
-> ஒன்றிய பத்தியும் ஒன்றும் இலா விரைவார்க்கு அருளால்  
-> அன்று பயன் தரும் ஆறும் அறிந்தவர் அந்தணரே
-
-**Translation:** Those who understand the karma that firmly accords with the state in which one stands; the jñāna sought as good through rightly directed understanding; the bhakti joined with the inner vision that these bestow; and, for those who possess none of these and hasten without tolerating delay, the way that by grace gives its fruit at once—those who know all these are the true knowers of the Veda.
-
-The commentary explains each member. “The karma suited to the state in which one stands” means karma-yoga constituted by the nitya and naimittika duties appropriate to one's varṇa and āśrama—tapas, pilgrimage, gifts, sacrifice, and the like—performed in the manner prescribed. “Jñāna sought through right understanding” means the difficult jñāna-yoga pursued with subtle understanding, mastery of the senses, and abiding attention to the self. A supporting definition is recalled:
-
-**Sanskrit mūlam [as cited in the commentary]:**
-
-> तपस्तीर्थदानयज्ञादि सेवनम् ।  
-> ज्ञानयोगो जितचित्तस्य सन्तः परिशुद्धात्मनिष्ठितिः ॥
-
-**Translation:** Karma-yoga consists in the performance of austerity, pilgrimage, gifts, sacrifice, and the like. Jñāna-yoga is the purified one's firm abiding in the self after the mind has been mastered.
-
-“The bhakti joined with inner vision” is not mere praise, salutation, or episodic affection, but the sustained loving meditation defined by the teachers as **prīti-rūpam anu-dhyānaṃ bhaktir ity abhidhīyate**—“continuous meditation having the form of love is called bhakti.” Since śāstra teaches that form as the direct means, mere laudatory devotion is not by itself the bhakti-yoga intended here, though it may mature into it.
-
-“For those who possess none of these and hasten” means those who cannot competently pursue karma-, jñāna-, and bhakti-yoga as the prolonged means and who cannot tolerate delay in attaining mokṣa. For them the Lord's grace provides prapatti, which gives the promised fruit at the appropriate time—especially, for the intensely eager prapanna, at the fall of the present body.
-
-The closing expression “those who know these are the brāhmaṇas” is explained not as a merely hereditary claim but in the laudatory sense of one who has grasped the great Vedic truth: the nature of the Lord and the self, the available disciplines, their respective qualifications, and the means appropriate to oneself. A traditional saying is recalled to the effect that a Bhagavata is spiritually venerable irrespective of ordinary social designation. The central point is that genuine discernment of the means and one's qualification for it is a mark of true Vedic understanding.
-
-The *Ahirbudhnya-saṃhitā* statement already cited—declaring that the supreme abode unattainable through other disciplines for a particular aspirant is attained by nyāsa—is again understood here as confirming the direct efficacy of prapatti. The word “by grace” in the Tamil verse also indicates that the Lord Himself, standing behind the means, is the giver of mokṣa.
-
-**Why prapatti is praised more highly as a practical means**
-
-A further question is raised. Śāstra frequently presents the prolonged sequence beginning with karma-yoga and culminating in bhakti-yoga as an exalted means. Why, then, do the pūrvācāryas so often take refuge specifically in prapatti and praise it as especially eminent?
-
-The answer is not that karma-, jñāna-, and bhakti-yoga are false or fruitless. Rather, their functional structures differ. Karma-yoga and jñāna-yoga are **indirect** (*sad-vāraka*) aids: they prepare for bhakti-yoga. Bhakti-yoga is itself a **direct** (*advāraka*) discipline directed toward the final attainment. Prapatti has a still broader role: it may function **indirectly**, as an auxiliary enabling one to enter or complete bhakti-yoga, and it may also function **directly and independently** as the immediate surrender-means. It thus possesses two modes where the others possess one.
-
-The chapter's concluding Sanskrit kārikā states this distinction:
-
-**Sanskrit mūlam [restored from the printed Maṇipravāḷa transcription]:**
-
-> कर्म ज्ञानम् उपासनं शरणव्रज्या इति चावस्थितान्  
-> सन्मार्गान् अपवर्गसाधनविधौ सद्वारकाद्वारकान् ।  
-> एकद्व्याकृतियोगसम्भृतपृथग्भावानुभावानिमान्  
-> सम्यक् प्रेक्ष्य शरण्यसारथिगिरामन्ते रमन्ते बुधाः ॥
-
-**Translation:** Karma, jñāna, upāsanā, and going for refuge—these are the true paths established in the scriptural teaching of the means to liberation, some operating through an intervening means and some directly. Having rightly discerned these—their onefold or twofold modes, and the distinct efficacy arising from those modes—the wise delight in the final words of the Charioteer who is the Refuge of all.
-
-The “final words of the Charioteer” are the Bhagavad-gītā's final teaching of surrender. The wise, having examined the structures of the several disciplines, recognize in that final instruction the special practical greatness of prapatti.
-
-Karma-yoga has one mode: it aids mokṣa **through** bhakti-yoga. Jñāna-yoga likewise has one mode: it is an auxiliary to bhakti-yoga. Bhakti-yoga has one relevant mode as a sādhya-upāya: it is a direct discipline. Prapatti alone has both: as an **aṅga-prapatti** it may serve bhakti-yoga, and as **svatantra-prapatti** it independently functions as the direct surrender-means. Because of this twofold applicability, the pūrvācāryas discerned its distinctive excellence and especially cherished the final surrender-teaching of Śrī Kṛṣṇa, the universal protector who became Arjuna's charioteer.
 
 This completes the **Upāya-vibhāgādhikāra**, the ninth adhikāra of the *Śrīmad Rahasyatrayasāra*, together with the sense supplied by the Kannada *Ācārya-hṛdayānveṣiṇī*.
 
@@ -8907,500 +9947,6 @@ This completes the **Upāya-vibhāgādhikāra**, the ninth adhikāra of the *Śr
 </details>
 
 <details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
-
-**नवम अधिकार — उपायविभागाधिकार**
-**उपायों के विभाग का अधिकार**
-
-**श्रियै नमः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः।**
-
-**आरम्भिक कारिका**
-
-**संस्कृत मूल [मुद्रित पाठ कुछ स्थानों पर क्षत है; पठनीय अंशों के आधार पर सामान्यीकृत]:**
-
-> उपायस्य प्राप्तेरुपनिषदधीतः स भगवान्  
-> प्रपत्त्यै तस्योक्तेः प्रपदननिधिध्यासनगती ।  
-> तदारोहः पुंसः सुकृतपरिपाकेन महता  
-> निदानं तत्रापि स्वयमखिलनिर्माणनिपुणः ॥ २२ ॥
-
-**हिन्दी अनुवाद:** उपनिषदों में प्रतिपादित भगवान् ही प्राप्य की प्राप्ति के लिए सिद्ध उपाय हैं। उनकी प्रसन्नता प्राप्त करने के लिए शास्त्र प्रपदन अर्थात् आत्मसमर्पण और निदिध्यासन अर्थात् निरन्तर ध्यानात्मक उपासना—इन दो गतियों को बताता है। मनुष्य का इनमें से किसी एक में आरोहण महान् सुकृत-परिपाक से होता है; और उस सुकृत-परिपाक का भी मूल कारण वही सर्वनिर्माणनिपुण भगवान् हैं।
-
-**अवतारिका**
-
-पूर्व अधिकार में कहा गया कि मुमुक्षु अधिकारी दो प्रकार के हैं और वे क्रमशः सद्वारक-प्रपत्ति-निष्ठ तथा अद्वारक-प्रपत्ति-निष्ठ हैं। जब मोक्षसाधन के रूप में सद्वारक और अद्वारक प्रपत्ति—ये दो भेद कहे जा चुके, तब अब उन उपायों को पृथक् करके उनका विचार करना आवश्यक है। इसी हेतु इस अधिकार में बताया जाता है कि उपाय दो प्रकार के हैं—सिद्धोपाय और साध्योपाय। सिद्धोपाय हैं श्रीपति—शरणागतवत्सल, सर्वशक्तिमान् और प्रधानभूत परमेश्वर। उस शरणागतवत्सल भगवान् को अपने प्रति अनुकूल बनाने वाले साध्योपाय दो हैं—सद्वारक प्रपत्ति के रूप में भक्ति-मार्ग और अद्वारक प्रपत्ति के रूप में भरण्यास। इन दोनों में से किसी एक में प्रवेश सुकृत के परिपाक से होता है; और उस परिपाक का मूल कारण भी समस्त जगत् के आदिकारण भगवान् ही हैं।
-
-कारिका के प्रथम पाद से सिद्धोपाय परमेश्वर का प्रतिपादन किया गया है। *भगवान्* पद यह सूचित करता है कि उनका सिद्धोपायत्व सुप्रसिद्ध है। वे समस्त हेय के विरोधी, समस्त कल्याणगुणों के निधि तथा शरणागत-रक्षा की प्रतिज्ञा धारण करने वाले हैं।
-
-इस विषय में परम्परा निम्न वचनों को उद्धृत करती है।
-
-**संस्कृत मूल — रामायण [सामान्यीकृत]:**
-
-> अनृतं नोक्तपूर्वं मे न च वक्ष्ये कदाचन ।
-
-**हिन्दी अनुवाद:** मैंने पहले कभी असत्य नहीं कहा और न कभी कहूँगा।
-
-**संस्कृत मूल — रामायण [क्षत उद्धरण के आधार पर सामान्यीकृत]:**
-
-> अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम् ।  
-> न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः ॥
-
-**हिन्दी अनुवाद:** मैं अपने प्राण भी छोड़ सकता हूँ, अथवा हे सीते, तुम्हें लक्ष्मण सहित भी त्याग सकता हूँ; किन्तु विशेषतः ब्राह्मणों के प्रति की हुई प्रतिज्ञा को नहीं त्यागूँगा।
-
-**संस्कृत मूल:**
-
-> मित्रभावेन सम्प्राप्तं न त्यजेयं कथंचन ।
-
-**हिन्दी अनुवाद:** जो मित्रभाव से मेरी शरण आया है, उसे मैं किसी भी प्रकार त्यागूँगा नहीं।
-
-**संस्कृत मूल:**
-
-> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ।
-
-**हिन्दी अनुवाद:** मैं उसे समस्त भूतों से अभय देता हूँ; यही मेरा व्रत है।
-
-**संस्कृत मूल — भगवद्गीता १८.६६:**
-
-> सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥
-
-**हिन्दी अनुवाद:** मैं तुम्हें समस्त पापों से मुक्त कर दूँगा; शोक मत करो।
-
-ऐसे अनेक वचनों से यह प्रसिद्ध है कि भगवान् ने स्वयं रक्षक बनने की दीक्षा धारण की है। *शरणागतवत्सल* उपाधि के अनुकूल समस्त कल्याणगुण उनमें विद्यमान हैं; इसलिए उनके लिए *भगवान्* पद प्रयुक्त है।
-
-उनका सिद्धोपायत्व केवल अनुमान नहीं, उपनिषदों में प्रत्यक्ष प्रतिपादित है; इसीलिए कारिका में उन्हें *उपनिषदधीत* कहा गया। उद्धृत प्रमाणों में निम्न वचन हैं।
-
-**संस्कृत मूल:**
-
-> अमृतस्यैष सेतुः ।
-
-**हिन्दी अनुवाद:** यही अमृतत्व तक पहुँचाने वाला सेतु है।
-
-**संस्कृत मूल:**
-
-> यमेवैष वृणुते तेन लभ्यः ।
-
-**हिन्दी अनुवाद:** यह उसी को प्राप्त होता है जिसे यह स्वयं चुनता है।
-
-**संस्कृत मूल [सामान्यीकृत पाठ]:**
-
-> धातुः प्रसादान्महिमानमात्मनः ।
-
-**हिन्दी अनुवाद:** धाता की कृपा से आत्मा की महिमा का दर्शन होता है।
-
-तात्पर्य यह है कि समस्त कर्मबन्ध भगवान् की प्रसन्नता से छिन्न होने पर और उनका साक्षात्कार होने पर जीव मोक्षसुख को प्राप्त करता है। अतः ऐसे उपनिषद्वाक्य परमेश्वर को ही सिद्धोपाय सिद्ध करते हैं।
-
-अब प्रश्न है—यदि यह सिद्धोपाय सर्वशक्तिमान्, करुणासागर और चेतनों की रक्षा में दृढ़प्रतिज्ञ हैं, तो वे सब जीवों पर स्वयं ही कृपा क्यों नहीं कर देते? कारण यह है कि जीव अनादि जन्मों से इन्द्रियों का वशवर्ती होकर शास्त्रविहित विधि-निषेधों का उल्लंघन करता आया है। इससे वह भगवन्निग्रह का पात्र बना, पर उसने उस निग्रह को शान्त कर भगवान् को प्रसन्न करने का उपाय नहीं किया।
-
-इसलिए कहा गया है:
-
-**संस्कृत मूल [सामान्यीकृत]:**
-
-> तावदार्तिस्तथा वाञ्छा तावन्मोहस्तथा सुखम् ।  
-> यावन्न याति शरणं त्वामशेषाघनाशनम् ॥
-
-**हिन्दी अनुवाद:** दुःख तब तक है, इच्छा तब तक है, मोह और सच्चे सुख का अभाव तब तक है—जब तक मनुष्य समस्त पापों का नाश करने वाले तुम्हारी शरण नहीं जाता।
-
-भगवान् की प्रसन्नता के लिए मनुष्य को दो साध्योपायों में से किसी एक का अनुष्ठान करना चाहिए—प्रपदन अथवा निदिध्यासन। *गती* पाठ में भी *गति* का अर्थ उपाय ही है। शास्त्र दोनों मार्गों को बताता है। ध्यान और शरणागति के प्रमाणों में निम्न वचन उद्धृत हैं।
-
-**संस्कृत मूल [सामान्यीकृत]:**
-
-> ॐ इत्यात्मानं ध्यायथ ।
-
-**हिन्दी अनुवाद:** “ॐ” इस प्रकार परमात्मा का ध्यान करो।
-
-**संस्कृत मूल [सामान्यीकृत]:**
-
-> ॐ इत्यात्मानं युञ्जीत ।
-
-**हिन्दी अनुवाद:** “ॐ” के द्वारा अपने आत्मा को परमात्मा में संयोजित अथवा समर्पित करे।
-
-**संस्कृत मूल:**
-
-> तमेवाद्यं पुरुषं प्रपद्येत ।
-
-**हिन्दी अनुवाद:** उसी आदिपुरुष की शरण ग्रहण करे।
-
-**संस्कृत मूल:**
-
-> तमेव शरणं व्रजेत् ।
-
-**हिन्दी अनुवाद:** उसी को शरण के रूप में प्राप्त हो।
-
-**संस्कृत मूल — मुण्डकोपनिषद् २.२.८:**
-
-> क्षीयन्ते चास्य कर्माणि तस्मिन् दृष्टे परावरे ॥
-
-**हिन्दी अनुवाद:** उस परावर परमात्मा के दर्शन होने पर उसके कर्म क्षीण हो जाते हैं।
-
-**संस्कृत मूल:**
-
-> तमेवं विदित्वातिमृत्युमेति ।
-
-**हिन्दी अनुवाद:** उसे इस प्रकार जानकर मनुष्य मृत्यु से परे जाता है।
-
-**संस्कृत मूल — श्वेताश्वतरोपनिषद् ६.१८ [सम्बद्ध अंश]:**
-
-> मुमुक्षुर्वै शरणमहं प्रपद्ये ।
-
-**हिन्दी अनुवाद:** मोक्ष की इच्छा रखने वाला मैं उसकी शरण ग्रहण करता हूँ।
-
-**संस्कृत मूल — भगवद्गीता १८.५८:**
-
-> मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि ॥
-
-**हिन्दी अनुवाद:** मुझमें चित्त रखने पर मेरी कृपा से तुम समस्त दुर्गम बाधाओं को पार कर जाओगे।
-
-इन प्रमाणों से सिद्ध है कि जीव को भक्ति अथवा प्रपत्ति में से किसी एक का अनुष्ठान करना चाहिए। यदि भगवान् ही सिद्धोपाय हैं और उनकी निर्हेतुक कृपा पर्याप्त है, तो साध्योपाय की आवश्यकता क्यों? इसलिए कि परमेश्वर पर वैषम्य अथवा नैर्घृण्य का दोष न आए। उनके द्वारा विहित उपाय को ग्रहण करने पर जीव उनकी अनादि कृपा का उपयुक्त पात्र बनता है।
-
-यहाँ *निदिध्यासन* पद से कर्मयोग और ज्ञानयोग सहित ब्रह्मविद्यारूप उपासना कही गई है। कुछ व्याख्याकार *गति* का अर्थ ज्ञान लेते हैं। आगे इसी अधिकार में साध्योपाय को ज्ञानविशेष सिद्ध किया जाएगा, इसलिए यह अर्थ भी अनुचित नहीं। इससे यह भी सिद्ध होता है कि ज्ञानरूप न होने वाला केवल कर्मयोग स्वतन्त्र साक्षात् मोक्षोपाय नहीं, यद्यपि वह आवश्यक सहकारी है।
-
-भक्ति और प्रपत्ति का प्रधान प्रयोजन प्राप्ति के प्रतिबन्ध को दूर करके भगवान् की कृपा को साधक के विषय में फलदायी बनाना है। इसलिए वे भगवत्प्रसन्नता के उपाय हैं। भगवान् की प्राप्ति के लिए प्रधान उपाय भगवान् स्वयं हैं—यही मुख्य सिद्धान्त है।
-
-एक और प्रश्न है—जब श्रीपति चेतनरक्षा में प्रतिज्ञाबद्ध हैं और उनके द्वारा दिखाए गए ये दो मार्ग भी उपलब्ध हैं, तब सभी जीव इनमें प्रवेश क्यों नहीं करते? क्योंकि ऐसे प्रवेश के लिए महान् सुकृत का परिपाक आवश्यक है। श्रीराम के विषय में कहा गया है कि “किसी प्रकार किया हुआ थोड़ा-सा भी उपकार उन्हें प्रसन्न कर देता है।” कभी-कभी किसी अल्प, आकस्मिक सुकृत के परिपाक से भगवान् की कृपादृष्टि, सात्त्विक संगति, सदाचार्य की प्राप्ति और अन्ततः साध्योपाय का अनुष्ठान सम्भव होता है। उस सुकृत का भी मूल कारण भगवान् ही हैं।
-
-सृष्टि से पूर्व समस्त जीव सूक्ष्म दशा में थे और उनके पास क्रियाशील शरीर-इन्द्रिय नहीं थे। परमकृपा से भगवान् ने शरीर और करण प्रदान किए, शास्त्र के विधि-निषेध-वाक्यों द्वारा अपनी आज्ञाएँ ज्ञात कराईं और प्रत्येक काल में सत्पुरुषों को पृथ्वी पर रखकर उन आज्ञाओं का उपदेश कराया। साध्योपाय का अनुष्ठान सम्भव होना भी उन्हीं के दिए शरीर-करण पर निर्भर है। इसलिए उन्हें *अखिलनिर्माणनिपुण* कहा गया। वही शरीर-करण-संघात पूर्वकर्मानुसार सुख-दुःख का अनुभव भी कराता है और परमात्मप्राप्ति के अनुकूल साधन भी देता है। उचित समय पर भगवान् अपनी कृपादृष्टि, सात्त्विक संगति, सदाचार्य-प्राप्ति, सिद्धोपाय का ज्ञान और किसी एक साध्योपाय में प्रवेश कराकर जीव को अपने तक पहुँचाते हैं। इसलिए श्रीपति ही मोक्षप्राप्ति के प्रधान कारण हैं।
-
-**उपाय और उपेय का स्वरूप**
-
-सद्वारक और अद्वारक—इन दोनों प्रकार के साधकों का कर्तव्य उपाय क्या है? *कर्तव्य* शब्द से यहाँ केवल साध्योपाय ग्रहण होता है। वह ज्ञान के विकास का एक विशिष्ट रूप है। “ज्ञान से मोक्ष” इस शास्त्रीय सिद्धान्त का यही अभिप्राय है।
-
-और इस साध्योपाय से प्राप्त होने वाला उपेय क्या है? वह भी ज्ञान के विकास का एक विशिष्ट रूप है। किन्तु उपायभूत ज्ञान और उपेयरूप ज्ञान एक नहीं हैं; उनमें स्पष्ट भेद है।
-
-उपायभूत ज्ञानविशेष मन और इन्द्रियों पर आश्रित है, शास्त्रविहित है और उसका विषय वह ब्रह्म है जो सत्यत्व, ज्ञानत्व, अनन्तत्व, आनन्दत्व और अमलत्व जैसे स्वरूपनिरूपक धर्मों से तथा उस-उस ब्रह्मविद्या में विशेषतः विहित कल्याणगुण और दिव्यमङ्गलविग्रह से युक्त है।
-
-उपेयभूत ज्ञानविशेष मन और इन्द्रियों से निरपेक्ष है, आवरण हटने पर स्वभावतः प्रकट होता है और उसका विषय समस्त कल्याणगुण, उभयविभूति, दिव्यरूप, ऐश्वर्य आदि से परिपूर्ण ब्रह्म है।
-
-इस प्रकार उपायज्ञान और उपेयज्ञान में तीन प्रमुख भेद हैं। प्रथम, उपायज्ञान को मन-इन्द्रिय की अपेक्षा है, उपेयज्ञान को नहीं। द्वितीय, उपायज्ञान शास्त्रविहित रूप से उत्पन्न होना चाहिए, जबकि उपेयज्ञान के लिए कोई नवीन विधि नहीं चाहिए; अवरोध हटने पर वह स्वयं प्रकट होता है। तृतीय, उपायज्ञान उस विशेष विद्या में विहित गुणरूप सीमा में ब्रह्म को ग्रहण करता है, जबकि उपेयज्ञान परिपूर्ण ब्रह्म का समग्र अनुभव करता है।
-
-मुक्तदशा में ज्ञान के स्वाभाविक आविर्भाव को विष्णुधर्म के इस वचन से समझाया गया है।
-
-**संस्कृत मूल [क्षत मुद्रण के आधार पर सामान्यीकृत]:**
-
-> यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः ।  
-> दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥
-
-**हिन्दी अनुवाद:** जैसे मणि का मल धो देने पर उसकी ज्योति नई उत्पन्न नहीं की जाती, वैसे ही आत्मा के दोष हट जाने पर ज्ञान नया उत्पन्न नहीं किया जाता।
-
-प्रकाश पहले से विद्यमान था; मल ने केवल उसकी अभिव्यक्ति रोकी थी। इसी प्रकार प्रकृतिसम्बन्धजन्य दोष हटते ही आत्मज्ञान नया बनाया नहीं जाता, वह स्वतः प्रकट होता है।
-
-उपायज्ञान सत्यत्व आदि पाँच स्वरूपनिरूपक धर्म और सम्बद्ध विद्या में विहित विशिष्ट गुणों सहित ब्रह्म का विषय होता है; उपेयज्ञान समस्त कल्याणगुण, रूप, उभयविभूति, ऐश्वर्य आदि सहित परिपूर्ण ब्रह्म का विषय होता है।
-
-इस विषय को निश्चित करने के लिए एक कारिका दी गई है।
-
-**संस्कृत मूल [पृष्ठ क्षत; सावधानीपूर्वक सामान्यीकृत]:**
-
-> उपासितगुणादेः प्राप्यत्वेऽप्यबहिष्क्रिया ।  
-> सा तत्तन्नयग्राह्या नाकारान्तरवर्जनम् ॥ २३ ॥
-
-**हिन्दी अनुवाद:** जिन गुणों आदि से ब्रह्म की उपासना की गई है, प्राप्तिदशा में भी उनका बहिष्कार नहीं होता। सम्बद्ध शास्त्रीय न्याय का अर्थ उनकी उपस्थिति ग्रहण करना है, भगवान् के अन्य रूपों और गुणों को निषिद्ध मानना नहीं।
-
-“मनुष्य इस लोक में जैसी उपासना करता है, यहाँ से जाने पर वैसा ही होता है”—इस श्रुतिवाक्य का अर्थ यह नहीं कि प्राप्त ब्रह्म केवल उन्हीं गुणों तक सीमित है जिनका उस विशेष उपासना में ध्यान किया गया। अर्थ इतना है कि जिन गुणों का ध्यान किया गया वे प्राप्तिदशा में अनुपस्थित नहीं होते। इससे अन्य कल्याणगुणों का निषेध नहीं होता।
-
-यदि कहा जाए कि प्रत्येक मुक्त को भगवान् केवल उन्हीं गुणों के साथ दिखाई देते हैं जिनका उसने ध्यान किया था, तो एक ही परिपूर्ण ब्रह्म भिन्न-भिन्न मुक्तों को अपूर्ण रूप से दिखाई देगा; इससे मुक्तदशा में भी ज्ञानसङ्कोच मानना पड़ेगा। यह आत्मस्वरूप के पूर्ण आविर्भाव को बताने वाले श्रुति-सूत्र-वचनों के विरुद्ध होगा और निम्न वचनों से भी विरोध करेगा।
-
-**संस्कृत मूल — तैत्तिरीयोपनिषद् २.१.१:**
-
-> सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता ॥
-
-**हिन्दी अनुवाद:** वह सर्वज्ञ ब्रह्म के साथ समस्त काम्य आनन्दों का अनुभव करता है।
-
-**संस्कृत मूल [सामान्यीकृत]:**
-
-> निरञ्जनः परमं साम्यमुपैति ।
-
-**हिन्दी अनुवाद:** निर्मल होकर वह परम साम्य को प्राप्त होता है।
-
-अतः जिन गुणों से उपासना की गई है वे प्राप्तिदशा में भी विद्यमान और अनुभूत रहते हैं; किन्तु इससे अन्य कल्याणगुणों अथवा उनके अनुभव का निषेध नहीं होता।
-
-**भगवान् का उपायत्व और उपेयत्व**
-
-पूर्ण ब्रह्मानुभव ही प्राप्ति का स्वरूप होने पर भी कैङ्कर्य को मुख्य फल कहा गया है। इसका कारण यह है कि परिपूर्ण ब्रह्मानुभव निरन्तर प्रवाह बन जाता है। उस अनुभव से उत्पन्न आनन्द इतना अधिक होता है कि मुक्तजीव परमपुरुष की सेवा किए बिना रह नहीं सकता। अतः वही ज्ञानविकास कैङ्कर्यरूप में परिणत होता है। इस प्रकार कैङ्कर्य भी उपेय है। इसी कारण श्रीभाष्यकार ने शरणागतिगद्य में नित्यकैङ्कर्य को मुख्य फल कहा है।
-
-भगवान् दोनों प्रकार से उपाय और उपेय हैं। साध्योपायरूप ज्ञान के विषय होकर वे फलदाता हैं—इससे उनका उपायत्व है। प्राप्तिरूप ज्ञान के विषय होकर वे परम भोग्य हैं, और उनके भोग से कैङ्कर्य का प्रवाह उत्पन्न होता है—इससे उनका उपेयत्व है।
-
-भगवान् का उपायत्व अद्वारक और सद्वारक दोनों प्रपन्नों के लिए समान है। अद्वारक प्रपन्न के विषय में वे भक्ति-योग के स्थान पर स्वयं खड़े होकर, अन्य किसी मोक्षोपाय की अपेक्षा किए बिना, फल प्रदान करते हैं। इस मार्ग में प्रपत्ति भक्ति-योग को माध्यम नहीं बनाती; भगवान् स्वयं उस स्थान को ग्रहण कर शीघ्र मोक्ष देते हैं।
-
-सद्वारक प्रपन्न के विषय में भी यह न समझा जाए कि भक्ति-योग ही साध्योपाय होने से सिद्धोपाय भगवान् निष्क्रिय हो जाते हैं। वहाँ भी वे अनिवार्य हैं। कर्मयोग, ज्ञानयोग और उपासना की पूर्णता तक चलने वाले दीर्घ क्रम में जहाँ-जहाँ अत्यन्त कठिन कर्तव्य आते हैं, प्रपत्ति से वशीकृत भगवान् स्वयं उपायस्थान में खड़े होकर उन कठिन कर्तव्यों के असम्पादन से होने वाले पाप को दूर करते हैं, सत्त्वोन्मेष और उत्तर-उत्तर ज्ञानविकास उत्पन्न करते हैं, उपासना को पूर्ण करते हैं और भक्ति नामक साध्योपाय को फल तक पहुँचाते हैं। इस प्रकार दोनों मार्गों में वे सिद्धोपाय ही हैं। अद्वारक मार्ग में वे भक्ति के स्थान पर स्वयं खड़े होकर शीघ्र मोक्ष देते हैं; सद्वारक मार्ग में भक्ति के समस्त कठिन अङ्गों को समर्थ बनाकर फलित करते हैं।
-
-सत्त्वोन्मेषादि में *आदि* पद से क्रमशः बढ़ने वाले ज्ञानविकासों का ग्रहण है।
-
-**कर्मयोग**
-
-अब उपासना के अङ्गभूत साधनों में पहले कर्मयोग का वर्णन होता है। कर्मयोग क्या है?
-
-शास्त्र से जीव और परमात्मा के यथार्थ स्वरूप का ज्ञान हो जाने पर, अपनी शक्ति के अनुसार, शास्त्रविहित नियम से कर्मों का ऐसा अनुष्ठान करना जिसमें फलसङ्ग, स्वतन्त्र कर्तृत्वाभिमान और ममता न हो—और इसके साथ नित्य तथा नैमित्तिक कर्मों का पालन किया जाए; काम्य कर्म भी यदि फलाभिसन्धि रहित होकर किए जाएँ तो उसी में सम्मिलित हैं—इसे कर्मयोग कहते हैं।
-
-शास्त्रविहित कर्म तीन प्रकार के हैं—काम्य, नित्य और नैमित्तिक। मुमुक्षु को स्वर्ग आदि लौकिक फल के लिए काम्य कर्म की आवश्यकता नहीं। यदि वह काम्य कर्म फलाभिसन्धि छोड़कर करे तो दोष नहीं; न करे तो भी प्रत्यवाय नहीं। इसलिए वह मुमुक्षु के लिए अनिवार्य नहीं। नित्य कर्म प्रतिदिन करने ही चाहिए, क्योंकि उनके त्याग से प्रत्यवाय होता है। नैमित्तिक कर्म अपने-अपने निमित्त के उपस्थित होने पर करने चाहिए। अतः नित्य और नैमित्तिक कर्म कभी त्याज्य नहीं। “नित्यनैमित्तिक कर्मों सहित” कहने का विशेष प्रयोजन उनकी अनिवार्यता स्पष्ट करना है।
-
-कर्मयोग के भेदों में देवपूजा, तप, तीर्थयात्रा, दान, यज्ञ आदि सम्मिलित हैं। गीता में कहा गया है:
-
-**संस्कृत मूल — भगवद्गीता ४.२५:**
-
-> दैवमेवापरे यज्ञं योगिनः पर्युपासते ।  
-> ब्रह्माग्नावपरे यज्ञं यज्ञेनैवोपजुह्वति ॥
-
-**हिन्दी अनुवाद:** कुछ योगी देवयज्ञ का अनुष्ठान करते हैं; अन्य यज्ञरूप साधनों से यज्ञ को ब्रह्मरूप अग्नि में अर्पित करते हैं।
-
-आगे के श्लोकों में कुछ को इन्द्रियों को संयमरूप अग्नि में होम करते, कुछ को विषयों को इन्द्रियरूप अग्नि में होम करते, और अन्य अनेक प्रकार के यज्ञ करते बताया गया है। अन्ततः कहा गया है कि ब्रह्म के सम्मुख अनेक प्रकार के यज्ञ विस्तृत हैं। *गीतार्थसंग्रह* में इसी तात्पर्य को तप, तीर्थ, दान, यज्ञ आदि के रूप में कर्मयोग कहा गया है।
-
-कर्मयोग किसी अधिकारी के लिए ज्ञानयोग के माध्यम से आत्मसाक्षात्कार का साधन है, और दूसरे अधिकारी के लिए अष्टाङ्गयोग के माध्यम से सीधे आत्मसाक्षात्कार का कारण बन सकता है। यह उसी प्रकार है जैसे प्रपत्ति किसी के लिए भक्ति-योग के माध्यम से और किसी के लिए प्रत्यक्ष रूप से मोक्ष का साधन बनती है। यहाँ “भिन्न अधिकारियों” का उल्लेख जानबूझकर किया गया है, क्योंकि यह नहीं कहा जा रहा कि एक ही व्यक्ति को दोनों क्रमों से गुजरना अनिवार्य है।
-
-यह अष्टाङ्गयोग यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि से युक्त है। इसके द्वारा कर्मयोग स्वयं आत्मदर्शन का प्रत्यक्ष साधन बन सकता है; दूसरे के लिए कर्मयोग पहले ज्ञानयोग की योग्यता उत्पन्न करता है और ज्ञानयोग आत्मसाक्षात्कार तक पहुँचाता है।
-
-गीता इस भेद को बताती है:
-
-**संस्कृत मूल — भगवद्गीता ५.२:**
-
-> संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।  
-> तयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥
-
-**हिन्दी अनुवाद:** कर्मसंन्यास और कर्मयोग दोनों परम कल्याणकारी हैं; किन्तु कर्मसंन्यास की अपेक्षा कर्मयोग श्रेष्ठ है।
-
-फिर कहा गया है:
-
-**संस्कृत मूल — भगवद्गीता ५.४–५:**
-
-> सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।  
-> एकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ॥
-
-**हिन्दी अनुवाद:** बालबुद्धि लोग सांख्य और योग को पृथक् कहते हैं, पण्डित नहीं। इनमें से किसी एक में सम्यक् स्थित पुरुष दोनों का फल प्राप्त करता है।
-
-और:
-
-**संस्कृत मूल — भगवद्गीता ५.६:**
-
-> संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।  
-> योगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति ॥
-
-**हिन्दी अनुवाद:** हे महाबाहो, योग के बिना संन्यास कठिन है; योगयुक्त मुनि शीघ्र ब्रह्म को प्राप्त करता है।
-
-अतः कर्मयोग के पूर्वसहयोग के बिना ज्ञानयोग अत्यन्त कठिन और दीर्घकालसाध्य हो सकता है, जबकि योग्य अधिकारी के लिए कर्मयोग स्वयं भी सरलतापूर्वक आत्मसाक्षात्कार तक पहुँचा सकता है।
-
-कर्मयोग सीधे फल दे सकता है, इसका प्रमाण भी गीता में है:
-
-**संस्कृत मूल — भगवद्गीता १८.४६:**
-
-> यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् ।  
-> स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥
-
-**हिन्दी अनुवाद:** जिससे समस्त भूतों की प्रवृत्ति होती है और जिससे यह सब व्याप्त है, अपने कर्म द्वारा उसकी पूजा करके मनुष्य सिद्धि प्राप्त करता है।
-
-यहाँ सिद्धि अपने आत्मस्वरूप का साक्षात्कार है, जो परब्रह्मानुभव का सहकारी है।
-
-गीता योगजन्य दृष्टि को भी बताती है:
-
-**संस्कृत मूल — भगवद्गीता ६.२९:**
-
-> सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।  
-> ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥
-
-**हिन्दी अनुवाद:** योगयुक्त और सर्वत्र समदर्शी पुरुष आत्मा को समस्त भूतों में तथा समस्त भूतों को आत्मा में देखता है।
-
-प्रकृतिसम्बन्ध से रहित स्वभावदशा में समस्त जीवों का चेतनस्वरूप एक समान है—इस प्रकार देखने से आत्मसाक्षात्कार होता है। कर्मयोग इस साक्षात्कार का सहकारी है, इसके लिए कई प्रमाण उद्धृत हैं:
-
-**संस्कृत मूल [परम्परागत वचन, सामान्यीकृत]:**
-
-> क्षयान्ति कर्मभिः पापे ततो ज्ञानं प्रवर्तते ।
-
-**हिन्दी अनुवाद:** कर्मानुष्ठान से पाप क्षीण होने पर ज्ञान की प्रवृत्ति होती है।
-
-**संस्कृत मूल [सामान्यीकृत]:**
-
-> क्षयः पापस्य कर्माणि ज्ञानं तु परमा गतिः ।
-
-**हिन्दी अनुवाद:** कर्म पाप का क्षय करते हैं; ज्ञान परम गति है।
-
-**संस्कृत मूल — भगवद्गीता ४.३३:**
-
-> सर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते ॥
-
-**हिन्दी अनुवाद:** हे पार्थ, समस्त कर्म ज्ञान में ही परिसमाप्त होते हैं।
-
-और उपनिषद् कहती है:
-
-**संस्कृत मूल — ईशोपनिषद् ११:**
-
-> अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते ॥
-
-**हिन्दी अनुवाद:** अविद्या अर्थात् यहाँ शास्त्रविहित कर्म के द्वारा मृत्यु को पार करके विद्या अर्थात् ज्ञान से अमृतत्व को प्राप्त करता है।
-
-इस प्रकार नित्यकर्म अन्तःकरण को शुद्ध करते और ज्ञान के प्रतिबन्धक पाप का विनाश करते हैं; उसके पश्चात् ज्ञानयोग आगे ले जाता है।
-
-**ज्ञानयोग**
-
-ज्ञानयोग क्या है? कर्मयोग से अन्तःकरणजय—अर्थात् मन और इन्द्रियों पर नियन्त्रण—उत्पन्न हो जाने पर साधक अपने आत्मा के सत्य स्वरूप का निरन्तर चिन्तन करता है। वह आत्मा प्रकृति और उसके विकारों से भिन्न है; परमेश्वर का शरीर होने से उनका प्रकार और विशेषण है; उन्हीं से धृत, उन्हीं से नियन्त्रित और उन्हीं के प्रयोजन के लिए स्थित शेष है।
-
-कर्मयोग का प्रथम फल अन्तःकरण का निग्रह है। मन का निग्रह होने पर इन्द्रियों का निग्रह भी सिद्ध मानना चाहिए। गीता का “वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता” इसी अर्थ को बताता है।
-
-ज्ञानयोग में अपने स्वरूप का निरन्तर चिन्तन होता है। जब ध्यान का विषय परमेश्वर हो जाता है तब वह भक्ति-योग है, ज्ञानयोग नहीं। आत्मचिन्तन में पहले यह विचार करना चाहिए कि मैं प्रकृति, शरीर, इन्द्रिय आदि से सर्वथा भिन्न, शुद्ध, ज्ञानस्वरूप, आनन्दरूप और अमल हूँ। इससे देहात्मबुद्धि तथा स्वतंत्रात्मबुद्धि का क्षय होता है।
-
-दूसरे, यह चिन्तन करना चाहिए कि मैं परमेश्वर का शरीर और इसलिए उनका प्रकार अथवा विशेषण हूँ। जीव का सर्वेश्वर-शरीरत्व प्रधानप्रतितन्त्राधिकार में विस्तार से समझाया जा चुका है। जीव सदा भगवान् से धृत, उनसे नियन्त्रित और उनके प्रयोजन के लिए स्थित है; यही आधेयत्व, विधेयत्व और शेषत्व का अभिप्राय है।
-
-यामुनाचार्य *गीतार्थसंग्रह* में यही कहते हैं कि ज्ञानयोग मन को जीतकर शुद्ध आत्मस्वरूप में स्थिर करना है। पहले बताया गया कि कर्मयोग रजस्-तमस् से उत्पन्न दोषों को मिटाकर सत्त्वोन्मेष उत्पन्न करता है; अब यह दिखाया जाता है कि ज्ञानयोग भक्ति-योग का अधिकारी कैसे बनाता है।
-
-कर्मयोग और ज्ञानयोग से उपयुक्त योगमार्ग द्वारा आत्मसाक्षात्कार होने पर बाह्य विषयसुखों में वैराग्य उत्पन्न होता है। आत्मानुभव का सुख स्वयं इतना आकर्षक है कि निम्नतर भोगों से मन हट जाता है। किन्तु यदि साधक उसी आत्मानन्द में ठहर जाए तो कैवल्य में आसक्ति सम्भव है। इसलिए आत्मसाक्षात्कार को परमपुरुष के अनुभव—परम पुरुषार्थ—की ओर ले जाना चाहिए।
-
-इसके लिए ग्रन्थ में एक दृष्टान्त दिया गया है। वस्त्र की गाँठ के भीतर कोई अनमोल रत्न बँधा हो तो पहले गाँठ को पहचानना भीतर के रत्न को पाने का साधन बनता है; रत्न का ज्ञान हो जाने पर अन्य वस्तुओं से विरक्ति और उस रत्न को पाने की तीव्र इच्छा उत्पन्न होती है। उसी प्रकार जीवात्मा, जो अन्तर्यामी परमात्मा का शरीर है, उसके साक्षात्कार से भीतर स्थित अन्तर्यामी के साक्षात्कार की योग्यता उत्पन्न होती है। इस आत्मदर्शन से साधक भक्ति-योग के अधिकार में चढ़ता है।
-
-इसलिए आत्मावलोकन भगवान्-साक्षात्कार के प्रतिकूल विषयों में वैराग्य और परमात्मा में विशेष आदर उत्पन्न करता है। इसी अर्थ में वह भक्ति-योग का प्रवेशद्वार है।
-
-*गीतार्थसंग्रह* में कर्मयोग, ज्ञानयोग और भक्ति-योग तीनों को “योग” कहा गया है, क्योंकि वे एकाग्र अन्तःकरणरूप योग के द्वारा फल देते हैं। वहाँ का प्रयोग आगे प्रतिपादित भक्ति-योग की स्थिर ध्यानावस्था को समाहित करता है; इससे विभिन्न चरणों का भेद नष्ट नहीं होता।
-
-**भक्तियोग**
-
-भक्ति-योग क्या है? वह भगवान् के प्रति निरतिशय प्रेमरूप विशेष ध्यान है। भगवान् किसी अन्य आश्रय पर स्थित नहीं, किसी अन्य के अधीन नहीं और किसी अन्य के शेष नहीं; वे सर्वशेषी हैं। ध्यान का विषय उनका स्वरूप, गुण, दिव्यमङ्गलविग्रह और अन्य ऐश्वर्य हैं।
-
-*निरतिशय* शब्द बताता है कि यह प्रेम ज्ञानयोगजन्य आत्मानुभव के आनन्द से भी श्रेष्ठ है। *ध्यानविशेष* कहने से स्तुति, नमस्कार आदि आकस्मिक क्रियाओं से इसका भेद स्पष्ट होता है। इस ध्यान का विषय भगवान् अपने स्वरूप, कल्याणगुण, दिव्यरूप, विभूति, ऐश्वर्य आदि सहित हैं।
-
-यामुनाचार्य *गीतार्थसंग्रह* में यही कहते हैं—परमेश्वर में गहन प्रेमपूर्वक, अन्य विषयों में न जाने वाले एकान्तचित्त से स्थिर ध्यान ही भक्ति-योग है।
-
-**संस्कृत मूल [परम्परागत परिभाषा]:**
-
-> प्रीतिपूर्वमनुध्यानं भक्तिरित्यभिधीयते ।
-
-**हिन्दी अनुवाद:** प्रेमपूर्वक बार-बार किया गया ध्यान भक्ति कहलाता है।
-
-भक्तिविषय भगवान् के तीन विशेषण बताए गए हैं—*अनन्यनिष्ठ*, अर्थात् किसी अन्य आधार पर स्थित नहीं; *अनन्याधीन*, अर्थात् किसी अन्य के अधीन नहीं; और *अनन्यशेष*, अर्थात् किसी अन्य के लिए शेषभूत नहीं। मूलमन्त्र के तीन पद भी इन्हीं अर्थों को प्रकट करते हैं। *नारायण* पद से वे सबके आधार और स्वयं निराधार हैं; *नमः* से वे सबकी गति हैं पर स्वयं किसी अन्य के अधीन नहीं; प्रणव से सब उनके शेष हैं और वे किसी अन्य के शेष नहीं।
-
-इन विशेषणों का अर्थ यह नहीं कि भक्ति-योगी को लौकिक या शास्त्रीय कर्तव्यों में किसी के प्रति कोई अधीनता नहीं रहती। उदाहरणतः मूलमन्त्रजप संध्यावन्दन का अङ्ग होकर भी किया जाता है। अतः भक्ति-योगी के लिए नित्यकर्म आवश्यक ही हैं; यहाँ भगवान् की तात्त्विक स्वतंत्रता और सर्वशेषित्व का प्रतिपादन है।
-
-यह भक्ति-ध्यान तैलधारा के समान अविच्छिन्न होना चाहिए—जलधारा के समान टूट-टूटकर नहीं। वह निरन्तर स्मृतिसन्तति बन जाए और बीच में किसी अन्य स्मृति को प्रवेश न करने दे। उसमें प्रत्यक्षदर्शन के तुल्य विशदता भी हो; भगवान् का स्वरूप, दिव्यमङ्गलविग्रह, गुण और ऐश्वर्य ऐसे स्पष्ट हों मानो वे आँखों के सामने उपस्थित हों।
-
-इस ध्यान का प्रतिदिन, परमपद-प्रयाण के दिन तक अभ्यास करना चाहिए। अभ्यास से उसका उत्कर्ष बढ़ता है। यह उत्कर्ष या तो पापक्षय के कारण समझा जा सकता है—“धर्म से पाप को दूर करता है”—या भजनानन्द के क्रमशः अधिक प्रबल होने से। श्रुति के अनुसार इसे जीवनभर प्रतिदिन करना चाहिए।
-
-यह साधना अन्तिम प्रत्यय तक चलती है। “ज्ञानसन्ततिविशेष” में *विशेष* पद बताता है कि यह साधारण विचारप्रवाह नहीं, अपितु प्रेमयुक्त, अत्यन्त दृढ़ और अखण्ड ज्ञानसन्तति है।
-
-अन्तिम स्मृति तक इस अभ्यास की आवश्यकता गीता में कही गई है:
-
-**संस्कृत मूल — भगवद्गीता ८.६:**
-
-> यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम् ।  
-> तं तमेवैति कौन्तेय सदा तद्भावभावितः ॥
-
-**हिन्दी अनुवाद:** हे कौन्तेय, मनुष्य अन्तकाल में जिस भाव का स्मरण करते हुए शरीर त्यागता है, उसी भाव को प्राप्त होता है, क्योंकि वह सदा उसी भाव से भावित रहा है।
-
-और:
-
-**संस्कृत मूल — भगवद्गीता ८.५:**
-
-> अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम् ।  
-> यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः ॥
-
-**हिन्दी अनुवाद:** जो अन्तकाल में केवल मेरा स्मरण करते हुए शरीर त्यागकर प्रस्थान करता है, वह मेरे भाव को प्राप्त होता है; इसमें कोई संशय नहीं।
-
-अतः भक्ति नामक यह विशेष ध्यान अन्तिम प्रत्यय तक बनाए रखना चाहिए।
-
----
-
-**क्रमशः — उपायविभागाधिकार**
-
-**भक्तियोगी के नित्य-नैमित्तिक कर्तव्य**
-
-भक्तियोग में प्रवृत्त हो जाने पर भी साधक अपने वर्ण और आश्रम के लिए विहित नित्य तथा नैमित्तिक कर्मों से मुक्त नहीं हो जाता। भक्ति रूप विशेष ज्ञानसन्तति को मोक्षोपाय कहा गया है, इसका अर्थ यह नहीं कि वर्णाश्रमधर्म का परित्याग कर दिया जाए। शास्त्र स्पष्ट करता है कि आश्रमधर्मरूप कर्म ब्रह्मविद्या के सहकारी हैं और त्याज्य नहीं हैं। इनका मुख्य प्रयोजन उन पापों तथा रजस्-तमस् की प्रधानता को दूर करना है जो सत्त्ववृद्धि और ज्ञानविकास के प्रतिकूल हैं। जैसे खेती में पौधे के बढ़ने के लिए खरपतवार हटाना आवश्यक है, वैसे ही भक्ति के लिए अपेक्षित निर्मल ज्ञान के विकास हेतु रजस् और तमस् के कारणों का निवारण आवश्यक है। अतः भक्तियोगी नित्य-नैमित्तिक कर्मों का अनुष्ठान स्वतन्त्र मोक्षोपाय समझकर नहीं, अपितु भक्ति के ज्ञानविकास और स्थैर्य के सहकारी अङ्ग के रूप में करता है।
-
-यामुनाचार्य *गीतार्थसंग्रह* में तीनों योगों के पारस्परिक सम्बन्ध और नित्य-नैमित्तिक कर्मों के इस स्थान को बताते हैं।
-
-**संस्कृत मूल — *गीतार्थसंग्रह* [जहाँ प्रति दूषित है वहाँ पाठ प्रसङ्गानुसार पुनर्स्थापित]:**
-
-> भक्तियोगः परैकान्त्यप्रीत्याध्यानादिषु स्थितिः ।  
-> त्रयाणामपि योगानां त्रिभिरन्योन्यसङ्गमः ।  
-> नित्यनैमित्तिकानां च पराराधनरूपिणाम् ॥
-
-**हिन्दी अनुवाद:** भक्तियोग परमेश्वर के प्रति अनन्य प्रेमपूर्वक ध्यान आदि में स्थिर रहने की अवस्था है। तीनों योग परस्पर जुड़े हुए हैं; और नित्य-नैमित्तिक कर्म परमेश्वराराधनरूप होकर इनके सहायक हैं।
-
-अर्थ यह है कि कर्मयोग, ज्ञानयोग और भक्तियोग एक-दूसरे से सर्वथा पृथक् साधन नहीं हैं। पूर्ववर्ती साधन उत्तरवर्ती साधन के लिए अन्तःकरण को शुद्ध और योग्य बनाते हैं; साथ ही नित्य-नैमित्तिक कर्म भगवदाराधनरूप होकर बने रहते हैं। इनके द्वारा सत्त्व की वृद्धि और ज्ञान को ढकने वाले रजस्-तमस् का क्षय होता है।
-
-**कामना-भेद से वही भक्तियोग भिन्न-भिन्न फल देता है**
-
-भक्ति की सामान्य साधना, साधक की कामना के भेद से, मोक्ष के अतिरिक्त अन्य फलों का साधन भी हो सकती है। गीता में यही कहा गया है। जब शास्त्रविहित साधन से इसी लोक में ऐश्वर्य आदि फल प्राप्त होते दिखाई देते हैं, तब साधक में यह विश्वास दृढ़ होता है कि शास्त्र द्वारा प्रतिज्ञात अदृष्ट फल—मोक्ष—भी विधिपूर्वक साधन करने से अवश्य सिद्ध होगा। अणिमा आदि ऐश्वर्य भी उनकी कामना के अनुसार प्राप्त होते हैं। अतः प्रत्येक फल के लिए मूलतः कोई सर्वथा भिन्न भक्ति नहीं है; भेद मुख्यतः अभिलषित फल और ध्यानविषय की दृष्टि से होता है।
-
-**संस्कृत मूल — भगवद्गीता ७.१६–१७:**
-
-> चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन ।  
-> आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ ॥  
-> तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
-
-**हिन्दी अनुवाद:** हे अर्जुन, चार प्रकार के सुकृती जन मेरा भजन करते हैं—आर्त, जिज्ञासु, अर्थार्थी और ज्ञानी। हे भरतश्रेष्ठ, उनमें ज्ञानी नित्ययुक्त और एकभक्ति होने के कारण विशेष रूप से श्रेष्ठ है।
-
-*आर्त* दुःख-निवारण और खोए हुए ऐश्वर्य की पुनःप्राप्ति चाहता है; *जिज्ञासु* प्रकृति से पृथक् आत्मस्वरूप को जानना चाहता है; *अर्थार्थी* धन, ऐश्वर्य आदि चाहता है; और *ज्ञानी* भगवान् को ही चाहता है, क्योंकि वह भगवान् को स्वामी और अपने को उनका शेष जानता है। पहले तीन किसी पृथक् फल की अपेक्षा रखते हैं; ज्ञानी के लिए भगवान् स्वयं फल हैं। इसलिए वह *नित्ययुक्त* और *एकभक्त* कहा गया है। उसका भगवान् से सम्बन्ध किसी अन्य फल की प्राप्ति के बाद समाप्त नहीं होता।
-
-स्रोत में उद्धृत *अनुगीता* का वचन भी यही भेद पुष्ट करता है: अन्य भक्तों की प्रवृत्ति किसी फल की अपेक्षा से होती है, परन्तु तत्त्वबुद्धि को प्राप्त ज्ञानी भगवान् के अतिरिक्त अन्य गति या अन्य आराध्य को नहीं मानता और मोक्ष का अधिकारी होता है। [इस उद्धरण का मुद्रित पाठ अत्यन्त दूषित है; यहाँ अर्थ कन्नड व्याख्या से पुनर्स्थापित किया गया है।]
-
-आर्त और अर्थार्थी अपने इच्छित फलों का भोग कर पुनः संसार में लौटते हैं; इसलिए उनमें *च्यवनधर्मत्व* कहा गया है। जिज्ञासु कैवल्यरूप आत्मानुभव प्राप्त कर सकता है; वह साधारण अर्थ में पुनरावृत्तिरूप पतन न भी हो, तो भी वह परिपूर्ण ब्रह्मानुभव से वंचित है। इसलिए वह भी यहाँ परम फल नहीं है। जो ज्ञानी भगवान् को ही फल मानता है, उसी को चारों में श्रेष्ठ कहा गया है।
-
-**परभक्ति, परज्ञान और परमभक्ति**
-
-मोक्षकामी ज्ञानी की भक्ति निम्नतर फलों के लिए की जाने वाली भक्ति से श्रेष्ठ होने के कारण **परभक्ति** कहलाती है। **परज्ञान** और **परमभक्ति** उस भक्तियोग से क्रमशः उत्पन्न होने वाली दो आगे की अवस्थाएँ हैं। भक्ति स्वयं साधन रहती है; परज्ञान और परमभक्ति उसी साधना के परिपाक में प्राप्त फल और तीव्रतर अवस्थाएँ हैं। *शरणागतिगद्य* में भी परभक्ति, परज्ञान और परमभक्ति की प्रार्थना की गई है; अतः ये तीन पृथक्-पृथक् अवस्थाओं का निर्देश करते हैं।
-
-**परभक्ति का स्वरूप**
-
-परभक्ति साधारण भगवद्प्रीति मात्र नहीं है। सात्त्विक पुरुषों के संसर्ग, श्रवण, मनन आदि से जो सामान्य अनुराग उत्पन्न होता है, वह सत्यज्ञान में रुचि उत्पन्न करता है और साधक को कर्मयोग, ज्ञानयोग तथा अन्ततः भक्तियोग की ओर ले जाता है। परभक्ति वह तीव्र प्रेममय ध्यान है जिसमें यह आग्रह उत्पन्न हो जाता है—“मुझे उन्हें जानना ही है; मुझे उनका प्रत्यक्ष दर्शन होना ही चाहिए।” अतः इसका लक्षण केवल प्रियता नहीं, भगवान् के साक्षात्कार की असह्य उत्कण्ठा है।
-
-व्याख्या एक परम्परागत प्रमाण से बताती है कि शुद्ध अन्तःकरण तथा भक्तिपूर्वक शास्त्रानुसरण से भगवान् का ज्ञान होता है।
-
-**संस्कृत मूल [स्रोत में उद्धृत; दूषित स्थान प्रसङ्गानुसार पुनर्स्थापित]:**
-
-> शुद्धभावं गतो भक्त्या शास्त्राद् वेद जनार्दनम् ।
-
-**हिन्दी अनुवाद:** शुद्ध भाव को प्राप्त होकर, भक्तिपूर्वक शास्त्र के द्वारा जनार्दन को जाना जाता है।
-
-व्याख्या का आशय है कि जो प्रकृति और उसके भोगों को परम पुरुषार्थ नहीं मानता, और धर्म को परमपुरुष की आराधना मानकर करता है, उसका मन कर्मयोग और ज्ञानयोग से शुद्ध होता है और वह भगवत्साक्षात्कार कराने वाले भक्तियोग का अधिकारी बनता है।
-
-परभक्ति प्रत्यक्ष-दर्शन की तीव्र अभिलाषा उत्पन्न करती है। इसका उदाहरण अर्जुन की प्रार्थना है:
-
-**संस्कृत मूल — भगवद्गीता ११.४:**
-
-> मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो ।  
-> योगेश्वर ततो मे त्वं दर्शयात्मानमव्ययम् ॥
-
-**हिन्दी अनुवाद:** हे प्रभो, यदि आप मानते हैं कि मेरे द्वारा उसका दर्शन किया जाना सम्भव है, तो हे योगेश्वर, आप मुझे अपना अविनाशी स्वरूप दिखाइए।
-
-नम्माळ्वार भी इसी उत्कण्ठा को प्रकट करते हैं।
-
-**तमिल मूल — *திருவாய்மொழி* 8.1.1:**
-
-> தேவிமார் ஆவார் திருமகள் பூமி ஏவ மற்று அமரர் ஆட்செய்வார்  
-> மேவிய உலகம் மூன்று அவை ஆட்சி வேண்டு வேண்டு உருவம் நின் உருவம்  
-> பாவியேன் தன்னை அடுகின்ற கமலக் கண்ணது ஓர் பவள வாய் மணியே  
-> ஆவியே அமுதே அலை கடல் கடைந்த அப்பனே காணுமாறு அருளாய்.
-
-**हिन्दी अनुवाद:** श्री और भूमिदेवी आपकी देवियाँ हैं; अन्य अमर आपके आदेश से सेवा करते हैं। तीनों लोक आपके शासन में हैं और भक्त जिस-जिस रूप की इच्छा करें वे सभी आपके ही रूप हैं। हे कमलनयन और प्रवाल-सदृश अधरों वाले मणि, जो इस पापी को व्याकुल करते हैं! हे मेरे प्राण, अमृत, तरङ्गित समुद्र को मथने वाले पिता—मुझे आपका दर्शन होने की कृपा कीजिए।
-
-व्याख्या पाशुर के पदों को विस्तार से समझाती है। श्री और भूमिदेवी उनकी पत्नियाँ हैं; नित्यसूरि उनके आदेश पर सेवा में तत्पर हैं; तीनों लोक उनके शासन में हैं; भक्तों की अपेक्षा के अनुसार ग्रहण किए हुए सभी दिव्य रूप उन्हीं के हैं। उनके कमलनयन, प्रवाल-जैसे अधर, मणि-जैसी कान्ति, जीवनदाता स्वरूप, अमृत-जैसी भोग्यता और क्षीरसागर-मन्थन में प्रकट करुणा—इन सबका स्मरण आळ्वार की उत्कण्ठा को इतना प्रबल करता है कि वे पुकार उठते हैं—“मुझे दर्शन दीजिए।” यही परभक्ति का स्वरूप है।
-
-एक अन्य पाशुर द्वारा यही बताया गया है कि यह उत्कण्ठा इतनी बढ़ जाती है कि शरीर भी विलम्ब सहन करने में असमर्थ प्रतीत होता है।
-
-**तमिल मूल — *திருவாய்மொழி* 6.9.4 [इस प्रति में पाठ बहुत दूषित]:**
-
-> [इस उद्धरण की तमिल पंक्तियाँ कन्नड लिप्यन्तरण में अत्यन्त विकृत हैं; अतः बिना प्रमाण के पूर्ण पाठ गढ़ा नहीं गया है।]
-
-**हिन्दी अनुवाद:** “यह शरीर दुर्बल हो रहा है और अवयव शिथिल पड़ रहे हैं। हे स्वामी, जिन्होंने मुझे अपने चरण दिए, स्वर्गवासी देवता आपकी सेवा करते रहें; पर मुझे कम से कम एक ऐसा दिन दीजिए जब मैं आपको प्रत्यक्ष देख सकूँ।”
-
-[**पाठ-सूचना:** यहाँ अर्थ मूल कन्नड व्याख्या के स्पष्ट आशय के अनुसार दिया गया है और दूषित पाठ को चुपचाप सुधारने के बदले चिह्नित किया गया है।]
-
-**परज्ञान का स्वरूप**
-
-जब परभक्ति की यह तीव्र उत्कण्ठा भगवान् की कृपा से फलित होती है, तब वे स्वयं अपना स्वरूप साधक पर प्रकट करते हैं। भगवान् का जो अत्यन्त विशद प्रत्यक्षानुभव तब उत्पन्न होता है, वही **परज्ञान** कहलाता है। यह साधक की उत्कण्ठा के उत्तर में कृपापूर्वक प्रदान किया गया साक्षात्कार है। फिर भी यह अभी साधक की वर्तमान अवस्था के अनुरूप समयविशेष में दिया गया दर्शन है; मुक्तावस्था का अखण्ड और नित्य अनुभव अभी नहीं है।
-
-इसीलिए व्याख्या इस दर्शन को मोक्ष में प्राप्त होने वाले सर्वथा परिपूर्ण ब्रह्मानुभव से भिन्न करती है। यह वास्तविक साक्षात्कार है और पूर्ववर्ती ध्यान की अपेक्षा अत्यन्त पूर्ण भी है; परन्तु मुक्तात्मा के निरन्तर, सर्वाङ्गपूर्ण अनुभव के तुल्य अभी नहीं है।
-
-**परमभक्ति का स्वरूप**
-
-परज्ञान से एक और तीव्र अवस्था उत्पन्न होती है। भगवान् को प्रत्यक्ष देख लेने के बाद भक्त उस दर्शन के क्षणमात्र-विच्छेद को भी सह नहीं सकता। प्राप्त अनुभव फिर कहीं छूट न जाए—यह भय और उसे निरन्तर बनाए रखने की असह्य आकांक्षा **परमभक्ति** कहलाती है। इस अवस्था में भगवद्वियोग असह्य हो जाता है।
-
-आळ्वारों के वचनों द्वारा इस दशा को दिखाया गया है। एक बार प्रत्यक्षानुभव का आस्वाद पाकर वे फिर भगवान् को सामने प्रकट होने के लिए पुकारते हैं और उससे कम किसी वस्तु से सान्त्वना स्वीकार नहीं करते। भगवान् स्वयं ऐसे भक्त की रक्षा का व्रत धारण किए हुए हैं; अतः भक्त अपनी उत्कट इच्छा में भगवान् की प्रतिज्ञा, श्री के साथ उनका सम्बन्ध और उनकी करुणा तक को उनके समक्ष रखकर शीघ्र अनुग्रह की याचना करता है।
-
-तीनों अवस्थाओं का सार एक श्लोक में दिया गया है:
-
-**संस्कृत मूल [मुद्रित उद्धरण से पाठ पुनर्स्थापित]:**
-
-> परभक्तिः पुरादृष्टप्रत्यक्षाभिनिवेशनम् ।  
-> परज्ञानं तु तस्यैव साक्षात्कारः परिस्फुटः ।  
-> पुनस्तद्विश्लेषभीरुत्वं परमाभक्तिरुच्यते ॥
-
-**हिन्दी अनुवाद:** जिस भगवान् का पहले प्रत्यक्ष दर्शन नहीं हुआ, उनके प्रत्यक्ष दर्शन की तीव्र अभिलाषा परभक्ति है। उसी भगवान् का अत्यन्त स्पष्ट साक्षात्कार परज्ञान है। उसके बाद उनसे वियोग का भय परमभक्ति कहलाता है।
-
-परमभक्ति के उत्पन्न होने पर भगवान् भक्त को दीर्घकाल तक विरह में नहीं रखते। जो अपने आश्रित की रक्षा के लिए प्रतिज्ञाबद्ध है, उसके समक्ष भक्त की यह असह्य उत्कण्ठा स्वयं एक अपरिहार्य पुकार बन जाती है। अतः भगवान् उसके मनोरथ को पूर्ण कर परिपूर्ण ब्रह्मानुभव और तत्सम्बन्धी नित्यकैंकर्य प्रदान करते हैं।
-
-अब तक बताई गई क्रमशः प्रक्रिया इस प्रकार है। जीव के सूक्ष्म, अनादि सुकृत के कारण भगवान् जन्मकाल से ही उस पर कृपादृष्टि डालते हैं। उससे सात्त्विक पुरुषों का संसर्ग प्राप्त होता है और सामान्य भगवद्भक्ति जागृत होती है। वह भक्ति तत्त्वज्ञान तथा मोक्षेच्छा उत्पन्न करती है। कर्मयोग और ज्ञानयोग से शुद्ध होकर साधक भक्तियोगरूप ध्यान का अधिकारी बनता है। उस भक्ति की परिपक्वता परभक्ति है; भगवान् की कृपा से उससे परज्ञानरूप प्रत्यक्ष दर्शन होता है; और उस दर्शन से परमभक्ति—वियोग-असहिष्णु निरन्तर दर्शनाकाङ्क्षा—उत्पन्न होती है। अन्ततः भगवान् ही इस उत्कण्ठा को पूर्ण ब्रह्मानुभव और नित्यकैंकर्य में परिणत करते हैं।
 
 **आगे का अनुवाद — उपायविभागाधिकार**
 
@@ -9585,110 +10131,5 @@ This completes the **Upāya-vibhāgādhikāra**, the ninth adhikāra of the *Śr
 यहीं *श्रीमद्रहस्यत्रयसार* का नवम **उपायविभागाधिकार**, कन्नड *आचार्यहृदयान्वेषिणी* के अर्थ-तात्पर्य सहित, समाप्त होता है।
 
 ---
-</details>
-
-<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
-
-९. उपायविभागाधिकारः ((मुक्ति की) प्राप्ति के उपायों का वर्गीकरण)
-
-उपनिषदों में भगवान् को स्वयं ही अपनी प्राप्ति का उपाय घोषित किया गया है। उनकी कृपा जीतने के लिए भक्ति तथा प्रपत्ति के मार्ग निर्दिष्ट किए गए हैं। इन मार्गों का ग्रहण (पूर्वकृत) सत्कर्मों के महान् परिपाक का फल है, और इसके लिए भी, समस्त की सृष्टि करने में समर्थ भगवान् ही स्वयं कारण हैं।
-
-उनके (अर्थात् मुमुक्षुओं के) द्वारा ग्रहण किया जाने वाला उपाय एक विशिष्ट प्रकार का ज्ञान-विकास है।
-
-इस उपाय द्वारा जो उपेय अथवा प्राप्तव्य वस्तु प्राप्त की जा सकती है, वह दूसरे प्रकार का विशिष्ट ज्ञान-विकास है।
-
-इनमें से जो विशिष्ट ज्ञान-विकास उपाय है, उसे ज्ञान के करणों (इन्द्रियों आदि साधनों) की सहायता की अपेक्षा रहती है और वह शास्त्रों में विहित है। उसका विषय वे ब्रह्म हैं, जो सदा पाँच धर्मों—सत्यम्, ज्ञानम्, अनन्तम्, आनन्दम्, अमलत्वम्—से युक्त हैं, जो उनके स्वरूप (द्रव्य) को परिभाषित करते हैं, तथा उन गुणों से भी युक्त हैं जो अपनी-अपनी विद्या अथवा उपासना-रूप के साथ अनिवार्य रूप से सम्बद्ध रहते हैं।
-
-जो उपेय (प्राप्तव्य) एक विशिष्ट प्रकार का ज्ञान-विकास है, उसे ज्ञान के किसी करण की अपेक्षा नहीं रहती। वह जीवात्मा का स्वाभाविक उत्तराधिकार (सहज सम्पत्ति) है और उसका विषय वे ब्रह्म हैं जो समस्त गुणों तथा दिव्य विभूतियों से परिपूर्ण हैं।
-
-'तत्क्रतु' का सिद्धान्त (तत्क्रतु न्याय—जिसका तात्पर्य यह है कि मनुष्य जिस रूप अथवा रीति से और जिन गुणों के साथ ईश्वर का ध्यान करता है, उसी रूप में और उन्हीं गुणों के साथ वह उन्हें प्राप्त करता है; यद्यपि किसी विद्या में भगवान् की सेवा विशेष रूप से विहित नहीं होती, तथापि मुक्ति के पश्चात् वह प्राप्त होगी) केवल इतना कहता है कि जिन गुणों (तथा रूपों) का ध्यान किया जाता है, वे प्राप्ति में सम्मिलित रहेंगे—किन्तु वह अन्य गुणों (तथा रूपों) का निषेध नहीं करता।
-
-भगवान् की सेवा भी उपेय (प्राप्तव्य) है, क्योंकि वह उस (भगवद्-) अनुभव का उद्रेक (उमड़ाव) है जो प्राप्त किया जाता है।
-
-भगवान् ही उपाय और उपेय दोनों हैं
-
-ईश्वर उस ज्ञान के विषय हैं जो उपाय है, और उस ज्ञान के भी विषय हैं जो प्राप्ति (उपेय) है। वे उपाय हैं, क्योंकि वे (अभिलषित) फल के दाता हैं; और इसी प्रकार वे उपेय हैं, क्योंकि वे स्वयं ही वह विषय हैं जिसका भोग (अनुभव) किया जाना है।
-
-जिस मुमुक्षु ने प्रपत्ति को एकमात्र एवं स्वतन्त्र साधन के रूप में ग्रहण किया है, उसके विषय में ईश्वर ही अन्य उपायों का स्थान ग्रहण कर लेते हैं।
-
-अन्यों के विषय में भी (अर्थात् जो भक्ति ग्रहण करते हैं), जिन ईश्वर की कृपा भक्ति के सहायक साधन के रूप में की गई प्रपत्ति द्वारा जीत ली गई है, वे बीच में हस्तक्षेप करते हैं और—कर्मयोग के आरम्भ तथा (विहित) उपासना की पूर्णता के बीच की उन अवस्थाओं में, जहाँ (अनुष्ठेय) कर्म-कर्तव्य उनके लिए अत्यन्त कठिन होते हैं, उन कर्म-कर्तव्यों का स्थान ग्रहण करके—पापों के निवारण तथा उस सत्त्व की अभिव्यक्ति को सम्पन्न करते हैं, जो उन (कर्मों) के सम्पादन से हो सकती थी। वे यह भी सुनिश्चित करते हैं कि जो उपासना अथवा आराधना उपाय के रूप में ग्रहण की गई है, वह फल देने योग्य पूर्ण हो जाए।
-
-कर्मयोग का अर्थ है—जीवात्मा तथा परमात्मा के यथार्थ स्वरूप के विषय में शास्त्रों से प्राप्त ज्ञान के फलस्वरूप कुछ विशिष्ट प्रकार के कर्मों अथवा अनुष्ठानों एवं कर्तव्यों का सम्पादन। ये अनुष्ठान एवं कर्तव्य इस प्रकार हैं—(1) नित्यकर्म, अर्थात् वे नियमित कर्तव्य जिन्हें अनिवार्य रूप से करना होता है (जैसे प्रतिदिन की सन्ध्यावन्दना), (2) नैमित्तिककर्म, अर्थात् वे अनुष्ठान जिन्हें विशिष्ट अवसरों पर अनिवार्य रूप से करना होता है (जैसे सूर्य अथवा चन्द्र के ग्रहण पर), तथा (3) वे काम्य कर्म जो वैकल्पिक हैं और जिन्हें अपनी सामर्थ्य के भीतर चुना गया है। यद्यपि ये काम्य अनुष्ठान स्वर्ग जैसे कुछ विशिष्ट फलों की प्राप्ति के लिए विहित हैं, तथापि इन्हें उन फलों की किसी अभिलाषा के बिना करना होता है। ये समस्त अनुष्ठान एवं कर्तव्य—(1), (2) और (3)—कर्मयोगी को नियमित रूप से तथा विहित नियमों के अनुसार करने होते हैं।
-
-इस कर्मयोग के कई उपभेद हैं, जिनका वर्णन 'कुछ लोग देवताओं की उपासना के स्वरूप वाले अनुष्ठान अथवा यज्ञ करते हैं' (भगवद्गीता 4.25) इस प्रकार आरम्भ होने वाले श्लोकों में किया गया है। इनमें देवताओं का अर्चन, तप का अनुष्ठान, तीर्थस्थानों की यात्रा, दान, तथा यज्ञ जैसी वस्तुएँ सम्मिलित हैं।
-
-जिस प्रकार, अधिकार के भेदों के अनुसार, प्रपत्ति या तो भक्ति के माध्यम से अथवा स्वयं साक्षात्, भक्ति के हस्तक्षेप के बिना, मुक्ति-प्राप्ति का साधन बन जाती है, उसी प्रकार कर्मयोग भी, या तो ज्ञानयोग के माध्यम से अथवा उसके बिना, यम (संयम), नियम (अनुष्ठानों का पालन) और प्राणायाम (श्वास का नियन्त्रण) जैसे योगांगों की सहायता से, अपनी आत्मा के दर्शन का साधन बन जाता है।
-
-ज्ञानयोग है—कर्मयोग द्वारा अपने मन को जीत लेने वाले पुरुष के द्वारा, अपने उस स्वरूप का—अर्थात् जड़ द्रव्य (शरीर, इन्द्रियों आदि) से भिन्न आत्मा का—निरन्तर एवं अविच्छिन्न चिन्तन; वह स्वरूप, जो ईश्वर के साथ अपने शरीर-रूप सम्बन्ध के कारण उनका प्रकार (मोड) है। आत्मा ईश्वर का शरीर है (जैसा पहले बताया जा चुका है), क्योंकि वह उनके द्वारा धारित एवं नियन्त्रित है और उनके प्रयोजनों की सेवा करती है।
-
-यदि किसी पुरुष ने कर्मयोग तथा ज्ञानयोग से पूर्वित योग के अभ्यास द्वारा अपनी आत्मा का दर्शन (आत्मावलोकन) प्राप्त करने में सफलता पा ली है, और यदि वह इस दर्शन के आनन्द के भोग में स्थायी रूप से आकृष्ट होने के उस जाल से बच निकलता है—जो आनन्द इतना महान् है कि समस्त विषय-सुखों के प्रति विरक्ति उत्पन्न कर देता है—तब वह भक्तियोग का अभ्यास आरम्भ करता है, जो भगवद्-अनुभव-रूप परम लक्ष्य की प्राप्ति का साक्षात् साधन है। भक्तियोग का अभ्यास करते समय अभिलाषी भगवान् का, अपनी उस आत्मा के अन्तरात्मा अथवा अन्तर्यामी के रूप में चिन्तन करता है, जो उनका (भगवान् का) शरीर है। उसने अपनी शुद्ध आत्मा का जो दर्शन पहले ही प्राप्त कर लिया है, वह तब उपयोगी होता है, क्योंकि उसी के माध्यम से वह उसके अन्तरात्मा तक पहुँचता है—ठीक वैसे ही जैसे जिस वस्त्र में कोई रत्न बँधा हो, उसे रत्न के दर्शन से पूर्व देखना पड़ता है। इस प्रकार अपनी आत्मा का दर्शन भक्तियोग के अभ्यास के लिए एक योग्यता (अधिकार) का कार्य करता है।
-
-भक्तियोग वह विशिष्ट उपासना-रूप है जो अनुपम प्रेम के स्वरूप वाला है और जिसका विषय भगवान् का स्वरूप तथा तत्सम्बन्धी (रूप, गुण आदि) है—वे भगवान्, जो किसी अन्य पर आश्रित नहीं, किसी अन्य के अधिकार के अधीन नहीं, और किसी अन्य के प्रयोजनों की सिद्धि के लिए विद्यमान नहीं।
-
-भक्ति ज्ञान की एक अविच्छिन्न धारा के रूप में है, जो निरन्तर बहती हुई तैल-धारा के समान अखण्ड स्मृति के स्वरूप वाली है; उसमें प्रत्यक्ष (चाक्षुष) अनुभव के समान स्पष्टता होती है; वह परमपद की यात्रा के दिन-पर्यन्त प्रतिदिन अभ्यास किए जाने से उत्तरोत्तर बलवती होती जाती है, और अन्तिम क्षण की स्मृति में परिणत होती है।
-
-अपने वर्ण तथा आश्रम के अनुष्ठानों एवं कर्तव्यों का सम्पादन उसका (भक्तियोग का) अंग (सहायक) है, क्योंकि वह उन पापों को दूर करता है जो रजस् और तमस् को उत्पन्न करते हैं—जो पाप, खरपतवार की भाँति, उस सत्त्व की वृद्धि में विघ्न डालते हैं, जो ज्ञान-विकास के लिए अत्यन्त आवश्यक है।
-
-यह भक्तियोग, साधक की विशिष्ट अभिलाषा के अनुसार, (इस लोक अथवा स्वर्ग में) ऐश्वर्य तथा अन्य फलों (जैसे कैवल्य) की प्राप्ति का भी साधन है। यह दुर्बलमति जनों के विश्वास को दृढ़ करने के लिए है, जैसा श्लोक में कहा गया है—
-
-'भक्तियोग से उत्पन्न होने वाले लौकिक लाभ भी बताए गए हैं। वे मुक्ति-प्राप्ति में विश्वास उत्पन्न करते हैं (क्योंकि इन लौकिक लाभों के उदाहरण से शास्त्र-कथित बात की पुष्टि हो जाती है)।'
-
-यही भाव गीता (7.16) के उस श्लोक में व्यक्त है, जो कहता है—'चार प्रकार के मनुष्य मेरी उपासना करते हैं', इत्यादि।
-
-वहाँ ज्ञानी की जो श्रेष्ठता इन शब्दों में कही गई है—'इनमें ज्ञानी श्रेष्ठ है, क्योंकि वह सदा भगवान् के साथ रहना चाहता है और अनन्यरूप से केवल उन्हीं में अनुरक्त है'—उसका वर्णन स्वयं भगवान् इस प्रकार करते हैं—
-
-'चार प्रकार के मनुष्य मेरे जन हैं। वे सब भक्त हैं। इनमें जो केवल मेरी ही अनन्य उपासना करते हैं, वे श्रेष्ठ हैं, क्योंकि वे अन्य देवताओं की शरण में नहीं जाते। वे विहित अनुष्ठानों एवं कर्तव्यों को उनके फलों की चिन्ता किए बिना सम्पन्न करते हैं और केवल मुझे ही प्राप्त करना चाहते हैं। अन्य तीन प्रकार के भक्त उन लौकिक फलों की अभिलाषा करते हैं जिनका अन्त है, और वे स्खलन के अधीन हैं। जो बुद्धिमान् मनुष्य अनन्य एवं एकनिष्ठ भक्ति से मेरी उपासना करता है, वह मोक्ष प्राप्त करता है।'
-
-इस प्रकार जो भक्तियोग मोक्ष-प्राप्ति के साधन के रूप में विहित है, उसे परभक्ति कहा गया है।
-
-सात्त्विक जनों (तथा शास्त्रों) के सान्निध्य से उत्पन्न होने वाला और परभक्ति को जन्म देने वाला भगवत्-प्रेम भी भक्ति कहलाता है, क्योंकि वह ईश्वर को पूर्ण स्पष्टता से जानने की उत्कट अभिलाषा उत्पन्न करता है।
-
-कहा गया है—
-
-'भगवान् तथा अपने गुरुओं के प्रति भक्ति के कारण, मैंने आध्यात्मिक शुद्धि प्राप्त की है और शास्त्रों की सहायता से जनार्दन को जाना है।'
-
-अतएव परभक्ति क्रमशः उस सत्य के ज्ञान से उत्पन्न होती है जो शास्त्रों से प्राप्त होता है और कर्मयोग आदि की ओर ले जाता है।
-
-वह (परभक्ति), अपने क्रम में, भगवान् को देखने की उत्कट अभिलाषा तथा दृढ़ संकल्प उत्पन्न करती है—
-
-'हे प्रभो, जो ज्ञान आदि गुणों के आवास हैं! कृपा करके अपना सम्पूर्ण स्वरूप दिखाइए!'
-
-'ऐसी कृपा कीजिए कि मैं आपको देख सकूँ।'
-
-'किसी दिन मैं आपको देखूँ!'
-
-केवल इसी उत्कट अभिलाषा से वह भगवान् की कृपा जीत लेता है, जो उसे कुछ काल के लिए अपने पूर्ण चाक्षुष (प्रत्यक्ष) दर्शन का पुरस्कार देते हैं। इस चाक्षुष दर्शन को परज्ञान कहते हैं।
-
-भगवान् के स्वरूप के इस पूर्ण दर्शन से भगवान् के प्रति एक अत्यधिक एवं अनुपम प्रेम उत्पन्न होता है, जो किसी सरोवर को देखकर अत्यन्त तृषित मनुष्य द्वारा अनुभव की जाने वाली व्याकुलता के समान है। भगवान् के प्रति इस अत्यधिक एवं अनुपम प्रेम को परमभक्ति कहते हैं।
-
-परमभक्ति भगवान् का बिना किसी सीमा के अनुभव करने की उत्कट अभिलाषा तथा दृढ़ संकल्प उत्पन्न करती है, क्योंकि भक्त यह अनुभव करता है कि भगवान् के इस अनुभव के बिना और अधिक जीवित रहना असम्भव है, जैसा तिरुवाय्मोऴि (10.10-1) में वर्णित है (जहाँ आळ्वार यह पुकार उठते हैं कि अब वे भगवान् को अपने से जाने नहीं देंगे), और यह कि उसे भगवान् के साथ एकत्व प्राप्त करना ही होगा; और वह यह सब एक ऐसी शपथ के साथ घोषित करता है जिसकी भगवान् उपेक्षा नहीं कर सकते। यह भगवान् में भी उसे तत्काल मोक्ष देने की अत्यधिक उत्कण्ठा उत्पन्न करती है और मिलन की उसकी महती तृषा को शान्त करके उसे मोक्ष प्राप्त कराती है।
-
-जो मनुष्य प्रपत्ति को साक्षात् एवं स्वतन्त्र साधन के रूप में अपनाता है, उसके लिए प्रपत्ति परभक्ति का स्थान ग्रहण कर लेती है।
-
-चूँकि भक्तियोग उनके लिए उपयुक्त नहीं है जो तीन उच्च वर्णों में नहीं आते, और इसी प्रकार उन तीन वर्णों के उन जनों के लिए भी नहीं जो ज्ञान अथवा सामर्थ्य, अथवा दोनों से रहित हैं, और चूँकि वह उनके लिए भी उपयुक्त नहीं जो अपने फल (अर्थात् मोक्ष) की प्राप्ति में किसी विलम्ब को सह नहीं सकते और इसीलिए अत्यन्त अधीर हैं—अतएव उनके लिए प्रपत्ति मोक्ष के एकमात्र एवं स्वतन्त्र साधन के रूप में विहित है। चूँकि वह समस्त अभिलषित वस्तुओं की प्राप्ति का साधन होगी, अतएव जो अपनी सीमाओं को जानते हैं, उनके लिए वह परभक्ति के स्थान पर विहित की गई है।
-
-जिस प्रकार विद्याओं का अभ्यास करने वाले मनुष्य के विषय में परभक्ति के पश्चात् प्राप्ति की कुछ अवस्थाएँ (जैसे परज्ञान) आती हैं, उसी प्रकार इस प्रपत्ति के पश्चात् भी, जो मनुष्य इसे स्वतन्त्र उपाय के रूप में अपनाता है, उसकी अभिलाषा के अनुसार कुछ अनुकूल फल अथवा अवस्थाएँ आएँगी। इन अवस्थाओं को प्रपत्ति के फलों का ही अंश समझना चाहिए।
-
-इस प्रकार प्रपत्ति तथा भक्ति, अपने-अपने अधिकारियों के विषय में, विकल्परूप कही जाती हैं, क्योंकि वे एक ही अन्तिम लक्ष्य अथवा फल की प्राप्ति कराती हैं।
-
-भक्ति प्रपत्ति से भिन्न है
-
-ये दोनों परस्पर भिन्न हैं—यह इस अधिकरण (प्रकरण) से स्पष्ट है—'ब्रह्मविद्याएँ भिन्न हैं, क्योंकि उनके नाम आदि भिन्न हैं' (ब्रह्मसूत्र 3.3.56)।
-
-इनमें से किसी को भी चुनने का विकल्प है—यह भी इस प्रकरण से स्पष्ट है—'विकल्प है (किसी को भी ग्रहण करने का), क्योंकि परिणाम अथवा (अन्तिम) फल एक ही है' (ब्रह्मसूत्र 3.3.57)।
-
-यह देखा जा सकता है कि जैसे उपासनाओं में मन्त्र आदि (अंगों) में भेद रहते हैं, वैसे ही न्यासविद्या में भी वेद की भिन्न-भिन्न शाखाओं तथा आगमों की भिन्न-भिन्न संहिताओं में भेद कहे गए हैं।
-
-जैसे नमस्कार तीन रूपों में विभक्त है—वाचिक, मानसिक तथा कायिक—वैसे ही प्रपत्ति भी, इन भेदों में से किसी एक की अधिकता के कारण, भिन्न-भिन्न प्रकार की कही जाती है।
-
-कुछ लोगों ने यह कहा है कि जैसे नमस्कार तब पूर्ण होता है जब तीनों—वाचिक, मानसिक तथा कायिक—संयुक्त होते हैं, वैसे ही प्रपत्ति भी तब पूर्ण होती है जब वाचिक तथा कायिक क्रियाएँ मानसिक अवस्थाओं अथवा ज्ञान के साथ संयुक्त होती हैं। उनके इस कथन को इस अर्थ में समझना चाहिए कि मानसिक प्रपत्ति ही पूर्ण एवं परिपूर्ण है, और वाचिक तथा कायिक क्रियाएँ, मानो, उस मानसिक प्रपत्ति (ज्ञान) का उद्रेक (उमड़ाव) हैं।
-
-हम पहले ही कह चुके हैं कि ये सब, इन्हें अपनाने वालों के अधिकार के अनुसार, अभिलषित फल को उत्पन्न करने वाले हैं।
-
-वे ही (यथार्थ) ब्राह्मण हैं जो निम्नलिखित को जानते हैं—(1) अपनी अवस्था (अर्थात् वर्ण, आश्रम आदि) के अनुरूप कर्मयोग; (2) ज्ञानयोग, जो अपने कल्याणकारी फलों के कारण तीव्र बुद्धि से ग्रहण किया जाता है; (3) भक्तियोग, जो आनन्दमय अन्तर्दृष्टि वालों द्वारा ग्रहण किया जाता है; तथा (4) प्रपत्ति, जो (अन्य तीन के लिए) योग्यताओं से रहित तथा मोक्ष-प्राप्ति में विलम्ब न सह सकने वाले जनों को भगवत्कृपा से तत्काल फल प्रदान करती है।
-
-कर्म, ज्ञान, उपासना (भक्ति) तथा इसी प्रकार शरणागति—ये वेदों में मोक्ष-प्राप्ति के लिए विहित उत्तम मार्ग हैं (ब्रह्मसूत्र के व्याख्याकार, जैसे सुदर्शन भट्ट, यह इंगित करते हैं कि नामों का यह भेद विशेष रूप से 'न्यास' पर लागू होता है, क्योंकि वह 'चिन्तन करना', 'ध्यान करना' तथा 'अर्चन करना'—जो अन्य विद्याओं के सम्बन्ध में प्रयुक्त होते हैं और एक ही अर्थ रखते हैं—इन शब्दों से भिन्न शब्द है, जबकि 'न्यास' का अर्थ सर्वथा भिन्न है); इनमें से कुछ अप्रत्यक्ष एवं सहायक साधन हैं (अर्थात् कर्म तथा ज्ञान), जबकि अन्य—भक्ति तथा शरणागति—मुक्ति के साक्षात् एवं स्वतन्त्र उपाय हैं।
-
-इनमें से कुछ (अर्थात् कर्म तथा ज्ञान) का केवल एक ही रूप है (अप्रत्यक्ष एवं सहायक साधन होने का); भक्ति का भी केवल एक ही रूप है (मुक्ति के साक्षात् एवं स्वतन्त्र साधन होने का); जबकि शरणागति अथवा प्रपत्ति के दो रूप हैं—भक्ति की ओर ले जाने वाले अप्रत्यक्ष एवं सहायक साधन होने का, तथा मुक्ति-प्राप्ति के साक्षात् एवं स्वतन्त्र साधन अथवा उपाय होने का भी। बुद्धिमान् जन (जो शास्त्रों को जानते हैं), इन उपायों के इस एकविध अथवा द्विविध स्वभाव के कारण उनमें विद्यमान भेद को भलीभाँति समझकर, सर्वरक्षक सारथि (श्रीकृष्ण) के अन्तिम वचनों (चरमश्लोक) में आनन्दित होते हैं (अर्थात् वे शरणागति को ही श्रेष्ठ मानते हैं)।
 </details>
 </details>
