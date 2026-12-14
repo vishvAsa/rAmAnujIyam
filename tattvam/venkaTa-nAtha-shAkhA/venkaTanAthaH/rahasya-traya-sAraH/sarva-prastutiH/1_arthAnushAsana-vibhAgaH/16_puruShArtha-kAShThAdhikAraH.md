@@ -83,6 +83,13 @@ El **servicio** del Señor **se extiende**
 En cuanto al **servicio** de aquellos que son **queridos** para él (Bhāgavatas).
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+१६. पुरुषार्थकाष्ठाधिकारः (हमारे परम लक्ष्य (पुरुषार्थ) की चरम सीमा)
+
+लौकिक जगत् में, राजा कभी-कभी अपने आश्रितों तथा आभूषणों का उपयोग अपने प्रियजनों—जैसे पुत्रों, पत्नियों आदि—के प्रयोजनों की सिद्धि के लिए करता है; और वेदों में यह घोषित है कि समस्त देव भक्त को अपनी आहुतियाँ अर्पित करते हैं। इसी प्रकार, लक्ष्मीपति, चेतन प्राणियों तथा अचेतन पदार्थों का उपयोग उन जनों के प्रयोजनों की नित्य सिद्धि के लिए करते हैं जिन्होंने उनकी कृपा जीत ली है, क्योंकि वे स्वतन्त्र हैं और उनके स्वामी हैं। अतएव, हम जैसे जनों के लिए, जिनके मन संन्यासियों के शिरोमणि (अर्थात् श्रीरामानुज) जैसे महात्माओं के उपदेश से अनुशासित हुए हैं, भगवान् की सेवा उनके प्रियजनों (भागवतों) की सेवा-पर्यन्त विस्तृत है।
+</details>
+
 <details><summary>मूलम् (सं॰प॰)</summary>
 
 स्वतन्त्रस्वामित्वात् स्वबहुमतिपात्रेषु नियतं  
@@ -349,6 +356,139 @@ En cuanto al **servicio** de aquellos que son **queridos** para él (Bhāgavatas
 स्वयम्बुरुषार्त्तमाऩ भगवत् कैङ्कर्यमाग उत्तर कृत्यत्तैच्
 चॆय्य वेण्डुमॆऩ्ऱार् कीऴ्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Chapter Sixteen: The Ultimate Limit of the Human Goal (*Puruṣārtha-kāṣṭhādhikāra*)**
+
+**Invocations:**
+
+श्रीः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
+
+*Śrī; obeisance to Śrīnivāsa; obeisance to Śrī Rāmānuja; obeisance to Śrī Nigamānta Mahādeśika.*
+
+स्वतन्त्रस्वामित्वात् स्वबहुमतिपात्रेषु नियतं ।
+श्रियःकान्तो देवः स खलु विनियुङ्क्ते चिदचितौ ॥
+
+*The Lord, the beloved of Śrī, certainly employs sentient and insentient beings, according to His will, in the service of those persons who are especially dear to Him, because He is independent and possesses lordship over all.*
+
+**Introduction.** At the close of the preceding chapter it was said that the character of a *śeṣa*—one who belongs to another for the other's sake—is to exist for the excellence of the *śeṣin*, the one to whom one belongs. In the statement, cited from the *Vedārthasaṅgraha*, “That whose very nature consists in being accepted for the sake of bringing excellence to another is the *śeṣa*; that other is the *śeṣin*,” the central meaning of service was established. In the Mūlamantra, the sentient being's relation as *śeṣa* to the Lord is the principal matter. The *śeṣin* is the person whose excellence one wishes to promote, and for whose sake one is available to be employed. Accordingly, the Lord is the *śeṣin*, and the individual soul is His *śeṣa*.
+
+But if one's essential condition of belonging to another is appropriate only with reference to the Supreme Self, how can the same soul be described as belonging also to the Āḻvārs, the teachers, and the Lord's devotees? And, if service to Bhagavān is the soul's proper service, how can service to devotees be prescribed as an indispensable obligation? The answer to these questions is given in this chapter. Its purpose is to establish, on scriptural authority, that service to the Lord extends all the way to service to His devotees.
+
+**Explanation of the verse.** *Śriyaḥ-kāntaḥ* means the husband of Śrī, Lakṣmī, who is sought by everyone. *Saḥ* means “that well-known Lord”; He is known especially for His affection toward those who seek refuge in Him. *Devaḥ* signifies His sovereignty over His divine play. *Cid-acitau* denotes the sentient and the insentient. *Sva-bahumati-pātreṣu* means “toward those devotees who are the objects of His special regard.” *Niyatam* means always, as a rule; *viniyuṅkte khalu* means that He does indeed appoint or direct them to serve. All sentient and insentient things belong to the Lord; by His command they belong also, in the appropriate manner, to the devotees whom He particularly loves. This is a conclusion supported by authoritative teaching.
+
+One may now ask: although the Lord may command that all be made subject to His devotees, how does it follow that devotees should actually receive their service? The next verse answers by appealing to worldly usage, revelation, and the example of the earlier teachers. Its Sanskrit text is damaged in the scan; the discernible portions are:
+
+> यथालोकाम्नायं यतिपतिमुखैः … ।
+> ततो नः कैङ्कर्यं … अभवत् ॥
+>
+> [Reading uncertain: intervening words cannot be established safely from this copy.]
+
+In ordinary life, in the Veda, and in the conduct of earlier teachers headed by the Lord of Ascetics, Śrī Rāmānuja, it is established that the service desired by the Lord culminates in service to devotees. Since we follow these teachers and their teaching, service to the Lord has, for us, come to include service to His devotees. The intended conclusion is not that service to Bhagavān ceases; rather, its proper range extends to those who are especially beloved to Him.
+
+<!-- Source PDF pp. 5–6. -->
+
+**General purport.** The Supreme Lord always sports in union with Śrī, directs the creation, preservation and dissolution of the world, and is completely independent. All sentient and insentient things are His property, and He is their master. We belong to Him, and He may employ us however He pleases. He holds the foremost devotees exceedingly dear; to become their servants and perform service for them is therefore particularly agreeable to Him. Thus this sixteenth chapter teaches that service to Bhagavān reaches its highest limit in service to Bhagavatas. This is why the chapter bears the name “The ultimate limit of the human goal.”
+
+What does service to the Lord mean in practice? It means every kind of service pleasing to Him. Since service to the devotees whom He cherishes is pleasing to the Lord, service to them is included in that very service. It is this special subject which the chapter now examines.
+
+The wording “the beloved of Śrī” and “the Lord who plays” is purposeful. The Lord is never without Lakṣmī. In His delight in the activities of creating, sustaining and governing the world, He always has Śrī beside Him. Therefore the expression *śriyaḥ-kānto devaḥ* has been chosen. The same usage appears in the first verse of the *Vedāntadīpa* graciously given by Śrī Yatirāja. The scriptural description of the Lord who, together with Lakṣmī, engages in the divine play of creation, government and the rest, has this sense. It is consequently said that He directs both the sentient and the insentient according to His will: both are His, exist along with Him in the relation proper to His body, and are directed by Him.
+
+भोक्ता भोग्यं प्रेरितारं च मत्वा … ।
+
+*Recognizing the experiencer, the experienced, and the One who impels them …* [The remainder of the cited sentence is not printed clearly here.]
+
+According to this revelation, the Lord is the director of the sentient being, who is the experiencer, and of the insentient, which is experienced. The words “because of independence and lordship” show why He can direct both at will. If someone has independence, he can direct what is dependent on him. But independence alone does not authorize him to direct a thing that is not his own. Likewise, mere ownership without independence may not allow actual direction. All things belong to the Supreme Lord, and He is everyone's master. Ownership (*svāmitva*) and independence (*svātantrya*) must therefore both be present for direction according to one's will. A man may own a house, yet, having granted possession of it to another, may lack the independent right to occupy or manage it as he pleases. Both qualities are necessary; both belong perfectly to Bhagavān.
+
+Possessing both, the Lord can appoint the sentient and insentient beings to serve the supremely devoted, wise Bhagavatas in whom He has complete trust. The word *saḥ*, “that Lord,” suggests how well known His regard for His exclusive devotees is. Such people are the objects of His special esteem. He Himself says:
+
+ज्ञानी त्वात्मैव मे मतम्।
+
+*The man of knowledge is, in My estimation, My very Self.*
+
+अहं भक्तपराधीनः।
+
+*I am dependent upon My devotee.*
+
+When He thus declares Himself devoted to His devotees, can He not arrange that we, who are His servants, should likewise serve them? Śrī Rāma and Lakṣmaṇa, having rendered every assistance to the sage Viśvāmitra, considered themselves fulfilled and addressed him reverently. [The verse cited at this point continues on the following page.]
+
+<!-- Source PDF p. 7. -->
+
+That verse states that the Lord remains ready in the service of His devotee. He does not endure even a moment of separation from the devotee. The devotee need not travel in search of Him: He Himself goes where His devotees are and satisfies their wishes. Gajendra and Prahlāda did not go to seek Him; He went to their places and protected them. Far from merely issuing commands to His devotees, He treats their wishes as commands addressed to Himself. Even when their conduct follows their own wishes, He carries out what they desire. He receives the devotee's word upon His head and acts upon it.
+
+In this manner, out of supreme affection, He Himself becomes the servant of His devotees and accomplishes their tasks. How, then, could it be improper that He appoint His own servants to serve such persons? The word *khalu* in the verse emphasizes that this is indeed reasonable. The subordination of the Lord's servants to His foremost devotees, and the obligation to serve them, are also matters established by scripture.
+
+Next the teacher shows that the course of ordinary life, the rules of revelation, and the practice of the earlier Ācāryas all recognize the extension of service to Bhagavān into service to His devotees. *Yathā lokam* refers to the conduct of the world. Kings employ their own attendants, and even their ornaments, titles, and other possessions appropriate to themselves, in the service of their especially beloved wives and children. In this manner one person's possession is deliberately employed for another whom he loves.
+
+<!-- Source PDF p. 8. -->
+
+*Yathā āmnāyam* means “according to the Veda as well.” Scripture and traditional teaching likewise command that one should regard the teacher as one regards the Lord. Among the passages cited are:
+
+देवमिवाचार्यमुपासीत।
+
+*One should attend upon the teacher as upon God.*
+
+यथा देवे परा भक्तिर्यथा देवे तथा गुरौ।
+
+*As there is supreme devotion toward God, so there should be devotion toward the teacher.*
+
+आचार्यदेवो भव।
+
+*Regard the teacher as a god.*
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**षोडश अधिकार : पुरुषार्थकाष्ठाधिकार**
+
+**मङ्गलाचरण :**
+
+श्रीः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
+
+*श्री, श्रीनिवास को नमस्कार, श्रीरामानुज को नमस्कार तथा श्रीनिगमान्तमहादेशिक को नमस्कार।*
+
+स्वतन्त्रस्वामित्वात् स्वबहुमतिपात्रेषु नियतं ।
+श्रियःकान्तो देवः स खलु विनियुङ्क्ते चिदचितौ ॥
+
+*श्रीपति भगवान् स्वतन्त्र तथा सम्पूर्ण वस्तुओं के स्वामी होने के कारण चेतन और अचेतन को अपनी अत्यन्त प्रिय व्यक्तियों की सेवा में अवश्य नियुक्त करते हैं।*
+
+**अवतारिका।** पूर्व अधिकार के अन्त में यह कहा गया है कि दूसरे का उत्कर्ष करने की इच्छा से उसके उपयोग में आने का स्वभाव जिस वस्तु का हो, वही *शेष* है; और जिसके उत्कर्ष के लिए वह प्रयुक्त होती है, वह *शेषी* है। *वेदार्थसंग्रह* में प्राप्त इस लक्षण के अनुसार सेवा का मुख्य आशय शेषी के उत्कर्ष में प्रवृत्त होना है। मूलमन्त्र में चेतन जीव का भगवान् के प्रति शेषत्व ही प्रधान है। जो किसी दूसरे के उत्कर्ष का अभिलाषी होकर उसी के प्रयोजन के लिए उपस्थित रहता है, वह उसका शेष कहलाता है; और जिसका उत्कर्ष अपेक्षित है, वही शेषी है। इस प्रकार भगवान् शेषी और जीव उनका शेष है।
+
+परन्तु यदि अपना पराधीनत्वस्वरूप केवल परमात्मा के प्रति ही उचित है, तो आळ्वारों, आचार्यों तथा भगवद्भक्तों के प्रति भी शेषत्व कैसे सिद्ध होगा? यदि भगवत्कैङ्कर्य ही जीव की स्वाभाविक सेवा है, तो भागवतों की सेवा करना उसका अनिवार्य कर्तव्य कैसे कहा जा सकता है? इन शङ्काओं का समाधान इस अधिकार में किया जाता है। शास्त्रप्रमाण के आधार पर यह स्थापित किया जाता है कि भगवत्कैङ्कर्य की व्याप्ति भागवतकैङ्कर्य तक है।
+
+**श्लोक का पदार्थ।** *श्रियःकान्तः*—समस्त आश्रितों द्वारा आश्रय की जानेवाली लक्ष्मी के पति। *सः*—वे प्रसिद्ध भगवान्; शरणागतवत्सलता के कारण उनका ऐसा प्रसिद्ध होना है। *देवः*—लीलापरायण स्वतन्त्र स्वामी। *चिदचितौ*—चेतन तथा अचेतन। *स्वबहुमतिपात्रेषु*—वे भागवत जो भगवान् की विशेष प्रीति के पात्र हैं। *नियतं*—सदा, नियमानुसार। *विनियुङ्क्ते खलु*—निश्चय ही सेवा के लिए नियुक्त करते हैं। समस्त चेतनाचेतन उनके शेष हैं; अतः उनकी आज्ञा से वे उनके प्रिय भागवतों के भी, उचित सम्बन्ध में, शेष होते हैं। यह प्रमाणसिद्ध सिद्धान्त है।
+
+अब प्रश्न होता है कि भगवान् अपने भक्तों के अधीन सबको नियुक्त कर सकते हैं, यह स्वीकार करने पर भी उन भक्तों की सेवा करना आवश्यक क्यों होगा? उत्तरश्लोक में लोकव्यवहार, श्रुति तथा पूर्वाचार्यों के आचरण का अनुसरण करके समाधान दिया जाता है। प्रतिलिपि में श्लोक के कुछ शब्द नष्ट हैं; उसके स्पष्ट भाग इस प्रकार हैं—
+
+> यथालोकाम्नायं यतिपतिमुखैः … ।
+> ततो नः कैङ्कर्यं … अभवत् ॥
+>
+> [पाठ संदिग्ध : मध्य के शब्द इस प्रति से निश्चयपूर्वक पुनः स्थापित नहीं किए जा सकते।]
+
+लोकरीति, वेद तथा श्रीभाष्यकार श्रीरामानुज आदि पूर्वाचार्यों के आचरण के अनुसार भगवान् का अभिमत कैङ्कर्य भागवतकैङ्कर्य में पर्यवसित होता है। उन्हीं गुरुओं की शिक्षा का अनुसरण करनेवाले हमारे लिए भगवत्कैङ्कर्य भागवतों की सेवा तक विस्तृत हुआ है। इसका आशय भगवत्सेवा का त्याग नहीं, प्रत्युत भगवान् के अत्यन्त प्रिय भक्तों तक उसका विस्तार है।
+
+<!-- मूल पीडीएफ पृष्ठ ५–६। -->
+
+**तात्पर्य।** श्रीसहित परमेश्वर सदा लीला करते हुए जगत् की सृष्टि, स्थिति तथा लय आदि सम्पादित करते हैं। वे सर्वतन्त्रस्वतन्त्र हैं। चेतनाचेतन समस्त वस्तुएँ उनकी सम्पत्ति हैं; वे सबके स्वामी हैं। हम उनके अधीन हैं और वे अपनी इच्छा के अनुसार हमें नियुक्त करने में समर्थ हैं। परमभागवतोत्तम उन्हें अत्यन्त प्रिय हैं। उन भागवतों के शेष होकर उनकी सेवा करना भी परमेश्वर को अत्यन्त अभिमत है। इस प्रकार सोलहवें अधिकार में यह सिद्ध किया जाता है कि भगवत्कैङ्कर्य का पर्यवसान भागवतकैङ्कर्य में है। इसीलिए इसका नाम *पुरुषार्थकाष्ठाधिकार* है।
+
+भगवत्कैङ्कर्य का वास्तविक क्षेत्र क्या है? भगवान् को जो कुछ अत्यन्त प्रिय हो, वही उनकी सेवा है। उन्हें प्रिय भागवतों की सेवा भी उन्हें प्रिय होती है; अतः वह भगवत्कैङ्कर्य में ही अन्तर्भूत है। इस अधिकार में विशेष रूप से इसी भागवतकैङ्कर्य का निरूपण किया जा रहा है।
+
+यहाँ *श्रियःकान्तः* तथा *देवः* शब्दों का विशेष प्रयोजन है। भगवान् कभी लक्ष्मी से रहित नहीं होते। श्री के साथ ही वे सृष्टि, पालन, नियमन आदि जगत्सम्बन्धी लीलाओं में रमते हैं। इसी बात को प्रकट करने के लिए *श्रियःकान्तो देवः* कहा गया है। श्री यतिराजकृत *वेदान्तदीप* के प्रथम श्लोक में भी इसी प्रकार का प्रयोग है। लक्ष्मी सहित परमेश्वर के सृष्ट्यादि-लीलानुभव का जो श्रुत्यर्थ है, उसी का यहाँ समर्थन किया गया है। इसीलिए कहा गया है कि वे चेतन और अचेतन, दोनों का अपनी इच्छा के अनुसार नियमन करते हैं। दोनों उनके हैं, उनसे सम्बन्धित हैं तथा उन्हीं के द्वारा नियन्त्रित होते हैं।
+
+भोक्ता भोग्यं प्रेरितारं च मत्वा … ।
+
+*भोक्ता, भोग्य और उन्हें प्रेरित करनेवाले नियन्ता को जानकर …* [उद्धरण का शेष अंश यहाँ स्पष्ट नहीं है।]
+
+इस श्रुतिवाक्य के अनुसार चेतन भोक्ता है और अचेतन भोग्य है; भगवान् उन दोनों के प्रेरक एवं नियामक हैं। *स्वतन्त्रस्वामित्वात्* से यह प्रतिपादित है कि इच्छानुसार नियमन के लिए उनमें स्वतन्त्रता और स्वामित्व, दोनों विद्यमान हैं। स्वतन्त्र व्यक्ति ही अपने पराधीन को नियन्त्रित कर सकता है। किन्तु केवल स्वतन्त्र होने से वह पराई वस्तु का मनमाना नियमन नहीं कर सकता। इसी प्रकार केवल स्वामित्व होने पर भी स्वतन्त्रता के अभाव में वास्तविक नियमन सम्भव नहीं। समस्त जगत् भगवान् की सम्पत्ति है, वे सभी के स्वामी हैं। एक घर किसी व्यक्ति का हो सकता है; किन्तु यदि वह उस घर का उपभोग दूसरे को दे दे, तो मालिक होते हुए भी उसका प्रयोग अपनी इच्छा से करने में बाधा हो सकती है। इसलिए स्वतन्त्रता तथा स्वामित्व—दोनों आवश्यक हैं और दोनों भगवान् में पूर्ण रूप से विद्यमान हैं।
+
+इन दोनों के होने से वे अपने अत्यन्त विश्वासपात्र, ज्ञानी, परमैकान्ति भागवतों की सेवा में चेतन और अचेतन को नियुक्त कर सकते हैं। उन भक्तों में श्रीपति का विशेष विश्वास सुप्रसिद्ध है; इस प्रसिद्धि का संकेत *सः* शब्द से किया गया है। वे भगवान् के *बहुमतिपात्र* अर्थात् विशेष आदर के पात्र हैं। भगवान् स्वयं कहते हैं—
+
+ज्ञानी त्वात्मैव मे मतम्।
+
+*ज्ञानी तो मेरे मत में मेरा आत्मा ही है।*
+</details>
+
 </details>
 
 ## भागवत-कैङ्कर्य-कारणम्
@@ -397,6 +537,11 @@ Si **se pregunta** aquí
 > Cómo **se puede afirmar** que el **servicio** de Bhagavān se **extiende** hasta el **servicio** de sus devotos (los Bhāgavatas),
 
 La **respuesta es** la siguiente:-
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भागवतों की सेवा के कारण
 </details>
 
 <details><summary>मूलम्</summary>
@@ -506,6 +651,81 @@ La **respuesta es** la siguiente:-
 वॆगुमदिक्कुप् पात्रमाऩ सिल भागवदर्गळ् विषयत्तिल् नियतं-अवच्य
 मागवे विनियुङ्के खलु-शेषमाक्कुगिऱाऩ् अल्लवा. ततः आगैयिऩाल् यथा-
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत्।
+तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः॥
+
+*My affection for those devoted to My devotees is exceedingly great. Therefore those devoted to My devotees deserve special honour.*
+
+The expression “according to revelation” was used to include scriptural and traditional statements of this kind. It is then said that the practice of our earlier teachers also has precisely this character. We, our teachers, the Ācāryas such as Yāmuna who preceded them, and the teachers in the succession of Yatirāja have had our understanding formed by their instruction.
+
+The author of the *Śrībhāṣya* has defined the *śeṣa* as that whose nature is to be accepted for the purpose of bringing excellence to another. Therefore the *śeṣa*'s action of serving, its *kaiṅkarya*, is not something that can be left aside: in its absence the excellence of the *śeṣin* would not be established, and the very meaning of *śeṣatva* would suffer loss. Since Bhagavān appoints sentient and insentient beings to serve His Bhagavatas, service to Bhagavān becomes, for us, service extending to the Bhagavatas. The Lord recognizes service offered to an exalted devotee as particularly pleasing, even more pleasing than service rendered directly to Himself. Hence the familiar statement:
+
+श्रीमद्भागवतार्चाविधिर्भरत पूजाविधेरुत्तमम्।
+
+[Conjectural restoration of a damaged quotation; sense:] *Worship of the Lord's devotee is held superior to worship directed to the Lord.*
+
+**Objection.** How can service to Bhagavān necessarily extend to service of Bhagavatas? The foregoing discussion established that the individual is the *śeṣa* of the Lord; but this seems to mean dependence upon Him. Why must that dependence include active service—and, still more, service to devotees? To answer, the text now returns to the definition of *śeṣatva* in the *Vedārthasaṅgraha*.
+
+<!-- Source PDF pp. 9–10. -->
+
+The objection, expressed in the Tamil original, is: “How can the service of Bhagavān terminate in the service of Bhagavatas?” The explanation begins by quoting the *Vedārthasaṅgraha*:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अहं भक्तपराधीनः।
+
+*मैं अपने भक्त के अधीन हूँ।*
+
+जब भगवान् स्वयं को भक्ताधीन बताते हैं, तो अपने दासभूत हम लोगों को उन भक्तों के अधीन नियुक्त क्यों नहीं कर सकते? श्रीराम और लक्ष्मण ने विश्वामित्रमुनि की सब प्रकार से सहायता करके अपने को कृतार्थ समझा और उन्हें प्रणाम करके कुछ निवेदन किया। [आगे उल्लिखित श्लोक अगले पृष्ठ से सम्बद्ध है।]
+
+<!-- मूल पीडीएफ पृष्ठ ७। -->
+
+उस वचन का आशय यह है कि भगवान् भक्त की सेवा के लिए स्वयं उपस्थित रहते हैं। वे भक्त से क्षणमात्र का वियोग भी सहन नहीं करते। भक्त को भगवान् की खोज में जाने की आवश्यकता नहीं; वे स्वयं भक्त के निवासस्थान पर पहुँचकर उसकी इच्छाएँ पूरी करते हैं। गजेन्द्र और प्रह्लाद भगवान् के पास नहीं गए; भगवान् स्वयं उनके समीप जाकर उनकी रक्षा करने लगे। भक्त को आज्ञा देने की बात तो दूर रही, वे भक्त की इच्छा को ही अपने लिए आज्ञा मानते हैं। भक्त अपनी इच्छानुसार व्यवहार करे, तब भी भगवान् उसकी इच्छा के अनुसार कार्य करते हैं। वे भक्त के कथन को शिरोधार्य करके उसे पूरा करते हैं।
+
+इस प्रकार अपने भक्तों के प्रति अत्यन्त अनुराग के कारण वे स्वयं उनके शेष बनकर उनके कार्य सम्पादित करते हैं। फिर अपने दासों को भी ऐसे भक्तों की सेवा में नियुक्त करना क्यों अनुचित होगा? श्लोक का *खलु* पद इसी युक्तिसङ्गतता को स्पष्ट करता है। अपने उत्तम भक्तों के अधीन सेवकों को नियुक्त करना और उनसे भक्तों का कैङ्कर्य कराना शास्त्रविहित प्रसिद्ध विषय है।
+
+अब लोकरीति, शास्त्ररीति और पूर्वाचार्यों की अनुष्ठानरीति से यह बताया जाता है कि भगवत्कैङ्कर्य भागवतकैङ्कर्य तक विस्तृत है। *यथा लोकम्*—जैसे संसार में राजा अपने भृत्यों तथा अपने उपयुक्त आभूषणों, उपाधियों और अन्य वस्तुओं को अपनी प्रिय पत्नी तथा सन्तानों की सेवा में लगा देते हैं। राजा की अपनी सम्पत्ति ऐसे प्रिय पात्रों की सेवा में नियोजित होती है।
+
+<!-- मूल पीडीएफ पृष्ठ ८। -->
+
+*यथा आम्नायम्*—वेद के अनुसार भी ऐसा ही है। श्रुति तथा स्मृति में गुरु का देववत् आदर करने की आज्ञा है। उदाहरणार्थ—
+
+देवमिवाचार्यमुपासीत।
+
+*आचार्य की उपासना देवता के समान करनी चाहिए।*
+
+यथा देवे परा भक्तिर्यथा देवे तथा गुरौ।
+
+*जैसी परमभक्ति देव में है, वैसी ही गुरु में भी हो।*
+
+आचार्यदेवो भव।
+
+*आचार्य को देवस्वरूप माननेवाले बनो।*
+
+मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत्।
+तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः॥
+
+*मेरे भक्तों के भक्तों में मेरी प्रीति अत्यधिक होती है; इसलिए मेरे भक्तों के भक्त भी विशेष रूप से पूजनीय हैं।*
+
+इन श्रुति-स्मृतिवचनों को समाहित करने के लिए *यथाम्नायम्* का प्रयोग है। पूर्वाचार्यों की अनुष्ठानपद्धति भी इसी के अनुकूल है। हम, हमारे आचार्य, उनके पूर्वाचार्य यामुन आदि तथा यतिराज की परम्परा में आनेवाले शिक्षक—सभी की बुद्धि ऐसी ही शिक्षा से संस्कारित है।
+
+श्रीभाष्यकार ने शेष का लक्षण इस प्रकार निर्दिष्ट किया है कि जिसके स्वरूप में दूसरे के उत्कर्ष की इच्छा से उसके उपयोग में आना ही निहित हो, वह शेष है। अतः सेवा की वृत्ति अर्थात् कैङ्कर्य न रहे, तो शेषी का उत्कर्ष सिद्ध नहीं होगा और शेषत्व के स्वरूप में ही हानि होगी। जब भगवान् ने चेतनाचेतन को भागवतों के शेषरूप में नियुक्त किया है, तब हमारे लिए भगवत्कैङ्कर्य भागवतकैङ्कर्यपर्यन्त हो गया है। परमभागवत को की गई सेवा को परमेश्वर स्वयं प्रत्यक्ष भगवत्सेवा से भी अधिक प्रिय मानकर स्वीकार करते हैं। इसी आशय का कथन उद्धृत है—
+
+श्रीमद्भागवतार्चाविधिर्भरत पूजाविधेरुत्तमम्।
+
+[दूषित उद्धरण का सम्भावित पाठ; आशय:] *भगवद्भक्त की पूजा, भगवान् की पूजा से भी श्रेष्ठ कही गई है।*
+
+**शङ्का।** भगवत्कैङ्कर्य का भागवतकैङ्कर्य तक जाना अनिवार्य क्यों है? अब तक यह तो सिद्ध हुआ कि जीव भगवान् का शेष है; किन्तु शेषत्व का स्वरूप पारतन्त्र्य भी तो हो सकता है। उसमें सक्रिय सेवा की आवश्यकता, और विशेषकर भागवतसेवा की आवश्यकता, कैसे सिद्ध होगी? इस शङ्का का निराकरण करने के लिए *वेदार्थसंग्रह* में प्रतिपादित शेषत्वलक्षण फिर प्रस्तुत किया जाता है।
+
+<!-- मूल पीडीएफ पृष्ठ ९–१०। -->
+
+तमिळ मूल में शङ्का का अभिप्राय यह है—“भगवत्कैङ्कर्य का भागवतकैङ्कर्य में पर्यवसान किस प्रकार होता है?” समाधान के लिए *वेदार्थसंग्रह* का लक्षण उद्धृत किया जाता है—
+</details>
+
 </details>
 
 ### शेषत्वम्
@@ -656,6 +876,30 @@ Se ha dicho en el Vedartha Sangraha:
 सचेतनर्गळुक्कुम् असचेतनङ्गळुक्कुम् पॊदुवाऩ शेषत्वम् पाष्यगारर् अरुळिच्चॆय्ददु परेत्यादि.  
 'शेषः परार्थत्वात्' ऎऩ्ऱु जैमिनि सूत्रमाम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+परगत-अतिशयाधानेच्छया उपादेयत्वमेव यस्य स्वरूपं स शेषः; परः शेषी।
+
+*That whose very nature is to be available for acceptance with a view to producing an excellence belonging to another is the śeṣa; the other is the śeṣin.*
+
+Here *para* means the other person, the śeṣin; *gata* means belonging to that other; *atiśaya* is excellence, distinction or increased splendour; *ādhāna-icchayā* means out of the wish to produce that excellence; and *upādeyatvam eva yasya svarūpam* means that being taken into use for this end is the very nature of the thing. Such a thing is called the *śeṣa*, and the one for whose excellence it exists is the *śeṣin*. According to this definition graciously given in the *Vedārthasaṅgraha*, the individual who is the servant of the Supreme Lord possesses the very nature of producing excellence for the Lord. He regards the promotion of that other's excellence as his own end. This is the purport of the definition.
+
+There is no need here to name the author of the *Vedārthasaṅgraha*. The author of the *Śrībhāṣya* is celebrated everywhere, and he is so venerable a teacher that his identity needs no repetition. By this definition he supplied the marks of the two terms *śeṣa* and *śeṣin*. Someone must wish that the excellence of the other should be brought about. This wish may belong to the *śeṣin*, to the *śeṣa*, to both, or even to a third person standing apart. For example, in the expression “The wife contributes to the distinction of her husband,” the wish to secure the husband's distinction may belong to the husband, the wife, both of them, or another concerned person. It is the fact of bringing excellence to the one who receives it that permits us to speak of a *śeṣa* and *śeṣin*.
+
+Thus an intelligent agent is needed for the designation and wish, but the producer or receiver of the excellence need not itself be intelligent. Each may be sentient or insentient. In the expression “This ornament greatly becomes that woman,” the ornament contributes beauty and is therefore the *śeṣa*, while the woman, whose beauty it enhances, is the *śeṣin*. Similarly all sentient and insentient things contribute excellence to the Supreme Lord, and He is their *śeṣin*.
+
+The wish to produce such excellence may reside in the Lord, as indicated by statements such as “All these are noble,” “I am dependent upon My devotees,” and the words about Su grīva, “Rāma desires Sugrīva” [the last reading is uncertain]. Alternatively it may reside in the *śeṣa*, as suggested by devotional declarations such as “You are my father; You are my mother,” “I am Yours,” and similar statements. Again it may be found in both: in the Gītā's declaration that Bhagavān gives the discipline of understanding to those who worship Him with loving devotion, the words describing worship “with love” may, according to the syntactic convention cited here, be taken to characterize both the worshipper's loving action and Bhagavān's loving gift. Or the wish may belong to a third person.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+परगत-अतिशयाधानेच्छया उपादेयत्वमेव यस्य स्वरूपं स शेषः; परः शेषी।
+
+*दूसरे का उत्कर्ष उत्पन्न करने की इच्छा से उसके द्वारा ग्रहण किए जाने योग्य होना जिसका स्वरूप है, वह शेष कहलाता है; और वह दूसरा शेषी कहलाता है।*
+
+*पर*—दूसरा, अर्थात् शेषी; *गत*—उससे सम्बन्धित; *अतिशय*—उत्कर्ष अथवा महिमा; *आधानेच्छया*—उस उत्कर्ष को उत्पन्न करने की इच्छा से; *उपादेयत्वमेव यस्य स्वरूपम्*—उस प्रयोजन से ग्रहण किए जाने के योग्य होना ही जिसका स्वभाव है। वही शेष है और जिसके लिए उसका उपयोग होता है, वह शेषी है। *वेदार्थसंग्रह* में दिए इस लक्षण के अनुसार परमेश्वर का शेषभूत जीव उनकी महिमा का उत्कर्ष करने के योग्य है। दूसरों का ऐसा उत्कर्ष करके उनके प्रयोजन का साधन करना ही अपना प्रयोजन मानना शेष का स्वरूप है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -683,6 +927,11 @@ is bound to promote His glory.
 Entonces, con respecto al gobernante supremo de todos,
 El Jīva que es el Śeṣa
 está obligado a promover su gloria.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यदि यह प्रश्न किया जाए कि यह कैसे कहा जा सकता है कि भगवान् की सेवा उनके भक्तों (भागवतों) की सेवा-पर्यन्त विस्तृत है, तो इसका उत्तर इस प्रकार है—वेदार्थसंग्रह में कहा गया है—'शेष वह है जिसका स्वरूप ऐसा है जो किसी अन्य की महिमा (अतिशय) बढ़ाने की इच्छा के कारण चुना जाता है, और वह अन्य ही शेषी है।' अतएव सर्वेश्वर के सम्बन्ध में, जीव, जो शेष है, उनकी महिमा बढ़ाने के लिए बद्ध है। वह महिमा शेष के स्वभाव पर निर्भर करेगी—चाहे वह चेतन हो अथवा अचेतन।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -828,6 +1077,37 @@ está obligado a promover su gloria.
 इदऩाल् शेषिक्कु अदिसयत्तै युण्डु पण्णुवदु शेषम् ऎऩ्ऱु इव्वळवे तॆरिवदाल् शरीरम् आत्मावुक्कु शेषमायिरुप्पदुबोल् ऎल्ला सचेतनर्गळुम् ईश्वरऩुक्कु शरीरमायिरुप्पदाल् वरुम् अदिसयमे पोदुमे; पुत्ति पूर्वकमाग अवऩ् प्रीतिक्काग ऎऩ्गिऱ ऎण्णत्तुडऩ् जीवऩ् नडन्दु कॊण्डु शेषमागवेण्डुमॆऩ्बदु एऩ् ऎऩ्बदऱ्कुप् परिहारमाग अव्वदिशयन्दाऩ् इत्यादि.  
 इदिलिरुन्दे
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 11. -->
+
+For the last possibility the text quotes:
+
+यस्य प्रसादे सततं प्रसीदेयुरिमाः प्रजाः ।
+स रामो वानरेन्द्रस्य प्रसादमभिकाङ्क्षते ॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यहाँ *वेदार्थसंग्रह* के रचयिता का नाम बताना आवश्यक नहीं समझा गया। श्रीभाष्यकार सर्वलोकप्रसिद्ध हैं और परमपूजनीय गुरु हैं। उन्होंने इस वचन से *शेष* और *शेषी* का लक्षण निर्दिष्ट किया है। शेषी का उत्कर्ष हो—ऐसी किसी चेतन की इच्छा अपेक्षित होती है। वह इच्छा शेषी में हो सकती है, शेष में हो सकती है, दोनों में हो सकती है अथवा किसी अन्य मध्यस्थ में भी हो सकती है। जैसे “भार्या अपने भर्ता का उत्कर्ष करती है” इस व्यवहार में पति का उत्कर्ष चाहनेवाला पति स्वयं हो सकता है, पत्नी हो सकती है, दोनों हो सकते हैं अथवा कोई तीसरा भी। उत्कर्ष उत्पन्न होने के सम्बन्ध से ही शेष-शेषी का व्यवहार सम्भव है।
+
+इस व्यवहार के लिए इच्छावान चेतन का होना आवश्यक है; किन्तु उत्कर्ष देनेवाली वस्तु और उसे ग्रहण करनेवाली वस्तु, दोनों का चेतन होना आवश्यक नहीं। वे चेतन अथवा अचेतन हो सकती हैं। “यह आभूषण उस स्त्री की शोभा बढ़ाता है”—इसमें आभूषण उत्कर्ष उत्पन्न करने के कारण शेष है और जिसकी शोभा बढ़ती है वह स्त्री शेषी है। इसी प्रकार समस्त चेतनाचेतन परमेश्वर के उत्कर्ष के साधन हैं, इसलिए परमेश्वर उनके शेषी हैं।
+
+उत्कर्ष उत्पन्न करने की इच्छा स्वयं परमेश्वर में भी हो सकती है, जैसा “उदाराः सर्व एवैते”, “अहं भक्तपराधीनः” तथा सुग्रीवसम्बन्धी वचन में सूचित है। वह शेष में भी हो सकती है, जैसा “पिता त्वं माता त्वम्”, “तवाहमस्मि” आदि भक्तवचनों में प्रकट होता है। दोनों में भी वह इच्छा सम्भव है। गीता में प्रेमपूर्वक भजन करनेवालों को भगवान् बुद्धियोग देते हैं; वहाँ निर्दिष्ट *प्रीतिपूर्वक* भाव का सम्बन्ध भक्त के प्रेमपूर्ण भजन तथा भगवान् के प्रेमपूर्ण अनुग्रह—दोनों से समझा जा सकता है। अथवा यह इच्छा किसी तीसरे पुरुष में भी सम्भव है।
+
+<!-- मूल पीडीएफ पृष्ठ ११। -->
+
+इस अन्तिम पक्ष के लिए वचन उद्धृत किया गया है—
+
+यस्य प्रसादे सततं प्रसीदेयुरिमाः प्रजाः ।
+स रामो वानरेन्द्रस्य प्रसादमभिकाङ्क्षते ॥
+
+*जिनके अनुग्रह से ये समस्त प्रजाजन सदा सुखी हो सकते हैं, वही श्रीराम वानरराज सुग्रीव के अनुग्रह की आकाङ्क्षा करते हैं।*
+
+इस प्रकार उत्कर्ष उत्पन्न करने की इच्छा शेष तथा शेषी से भिन्न लक्ष्मण अथवा महर्षि जैसे किसी तीसरे पुरुष में भी हो सकती है। लक्षण में कही हुई इच्छा को केवल उत्कर्ष ग्रहण करनेवाले अथवा देनेवाले तक सीमित समझने की आवश्यकता नहीं।
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -918,6 +1198,13 @@ ya sea sensible o no sintiente.
 **अव्वतिशयंतान्** इत्यादि – आ अतिशयवु, शेषवस्तुविन शक्तियन्नु अनुसरिसि उंटागबेकु.  
 **आनाल्** इत्यादि – आदरॆ जीवनिगॆ परब्रह्मनन्नु कुरितु शक्यवाद अतिशयवु यावुदॆंदु नोडिदाग, शरीरत्वादि द्वारा भगवंतनिगॆ लीलोपकरणवागि अतिशयवन्नु उंटुमाडुवुदु जीवनिगू अचेतनक्कू समान.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अब यदि कोई कहे कि शेष-शेषी का लक्षण जीव की भगवान् के प्रति परतन्त्रता तो बताता है, किन्तु अचेतन की शेषता नहीं, तो उसके निराकरण के लिए अगले पाँच वाक्यों में कहा जाता है कि उक्त उत्कर्ष वस्तु की शक्ति के अनुरूप होना चाहिए। जिस वस्तु में उत्कर्ष उत्पन्न करने की शक्ति हो, उसका शेष होना सिद्ध है। उसका स्वयं आनन्दानुभव करने में समर्थ होना आवश्यक नहीं है। कोई शेष पदार्थ जड हो और सुखानुभव न कर सके, तो उससे शेषत्व की हानि नहीं होती; उसमें उत्कर्ष उत्पन्न करने की सामर्थ्य पर्याप्त है।
+
+उदाहरणार्थ, वेतन लेनेवाला सेवक हमारे लिए कुछ समय शेषभूत हो सकता है। वेतन मिलते रहने तक उसका सेवकत्व रहता है; सदा और स्वभावतः नहीं। इस सेवा से होनेवाला उत्कर्ष किसी बाह्य उपाधि के कारण है; अतः वह हमारे स्वरूपगत शेषत्व का उदाहरण नहीं है। हमारा परमेश्वर के साथ सम्बन्ध भिन्न है। कहा गया है—
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -969,6 +1256,11 @@ La gloria especial de que él **puede ser** la causa de la **promoción**
 debe **ser mediante** su inteligencia o Chaitanya. [^es_55]
 
 [^es_55]: En las **oraciones** que **siguen**, el autor **señala** las diferentes formas en que diferentes tipos de personas (incluidas las que **violan** sus **órdenes**) **promueven** su gloria como sus Śeṣas.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यहाँ यह प्रश्न किया जा सकता है—'वह महिमा क्या है जो जीव परमेश्वर को प्रदान करने में समर्थ है?' अपने शरीर आदि से वह केवल वही महिमा प्रदान कर सकता है जो अचेतन पदार्थ करते हैं। अतएव यह सेवा उसमें तथा अचित् में समान है। वह विशेष महिमा, जिसके बढ़ाने का वह कारण बन सकता है, अवश्य ही उसकी बुद्धि अथवा चैतन्य के द्वारा होगी।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1052,6 +1344,57 @@ debe **ser mediante** su inteligencia o Chaitanya. [^es_55]
 चैतन्य द्वारामाडुव अतिशयगळल्लियू हेयगळु मत्तु उपादेयगळु यावुवु ऎंबुदन्नु **अदिल्** इत्यादियागि विभाग माडि तोरिसुत्तारॆ.  
 **अदिल्**-चैतन्य द्वारा माडुव अतिशयगळल्लि शास्त्रविरुद्धवागि वर्तिसुवाग शासितावागि दंडधरनाद ईश्वरनिगॆ – लक्ष्मीपतिगॆ लीलारसवन्नु मात्र उंटुमाडि, अदर द्वारा अतिशयवन्नुंटु माडुत्तानॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*Rāma, by whose favour these people might continually prosper, nevertheless desires the favour of the king of the monkeys.*
+
+Here the one who desires the excellence of the other may be someone other than either principal person—for example Lakṣmaṇa or an eminent sage. The purpose of citing the verse is to show that the wish in the definition does not have to be limited to the receiver of the excellence or the contributor to it.
+
+One might object that the definition, as explained so far, speaks of the sentient being's belonging to the Lord, and leaves the insentient outside the relation. To dispel that misconception the text explains in the next five statements that the required excellence is governed by the capacity of the thing itself. *That excellence must be in accordance with the thing's capacity.* It is enough that the thing be capable of contributing excellence; it need not possess the intelligence to feel pleasure or to intend it. If a *śeṣa* is an insentient substance, its incapacity to experience pleasure does not destroy its *śeṣatva*. The relevant capacity is the ability to contribute excellence.
+
+A hired servant, for instance, may serve us while he is being paid. That relation is conditional on a wage and not an unvarying consequence of his essential nature. The excellence contributed is acquired through an external qualification; therefore such a servant is not our *śeṣa* in the essential sense under discussion. Our relation to the Supreme Lord is altogether different. As it is said:
+
+दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः।
+
+*By their very nature all selves are servants of the Supreme Self.*
+
+Here the dependence and the capacity to contribute excellence arise from what we are. Therefore the Lord is our *śeṣin* and we are His *śeṣas*. The same argument includes the whole insentient world: it too contributes to His excellence, and everything is consequently His *śeṣa*. The next statement explains the respective manner in which the sentient and the insentient contribute to Him.
+
+<!-- Source PDF p. 12. -->
+
+The Tamil words state, in sense: when one considers what excellence the individual soul may contribute to the Supreme Lord, the ability to contribute by being His body and in other such ways is common both to the soul and to insentient matter. Scripture teaches that all the sentient and insentient things form the body of Śrī Hari. Both are therefore inseparably related to Him as attributes or modes, and each has the capacity to contribute to His glory through that relation.
+
+But does not the conscious soul contribute something distinct from the insentient? Does consciousness allow an excellence unlike the simple way in which inert matter adorns the Lord? The text answers that it does. Through its own conscious activity and service, the individual becomes the occasion for the Lord's enjoyment of the delight of divine play and the delight of experiencing service. That is an excellence unique to the sentient being.
+
+चेतनातिशयाधाने अचेतनाद्विशेषः।
+
+*In contributing an excellence, the sentient being differs from the insentient.*
+
+The distinctive contribution of this individual, unlike that of an insentient thing, is made *through consciousness*. The reference is to his deliberate activity, his *kaiṅkarya*. This capacity is peculiar to the conscious being. It does not mean, however, that every conscious action automatically constitutes pleasing service. If that were so, the conduct of an unbeliever who acts according to his own wishes would have the same distinction as devoted service. We must therefore distinguish different ways in which a conscious being contributes to the Lord.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः।
+
+*समस्त जीवात्माएँ स्वभावतः परमात्मा की दासभूत हैं।*
+
+यहाँ उनका शेषत्व वस्तु के स्वरूप के अनुसार है। इसलिए परमेश्वर शेषी और हम उनके शेष हैं। इसी प्रकार सम्पूर्ण अचेतन जगत् भी परमेश्वर का उत्कर्ष करनेवाला है, इसलिए वह सब भी उनका शेष है। अब चेतन और अचेतन से होनेवाले उत्कर्ष का भेद बताया जाता है।
+
+<!-- मूल पीडीएफ पृष्ठ १२। -->
+
+तमिळ वचन का आशय है—जीवात्मा परमेश्वर के लिए कौन-सा उत्कर्ष उत्पन्न करता है, इसका विचार करने पर ज्ञात होता है कि उनका शरीर होना आदि कारणों से उत्कर्ष उत्पन्न करने की शक्ति चेतन और अचेतन, दोनों में समान है। श्रुति में समस्त चेतनाचेतन को श्रीहरि का शरीर कहा गया है। वे उनके अपृथक्सिद्ध विशेषण अथवा प्रकार हैं। शरीररूप से भगवान् की महिमा को अभिव्यक्त करने की क्षमता दोनों में विद्यमान है।
+
+किन्तु क्या चेतन होने से जीवात्मा में अचेतन से पृथक् कोई विशेषता नहीं होगी? क्या उसका उत्कर्ष केवल उतना ही है जितना जड पदार्थ का? इसका उत्तर है कि जीवात्मा अपनी चेतनापूर्वक प्रवृत्ति तथा सेवा से भगवान् के लीलारस और भोगरस के प्राकट्य का निमित्त बन सकता है। इस प्रकार वह विशेष उत्कर्ष का साधन होता है।
+
+चेतनातिशयाधाने अचेतनाद्विशेषः।
+
+*उत्कर्ष उत्पन्न करने में चेतन की अचेतन से विशेषता है।*
+
+इस जीव का विशिष्ट अतिशय *चैतन्यमुखेन*—चेतनापूर्वक होनेवाला है; अर्थात् उसकी अपनी प्रवृत्ति एवं कैङ्कर्य द्वारा। यह क्षमता चेतन में ही पाई जाती है। किन्तु इससे यह नहीं मानना चाहिए कि प्रत्येक चेतनापूर्वक किया गया कार्य भगवान् का प्रिय कैङ्कर्य है। यदि ऐसा माना जाए, तो स्वेच्छाचार से चलनेवाले नास्तिक की प्रवृत्ति और भक्त की सेवा में अन्तर ही नहीं बचेगा। अतः चेतन के उत्कर्षकारक होने के अनेक प्रकार समझने चाहिए।
+</details>
+
 </details>
 
 ### आनुकूल्येन फल-भेदः
@@ -1085,6 +1428,11 @@ Cuando el Jīva **actúa** contra el espíritu de los Śāstras,
 Iśvara, que **es** el **gobernante** y el **dispensador** del **castigo**,  
 **disfruta** solo de deleite o **deleción** de līlā  
 y así **alcanza** la gloria de Atisaya.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जब जीव शास्त्रों की भावना के विरुद्ध आचरण करता है, तब ईश्वर, जो शासक तथा दण्डदाता हैं, केवल लीला के आनन्द अथवा आस्वाद का ही अनुभव करते हैं और इस प्रकार अतिशय महिमा प्राप्त करते हैं। कहा गया है—'भगवान्, जिनका शरीर समस्त प्राणी हैं, तब आनन्दित होते हैं जब जीव शुभ कर्म करता है, और तब आनन्दित नहीं होते जब कर्म अशुभ हो।' जब मनुष्य शास्त्रों के अनुसार आचरण करता है, तब वह इससे भगवान् को आनन्द देता है और इस प्रकार उनकी उदारता तथा अन्य गुणों को व्यर्थ नहीं जाने देता, अपितु भगवान् की महिमा बढ़ाता है, जिससे वे उसकी इन शब्दों में प्रशंसा करते हैं—'ये सब निश्चय ही उदार हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1187,6 +1535,37 @@ y así **alcanza** la gloria de Atisaya.
 अप्पोदु अदिगसन्दोषमाम्.  
 अम्मुगत्ताले इदि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 13. -->
+
+Suppose the transgressor acts in a manner contrary to the injunctions of scripture. The Lord, being the ruler who administers punishment, may derive the delight of His governing play from the just chastisement of such conduct. In that respect even the wrongdoer's activity may contribute something to divine play, although it is not the service pleasing to Him. If we refused to recognize even this contribution, we would wrongly deny *śeṣatva* to the one who acts against scripture. Conversely, if every contribution were counted as conscious service, we would lose the distinction between service and disobedience. Further, the eternally free and the liberated, who are not subject to the same disciplinary restrictions as the bound, would be excluded by a definition framed only in terms of scripturally enjoined action.
+
+The contribution of excellence therefore differs according to the spiritual condition of the person. Three statements describe these differences. When this individual acts in a manner prohibited by scripture—that is, when he engages in *adharma*—the Supreme Lord acts as the bearer of the rod of punishment. Such an act may produce only the delight of the Lord's judicial play, and through that alone the transgressor contributes to His excellence. The saying
+
+पापकृत्पापमश्नुते।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ १३। -->
+
+यदि कोई जीव शास्त्रनिषिद्ध आचरण करता है, तब दण्डधारी शासक भगवान् उस अपराधी को उचित दण्ड देकर अपनी शासनलीला का रस प्रकट करते हैं। इस दृष्टि से अपराधी की प्रवृत्ति भी ईश्वर की लीला के एक पक्ष का निमित्त बनती है; किन्तु वह भगवान् का प्रिय कैङ्कर्य नहीं है। यदि इसे सर्वथा न मानें, तो शास्त्रविरोधी जीव का शेषत्व ही असिद्ध होगा। और यदि प्रत्येक प्रकार के उत्कर्ष को इच्छित कैङ्कर्य मान लें, तो आज्ञापालन तथा आज्ञाभङ्ग में भेद न रहेगा। इसी प्रकार केवल शास्त्रविहित कर्म को लक्षण मानने पर शास्त्रीय नियन्त्रण से परे नित्य तथा मुक्त आत्माओं के शेषत्व का भी अनावश्यक निषेध हो जाएगा।
+
+इसलिए अधिकारीभेद के अनुसार अतिशयाधान के प्रकार भिन्न हैं। अगले तीन वाक्यों से यह बताया जाता है। जीव जब शास्त्र के विरुद्ध अर्थात् अधर्मानुकूल आचरण करता है, तब दण्डधारी ईश्वर, जो ऐसे अधर्मप्रवृत्त को शासन करते हैं, उस प्रवृत्ति से केवल अपनी लीलारस की अभिव्यक्ति करते हैं। इसी माध्यम से वह अपराधी उनके उत्कर्ष का एक निमित्त बनता है।
+
+पापकृत्पापमश्नुते।
+
+*पाप करनेवाला पाप का फल भोगता है।*
+
+इस वचन के अनुसार ईश्वर शासक बनकर पापी से उसके कर्मफल का अनुभव कराते हैं। वह कर्म ईश्वर की जगन्नियमनलीला में तो आता है, किन्तु उनके अभिमत कैङ्कर्य में नहीं।
+
+<!-- मूल पीडीएफ पृष्ठ १४–१५। -->
+
+जब जीव शास्त्रानुकूल आचरण करता है, तब स्थिति दूसरी होती है। प्रमाणवचन है—
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1345,6 +1724,50 @@ para que lo **ensalte** como en las palabras:-
 
 [^mk_417_2]: उदारास्सर्व एवैते ज्ञानीत्वात्मैवमेमतम्॥ आस्थितस्सहियुक्तात्मा मामेवानुत्तमांगतिम्॥ गीत 7-18
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*The doer of sin undergoes the fruit of sin*
+
+makes the point: the Lord, as lawgiver and chastiser, causes the offender to experience the appropriate fruit of wrongdoing. This too belongs to the Lord's administration of the world, but it is not an act approved as *kaiṅkarya*.
+
+<!-- Source PDF pp. 14–15. -->
+
+When the individual behaves according to scripture, the result is different. The statement cited is:
+
+शुभे त्वसौ तुष्यति दुष्कृते तु न तुष्यतेऽसौ परमशरीरी।
+
+*When the act is good, that Supreme One, who has all things as His body, is pleased; when it is evil, He is not pleased.*
+
+A scripturally proper action produces the Lord's satisfaction. It is also an occasion for the manifestation of His noble qualities, such as generosity, approachability, mingling freely with the lowly, fatherly affection and compassion. The author's Tamil comparison is that these qualities should not remain like an unmarried maiden without the occasion for which she is fitted: worthy beings give the Lord's virtues an occasion to shine. In this manner Bhagavān Himself praises such persons:
+
+उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।
+आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥
+
+*All these are indeed noble; but the person of knowledge is, in My estimation, My very Self. With his mind joined to Me, he has taken refuge in Me alone as the unsurpassed goal.*
+
+The quoted statement that the Lord rejoices in good deeds occurs in a context which compares the soul's return to the fruits of its former deeds with a fish going against a current. The author's point is that scripturally permitted conduct pleases the Lord and brings His grace, while forbidden conduct displeases Him and brings the consequences of His discipline. A person who obeys the divine command is an object of divine favour; one who breaks it encounters the correction appropriate to disobedience. The phrase *parama-śarīrī* in the earlier quotation makes clear that the one who is pleased or displeased is the Supreme Indweller, not merely the individual soul.
+
+A person whose conduct is in keeping with scripture not only obtains divine grace: he also provides occasion for the manifestation of the Lord's qualities and is praised by Him as generous. The Gītā passage about “all these are noble” should be understood in its own setting. The Lord had described four kinds of worshippers: the distressed person who desires to regain what has been lost, the seeker of new possessions, the seeker of knowledge concerning the self, and the person of knowledge who seeks the Lord Himself and liberation. He first declares the wise devotee especially dear, and then calls all four noble. Each turns to Him for the fulfilment of a desire. Bhagavān regards even a small service rendered to Him as though the giver had bestowed everything upon Him. The wise person, however, sustains his very self through dependence upon the Lord and considers Him alone the unsurpassed goal. Without Him, he has no support for his existence. This is the particular purport of the quoted verse.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+शुभे त्वसौ तुष्यति दुष्कृते तु न तुष्यतेऽसौ परमशरीरी।
+
+*शुभ कर्म होने पर वह परमशरीरी भगवान् प्रसन्न होते हैं; दुष्कर्म होने पर प्रसन्न नहीं होते।*
+
+धर्मानुकूल प्रवृत्ति से ईश्वर को सन्तोष होता है। साथ ही उनके औदार्य, सौलभ्य, सौशील्य, वात्सल्य, कारुण्य आदि गुणों की अभिव्यक्ति होती है। व्याख्याकार के तमिळ दृष्टान्त का आशय है कि जैसे किसी कन्या के लिए अनुरूप वर मिलने से उसकी दशा सार्थक होती है, वैसे ही ईश्वर के इन कल्याणगुणों की अभिव्यक्ति के लिए पात्र भक्त मिलते हैं; गुण व्यर्थ नहीं रह जाते। तब भगवान् स्वयं ऐसे भक्तों की प्रशंसा करते हैं—
+
+उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।
+आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥
+
+*ये सब निश्चय ही उदार हैं, किन्तु ज्ञानी तो मेरे मत में मेरा आत्मा ही है; क्योंकि समाहितचित्त होकर उसने मुझे ही अनुत्तम गति के रूप में स्वीकार किया है।*
+
+शुभ कर्म से भगवान् प्रसन्न होते हैं—यह वचन पूर्वकृत कर्मफल की प्राप्ति के प्रसङ्ग में आता है। जैसे मछली प्रवाह के विरुद्ध चलती है, वैसे ही जीव अपने पूर्व कर्म का फल प्राप्त करता है—इस प्रकार का दृष्टान्त मूल में उद्धृत है। यहाँ अभिप्राय इतना है कि शास्त्रसम्मत कर्म से भगवान् प्रसन्न होकर अनुग्रह करते हैं, जबकि निषिद्ध कर्म से अप्रसन्न होकर उसका उपयुक्त फल प्रदान करते हैं। भगवदाज्ञा का पालन करनेवाला अनुग्रहपात्र होता है, आज्ञाभङ्ग करनेवाला निग्रहपात्र। यहाँ *परमशरीरी* पद से स्पष्ट है कि प्रसन्न और अप्रसन्न होनेवाले समस्त जगत् के अन्तर्यामी परमेश्वर हैं, जीवमात्र नहीं।
+
+शास्त्रानुसार कर्म करनेवाला केवल भगवदनुग्रह ही नहीं पाता; वह भगवान् के कल्याणगुणों की अभिव्यक्ति का निमित्त भी होता है और स्वयं भगवान् उसकी उदार कहकर प्रशंसा करते हैं। गीता के उक्त श्लोक का प्रसङ्ग भी समझना चाहिए। श्रीकृष्ण ने पहले चार प्रकार के भक्त बताए: अपना खोया हुआ ऐश्वर्य फिर चाहनेवाला आर्त, नवीन ऐश्वर्य चाहनेवाला अर्थार्थी, जीवात्मविषयक ज्ञान का जिज्ञासु और परमेश्वर को ही परमप्राप्य माननेवाला ज्ञानी। इनमें ज्ञानी अत्यन्त प्रिय है, यह कहकर भगवान् चारों को उदार बताते हैं। सभी अपने अभिलषित फल के लिए उन्हीं की उपासना करते हैं। अपने लिए की गई अल्प-सी सेवा को भी भगवान् ऐसा मानते हैं मानो सेवक ने उन्हें सब कुछ दे दिया हो। ज्ञानी तो अपना आत्मधारण भी परमेश्वराधीन समझता है और उन्हें ही सर्वोत्कृष्ट प्राप्य मानता है; उनके बिना उसका आत्मधारण सम्भव नहीं। यही श्लोक का विशेष अभिप्राय है।
+</details>
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -1491,6 +1914,62 @@ y de esta manera Te **daré** deleite?"
 अवर्गळिले उपायमाग फलमागच्
 चॆय्बवर्गळ् ऎऩ्गिऱ वासिक्किणङ्ग प्रीति तारदम्यम् कण्डुगॊळ्वदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 16. -->
+
+The exposition now turns to the eternally free (*nityas*), the liberated (*muktas*), and those who have performed surrender (*prapannas*). It has been shown how actions in accordance with scripture can contribute excellence. The service of the eternally free and the liberated has a further distinction: they know directly the Lord's intention and perform service accordingly. Their service becomes supremely enjoyable to Him. So too the works of the accomplished person who has surrendered and is still in this world: insofar as these works obey the Lord's intention learned through scripture, they are enjoyable in the same manner as the service of the eternally free and the liberated.
+
+The relevant passage of the *Stotraratna* says:
+
+प्रहर्षयिष्यामि सनाथजीवितः।
+
+*Having a life blessed with a Lord, I shall bring You joy.*
+
+The worshipper longs to perform service free of the delusions “I am the independent agent,” “This is for my own benefit,” and “I alone enjoy its fruit.” Its object is to bring pleasure to the Lord. The eternally free and liberated act with direct awareness of the divine intention; their acts produce a particular delight in Him and therefore contribute excellence in an exceptional manner. The one who has performed *bhara-nyāsa*, although still learning the divine intention through scripture, also performs service with that same governing purpose. Thus the service of the freed and the service of the surrendered are brought into comparison without confusing the conditions in which they live.
+
+<!-- Source PDF pp. 17–18. -->
+
+The complete *Stotraratna* verse under discussion is:
+
+भवन्तमेवानुचरन्निरन्तरं
+प्रशान्तनिःशेषमनोरथान्तरः ।
+कदाहमैकान्तिकनित्यकिङ्करः
+प्रहर्षयिष्यामि सनाथजीवितः ॥
+
+*When shall I, attending You alone without interruption, all my other longings thoroughly stilled, become Your exclusive, perpetual servant and, my life made blessed by having its Lord, fill You with joy?*
+
+The prayer casts away aspirations for this world and the heavenly worlds. The worshipper asks when he will receive the unconditional attainment of service. *Bhavantam eva* is “You alone”: the One who is fit to be sought and attained, with none other in view. *Nirantaram anucaran* means following Him at all times through the services suited to the several conditions of life, without giving one's heart elsewhere. *Praśānta-niḥśeṣa-manorathāntaraḥ* means that every other desire has been thoroughly quieted by the longing to attain this service. *Aikāntika-nitya-kiṅkaraḥ* means that, because one's mind is devoted to Him alone, one is always His servant and no other's. *Kadā aham* means “When shall I?” *Sanātha-jīvitaḥ* means that the miserable condition of living without acknowledging one's Lord is ended: now one has a Master and a life with its proper support. *Praharṣayiṣyāmi* means “I shall please You by service without any condition.” The governing aim is His joy.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ १६। -->
+
+अब नित्यों, मुक्तों और शरणागत प्रपन्नों का विषय कहा जाता है। शास्त्रानुकूल प्रवृत्ति उत्कर्ष का साधन कैसे है, यह निरूपित हो चुका है। नित्य और मुक्त जनों की सेवा में विशेषता है: वे परमेश्वर के अभिप्राय को प्रत्यक्ष जानकर उसके अनुसार कैङ्कर्य करते हैं। अतः उनका कैङ्कर्य भगवान् के लिए परमभोग्य और विशेष उत्कर्षकारक होता है। इसी प्रकार भारन्यास कर चुके कृतकृत्य प्रपन्न की शास्त्रानुगत सेवा भी भगवदभिप्राय के अनुसार होने से नित्यमुक्तों के कैङ्कर्य के समान प्रिय तथा भोग्य मानी जाती है।
+
+*स्तोत्ररत्न* का वचन है—
+
+प्रहर्षयिष्यामि सनाथजीवितः।
+
+*नाथ को पाकर सार्थक जीवनवाला होकर मैं आपको अत्यन्त हर्षित करूँगा।*
+
+सेवक की अभिलाषा है कि वह “मैं स्वतन्त्र कर्ता हूँ”, “फल मेरा है”, “मैं ही उसका भोक्ता हूँ” आदि भ्रमों को छोड़कर निरुपाधिक कैङ्कर्य करे और भगवान् को प्रसन्न करे। यही उसका प्रधान प्रयोजन है। नित्य तथा मुक्त जन सीधे भगवदभिप्राय जानकर सेवा करते हैं; उनके कार्य भगवान् में विशिष्ट भोगरस उत्पन्न करते हैं, अतः वे विशेष अतिशयाधायक हैं। भारन्यास कर चुका प्रपन्न अभी शास्त्र के माध्यम से भगवदभिप्राय जानता है; पर उसका कैङ्कर्य भी उसी उद्देश्य से होता है। इसीलिए यहाँ मुक्तों और प्रपन्नों की सेवा की तुलना की जाती है, उनकी अवस्थाओं को एक ही नहीं माना जाता।
+
+<!-- मूल पीडीएफ पृष्ठ १७–१८। -->
+
+प्रस्तुत *स्तोत्ररत्न* का सम्पूर्ण श्लोक है—
+
+भवन्तमेवानुचरन्निरन्तरं
+प्रशान्तनिःशेषमनोरथान्तरः ।
+कदाहमैकान्तिकनित्यकिङ्करः
+प्रहर्षयिष्यामि सनाथजीवितः ॥
+
+*समस्त अन्य मनोरथ पूर्णतः शान्त हो जाने पर, केवल आपका निरन्तर अनुसरण करनेवाला, आपका एकान्तिक नित्यकिङ्कर बनकर, नाथ की प्राप्ति से सार्थक जीवनवाला हुआ मैं कब आपको परम हर्षित करूँगा?*
+
+यहाँ इहलोक तथा स्वर्ग आदि के मनोरथों का सर्वात्मना परित्याग करके, भगवान् के दासभूत भक्त निरुपाधिक कैङ्कर्य की प्राप्ति के लिए प्रार्थना करते हैं। *भवन्तमेव*—अन्य किसी को अभिलषित किए बिना, प्राप्ता और प्राप्य दोनों सम्बन्धों में सर्वथा योग्य आपको ही। *निरन्तरम् अनुचरन्*—अन्यत्र मन न देकर, प्रत्येक अवस्था के अनुरूप सेवाओं द्वारा निरन्तर आपका अनुसरण करते हुए। *प्रशान्तनिःशेषमनोरथान्तरः*—इस कैङ्कर्यप्राप्ति की तीव्र इच्छा से अन्य सभी मनोरथ पूर्णतः शान्त हो गए हैं। *ऐकान्तिकनित्यकिङ्करः*—मन केवल आपमें स्थित होने से अन्य किसी का नहीं, सदा आपका ही सेवक। *कदाहम्*—मैं कब? *सनाथजीवितः*—अब तक अपने नाथ को न जानने से जो दैन्य था वह दूर हो, नाथ की प्राप्ति से जीवन सार्थक होकर। *प्रहर्षयिष्यामि*—निर्हेतुक कैङ्कर्य से आपको आनन्दित करूँगा। यही श्लोक का अभिप्राय है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1574,6 +2053,19 @@ y **presta** servicio al Señor.
 मत्स्यवु हेगॆ प्रवाहक्कॆ ऎदिरागि नीजुत्तदॆयो, हागॆ ऎल्लरू पूर्वकर्मवन्नु अनुसरिसि नडॆदुकॊळ्ळुत्तारॆ. आवाग इवनु माडुव शुभकार्यगळिंद परमात्मनु संतोष पडुत्तानॆ, दुष्कृतगळिंद संतोष पडुवुदिल्ल.
 
 नन्नन्ने उपासनॆ माडुववरॆल्लरू उदाररु. नन्न गुणगळु प्रकाशवागुवंतॆ माडि नन्निंद यावुदादरू फलवन्नु पडॆयुवुदरिंद नानु दानियागुत्तेनॆ. अवरु उदार मनोभावरु. आदरॆ फलांतरवन्नु पडॆयुववरिगिंत नन्नन्ने हॊंदबेकॆंदु आसॆपडुव ज्ञानियु श्रेष्ठनु. अवनु ननगॆ अंतरात्मा. नन्नन्ने परमप्राप्यनागि तिळिदु नन्नल्ले नॆट्ट मनस्सनागिरुत्तानॆ. नन्नन्नु बिट्टु ऒंदु क्षणकालवू इरलार.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+पूर्वोक्त भेद इस प्रकार हैं—बद्धजीव शास्त्रविरुद्ध प्रवृत्ति द्वारा भगवान् की शासनलीला का निमित्त होकर अतिशयाधायक है; शास्त्रसम्मत प्रवृत्ति द्वारा उनके करुणा आदि गुणों की अभिव्यक्ति कराता है; नित्य और मुक्त जन अहङ्कार-ममकाररहित कैङ्कर्य से भोगरस उत्पन्न करते हैं। उद्धृत स्तोत्र में इस अन्तिम प्रकार की अभिलाषा बताई गई है।
+
+अगले तमिळ वचन का सम्भावित पाठ—
+
+> இப்பிரகாரம் சாஸ்த்ரமுகத்தாலே ஈச்வராபிப்ராயத்தை அறிந்து கைங்கர்யம் பண்ணுகிற க்ருதக்ருத்யனுக்கும் ஸமானம்.
+>
+> [कन्नड-लिप्यन्तरण से प्रसङ्गानुसार सम्भावित तमिळ पाठ।]
+
+*इसी प्रकार शास्त्र के द्वारा ईश्वराभिप्राय जानकर कैङ्कर्य करनेवाले कृतकृत्य पुरुष के विषय में भी वही बात लागू होती है।* यहाँ कृतकृत्य वह है जिसने भारन्यास किया है। वह भगवदाज्ञारूप विधि-निषेधवाक्यों का अनुसरण कर शास्त्रसम्मत कैङ्कर्य करता है। भगवान् उससे प्रसन्न होते हैं और उसकी सेवा उनके लिए भोग्य बनती है; इस प्रकार प्रपन्न भी नित्य-मुक्तों के समान विशेष अतिशयाधायक है। सार यह हुआ कि निषिद्ध कर्म ईश्वर की दण्डलीला का, विहित कर्म उनकी प्रसन्नता एवं प्रशंसा का, नित्यमुक्तों का कैङ्कर्य विशेष भोगरस का तथा भारन्यास कर चुके पुरुष का कैङ्कर्य भी भगवदभिप्रायानुकूल सुख का साधन है।
 </details>
 </details>
 
@@ -1691,6 +2183,30 @@ El Señor **está contento** con el **servicio prestado** a sus devotos:
 विल् ईश्वरऩुक्कु अदिग प्रीतियुण्डु ऎऩ्बदै यऱिय नमक्कु ईश्वराबिप्राय
 त्तै यऱिविप्पदु शास्त्रमे.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Thus the bound soul acting against scripture contributes to the play of the Lord's administration through its punishment; by scripturally proper action it occasions the manifestation of His compassion and other qualities; the eternally free and liberated serve without egoism or possessiveness and produce the relish of the Lord's enjoyment. These distinctions are exhibited in the cited verse and its discussion.
+
+The Tamil passage next states:
+
+> இப்பிரகாரம் சாஸ்த்ரமுகத்தாலே ஈச்வராபிப்ராயத்தை அறிந்து கைங்கர்யம் பண்ணுகிற க்ருதக்ருத்யனுக்கும் ஸமானம்.
+>
+> [Conjectural restoration of the Tamil wording from the Kannada transcription.]
+
+*In this same way it applies also to the person who has accomplished his duty and performs service after learning the Lord's intention through scripture.* The *kṛta-kṛtya* here is the person who has undertaken *bhara-nyāsa*. He learns the divine wish through its commands and prohibitions and performs the approved service. As that service pleases the Lord and is enjoyed by Him, the surrendered person too brings Him an excellence, like the eternally free and liberated. The summary of these several cases is therefore: forbidden action gives rise to His disciplinary play; lawful action gives Him pleasure and occasions His praise; the service of the eternally free and liberated is supremely delightful; and the service of one who has surrendered is also delightful, being governed by His will.
+
+<!-- Source PDF pp. 19–20. -->
+
+The text now differentiates the result for the servant himself. When the bound soul produces only the Lord's disciplinary play through actions contrary to scripture, those very actions end in misfortune for him: hell, a lower birth, and other painful consequences. What seems temporarily agreeable to the doer is opposed to the Lord's intention; he becomes liable to correction for breaking the command and acting against its giver. The Lord's play in administering its fruit must not be mistaken for approval of the offence.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ १९–२०। -->
+
+अब सेवक को स्वयं प्राप्त होनेवाले फल का भेद बताया जाता है। बद्धजीव के निषिद्ध कर्म जब केवल दण्डलीला का निमित्त होते हैं, तब उसके लिए उन्हीं कर्मों का पर्यवसान नरक, हीन जन्म आदि अनेक अनर्थों में होता है। उस समय वे कर्म उसे प्रिय प्रतीत हों, तब भी वे भगवदभिमत के विरोधी हैं। भगवदाज्ञा का छेदन और आज्ञाकर्ता से द्रोह करने के कारण वह निग्रहपात्र होता है। इसलिए भगवान् की शासनलीला का निमित्त बनना उस अपराध का अनुमोदन नहीं है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1730,6 +2246,15 @@ Si, en el estado de la esclavitud,
 y, en el estado de Mokṣa, por percepción directa de la voluntad del Señor,  
 No solo **promoverá** el Līlā Rasa y Bhoga del Señor  
 pero incidentalmente **alcanza** sus propios objetos deseados.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिस प्रकार मुक्त आत्माएँ तथा नित्य (सूरि) भगवान् के संकल्प का साक्षात् प्रत्यक्ष करके और उन्हें भोग अथवा आनन्द देने वाले ढंग से आचरण करके उनकी महिमा बढ़ाते हैं, उसी प्रकार प्रपन्न भी भगवान् को एक विशिष्ट प्रकार का भोग अथवा आनन्द उत्पन्न करा सकते हैं और इस प्रकार उनकी महिमा बढ़ा सकते हैं, जैसा अग्रलिखित श्लोक में कहा गया है—'कब मैं सदा आपका सेवक बनूँगा, आपको अपना स्वामी मानूँगा, और इस प्रकार आपको आनन्द दूँगा?' प्रपन्न भगवान् के संकल्प को शास्त्रों से सीखता है (यद्यपि साक्षात् नहीं) और भगवान् की सेवा करता है। जब मनुष्य शास्त्रों के विरुद्ध कर्मों से ईश्वर के लीला-रस को उत्पन्न करता है, तब उसका अन्त उसके विनाश में होता है।
+
+भगवान् अपने भक्तों की सेवा से प्रसन्न होते हैं
+
+यदि वह बन्धन की अवस्था में शास्त्रों में प्रकट भगवान् के संकल्प के अनुसार, और मोक्ष की अवस्था में भगवान् के संकल्प के साक्षात् प्रत्यक्ष के द्वारा आचरण करे, तो वह न केवल भगवान् के लीला-रस तथा भोग को बढ़ाएगा, अपितु प्रासंगिक रूप से अपने अभिलषित प्रयोजनों को भी प्राप्त करेगा। जब जीव किसी भी अवसर पर सचेत रूप से आचरण करता है, तब चूँकि उसका अभिलषित फल, यद्यपि वह प्रासंगिक हो, भगवान् के संकल्प से ही आना है, अतएव उस संकल्प को शास्त्रों से निश्चित करना पड़ता है, जो यह प्रकट करते हैं कि उनके भक्तों की की गई सेवा उन्हें सर्वाधिक प्रिय है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1811,6 +2336,17 @@ pero incidentalmente **alcanza** sus propios objetos deseados.
 सर्वेश्वरनभिप्रायवन्नु तिळियबेकादरॆ, बद्धावस्थॆयल्लि ईतनिगॆ ज्ञान सङ्कोचविरुवदरिन्द ईतनिगॆ शास्त्रवे ज्ञानचक्षुस्सन्नु कॊडुवन्थाद्दु; मुक्तावस्थॆयल्लादरो अन्तह ज्ञान-सङ्कोचविल्लदुदरिन्द शास्त्रवे आग ईतनिगॆ बेकागुवदिल्लवु. प्रत्यक्षदल्ले परमात्माभिप्रायवन्नु तिळियबहुदु, आदुदरिन्दले **बद्धदशैयिल् शास्त्रत्तालुम् मुक्त-दशैयिल् प्रत्यक्षत्तालुम्** ऎम्ब प्रयोगवु. हीगॆ ईश्वराभिप्रायानुसार नडॆसुव कार्यगळे आतनिगॆ कैङ्कर्यगळागि परिणमिसि, आतनिगॆ लीला-रस--भोग-रसगळन्नुण्टुमाडुवुवगळागि अवुगळिन्दातनु सुप्रीतनागुवनु. इन्तह प्रवर्तनॆयिन्द सर्वेश्वरनिगू तनगू सह प्रयोजनवु. आतनिगॆ लीला-रस--भोग-रसगळुण्टुमाडुवदरिन्द आतनिगॆ प्रयोजनवु. तनगादरो तन्निष्टानुसार पुरुषार्थ-प्राप्तियु.
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+When, however, the soul acts in conformity with His intention, both in bondage and in liberation, the result is different. In the bound state he learns that intention from scripture, because his knowledge is contracted and scripture serves as his eye of knowledge. In liberation he perceives the divine intention directly, because his knowledge is no longer contracted in the former way. Actions following that intention bring forth the Lord's delight in play and enjoyment; they accordingly become acts of service. They also bring the servant the end desired by him: the attainment of service to the Supreme Person. The Lord obtains the delight of His divine play and the experience of service; the soul obtains the fulfilment of its own proper aspiration. Scripture in bondage and direct perception in liberation are distinct means of learning the same divine wish.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+दूसरी ओर बद्धावस्था तथा मुक्तावस्था में भगवान् के अभिप्राय को जानकर उसके अनुसार चलने पर परिणाम भिन्न है। बद्धजीव का ज्ञान सङ्कुचित है; अतः शास्त्र उसका ज्ञानचक्षु है और उसी के द्वारा वह ईश्वराभिप्राय जानता है। मुक्तावस्था में ज्ञान पूर्ववत् सङ्कुचित नहीं रहता, इसलिए वहाँ वह अभिप्राय प्रत्यक्ष ज्ञात होता है। उसके अनुरूप प्रवृत्तियाँ भगवल्लीलारस तथा भोगरस उत्पन्न करती हैं और कैङ्कर्यरूप हो जाती हैं। साथ ही सेवक अपना अभिमत पुरुषार्थ—परमपुरुष के कैङ्कर्य की प्राप्ति—पाता है। भगवान् को लीलारस तथा भोगरस का प्रयोजन प्राप्त होता है और जीव को अपना स्वाभाविक अभिलषित पुरुषार्थ। बद्धदशा में शास्त्र और मुक्तदशा में प्रत्यक्ष ज्ञान, दोनों उसी ईश्वराभिप्राय को जानने के विभिन्न साधन हैं।
+</details>
+
 </details>
 
 ### भगवद्-अभिमतता
@@ -1954,6 +2490,42 @@ Lo que **revela** que el servicio **prestó** a sus devotos **es** más encantad
 
 आग जीवऩ् तऩदु पुत्तिक्कु एऱ्ऱबडि ऒरु सॆयलैच् चॆय्दालुम्, अदु जीवऩुक्कु एऱ्ऱ पुरुषार्त्तत्तै अळिप्पदाग इरुन्दालुम्, अन्दच् चॆयलाऩदु ऎम्बॆरुमाऩिऩ् ऎण्णङ्गळुक्कु एऱ्ऱदाग इरुत्तल् अवसियमागिऱदु। आग ईश्वरऩिऩ् अबिप्रायङ्गळै आराय्न्दु पार्क्कुम्बोदु भागवदर्गळुक्कुच् चॆय्युम् कैङ्कर्यमे जीवऩुक्कु अऩैत्तिलुम् उयर्वाऩदु ऎऩ्बदु विळङ्गुगिऱदु।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The question now is why this service should have the service of Bhagavatas as its limit. Ordinarily a king might resent a servant who turns away from attending him and attends another instead. But the same king takes particular pleasure when his servant cares for the royal child. It is in this manner that service rendered to persons very dear to Bhagavān becomes most pleasing to Bhagavān Himself.
+
+<!-- Source PDF pp. 20–21. -->
+
+The Tamil argument is, in substance:
+
+> ஆனபின்பு சேதனனான இவன் புத்திபூர்வகமாக ஒரு ப்ரவ்ருத்தி பண்ணும்போது, தன் புருஷார்த்தமும் அனுஷங்கிகமாகிலும் புகவேண்டியதாய் வரும்போது, ஈச்வராபிப்ராயவிசேஷமுடையதாக வரவேண்டுகையால், அதற்காக ஈச்வராபிப்ராயத்தை ஆராய்ந்தவிடத்தில் பாகவத கைங்கர்யம் அவனுக்கு ஸர்வத்திலும் அபிமதமாயிருந்தது.
+>
+> [Conjectural restoration of several Tamil words from the Kannada transcription.]
+
+*After this, when the conscious being deliberately acts, and his own human end must enter into the action, at least incidentally, the action must conform to the Lord's particular wish. Examining that wish, one finds that service to Bhagavatas is, above all, dear to Him.*
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अब प्रश्न है कि ऐसा कैङ्कर्य भागवतकैङ्कर्यपर्यन्त कैसे है। लोक में राजा की अपेक्षा किसी अन्य की सेवा करनेवाले सेवक से राजा रुष्ट हो सकता है। किन्तु वही सेवक जब राजकुमार का अनुरागपूर्वक पालन-पोषण करता है, तो राजा को विशेष आनन्द होता है। इसी प्रकार भगवान् के अत्यन्त प्रिय व्यक्तियों का कैङ्कर्य भगवान् के लिए परमभोग्य है।
+
+<!-- मूल पीडीएफ पृष्ठ २०–२१। -->
+
+तमिळ तर्क का अभिप्राय है—
+
+> ஆனபின்பு சேதனனான இவன் புத்திபூர்வகமாக ஒரு ப்ரவ்ருத்தி பண்ணும்போது, தன் புருஷார்த்தமும் அனுஷங்கிகமாகிலும் புகவேண்டியதாய் வரும்போது, ஈச்வராபிப்ராயவிசேஷமுடையதாக வரவேண்டுகையால், அதற்காக ஈச்வராபிப்ராயத்தை ஆராய்ந்தவிடத்தில் பாகவத கைங்கர்யம் அவனுக்கு ஸர்வத்திலும் அபிமதமாயிருந்தது.
+>
+> [कुछ तमिळ शब्द कन्नड प्रतिलिपि से प्रसङ्गानुसार पुनः स्थापित हैं।]
+
+*जब चेतन पुरुष बुद्धिपूर्वक कोई प्रवृत्ति करता है और उसमें उसका अपना पुरुषार्थ कम से कम आनुषङ्गिक रूप से आना चाहिए, तब वह प्रवृत्ति ईश्वर के विशेष अभिप्रायानुसार होनी चाहिए। उस अभिप्राय का विचार करने पर भागवतकैङ्कर्य भगवान् को सबसे अधिक प्रिय दिखाई देता है।*
+
+यहाँ अपने पुरुषार्थ का उल्लेख इस अर्थ में नहीं कि अपना लाभ भगवान् के सन्तोष से ऊपर रखा जाए। आशय यह है कि बुद्धिपूर्वक कर्म का सेवक को प्राप्त होनेवाला फल भी भगवान् के अभिमत के अनुरूप होना चाहिए। इसलिए ईश्वर के विशेष सङ्कल्प का विचार आवश्यक है। भगवान् के प्रीतिपात्र भागवतों की सेवा उन्हें अत्यन्त प्रिय है। अथवा अनेक प्रिय कार्यों में वह विशेष प्रधान है। अन्य प्राणियों से भिन्न मनुष्य को परमेश्वर ने बुद्धि प्रदान की है; अतः उसकी प्रवृत्तियाँ शास्त्रधर्म और ईश्वराभिप्राय पर आधारित होनी चाहिए। इनके विवेचन से भागवतकैङ्कर्य की विशेष प्रियता ज्ञात होती है। अब अनेक प्रमाण दिए जाते हैं।
+
+<!-- मूल पीडीएफ पृष्ठ २१–२२। -->
+
+प्रथम दो प्रमाण इस प्रकार हैं—
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2000,6 +2572,13 @@ Los siguientes textos autorizados **se pueden estudiar** a este respecto:
 > "De todas las formas de homenaje, el homenaje **pagado** a Viṣṇu es el mejor,  
 > Pero superior incluso a esto,  
 > **es** el excelente **homenaje o adoración ofrecida** a los devotos de Viṣṇu ",
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस सम्बन्ध में अग्रलिखित प्रामाणिक वचनों का अध्ययन किया जा सकता है—
+
+'समस्त प्रकार के नमन में, विष्णु को किया गया नमन श्रेष्ठ है, किन्तु इससे भी श्रेष्ठ है विष्णु के भक्तों को अर्पित उत्तम नमन अथवा आराधना।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2088,6 +2667,33 @@ Los siguientes textos autorizados **se pueden estudiar** a este respecto:
 उयर्न्ददॆऩ्ऱाल्, विष्णुवारादनत्तुक्कुम् वैष्णवारागनत्तुक्कुम्
 नडुविल् परमाग ओर् आराद नमिरुप्पदागत् तोऩ्ऱुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The phrase “one's own human end” does not mean that one's own gain should displace the Lord's satisfaction. Rather, when a deliberate act has a result for the doer, the result must arise in a way agreeable to Bhagavān. It is therefore necessary to inquire into His special intention. Of all the things that might be done, the service of those whom He loves is particularly dear to Him. It may also be understood that, among the many things agreeable to Him, this is a principal one. He has specially endowed human beings with intelligence; their activities ought therefore to accord with the duties of scripture and the divine intention. When one investigates that intention properly, one finds that Bhagavata-service is particularly welcome. The author now adduces many scriptural proofs.
+
+<!-- Source PDF pp. 21–22. -->
+
+The first two citations are:
+
+आराधनानां सर्वेषां विष्णोराराधनं परम् ।
+तस्मात् परतरं प्रोक्तं तदीयाराधनं परम् ॥
+
+[Conjectural restoration: the scanned Sanskrit is damaged, but the two-clause sense is clear.]
+
+*Among all kinds of worship, worship of Viṣṇu is supreme. Higher even than that is said to be worship of those who belong to Him.*
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+आराधनानां सर्वेषां विष्णोराराधनं परम् ।
+तस्मात् परतरं प्रोक्तं तदीयाराधनं परम् ॥
+
+[प्रसङ्गानुसार पाठ-संशोधन; मुद्रित प्रतिलिपि का संस्कृत पाठ विकृत है।]
+
+*सभी आराधनाओं में विष्णु की आराधना श्रेष्ठ है; उससे भी उत्कृष्ट उन भगवान् से सम्बन्धित व्यक्तियों की आराधना कही गई है।*
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2218,6 +2824,30 @@ Los siguientes textos autorizados **se pueden estudiar** a este respecto:
 क्यादि, लाबम् मुदलाऩवऱ्ऱैयुम् विडुगैयुम्, ऎप्पोदुम् ऎऩ्ऩै
 61
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत् ।
+तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः ॥
+
+*My love is exceedingly great for the devotees of My devotees. Hence those who are devoted to My devotees are particularly worthy of honour.*
+
+The first text says that worship of Viṣṇu excels the other kinds of worship, yet worship of the foremost Bhagavatas excels even direct worship of Him. The second goes further: the Lord's love reaches even the worshippers of His worshippers. It follows that ministering to such beloved persons is especially pleasing to Him. As He is pleased with one who worships Him, still more with one who worships Him with devotion, and most especially with His own devotees, the honour paid to such people affords Him particular satisfaction. The first citation established the eminence of Bhagavata-service; the second points to the distinctive service of the devotees of Bhagavatas.
+
+The third citation supplies marks by which a true devotee may be known. In its successive verses it reads:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत् ।
+तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः ॥
+
+*मेरे भक्तों के भक्तों के प्रति मेरी प्रीति अत्यधिक होती है; अतः मेरे भक्तों के भक्त भी विशेष रूप से पूजनीय हैं।*
+
+पहला प्रमाण कहता है कि अन्य आराधनाओं से विष्ण्वाराधना श्रेष्ठ है; पर परमभागवतों की आराधना प्रत्यक्ष भगवदाराधना से भी अधिक प्रिय है। दूसरा प्रमाण उससे आगे बढ़कर भक्तों के भक्तों के प्रति भी भगवान् की विशेष प्रीति बताता है। भगवान् स्वयं की सामान्य आराधना से प्रसन्न होते हैं; भक्तिपूर्वक आराधना से अधिक प्रसन्न होते हैं; अपने भक्तों से उनकी और भी अधिक प्रीति है। अतः उन प्रीतिपात्रों की सेवा उन्हें विशेष सन्तोष देनेवाली है। पहले प्रमाण में भागवतकैङ्कर्य का माहात्म्य सिद्ध हुआ; दूसरे में भागवतों के भक्तों के कैङ्कर्य की विशेषता बताई गई।
+
+तीसरे प्रमाण से भगवद्भक्त के लक्षण कहे जाते हैं—
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2304,6 +2934,13 @@ Los siguientes textos autorizados **se pueden estudiar** a este respecto:
 **es** un hombre sabio y se le **puede enseñar** (las Escrituras)  
 > Y de él uno **puede aprender** la verdad.
 > **Es** apto para ser adorado incluso como yo ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जो मेरे भक्तों में अनुरक्त हैं, उनके प्रति मेरा महान् स्नेह है। अतएव मनुष्य को उनकी भक्तिपूर्वक सेवा करनी चाहिए।'
+
+'मेरे प्रति भक्ति आठ प्रकार की है—(1) मेरे भक्तों के प्रति, उनके दोषों का कोई विचार किए बिना, प्रेम; (2) किसी अन्य द्वारा मुझे अर्पित आराधना पर आनन्दित होना; (3) मेरे विषयक कथाओं को सुनने में आनन्द; (4) ऐसी कथाओं को सुनते समय स्वर में, नेत्रों में तथा शरीर में परिवर्तन; (5) मुझे आराधना अर्पित करने का प्रयत्न; (6) मेरे साथ अपने सम्बन्ध में कपट का अभाव; (7) सर्वदा मेरा ध्यान; तथा (8) मुझे ऐसा न मानना जिससे लौकिक लाभ प्राप्त किए जा सकें। यदि इन आठ रूपों वाली भक्ति किसी म्लेच्छ में भी पाई जाए, तो उसका ज्ञान तथा भक्ति से युक्त श्रेष्ठ ब्राह्मण के समान आदर करना चाहिए; वही यथार्थ संन्यासी है, वही ज्ञानी है, और उसे शास्त्रों का उपदेश दिया जा सकता है, तथा उससे सत्य सीखा जा सकता है। वह मेरे ही समान आराधना के योग्य है।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2404,6 +3041,53 @@ Los siguientes textos autorizados **se pueden estudiar** a este respecto:
 ऎम्बुवदरिन्द भागवतरल्लि प्रीतियू अवर पूजॆयू हेळल्पट्टु आ भागवतनु नीच-वर्णनादरू तुम्बा माननीयनॆन्दू हेळल्पट्टितु. इल्लि नम्म आळ्वारुगळल्ले कॆलवरु ब्राह्मण-वर्णदवरल्लदे इद्दरू नित्य-सूरिगळ अंशावतारिगळागि परम-ज्ञान-निधिगळाद प्रयुक्त अवरुगळन्नु गुरु-परम्परॆयल्लि महनीयरु सेरिसिरुत्तारॆ.
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+मद्भक्तजनवात्सल्यं पूजायां चानुमोदनम् ।
+मत्कथाश्रवणे भक्तिः स्वरनेत्राङ्गविक्रिया ॥
+स्वयमाराधने यत्नो ममार्थे दम्भवर्जनम् ।
+ममानुस्मरणं नित्यं यच्च मां नोपजीवति ॥
+भक्तिरष्टविधा ह्येषा यस्मिन्म्लेच्छेऽपि वर्तते ।
+स विप्रेन्द्रो मुनिः श्रीमान् स यतिः स च पण्डितः ॥
+तस्मै देयं ततो ग्राह्यं स च पूज्यो यथा ह्यहम् ॥
+
+[The transcription of this long citation has been normalized where the printed OCR is visibly broken; check the printed original for textual variants.]
+
+<!-- Source PDF pp. 23–24. -->
+
+The eight marks of devotion are explained one after the other. (1) *Mad-bhakta-jana-vātsalyam* is affectionate regard for the people devoted to Me. (2) *Pūjāyāṃ cānumodanam* is rejoicing in the worship others offer to Me; it can also mean rejoicing in the worship of My devotees. Because the connective *ca* is present, the commentator finds it reasonable to include the worship of devotees as well. (3) *Mat-kathā-śravaṇe bhaktiḥ* is loving attachment to hearing the accounts of My divine deeds. (4) *Svara-netrāṅga-vikriyā* is the alteration of voice, eyes and body through devotion. The voice becomes choked; the eyes are filled with tears of bliss; the limbs experience horripilation. Such states are described in the devotional testimony about a trembling, choked voice, tears and the hair standing on end while contemplating the pair of the Lord's lotus feet.
+
+(5) *Svayam ārādhane yatnaḥ* is one's own endeavour to worship Me. (6) *Mamārthe dambha-varjanam* is abandoning ostentation in acts undertaken for My sake. (7) *Mama anusmaraṇaṃ nityam* is daily, or continual, remembrance of Me. (8) *Yac ca māṃ nopajīvati* is not using Me to seek rewards other than the supreme goal. This eightfold devotion may be present even in a person called a *mleccha*. If it is, he is to be regarded as equal to a foremost Brahmin, a reflective sage, one rich in knowledge, a self-controlled renunciant and a learned person. The words do not make him eligible to perform every Vedic act; rather, they establish his spiritual eminence and the honour that is his due.
+
+*To him one should give; from him one should receive; and he should be revered as I Myself am revered.* The giving and receiving require their proper limits. Since receiving wealth from him can be restricted, the commentator takes “receive” here principally to refer to receiving knowledge, especially where it dispels doubt. Instruction in matters reserved by the rules of initiation is not thereby made indiscriminately permissible. He cites the example of Vidura: though possessed of knowledge of Brahman, Vidura taught Dhṛtarāṣṭra ethical instruction and arranged for Sanatsujāta to expound the knowledge of Brahman. The example distinguishes reverence for a wise person from the separate qualifications governing particular kinds of teaching.
+
+The quotation has thus established both affection for Bhagavatas and their worship, and it declares that even a devotee born in a socially disadvantaged community is worthy of great honour. Some of the revered Āḻvārs were not born in the Brahmin community; nevertheless, as manifestations of the eternal attendants and repositories of supreme knowledge, they are rightly honoured in the succession of teachers.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+मद्भक्तजनवात्सल्यं पूजायां चानुमोदनम् ।
+मत्कथाश्रवणे भक्तिः स्वरनेत्राङ्गविक्रिया ॥
+स्वयमाराधने यत्नो ममार्थे दम्भवर्जनम् ।
+ममानुस्मरणं नित्यं यच्च मां नोपजीवति ॥
+भक्तिरष्टविधा ह्येषा यस्मिन्म्लेच्छेऽपि वर्तते ।
+स विप्रेन्द्रो मुनिः श्रीमान् स यतिः स च पण्डितः ॥
+तस्मै देयं ततो ग्राह्यं स च पूज्यो यथा ह्यहम् ॥
+
+[दीर्घ उद्धरण में स्पष्ट रूप से दूषित अक्षरों को प्रसङ्गानुसार सुधारा गया है; पाठान्तर के लिए मूल मुद्रित प्रति देखनी चाहिए।]
+
+<!-- मूल पीडीएफ पृष्ठ २३–२४। -->
+
+भक्ति के आठ लक्षण क्रमशः समझाए जाते हैं। (१) *मद्भक्तजनवात्सल्यम्*—मेरे भक्तजनों में स्नेह एवं विश्वास। (२) *पूजायां चानुमोदनम्*—अन्य लोगों द्वारा की जानेवाली मेरी पूजा में आनन्द, अथवा मेरे भक्तों की पूजा में आनन्द। यहाँ *च* का प्रयोग होने से व्याख्याकार को भागवतों की पूजा का अर्थ भी उचित प्रतीत होता है। (३) *मत्कथाश्रवणे भक्तिः*—मेरी दिव्य चरितकथाएँ सुनने में अनुराग। (४) *स्वरनेत्राङ्गविक्रिया*—भक्ति से स्वर, नेत्र तथा अंगों में विकार। स्वर गद्गद होना, नेत्रों से आनन्दाश्रु बहना और शरीर में रोमाञ्च होना इसके उदाहरण हैं। भक्तिभाव से भगवान् के चरणकमलों का ध्यान करनेवालों के विषय में गद्गद कण्ठ, अश्रुपूर्ण नेत्र और रोमाञ्च का वर्णन किया गया है।
+
+(५) *स्वयमाराधने यत्नः*—स्वयं भगवान् की आराधना करने का प्रयत्न। (६) *ममार्थे दम्भवर्जनम्*—भगवान् के निमित्त किए जानेवाले कार्य में दिखावे का परित्याग। (७) *ममानुस्मरणं नित्यम्*—प्रतिदिन, अथवा सर्वदा, भगवान् का स्मरण। (८) *यच्च मां नोपजीवति*—भगवान् को मोक्ष से भिन्न फल प्राप्त करने का साधन न बनाना। ये आठ प्रकार की भक्ति जिस व्यक्ति में हों, वह म्लेच्छकुल में जन्मा हो तब भी अग्रगण्य ब्राह्मण के समान, मननशील मुनि, ज्ञानसम्पन्न, जितेन्द्रिय संन्यासी और पण्डित के समान माननीय है। इससे प्रत्येक वैदिक कर्म का अधिकार सभी के लिए समान हो जाना अभिप्रेत नहीं; यह कथन उसके आध्यात्मिक माहात्म्य और आदरयोग्यता को दर्शाता है।
+
+*तस्मै देयम्*—उसे देना चाहिए। *ततो ग्राह्यम्*—उससे ग्रहण करना चाहिए। *स च पूज्यो यथा ह्यहम्*—वह वैसे ही पूजनीय है जैसे मैं स्वयं। ग्रहण और दान के विषय में व्यवहारगत मर्यादा है। जहाँ ऐसे पुरुष से द्रव्य ग्रहण निषिद्ध है, वहाँ “ग्रहण” को विशेषतः ज्ञानग्रहण समझना उचित है—विशेषकर जब किसी तत्त्वविषयक संशय के निराकरण के लिए उसके पास निश्चयात्मक ज्ञान हो। जिन उपदेशों का अधिकार पृथक् नियमों से निर्धारित है, वे इस वचन से स्वतः सबके लिए अनुमत नहीं हो जाते। महाज्ञानी विदुर ने धृतराष्ट्र को नीति आदि का उपदेश दिया; ब्रह्मविद्या का ज्ञान होते हुए भी उसका उपदेश करने के लिए सनत्सुजात को प्रस्तुत किया। इससे ज्ञानी का सम्मान और विशिष्ट उपदेश के अधिकारी होने का भेद स्पष्ट होता है।
+
+इस उद्धरण से भागवतों के प्रति स्नेह और उनकी पूजा, दोनों का प्रतिपादन हुआ। भागवत निम्न वर्ण में उत्पन्न हो, तब भी उसकी महनीयता प्रकट हुई। हमारे कुछ आळ्वार ब्राह्मणवर्ण में उत्पन्न न होने पर भी नित्यसूरियों के अंशावतार तथा परमज्ञाननिधि हैं; इसीलिए पूर्वाचार्यों ने उन्हें गुरुपरम्परा में विशेष आदरपूर्वक स्थान दिया है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2436,6 +3120,15 @@ Los siguientes textos autorizados **se pueden estudiar** a este respecto:
 > que **no muestran** devoción a ninguna otra deidad,  
 > Quién **aman** a los que **me dedican**  
 > y eso me **han buscado** como su upāya ",
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'वे ही मेरे भक्त हैं जो किसी अन्य देवता के प्रति भक्ति नहीं दिखाते, जो मेरे भक्तों से प्रेम करते हैं, और जिन्होंने मुझे अपना उपाय बनाया है।'
+
+'मैं उनको भी आराधना अर्पित करता हूँ जो उस यज्ञवराह को आराधना अर्पित करते हैं, जो असीम तेज वाले हैं।'
+
+'जो भगवान् को अपना आश्रय मानते हैं उनकी शरण लेकर, और जो उस भक्त में अनुरक्त है—जो बदले में भगवान् के भक्त में अनुरक्त है—उसकी सेवा करके, ऐसा करने से मनुष्य अपने समस्त पापों से मुक्त हो जाते हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2484,6 +3177,31 @@ Los siguientes textos autorizados **se pueden estudiar** a este respecto:
 
 [^mk_419_4]: (भारत अश्व. 104–91) “देवतांतर भक्तियिल्लदवरू, नन्न भक्तरल्लि प्रीतियुळ्ळवरू, नन्नन्ने शरण हॊंदिदवरू नन्न भक्तरु”, ऎंदु भगवंतनु हेळुव मातु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+A fourth citation defines the Lord's devotee:
+
+अनन्यदेवता भक्ताः ये मद्भक्तजनप्रियाः ।
+मामेव शरणं प्राप्तास्ते मद्भक्ताः प्रकीर्तिताः ॥
+
+*Those who are not devoted to other deities, who cherish the people devoted to Me, and who have sought refuge in Me alone are proclaimed My devotees.*
+
+The several marks are explained separately: one has no devotion to another deity as supreme; one is dear to My devotees and dear toward them; and one has taken refuge in Me alone. Such people are celebrated as My own devotees. Since love for the Lord's devotees is explicitly one of the marks, service to devotees is shown to be welcome to Him. It also shows that a person without worship of another deity, but with special regard for the Lord's devotees, is appropriately described as His devotee.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+चतुर्थ प्रमाण में भगवान् अपने भक्त का लक्षण बताते हैं—
+
+अनन्यदेवता भक्ताः ये मद्भक्तजनप्रियाः ।
+मामेव शरणं प्राप्तास्ते मद्भक्ताः प्रकीर्तिताः ॥
+
+*जो अन्य देवता को परम आश्रय मानकर भक्ति नहीं करते, जो मेरे भक्तजनों के प्रिय हैं और उन्हें प्रिय रखते हैं, तथा जो मेरी ही शरण प्राप्त हुए हैं, वे मेरे भक्त कहलाते हैं।*
+
+*अनन्यदेवताभक्ताः*—अन्य देवता में परदेवताबुद्धि से भक्ति न रखनेवाले। *मद्भक्तजनप्रियाः*—मेरे भक्तजनों को प्रिय और मेरे भक्तजनों से प्रेम करनेवाले। *मामेव शरणं प्राप्ताः*—केवल मेरी ही शरण ग्रहण करनेवाले। *ते मद्भक्ताः प्रकीर्तिताः*—वे मेरे भक्त कहे गए हैं। जब भागवतों के प्रति प्रेम को भगवद्भक्त का लक्षण बताया गया, तब भागवतकैङ्कर्य का भगवान् को प्रिय होना भी प्रमाणित है। अन्य देवता को परदेवता न मानना और भगवद्भक्तों का विशेष आदर करना—दोनों यहाँ साथ-साथ प्रकट हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2603,6 +3321,36 @@ Los siguientes textos autorizados **se pueden estudiar** a este respecto:
 राजगुमार
 ऩुक्कुम् राजावुक्कुम् पुत्रऩ् पिता ऎऩ्गिऱ सम्बन्ध मॊऩ्ऱे
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 25–26. -->
+
+The fifth testimony speaks of the Lord's Varāha form:
+
+तस्य यज्ञवराहस्य विष्णोरमिततेजसः ।
+प्रणामं येऽपि कुर्वन्ति तेषामपि नमो नमः ॥
+
+*Again and again salutations even to those who make obeisance to Viṣṇu, the immeasurably radiant Sacrificial Boar.*
+
+Here *tasya* indicates the well-known Lord; *yajña-varāhasya* is the Varāha incarnation, whose divine form is the embodiment of sacrifice; *amita-tejasaḥ* describes His immeasurable radiance; and *pranāmaṃ ye'pi kurvanti* refers even to people who merely bow before Him. To such devotees, says the testimony, repeated salutations are fitting. Bhagavatas, no less than the Lord whom they adore, are thus presented as worthy of reverence.
+
+The explanation of the Varāha form cites the *Viṣṇupurāṇa*: the Vedas are in His feet, the sacrificial post is in His body, sacrifices are in His teeth, the sacrificial fires and rites are in other limbs, and the sacred darbha is in His hair. “O Lord, You Yourself are the Person who is sacrifice.” The *Bhāgavata* develops the same imagery at greater length.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ २५–२६। -->
+
+पञ्चम प्रमाण भगवान् के वराहावतार के विषय में है—
+
+तस्य यज्ञवराहस्य विष्णोरमिततेजसः ।
+प्रणामं येऽपि कुर्वन्ति तेषामपि नमो नमः ॥
+
+*अपरिमित तेजस्वी यज्ञवराहस्वरूप विष्णु को जो प्रणाम भी करते हैं, उनको भी पुनः पुनः नमस्कार है।*
+
+*तस्य*—उन परमप्रसिद्ध भगवान् का; *यज्ञवराहस्य*—यज्ञस्वरूप श्रीवराहावतारी का; *अमिततेजसः*—अपरिमित तेजस्वी का; *येऽपि प्रणामं कुर्वन्ति*—जो केवल नमस्कार तक करते हैं; *तेषामपि नमो नमः*—ऐसे भागवतों को भी बारम्बार नमस्कार। भगवान् के समान उनके उत्तम भक्त भी प्रणाम के योग्य कहे गए हैं। श्रीवराह के दिव्यमङ्गलविग्रह को यज्ञमय बताया गया है। *विष्णुपुराण* के उद्धरण के अनुसार उनके चरणों में वेद, शरीर में यूप, दाँतों में यज्ञ, अन्य अंगों में अग्नि तथा विभिन्न कर्म और रोमों में दर्भ हैं। इस प्रकार, “हे स्वामिन्, आप ही यज्ञपुरुष हैं।” *श्रीमद्भागवत* में इसी भाव का अधिक विस्तार मिलता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2677,6 +3425,16 @@ Al **hacerlo**, los hombres **son liberados** de todos sus pecados ".
 
 [^mk_420_6]: गरुड पुराण-आ भगवद्भक्तनिगॆ चरमावधिदासनन्नु सेवॆमाडुवुदरिंदलू लोकदल्लि जनरु सर्वपापगळिंदलू पवित्ररागुत्तारॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The sixth testimony says that by taking refuge with someone who has taken refuge in Him, and by serving the one who serves such a devotee, people in this world are purified of every sin. The citation is badly damaged, but the concluding words are discernible as “in this world people are purified of all sins.” The commentator explains the chain: one devotee seeks shelter with Bhagavān; another seeks shelter with that devotee; a third serves that second devotee. Through this continuing succession of Bhagavata association they become purifiers. In a related maxim, merely seeing a holy person purifies, while bathing in sacred waters purifies only after a long period. Consideration of these and the preceding authorities establishes the conclusion.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+षष्ठ प्रमाण में कहा गया है कि भगवान् के आश्रित का आश्रय करने से, तथा ऐसे आश्रित की सेवा करनेवाले का भी सेवन करने से, संसार के लोग सब पापों से शुद्ध हो जाते हैं। उद्धरण के कुछ भाग प्रति में अपठनीय हैं; अन्त का भाव स्पष्ट है—“इस संसार में मनुष्य समस्त पापों से शुद्ध होते हैं।” व्याख्या में भागवतों की परम्परा का उल्लेख है: पहले भगवदाश्रित भागवत, फिर उसके आश्रित भागवत और फिर उसके सेवक। इस प्रकार निरन्तर सत्सङ्ग से वे पापों को दूर करते हैं। यह भी कहा गया है कि तीर्थ समयान्तर में शुद्ध करते हैं, पर साधुपुरुष दर्शनमात्र से पवित्र करते हैं। ऐसे प्रमाणों के विचार से भागवतकैङ्कर्य की प्रधानता सिद्ध होती है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2716,6 +3474,11 @@ que **renderizado** a las bhāgavatas es la más importante
 y **es** el más **agradable** para el Señor,  
 de la misma manera que el **acariciado** del príncipe  
 **es** más agradable para el rey.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जब हम इन वचनों का अध्ययन करते हैं, तब यह स्पष्ट हो जाता है कि भगवान् का शेष जितने प्रकार की सेवाएँ कर सकता है, उन सबमें भागवतों की की गई सेवा सर्वाधिक महत्त्वपूर्ण है और भगवान् को सर्वाधिक प्रिय है—ठीक वैसे ही जैसे राजकुमार का लाड़-प्यार राजा को सर्वाधिक प्रिय होता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2762,6 +3525,31 @@ de la misma manera que el **acariciado** del príncipe
 [[P1367]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The Tamil explanation compares the matter to the pampering of a royal child:
+
+> ராஜகுமாரோபலாளனம்போலே பாகவத கைங்கர்யம் பகவானுக்கு அபிமதமாயிருக்கையாலே, சேஷபூதனான இவன் செய்யும் கிஞ்சித்கார்யங்களில் பாகவத கைங்கர்யம் ப்ரதானமாயிற்று.
+>
+> [Conjectural restoration from the Kannada-script Tamil.]
+
+*Just as the tender care of a prince is dear to the king, so, because service to Bhagavatas is dear to Bhagavān, it becomes principal among the small services rendered by this soul which belongs to Him.* The soul may perform many forms of service, but Bhagavata-service has this pre-eminent place on account of its being especially pleasing to the universal *śeṣin*, the Lord of Śrī. Just as daily and occasional Vedic rites directed to Agni or Āditya ultimately worship the Lord who is their inner ruler, service to Bhagavatas is also, by virtue of His being their inner ruler, service to Bhagavān. It is dear to Him for precisely that reason, as well as because of His special affection for the devotees.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+कन्नड में लिप्यन्तरित तमिळ वाक्य का सम्भावित रूप है—
+
+> ராஜகுமாரோபலாளனம்போலே பாகவத கைங்கர்யம் பகவானுக்கு அபிமதமாயிருக்கையாலே, சேஷபூதனான இவன் செய்யும் கிஞ்சித்கார்யங்களில் பாகவத கைங்கர்யம் ப்ரதானமாயிற்று.
+>
+> [कन्नड-लिप्यन्तरण से प्रसङ्गानुसार पुनः स्थापित।]
+
+*जैसे राजकुमार का लालन-पालन राजा को अत्यन्त प्रिय होता है, वैसे ही भगवान् को भागवतकैङ्कर्य प्रिय होने के कारण उनके शेषभूत जीव के छोटे-बड़े सेवाकार्यों में भागवतकैङ्कर्य प्रधान हो गया है।* जीव अनेक प्रकार की सेवा करता है; उनमें श्रीपति सर्वशेषी की विशेष प्रीति का पात्र यही कैङ्कर्य है। जैसे नित्य तथा नैमित्तिक कर्मों में अग्नि एवं आदित्य का आराधन उनके अन्तर्यामी भगवान् का ही आराधन होता है, वैसे ही भागवतों की सेवा भी उनके अन्तर्यामी भगवान् की सेवा बनती है। भगवान् के प्रिय भक्तों के कारण तथा उनके अन्तर्यामी होने के कारण यह उन्हें अत्यन्त प्रिय है।
+
+अब प्रश्न उठता है कि अनन्यार्हशेषत्ववाला प्रपन्न भगवान् के अतिरिक्त अन्य व्यक्तियों की आराधना करे, तो उसके एकनिष्ठ शेषत्व से विरोध नहीं होगा? आगे उत्तर है कि विरोध नहीं है।
+</details>
+
 </details>
 
 ## भगवत्-प्रीति-प्रकारः
@@ -2861,6 +3649,15 @@ En este asunto, si **examinamos** el camino de los pramāṇas,
 **भागवद कैङ्कर्यम् मूलम् ऎम्बॆरुमाऩ् ऎव्विदम् मगिऴ्गिऱाऩ्**  
 इङ्गु नाम् पल प्रमाणङ्गळै आराय्न्दाल्, भागवदऩैत् तऩदु शरीरमागक् कॊण्डुळ्ळ सर्वेच्वरऩे आरादिक्कप्पडुगिऱाऩ् ऎऩ्बदै महाबारदम् शान्तिबर्वम् (३५५-४१) - ये यजन्दि पित्रून् देवान् – पितृक्कळ् मुदलाऩवर्गळै आरादिप्पवर्गळ्, अवर्गळिऩ् आत्मावाग उळ्ळ सर्वेच्वरऩैये आरादिक्किऩ्ऱऩर् – पोऩ्ऱ वरिगळिऩ् मूलमाग अऱियलाम्। मेलुम् कीदै (७-१७) - स स मम प्रिय: - ऎऩक्कु अवऩ् प्रियमाऩवऩ् – ऎऩ्ऱु कूऱुवदऱ्कु एऱ्प, ईश्वरऩिऩ् ऎण्णत्तै नोक्कुम्बोदु, कीदै (७-१८) - ज्ञानी त्वात्मै मे मदम् – अवर्गळिऩ् ञाऩियाऩवऩ् ऎऩदु आत्मावागवे उळ्ळाऩ् – ऎऩ्ऱु कूऱुवदऱ्कु एऱ्प, भागवदर्गळुक्कुच् चॆय्यप्पडुम् कैङ्कर्यङ्गळैत् तऩ्ऩुडैय आत्माविऱ्कुच् चॆय्यप्पडुम् कैङ्कर्यङ्गळागवे ऎम्बॆरुमाऩ् ऎण्णुगिऱाऩ्। इदऩाल् मगिऴ्गिऱाऩ्।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ २७–२८। -->
+
+**भागवतकैङ्कर्य स्वयं भगवदाराधन है।**
+
+प्रथम प्रमाण का उपलब्ध पाठ है—
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2911,6 +3708,34 @@ En este asunto, si **examinamos** el camino de los pramāṇas,
 आदागि भागवत कैंकर्य विषयदल्लि, तत्त्ववन्नु तिळिदवनु प्रमाणगळ रीतियन्नु परिशीलिसि नोडिदरॆ, (1)[^mk_420_1] **येयजंति पितॄन् देवान्**, इत्यादिगळल्लि हेळिरुवंतॆ, पितृगळु, देवतॆगळु, ब्राह्मणरु, अग्नि इवरुगळन्नु आराधिसुववनु सर्वभूतगळिगू अंतरात्मनाद परमात्मनन्ने आराधिसुत्तानॆयाद्दरिंद, ईश्वरनु भागवत शरीरनागिद्दू आराध्यनु.
 
 [^mk_420_1]: येयजंतिपितॄन् देवान् ब्राह्मणान् सहुताशनान्। सर्वभूतांतरात्मानं विष्णुमेव यंतिजते॥ (भारत शांति. 355-4 दक्षस्मृति)
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+A question remains: if the surrendered person belongs exclusively to Bhagavān and to no other independently, does worshipping Bhagavatas infringe that exclusive relation? The next section answers that it does not.
+
+<!-- Source PDF pp. 27–28. -->
+
+**Bhagavata-service is itself worship of Bhagavān.**
+
+The passage begins with a scriptural text to the effect:
+
+ये यजन्ति पितॄन् देवान् ब्राह्मणान् सहुताशनान् ।
+सर्वभूतान्तरात्मानं विष्णुमेव यजन्ति ते ॥
+
+[Restored from a substantially damaged reading; a different recension is discussed below.]
+
+*Those who worship the ancestors, the deities, and Brahmins along with the sacrificial fire thereby worship Viṣṇu Himself, the indwelling Self of all beings.*
+
+Here worship may be directed externally to the ancestors, gods, and Brahmins who perform sacrificial rites through the fire; but its ultimate recipient is the Lord dwelling as their inner Self. The argument is not that one may treat any other deity as independently supreme. It is that, when the object is understood according to the relation of body and indwelling Self, the Lord Himself is worshipped as the One having that object for His body. When a Bhagavata is served, Bhagavān, the soul within that Bhagavata, is the ultimate recipient of the service.
+
+The commentator records that a printed Kumbakonam edition contains a variant of the cited verse. In it one reads of offering worship through act, mind, and speech to the ancestors, gods, gurus and others, including cows, twice-born persons, father and mother, and thereby worshipping Viṣṇu. Although the readings differ considerably, he says, their underlying intention is the same. He deplores the arbitrary invention of textual variants by persons relying on their own poetic ability. The variation is reported here as a textual fact, not silently harmonized.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+ये यजन्ति पितॄन् देवान् ब्राह्मणान् सहुताशनान् ।
+सर्वभूतान्तरात्मानं विष्णुमेव यजन्ति ते ॥
 </details>
 </details>
 
@@ -3004,6 +3829,60 @@ como **se declara** en el (arriba) śloka
 ऎन्दरॆ, यारु अन्य-देवता-भक्तरागि, श्रद्धॆयुळ्ळवरागि आराधिसुवरो, अवरू कूड नन्नन्ने आराधिसुवरु; आदरॆ विधिगॆ व्यतिरिक्तवागि आराधिसुवरु, एकॆन्दरॆ नाने सर्व-यज्ञगळिगू स्वामियू, अवुगळल्लेल्ला नाने भोक्ता, ई विषयवन्नु तिळियद जनरु नन्न यथावत्ताद स्व-रूपवन्नु तिळियदवरागि अल्पास्थिर-फलभागिगळागुत्तारॆन्दु हेळिदॆयल्ला, भागवताराधनॆयू कूड, ई मेलॆ हेळल्पट्ट आराधनॆगळ हागो? ऎन्दरॆ हागल्लवु. अदु, अन्य-देवतॆये परदेवतॆ ऎन्दु तिळिदु सर्वेश्वरनन्नुल्लङ्घिसि माडिद आराधनॆयागिरुत्तदॆ; भागवताराधनॆयादरो आतनिगॆ तुम्बा प्रियरादवर आराधनॆयादुदरिन्द आतनिगॆ तुम्बा प्रियवादुदागि अदरिन्दातनु तुम्बा सुप्रीतनागुवनॆन्दु मुन्दॆ तिळिसुत्तारॆ.
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The Bhagavadgītā says:
+
+यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति ।
+तस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम् ॥
+
+*Whatever divine form a worshipper desires to revere with faith, I make that person's faith in that very form firm.*
+
+The Lord is pleased through offerings made in fire, and through honour paid to Brahmins, insofar as these rightly reach Him. The *Bhāgavata* adds that the Lord, the enjoyer of all sacrifices, is more pleased with offerings presented at the mouth of a Brahmin than with those offered at the mouth of the fire. This is adduced to emphasize the significance of offering honour to the persons whom He indwells.
+
+A distinction must nonetheless be made. The Gītā also says:
+
+येऽप्यन्यदेवताभक्ता यजन्ते श्रद्धयान्विताः ।
+तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ॥
+अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।
+न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते ॥
+
+*Even those devoted to other deities, worshipping with faith, worship Me alone, O son of Kuntī, but not in the prescribed manner. For I am the enjoyer and master of every sacrifice. Because they do not know Me in truth, they fall from the proper result.*
+
+<!-- Source PDF pp. 29–30. -->
+
+Those who worship another deity as though that deity were independent and supreme do not know the Lord's true status. Their worship ultimately reaches Him as the indwelling Lord, yet their mistaken understanding and manner of worship do not secure the intended supreme fruit. Bhagavata worship is not of that kind. It honours persons most beloved to Bhagavān, with knowledge that He is their indwelling Self. Therefore this worship especially pleases Him.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+[अत्यन्त विकृत मुद्रित पाठ से सम्भावित पुनर्निर्माण; आगे पाठान्तर दिया जाता है।]
+
+*जो पितरों, देवताओं तथा अग्निसहित ब्राह्मणों का यजन करते हैं, वे वस्तुतः सर्वभूतान्तर्यामी विष्णु का ही यजन करते हैं।*
+
+बाह्य रूप में पितर, इन्द्रादि देवता और अग्निमुख से यज्ञ-होम सम्पन्न करनेवाले ब्राह्मण आराध्य प्रतीत होते हैं। किन्तु उनके अन्तर्यामी भगवान् ही उस आराधना के परम आश्रय हैं। आशय यह नहीं कि किसी अन्य देवता को स्वतन्त्र परमेश्वर मानना उचित है; बल्कि यह कि शरीर-शरीरीसम्बन्ध से सबके अन्तर्यामी परमेश्वर ही तच्छरीरक रूप में आराधित होते हैं। इसी प्रकार भागवत का कैङ्कर्य होने पर उस भागवत के अन्तर्यामी भगवान् ही उसका परम ग्रहण करते हैं।
+
+व्याख्याकार ने बताया है कि कुम्भकोणम् में मुद्रित प्रति में इस श्लोक का दूसरा पाठ मिलता है। उसमें कर्म, मन तथा वाणी से पितर, देवता, गुरु, गौ, द्विज, माता-पिता आदि का यजन करके विष्णु के यजन की बात कही गई है। दोनों पाठों के शब्दों में पर्याप्त अन्तर है, यद्यपि अभिप्राय में अन्तर नहीं। अपनी कवित्वशक्ति से मनमाने पाठान्तर गढ़ने की प्रवृत्ति को वे शोचनीय कहते हैं। यहाँ पाठभेद को यथावत् निर्दिष्ट किया गया है, उसे छिपाकर किसी एक पाठ में नहीं मिलाया गया।
+
+भगवद्गीता में कहा गया है—
+
+यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति ।
+तस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम् ॥
+
+*जो-जो भक्त जिस-जिस रूप की श्रद्धापूर्वक अर्चना करना चाहता है, मैं उसी रूप में उसकी श्रद्धा को स्थिर करता हूँ।*
+
+अग्निमुख से किए गए होम तथा ब्राह्मणसन्तर्पण के द्वारा भगवान् प्रसन्न होते हैं, जब उनका सम्बन्ध उनके अन्तर्यामी के रूप में समझा जाए। भागवत में भी कहा गया है कि सर्वयज्ञभोक् भगवान् को अग्निमुख से दी गई हवि की अपेक्षा विप्रमुख में दी गई हवि से अधिक प्रीति होती है। इससे उनके अन्तर्यामी होने पर आश्रित व्यक्तियों के आदर की महिमा दिखाई गई है।
+
+परन्तु यह आवश्यक भेद है। गीता कहती है—
+
+येऽप्यन्यदेवताभक्ता यजन्ते श्रद्धयान्विताः ।
+तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ॥
+अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।
+न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते ॥
+
+*हे कौन्तेय, अन्य देवताओं के भक्त भी श्रद्धापूर्वक यजन करते हुए मेरा ही यजन करते हैं, किन्तु विधिपूर्वक नहीं। समस्त यज्ञों का भोक्ता और स्वामी मैं ही हूँ; वे मुझे यथार्थतः नहीं जानते, इसलिए अपेक्षित परमफल से च्युत होते हैं।*
+</details>
 </details>
 
 ### भगवत आत्मा
@@ -3063,6 +3942,36 @@ como **se declara** en el (arriba) śloka
 
 हीगॆ भागवत शरीरनागि भगवंतनु आराध्यनादरॆ, अग्निंद्राद्याराधनद हागॆ सद्वारकवागुवुदिल्लवे इदक्कॆ प्राधान्यवु हेगॆ, ऎंदरॆ अदक्कॆ समाधानवन्नु **सचमम प्रियः** इत्यादि निरूपिसुत्तारॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The following Gītā verse establishes His affection for the exclusive devotee:
+
+तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
+प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥
+
+*Of those, the person of knowledge, always united with Me and possessed of single-minded devotion, is distinguished. I am exceedingly dear to him, and he is exceedingly dear to Me.*
+
+*Teṣām*—among the four kinds of devotee mentioned earlier. The wise one is *nitya-yukta*, united with the Lord both on the path and in the attained state. He is *eka-bhakti*, devoted to Him alone, like Prahlāda. Because of this he is distinguished and exceedingly dear to the Lord. *Aham … priyo' tyartham* signifies that the all-knowing and all-powerful Lord is dear to such a devotee beyond measure; *sa ca mama priyaḥ* signifies that the devotee is likewise immeasurably dear to Him. If one considers the Lord, the substantive in relation to His modes, as one whose love binds Him to such a *paramaikāntin*, one understands His further declaration:
+
+ज्ञानी त्वात्मैव मे मतम्।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ २९–३०। -->
+
+अन्य देवता को स्वतन्त्र परब्रह्म मानकर आराधना करनेवाला परमेश्वर के तत्त्व को नहीं जानता। उसका यजन अन्ततः अन्तर्यामी भगवान् तक पहुँचता है, फिर भी यथार्थ तत्त्वज्ञान और समुचित विधि के अभाव से परमफल का साधन नहीं बनता। भागवताराधना इससे भिन्न है। इसमें भगवान् के अत्यन्त प्रिय भक्त का उनके अन्तर्यामीसम्बन्ध को जानकर आदर किया जाता है; अतः स्वयं भगवान् उससे विशेष सन्तुष्ट होते हैं।
+
+गीता का अगला प्रमाण है—
+
+तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
+प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥
+
+*उन चार भक्तों में निरन्तर मुझसे युक्त, एकनिष्ठ भक्तिवाला ज्ञानी विशिष्ट है। मैं ज्ञानी को अत्यन्त प्रिय हूँ और वह भी मुझे अत्यन्त प्रिय है।*
+
+*तेषाम्*—पहले कहे हुए चार भक्तों में। *ज्ञानी*—वह ज्ञानी भक्त। *नित्ययुक्तः*—साधनदशा तथा प्राप्यदशा दोनों में सदा मुझसे युक्त। *एकभक्तिः*—प्रह्लाद के समान केवल मुझमें भक्ति रखनेवाला। *विशिष्यते*—विशेष माहात्म्य से सम्पन्न और भगवान् को अत्यन्त प्रिय। *अहम्*—सर्वज्ञ-सर्वशक्तिमान् मैं; *ज्ञानिनः अत्यर्थं प्रियः*—उस ज्ञानी को अवर्णनीय रूप से प्रिय हूँ। *स च मम प्रियः*—वह भी मुझे उसी प्रकार अत्यन्त प्रिय है। परमैकान्ति की ओर भगवान् के इस प्रेमपरतन्त्र स्वभाव का विचार करने पर उनका अगला वचन समझ में आता है—
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3090,6 +3999,11 @@ that is exclusively devoted to Him on account of His love for him,
 Si, por otro lado, **consideramos** la idea del prakari  
 que alguna vez **está a disposición** del hombre  
 que **se dedica** exclusivamente a él debido a su amor por él,
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस विषय में, यदि हम प्रमाणों के मार्ग का परीक्षण करें—'जो पितरों, देवों, ब्राह्मणों तथा अग्नि की उपासना करते हैं—वे केवल उन भगवान् की ही उपासना करते हैं जो समस्त प्राणियों के अन्तरात्मा हैं।' ईश्वर, जिनका शरीर भागवत है, उपासना के विषय हैं, जैसा उपर्युक्त श्लोक में घोषित है। जैसा कहा गया है—'वह मुझे भी प्रिय है।' इसके विपरीत, यदि हम उस प्रकारी (शेषी) के भाव पर विचार करें, जो अपने प्रति अनन्य भक्त के, उसके प्रति अपने प्रेम के कारण, सदा अधीन रहते हैं, जैसा श्लोक में कहा गया है—'इनमें ज्ञानी मेरा ही स्वरूप है'—तो भगवान् भागवत की की गई सेवा से इस प्रकार प्रसन्न होंगे मानो वह उनके अपने अन्तरात्मा को साक्षात् की गई सेवा हो, न कि उनके शरीर को की गई।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3135,6 +4049,20 @@ que **se dedica** exclusivamente a él debido a su amor por él,
 यामियायिरुप्पदाल् इवर्गळुक्कुच् चॆय्युम् आरादनम् ऎम्बॆरुमा
 ऩुडैय आरादनमागुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*In My estimation the wise devotee is My very Self.*
+
+As the wise devotee cannot maintain his own being apart from Bhagavān and consequently regards Him as his Self, so the Lord speaks, in the language of affection, as though He cannot abide apart from that devotee and therefore regards the devotee as His own Self. Consequently, when the foremost Bhagavata is served, the Lord, who has him as His body and dwells within him, considers that service as done to Himself and rejoices. This is the force of the Tamil expression that service to a Bhagavata is regarded as offered to the Lord who is his inner ruler.
+
+The Gītā's next words, “for he has taken refuge in Me alone as the unsurpassed goal,” explain why the wise devotee is treated in this singular manner: he has no separate support for his existence. Bhagavān, speaking in His affection, regards Himself as similarly unable to be without that devotee. The passage does not teach literal mutual dependence in the same respect as the soul's metaphysical dependence; it describes the Lord's overflowing affection and how that affection makes service to the devotee pleasing to Him.
+
+<!-- Source PDF pp. 31–32. -->
+
+The *Yatīndramata-dīpikā* distinguishes a merely exclusive worshipper (*ekāntin*) from the fully exclusive (*paramaikāntin*). One may seek other limited fruits together with liberation, whereas the fully exclusive person seeks nothing from the Lord apart from devotion, knowledge and the supreme end in Him. When Bhagavān is called the *prakārin*, the substantive, the soul is understood as an inseparable mode or qualification (*apṛthak-siddha-viśeṣaṇa*) of Him. The *Rāmāyaṇa* gives touching illustrations of this intimate relation.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3191,6 +4119,17 @@ Como se ha dicho en el Śloka:
 
 ऎन्दरॆ ज्ञानियादवनु हेगॆ नन्नन्नु बिट्टु तनगॆ आत्म-धारणवु साध्यविल्लवादुदरिन्द तनगॆ नाने आता ऎन्दु भाविसिरुत्तानो हागॆये नानू सह आतनन्नु बिट्टु सर्वथैव इरलारनादुदरिन्द आतनू ननगॆ आत्मवे ऎन्दु भाविसिरुवॆनु ऎम्बभिप्रायवु" **ऎङ्गिरपडिये** - ऎन्दु हेळिरुव हागॆ, 
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+ज्ञानी त्वात्मैव मे मतम्।
+
+*ज्ञानी तो मेरे मत में मेरा आत्मा ही है।*
+
+जैसे ज्ञानी भगवान् से पृथक् अपना आत्मधारण सम्भव न समझकर उन्हें अपना आत्मा मानता है, वैसे ही भगवान् अत्यन्त स्नेहवश कहते हैं कि उस ज्ञानी के बिना वे भी नहीं रह सकते; अतः उसे अपना आत्मा मानते हैं। इसी कारण भगवान् अपने अन्तर्यामीसम्बन्ध से भागवत को की गई सेवा अपने को की गई सेवा समझकर प्रसन्न होते हैं। तमिळ वचन का यही भाव है कि भागवतकैङ्कर्य को भगवान् अपने अन्तर्यामीस्वरूप के प्रति अर्पित सेवा मानते हैं।
+
+“वह मुझे ही अनुत्तम गति मानकर स्थित है”—गीता के अगले पद ज्ञानी की इस विशेष प्रियता का कारण बताते हैं। उसके आत्मधारण का आधार भगवान् के अतिरिक्त कुछ नहीं। भगवान् इसी प्रेमभाषा में ज्ञानी को अपने लिए अनिवार्य बताते हैं। यहाँ जीव की तात्त्विक परतन्त्रता के समानार्थक कोई परमेश्वरपरतन्त्रता अभिप्रेत नहीं, अपितु भगवान् का भक्तवात्सल्य और भक्तसेवा से होनेवाला सन्तोष प्रतिपादित है।
 </details>
 </details>
 
@@ -3360,6 +4299,36 @@ y no como **se le hizo** a su cuerpo.+++(5)+++
 कीऴे ऎडुत्त वचनङ्गळिल् आरादनम्, पूजै, प्रणामम् मुदलाऩवै
 पक्त विषयत्तिल् स्पष्टमायिरुप्पदाल् भागवद शेषत्वमे इवऩुक्कु
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Lakṣmaṇa declares to Rāma:
+
+न च सीता त्वया हीना न चाहमपि राघव ।
+मुहूर्तमपि जीवावो जलान्मत्स्याविवोद्धृतौ ॥
+
+*Neither Sītā apart from You nor I apart from You, O Rāghava, could live even for a moment; we would be like fish taken out of water.*
+
+Sītā and Lakṣmaṇa are inseparably dependent on Rāma, and cannot subsist apart from Him. Similarly, in the discourse involving Sugrīva, the insistence on being the servant of the Lord of the world expresses exclusive belonging to Him, and the dependence of one's continued existence and strength upon Him. When Rāma asks what use Sītā herself would have for Him if Sugrīva were to suffer calamity, the text draws out how dear the protection of the wise devotee is to Him. These examples elucidate “the wise devotee is My Self.”
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ ३१–३२। -->
+
+*यतीन्द्रमतदीपिका* में एकान्ति और परमैकान्ति दो प्रकार के प्रपन्नों का भेद कहा गया है। एकान्ति मोक्ष के साथ किसी अन्य फल की भी अपेक्षा कर सकता है; परमैकान्ति भगवान् से भक्ति, ज्ञान और परमप्राप्य से अतिरिक्त कुछ नहीं चाहता। परमेश्वर को *प्रकारी* कहने से यह बताया गया है कि जीव उनके अपृथक्सिद्ध विशेषणरूप प्रकार हैं। *श्रीमद्रामायण* में यह सम्बन्ध सुन्दर प्रकार से प्रदर्शित है।
+
+लक्ष्मण श्रीराम से कहते हैं—
+
+न च सीता त्वया हीना न चाहमपि राघव ।
+मुहूर्तमपि जीवावो जलान्मत्स्याविवोद्धृतौ ॥
+
+*हे राघव! न तो सीता आपसे पृथक् और न ही मैं आपसे पृथक् क्षणमात्र भी जीवित रह सकते हैं; जल से निकाली हुई मछलियों की भाँति हम दोनों की दशा होगी।*
+
+सीता और लक्ष्मण श्रीराम के अपृथक्सिद्ध प्रकार हैं; उनके बिना उनकी स्थिति सम्भव नहीं। सुग्रीव से सम्बन्धित रामायण-वचनों में भी भगवान् के अनन्यार्ह शेष होने तथा उन्हीं के तेज से अपनी सत्ता और सामर्थ्य बने रहने का भाव प्रकट है। दूसरी ओर जब श्रीराम कहते हैं कि सुग्रीव को विपत्ति आ जाए तो उन्हें सीता से भी क्या प्रयोजन, तब ज्ञानी भक्त का संरक्षण भगवान् के लिए कितना प्रिय है, यह व्यक्त होता है। ऐसे प्रसङ्ग “ज्ञानी मेरा आत्मा है” का भाव स्पष्ट करते हैं।
+
+इस प्रकार भगवान् प्रेमवश ज्ञानी को अपने आत्मा के समान मानते हैं; इसलिए उस ज्ञानी को की हुई सेवा अपने को की हुई सेवा समझकर आनन्दित होते हैं। पूर्ववाक्य में भागवतशेषत्व तथा भागवतकैङ्कर्य का भगवान् को प्रत्यक्ष और परोक्ष, दोनों प्रकार से अभिमत होना बताया गया। आगे दोनों सम्बन्धों का भेद स्पष्ट होता है—
+</details>
 </details>
 
 ## कैङ्कर्यस्य सद्वारकता
@@ -3395,6 +4364,11 @@ La relación del Jīva con Iśvara como su Śeṣa
 También **es mediatamente** a través del Bhāgavata.  
 Por lo tanto, su **servicio** al Señor  
 También **puede estar mediado** a través del Bhāgavata.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+शेषी को आनन्द देने के अतिरिक्त, जीव का ईश्वर के प्रति शेष-रूप सम्बन्ध भागवत के माध्यम से भी (परम्परया) है। अतएव भगवान् की उसकी सेवा भी भागवत के माध्यम से हो सकती है। इसकी व्याख्या इस प्रकार की जा सकती है—परमेश्वर, जो सदा लक्ष्मी के साथ हैं और जो अपने भक्तों को अपना ही स्वरूप मानते हैं, उनका शेषी होने का धर्म दो प्रकार से हो सकता है—लक्ष्मी के साथ शेषी होकर, और भक्तों के माध्यम से (परम्परया) शेषी होकर। अर्थात्, जो अपने को उनके भक्तों का शेष मानते हैं, वे इन भक्तों के माध्यम से (परम्परया) स्वयं भगवान् के शेष हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3478,6 +4452,23 @@ También **puede estar mediado** a través del Bhāgavata.
 
 भागवदर्गळिऩ् कुणङ्गळ् मऱ्ऱुम् ञाऩम् कारणमागवुम् अवर्गळुक्कुत् तॊण्डु सॆय्यवेण्डुम् ऎऩ्ऩुम् नमदु आर्वम् मेलुम् अदिगरिक्कवे सॆय्गिऱदु। इदऩै इरामायणम् किष्किन्दागाण्डम् (४-१२) - कुणैर्दास्यमुबागद: - इरामऩिऩ् कुणङ्गळुक्कुक् कट्टुप्पट्टु अडिमैयाग उळ्ळेऩ् – ऎऩ्ऱु लक्ष्मणऩ् कूऱुवदऩ् मूलम् अऱियलाम्। इदऩैये ”भगवत्पक्ता:”, “मातृसाम्” पोऩ्ऱ पदङ्गळ् उणर्त्तुगिऩ्ऱऩ।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+As the Lord takes the devotee to be His own very Self in this language of love, He accepts service directed to that devotee as service to Himself and rejoices. Earlier it was shown that belonging to, and serving, the Bhagavata is agreeable to Bhagavān not only indirectly, but also directly. The text now differentiates those two relations more carefully:
+
+यथा भागवते शेषत्वं सद्वारकाद्वारभेदेन द्विविधं तथा भागवते कैङ्कर्यमपि द्विविधम्।
+
+*Just as the relation of being the Bhagavata's śeṣa is of two sorts—mediated and unmediated—so service to the Bhagavata is also of two sorts.*
+
+It is not merely that Bhagavata-*śeṣatva* and Bhagavata-*kaiṅkarya* are dear to the universal *śeṣin*. The very relation of being the Bhagavata's servant can also arise through Bhagavān as intermediary. Thus the service has both a direct mode, in which it is immediately rendered to the devotee, and a mediated mode, in which it is offered through the Lord who possesses that devotee as His body. The next lines develop the distinction, and a verse beginning *nityaṃ śriyā* is introduced to make the conclusion clear. The Lord's *śeṣitva* over us is intrinsic and unmediated, as the declaration “all selves are naturally servants” establishes; a mediated relation is also present through His foremost devotees.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यथा भागवते शेषत्वं सद्वारकाद्वारभेदेन द्विविधं तथा भागवते कैङ्कर्यमपि द्विविधम्।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3556,6 +4547,38 @@ Esto **puede explicarse** de la siguiente manera:
 भक्त्यात्मवतः-ऎंबुदु, आत्माहागॆ प्रियराद भक्तरिगॆ जगत्तन्नु शेषवागि विनियोगिसुत्तानॆंबुदु भाव.
 
 [^mk_421_1]: ऐश्वर्य कैवल्यादिगळिगागि नन्नन्नु आराधिसुववरिगिंत ज्ञानियु मेलु. अवनु नन्नॊडनॆ नित्य संबंधवन्नु अपेक्षिसुत्तानॆ. नन्नल्ले अवनिगॆ नॆट्टमनस्सु. नानु अवनिगॆ बहळ प्रियनु. अवनू ननगॆ बहळ प्रियनु. फलांतरक्कागि नन्नन्नु आश्रयिसि नन्निंद फलवन्नु पडॆदु नन्न गुणगळन्नु प्रकाशपडिसुववरु उदारिगळु. आदरॆ ज्ञानियु ननगॆ अंतरात्मा. अंदरॆ अवन अधीननु नानु. अवनु नन्नन्नु योगदिंद ध्यान माडि सर्वोत्तमनाद गति-प्राप्यनु ऎंदु इवनु, नन्नल्ले कूडिदवनागिद्दानॆ.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 33–34. -->
+
+The author's verse is:
+
+नित्यं श्रिया समेतस्य भक्तैरात्मवतस्तथा ।
+सद्वारकं च स्वाशेषित्वं परमात्मनः ॥
+
+[Reading uncertain: the middle and final words of the printed kārikā are damaged; its explanation makes the following meaning clear.]
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+*जैसे भागवत के प्रति शेषत्व सद्वारक और अद्वारक—दो प्रकार का है, वैसे ही भागवतकैङ्कर्य भी दो प्रकार का है।*
+
+केवल इतना ही नहीं कि भगवदभिमत होने से भागवतशेषत्व और भागवतकैङ्कर्य उचित हैं; स्वयं भागवत के शेष होने का सम्बन्ध भी भगवान् के माध्यम से प्राप्त होता है। इसीलिए भागवतसेवा प्रत्यक्ष तथा भगवान् द्वारा माध्यमभूत—दोनों प्रकार से सम्भव है। अगले वाक्यों में यह भेद विकसित करके *नित्यं श्रिया* से आरम्भ होनेवाली स्वकारिका दी जाती है। परमात्मा का हम पर स्वाभाविक शेषित्व “सब आत्माएँ स्वभावतः दास हैं” इस प्रमाण के अनुसार अद्वारक है; उनके प्रिय भागवतों के द्वारा सद्वारक सम्बन्ध भी प्राप्त होता है।
+
+<!-- मूल पीडीएफ पृष्ठ ३३–३४। -->
+
+आचार्य की स्वकारिका इस प्रकार है—
+
+नित्यं श्रिया समेतस्य भक्तैरात्मवतस्तथा ।
+सद्वारकं च स्वाशेषित्वं परमात्मनः ॥
+
+[पाठ संदिग्ध : मुद्रित कारिका के मध्य तथा अन्तिम अक्षर विकृत हैं; उसका व्याख्यात अर्थ नीचे दिया जा रहा है।]
+
+*जो परमात्मा सदा श्रीसहित हैं और जिनके भक्त उनके आत्मा के समान प्रिय हैं, उनका शेषित्व अद्वारक भी है तथा उन प्रियजनों के माध्यम से सद्वारक भी।*
+
+*नित्यम्*—सर्वदा; *श्रिया समेतस्य*—महालक्ष्मी से कभी पृथक् न होनेवाले; *भक्तैः*—परमभागवतोत्तमों से; *सदा*—हर समय; *आत्मवतः*—अपने भक्तों को आत्मतुल्य माननेवाले, अथवा उन्हें अपने स्वरूप से सम्बन्धित रखनेवाले; *परमात्मनः*—निरतिशय परमेश्वर का; *शेषित्वम्*—शेषी होने का भाव; *सह*—अद्वारक सम्बन्ध के साथ; *सद्वारकं च स्यात्*—भागवतों के माध्यम से भी शेषित्व होता है।
 </details>
 </details>
 
@@ -3777,6 +4800,38 @@ are, mediately through these devotees,
 पिराट्टियैक् कुऱित्तुमिरुप्पदाल् अवळुडैय शेषित्वत्तै निवृत्ति
 सॆय्यादुः अदुबोल् पक्तर्गळुक्कुळ्ळ ऒळबादिग शेषित्वत्तैयुम्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*The Supreme Lord is always accompanied by Śrī, and His devotees are like His very Self. Thus His relation as śeṣin is both unmediated and mediated through those whom He loves.*
+
+*Nityam* means always; *śriyā sametasya* means united with Lakṣmī and never apart from her; *bhaktaiḥ* indicates the foremost Bhagavatas; *sadā* is at all times; *ātmavataḥ* describes the Supreme as one who has the devotees as His very Self, or possesses them in the distinctive manner expressed by the language of affection. In respect of this Supreme Self, *śeṣitvam* is the condition of being the master; it is present directly and also *sad-vārakam*, through an intermediary—the great devotees.
+
+The authorities say that the Lord's two realms, the world of play and the eternal realm, are dependent upon both Him and His divine consort; and that a single lordship pertains to both Lakṣmī and Nārāyaṇa. Just as, accordingly, the individual is directly dependent on the Supreme Lord and indirectly dependent upon Him in relation to Śrī, so Bhagavān's lordship may be described as direct and as exercised through His devotees. A house directly belongs to Devadatta, yet it is appropriately said to belong, through Devadatta, also to his wife and children. The second ownership is not independent of the first, nor is it fictitious. In the same way it is entirely fitting that Bhagavān should direct His own dependent servants toward His beloved devotees.
+
+There are also other ways of construing the verse. “Always united with Śrī” can describe the Lord whose single lordship is shared in the proper sense by the divine couple; “together with devotees who are His Self” can describe the further mediated relation. Alternatively the entire statement can be taken to say that the Lord, always united with Lakṣmī and accompanied by His devotees, exercises unmediated and mediated lordship over wise souls who are like His Self. The variation in wording—Śrī is simply said to be united with Him, while the devotees are described as His Self—suggests the special intimacy of His regard for the great Bhagavatas. This implication is illustrated by the *Rāmāyaṇa*.
+
+अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम् ।
+न हि प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः ॥
+
+*I might even give up life, or You, Sītā, together with Lakṣmaṇa; but I will not abandon a promise that I have made, especially one given to Brahmins.*
+
+The verse is replete with meaning. Rāma would give up even His dearest life rather than break a solemn undertaking. Since Brahmins are as dear as His life, protecting the vow given to them preserves what He regards as His very identity. Sītā is dearer to Him even than life—“dearer than life”—yet He says He would give up even her. Lakṣmaṇa is dearer to Him even than a spouse; one may find wives or relatives in different lands, but not an own brother equal to him. Yet even these are mentioned as relinquishable rather than the truth of His undertaking. The especially beloved object here is the promise made to Brahmins. The text uses this order of comparison to show the Lord's profound regard for those whom He has undertaken to protect.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+प्रमाणों में भगवान् की लीलाविभूति तथा नित्यविभूति को श्रीपति और उनकी पत्नी लक्ष्मी—दोनों की शेषभूत कहा गया है। एक ही शेषित्व श्रीलक्ष्मीनारायण दोनों में उचित रूप से विद्यमान है। जैसे जीव परमात्मा का साक्षात् शेष है और श्री के माध्यम से भी उनसे सम्बन्ध रखता है, वैसे ही भगवान् का शेषित्व साक्षात् और प्रिय भागवतों के माध्यम से, दोनों प्रकार से कहा जा सकता है। देवदत्त का गृह साक्षात् देवदत्त का है, फिर भी देवदत्त के सम्बन्ध से उसकी पत्नी और पुत्रों का भी है। यह दूसरे प्रकार का सम्बन्ध मिथ्या नहीं, किन्तु पहले स्वामित्व से पृथक् स्वतन्त्र स्वामित्व भी नहीं है। उसी प्रकार भगवान् अपने दासों को अपने प्रिय भागवतों की सेवा में नियुक्त करें, यह सर्वथा युक्तिसङ्गत है।
+
+कारिका की दूसरी प्रकार से भी व्याख्या सम्भव है। “सदा श्रीसहित” से उस भगवान् का बोध होता है जिनका श्री के साथ एक शेषित्व है; “भक्तों से, जो उनके आत्मा के समान हैं” से उनके माध्यम से होनेवाला शेषित्व बताया जाता है। अथवा सदा लक्ष्मीसहित तथा भक्तों से संयुक्त भगवान् का अपने आत्मतुल्य ज्ञानियों के प्रति प्रत्यक्ष एवं परोक्ष शेषित्व समझा जा सकता है। लक्ष्मी के लिए मात्र “समेतस्य” कहा गया, किन्तु भक्तों के विषय में “आत्मवतः” जैसी विशेषता है; इससे परमभागवतों के प्रति भगवान् की अत्यन्त आत्मीय प्रीति प्रकट होती है। रामायण के प्रमाण से इसकी पुष्टि की जाती है—
+
+अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम् ।
+न हि प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः ॥
+
+*हे सीते, मैं प्राण भी त्याग सकता हूँ; लक्ष्मण सहित तुम्हें भी त्याग सकता हूँ; किन्तु विशेषकर ब्राह्मणों को दी हुई प्रतिज्ञा का त्याग नहीं कर सकता।*
+
+यह श्लोक अत्यन्त अर्थगर्भित है। प्रतिज्ञा छोड़ने की अपेक्षा श्रीराम अपने अत्यन्त प्रिय प्राणों को भी छोड़ देंगे। जिस प्रतिज्ञा का पालन ब्राह्मणों के लिए किया गया है, वह उनके लिए आत्मस्वरूप के समान प्रिय है। सीता प्राणों से भी अधिक प्रिय हैं; तथापि उनके परित्याग का उल्लेख करते हैं। लक्ष्मण के लिए “देश-देश में पत्नी और बन्धु मिल जाते हैं, पर सहोदर भाई कहाँ मिलता है” यह स्मरणीय है; वह सीता से भी प्रिय है। तथापि प्रतिज्ञा की रक्षा के लिए इन सबका त्याग सम्भावित बताते हैं। इन सबमें परमप्रिय सत्यसङ्कल्प है, विशेषतः शरणागत संरक्षण के लिए दी हुई प्रतिज्ञा। इससे जिनके संरक्षण का भार भगवान् ने स्वीकार किया, उनके प्रति उनकी असाधारण प्रीति प्रतिपादित होती है।
+</details>
 </details>
 
 ### तद्-इष्ट-विनियोगः
@@ -3899,6 +4954,28 @@ alrededor del cuello de sus sirvientes y de sus elefantes y caballos.
 कऴुत्तिले इडुमा पोले ऎऩ्बदऱ्कु इष्टविनियोगार्हतयाले ऎऩ्ऱदोडु अन्वयम्, राजा आऩैयिऩ् कऴुत्तिल् इडुवदु पोल् परमात्मा पक्तर्गळ् विषयत्तिले नम्मै इडुवदऱ्कु नमक्कु अर्हदै यिरुप्पदाले ऎऩ्ऱबडि.  
 लोक त्रुष्टान्दम् पोल् सम्ब्रदाय प्रमाणमुम् उण्डॆऩ्ऱु अऱिविक्किऱार् अडियार्क्कु इदि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 35–36. -->
+
+**Worldly examples and authoritative evidence that belonging to the Lord extends to belonging to Bhagavatas.**
+
+The objection returns in another form. The surrendered soul belongs to the Lord of Śrī without any limiting condition, but it belongs to a Bhagavata only in a qualified manner. How, then, can this second belonging be treated as the necessary extension of the first? The author replies through a familiar worldly example. A king, being independent and free in his enjoyment of play, can take the ornaments and flower-garlands he is wearing and put them around the necks of his attendants, elephants and horses, for his own pleasure. The same possessions which he first wore on himself become ornaments of his dependants by his will.
+
+Here the ornaments and garlands stand for surrendered souls; the royal attendants, elephants and horses stand for the Lord's foremost devotees; and the king stands for the Lord of Śrī. That Bhagavān should appoint souls who belong to Him to serve His Bhagavatas is as fitting as the king's act. Although the soul is sentient and a garland insentient, this does not weaken the comparison at the point under consideration: the surrendered soul is entirely dependent upon Bhagavān and available for the employment He desires. The phrase “placing them” emphasizes that dependence. The author next grounds the principle in the hymns of the Āḻvārs and in the Purāṇas.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ ३५–३६। -->
+
+**भगवच्छेषत्व का भागवतपर्यन्त होने में लौकिक दृष्टान्त और प्रमाण।**
+
+पुनः यह शङ्का उठती है कि प्रपन्न श्रीपति का निरुपाधिक शेष है, जबकि महाभागवत का शेष सापेक्ष सम्बन्ध से है। तब दूसरे सम्बन्ध को पहले की अनिवार्य पराकाष्ठा कैसे माना जाए? समाधान में राजा का लौकिक उदाहरण दिया जाता है। स्वतन्त्र और स्वच्छन्द लीलापरायण राजा अपने शरीर में पहने आभूषण तथा पुष्पमाला अपने सेवकों के गलों में, हाथियों और घोड़ों के गलों में भी, इच्छानुसार पहना देता है। जो वस्तुएँ पहले राजा के अलङ्कार थीं, वे राजा की इच्छा से उसके आश्रितों के अलङ्कार बन जाती हैं।
+
+इस दृष्टान्त में आभूषण तथा माला के स्थान पर प्रपन्न जीव, सेवक एवं हाथी-घोड़ों के स्थान पर परमभागवतोत्तम और राजा के स्थान पर श्रीपति ग्रहण किए जाने चाहिए। जैसे राजा ऐसा करने में स्वतन्त्र है, वैसे ही श्रीपति अपने शेषभूत प्रपन्न को भागवतों का शेष बनाकर प्रसन्न हो सकते हैं। यह नहीं कहना चाहिए कि प्रपन्न चेतन है और माला अचेतन, इसलिए दृष्टान्त अनुचित है। जिस विषय के लिए दृष्टान्त दिया गया है, उस विषय में प्रपन्न भी अपने परमस्वामी के अधीन है और उनकी इच्छानुसार नियुक्त होने योग्य है। “पहना देना” का प्रयोग उसी पूर्ण पारतन्त्र्य को दर्शाता है। अब आळ्वारसूक्तियों और पुराणप्रमाणों से इसकी पुष्टि की जाती है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3994,6 +5071,30 @@ alrededor del cuello de sus sirvientes y de sus elefantes y caballos.
 तिरुप्पाणाऴ्वार् लोकसारङ्गमा मुऩिवराल् तोळिल् कोयिलुक्कुक् कॊण्डु वरप्पट्ट पोदु ताम् अवरदु इष्टप्पडि नडक्कवेण्डियदाय्विट्टबडियाल् अम् मुऩिवरुक्कुत् तऩ्ऩै याळाग निऩैत्तु ‘इदैच् चॆय्दरुळिऩवऩ् परमात्मा’ ऎऩ्गिऱार्.  
 मेले वडमॊऴिप्रमाणम् नारदेति.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+A line from the *Amalanātipirān* is quoted:
+
+> அடியார்க்கு என்னை ஆட்படுத்த விமலன் …
+>
+> *The stainless Lord who placed me in the service of His servants …*
+
+The complete hymn addressed to the Lord of Śrīraṅgam speaks of that stainless First Cause, the Lord of the eternal realm and of the lovely hill of Veṅkaṭa, whose two lotus feet have entered the singer's eyes. The commentator explains the words one by one. *Amalan* means one wholly without evil qualities; *ātipirān* means the First Benefactor, who is the cause of the universe and confers incomparable good upon all conscious beings. *Aḍiyārkku ennai āṭpaṭutta* means “He who caused me to belong to His servants”; *vimalan* is the One who shines through the greatness of His protecting grace. The hymn also calls Him Lord of the eternal realm, of the fragrant groves surrounding Tiruveṅkaṭam, and of the seven-walled sacred city of Śrīraṅgam. By His uncaused compassion, the devotee who thought himself unworthy to behold the Supreme Master now beholds His incomparable lotus feet. That sight is an act of grace befitting the relation between the compassionate Lord and the servant who has no other refuge. Above all, the hymn explicitly celebrates the Lord's act of making the singer the servant of His servants.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+*अमलनादिपिरान्* का वचन है—
+
+> அடியார்க்கு என்னை ஆட்படுத்த விமலன் …
+>
+> *जिस निर्मल प्रभु ने मुझे अपने भक्तों का दास बनाया …*
+
+सम्पूर्ण पाशुर में श्रीरङ्गनाथ की स्तुति है। वे निर्मल आदिकारण हैं, नित्यविभूति के स्वामी हैं, वेङ्कटाचल के सुगन्धित उद्यानों के अधिपति हैं; उनके कमलचरण गायक के नेत्रों में प्रविष्ट हुए हैं। टीका में पदों का अर्थ क्रमशः किया जाता है। *अमलन्*—दोषरहित होने से निर्मल। *आदिपिरान्*—जगदुत्पत्तिकारण तथा समस्त चेतनों के महान् उपकारी। *अडियार्क्कु एन्नै आट्पडुत्त*—जिसने मुझे अपने सेवकों की सेवा में लगाया। *विमलन्*—अनुग्रह और संरक्षण से प्रकाशित। वह नित्यमुक्तों के स्वामी और लीलाविभूति में भी विराजमान हैं। तिरुवेङ्कट के पुष्पित उपवन और सप्तप्राकारयुक्त दिव्य श्रीरङ्गम उनकी लीलास्थली हैं।
+
+गायक अपने नीच जन्म के कारण परमस्वामी का दर्शन अपने लिए असम्भव मानता था। किन्तु भगवान् की निर्हेतुक कृपा से उनके कमल के सदृश श्रेष्ठ दोनों चरण उसकी दृष्टि में आ गए। ऐसे दिव्यदर्शन की प्राप्ति दयावात्सल्यसम्पन्न स्वामी तथा अनन्यगति दास के सम्बन्ध के अनुरूप है। विशेषतः पाशुर भगवान् के उस महोपकार की प्रशंसा करता है, जिसके द्वारा उन्होंने गायक को अपने भक्तों की सेवा में नियुक्त किया।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4043,6 +5144,11 @@ alrededor del cuello de sus sirvientes y de sus elefantes y caballos.
 > Los que **son** Bhaktas del Señor **son** maestros "
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+स्वतन्त्र राजा, जो अपनी इच्छानुसार आचरण करने में आनन्द लेता है, अपने द्वारा पहने गए आभूषण तथा मालाएँ अपने सेवकों के तथा अपने हाथियों एवं अश्वों के गले में डाल देता है। तिरुप्पाण् आळ्वार कहते हैं—'वे भगवान् जो निर्मल हैं और जिन्होंने मुझे अपने सेवकों का सेवक बना दिया है।' इसी प्रकार नारद कहते हैं—'मैं, नारद, आपको देखने की उत्कट अभिलाषा से यहाँ आया हूँ। हे ब्राह्मण! मुझ जैसे जनों के लिए, जो भगवान् के भक्त हैं, वे ही स्वामी हैं।' और पुनः, तिरुमङ्गै आळ्वार कहते हैं—'मैं उन जनों के संग में नहीं रहूँगा जो यह मानते हैं कि आपसे भिन्न कोई अन्य देवता आराधना के योग्य है; और जो मैंने आनन्द से स्वीकार किया है, वह है आपके भक्तों की सेवा का कर्तव्य।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘‘नारदोऽहमनुप्राप्तस्त्वद्दर्शनकुतूहलात् । प्रभवो भगवद्भक्ता मादृशां सततं द्विज ॥’’(इतिहास-समुच्चयः ३१-५४।) ऎऩ्ऱुम्, 
@@ -4087,6 +5193,39 @@ alrededor del cuello de sus sirvientes y de sus elefantes y caballos.
 उम्मै तर्सऩम् सॆय्य वेण्डुमॆऩ्ऱ आवलाल् नाऩ् नारदऩ् इङ्गे वन्दुळेऩ्.  
 मादृशां—महाऩ्गळिऩ् कुणङ्गळिल् ईडुबट्ट ऎऩ्ऩैप् पोऩ्ऱवर्गळुक्कु भागवदर्गळ् ऎप्पो तुम् प्रभवः—स्वामिगळावार्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 37. -->
+
+A second proof is Nārada's declaration:
+
+नारदोऽहमनुप्राप्तस्त्वद्दर्शनकुतूहलात् ।
+प्रभवो भगवद्भक्ता मादृशां सततं द्विज ॥
+
+*I am Nārada, come here out of eagerness to see you. O Brahmin, the devotees of Bhagavān are always masters of persons such as myself.*
+
+Nārada explains, *ahaṃ nāradaḥ*: “I, Nārada”; *he dvija*: “O Brahmin”; *tvat-darśana-kutūhalāt anuprāptaḥ*: “I have come because I longed to see you.” The reason is that *bhagavad-bhaktāḥ*, the intimate devotees of the Lord, are *prabhavaḥ*, masters, *satataṃ*, always, of *mādṛśām*, people such as ourselves who have complete faith in the devotees. Thus the sage explicitly acknowledges himself a servant of the foremost Bhagavatas. In the hymn, too, the Lord is described as the master of the eternally free, the Lord of the eternal realm, and the One dwelling in the realm of play. The singer regards the vision of His feet as the Lord's gratuitous gift and his own highest fortune.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ ३७। -->
+
+दूसरा प्रमाण नारदजी का वचन है—
+
+नारदोऽहमनुप्राप्तस्त्वद्दर्शनकुतूहलात् ।
+प्रभवो भगवद्भक्ता मादृशां सततं द्विज ॥
+
+*हे द्विज! मैं नारद तुम्हारा दर्शन करने की उत्कण्ठा से यहाँ आया हूँ। हमारे जैसे लोगों के लिए भगवद्भक्त सदा स्वामी हैं।*
+
+*अहं नारदः*—मैं नारद; *हे द्विज*—हे ब्राह्मण; *त्वद्दर्शनकुतूहलात् अनुप्राप्तः*—तुम्हें देखने के उत्कण्ठाभाव से तुम्हारे निकट आया हूँ। इसका कारण यह है कि *भगवद्भक्ताः*—भगवान् के अन्तरङ्ग भक्त अर्थात् परमभागवतोत्तम, *मादृशाम्*—हम जैसे भागवतनिष्ठ प्रपन्नों के, *सततम्*—सर्वदा, *प्रभवः*—स्वामी हैं। नारद मुनि ने अपने को परमभागवतों का दास स्पष्ट कहा है। उक्त आळ्वार-पाशुर में भी भगवान् नित्यमुक्तों के नियामक, नित्यविभूति के स्वामी और लीलाविभूति में अवस्थित हैं। उनके चरणों का दर्शन गायक भगवान् का निर्हेतुक उपकार और अपना परम सौभाग्य समझता है।
+
+<!-- मूल पीडीएफ पृष्ठ ३८–३९। -->
+
+किन्तु नारद ने *सततम्* अर्थात् सदैव क्यों कहा, जबकि पृथ्वीलोक के भागवतों का दास्य केवल यहाँ के कुछ समय में ही प्राप्त होता दिखाई देता है? आचार्य की कारिका में भी *सदा* कहा गया है। परमभागवतों को केवल सामान्य मनुष्य नहीं मानना चाहिए। वे कभी भगवदंश अथवा नित्य-मुक्तों के अंशरूप भी हो सकते हैं; देहावसान के बाद उन्हें मुक्ति प्राप्त होती है। अतः उनसे सम्बन्धित यह दास्य नित्यरूप से भी संगत है। मुख्य बात यह है कि जीव का भगवच्छेषत्व स्वरूपतः प्राप्त है, बाह्य उपाधि से नहीं। “दासभूताः स्वतः सर्वे” में भी यही अभिप्राय है। जब भगवच्छेषत्व जीव का स्वाभाविक सम्बन्ध है, तब भगवत्सम्बन्धियों के प्रति उसका उचित शेषत्व भी स्वरूपतः सम्बद्ध माना जा सकता है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4162,6 +5301,19 @@ y nuevamente (dice Tirumaṅgai Alvar);-
 
 [[P1379]]
 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+दूसरा आळ्वारवचन इस प्रकार अर्थ देता है—
+
+> மற்றோர் தெய்வம் உளதென்றிருப்பாரோடு ஒத்திலேன்; உற்றதும் உன்னடியார்க்கடிமை.
+>
+> [कन्नड-प्रतिलेख से प्रसङ्गानुसार सम्भावित तमिळ पुनर्निर्माण; प्रमाणित पाठ से मिलान अपेक्षित।]
+>
+> *जो श्रीपति से भिन्न किसी अन्य परमदेवता का प्रतिपादन करते हैं, उनका मैं संग नहीं करता। मैंने प्रेमपूर्वक आपकी चरणसेवा करनेवाले भक्तों का दास्य ही स्वीकार किया है।*
+
+इस पाशुर की व्याख्या परदेवतापारमार्थ्याधिकार में पहले की गई है। यहाँ उसी का स्मरण कराया गया है। श्रीपति का अत्यन्त परतन्त्र प्रपन्न उनकी इच्छानुसार नियुक्त होने योग्य है; इसीलिए उसका भगवच्छेषत्व भागवतशेषत्व तक पहुँचता है। “आत्मस्वरूप के अनुरूप सम्बन्ध” कहने से कोई क्षणिक, केवल व्यवहारगत दास्य नहीं, अपितु स्वयं जीव के स्वभाव पर आधारित सम्बन्ध अभिप्रेत है।
 </details>
 </details>
 
@@ -4348,6 +5500,15 @@ también para aquellos que **son** favoritos del Señor,
 वेऱु इरुप्पदैयुम् कुऱित्तदाम्.  
 कूडवन्ददऱ्कुक् कारणत्तैच् चॊल् वदु तास्यमुबागदः ऎऩ्ऱदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अब तक के प्रमाणों से यह निष्कर्ष जीव के स्वरूप तथा भगवान् की इच्छा द्वारा सिद्ध हुआ। अगला वाक्य यह भी दिखाता है कि भगवान् तथा उनके भक्तों के गुणज्ञान द्वारा यह शेषत्व स्वेच्छा से स्वीकार किया जा सकता है। नारदजी के “भगवद्भक्त हमारे स्वामी हैं” कथन का दूसरा पक्ष यही है।
+
+<!-- मूल पीडीएफ पृष्ठ ४०–४१। -->
+
+तमिळ व्याख्यान के अनुसार भागवतशेषत्व दो प्रकार से उत्पन्न होता है। प्रथम, जीव के स्वरूप तथा भगवान् की इच्छा के कारण। द्वितीय, भागवतों के उत्कृष्ट गुणों को जानकर अपनी स्वतन्त्र अभिलाषा से। नारद के वचन में *भगवद्भक्ताः* और *मादृशाम्* इन दोनों पदों से इन दोनों अर्थों का संकेत है। मूलरूप से भगवद्दास होने के कारण भगवान् अपने संकल्प से जीव को भक्तों की सेवा में नियुक्त करते हैं। फिर भागवतों के ज्ञान, भक्ति तथा वैराग्यादि उत्कृष्ट गुण देखकर जीव स्वयं भी उनका दास्य ग्रहण करता है।
+</details>
 </details>
 
 ### गुणैर् अपि दास्यम्
@@ -4413,6 +5574,11 @@ también **está** indicado (respectivamente) en las dos frases
 2) a "hombres como yo" 
 
 (en el **discurso** de Nārada **citado** anteriormente).
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इन वचनों के अनुसार, चूँकि जीव पूर्णतः भगवान् के संकल्प के अधीन है और चूँकि शेष की सेवा उन जनों को भी देय है जो भगवान् के प्रियपात्र हैं, अतएव भगवान् के प्रति हमारा शेष होना भागवतों तक भी विस्तृत है और तब तक बना रहना चाहिए जब तक आत्मा बनी रहती है। भागवतों के प्रति हमारा शेष होना उनके भगवद्भक्त होने से उत्पन्न होता है और हमारे स्वरूप से सम्बद्ध है। यह उनके गुणों तथा ज्ञान से भी उत्पन्न होता है, जो हममें उनकी सेवा की इच्छा उत्पन्न करते हैं। जैसा लक्ष्मण कहते हैं—'मैं (जन्म से) उनका अनुज हूँ; मैं उनके गुणों से उनका सेवक बन गया हूँ।' यह कि शेष होने का यह सम्बन्ध हमारे स्वरूप से तथा उनके ज्ञान एवं चरित्र के प्रति हमारी श्रद्धा—दोनों से उत्पन्न होता है, यह भी उपर्युक्त उद्धृत नारद के कथन में क्रमशः 'भगवान् के भक्त' तथा 'मुझ जैसे जनों के लिए' इन दो वाक्यांशों में इंगित है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4504,6 +5670,83 @@ también **está** indicado (respectivamente) en las dos frases
 तेन, नैतत् सम्भवति यद् भागवत-कैङ्कर्य-परो भगवत्-कैङ्कर्यम् उपेक्षेत  
 प्राग्-उक्तं क्रम-विपर्ययम् अन्तरा।  
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 38–39. -->
+
+Why does Nārada say “always,” when the relation of service to an earthly Bhagavata may seem to exist only while the two dwell here? The teacher's own verse also used “always.” Bhagavatas ought not to be regarded merely as ordinary humans. They may be manifestations of the Lord or of the eternally free; and at the close of their bodily lives liberation is attained. In that sense their excellence and the relationship continue. More fundamentally, the soul's belonging to Bhagavān is essential, not a temporary qualification. “All selves are by nature servants of the Supreme Self” does not speak of a relationship produced by a passing condition. Once belonging to Bhagavān is understood as essential, belonging to those who are His own is established in the appropriate essential relation as well.
+
+Another Āḻvār passage says, in sense:
+
+> மற்றோர் தெய்வம் உளதென்றிருப்பாரோடு ஒத்திலேன்; உற்றதும் உன்னடியார்க்கடிமை.
+>
+> [Conjectural restoration from the Kannada transcription; compare the transmitted Tamil hymn.]
+>
+> *I have no fellowship with those who maintain that there is another supreme deity. What I have chosen with devotion is servitude to Your servants.*
+
+This hymn has already been explained in the chapter concerning the reality of the Supreme Deity. It establishes that the Lord's exclusive servant extends his service to those who belong to Him. The present text invokes it once more: because the surrendered soul is completely dependent upon Śrīpati and therefore eligible to be employed as He wishes, its intrinsic relationship of belonging to Bhagavān has come to extend to belonging to Bhagavatas. “In the manner proper to its nature as a self” is the crucial qualification. The author does not introduce a merely contractual or episodic service. He speaks of a connection grounded in the soul's very identity as His dependent servant.
+
+The preceding authorities establish the conclusion through the soul's nature and the Lord's sovereign will. The next discussion establishes the same conclusion also through knowledge of the qualities of the Lord and of the devotees. Nārada's phrase “devotees of Bhagavān are masters of people such as myself” will be read in this second way.
+
+<!-- Source PDF pp. 40–41. -->
+
+The Tamil exposition says that Bhagavata-*śeṣatva* arises, first, from one's essential nature and, second, by one's own wish founded upon knowledge of the great qualities of the Bhagavatas. The words *bhagavad-bhaktāḥ* and *mādṛśām* in Nārada's verse indicate both sides. The Lord may employ one, by His own will, as a servant of His devotees because one is intrinsically His servant. One may also, seeing their excellent qualities, willingly accept being their servant. Those qualities are chiefly knowledge, devotion, and detachment.
+
+For the second ground, the *Rāmāyaṇa* supplies Lakṣmaṇa's testimony:
+
+अहमस्यावरो भ्राता गुणैर्दास्यमुपागतः ।
+कृतज्ञस्य बहुज्ञस्य लक्ष्मणो नाम नामतः ॥
+सुखार्हस्य महार्हस्य सर्वभूतहितात्मनः ।
+ऐश्वर्येण च हीनस्य वनवासाश्रितस्य च ॥
+
+*I am his younger brother, but by reason of his virtues I have entered his service. Lakṣmaṇa is my name: I serve one who remembers a kindness, values it greatly, deserves happiness and the highest honour, and is devoted to the welfare of all beings—whether He possesses royal splendour or has lost it and lives in the forest.*
+
+“I am His younger brother” states the relation of birth, but “I have entered His service because of His qualities” states the deeper motive. What are those qualities? Rāma remembers even the slightest good done to Him and is satisfied by it. He reckons a little benefit as though it were very great. He wishes good to every being. Knowledge of such virtues makes service to Him a delight voluntarily accepted by Lakṣmaṇa. The name *Lakṣmaṇa* is also expounded as indicating the wealth of service. This service is not confined to one time, place or circumstance: when Rāma enjoys royal prosperity, when He is deprived of kingship, and when He is living in the forest, Lakṣmaṇa's wish to serve is unchanged. He freely elects the same servitude under all conditions.
+
+Does dependence of this sort bring misery? Not when it is willingly undertaken out of admiration and love. Unwilling subjection, like the condition lamented by Sītā in Aśokavana, is a different matter. One may then cry, “Fie upon subjection to another!” Lakṣmaṇa's dependence upon Rāma is not such a condition; it is his supreme good.
+
+<!-- Source PDF p. 42. -->
+
+Lakṣmaṇa also speaks of his dependence as inherent in his nature:
+
+सीतासमक्षं काकुत्स्थमिदं वचनमब्रवीत् ।
+परवानस्मि काकुत्स्थ त्वयि वर्षशतं स्थिते ॥
+
+[Restoration uncertain in the second line; the printed discussion clearly explains “I am dependent upon You” and “for a hundred years.”]
+
+When Rāma asked him to construct a pleasant dwelling in a beautiful place with water and shade, He granted Lakṣmaṇa freedom to select it. This recalled to Lakṣmaṇa an earlier occasion when, at the departure to the forest, Rāma had commanded him to remain at Ayodhyā and he had disregarded the command in his desire to accompany Him. Remembering how that act overlooked his own essential dependence, he now declares before Sītā, who is the mediatrix of grace, “I am dependent upon You. Command me to make the dwelling in the place You prefer. I shall serve You always.” “For a hundred years” indicates constancy throughout time.
+
+The commentator points out the meaning of the Dvayamantra implicit in the scene. Lakṣmaṇa stands with joined palms, suggesting surrender (*bhara-nyāsa*); he speaks in the presence of Sītā, suggesting the meaning of the word *śrīmat*; he asks Rāma to command him—“Tell me to do it”—suggesting the servant's obligation to perform divine service. Thus Lakṣmaṇa declares both an essential dependence and a dependence founded in Rāma's qualities. In exactly the same two ways the surrendered soul can belong to an exalted Bhagavata: by virtue of its own essential relation to the Lord and through its voluntary recognition of the Bhagavata's virtues.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+दूसरे पक्ष में रामायण से लक्ष्मणजी का प्रमाण है—
+
+अहमस्यावरो भ्राता गुणैर्दास्यमुपागतः ।
+कृतज्ञस्य बहुज्ञस्य लक्ष्मणो नाम नामतः ॥
+सुखार्हस्य महार्हस्य सर्वभूतहितात्मनः ।
+ऐश्वर्येण च हीनस्य वनवासाश्रितस्य च ॥
+
+*मैं इनका छोटा भाई हूँ, किन्तु इनके गुणों के कारण इनका दास बना हूँ। मेरा नाम लक्ष्मण है। मैं उस उपकारज्ञ, उपकार को महान् माननेवाले, सुख और परमसम्मान के अधिकारी तथा समस्त प्राणियों का हित चाहनेवाले श्रीराम का सेवक हूँ—चाहे वे ऐश्वर्यसम्पन्न हों अथवा राज्य खोकर वनवास में स्थित हों।*
+
+“मैं इनका छोटा भाई हूँ”—इससे जन्मसम्बन्ध ज्ञात होता है; “गुणों से दास्य को प्राप्त हुआ हूँ”—इससे हृदय की अभिलाषा का कारण ज्ञात होता है। वे गुण कौन-से हैं? राम थोड़ा-सा किया हुआ उपकार भी भूलते नहीं; अत्यल्प सेवा को महान् मानकर आनन्दित होते हैं। सब जीवों का कल्याण चाहते हैं। ऐसे उत्कृष्ट गुणों के ज्ञान से लक्ष्मण स्वयं उनका कैङ्कर्य ग्रहण करते हैं। “लक्ष्मण” नाम का भी अर्थ कैङ्कर्यलक्ष्मी से सम्पन्न बताया जाता है। यह दास्य किसी एक देश, काल अथवा परिस्थिति का नहीं है। श्रीराम राजभोग भोगें, राज्य से वञ्चित हों या वन में निवास करें—हर दशा में लक्ष्मण की स्वेच्छा से की जानेवाली सेवा अपरिवर्तित रहती है।
+
+क्या ऐसा पारतन्त्र्य दुःखदायक नहीं? जब वह गुणानुराग और अपनी प्रीति से उत्पन्न हो, तब कदापि दुःखदायक नहीं। परवशता यदि सीताजी को अशोकवन में मिली विवशता की भाँति बलात् और अनिच्छया हो, तब “धिक् परवशताम्”—पराधीनता को धिक्कार—कहना पड़ता है। राम के प्रति लक्ष्मण का पारतन्त्र्य उस प्रकार नहीं; वह उनका परम हित है।
+
+<!-- मूल पीडीएफ पृष्ठ ४२। -->
+
+लक्ष्मणजी एक अन्य प्रसङ्ग में अपने स्वाभाविक पारतन्त्र्य को कहते हैं—
+
+सीतासमक्षं काकुत्स्थमिदं वचनमब्रवीत् ।
+परवानस्मि काकुत्स्थ त्वयि वर्षशतं स्थिते ॥
+
+[दूसरी पङ्क्ति का पाठ संदिग्ध; व्याख्या में “मैं आपके अधीन हूँ” और “सौ वर्ष तक” स्पष्ट हैं।]
+
+जब श्रीराम ने शीतल जल और छाया वाले किसी रमणीय स्थान में पर्णशाला बनाने को कहा, तो लक्ष्मण को स्थान चुनने की स्वतन्त्रता दी। इससे लक्ष्मण को वनगमन के समय की वह घटना स्मरण हुई जब श्रीराम ने उन्हें अयोध्या में रहने को कहा था और उन्होंने साथ जाने की इच्छा से वह आज्ञा न मानी थी। उस समय अपने स्वाभाविक पारतन्त्र्य की मर्यादा विस्मृत हुई थी। अब श्री के पुरुषकार की साक्षात् प्रतीक सीताजी के समक्ष श्रीराम से कहते हैं—“मैं आपका परतन्त्र हूँ। आप जिस स्थान को अपने लिए रमणीय समझते हैं, वहीं आश्रम बनाने की मुझे आज्ञा दें। मैं सदा आपका कैङ्कर्य करूँगा।” “शतवर्ष” से उस दास्य की सार्वकालिकता व्यक्त होती है।
+</details>
+
 </details>
 
 ## विक्रयार्हता
@@ -4754,6 +5997,23 @@ también **está** indicado (respectivamente) en las dos frases
 [^mk_423_2]: काशिन्वाय् करंविऱ्कलुं करवाडु माट्टिल्लिलोरिट्टु,
 </details>
 
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 43–44. -->
+
+**A Bhagavata's right to employ the person who belongs to him.** The exposition next adduces Periyāḻvār, who was also an expounder of the Kalpasūtra. His words mean that devotees who recite the names of Bhagavān are competent even to buy and sell those of us who belong to them. The point is not merely an extravagant comparison. In an ordinary sale, a thief cannot sell what he has stolen: it is not his property, and the sale is invalid. In the case of Bhagavata-*śeṣatva*, however, the devotees have a genuine claim upon the service of those who belong to them. Therefore the image of buying and selling is appropriate.
+
+[The following is a conjectural Tamil reconstruction from the Kannada transcription; the damaged first lines, especially their words concerning the measure and sale of grain, require checking against an edition of Periyāḻvār's *Tirumoḻi*.]
+
+காசும் ... நெற்கிலும் கரவாது ... சோறிட்டு
+தேசவார்த்தை படைக்கும் வண்கையினார்கள் வாழ் திருக்கோட்டியூர்;
+கேசவா! புருடோத்தமா! கிளர் சோதியாய்! குறளா! என்று
+பேசுவார் அடியார்கள் எம் தம்மை விற்கவும் பெறுவார்களே.
+
+*In Tirukkōṭṭiyūr, where generous people live who, even when grain has to be sold in small measures for money, do not hoard what they might need tomorrow, but provide food and win honour for their town, the servants who cry ‘O Keśava! O Puruṣottama! O radiant One! O Vāmana!’ are entitled to sell and purchase even us.*
+
+When the price of grain is low and it is sold by the handful, these people do not refuse food out of anxiety for their future. They feed guests without expectation of anything in return. They do so both because hospitality is enjoined and because they understand all to belong to Bhagavān's dominion; compassion for the destitute also moves them. Their generous hands make their town renowned. They regard life in such a town as itself a blessing. The names Keśava, Puruṣottama, the resplendent Lord, and the dwarf Vāmana, are uttered by Bhagavān's servants. Such servants, says the Āḻvār, can dispose of us by purchase or sale: we are their *śeṣas*, and they are competent to employ us according to their will.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4833,6 +6093,54 @@ Perialvar, el (gran) **comentaristo** de Kalpa Sūtras **declaró** (en este sen
 
 </details>
 
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Deśika expresses the same conception in the eighteenth verse of his *Yatirājasaptati* and indicates that the teaching has been received through Yatirāja:
+
+अभिगम्य सम्यगनघाः सुमेधसः
+यतिचक्रवर्तिपदपद्मपत्तनम् ।
+हरिभक्तदास्यरसिकाः परस्परं
+क्रयविक्रयार्हदशया समिन्धते ॥१८॥
+
+*The pure and intelligent, having duly approached the city of the lotus feet of the sovereign among ascetics, delight in being servants of Hari's devotees. They shine in a condition in which each may be bought or sold by the other.*
+
+Those who take refuge in Rāmānuja's lotus feet become unstained by sin and acquire excellent understanding. They recognize as their own nature the sweetness of serving the Lord's servants; their relation to one another is therefore described in the language of purchase and sale. Periyāḻvār's testimony is cited with particular respect. He did not receive the knowledge of Bhagavān's qualities merely by studying at a teacher's feet; the Lord of Śrī granted him the intelligence and comprehensive knowledge needed for his task. As an expositor of the Kalpasūtra he also understood the dependence of subordinate rites on principal rites, the nature of a subordinate's relation to his principal, and the rules concerning the purchase of Soma. He was therefore no stranger to the exact meaning of purchase and sale. Just as the Kalpasūtra carefully states every detail of obligatory and occasional ritual acts, so his *Periyāḻvār Tirumoḻi* has its own orderly treatment of Śrī Kṛṣṇa's deeds, from the beginning of His descent at Mathurā to the close of the avatāra. The Āḻvār's words are consequently to be treated with the highest respect.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+व्याख्याकार इस प्रसङ्ग में द्वयमन्त्रार्थ का भी संकेत देखते हैं। लक्ष्मण ने अञ्जलिबद्ध होकर निवेदन किया—इसमें भारन्यास की सूचना है। *सीतासमक्षम्* में *श्रीमत्* पद का अभिप्राय प्रकाशित है। “मुझे करने के लिए कहें” में प्रभु की आज्ञा से कैङ्कर्य करने का अर्थ है। इस प्रकार लक्ष्मण ने स्वरूपतः तथा गुणतः, दोनों प्रकार का दास्य प्रतिपादित किया। प्रपन्न भी परमभागवत का इन्हीं दो आधारों से शेष है: भगवान् से अपना स्वाभाविक सम्बन्ध और भागवत के गुणों का ज्ञान पाकर किया हुआ स्वेच्छापूर्वक स्वीकार।
+
+<!-- मूल पीडीएफ पृष्ठ ४३–४४। -->
+
+**भागवत का अपने शेषभूत जन को नियुक्त करने का अधिकार।** अब व्याख्याकार पेरियाऴ्वार के वचन का उल्लेख करते हैं। वे कल्पसूत्र के व्याख्याता भी थे। उनका आशय है कि भगवन्नाम का सङ्कीर्तन करनेवाले भागवत अपने शेषभूत हम लोगों को क्रय-विक्रय करने तक के अधिकारी हैं। यह केवल अतिशयोक्ति नहीं। साधारण व्यवहार में चोर चुराई हुई वस्तु को बेचे तो उसका विक्रय मान्य नहीं होता; वह उसकी सम्पत्ति नहीं है। किन्तु भागवत-शेषत्व ऐसा नहीं। भागवत का अपने शेषभूत जन की सेवा पर वास्तविक अधिकार है। अतः वहाँ क्रय और विक्रय का उदाहरण युक्तिसङ्गत है।
+
+[निम्नलिखित तमिऴ् पाशुरम् का पाठ कन्नड-लिप्यन्तरण के आधार पर सम्भावित रूप में दिया गया है। अन्न के परिमाण और विक्रय सम्बन्धी आरम्भिक पदों को किसी प्रामाणिक *पेरियाऴ्वार तिरुमोऴि* संस्करण से मिलाना अभी शेष है।]
+
+காசும் ... நெற்கிலும் கரவாது ... சோறிட்டு
+தேசவார்த்தை படைக்கும் வண்கையினார்கள் வாழ் திருக்கோட்டியூர்;
+கேசவா! புருடோத்தமா! கிளர் சோதியாய்! குறளா! என்று
+பேசுவார் அடியார்கள் எம் தம்மை விற்கவும் பெறுவார்களே.
+
+*तिरुक्कोट्टियूर में उदारहृदय जन रहते हैं। अनाज को थोड़े मूल्य पर, थोड़ी मात्रा में बेचने की स्थिति में भी वे कल की चिन्ता से भोजन रोककर नहीं रखते; अतिथि को अन्न देते हैं और अपने नगर की कीर्ति बढ़ाते हैं। उसी स्थान में ‘हे केशव! हे पुरुषोत्तम! हे प्रकाशमय प्रभु! हे वामन!’ कहनेवाले भगवान् के सेवक हमको भी बेचने और मोल लेने के अधिकारी हैं।*
+
+जब एक कास के बदले मुट्ठी-भर धान का व्यवहार हो, तब भी वे उदार जन “आगे आवश्यकता होगी” सोचकर अन्न नहीं छिपाते। प्रत्युपकार की आकाङ्क्षा के बिना भोजन कराते हैं। अतिथिसत्कार की शास्त्रीय विधि, समस्त जनों का भगवद्विभूति में अन्तर्भाव तथा दीनों पर करुणा—इन तीनों भावों से ऐसा करते हैं। उनके हाथों की उदारता नगर को प्रसिद्ध करती है। उस तिरुक्कोट्टियूर में निवास को वे अपना सौभाग्य समझते हैं। ऐसे स्थान पर केशव, पुरुषोत्तम, तेजोमय प्रभु और वामन का नाम लेनेवाले भगवद्दास हमारे विषय में क्रय-विक्रय का अधिकार रखते हैं। कारण, हम उनके शेष हैं और वे इच्छानुसार हमारी सेवा को नियोजित कर सकते हैं।
+
+इसी अर्थ का प्रतिपादन स्वामी देशिक ने *यतिराजसप्तति* के अठारहवें श्लोक में किया है; यह उपदेश श्री यतिराज से प्राप्त बताया गया है—
+
+अभिगम्य सम्यगनघाः सुमेधसः
+यतिचक्रवर्तिपदपद्मपत्तनम् ।
+हरिभक्तदास्यरसिकाः परस्परं
+क्रयविक्रयार्हदशया समिन्धते ॥१८॥
+
+*निर्मल और सुबुद्धि जन संन्यासियों के चक्रवर्ती के चरणकमलरूपी नगर को सम्यक् आश्रय करके हरिभक्तों के दास्यरस के आस्वादक होते हैं। वे परस्पर ऐसे सम्बन्ध से शोभित होते हैं, जिसमें एक दूसरे का क्रय-विक्रय भी कर सकता है।*
+
+रामानुज के चरणकमल का आश्रय लेने से वे पापगन्धरहित और उत्तम बुद्धि से सम्पन्न होते हैं। वे पहचानते हैं कि श्रीवैष्णवों का कैङ्कर्य ही उनका स्वरूपगत धन है। इसीलिए वे परस्पर एक-दूसरे के अधीन होकर क्रय-विक्रययोग्य शेषभाव में सुशोभित होते हैं। पेरियाऴ्वार का वचन विशेष आदर से उद्धृत किया गया है। उन्होंने गुरु से साधारण रीति से पढ़कर ही नहीं, अपितु श्रीपति की कृपा से प्राप्त बुद्धियोग और विशेष ज्ञान द्वारा तत्त्व समझा। कल्पसूत्र के व्याख्याता होने के कारण अङ्ग-अङ्गी का सम्बन्ध, शेष और शेषी की परिभाषा तथा सोमक्रय के नियम भी जानते थे। अतः क्रय-विक्रय के उनके प्रयोग को असावधान शब्द मानना उचित नहीं। जैसे कल्पसूत्र नित्य-नैमित्तिक कर्म के सूक्ष्म विधान को क्रम से बताता है, वैसे ही उनके *पेरियाऴ्वार तिरुमोऴि* में कृष्ण के मथुरा-अवतरण से अवतारसमापन तक दिव्य चरित्र क्रमपूर्वक वर्णित है। उनके अभिप्राय का यही प्रामाण्य और महत्त्व है।
+
+<!-- मूल पीडीएफ पृष्ठ ४५–४६। -->
+
+**मूलमन्त्र में भागवत-शेषत्व का स्थान।** प्रपन्न भागवत के परतन्त्र होने से भागवत उसको अपने गृह, क्षेत्र अथवा रत्नादि की भाँति इच्छानुसार सेवा में लगा सकता है। तथापि भगवच्छेषत्व और भागवतशेषत्व में विशेष भेद है। प्रपन्न भागवत परस्पर एक-दूसरे के शेष होते हैं; उनका शेषभाव पारस्परिक है। भगवान् के प्रति शेषत्व इस प्रकार का नहीं: हम सर्वदा उनके शेष हैं, किन्तु वे उसी प्रकार हमारे शेष नहीं हैं।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4856,6 +6164,11 @@ This is the purport of the middle word in Tirumantra, namely, namo: na mama (not
 
 Este **es** el significado de la palabra media en Tirumantra,  
 **a saber**, namo: na mamá (no para mí).
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'ये जो भागवतों के सेवक हैं और जो भगवान् के नामों का उच्चारण करते हैं, वे हमें बेच देने के भी अधिकारी हैं।' कल्पसूत्रों के महान् व्याख्याकार पेरियाळ्वार ने इस सम्बन्ध में कहा—यही तिरुमन्त्र के मध्यपद, अर्थात् 'नमः' (न मम, 'मेरे लिए नहीं'), का तात्पर्य है। यदि हम इस तात्पर्य पर विचार करें, तो भगवान् के प्रति हमारा शेष होना दोनों प्रकार का है—परम्परया (भागवतों के माध्यम से) तथा साक्षात् (उन्हें प्रत्यक्ष)। तदनुसार, शेष द्वारा की जाने वाली सेवा भी परम्परया तथा साक्षात्—दोनों प्रकार की है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4917,6 +6230,20 @@ Este **es** el significado de la palabra media en Tirumantra,
 “नममस्स्वातंत्र्यं” ऎंबल्लि पारतंत्र्यवु तिळिसल्पट्टु, स्वतंत्रनाद शेषियु तनगॆ इष्टराद भागवतरगळिगॆ विनियोगिसलु-अंदरॆ अवरिगॆ कैंकर्यवन्नु माडुवंतॆ नियमिसलु, अर्हनु, ऎंदु एर्पडुत्तदॆ.  
 भागवत शेषत्ववु तात्पर्य वृत्त्या सिद्धिसुत्तदॆ ऎंबुदु भाव.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यदि यह अत्यन्त मुख्य शिक्षा है, तो मूलमन्त्र में कहाँ सूचित है? उत्तर है—उसके मध्यम पद, *नमः*, में। “मेरे लिए नहीं” कहने से सेवा का फल मेरा स्वतन्त्र भोग नहीं रहता। समस्त सेवा श्रीमन्नारायण के ही लिए है। मैं पूर्णतया उनके परतन्त्र होने से वे इच्छानुसार मुझे नियोजित करने में स्वतन्त्र हैं। भागवत उन्हें परमप्रिय हैं; अतः वे मुझ जैसे अपने शेषभूत को उनके कैङ्कर्य में लगाना चाहते हैं। इस प्रकार *नमः* में भागवतशेषत्व का तात्पर्य निहित है।
+
+फिर शङ्का होती है। प्रमाणों और मूलमन्त्र से भागवतशेषत्व सिद्ध हो, तब भी जैसे पतिव्रता केवल पति की सेवा करती है, वैसे प्रपन्न के लिए भगवदेककैङ्कर्य ही आवश्यक क्यों न हो? किसी अन्य की सेवा अनिवार्य कैसे हुई? समाधान यह है कि शेष होना ही किङ्कर होना है, और किङ्कर की वृत्ति कैङ्कर्य है। इसीलिए शेषत्व के साथ उसकी सेवावृत्ति भी आवश्यक है। भगवान् के प्रति हमारा शेषत्व साक्षात्, किसी मध्यस्थ के बिना (*अद्वारक*), तथा भागवत के माध्यम से (*सद्वारक*)—दोनों प्रकार से स्थित है। उसकी वृत्ति भी दोनों प्रकार की है। भागवत की सेवा भगवान् की ही सेवा का रूप है। इससे दूसरे स्वतन्त्र शेषी अथवा दूसरे परमप्रयोजन की स्थापना नहीं होती।
+
+<!-- मूल पीडीएफ पृष्ठ ४७–४८। -->
+
+**कैङ्कर्य की पराकाष्ठा तथा एकान्तनिष्ठा की शङ्का।** अपनी सामर्थ्यानुसार कैङ्कर्य को उसकी पूर्ण सीमा, अर्थात् भागवतकैङ्कर्य, तक पहुँचाना चाहिए। कोई उत्तम खेत को कण्टक और खरपतवार से भरा वन नहीं बनने देता। उत्तम बीज बोए हुए खेत से खरपतवार न निकाला जाए तो सम्पूर्ण फल नहीं मिलता। उसी प्रकार भागवतसेवा को छोड़ देने से भगवत्सेवाजन्य फल की पूर्णता प्राप्त नहीं होती। खरपतवार से जैसे खेत की दशा बिगड़ती है, वैसे भागवतकैङ्कर्य के अभाव से भगवत्कैङ्कर्य की पूर्णता में बाधा होती है। इसीलिए अपनी शक्ति के अनुसार इस सेवा का विशेष अनुष्ठान आवश्यक है।
+
+परन्तु अन्यशेषत्व और अन्यकैङ्कर्य से प्रपन्न की अनन्यशेषत्वनिष्ठा एवं परमैकान्तित्व का विरोध नहीं होगा? पतिव्रता केवल अपने पति में एकान्तभाव रखती है; प्रपन्न भी भगवान् में ही क्यों न रहे? उत्तर है—पतिव्रता पति के परमप्रिय बन्धु और सेवक का सत्कार करे तो पतिव्रताधर्म का विरोध नहीं होता। वह पति की प्रसन्नता के लिए करती है, किसी प्रतिस्पर्धी स्वामिभाव से नहीं। इसी प्रकार भगवान् के प्रिय भागवतों की सेवा भगवदेकान्तित्व के अनुकूल है।
+</details>
+
 </details>
 
 ## शेषत्व-कैङ्कर्ययोर् द्वैविध्यम्
@@ -5087,6 +6414,17 @@ es también (ambos) mediado y directo.
 वेऱऩ्ऱु, आगैयाल् इरण्डु पलनिल्लै यॆऩ्बर्.  
 अदुबोल् शेषत्व स्वरूपत्तिऱ्कु सात्यमाऩ
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 45–46. -->
+
+**Where this meaning appears in the Mūlamantra.** A surrendered person who belongs to the Bhagavatas is under their direction: they may employ him as they would their own house, field, or precious possessions. There is, however, an important distinction between such servitude and the soul's servitude to God. Bhagavatas who have surrendered are servants *of one another*. Their *śeṣatva* is reciprocal. The Lord, by contrast, is never a *śeṣa* of us in the same manner that we are His; we always belong to Him.
+
+If this is such an important teaching, where is it contained in the principal mantra? The exposition answers: in the significance of its middle word, *namaḥ*. “Not for me” excludes my own independent enjoyment or use as the end of the service performed by me. All such service belongs to Śrīman Nārāyaṇa alone. Because I am thus wholly dependent upon Him, He has freedom to employ me according to His wish. Bhagavatas are especially dear to Him; consequently it accords with His wish that one who belongs to Him should also serve them. This is the purport of Bhagavata-*śeṣatva* implicit in *namaḥ*.
+
+An objection remains: even if service to Bhagavatas is established from scripture and the Mūlamantra, a supremely faithful wife performs the service of her husband alone. Similarly, should not the surrendered soul offer the service that arises from its dependence solely to Bhagavān? What command can make service to another compulsory? The answer explains the necessary relation between *śeṣatva* and *kaiṅkarya*. To be a *śeṣa* is to stand as a servant. The function of a servant is service. Service is therefore not an accidental addition to one's essential relation, but its proper activity. The exposition says that the same dependence upon the Lord exists in two ways: immediately, without an intermediary (*advāraka*), and mediately, by way of His devotees (*sadvāraka*). So too its activity, *kaiṅkarya*, exists in both ways. Service offered to His devotees is itself a form of service offered to Him; there is no second ultimate object of dependence or independent end here.
+</details>
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -5215,6 +6553,13 @@ de modo que **no se convierta** en tierra en barbecho, llena de malezas.
 भगवत् कैङ्कर्यत्तिऱ्कु उळ्ळ सात्यागारत्तिऱ्कु भागवद कैङ्कर्यम् वृद्धिरूपम्.  
 आग भागवद कैङ्कर्यमिल्लै यॆऩ्ऱाल् भगवत्कैङ्कर्यत्तिऱ्के लोबमॆऩ्ऱदाम्.  
 तरिसु तूऱु विडादॊऴिय—तरिसावदु विळैयाद निलम् (करम्बु निलम्) तूऱु—सॆडियुम् सॆट्टुमायिरुप्पदु.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 47–48. -->
+
+**The limit of service and a doubt concerning exclusive devotion.** Therefore, according to one's own ability, one should not let the performance of service stop short of the limit that gives it its full realization, namely service to Bhagavatas. The commentator compares this to good agricultural land. One does not abandon an excellent field to become an overgrown wilderness. If weeds are left in a field that has been sown with good seed, its yield does not attain its fullness. Similarly, leaving aside service to Bhagavatas prevents the complete fruit of service to Bhagavān from being attained. As uncleared weeds impair the condition of the field itself, so the absence of Bhagavata-service impairs the completeness of Bhagavad-service. Accordingly this service is to be performed, and it may receive particular attention according to one's capacity.
 </details>
 </details>
 
@@ -5389,6 +6734,46 @@ ya sea en su **presencia** o en su **ausencia** ".
 इप्पडि भगवाऩैत् तविर वेऱाऩ भागवदरुक्कुम् कैङ्कर्यम् सॆय्यलामॆऩ्ऱु इसैन्दाल्, पदिव्रदैयाऩ स्त्री पदिक्कुप् पोल् पिऱरुक्कुम् शुश्रूषै सॆय्दाल् पादिव्रत्यहानिबोल्, पारमैगान्द्य स्वरूपत्तिऱ्कु हानि वारादो ऎऩ्ऩ अरुळिच् चॆय्गिऱार् इदु इदि.  
 भर्तुरिति.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+But would dependence upon another and service of another not injure the surrendered soul's *ananya-śeṣatva*, its belonging to the Lord alone, and its *paramaikāntitva*, its exclusive dedication to Him? Should it not resemble the chastity of a woman wholly devoted to her husband? The reply is that such a wife does no wrong in serving the relatives and servants who are especially dear to her husband. Her service to them is performed because it pleases him; it is not a second, rival loyalty. The Lord's own dependants are to be approached in a comparable way.
+
+The *Pauṣkarasaṃhitā* is cited to remove this doubt. Brahmā raises an apparent contradiction: worship of other gods is prohibited as opposed to the soul's nature, yet the duties enjoined for the different social and religious stages of life prescribe acts in which those deities figure. How can both statements be upheld? The Lord replies, in the transmitted verse [lineation and some wording restored conjecturally from the damaged Kannada transcription]:
+
+श्रीभगवानुवाच—
+सत्यमेतन्महाबुद्धे यथा सञ्चोदितं त्वया ।
+किन्तु क्रियान्तरे प्राप्ते न दोषोऽस्त्यधिकारिणाम् ॥
+यस्मात् सर्वपरत्वं हि तेषामस्याच्युतं प्रति ।
+तदाश्रयत्वाद् देवानामन्येषां पूजनं तु वै ॥
+न दोषो हि यथा लोके भर्तुर्भृत्यगणस्य च ।
+माननाद् धर्मपत्नीनां समक्षे वा परोक्षतः ॥
+
+*“O highly intelligent one, what you have objected is indeed reasonable. Yet, when a different act prescribed by duty presents itself, there is no fault in its competent performers. These deities are subject to Acyuta and depend upon Him. Thus the honouring of His dependants, in the proper relation, entails no fault, just as in the world a faithful wife's honouring of her husband's servants, whether in his presence or absence, entails no fault.”*
+
+<!-- Source PDF pp. 49–50. -->
+
+The commentator distinguishes the prescribed acknowledgement of a subordinate deity from worship of that deity as a supreme, independent object. In the mantras of the prescribed duties that mention Sūrya and others, the reference may be understood as finally denoting the Supreme Self who has those deities as His body. The teaching of the *Gītā* concerning worshippers of the gods is recalled here. A faithful wife's attendance upon those beloved of her husband is not an infringement of fidelity to him. Likewise, service to pure Bhagavatas is not opposed to the exclusive disposition of one who has surrendered.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इस शङ्का और समाधान के समर्थन में *पौष्करसंहिता* का वचन उद्धृत है। वहाँ चतुर्मुख ब्रह्मा भगवान् से पूछते हैं: परदेवता की आराधना स्वस्वरूपविरोधी बताकर निषिद्ध की गयी है; दूसरी ओर वर्णाश्रमधर्म के आवश्यक कर्मों में उन्हीं देवताओं का उल्लेख है। इन दोनों में विरोध क्यों नहीं? भगवान् उत्तर देते हैं—[क्षतिग्रस्त कन्नड-पाठ से सम्भावित संस्कृत पुनर्निर्माण; कतिपय पद संदिग्ध हैं।]
+
+श्रीभगवानुवाच—
+सत्यमेतन्महाबुद्धे यथा सञ्चोदितं त्वया ।
+किन्तु क्रियान्तरे प्राप्ते न दोषोऽस्त्यधिकारिणाम् ॥
+यस्मात् सर्वपरत्वं हि तेषामस्याच्युतं प्रति ।
+तदाश्रयत्वाद् देवानामन्येषां पूजनं तु वै ॥
+न दोषो हि यथा लोके भर्तुर्भृत्यगणस्य च ।
+माननाद् धर्मपत्नीनां समक्षे वा परोक्षतः ॥
+
+*हे महाबुद्धिमान्! तुम्हारी शङ्का युक्त है। किन्तु जब विधिसम्मत दूसरा कर्म उपस्थित होता है, उसके अधिकारी के लिए दोष नहीं। ये देवता अच्युत के अधीन और उन्हीं के आश्रित हैं। इसलिए उचित आशय से उनके आश्रित जनों का आदर करने में दोष नहीं, जैसे पतिव्रता अपने पति के सामने अथवा उसकी अनुपस्थिति में भी पति के सेवकसमूह का मान करे तो दोष नहीं होता।*
+
+<!-- मूल पीडीएफ पृष्ठ ४९–५०। -->
+
+व्याख्याकार विधिविहित कर्म में किसी अधीन देवता के उल्लेख और उसे स्वतन्त्र परमदेव मानकर पूजने में भेद बताते हैं। वर्णाश्रमधर्म के सूर्यादि सम्बन्धी मन्त्रों का अन्तिम बोध उस परमात्मा में समझा जा सकता है जिनका शरीर वे देवता हैं। देवताओं की आराधना विषयक गीता-वचन भी इसी प्रसङ्ग में स्मरण कराया गया है। पतिसेवापरायणा स्त्री पति के प्रियजनों की सेवा करे तो उसकी पतिनिष्ठा दूषित नहीं होती। इसी प्रकार निर्मल भागवतों का सत्कार प्रपन्न के परमैकान्तित्व के विरुद्ध नहीं है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5496,6 +6881,28 @@ El **buscador** después de Mukti **no debería adorar** a este último ";
 पौष्कर सम्हितै.  
 आप्तऩावाऩ् विच्वास पात्र माऩवऩ्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Why, then, is the worship of Brahmā, Rudra, and others forbidden when they too belong to the Lord? The distinction is explained by another verse of the *Pauṣkarasaṃhitā* [restored from an uncertain reading]:
+
+विष्णोराप्तश्चानाप्तश्च द्विधा परिकरः स्मृतः ।
+नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः ॥
+
+*Viṣṇu's retinue is said to be of two kinds: those intimately united with Him and those not so situated. Those who belong to the eternal order are to be honoured by seekers of liberation, but not the non-eternal, who remain subject to karma.*
+
+The Bhagavatas discussed here belong to the class associated with the eternals and the liberated and, upon the end of bodily life, quickly obtain the manifestation of their true nature in liberation. They are to be honoured. Brahmā, Rudra, and similar beings, on the other hand, are still bound by karma and belong to the non-eternal class. The passage does not authorize their independent worship as a separate supreme refuge. All sentient beings belong to the Lord; yet a distinction remains within His retinue between those to be honoured in this manner and those not to be so worshipped. The faithful wife's conduct must follow the wish of her husband; the surrendered devotee's conduct must follow the wish of the Lord of the world. This is the *pati-cittānuvartana*, conformity to the husband's mind, that the illustration intends. It is especially fitting for exclusive dedication, not a departure from it.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+तब प्रश्न है कि ब्रह्मा, रुद्र आदि भगवान् के आश्रित हैं तो उनकी आराधना निषिद्ध क्यों? इसके लिए *पौष्करसंहिता* के एक अन्य वचन का आशय बताया गया है—[पाठ का सम्भावित पुनर्निर्माण]:
+
+विष्णोराप्तश्चानाप्तश्च द्विधा परिकरः स्मृतः ।
+नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः ॥
+
+*विष्णु का परिकर दो प्रकार का कहा गया है—आप्त और अनाप्त। नित्यवर्ग मोक्षार्थियों के लिए वन्दनीय है, किन्तु कर्मवश होनेवाला अनित्यवर्ग उस प्रकार वन्दनीय नहीं।*
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5527,6 +6934,11 @@ Como **se indica** en lo anterior ~~ siguiente ~~ Ślokas en Pauṣkara Samhita,
 el **devoto** que **está** exclusivamente **apegado** al Señor  
 y cuyo dharma **se parece** al de una casta esposa  
 Por lo tanto, **haría** bien en **actuar** de **acuerdo** con la **voluntad** de su Señor.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अतएव, प्रपन्न की सेवा की चरम सीमा यह है कि वह अपनी सामर्थ्य भर भागवत की सेवा करे, क्योंकि यह भगवान् के शेष के कर्तव्य का अंश है। अतएव भागवतों की सेवा के इस बाह्यतम क्षेत्र को भलीभाँति कर्षित (जोता हुआ) रखना चाहिए, जिससे वह खरपतवार से भरी परती भूमि न बन जाए। 'विवाहिता स्त्री के लिए अपने पति का तथा उसके सेवकों का सम्मान करना—चाहे उसकी उपस्थिति में हो अथवा अनुपस्थिति में—अनुचित नहीं है।' 'भगवान् के परिजनों में दो वर्ग हैं—वे जो उन्हें प्रिय हैं और उनके विश्वास के योग्य हैं, तथा वे जो नहीं हैं। पूर्व वर्ग में नित्य, मुक्त तथा भागवत आते हैं। उत्तर वर्ग में ब्रह्मा तथा अन्य देव आते हैं जो पूर्वकर्म के अधीन हैं। मोक्षार्थी को उत्तर (वर्ग) की आराधना नहीं करनी चाहिए।' जैसा पौष्करसंहिता के उपर्युक्त श्लोकों में कहा गया है, अतएव जो भक्त भगवान् के प्रति अनन्य रूप से अनुरक्त है और जिसका धर्म पतिव्रता स्त्री के धर्म के सदृश है, वह अपने प्रभु के संकल्प के अनुसार आचरण करने में ही भला करेगा।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5562,6 +6974,12 @@ Por lo tanto, **haría** bien en **actuar** de **acuerdo** con la **voluntad** d
 अनित्यः—मुऩ् सॊऩ्ऩवाऱु आगादवर् अनाप्तर्; अदावदु ज्ञानादिगळिल्लादवरुम्, अवै इरुन्दुम् वेऱु कारणमागप् पॊय्सॊल्लुगिऱवरुम् (अदऱ्कुक्कारणम् कर्मवच्यरायिरुप्पदे.) मुमुक्षुक्कळाले वणङ्गप्पडवागादवरावर्.  
 'पेस निऩ्ऱ सिवऩुम् पिरमऩुम् मऱ्ऱ तेवदैगळुम्, अज्ञानिगळाऩ माऩिडर्गळ् तम्मैप् पुगऴ्न्दुवरुम्बडि तत्त्वत्तै मऱैप्पवरुमागिऱबडियाल् इङ्गु अनित्य वर्क्कत्तिले सेर्क्कप्पट्टवरावर्. भर्तुर्भृत्यगणश्च ऎऩ्ऱ च्लोकत्तिल् पदियिऩिडत्तिल् कौरवत्ताल् आप्त अनाप्त सर्वबरिजनसाधारणमागच् चिल कार्यम् सिल समयम् सॆय्य नेर्न्दालुम् वन्दनादिगळुक्कु प्रसक्तियिल्लै. इदु उळ्ळ पोदु ताऩ् शेषत्वम् स्त्तिरमागुम्: अदु आप्त विषयत्तिल्दाऩ् आगुम् ऎऩ्ऱु अऱिवित्तदाम्. आऩालुम् अनन्यार्हशेषत्वम् तऩक्कॆऩ्ऱु अऱिन्दवऩ् अन्यशेषत्वत्तैच्चिऱिदुम् पऱ्ऱलागादे ऎऩ्गिऱ केळ्विक्कुप् परिहारत्तुडऩ् निगमनम् सॆय्गिऱार् आगैयाल् इदि. हेत्वन्तरत्तालऩ्ऱिक्के इदि. पदिव्रदैक्कु पदियैत् तविर वेऱिडत्तिल् अर्थगामङ्गळडियाग वरुम् शेषत्वम् पदिशेषत्व विरुद्धमागिऱाप्पोले देवतान्दर भागवदादिगळिडत्तिल् अर्दगामङ्गळडियाग शेषत्व मुण्डागिल् अदुदाऩ् भगवच्चेषत्व विरुद्धमागुम्. आप्त भागवदत्वमडियाग वरुम् शेषत्वम् अनन्यार्ह शेषत्व ज्ञानत्तिऩालेये वरुगिऱबडियाल् विरुद्धमागादु. इन्द भागवद शेषत्वम् औबादिगमाऩालुम् नित्यमागवुमिरुक्कुमॆऩ्गिऱार् इप्भागवदेदि. इव्वुलगिल् तत्तत् कालत्तिल् वरुम् भागवद शेषत्वम् नित्यमागाविट्टालुम् शिष्यऩुक्कु आचार्य शेषत्वम् नित्यमायिरुक्कुम्. अदावदु परमबदत्तिलुम् तॊडरुम् नित्यसूरिगळुक्कुम् परस्परदास्यमिरुप्पदालुम् इदु स्वाबाविगमॆऩ्बर्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यहाँ विचाराधीन भागवत नित्य-मुक्तवर्ग से सम्बद्ध हैं; शरीरान्त पर उनका स्वरूपाविर्भाव तथा मुक्ति होती है, इसलिए वे आदरणीय हैं। ब्रह्मा, रुद्र आदि अभी कर्माधीन हैं; अतः उन्हें स्वतन्त्र परमाश्रय मानकर आराधना करने का विधान यहाँ नहीं है। सभी चेतन भगवान् के शेष होने से उनका परिकर कहलाते हैं, परन्तु उस परिकर में यहाँ अपेक्षित वन्दनीयता का भेद है। पतिव्रता का आचरण अपने पति की इच्छा का अनुवर्तन है; प्रपन्न का आचरण जगत्पति की इच्छा का अनुवर्तन। यही *पतिचित्तानुवर्तन* दृष्टान्त का सार है और परमैकान्तित्व के सर्वथा अनुकूल है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5655,6 +7073,16 @@ como el deseo de riqueza o poder).
 श्री भगवानुवाच ! सत्यमेतन्महाबुद्धे यथासं चोदितंत्वया ।  
 किंतु क्रियांतरे पात्रे नदोषस्त्वधिकारिणाम् ।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The teaching further states that the wife does not serve her husband's associates for wealth, desire, or another ulterior gain. Correspondingly, a surrendered soul does not serve Bhagavatas for any lesser pleasure. It acts from knowledge that its very nature is to belong to the Lord alone. For this reason the service of Bhagavatas is not an incompatible second dependence. The phrase “knowledge of belonging to no other” establishes both the soul's essential servitude to the Supreme Lord and the inappropriateness of worshipping another as an independent deity.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+स्त्री पति के सम्बन्धियों की सेवा धन, काम अथवा किसी अन्य स्वार्थ के लिए नहीं करती। उसी प्रकार प्रपन्न क्षुद्र भोग पाने के हेतु भागवतसेवा नहीं करता। वह इस ज्ञान से सेवा करता है कि स्वरूपतः वह केवल भगवान् का शेष है। इसीलिए भागवतसेवा किसी प्रतिस्पर्धी स्वामित्व की स्थापना नहीं करती। “अनन्यार्हशेषत्वज्ञान” से ईश्वर के अतिरिक्त किसी की स्वतन्त्र उपासना का निषेध और ईश्वरप्रेम से उनके प्रियजनों की सेवा—दोनों अर्थ स्पष्ट होते हैं।
+</details>
 </details>
 
 ## स्वाभाविकत्वोपाधिकत्व-विमर्शः
@@ -5695,6 +7123,15 @@ the answer is, that it is both natural and adventitious.
 Si **se pregunta** si esta relación de ser Śeṣa a Bhagavatās  
 se debe a la naturaleza de uno o si **es** adventicio (debido a upādhi),  
 la **respuesta es** que **es** natural y adventicio.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+चूँकि भागवतों के प्रति शेष का सम्बन्ध इस ज्ञान के अतिरिक्त किसी अन्य कारण से उत्पन्न नहीं होता कि हम केवल भगवान् के ही शेष हैं और किसी अन्य के नहीं, अतएव भागवतों की यह सेवा अनुचित नहीं है, क्योंकि यह धन अथवा सत्ता की अभिलाषा जैसे अन्य कारणों से उत्पन्न नहीं होती।
+
+भागवत परस्पर एक-दूसरे के शेष हैं
+
+यदि यह प्रश्न किया जाए कि भागवतों के प्रति शेष होने का यह सम्बन्ध स्वभाव से है अथवा औपाधिक (उपाधि के कारण) है, तो उत्तर यह है कि वह स्वाभाविक तथा औपाधिक—दोनों है। क्या कूरत्ताळ्वान् नहीं कहते—'कब मैं उन नित्यसूरियों में सम्मिलित होऊँगा जो सदा परस्पर एक-दूसरे के शेष बनने के लिए उत्सुक रहते हैं?' शेष का यह सम्बन्ध बन्धन से मुक्ति के पश्चात् भी बना रहेगा। चूँकि वह तब तक बना रहता है जब तक आत्मा बनी रहती है और मोक्ष की अवस्था में भी बना रहेगा, अतएव उसे स्वाभाविक कहा जा सकता है। उसे औपाधिक भी (उपाधि अथवा शर्तों के कारण) कहा जा सकता है, क्योंकि वह भगवान् के प्रति अपने सम्बन्ध के ज्ञान से उत्पन्न होता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5796,6 +7233,21 @@ la **respuesta es** que **es** natural y adventicio.
 
 भर्तुः-भर्ताविगू, भृत्यगणस्यच-अवन भृत्य वर्गक्कू समक्षे, परोक्षतः वा-प्रत्यक्षवागियू, परोक्षवागियू माननात्-पूजॆ माडुवुदरिंद, धर्मपत्नीनां-प्रतिव्रतास्त्रीयरुगळिगॆ, यथा-हेगॆ. लोके-लोकदल्लि, दोषः न-दोषविरुवुदिल्लवो. ऎंदु प्रसिद्धि, हागॆये अच्युतनिगॆ ऎल्लरू आश्रितराद्दरिंद, भागवताराधनॆयू दोषवागलारदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 51–52. -->
+
+**Is service to Bhagavatas natural or dependent on circumstances?** It is both *svābhāvika*, inherent in one's nature, and *aupādhika*, arising in relation to some occasion or condition. A relation that persists at all times is called natural. One that arises owing to a non-eternal condition, as a particular marriage relation does, is conditional. The soul's servitude to Bhagavān is natural because it arises from what the soul is and is eternal. The Bhagavata relation is also natural in an important sense. A passage describing the liberated speaks of their “ever-cherished condition of being mutually humble”:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ ५१–५२। -->
+
+**भागवतशेषत्व स्वाभाविक है अथवा औपाधिक?** वह स्वाभाविक भी है और औपाधिक भी। जो सम्बन्ध सर्वकाल रहता है वह स्वाभाविक है। जो किसी अनित्य निमित्त से उत्पन्न होता है, जैसे किसी विशेष दम्पती का लौकिक सम्बन्ध, वह औपाधिक है। भगवान् के प्रति जीव का दास्य स्वरूपसिद्ध और नित्य है, इसलिए स्वाभाविक है। भागवतशेषत्व के स्वाभाविक होने का भी आधार है। मुक्तों के विषय में कहा है—
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5867,6 +7319,48 @@ incluso después de la **liberación** de la esclavitud).
 1)[^mk_426_1] **नित्याभिवांचित परस्पर नीचि भावै:-** नित्यवू-यावदात्मसत्तॆ-आत्माविरुववरॆगू अन्योन्यरन्नु कुरितु परस्पर नीचि भाववु-शेषत्ववु, अभिलषितवादद्दु ऎंबंतॆ, **कर्माद्युपाधिहळर-**कर्मकारणवे मॊदलादवु इल्लदॆ, आत्मसत्ता कालवागि नित्यवागियू ऎंदर्थ, मुक्तदशॆयल्लियू अनुवर्तिसुवुदाद्दरिंद स्वाभाविकवॆंदु हेळबहुदु.
 
 [^mk_426_1]: कैंकर्य नित्य निरतैः भवदेक भोगैः नित्यरनुक्षण नवीन रसार्द्र भावैः ।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+नित्याभिवाञ्छितपरस्परनीचभावैः ।
+
+*Those who always desire to be in the lower, serving position toward one another.*
+
+This disposition continues even in the liberated state and thus lasts as long as the soul's nature itself. What is intrinsic to the self is pure, consisting in knowledge and the other qualities proper to it; association with matter conceals its manifestation, which appears fully at liberation. The scriptural phrase “He manifests in his own nature” is recalled. So is the *Gītā*'s declaration:
+
+ममैवांशो जीवलोके जीवभूतः सनातनः ॥ (१५.७)
+
+*An eternal portion of Mine becomes the individual soul in the world of living beings.*
+
+Since each soul belongs to the Lord as His inseparable dependent, the souls have the natural ground for mutual service. As evidence, the commentator quotes a verse of Kureśa, disciple of Rāmānuja [the opening lines are partly uncertain in the scanned reading]:
+
+कैङ्कर्यनित्यनिरतैर्भवदेकभोगैः
+नित्यैरनुक्षणनवीनरसार्द्रभावैः ।
+नित्याभिवाञ्छितपरस्परनीचभावैः
+मद्देवतैः परिजनैस्तव सङ्ग्रहीय ॥
+
+*May I be gathered among Your attendants—eternally engaged in service, finding their sole enjoyment in You, whose feelings are ever moistened by constantly fresh delight, who eternally desire to be humble servants of one another, and who are my objects of veneration.* The commentary begins to expound each epithet of these attendants; its sentence continues on the following page.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+नित्याभिवाञ्छितपरस्परनीचभावैः ।
+
+*जो नित्य परस्पर एक-दूसरे के सम्मुख सेवक एवं नम्र बने रहने की इच्छा करते हैं।*
+
+मुक्तदशा में भी यह भाव बना रहता है, इसलिए आत्मस्वरूप के रहने तक रहता है। आत्मा ज्ञानादिस्वरूप से शुद्ध है, किन्तु प्रकृतिसम्बन्ध से उसका पूर्ण आविर्भाव ढक जाता है। मुक्ति में “अपने स्वरूप में प्रकट होता है” इस श्रुतिवचन का अर्थ सिद्ध होता है। गीता भी कहती है—
+
+ममैवांशो जीवलोके जीवभूतः सनातनः ॥ (१५.७)
+
+*इस जीवलोक में मेरा ही सनातन अंश जीव हुआ है।*
+
+चूँकि सभी जीव भगवान् के अभिन्न आश्रित हैं, उनके परस्पर दास्य का आधार भी स्वरूप में ही है। इस अर्थ में भागवतशेषत्व स्वाभाविक है। प्रमाणार्थ श्रीरामानुज के शिष्य कूरेश का श्लोक देते हैं—[मुद्रित पाठ की आरम्भिक पङ्क्तियों में कुछ सन्देह है।]
+
+कैङ्कर्यनित्यनिरतैर्भवदेकभोगैः
+नित्यैरनुक्षणनवीनरसार्द्रभावैः ।
+नित्याभिवाञ्छितपरस्परनीचभावैः
+मद्देवतैः परिजनैस्तव सङ्ग्रहीय ॥
 </details>
 </details>
 
@@ -6055,6 +7549,15 @@ como **surge** del **conocimiento** de la relación de uno con Bhagavān.
 अदऩालेये कर्मावै क्रत्वर्त्तम् पुरुषार्त्तम् ऎऩ्ऱु पिरित्तिरुक्किऱार्गळ्.  
 आग कर्त्तावाय् शेषऩाऩ पुरुषऩे कर्मबलत्तै यनुबविक्किऱवऩायिरुन्दुगॊण्डु
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 53–54. -->
+
+**The conditional aspect and the possibility of reciprocal dependence.** Kureśa prays, in the verse just cited, to be received among the Lord's servants who are themselves as deities to him. The Bhagavatas' mutual wish to occupy the serving position thus persists even in liberation. Yet this raises two questions. First, if such a relation arises from the nature of every soul, why single out the exalted devotees rather than treat every sentient being indiscriminately as an object of this service? Second, how can two people each be both the other's *śeṣa* and the other's *śeṣin*? Are not these predicates opposed?
+
+The first difficulty is answered by saying that Bhagavata-*śeṣatva* is also *aupādhika*: it arises through a distinct, particular knowledge of the Bhagavata's relationship to Bhagavān. One recognizes the person as a Bhagavata precisely because that person is the Lord's servant and, as the declaration “He is exceedingly dear to Me” teaches, is dear to Him. Recognition of this relation is the condition of one's service. Thus it is both intrinsic, since it accords with the soul's enduring nature, and conditional, since its particular exercise depends upon knowledge of the other person's connexion with the Lord. The latter qualification explains why one specially approaches great Bhagavatas rather than indiscriminately addressing every embodied being in the same fashion. The condition is not a karmically produced, independent allegiance to another deity. It therefore entails no violation of belonging to the Lord alone. This explains the earlier insistence that the natural relation was “without conditions such as karma.”
+</details>
 </details>
 
 ## परस्-पर-शेषि-भावे विरोधपरिहारः
@@ -6231,6 +7734,25 @@ y también para **recibir** ayuda de él.
 ऒब्ब भागवतरे इन्नॊब्बरिगॆ शेष-भावदल्लिरुवाग अवरे इन्नॊब्बरिगॆ शेषियागुवदु न्याय-विरुद्धवल्लवो ? ऒब्बरे कर्तावागियू कर्मवागियू इरुवदु असङ्गतवल्लवो? ऎन्दरॆ विरुद्धवल्लवॆम्बुदन्नु ऒन्दु दृष्टान्त-मूलक तिळियपडिसि, मीमांसा-न्याय-मूलक समर्थनॆमाडुत्तारॆ. लोक-दृष्टान्त यावुदॆन्दरॆ ऒब्बनु तन्न मित्रनिगॆ उपकारवन्नु माडि, आ मित्रनिन्दलू उपकार हॊन्दिदरॆ, हेगॆ इब्बरिगू परस्पर उपकार्योपकारक-भावगळु प्राप्तवागुत्तवो, हागॆये भागवतरुगळिगॆ परस्पर-शेष-शेषि-भावगळु ऎम्ब भाववु. इदु एक-कालदल्ले प्राप्तवादरू प्राप्तवागबहुदु, ई अभिप्रायवन्नेनो, हीगॆ युक्ति-मूलक साधिसबहुदु. शास्त्रानुमतियुण्टो ऎन्दरॆ न्याय-परिशीलन-परराद मीमांसकरू कूड इदन्नु अङ्गीकरिसिरुत्तारॆन्दु तोर्पडिसिरुत्तारॆ :- शेषत्ववॆन्दरॆ इन्नॊन्दु वस्तुविगॆ अतिशयवन्नुण्टुमाडुविकॆ, शेषित्ववॆन्दरॆ इन्नॊन्दरिन्द अतिशयवन्नु हॊन्दुविकॆयु; अतिशयवन्नुण्टुमाडि अतिशयवन्नु हॊन्दुविकॆये परस्पर-शेष-शेषि-भाववॆन्दु उपपादिसि, इदु अवस्था-भेददिन्द उण्टागबहुदॆन्दु तिळिसुत्तारॆ. 
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The second difficulty is answered by the familiar possibility of two persons benefiting one another. Someone can confer a benefit and receive a benefit from the same friend; neither description makes the other impossible. The same is true of Bhagavatas' reciprocal relation of servant and master. The two aspects may even arise at the same time. The argument is not based upon a merely casual analogy: its form is also recognized by the Mīmāṃsakas, whose analysis of ritual distinguishes different relations according to their respective standpoints.
+
+<!-- Source PDF pp. 55–56. -->
+
+Consider a sacrificial act and its performer. From the standpoint of the person seeking the fruit (*adhikāry-avasthā*), the act serves him by conferring the intended result; the ritual action is then the *śeṣa*, while the sacrificer who receives that result is the *śeṣin*. But from the standpoint of actually performing the action (*kartṛ-avasthā*), the sacrificer acts to bring the action to completion. He contributes what the action requires and is, with reference to it, the *śeṣa*; the action, as that for which his effort is expended, is the *śeṣin*. These descriptions concern differing relations and do not cancel each other. The same sacrificer can therefore be regarded as the dependent and the one depended upon, according to what is being considered. This is the purport of the Mīmāṃsā example.
+
+Exactly so, the Bhagavatas bring excellence to one another and receive excellence from one another. No expectation of repayment is necessary. If each acted only in order to receive a compensating benefit, the service would be a transaction and not the disposition here taught. They serve the other without calculating such a return, wishing that the Lord of Śrī, dwelling within all, should be pleased. As persons who cause the other's excellence they are *śeṣas*. As persons in whom the other's service finds its recipient they are *śeṣins*. Both descriptions are therefore appropriate to both persons. There is no defect in saying that they each receive and confer this excellence.
+
+<!-- Source PDF pp. 57–58. -->
+
+**The Lord's will is the source of the mutual relation.** A subtler objection concerns the very definition of a *śeṣa*: “that whose nature is to be available through the wish that excellence be produced in another.” The servant certainly wishes to serve another Bhagavata, but what corresponding wish makes the recipient a *śeṣin*? Does not his freedom from egoistic possession exclude the desire to have another serve him? Further, if the definition rests on the devotees' personal wishes, does it not bypass the will of God, by which all things exist—“By Your will alone all the objects of the world have their being”?
+
+The answer distinguishes the *wish* and the *being employed* in the definition. The controlling wish here is the will of the Lord of Śrī, and “being available” means being appointed by that Lord. He wishes two Bhagavatas to bring excellence to one another, and He employs each in that way. This is why their reciprocal service has scriptural authority; it is neither an autonomous pact that supersedes divine dependence nor a second independent ownership. Bhagavata-*śeṣatva* is the divinely appointed extension of service to Bhagavān to the service of His devotees.
+
+Dependence upon the Lord is an inexhaustible delight, for He is the ocean of auspicious attributes; subjection to a worldly being lacking such attributes can be painful, as in the lament “Alas for subjection to another!” But a Bhagavata is free from blameworthy dispositions and possesses auspicious qualities. Dependence upon such a person causes no comparable distress. The surrendered person's own desire, captivated by those virtues, joins the Lord's will. Thus the service that arises both toward the Lord and toward His devotee increases the servant's delight and excellence. Here *dāsatva*, servanthood, is the conscious recognition of one's *śeṣatva*. The phrase “captivated by qualities” explains why this dependence brings joy.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6262,6 +7784,11 @@ he is śeṣa in relation to the sacrifice.
 El **sacrificador** que lo **realiza** por alguna ganancia o beneficio (Phala) es el Śeṣī  
 pero cuando se lo **considera** el **hacedor** del **sacrificio**,  
 Él **es** Śeṣa en relación con el **sacrificio**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यदि ऐसा है, तो यह प्रश्न किया जा सकता है—'यदि दोनों भागवत हैं, तो क्या यह असंगत न होगा कि वे परस्पर एक-दूसरे के शेष तथा शेषी दोनों हों?' उत्तर इस प्रकार है—इसमें कुछ भी असंगत नहीं, क्योंकि यह सम्भव है कि एक ही व्यक्ति किसी अन्य को सहायता प्रदान करे और उससे सहायता ग्रहण भी करे। यज्ञ के सम्पादन में, वह यजमान जो किसी लाभ अथवा फल के लिए उसे करता है, शेषी है; किन्तु जब उसे यज्ञ का कर्ता माना जाता है, तब वह यज्ञ के सम्बन्ध में शेष है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6349,6 +7876,12 @@ pero cuando se lo **considera** el **hacedor** del **sacrificio**,
 “स्वर्गकामोयजेत” ऎंब विधिवाक्य पर्यालोचनॆ माडिदरॆ, स्वर्गदल्लि आसॆयुळ्ळवनु **अधिकार्यवस्थॆयिल्–**अधिकारियागिरुवाग, **क्रियैक्कु** विहितवाद यागक्कॆ, **शेषि–**शेषियागिरुत्तानॆ.  
 **ताने–**अवने–**कर्तृत्वावस्थॆयिले–**यज्ञानुष्ठान कालदल्लि **इदुक्कु** यागक्कॆ, शेषनागिरुत्तानॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF pp. 59–60. -->
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6464,6 +7997,11 @@ aunque ellos mismos **no lo deseen**.
 “अन्योन्यगुरवो विप्राः अन्योन्यातिशयास्तथा। अन्योन्य मुपकुर्वाणा स्तारयंति तरंतिच॥ ”  
 ऎंदु श्रीमद्विरोधि परिहारदल्लि हेळिरुव श्री सूक्तियु इल्लि अनुसंधेय.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+This does not deny the agency of the soul acting in conformity with God. The exposition recalls the teaching of the aphorisms concerning the Supreme's granting of agency. Divine appointment does not extinguish the Bhagavata's desire to serve another Bhagavata; the person's own assent, drawn by the recipient's excellence, is present as well. The case of Ayodhyā's citizens illustrates it. They gathered before Daśaratha and expressed the wish that his mighty son Rāma should become their ruler:
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6492,6 +8030,11 @@ the relationship of being śeṣa to Bhāgavatas is, in the case of both, based 
 
 Ya que **han sido dirigidos** por la voluntad de Iśvara de **promover** la gloria del otro,  
 La relación de **ser** Śeṣa con Bhāgavatas **es**, en el caso de ambos, **basada** en la autoridad Śāstraica.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इसी प्रकार, जब दोनों भागवतों में से प्रत्येक दूसरे की महिमा (अतिशय) बढ़ाने पर उद्यत है, और दोनों में से कोई उस महिमा की अपेक्षा नहीं करता, तब वे दूसरे की महिमा बढ़ाने का कारण होने से शेष बन जाते हैं; और वे शेषी भी हैं, क्योंकि वे महिमा (अतिशय) के प्राप्तिस्थान हैं, यद्यपि वे स्वयं उसकी अभिलाषा न करें। चूँकि उन्हें ईश्वर के संकल्प द्वारा एक-दूसरे की महिमा बढ़ाने का निर्देश दिया गया है, अतएव भागवतों के प्रति शेष होने का सम्बन्ध, दोनों के विषय में, शास्त्र-प्रमाण पर आधारित है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6751,6 +8294,31 @@ y **promueve** la propia **exaltación**.
 मागुम्—अदावदु सिऱक्कुम्; कॊण्डाडत्तगुन्ददागुम्. अप्पोदु मऱ्ऱॊरु
 भागवदऩ् स्वेच्चैयिऩाले शेषियाऩाल् अदु स्वरूपत्तिऱ्कुत् तगादु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+इच्छामो हि महाबाहुं रघुवीरं महाबलम् ।
+
+*We desire the long-armed, powerful hero of Raghu's family.* [The scanned quotation is abbreviated.] Daśaratha wondered why they sought another ruler even though he had governed them according to righteousness and had endeavoured to make them happy. The citizens replied:
+
+बहवो नृप कल्याणगुणाः पुत्रस्य सन्ति ते ।
+
+*O king, Your son possesses many auspicious qualities.*
+
+They enumerated some of those qualities and desired Rāma, possessed of good attributes and truthful valour, comparable to the protectors of the world, to rule the earth. It was the attraction of Rāma's virtues that moved them to choose Him. Lakṣmaṇa's statement has already shown the same movement of the heart:
+
+अहमस्यावरो भ्राता गुणैर्दास्यमुपागतः ।
+
+*I am His younger brother, yet His virtues brought me into service.*
+
+The name Lakṣmaṇa itself is interpreted as indicating the wealth of service to Rāma. In the same way a surrendered person is drawn by the Bhagavata's auspicious qualities. Madhurakavi Āḻvār is a particularly apt illustration. He saw those virtues in his teacher Nammāḻvār and praised him in the *Kaṇṇiṇuṇ Ciṟuttāmpu*, expressing that the service of Śaṭhakopa is itself the supreme benefit:
+
+[Conjectural Tamil restoration from the quoted transliteration:]
+
+தக்கசீர்ச் சடகோபன் என் நம்பிக்கு ஆள் உரிய காதல் அடிமைப் பயன் அன்றே?
+
+*Is loving servitude to my lord Śaṭhakopa, possessed of fitting excellence, not itself the fruit of service?* [Exact words uncertain.] He regards his teacher as the foremost among Bhagavatas, without any trace of ignorance, and fit to be his supreme guide. His desire to belong to him springs from admiration of those virtues. This is a further example of the assertion that such service “increases enjoyment and constitutes an excellence for oneself.”
+</details>
 </details>
 
 ## शेष-शेषि-भावयोः कारण-वैलक्षण्यम्
@@ -6779,6 +8347,13 @@ enables all Bhāgavatas to become śeṣī-s.
 
 En esto, iśvara, por su omnipotencia y su voluntad que lo **acompaña**,  
 **Permite** que todos los bhāgavatas **se conviertan** en Śeṣī-s.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् तथा भागवतों के गुणों अथवा चरित्र की प्रशंसा के कारण उनका दास (सेवक) होने का सम्बन्ध मनुष्य के आनन्द अथवा भोग को बढ़ाता है और उसके अपने उत्कर्ष को प्रोत्साहित करता है। इसमें, ईश्वर, अपनी सर्वशक्तिमत्ता तथा उसके साथ रहने वाले अपने संकल्प के द्वारा, समस्त भागवतों को शेषी बनने में समर्थ बनाते हैं। उनकी इच्छा को भी अपने संकल्प के साथ लेकर, ईश्वर उन्हें भागवतों का शेष बना देते हैं।
+
+चूँकि दोनों भागवत परस्पर एक-दूसरे के प्रति शेषी के सम्बन्ध में स्थित हैं, इस रूप में कि वे स्वामी द्वारा उनका संकल्प करने का निर्देश पाने के योग्य रहे हैं, अतएव वे दोनों अपने यथार्थ एवं आवश्यक स्वरूप को प्राप्त करते हैं। वे अपने पुरुषार्थ अथवा जीवन-लक्ष्य की चरम सीमा को प्राप्त करते हैं, क्योंकि वे शेष होने का वह सम्बन्ध प्राप्त करते हैं जिसे पाने के लिए वे उत्सुक हैं, और उससे उत्पन्न भागवत की सेवा करने का सौभाग्य भी। चूँकि ईश्वर उन्हें एक-दूसरे का शेष तथा शेषी बनने का निर्देश देने में आनन्दित होते हैं, अतएव ईश्वर ईश्वर अथवा शासक होने की तथा भोक्ता होने की अवस्था प्राप्त करते हैं। चूँकि वे स्पष्ट रूप से यह अनुभव करते हैं कि परस्पर एक-दूसरे का शेष तथा शेषी होने का यह सम्बन्ध ईश्वर के भोग में योगदान करता है, अतएव वे पुरुषार्थ की निर्दोष एवं चरम सीमा को प्राप्त करते हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6866,6 +8441,14 @@ En esto, iśvara, por su omnipotencia y su voluntad que lo **acompaña**,
 अवरुगळु माडुव अतिशयवन्नु पडॆयबेकु.  
 इदु ननगॆ इष्टवॆंदु भागवत शेषियागि विनियोगिसिदरॆ भगवंतनिगॆ परतंत्रनागिद्दु कॊंडु भागवत शेषियागिरुवुदु स्वरूप विरुद्धवल्ल, प्रत्युत परस्पर भगवच्छेषत्व स्वरूपवन्नू पारतंत्र्य स्वरूपवन्नू हॊंदिदवरागिये आगुत्तारॆ.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Why does it increase enjoyment? Even though Bhagavata-service is performed in accordance with the Supreme Lord's will, it is accomplished through this servant. The thought “I have become an instrument by whom His pleasure is occasioned” produces joy. The comparison is with a king. The Supreme Lord grants the subjects their happiness through the order of the realm; the king, functioning as the occasion through which that happiness is distributed, nevertheless feels delight. So too the surrendered person rejoices in being the instrument of service to Bhagavatas. One may also say that by attaining the highest end in such service, the servant causes the Lord to enjoy the exercise of His lordship and the delight of His play. Thus the relation arises through both the Lord's wish and the devotee's willing, virtuous attraction.
+
+<!-- Source PDF pp. 61–62. -->
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6971,6 +8554,11 @@ Iśvara los **hace** Śeṣas a Bhāgavatas.
 [[1403]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**A distinction between Bhagavata-*śeṣatva* and Bhagavata-*śeṣitva*.** A further question concerns the position of receiving service. A Bhagavata must not regard himself as independently entitled to possess another. His own wish, infected with “mine-making” (*mamakāra*), cannot be the origin of a claim to be another's *śeṣin*. That relation is established by the Lord's will alone. Would even a relation given by the Lord infringe the devotee's dependence if he accepted it? No: acceptance of an office the Lord commands is itself an expression of dependence, not an assertion of independent possession. Bharata's governance of Ayodhyā at Rāma's command is given as the illustration. Although he governed, he did not thereby regard the kingdom as his personal property.
+</details>
 </details>
 
 ### प्रयोजनानि
@@ -7069,6 +8657,19 @@ Ambos **alcanzan** su naturaleza verdadera y esencial (svarūpa).
 इप्पडियाग इरुवरुम् ऒरुवरुक्कॊरुवर् ऎम्बॆरुमाऩिऩ् सङ्कल्पत्ताल् शेषियाग (ऒरुवरुक्कॊरुवर् ऎजमाऩर्गळ्) इरुप्पदऩ् मूलम् तङ्गळदु स्वरूपत्तै उणर्गिऩ्ऱऩर्। तङ्गळदु विरुप्पमाऩ भागवदर्गळुक्कु अडिमैयाग इरुप्पदऩ् पलऩाऩ भागवद कैङ्कर्यत्तै इवर्गळ् अडैगिऩ्ऱदाल्, अडैयप्पडवेण्डिय पुरुषार्त्तत्तिऩ् ऎल्लैयै अडैन्दुविडुगिऩ्ऱऩर्। इप्पडियाग ऒरुवरुक्कॊरुवर् तॊण्डऩागवुम् ऎजमाऩऩागवुम् उळ्ळ निलैयैक् कण्डु मगिऴ्वदाल्, ईश्वरऩ् तऩ्ऩुडैय ईच्रवत्तऩ्मै मऱ्ऱुम् इऩ्बमाग उळ्ळ तऩ्मै आगियवऱ्ऱै अडैन्दुविडुगिऱाऩ्। ताङ्गळ् ऒरुवरुक्कॊरुवर् शेषऩागवुम् शेषियागवुम् (कैङ्कर्यम् सॆय्बवराघवुम्, कैङ्कर्यम् एऱ्पवराघवुम्) उळ्ळदैक् कण्डु
 
 ऎम्बॆरुमाऩ् इऩ्बम् अडैगिऱाऩ् ऎऩ्ऱु उणर्न्दु कॊळ्गिऩ्ऱऩर्। इदऩाल् इवर्गळुक्कु दोषम् इल्लाद पुरुषार्त्त ऎल्लै किट्टुगिऱदु।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+In the relation of *śeṣatva*, both wishes have a place: the Supreme Lord appoints His dependants, and the Bhagavata joyfully wishes to serve. In the relation of *śeṣitva*, the divine wish alone establishes the recipient's position. The exposition expresses the distinction thus: by His wish supported by unrestricted independence, the Lord makes all Bhagavatas recipients of service; together with their willing assent, He also makes them servants of one another. Because He is wholly independent and sovereign over all beings, His appointment cannot be thwarted. This is the point of calling His wish “accompanied by independence.” The Lord's freedom cannot be accused of improperly assigning such positions to His own dependants. For their part, devotees fear the self-assertion involved in claiming mastery, but when commanded by Him they can accept the position as obedience. Their being recipients of service is then an act of *kaiṅkarya* to the appointing Lord and in no way foreign to their nature. The text recalls that the Lord's independence admits no higher authority to call it to account.
+
+<!-- Source PDF pp. 63–64. -->
+
+Having established this distinction, the exposition says that when two Bhagavatas take their places in the reciprocal relation as persons freely assignable to the Lord's purposes, both attain their proper nature. Each knows that he is not independently either master or servant. Rather, the Lord may employ either in the serving position or in the receiving position, and both accept His direction as an expression of complete dependence. This is why both are said to have “attained their true nature.”
+
+There is more than recognition of nature here. Each also attains the **highest limit of the human goal**. Bhagavata-*śeṣatva* is desired from the heart; Bhagavata-*kaiṅkarya* is the fruit and effective accomplishment of that desire. When both are established, the servant realizes not merely the abstract truth of belonging to God but the highest excellence of the purpose for which that relation exists. The two devotees perform service for each other from complete confidence and delight, and this is described as attaining the *puruṣārtha-kāṣṭhā*, the very culmination of the end sought. The discourse calls particular attention to the distinction between the general condition of belonging to Bhagavān and the special culmination of serving His devotees; reciprocal service is an especially expressive instance. Finally it turns to what the Lord Himself gains by arranging this reciprocal relation: He appoints both persons as servant and recipient in turn, and takes delight in their conduct as His play. In doing so His lordship—the power to direct and employ those who belong to Him—is manifested. The rest of the sentence carries over into the next page.
+
+<!-- Source PDF pp. 65–66. -->
 </details>
 </details>
 
@@ -7336,6 +8937,11 @@ y de **ser** un disfrute.
 शेषियावदऱ्कु अञ्जिय भागवदरै शेषियागुम्बडि नियमित्तदाले
 पूर्ण ईश्वरत्व सिद्धि; रसिक्कैयाले भोक्तृत्वसिद्धि इवर्गळ्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**How the Lord's own enjoyment is served.** By appointing Bhagavatas to serve one another, the Lord enjoys His play, and in that act His lordship and His position as the one who enjoys are manifested. His rule includes pervading, sustaining, and governing the sentient and insentient worlds. The *Gītārthasaṅgraha* and the fifteenth chapter of the *Gītā* are cited to distinguish Him from what He pervades and supports. To be Lord there must be something that belongs to Him and power to direct it. The old statement that the individual's status as property is situated in the self, whereas the ownership of it is situated in Brahman, expresses the same relation. Therefore the Bhagavatas' reciprocal service is not outside the Supreme's delight: He directs it, delights in it, and thereby manifests Himself as its sovereign enjoyer.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7517,6 +9123,13 @@ exceso de duda,
 y **disfrute** por uno mismo.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिन्होंने वह कर लिया है जो करणीय था (प्रपन्नों) और जो इस सूक्ष्म सत्य को समझते हैं तथा इसके प्रति दृढ़ विश्वास रखते हैं, उनके द्वारा भगवान् के प्रति अनन्य एवं परम रूप से अनुरक्त भक्तों की कृपा स्वयं में साध्य के रूप में अभिलषित होगी—वे भक्त जो अग्रलिखित दोषों से रहित हैं—भगवान् की आज्ञाओं के उल्लंघन की अभिलाषा, अत्यधिक सन्देह, अन्य देवताओं से सम्बन्ध, अपने प्रयत्न पर आश्रित भोग, तथा अपने ही लिए भोग।
+
+हम, जो उन भगवान् द्वारा विहित आचार-संहिता को स्वीकार करते हैं, जिनके मंगलमय गुण वेदों के अर्थ को समझने वाले भागवतों को भी विस्मय से भर देते हैं, अपने को इस प्रकार आचरित करते हैं कि हम उनके सद्भक्तों की, उनके प्रति परम श्रद्धा के साथ, सेवा करने में नित्य वेदों में विहित धर्ममार्ग से विचलित न हों।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इप्पडि निश्चितार्थराय् सारवित्तुक्कळाऩ कृतकृत्यरुक्कु अपराधरुचियुम्,अतिशङ्कैयुम् अन्यदेवतास्पर्शमुम्, आत्माधीनभोगमुम् आत्मार्थभोगमुमागिऱ पऴुदिल्लाद परमैकान्तिकळुडैय प्रसादमे ऎप्पोदुम् स्वयंप्रयोजनमाग अपेक्षणीयम्।  
@@ -7668,6 +9281,27 @@ y **disfrute** por uno mismo.
 परमैगान्दिगळुक्कु विशेषणम्.  
 अदिगारार्त्त सङ्ग्रहप्पासुरम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+When the Bhagavatas understand that their relations of servant and recipient, and likewise their praises and acts of worship, are subordinate to the Lord's enjoyment, each attains the faultless culmination of the human goal. They serve and accept service by His will and know that He is delighted by it. The teaching of the chapter is now brought to its conclusion: for those who have surrendered, it is **the grace of the supremely single-minded devotees**, not another reward, that is to be sought. A person who has already performed *bhara-nyāsa* is *kṛtakṛtya*, one whose required means has been accomplished. Having understood that service to Bhagavatas is the culmination of the end, such a person seeks the gracious disposition of those excellent devotees without treating it as a means to some further private gain.
+
+<!-- Source PDF pp. 67–68. -->
+
+What sort of *paramaikāntins* are meant? They are free of five defects. They have no relish for offences, that is, no liking for conduct contrary to the scriptural commands and prohibitions. They have no mistrust or doubt in the authoritative teaching. They have no association with the independent worship of other deities. They do not imagine that their capacity for enjoyment and their fortunes are under their own autonomous control. Nor do they suppose that things exist solely for their personal enjoyment. They are detached from worldly rewards, possessed of knowledge and devotion, and free from the desire to make another benefit the price of their favour. A surrendered person wishes for their graciousness as a benefit in itself, not for a reward to be obtained from it.
+
+The first prohibition, against attachment to wrongdoing, also points forward to the next chapter, which deals with scriptural regulation. Doubt is opposed to confidence. The third fault is the taking of Brahmā, Rudra, and others as independently worshipful ends. The fourth is the mistaken attribution of one's happiness and achievement to autonomous self-effort; the fifth is the assumption that every pleasure is for one's own sake. A person without these defects may be worthy of the title *paramaikāntin*, a wholly dedicated Bhagavata. Such service to a purified Bhagavata, culminating in that devotee's favour, is what the accomplished surrendered person wishes for.
+
+An introductory question accompanies the Tamil verse that follows. Does the instruction to serve Bhagavatas entail identical forms of personal subjection to one's child, disciple, or a member of another social order simply because that person is a devotee? The commentator answers by insisting that the devotee must also act according to the bounds of scriptural conduct. The forms of dependence and honour described here are directed in particular to great Bhagavatas, such as teachers, and must not be made a pretext for ignoring the duties appropriate to the persons concerned. The commentator takes this to be an implication of the verse, while noting that related questions receive separate treatment later.
+
+<!-- Source PDF pp. 68–70. -->
+
+The concluding Tamil verse [conjectural reconstruction from the Kannada transliteration; individual word forms are uncertain] runs in substance:
+
+வேதம் அறிந்த பகவர் வியக்க விளங்கிய சீர்நாதன் வகுத்தவகை பெறுநாம்;
+அவனல்லடியார் மிக்க அடிமை இசைந்து, அழியா மறைநூல் நீதி நிறுத்த நிலை குலையாவகை நின்றோமே.
+</details>
+
 </details>
 
 ## शास्त्र-नियाम्यता
@@ -7911,6 +9545,19 @@ al **prestar servicio** a sus buenos devotos con extrema reverencia hacia ellos.
 आदरम् मिक्क—स्वरूप कृतमायुम् कुण कृतमुमाऩ भगवत्तास्यत्
 तैक्काट्टिलुम् अदिग आदरत्तिऱ्कु विषयमाऩ, अडिमै इसैन्दु—
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*We have received, through the ordinance of our Lord of splendid auspicious qualities, a fortune at which devotees versed in the Veda marvel. We willingly accept heartfelt service to His servants, without departing from the enduring order established by the imperishable Vedic scriptures.*
+
+The expression “devotees learned in the Veda” does not mean those who merely carry its words as a donkey carries a load. It means those who have studied its meaning, recognized its hidden essence, and conduct themselves accordingly. They rejoice to see surrendered persons who have grasped that essence and act upon it through Bhagavata-service. By contrast, an interpretation that thrusts mutually contradictory or improper meanings upon the Veda does not deserve such approval. The learned marvel that the subtle truth of the boundless Veda has been found and made effective in conduct.
+
+The Lord is our independent master, and we are His servants. He could assign us to any work He chose; in His kindness He has appointed us to serve those who dwell here as His devotees. Such an appointment must not be confused with the destructive orders of a vicious lord, as Rāvaṇa's use of Mārīca might be. The Supreme, the ocean of auspicious qualities, directs His dependants toward their highest good and joy. This is why the verse calls Him the Lord whose splendid qualities shine forth and calls the service thus received a fortunate acquisition. Once Bhagavata-*śeṣatva* is established, its practical act of service must be undertaken with marked affection. That is the import of willingly accepting “great service” to His servants.
+
+Nevertheless the verse expressly preserves the Veda's imperishable rule. The surrendered person has already completed the means by laying his burden upon the Lord; he has nothing further to add in order to make the means effective. This does **not** license neglect of the duties enjoined for his particular life and position. Those prescribed observances are not to be discarded merely because a Bhagavata disapproves or because the performer has attained certainty about surrender. The commentary understands “without disturbing the condition established by Vedic law” to safeguard appropriate social and religious conduct. Questions about the forms of honour owed to devotees of other orders, and about children and pupils, must be handled without setting aside that law. Here the essential desire remains to please Bhagavān's devotees by a willing, scripturally ordered service.
+
+<!-- Source PDF pp. 71–72. -->
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
@@ -7960,6 +9607,11 @@ ni kaivalya ni incluso mokṣa.
 quienes **son** como las esposas castas en el harén real,  
 Porque su gracia **es** como el amanecer  
 que **anuncia** el día del esplendor de Mokṣa.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अपने उन वचनों से, जो ऐसी सुगन्ध छोड़ते हैं जिसकी भगवान् की नाभि-रूपी सरोवर में उत्पन्न कमल भी उत्कट अभिलाषा करे, हम भगवान् से न इस लोक तथा स्वर्ग के सुख माँगते हैं, जो तृण के समान हैं, न कैवल्य, और न मोक्ष भी। हम केवल यह प्रार्थना करते हैं कि हमें उन शुद्ध एवं दृढ़चित्त भागवतों की कृपा प्राप्त हो, जो राजमहल की पतिव्रता स्त्रियों के समान हैं; क्योंकि उनकी कृपा उस उषा के समान है जो मोक्ष के तेज के दिवस का सूत्रपात करती है।
 </details>
 
 <details><summary>मूलम् (सं॰प॰)</summary>
@@ -8351,6 +10003,73 @@ que **anuncia** el día del esplendor de Mokṣa.
 इदु प्रभातसमयासत्तिं ऎऩ्ऱदाले अऱिविक्कप्पट्टदु कृतकृत्यर्
 विषयमागिल् इऩि नाम् वेऱु पलऩ्गळैप् पोले मोक्षत्तैयुम् विरुम्बवेण्डियदिल्लैयागैयाल् अदै यासिक्कमाट्टोम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The concluding verse on the grace of the single-minded devotees.** To make explicit the last instruction, a Sanskrit verse declares that the accomplished person does not ask the Lord for earthly happiness, heaven, the solitary enjoyment of the self, or even liberation as an object still to be obtained. Instead, he desires the grace of the perfectly devoted. The following restoration follows the damaged printed transcription and is uncertain in parts:
+
+नाथे नस्तृणमन्यदन्यदपि ना तन्नाभिनालीकिनी-
+नालीके स्पृहणीयसौरभमुचा वाचा न याचामहे ।
+शुद्धानां तु लभेमहि स्थिरधियां शुद्धान्तसिद्धान्तिनां
+मुक्तैश्वर्यदिनप्रभातसमयासक्तिं प्रसत्तिं मुहुः ॥३७॥
+
+*In the presence of our Lord we do not ask, with words whose fragrance even the lotus springing from the lotus-pool of His navel would desire, for those other things which are like grass to us, nor even for the other thing beyond them. Rather, may we repeatedly obtain the gracious favour of the pure, steadfast in understanding, established in the doctrine of the inner apartments—a favour linked to the dawn before the day of the liberated one's glory.*
+
+The commentary parses the verse. “For us,” since we are naturally servants and have understood the excellence of Bhagavata-service; “in the presence of the Lord,” since He is the sovereign who directs us for our welfare. “As grass” refers to the enjoyments of this world and heaven. “Another” designates the isolated enjoyment of one's self, *kaivalya*, regarded as somewhat different from those worldly enjoyments. “Even the other” includes liberation itself. The particle “even” is meaningful: liberation is immeasurably superior to the former ends, but the surrendered person does not **ask** for it as if it had not already been entrusted to the Lord. The first half says “we do not petition”; the second says “may we obtain.” The choice of verb is deliberate.
+
+The verse likens its own speech to a fragrance that the lotus of the Lord's navel would desire. The lotus may be pictured as a flower in the pool of His navel, from which four-faced Brahmā arose. This comparison admits several explanations: the poet's speech is free from treating Brahmā or any other deity as an independent object, whereas the lotus is associated with Brahmā; alternatively, the Vedas uttered from Brahmā's four mouths may be likened to the fragrance arising from that flower, while the poet's speech expresses the yet subtler essence of the Vedas; again, the Vedas can be the flower and the Upaniṣads its fragrance, or the Upaniṣads the flower and the three secret mantras its fragrance. In each interpretation, the intention is that the words of the teachers diffuse the concentrated fragrance of the highest truth. The figure of a lake with lotus flowers is also read as allowing for the many universes that the Lord sustains.
+
+<!-- Source PDF pp. 73–74. -->
+
+The “Lord” has already undertaken to grant what is good for one who has surrendered. His self-originating compassion makes further petition unnecessary. The verse asks, in effect: what could one suitably request of Him? Worldly prosperity and the enjoyments of Indra's heaven are grasslike. The *Gītā* says:
+
+ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।
+आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥
+
+*Enjoyments born of contact are indeed sources of suffering; they have a beginning and an end, O son of Kuntī, so the wise do not delight in them.*
+
+The same work elsewhere treats those craving such pleasures as hardly different from the grass they seek. Heavenly pleasures end and the enjoyer returns when merit is exhausted. Thus the *Gītā* declares that after enjoying the vast heavenly world they return to mortal life once their merit is spent; it also states that worlds up to Brahmā's are subject to return. These too are no fitting object of petition. Isolated self-enjoyment is the next end mentioned; even that is inferior to the condition sought by the single-minded servant. The *Bhāgavata* verse concerning those who have taken refuge in the dust of the Lord's feet is cited [some words in the quotation are damaged]:
+
+न नाकपृष्ठं न च सार्वभौमं न पारमेष्ठ्यं न रसाधिपत्यम् ।
+न योगसिद्धीरपुनर्भवं वा वाञ्छन्ति यत्पादरजःप्रपन्नाः ॥
+
+*Those surrendered to the dust of His feet desire neither heaven, nor sovereignty over the earth, nor Brahmā's position, nor lordship over the lower worlds, nor yogic powers, nor even freedom from rebirth.*
+
+Such rewards are described elsewhere not merely as grass but, from the standpoint of those who delight in Bhagavān alone, as akin to a prison. Why not ask, at least, for liberation, which yields full experience of Brahman and service to Him? Because it is already secured by surrender, with the end of this body as the appointed occasion. The Lord's own assurances—“Never shall it be lost,” “I shall liberate you; do not grieve,” “I give this as My vow,” and “Having reached Me there is no further birth”—are invoked. To demand again what His unmotivated grace has promised would dishonour His greatness and one's own condition of trust. “We do not ask” thus does not express indifference to the highest experience; it expresses certainty that the Lord will bestow what He has pledged.
+
+<!-- Source PDF pp. 75–76. -->
+
+Returning to the fragrant speech, the expositor offers the alternative explanations of the navel-lotus in fuller detail. The flower is connected with Brahmā, whereas the utterance under discussion has no separate attachment to a deity besides the Lord. The fragrance of the Vedic utterance can carry references to Brahmā, Rudra, Indra, and the offerings involving them; the present speech, unentangled in independent worship of another, celebrates exclusive dedication. Another explanation is that the Upaniṣads are the fragrant essence of the Vedas and that the three secrets express the concentrated import of that essence. Another is that the Vedas are the flower and their fragrance the Upaniṣadic meaning expounded by the Vedānta teacher. The *Gītā*'s instruction to stand beyond the three guṇas to which much Vedic ritual discourse pertains is recalled. All these explanations serve to show why the poet calls his utterance superior in fragrance even to the Lord's lotus.
+
+After refusing to ask for lesser rewards, is there absolutely nothing to desire? There is one thing, and the omniscient Lord already knows it. Hence “may we obtain” rather than “we beg.” It is the repeated favour of those whose devotion is single-minded. The particle *tu*, “rather,” contrasts their grace with all the ends dismissed in the opening half. Who are these devotees? They are **pure**, free from relish for offences and the other defects just described; **steadfast in understanding**, lacking the wavering, mistrust, and confused doubts that obstruct great confidence in the refuge; and **established in the doctrine of the inner apartments**. The last epithet invokes the most faithful wives of a royal household: the mind of such a wife rests solely on her husband. In the same way the most devoted Bhagavatas look only to the Supreme Person as their protector, their refuge and their end.
+
+Sītā supplies the illustration. In the Aśoka grove, Hanumān observes her unwavering absorption in Rāma:
+
+नैषा पश्यति राक्षस्यो नेमान् पुष्पफलद्रुमान् ।
+एकस्थहृदया नूनं राममेवानुपश्यति ॥
+
+*She does not look at these rākṣasī guards or these trees laden with flowers and fruit. With her heart fixed in one place, she surely beholds Rāma alone.* [Verse wording restored from the damaged transcription.] She neither dwells on surrounding misery nor delights in the attractive objects before her, but holds Him alone in mind.
+
+<!-- Source PDF pp. 77–78. -->
+
+Sītā likewise trusts that Rāma Himself will come as the effective means of rescue. She sends the message that if He, who can destroy the enemy's forces, should cover Laṅkā with arrows and take her away, that would be conduct worthy of Him. The devoted soul similarly entrusts its release from the prison of embodiment to the Lord's own power; the text compares the living body to Laṅkā and the syllable *praṇava* to the bow with which He will accomplish that release. It will then be worthy of the compassionate Lord to bring that soul to divine Vaikuṇṭha. This, rather than reliance on an independent means, is what the epithet “established in the doctrine of the inner apartments” conveys.
+
+The grace of such great devotees is compared to **the dawn immediately before the day of the liberated one's prosperity**. The daylight is the uninterrupted, fully revealed experience of Brahman in freedom. The blessing of the Bhagavata is like the morning that precedes it. Day follows dawn; similarly the full experience of freedom follows this grace. The simile has another implication: the day of liberation is not followed by a night of destruction. The scriptural affirmation of a day that does not end is recalled. The exposition credits Śrī Vedāntarāmānuja Mahādeśika with unfolding further correspondences between this Sanskrit verse and Nammāḻvār's *Tiruvāymoḻi*, eighth decad, tenth *tiruvāymoḻi*, beginning “Neḍumāṟkaḍimai.”
+
+The first Tamil hymn says, in substance, that even dominion over the three worlds is not equal to servitude to the Lord's servants: hence the Sanskrit verse calls that sovereignty “grass.” The second says that even self-enjoyment, and the conceit of complete self-sufficiency, cannot compare with Bhagavata-*śeṣatva*: hence the first “other.” The next “other,” with the inclusive particle “even,” is explained through the later hymns as extending the comparison to liberation itself, not because liberation is worthless, but because the delight of Bhagavata-service is the culmination of the end. In the seventh hymn, the embrace of the great devotees who belong at the feet of Śrī's Lord is celebrated as a pleasure one might receive **every day**. This illuminates the Sanskrit *muhuḥ*, “again and again,” and its *labhemahi*, “may we obtain.” The Tamil likewise speaks of obtaining such service, not of bargaining for it.
+
+<!-- Source PDF pp. 79–80. -->
+
+Other expressions in the verse are similarly mapped to the Tamil decad. The reference to fragrant speech gathers the hymns' celebration of poetry concerning the Supreme's auspicious qualities. “Pure and steadfast” recalls the devotees whose service is not debased by a calculation of personal reward; “established in the doctrine of the inner apartments” recalls those who never turn away from the Lord's uninterrupted presence. “The dawn of the day of the liberated one's glory” interprets the “good attainment” described in the closing hymn as the very best end. The plural “may **we** obtain” corresponds to the Āḻvār's wish that **we and those connected with us** become a community belonging to those devotees. “Lord” recalls the Supreme whom the hymn names as the one to be approached. The Sanskrit verse is thus read as a concise gathering of the meaning of the entire *Neḍumāṟkaḍimai* decad.
+
+The commentator concludes that even in the Lord's presence one does not ask for liberation as a fresh personal acquisition. Bhagavad-*śeṣatva* and Bhagavad-*kaiṅkarya* are the supreme human end, and Bhagavata-*śeṣatva* and Bhagavata-*kaiṅkarya* its culmination. A *Viṣṇusaṃhitā* passage is cited [wording restored provisionally]:
+
+मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत् ।
+तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः ॥
+
+*My affection is particularly great toward the devotees of My devotees; therefore the devotees of My devotees are especially to be honoured.*
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8477,1298 +10196,12 @@ que **anuncia** el día del esplendor de Mokṣa.
 
 <details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
 
-**Chapter Sixteen: The Ultimate Limit of the Human Goal (*Puruṣārtha-kāṣṭhādhikāra*)**
-
-**Invocations:**
-
-श्रीः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
-
-*Śrī; obeisance to Śrīnivāsa; obeisance to Śrī Rāmānuja; obeisance to Śrī Nigamānta Mahādeśika.*
-
-स्वतन्त्रस्वामित्वात् स्वबहुमतिपात्रेषु नियतं ।
-श्रियःकान्तो देवः स खलु विनियुङ्क्ते चिदचितौ ॥
-
-*The Lord, the beloved of Śrī, certainly employs sentient and insentient beings, according to His will, in the service of those persons who are especially dear to Him, because He is independent and possesses lordship over all.*
-
-**Introduction.** At the close of the preceding chapter it was said that the character of a *śeṣa*—one who belongs to another for the other's sake—is to exist for the excellence of the *śeṣin*, the one to whom one belongs. In the statement, cited from the *Vedārthasaṅgraha*, “That whose very nature consists in being accepted for the sake of bringing excellence to another is the *śeṣa*; that other is the *śeṣin*,” the central meaning of service was established. In the Mūlamantra, the sentient being's relation as *śeṣa* to the Lord is the principal matter. The *śeṣin* is the person whose excellence one wishes to promote, and for whose sake one is available to be employed. Accordingly, the Lord is the *śeṣin*, and the individual soul is His *śeṣa*.
-
-But if one's essential condition of belonging to another is appropriate only with reference to the Supreme Self, how can the same soul be described as belonging also to the Āḻvārs, the teachers, and the Lord's devotees? And, if service to Bhagavān is the soul's proper service, how can service to devotees be prescribed as an indispensable obligation? The answer to these questions is given in this chapter. Its purpose is to establish, on scriptural authority, that service to the Lord extends all the way to service to His devotees.
-
-**Explanation of the verse.** *Śriyaḥ-kāntaḥ* means the husband of Śrī, Lakṣmī, who is sought by everyone. *Saḥ* means “that well-known Lord”; He is known especially for His affection toward those who seek refuge in Him. *Devaḥ* signifies His sovereignty over His divine play. *Cid-acitau* denotes the sentient and the insentient. *Sva-bahumati-pātreṣu* means “toward those devotees who are the objects of His special regard.” *Niyatam* means always, as a rule; *viniyuṅkte khalu* means that He does indeed appoint or direct them to serve. All sentient and insentient things belong to the Lord; by His command they belong also, in the appropriate manner, to the devotees whom He particularly loves. This is a conclusion supported by authoritative teaching.
-
-One may now ask: although the Lord may command that all be made subject to His devotees, how does it follow that devotees should actually receive their service? The next verse answers by appealing to worldly usage, revelation, and the example of the earlier teachers. Its Sanskrit text is damaged in the scan; the discernible portions are:
-
-> यथालोकाम्नायं यतिपतिमुखैः … ।
-> ततो नः कैङ्कर्यं … अभवत् ॥
->
-> [Reading uncertain: intervening words cannot be established safely from this copy.]
-
-In ordinary life, in the Veda, and in the conduct of earlier teachers headed by the Lord of Ascetics, Śrī Rāmānuja, it is established that the service desired by the Lord culminates in service to devotees. Since we follow these teachers and their teaching, service to the Lord has, for us, come to include service to His devotees. The intended conclusion is not that service to Bhagavān ceases; rather, its proper range extends to those who are especially beloved to Him.
-
-<!-- Source PDF pp. 5–6. -->
-
-**General purport.** The Supreme Lord always sports in union with Śrī, directs the creation, preservation and dissolution of the world, and is completely independent. All sentient and insentient things are His property, and He is their master. We belong to Him, and He may employ us however He pleases. He holds the foremost devotees exceedingly dear; to become their servants and perform service for them is therefore particularly agreeable to Him. Thus this sixteenth chapter teaches that service to Bhagavān reaches its highest limit in service to Bhagavatas. This is why the chapter bears the name “The ultimate limit of the human goal.”
-
-What does service to the Lord mean in practice? It means every kind of service pleasing to Him. Since service to the devotees whom He cherishes is pleasing to the Lord, service to them is included in that very service. It is this special subject which the chapter now examines.
-
-The wording “the beloved of Śrī” and “the Lord who plays” is purposeful. The Lord is never without Lakṣmī. In His delight in the activities of creating, sustaining and governing the world, He always has Śrī beside Him. Therefore the expression *śriyaḥ-kānto devaḥ* has been chosen. The same usage appears in the first verse of the *Vedāntadīpa* graciously given by Śrī Yatirāja. The scriptural description of the Lord who, together with Lakṣmī, engages in the divine play of creation, government and the rest, has this sense. It is consequently said that He directs both the sentient and the insentient according to His will: both are His, exist along with Him in the relation proper to His body, and are directed by Him.
-
-भोक्ता भोग्यं प्रेरितारं च मत्वा … ।
-
-*Recognizing the experiencer, the experienced, and the One who impels them …* [The remainder of the cited sentence is not printed clearly here.]
-
-According to this revelation, the Lord is the director of the sentient being, who is the experiencer, and of the insentient, which is experienced. The words “because of independence and lordship” show why He can direct both at will. If someone has independence, he can direct what is dependent on him. But independence alone does not authorize him to direct a thing that is not his own. Likewise, mere ownership without independence may not allow actual direction. All things belong to the Supreme Lord, and He is everyone's master. Ownership (*svāmitva*) and independence (*svātantrya*) must therefore both be present for direction according to one's will. A man may own a house, yet, having granted possession of it to another, may lack the independent right to occupy or manage it as he pleases. Both qualities are necessary; both belong perfectly to Bhagavān.
-
-Possessing both, the Lord can appoint the sentient and insentient beings to serve the supremely devoted, wise Bhagavatas in whom He has complete trust. The word *saḥ*, “that Lord,” suggests how well known His regard for His exclusive devotees is. Such people are the objects of His special esteem. He Himself says:
-
-ज्ञानी त्वात्मैव मे मतम्।
-
-*The man of knowledge is, in My estimation, My very Self.*
-
-अहं भक्तपराधीनः।
-
-*I am dependent upon My devotee.*
-
-When He thus declares Himself devoted to His devotees, can He not arrange that we, who are His servants, should likewise serve them? Śrī Rāma and Lakṣmaṇa, having rendered every assistance to the sage Viśvāmitra, considered themselves fulfilled and addressed him reverently. [The verse cited at this point continues on the following page.]
-
-<!-- Source PDF p. 7. -->
-
-That verse states that the Lord remains ready in the service of His devotee. He does not endure even a moment of separation from the devotee. The devotee need not travel in search of Him: He Himself goes where His devotees are and satisfies their wishes. Gajendra and Prahlāda did not go to seek Him; He went to their places and protected them. Far from merely issuing commands to His devotees, He treats their wishes as commands addressed to Himself. Even when their conduct follows their own wishes, He carries out what they desire. He receives the devotee's word upon His head and acts upon it.
-
-In this manner, out of supreme affection, He Himself becomes the servant of His devotees and accomplishes their tasks. How, then, could it be improper that He appoint His own servants to serve such persons? The word *khalu* in the verse emphasizes that this is indeed reasonable. The subordination of the Lord's servants to His foremost devotees, and the obligation to serve them, are also matters established by scripture.
-
-Next the teacher shows that the course of ordinary life, the rules of revelation, and the practice of the earlier Ācāryas all recognize the extension of service to Bhagavān into service to His devotees. *Yathā lokam* refers to the conduct of the world. Kings employ their own attendants, and even their ornaments, titles, and other possessions appropriate to themselves, in the service of their especially beloved wives and children. In this manner one person's possession is deliberately employed for another whom he loves.
-
-<!-- Source PDF p. 8. -->
-
-*Yathā āmnāyam* means “according to the Veda as well.” Scripture and traditional teaching likewise command that one should regard the teacher as one regards the Lord. Among the passages cited are:
-
-देवमिवाचार्यमुपासीत।
-
-*One should attend upon the teacher as upon God.*
-
-यथा देवे परा भक्तिर्यथा देवे तथा गुरौ।
-
-*As there is supreme devotion toward God, so there should be devotion toward the teacher.*
-
-आचार्यदेवो भव।
-
-*Regard the teacher as a god.*
-
-मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत्।
-तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः॥
-
-*My affection for those devoted to My devotees is exceedingly great. Therefore those devoted to My devotees deserve special honour.*
-
-The expression “according to revelation” was used to include scriptural and traditional statements of this kind. It is then said that the practice of our earlier teachers also has precisely this character. We, our teachers, the Ācāryas such as Yāmuna who preceded them, and the teachers in the succession of Yatirāja have had our understanding formed by their instruction.
-
-The author of the *Śrībhāṣya* has defined the *śeṣa* as that whose nature is to be accepted for the purpose of bringing excellence to another. Therefore the *śeṣa*'s action of serving, its *kaiṅkarya*, is not something that can be left aside: in its absence the excellence of the *śeṣin* would not be established, and the very meaning of *śeṣatva* would suffer loss. Since Bhagavān appoints sentient and insentient beings to serve His Bhagavatas, service to Bhagavān becomes, for us, service extending to the Bhagavatas. The Lord recognizes service offered to an exalted devotee as particularly pleasing, even more pleasing than service rendered directly to Himself. Hence the familiar statement:
-
-श्रीमद्भागवतार्चाविधिर्भरत पूजाविधेरुत्तमम्।
-
-[Conjectural restoration of a damaged quotation; sense:] *Worship of the Lord's devotee is held superior to worship directed to the Lord.*
-
-**Objection.** How can service to Bhagavān necessarily extend to service of Bhagavatas? The foregoing discussion established that the individual is the *śeṣa* of the Lord; but this seems to mean dependence upon Him. Why must that dependence include active service—and, still more, service to devotees? To answer, the text now returns to the definition of *śeṣatva* in the *Vedārthasaṅgraha*.
-
-<!-- Source PDF pp. 9–10. -->
-
-The objection, expressed in the Tamil original, is: “How can the service of Bhagavān terminate in the service of Bhagavatas?” The explanation begins by quoting the *Vedārthasaṅgraha*:
-
-परगत-अतिशयाधानेच्छया उपादेयत्वमेव यस्य स्वरूपं स शेषः; परः शेषी।
-
-*That whose very nature is to be available for acceptance with a view to producing an excellence belonging to another is the śeṣa; the other is the śeṣin.*
-
-Here *para* means the other person, the śeṣin; *gata* means belonging to that other; *atiśaya* is excellence, distinction or increased splendour; *ādhāna-icchayā* means out of the wish to produce that excellence; and *upādeyatvam eva yasya svarūpam* means that being taken into use for this end is the very nature of the thing. Such a thing is called the *śeṣa*, and the one for whose excellence it exists is the *śeṣin*. According to this definition graciously given in the *Vedārthasaṅgraha*, the individual who is the servant of the Supreme Lord possesses the very nature of producing excellence for the Lord. He regards the promotion of that other's excellence as his own end. This is the purport of the definition.
-
-There is no need here to name the author of the *Vedārthasaṅgraha*. The author of the *Śrībhāṣya* is celebrated everywhere, and he is so venerable a teacher that his identity needs no repetition. By this definition he supplied the marks of the two terms *śeṣa* and *śeṣin*. Someone must wish that the excellence of the other should be brought about. This wish may belong to the *śeṣin*, to the *śeṣa*, to both, or even to a third person standing apart. For example, in the expression “The wife contributes to the distinction of her husband,” the wish to secure the husband's distinction may belong to the husband, the wife, both of them, or another concerned person. It is the fact of bringing excellence to the one who receives it that permits us to speak of a *śeṣa* and *śeṣin*.
-
-Thus an intelligent agent is needed for the designation and wish, but the producer or receiver of the excellence need not itself be intelligent. Each may be sentient or insentient. In the expression “This ornament greatly becomes that woman,” the ornament contributes beauty and is therefore the *śeṣa*, while the woman, whose beauty it enhances, is the *śeṣin*. Similarly all sentient and insentient things contribute excellence to the Supreme Lord, and He is their *śeṣin*.
-
-The wish to produce such excellence may reside in the Lord, as indicated by statements such as “All these are noble,” “I am dependent upon My devotees,” and the words about Su grīva, “Rāma desires Sugrīva” [the last reading is uncertain]. Alternatively it may reside in the *śeṣa*, as suggested by devotional declarations such as “You are my father; You are my mother,” “I am Yours,” and similar statements. Again it may be found in both: in the Gītā's declaration that Bhagavān gives the discipline of understanding to those who worship Him with loving devotion, the words describing worship “with love” may, according to the syntactic convention cited here, be taken to characterize both the worshipper's loving action and Bhagavān's loving gift. Or the wish may belong to a third person.
-
-<!-- Source PDF p. 11. -->
-
-For the last possibility the text quotes:
-
-यस्य प्रसादे सततं प्रसीदेयुरिमाः प्रजाः ।
-स रामो वानरेन्द्रस्य प्रसादमभिकाङ्क्षते ॥
-
-*Rāma, by whose favour these people might continually prosper, nevertheless desires the favour of the king of the monkeys.*
-
-Here the one who desires the excellence of the other may be someone other than either principal person—for example Lakṣmaṇa or an eminent sage. The purpose of citing the verse is to show that the wish in the definition does not have to be limited to the receiver of the excellence or the contributor to it.
-
-One might object that the definition, as explained so far, speaks of the sentient being's belonging to the Lord, and leaves the insentient outside the relation. To dispel that misconception the text explains in the next five statements that the required excellence is governed by the capacity of the thing itself. *That excellence must be in accordance with the thing's capacity.* It is enough that the thing be capable of contributing excellence; it need not possess the intelligence to feel pleasure or to intend it. If a *śeṣa* is an insentient substance, its incapacity to experience pleasure does not destroy its *śeṣatva*. The relevant capacity is the ability to contribute excellence.
-
-A hired servant, for instance, may serve us while he is being paid. That relation is conditional on a wage and not an unvarying consequence of his essential nature. The excellence contributed is acquired through an external qualification; therefore such a servant is not our *śeṣa* in the essential sense under discussion. Our relation to the Supreme Lord is altogether different. As it is said:
-
-दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः।
-
-*By their very nature all selves are servants of the Supreme Self.*
-
-Here the dependence and the capacity to contribute excellence arise from what we are. Therefore the Lord is our *śeṣin* and we are His *śeṣas*. The same argument includes the whole insentient world: it too contributes to His excellence, and everything is consequently His *śeṣa*. The next statement explains the respective manner in which the sentient and the insentient contribute to Him.
-
-<!-- Source PDF p. 12. -->
-
-The Tamil words state, in sense: when one considers what excellence the individual soul may contribute to the Supreme Lord, the ability to contribute by being His body and in other such ways is common both to the soul and to insentient matter. Scripture teaches that all the sentient and insentient things form the body of Śrī Hari. Both are therefore inseparably related to Him as attributes or modes, and each has the capacity to contribute to His glory through that relation.
-
-But does not the conscious soul contribute something distinct from the insentient? Does consciousness allow an excellence unlike the simple way in which inert matter adorns the Lord? The text answers that it does. Through its own conscious activity and service, the individual becomes the occasion for the Lord's enjoyment of the delight of divine play and the delight of experiencing service. That is an excellence unique to the sentient being.
-
-चेतनातिशयाधाने अचेतनाद्विशेषः।
-
-*In contributing an excellence, the sentient being differs from the insentient.*
-
-The distinctive contribution of this individual, unlike that of an insentient thing, is made *through consciousness*. The reference is to his deliberate activity, his *kaiṅkarya*. This capacity is peculiar to the conscious being. It does not mean, however, that every conscious action automatically constitutes pleasing service. If that were so, the conduct of an unbeliever who acts according to his own wishes would have the same distinction as devoted service. We must therefore distinguish different ways in which a conscious being contributes to the Lord.
-
-<!-- Source PDF p. 13. -->
-
-Suppose the transgressor acts in a manner contrary to the injunctions of scripture. The Lord, being the ruler who administers punishment, may derive the delight of His governing play from the just chastisement of such conduct. In that respect even the wrongdoer's activity may contribute something to divine play, although it is not the service pleasing to Him. If we refused to recognize even this contribution, we would wrongly deny *śeṣatva* to the one who acts against scripture. Conversely, if every contribution were counted as conscious service, we would lose the distinction between service and disobedience. Further, the eternally free and the liberated, who are not subject to the same disciplinary restrictions as the bound, would be excluded by a definition framed only in terms of scripturally enjoined action.
-
-The contribution of excellence therefore differs according to the spiritual condition of the person. Three statements describe these differences. When this individual acts in a manner prohibited by scripture—that is, when he engages in *adharma*—the Supreme Lord acts as the bearer of the rod of punishment. Such an act may produce only the delight of the Lord's judicial play, and through that alone the transgressor contributes to His excellence. The saying
-
-पापकृत्पापमश्नुते।
-
-*The doer of sin undergoes the fruit of sin*
-
-makes the point: the Lord, as lawgiver and chastiser, causes the offender to experience the appropriate fruit of wrongdoing. This too belongs to the Lord's administration of the world, but it is not an act approved as *kaiṅkarya*.
-
-<!-- Source PDF pp. 14–15. -->
-
-When the individual behaves according to scripture, the result is different. The statement cited is:
-
-शुभे त्वसौ तुष्यति दुष्कृते तु न तुष्यतेऽसौ परमशरीरी।
-
-*When the act is good, that Supreme One, who has all things as His body, is pleased; when it is evil, He is not pleased.*
-
-A scripturally proper action produces the Lord's satisfaction. It is also an occasion for the manifestation of His noble qualities, such as generosity, approachability, mingling freely with the lowly, fatherly affection and compassion. The author's Tamil comparison is that these qualities should not remain like an unmarried maiden without the occasion for which she is fitted: worthy beings give the Lord's virtues an occasion to shine. In this manner Bhagavān Himself praises such persons:
-
-उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।
-आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥
-
-*All these are indeed noble; but the person of knowledge is, in My estimation, My very Self. With his mind joined to Me, he has taken refuge in Me alone as the unsurpassed goal.*
-
-The quoted statement that the Lord rejoices in good deeds occurs in a context which compares the soul's return to the fruits of its former deeds with a fish going against a current. The author's point is that scripturally permitted conduct pleases the Lord and brings His grace, while forbidden conduct displeases Him and brings the consequences of His discipline. A person who obeys the divine command is an object of divine favour; one who breaks it encounters the correction appropriate to disobedience. The phrase *parama-śarīrī* in the earlier quotation makes clear that the one who is pleased or displeased is the Supreme Indweller, not merely the individual soul.
-
-A person whose conduct is in keeping with scripture not only obtains divine grace: he also provides occasion for the manifestation of the Lord's qualities and is praised by Him as generous. The Gītā passage about “all these are noble” should be understood in its own setting. The Lord had described four kinds of worshippers: the distressed person who desires to regain what has been lost, the seeker of new possessions, the seeker of knowledge concerning the self, and the person of knowledge who seeks the Lord Himself and liberation. He first declares the wise devotee especially dear, and then calls all four noble. Each turns to Him for the fulfilment of a desire. Bhagavān regards even a small service rendered to Him as though the giver had bestowed everything upon Him. The wise person, however, sustains his very self through dependence upon the Lord and considers Him alone the unsurpassed goal. Without Him, he has no support for his existence. This is the particular purport of the quoted verse.
-
-<!-- Source PDF p. 16. -->
-
-The exposition now turns to the eternally free (*nityas*), the liberated (*muktas*), and those who have performed surrender (*prapannas*). It has been shown how actions in accordance with scripture can contribute excellence. The service of the eternally free and the liberated has a further distinction: they know directly the Lord's intention and perform service accordingly. Their service becomes supremely enjoyable to Him. So too the works of the accomplished person who has surrendered and is still in this world: insofar as these works obey the Lord's intention learned through scripture, they are enjoyable in the same manner as the service of the eternally free and the liberated.
-
-The relevant passage of the *Stotraratna* says:
-
-प्रहर्षयिष्यामि सनाथजीवितः।
-
-*Having a life blessed with a Lord, I shall bring You joy.*
-
-The worshipper longs to perform service free of the delusions “I am the independent agent,” “This is for my own benefit,” and “I alone enjoy its fruit.” Its object is to bring pleasure to the Lord. The eternally free and liberated act with direct awareness of the divine intention; their acts produce a particular delight in Him and therefore contribute excellence in an exceptional manner. The one who has performed *bhara-nyāsa*, although still learning the divine intention through scripture, also performs service with that same governing purpose. Thus the service of the freed and the service of the surrendered are brought into comparison without confusing the conditions in which they live.
-
-<!-- Source PDF pp. 17–18. -->
-
-The complete *Stotraratna* verse under discussion is:
-
-भवन्तमेवानुचरन्निरन्तरं
-प्रशान्तनिःशेषमनोरथान्तरः ।
-कदाहमैकान्तिकनित्यकिङ्करः
-प्रहर्षयिष्यामि सनाथजीवितः ॥
-
-*When shall I, attending You alone without interruption, all my other longings thoroughly stilled, become Your exclusive, perpetual servant and, my life made blessed by having its Lord, fill You with joy?*
-
-The prayer casts away aspirations for this world and the heavenly worlds. The worshipper asks when he will receive the unconditional attainment of service. *Bhavantam eva* is “You alone”: the One who is fit to be sought and attained, with none other in view. *Nirantaram anucaran* means following Him at all times through the services suited to the several conditions of life, without giving one's heart elsewhere. *Praśānta-niḥśeṣa-manorathāntaraḥ* means that every other desire has been thoroughly quieted by the longing to attain this service. *Aikāntika-nitya-kiṅkaraḥ* means that, because one's mind is devoted to Him alone, one is always His servant and no other's. *Kadā aham* means “When shall I?” *Sanātha-jīvitaḥ* means that the miserable condition of living without acknowledging one's Lord is ended: now one has a Master and a life with its proper support. *Praharṣayiṣyāmi* means “I shall please You by service without any condition.” The governing aim is His joy.
-
-Thus the bound soul acting against scripture contributes to the play of the Lord's administration through its punishment; by scripturally proper action it occasions the manifestation of His compassion and other qualities; the eternally free and liberated serve without egoism or possessiveness and produce the relish of the Lord's enjoyment. These distinctions are exhibited in the cited verse and its discussion.
-
-The Tamil passage next states:
-
-> இப்பிரகாரம் சாஸ்த்ரமுகத்தாலே ஈச்வராபிப்ராயத்தை அறிந்து கைங்கர்யம் பண்ணுகிற க்ருதக்ருத்யனுக்கும் ஸமானம்.
->
-> [Conjectural restoration of the Tamil wording from the Kannada transcription.]
-
-*In this same way it applies also to the person who has accomplished his duty and performs service after learning the Lord's intention through scripture.* The *kṛta-kṛtya* here is the person who has undertaken *bhara-nyāsa*. He learns the divine wish through its commands and prohibitions and performs the approved service. As that service pleases the Lord and is enjoyed by Him, the surrendered person too brings Him an excellence, like the eternally free and liberated. The summary of these several cases is therefore: forbidden action gives rise to His disciplinary play; lawful action gives Him pleasure and occasions His praise; the service of the eternally free and liberated is supremely delightful; and the service of one who has surrendered is also delightful, being governed by His will.
-
-<!-- Source PDF pp. 19–20. -->
-
-The text now differentiates the result for the servant himself. When the bound soul produces only the Lord's disciplinary play through actions contrary to scripture, those very actions end in misfortune for him: hell, a lower birth, and other painful consequences. What seems temporarily agreeable to the doer is opposed to the Lord's intention; he becomes liable to correction for breaking the command and acting against its giver. The Lord's play in administering its fruit must not be mistaken for approval of the offence.
-
-When, however, the soul acts in conformity with His intention, both in bondage and in liberation, the result is different. In the bound state he learns that intention from scripture, because his knowledge is contracted and scripture serves as his eye of knowledge. In liberation he perceives the divine intention directly, because his knowledge is no longer contracted in the former way. Actions following that intention bring forth the Lord's delight in play and enjoyment; they accordingly become acts of service. They also bring the servant the end desired by him: the attainment of service to the Supreme Person. The Lord obtains the delight of His divine play and the experience of service; the soul obtains the fulfilment of its own proper aspiration. Scripture in bondage and direct perception in liberation are distinct means of learning the same divine wish.
-
-The question now is why this service should have the service of Bhagavatas as its limit. Ordinarily a king might resent a servant who turns away from attending him and attends another instead. But the same king takes particular pleasure when his servant cares for the royal child. It is in this manner that service rendered to persons very dear to Bhagavān becomes most pleasing to Bhagavān Himself.
-
-<!-- Source PDF pp. 20–21. -->
-
-The Tamil argument is, in substance:
-
-> ஆனபின்பு சேதனனான இவன் புத்திபூர்வகமாக ஒரு ப்ரவ்ருத்தி பண்ணும்போது, தன் புருஷார்த்தமும் அனுஷங்கிகமாகிலும் புகவேண்டியதாய் வரும்போது, ஈச்வராபிப்ராயவிசேஷமுடையதாக வரவேண்டுகையால், அதற்காக ஈச்வராபிப்ராயத்தை ஆராய்ந்தவிடத்தில் பாகவத கைங்கர்யம் அவனுக்கு ஸர்வத்திலும் அபிமதமாயிருந்தது.
->
-> [Conjectural restoration of several Tamil words from the Kannada transcription.]
-
-*After this, when the conscious being deliberately acts, and his own human end must enter into the action, at least incidentally, the action must conform to the Lord's particular wish. Examining that wish, one finds that service to Bhagavatas is, above all, dear to Him.*
-
-The phrase “one's own human end” does not mean that one's own gain should displace the Lord's satisfaction. Rather, when a deliberate act has a result for the doer, the result must arise in a way agreeable to Bhagavān. It is therefore necessary to inquire into His special intention. Of all the things that might be done, the service of those whom He loves is particularly dear to Him. It may also be understood that, among the many things agreeable to Him, this is a principal one. He has specially endowed human beings with intelligence; their activities ought therefore to accord with the duties of scripture and the divine intention. When one investigates that intention properly, one finds that Bhagavata-service is particularly welcome. The author now adduces many scriptural proofs.
-
-<!-- Source PDF pp. 21–22. -->
-
-The first two citations are:
-
-आराधनानां सर्वेषां विष्णोराराधनं परम् ।
-तस्मात् परतरं प्रोक्तं तदीयाराधनं परम् ॥
-
-[Conjectural restoration: the scanned Sanskrit is damaged, but the two-clause sense is clear.]
-
-*Among all kinds of worship, worship of Viṣṇu is supreme. Higher even than that is said to be worship of those who belong to Him.*
-
-मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत् ।
-तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः ॥
-
-*My love is exceedingly great for the devotees of My devotees. Hence those who are devoted to My devotees are particularly worthy of honour.*
-
-The first text says that worship of Viṣṇu excels the other kinds of worship, yet worship of the foremost Bhagavatas excels even direct worship of Him. The second goes further: the Lord's love reaches even the worshippers of His worshippers. It follows that ministering to such beloved persons is especially pleasing to Him. As He is pleased with one who worships Him, still more with one who worships Him with devotion, and most especially with His own devotees, the honour paid to such people affords Him particular satisfaction. The first citation established the eminence of Bhagavata-service; the second points to the distinctive service of the devotees of Bhagavatas.
-
-The third citation supplies marks by which a true devotee may be known. In its successive verses it reads:
-
-मद्भक्तजनवात्सल्यं पूजायां चानुमोदनम् ।
-मत्कथाश्रवणे भक्तिः स्वरनेत्राङ्गविक्रिया ॥
-स्वयमाराधने यत्नो ममार्थे दम्भवर्जनम् ।
-ममानुस्मरणं नित्यं यच्च मां नोपजीवति ॥
-भक्तिरष्टविधा ह्येषा यस्मिन्म्लेच्छेऽपि वर्तते ।
-स विप्रेन्द्रो मुनिः श्रीमान् स यतिः स च पण्डितः ॥
-तस्मै देयं ततो ग्राह्यं स च पूज्यो यथा ह्यहम् ॥
-
-[The transcription of this long citation has been normalized where the printed OCR is visibly broken; check the printed original for textual variants.]
-
-<!-- Source PDF pp. 23–24. -->
-
-The eight marks of devotion are explained one after the other. (1) *Mad-bhakta-jana-vātsalyam* is affectionate regard for the people devoted to Me. (2) *Pūjāyāṃ cānumodanam* is rejoicing in the worship others offer to Me; it can also mean rejoicing in the worship of My devotees. Because the connective *ca* is present, the commentator finds it reasonable to include the worship of devotees as well. (3) *Mat-kathā-śravaṇe bhaktiḥ* is loving attachment to hearing the accounts of My divine deeds. (4) *Svara-netrāṅga-vikriyā* is the alteration of voice, eyes and body through devotion. The voice becomes choked; the eyes are filled with tears of bliss; the limbs experience horripilation. Such states are described in the devotional testimony about a trembling, choked voice, tears and the hair standing on end while contemplating the pair of the Lord's lotus feet.
-
-(5) *Svayam ārādhane yatnaḥ* is one's own endeavour to worship Me. (6) *Mamārthe dambha-varjanam* is abandoning ostentation in acts undertaken for My sake. (7) *Mama anusmaraṇaṃ nityam* is daily, or continual, remembrance of Me. (8) *Yac ca māṃ nopajīvati* is not using Me to seek rewards other than the supreme goal. This eightfold devotion may be present even in a person called a *mleccha*. If it is, he is to be regarded as equal to a foremost Brahmin, a reflective sage, one rich in knowledge, a self-controlled renunciant and a learned person. The words do not make him eligible to perform every Vedic act; rather, they establish his spiritual eminence and the honour that is his due.
-
-*To him one should give; from him one should receive; and he should be revered as I Myself am revered.* The giving and receiving require their proper limits. Since receiving wealth from him can be restricted, the commentator takes “receive” here principally to refer to receiving knowledge, especially where it dispels doubt. Instruction in matters reserved by the rules of initiation is not thereby made indiscriminately permissible. He cites the example of Vidura: though possessed of knowledge of Brahman, Vidura taught Dhṛtarāṣṭra ethical instruction and arranged for Sanatsujāta to expound the knowledge of Brahman. The example distinguishes reverence for a wise person from the separate qualifications governing particular kinds of teaching.
-
-The quotation has thus established both affection for Bhagavatas and their worship, and it declares that even a devotee born in a socially disadvantaged community is worthy of great honour. Some of the revered Āḻvārs were not born in the Brahmin community; nevertheless, as manifestations of the eternal attendants and repositories of supreme knowledge, they are rightly honoured in the succession of teachers.
-
-A fourth citation defines the Lord's devotee:
-
-अनन्यदेवता भक्ताः ये मद्भक्तजनप्रियाः ।
-मामेव शरणं प्राप्तास्ते मद्भक्ताः प्रकीर्तिताः ॥
-
-*Those who are not devoted to other deities, who cherish the people devoted to Me, and who have sought refuge in Me alone are proclaimed My devotees.*
-
-The several marks are explained separately: one has no devotion to another deity as supreme; one is dear to My devotees and dear toward them; and one has taken refuge in Me alone. Such people are celebrated as My own devotees. Since love for the Lord's devotees is explicitly one of the marks, service to devotees is shown to be welcome to Him. It also shows that a person without worship of another deity, but with special regard for the Lord's devotees, is appropriately described as His devotee.
-
-<!-- Source PDF pp. 25–26. -->
-
-The fifth testimony speaks of the Lord's Varāha form:
-
-तस्य यज्ञवराहस्य विष्णोरमिततेजसः ।
-प्रणामं येऽपि कुर्वन्ति तेषामपि नमो नमः ॥
-
-*Again and again salutations even to those who make obeisance to Viṣṇu, the immeasurably radiant Sacrificial Boar.*
-
-Here *tasya* indicates the well-known Lord; *yajña-varāhasya* is the Varāha incarnation, whose divine form is the embodiment of sacrifice; *amita-tejasaḥ* describes His immeasurable radiance; and *pranāmaṃ ye'pi kurvanti* refers even to people who merely bow before Him. To such devotees, says the testimony, repeated salutations are fitting. Bhagavatas, no less than the Lord whom they adore, are thus presented as worthy of reverence.
-
-The explanation of the Varāha form cites the *Viṣṇupurāṇa*: the Vedas are in His feet, the sacrificial post is in His body, sacrifices are in His teeth, the sacrificial fires and rites are in other limbs, and the sacred darbha is in His hair. “O Lord, You Yourself are the Person who is sacrifice.” The *Bhāgavata* develops the same imagery at greater length.
-
-The sixth testimony says that by taking refuge with someone who has taken refuge in Him, and by serving the one who serves such a devotee, people in this world are purified of every sin. The citation is badly damaged, but the concluding words are discernible as “in this world people are purified of all sins.” The commentator explains the chain: one devotee seeks shelter with Bhagavān; another seeks shelter with that devotee; a third serves that second devotee. Through this continuing succession of Bhagavata association they become purifiers. In a related maxim, merely seeing a holy person purifies, while bathing in sacred waters purifies only after a long period. Consideration of these and the preceding authorities establishes the conclusion.
-
-The Tamil explanation compares the matter to the pampering of a royal child:
-
-> ராஜகுமாரோபலாளனம்போலே பாகவத கைங்கர்யம் பகவானுக்கு அபிமதமாயிருக்கையாலே, சேஷபூதனான இவன் செய்யும் கிஞ்சித்கார்யங்களில் பாகவத கைங்கர்யம் ப்ரதானமாயிற்று.
->
-> [Conjectural restoration from the Kannada-script Tamil.]
-
-*Just as the tender care of a prince is dear to the king, so, because service to Bhagavatas is dear to Bhagavān, it becomes principal among the small services rendered by this soul which belongs to Him.* The soul may perform many forms of service, but Bhagavata-service has this pre-eminent place on account of its being especially pleasing to the universal *śeṣin*, the Lord of Śrī. Just as daily and occasional Vedic rites directed to Agni or Āditya ultimately worship the Lord who is their inner ruler, service to Bhagavatas is also, by virtue of His being their inner ruler, service to Bhagavān. It is dear to Him for precisely that reason, as well as because of His special affection for the devotees.
-
-A question remains: if the surrendered person belongs exclusively to Bhagavān and to no other independently, does worshipping Bhagavatas infringe that exclusive relation? The next section answers that it does not.
-
-<!-- Source PDF pp. 27–28. -->
-
-**Bhagavata-service is itself worship of Bhagavān.**
-
-The passage begins with a scriptural text to the effect:
-
-ये यजन्ति पितॄन् देवान् ब्राह्मणान् सहुताशनान् ।
-सर्वभूतान्तरात्मानं विष्णुमेव यजन्ति ते ॥
-
-[Restored from a substantially damaged reading; a different recension is discussed below.]
-
-*Those who worship the ancestors, the deities, and Brahmins along with the sacrificial fire thereby worship Viṣṇu Himself, the indwelling Self of all beings.*
-
-Here worship may be directed externally to the ancestors, gods, and Brahmins who perform sacrificial rites through the fire; but its ultimate recipient is the Lord dwelling as their inner Self. The argument is not that one may treat any other deity as independently supreme. It is that, when the object is understood according to the relation of body and indwelling Self, the Lord Himself is worshipped as the One having that object for His body. When a Bhagavata is served, Bhagavān, the soul within that Bhagavata, is the ultimate recipient of the service.
-
-The commentator records that a printed Kumbakonam edition contains a variant of the cited verse. In it one reads of offering worship through act, mind, and speech to the ancestors, gods, gurus and others, including cows, twice-born persons, father and mother, and thereby worshipping Viṣṇu. Although the readings differ considerably, he says, their underlying intention is the same. He deplores the arbitrary invention of textual variants by persons relying on their own poetic ability. The variation is reported here as a textual fact, not silently harmonized.
-
-The Bhagavadgītā says:
-
-यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति ।
-तस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम् ॥
-
-*Whatever divine form a worshipper desires to revere with faith, I make that person's faith in that very form firm.*
-
-The Lord is pleased through offerings made in fire, and through honour paid to Brahmins, insofar as these rightly reach Him. The *Bhāgavata* adds that the Lord, the enjoyer of all sacrifices, is more pleased with offerings presented at the mouth of a Brahmin than with those offered at the mouth of the fire. This is adduced to emphasize the significance of offering honour to the persons whom He indwells.
-
-A distinction must nonetheless be made. The Gītā also says:
-
-येऽप्यन्यदेवताभक्ता यजन्ते श्रद्धयान्विताः ।
-तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ॥
-अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।
-न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते ॥
-
-*Even those devoted to other deities, worshipping with faith, worship Me alone, O son of Kuntī, but not in the prescribed manner. For I am the enjoyer and master of every sacrifice. Because they do not know Me in truth, they fall from the proper result.*
-
-<!-- Source PDF pp. 29–30. -->
-
-Those who worship another deity as though that deity were independent and supreme do not know the Lord's true status. Their worship ultimately reaches Him as the indwelling Lord, yet their mistaken understanding and manner of worship do not secure the intended supreme fruit. Bhagavata worship is not of that kind. It honours persons most beloved to Bhagavān, with knowledge that He is their indwelling Self. Therefore this worship especially pleases Him.
-
-The following Gītā verse establishes His affection for the exclusive devotee:
-
-तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
-प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥
-
-*Of those, the person of knowledge, always united with Me and possessed of single-minded devotion, is distinguished. I am exceedingly dear to him, and he is exceedingly dear to Me.*
-
-*Teṣām*—among the four kinds of devotee mentioned earlier. The wise one is *nitya-yukta*, united with the Lord both on the path and in the attained state. He is *eka-bhakti*, devoted to Him alone, like Prahlāda. Because of this he is distinguished and exceedingly dear to the Lord. *Aham … priyo' tyartham* signifies that the all-knowing and all-powerful Lord is dear to such a devotee beyond measure; *sa ca mama priyaḥ* signifies that the devotee is likewise immeasurably dear to Him. If one considers the Lord, the substantive in relation to His modes, as one whose love binds Him to such a *paramaikāntin*, one understands His further declaration:
-
-ज्ञानी त्वात्मैव मे मतम्।
-
-*In My estimation the wise devotee is My very Self.*
-
-As the wise devotee cannot maintain his own being apart from Bhagavān and consequently regards Him as his Self, so the Lord speaks, in the language of affection, as though He cannot abide apart from that devotee and therefore regards the devotee as His own Self. Consequently, when the foremost Bhagavata is served, the Lord, who has him as His body and dwells within him, considers that service as done to Himself and rejoices. This is the force of the Tamil expression that service to a Bhagavata is regarded as offered to the Lord who is his inner ruler.
-
-The Gītā's next words, “for he has taken refuge in Me alone as the unsurpassed goal,” explain why the wise devotee is treated in this singular manner: he has no separate support for his existence. Bhagavān, speaking in His affection, regards Himself as similarly unable to be without that devotee. The passage does not teach literal mutual dependence in the same respect as the soul's metaphysical dependence; it describes the Lord's overflowing affection and how that affection makes service to the devotee pleasing to Him.
-
-<!-- Source PDF pp. 31–32. -->
-
-The *Yatīndramata-dīpikā* distinguishes a merely exclusive worshipper (*ekāntin*) from the fully exclusive (*paramaikāntin*). One may seek other limited fruits together with liberation, whereas the fully exclusive person seeks nothing from the Lord apart from devotion, knowledge and the supreme end in Him. When Bhagavān is called the *prakārin*, the substantive, the soul is understood as an inseparable mode or qualification (*apṛthak-siddha-viśeṣaṇa*) of Him. The *Rāmāyaṇa* gives touching illustrations of this intimate relation.
-
-Lakṣmaṇa declares to Rāma:
-
-न च सीता त्वया हीना न चाहमपि राघव ।
-मुहूर्तमपि जीवावो जलान्मत्स्याविवोद्धृतौ ॥
-
-*Neither Sītā apart from You nor I apart from You, O Rāghava, could live even for a moment; we would be like fish taken out of water.*
-
-Sītā and Lakṣmaṇa are inseparably dependent on Rāma, and cannot subsist apart from Him. Similarly, in the discourse involving Sugrīva, the insistence on being the servant of the Lord of the world expresses exclusive belonging to Him, and the dependence of one's continued existence and strength upon Him. When Rāma asks what use Sītā herself would have for Him if Sugrīva were to suffer calamity, the text draws out how dear the protection of the wise devotee is to Him. These examples elucidate “the wise devotee is My Self.”
-
-As the Lord takes the devotee to be His own very Self in this language of love, He accepts service directed to that devotee as service to Himself and rejoices. Earlier it was shown that belonging to, and serving, the Bhagavata is agreeable to Bhagavān not only indirectly, but also directly. The text now differentiates those two relations more carefully:
-
-यथा भागवते शेषत्वं सद्वारकाद्वारभेदेन द्विविधं तथा भागवते कैङ्कर्यमपि द्विविधम्।
-
-*Just as the relation of being the Bhagavata's śeṣa is of two sorts—mediated and unmediated—so service to the Bhagavata is also of two sorts.*
-
-It is not merely that Bhagavata-*śeṣatva* and Bhagavata-*kaiṅkarya* are dear to the universal *śeṣin*. The very relation of being the Bhagavata's servant can also arise through Bhagavān as intermediary. Thus the service has both a direct mode, in which it is immediately rendered to the devotee, and a mediated mode, in which it is offered through the Lord who possesses that devotee as His body. The next lines develop the distinction, and a verse beginning *nityaṃ śriyā* is introduced to make the conclusion clear. The Lord's *śeṣitva* over us is intrinsic and unmediated, as the declaration “all selves are naturally servants” establishes; a mediated relation is also present through His foremost devotees.
-
-<!-- Source PDF pp. 33–34. -->
-
-The author's verse is:
-
-नित्यं श्रिया समेतस्य भक्तैरात्मवतस्तथा ।
-सद्वारकं च स्वाशेषित्वं परमात्मनः ॥
-
-[Reading uncertain: the middle and final words of the printed kārikā are damaged; its explanation makes the following meaning clear.]
-
-*The Supreme Lord is always accompanied by Śrī, and His devotees are like His very Self. Thus His relation as śeṣin is both unmediated and mediated through those whom He loves.*
-
-*Nityam* means always; *śriyā sametasya* means united with Lakṣmī and never apart from her; *bhaktaiḥ* indicates the foremost Bhagavatas; *sadā* is at all times; *ātmavataḥ* describes the Supreme as one who has the devotees as His very Self, or possesses them in the distinctive manner expressed by the language of affection. In respect of this Supreme Self, *śeṣitvam* is the condition of being the master; it is present directly and also *sad-vārakam*, through an intermediary—the great devotees.
-
-The authorities say that the Lord's two realms, the world of play and the eternal realm, are dependent upon both Him and His divine consort; and that a single lordship pertains to both Lakṣmī and Nārāyaṇa. Just as, accordingly, the individual is directly dependent on the Supreme Lord and indirectly dependent upon Him in relation to Śrī, so Bhagavān's lordship may be described as direct and as exercised through His devotees. A house directly belongs to Devadatta, yet it is appropriately said to belong, through Devadatta, also to his wife and children. The second ownership is not independent of the first, nor is it fictitious. In the same way it is entirely fitting that Bhagavān should direct His own dependent servants toward His beloved devotees.
-
-There are also other ways of construing the verse. “Always united with Śrī” can describe the Lord whose single lordship is shared in the proper sense by the divine couple; “together with devotees who are His Self” can describe the further mediated relation. Alternatively the entire statement can be taken to say that the Lord, always united with Lakṣmī and accompanied by His devotees, exercises unmediated and mediated lordship over wise souls who are like His Self. The variation in wording—Śrī is simply said to be united with Him, while the devotees are described as His Self—suggests the special intimacy of His regard for the great Bhagavatas. This implication is illustrated by the *Rāmāyaṇa*.
-
-अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम् ।
-न हि प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः ॥
-
-*I might even give up life, or You, Sītā, together with Lakṣmaṇa; but I will not abandon a promise that I have made, especially one given to Brahmins.*
-
-The verse is replete with meaning. Rāma would give up even His dearest life rather than break a solemn undertaking. Since Brahmins are as dear as His life, protecting the vow given to them preserves what He regards as His very identity. Sītā is dearer to Him even than life—“dearer than life”—yet He says He would give up even her. Lakṣmaṇa is dearer to Him even than a spouse; one may find wives or relatives in different lands, but not an own brother equal to him. Yet even these are mentioned as relinquishable rather than the truth of His undertaking. The especially beloved object here is the promise made to Brahmins. The text uses this order of comparison to show the Lord's profound regard for those whom He has undertaken to protect.
-
-<!-- Source PDF pp. 35–36. -->
-
-**Worldly examples and authoritative evidence that belonging to the Lord extends to belonging to Bhagavatas.**
-
-The objection returns in another form. The surrendered soul belongs to the Lord of Śrī without any limiting condition, but it belongs to a Bhagavata only in a qualified manner. How, then, can this second belonging be treated as the necessary extension of the first? The author replies through a familiar worldly example. A king, being independent and free in his enjoyment of play, can take the ornaments and flower-garlands he is wearing and put them around the necks of his attendants, elephants and horses, for his own pleasure. The same possessions which he first wore on himself become ornaments of his dependants by his will.
-
-Here the ornaments and garlands stand for surrendered souls; the royal attendants, elephants and horses stand for the Lord's foremost devotees; and the king stands for the Lord of Śrī. That Bhagavān should appoint souls who belong to Him to serve His Bhagavatas is as fitting as the king's act. Although the soul is sentient and a garland insentient, this does not weaken the comparison at the point under consideration: the surrendered soul is entirely dependent upon Bhagavān and available for the employment He desires. The phrase “placing them” emphasizes that dependence. The author next grounds the principle in the hymns of the Āḻvārs and in the Purāṇas.
-
-A line from the *Amalanātipirān* is quoted:
-
-> அடியார்க்கு என்னை ஆட்படுத்த விமலன் …
->
-> *The stainless Lord who placed me in the service of His servants …*
-
-The complete hymn addressed to the Lord of Śrīraṅgam speaks of that stainless First Cause, the Lord of the eternal realm and of the lovely hill of Veṅkaṭa, whose two lotus feet have entered the singer's eyes. The commentator explains the words one by one. *Amalan* means one wholly without evil qualities; *ātipirān* means the First Benefactor, who is the cause of the universe and confers incomparable good upon all conscious beings. *Aḍiyārkku ennai āṭpaṭutta* means “He who caused me to belong to His servants”; *vimalan* is the One who shines through the greatness of His protecting grace. The hymn also calls Him Lord of the eternal realm, of the fragrant groves surrounding Tiruveṅkaṭam, and of the seven-walled sacred city of Śrīraṅgam. By His uncaused compassion, the devotee who thought himself unworthy to behold the Supreme Master now beholds His incomparable lotus feet. That sight is an act of grace befitting the relation between the compassionate Lord and the servant who has no other refuge. Above all, the hymn explicitly celebrates the Lord's act of making the singer the servant of His servants.
-
-<!-- Source PDF p. 37. -->
-
-A second proof is Nārada's declaration:
-
-नारदोऽहमनुप्राप्तस्त्वद्दर्शनकुतूहलात् ।
-प्रभवो भगवद्भक्ता मादृशां सततं द्विज ॥
-
-*I am Nārada, come here out of eagerness to see you. O Brahmin, the devotees of Bhagavān are always masters of persons such as myself.*
-
-Nārada explains, *ahaṃ nāradaḥ*: “I, Nārada”; *he dvija*: “O Brahmin”; *tvat-darśana-kutūhalāt anuprāptaḥ*: “I have come because I longed to see you.” The reason is that *bhagavad-bhaktāḥ*, the intimate devotees of the Lord, are *prabhavaḥ*, masters, *satataṃ*, always, of *mādṛśām*, people such as ourselves who have complete faith in the devotees. Thus the sage explicitly acknowledges himself a servant of the foremost Bhagavatas. In the hymn, too, the Lord is described as the master of the eternally free, the Lord of the eternal realm, and the One dwelling in the realm of play. The singer regards the vision of His feet as the Lord's gratuitous gift and his own highest fortune.
-
-<!-- Source PDF pp. 38–39. -->
-
-Why does Nārada say “always,” when the relation of service to an earthly Bhagavata may seem to exist only while the two dwell here? The teacher's own verse also used “always.” Bhagavatas ought not to be regarded merely as ordinary humans. They may be manifestations of the Lord or of the eternally free; and at the close of their bodily lives liberation is attained. In that sense their excellence and the relationship continue. More fundamentally, the soul's belonging to Bhagavān is essential, not a temporary qualification. “All selves are by nature servants of the Supreme Self” does not speak of a relationship produced by a passing condition. Once belonging to Bhagavān is understood as essential, belonging to those who are His own is established in the appropriate essential relation as well.
-
-Another Āḻvār passage says, in sense:
-
-> மற்றோர் தெய்வம் உளதென்றிருப்பாரோடு ஒத்திலேன்; உற்றதும் உன்னடியார்க்கடிமை.
->
-> [Conjectural restoration from the Kannada transcription; compare the transmitted Tamil hymn.]
->
-> *I have no fellowship with those who maintain that there is another supreme deity. What I have chosen with devotion is servitude to Your servants.*
-
-This hymn has already been explained in the chapter concerning the reality of the Supreme Deity. It establishes that the Lord's exclusive servant extends his service to those who belong to Him. The present text invokes it once more: because the surrendered soul is completely dependent upon Śrīpati and therefore eligible to be employed as He wishes, its intrinsic relationship of belonging to Bhagavān has come to extend to belonging to Bhagavatas. “In the manner proper to its nature as a self” is the crucial qualification. The author does not introduce a merely contractual or episodic service. He speaks of a connection grounded in the soul's very identity as His dependent servant.
-
-The preceding authorities establish the conclusion through the soul's nature and the Lord's sovereign will. The next discussion establishes the same conclusion also through knowledge of the qualities of the Lord and of the devotees. Nārada's phrase “devotees of Bhagavān are masters of people such as myself” will be read in this second way.
-
-<!-- Source PDF pp. 40–41. -->
-
-The Tamil exposition says that Bhagavata-*śeṣatva* arises, first, from one's essential nature and, second, by one's own wish founded upon knowledge of the great qualities of the Bhagavatas. The words *bhagavad-bhaktāḥ* and *mādṛśām* in Nārada's verse indicate both sides. The Lord may employ one, by His own will, as a servant of His devotees because one is intrinsically His servant. One may also, seeing their excellent qualities, willingly accept being their servant. Those qualities are chiefly knowledge, devotion, and detachment.
-
-For the second ground, the *Rāmāyaṇa* supplies Lakṣmaṇa's testimony:
-
-अहमस्यावरो भ्राता गुणैर्दास्यमुपागतः ।
-कृतज्ञस्य बहुज्ञस्य लक्ष्मणो नाम नामतः ॥
-सुखार्हस्य महार्हस्य सर्वभूतहितात्मनः ।
-ऐश्वर्येण च हीनस्य वनवासाश्रितस्य च ॥
-
-*I am his younger brother, but by reason of his virtues I have entered his service. Lakṣmaṇa is my name: I serve one who remembers a kindness, values it greatly, deserves happiness and the highest honour, and is devoted to the welfare of all beings—whether He possesses royal splendour or has lost it and lives in the forest.*
-
-“I am His younger brother” states the relation of birth, but “I have entered His service because of His qualities” states the deeper motive. What are those qualities? Rāma remembers even the slightest good done to Him and is satisfied by it. He reckons a little benefit as though it were very great. He wishes good to every being. Knowledge of such virtues makes service to Him a delight voluntarily accepted by Lakṣmaṇa. The name *Lakṣmaṇa* is also expounded as indicating the wealth of service. This service is not confined to one time, place or circumstance: when Rāma enjoys royal prosperity, when He is deprived of kingship, and when He is living in the forest, Lakṣmaṇa's wish to serve is unchanged. He freely elects the same servitude under all conditions.
-
-Does dependence of this sort bring misery? Not when it is willingly undertaken out of admiration and love. Unwilling subjection, like the condition lamented by Sītā in Aśokavana, is a different matter. One may then cry, “Fie upon subjection to another!” Lakṣmaṇa's dependence upon Rāma is not such a condition; it is his supreme good.
-
-<!-- Source PDF p. 42. -->
-
-Lakṣmaṇa also speaks of his dependence as inherent in his nature:
-
-सीतासमक्षं काकुत्स्थमिदं वचनमब्रवीत् ।
-परवानस्मि काकुत्स्थ त्वयि वर्षशतं स्थिते ॥
-
-[Restoration uncertain in the second line; the printed discussion clearly explains “I am dependent upon You” and “for a hundred years.”]
-
-When Rāma asked him to construct a pleasant dwelling in a beautiful place with water and shade, He granted Lakṣmaṇa freedom to select it. This recalled to Lakṣmaṇa an earlier occasion when, at the departure to the forest, Rāma had commanded him to remain at Ayodhyā and he had disregarded the command in his desire to accompany Him. Remembering how that act overlooked his own essential dependence, he now declares before Sītā, who is the mediatrix of grace, “I am dependent upon You. Command me to make the dwelling in the place You prefer. I shall serve You always.” “For a hundred years” indicates constancy throughout time.
-
-The commentator points out the meaning of the Dvayamantra implicit in the scene. Lakṣmaṇa stands with joined palms, suggesting surrender (*bhara-nyāsa*); he speaks in the presence of Sītā, suggesting the meaning of the word *śrīmat*; he asks Rāma to command him—“Tell me to do it”—suggesting the servant's obligation to perform divine service. Thus Lakṣmaṇa declares both an essential dependence and a dependence founded in Rāma's qualities. In exactly the same two ways the surrendered soul can belong to an exalted Bhagavata: by virtue of its own essential relation to the Lord and through its voluntary recognition of the Bhagavata's virtues.
-
-<!-- Source PDF pp. 43–44. -->
-
-**A Bhagavata's right to employ the person who belongs to him.** The exposition next adduces Periyāḻvār, who was also an expounder of the Kalpasūtra. His words mean that devotees who recite the names of Bhagavān are competent even to buy and sell those of us who belong to them. The point is not merely an extravagant comparison. In an ordinary sale, a thief cannot sell what he has stolen: it is not his property, and the sale is invalid. In the case of Bhagavata-*śeṣatva*, however, the devotees have a genuine claim upon the service of those who belong to them. Therefore the image of buying and selling is appropriate.
-
-[The following is a conjectural Tamil reconstruction from the Kannada transcription; the damaged first lines, especially their words concerning the measure and sale of grain, require checking against an edition of Periyāḻvār's *Tirumoḻi*.]
-
-காசும் ... நெற்கிலும் கரவாது ... சோறிட்டு
-தேசவார்த்தை படைக்கும் வண்கையினார்கள் வாழ் திருக்கோட்டியூர்;
-கேசவா! புருடோத்தமா! கிளர் சோதியாய்! குறளா! என்று
-பேசுவார் அடியார்கள் எம் தம்மை விற்கவும் பெறுவார்களே.
-
-*In Tirukkōṭṭiyūr, where generous people live who, even when grain has to be sold in small measures for money, do not hoard what they might need tomorrow, but provide food and win honour for their town, the servants who cry ‘O Keśava! O Puruṣottama! O radiant One! O Vāmana!’ are entitled to sell and purchase even us.*
-
-When the price of grain is low and it is sold by the handful, these people do not refuse food out of anxiety for their future. They feed guests without expectation of anything in return. They do so both because hospitality is enjoined and because they understand all to belong to Bhagavān's dominion; compassion for the destitute also moves them. Their generous hands make their town renowned. They regard life in such a town as itself a blessing. The names Keśava, Puruṣottama, the resplendent Lord, and the dwarf Vāmana, are uttered by Bhagavān's servants. Such servants, says the Āḻvār, can dispose of us by purchase or sale: we are their *śeṣas*, and they are competent to employ us according to their will.
-
-Deśika expresses the same conception in the eighteenth verse of his *Yatirājasaptati* and indicates that the teaching has been received through Yatirāja:
-
-अभिगम्य सम्यगनघाः सुमेधसः
-यतिचक्रवर्तिपदपद्मपत्तनम् ।
-हरिभक्तदास्यरसिकाः परस्परं
-क्रयविक्रयार्हदशया समिन्धते ॥१८॥
-
-*The pure and intelligent, having duly approached the city of the lotus feet of the sovereign among ascetics, delight in being servants of Hari's devotees. They shine in a condition in which each may be bought or sold by the other.*
-
-Those who take refuge in Rāmānuja's lotus feet become unstained by sin and acquire excellent understanding. They recognize as their own nature the sweetness of serving the Lord's servants; their relation to one another is therefore described in the language of purchase and sale. Periyāḻvār's testimony is cited with particular respect. He did not receive the knowledge of Bhagavān's qualities merely by studying at a teacher's feet; the Lord of Śrī granted him the intelligence and comprehensive knowledge needed for his task. As an expositor of the Kalpasūtra he also understood the dependence of subordinate rites on principal rites, the nature of a subordinate's relation to his principal, and the rules concerning the purchase of Soma. He was therefore no stranger to the exact meaning of purchase and sale. Just as the Kalpasūtra carefully states every detail of obligatory and occasional ritual acts, so his *Periyāḻvār Tirumoḻi* has its own orderly treatment of Śrī Kṛṣṇa's deeds, from the beginning of His descent at Mathurā to the close of the avatāra. The Āḻvār's words are consequently to be treated with the highest respect.
-
-<!-- Source PDF pp. 45–46. -->
-
-**Where this meaning appears in the Mūlamantra.** A surrendered person who belongs to the Bhagavatas is under their direction: they may employ him as they would their own house, field, or precious possessions. There is, however, an important distinction between such servitude and the soul's servitude to God. Bhagavatas who have surrendered are servants *of one another*. Their *śeṣatva* is reciprocal. The Lord, by contrast, is never a *śeṣa* of us in the same manner that we are His; we always belong to Him.
-
-If this is such an important teaching, where is it contained in the principal mantra? The exposition answers: in the significance of its middle word, *namaḥ*. “Not for me” excludes my own independent enjoyment or use as the end of the service performed by me. All such service belongs to Śrīman Nārāyaṇa alone. Because I am thus wholly dependent upon Him, He has freedom to employ me according to His wish. Bhagavatas are especially dear to Him; consequently it accords with His wish that one who belongs to Him should also serve them. This is the purport of Bhagavata-*śeṣatva* implicit in *namaḥ*.
-
-An objection remains: even if service to Bhagavatas is established from scripture and the Mūlamantra, a supremely faithful wife performs the service of her husband alone. Similarly, should not the surrendered soul offer the service that arises from its dependence solely to Bhagavān? What command can make service to another compulsory? The answer explains the necessary relation between *śeṣatva* and *kaiṅkarya*. To be a *śeṣa* is to stand as a servant. The function of a servant is service. Service is therefore not an accidental addition to one's essential relation, but its proper activity. The exposition says that the same dependence upon the Lord exists in two ways: immediately, without an intermediary (*advāraka*), and mediately, by way of His devotees (*sadvāraka*). So too its activity, *kaiṅkarya*, exists in both ways. Service offered to His devotees is itself a form of service offered to Him; there is no second ultimate object of dependence or independent end here.
-
-<!-- Source PDF pp. 47–48. -->
-
-**The limit of service and a doubt concerning exclusive devotion.** Therefore, according to one's own ability, one should not let the performance of service stop short of the limit that gives it its full realization, namely service to Bhagavatas. The commentator compares this to good agricultural land. One does not abandon an excellent field to become an overgrown wilderness. If weeds are left in a field that has been sown with good seed, its yield does not attain its fullness. Similarly, leaving aside service to Bhagavatas prevents the complete fruit of service to Bhagavān from being attained. As uncleared weeds impair the condition of the field itself, so the absence of Bhagavata-service impairs the completeness of Bhagavad-service. Accordingly this service is to be performed, and it may receive particular attention according to one's capacity.
-
-But would dependence upon another and service of another not injure the surrendered soul's *ananya-śeṣatva*, its belonging to the Lord alone, and its *paramaikāntitva*, its exclusive dedication to Him? Should it not resemble the chastity of a woman wholly devoted to her husband? The reply is that such a wife does no wrong in serving the relatives and servants who are especially dear to her husband. Her service to them is performed because it pleases him; it is not a second, rival loyalty. The Lord's own dependants are to be approached in a comparable way.
-
-The *Pauṣkarasaṃhitā* is cited to remove this doubt. Brahmā raises an apparent contradiction: worship of other gods is prohibited as opposed to the soul's nature, yet the duties enjoined for the different social and religious stages of life prescribe acts in which those deities figure. How can both statements be upheld? The Lord replies, in the transmitted verse [lineation and some wording restored conjecturally from the damaged Kannada transcription]:
-
-श्रीभगवानुवाच—
-सत्यमेतन्महाबुद्धे यथा सञ्चोदितं त्वया ।
-किन्तु क्रियान्तरे प्राप्ते न दोषोऽस्त्यधिकारिणाम् ॥
-यस्मात् सर्वपरत्वं हि तेषामस्याच्युतं प्रति ।
-तदाश्रयत्वाद् देवानामन्येषां पूजनं तु वै ॥
-न दोषो हि यथा लोके भर्तुर्भृत्यगणस्य च ।
-माननाद् धर्मपत्नीनां समक्षे वा परोक्षतः ॥
-
-*“O highly intelligent one, what you have objected is indeed reasonable. Yet, when a different act prescribed by duty presents itself, there is no fault in its competent performers. These deities are subject to Acyuta and depend upon Him. Thus the honouring of His dependants, in the proper relation, entails no fault, just as in the world a faithful wife's honouring of her husband's servants, whether in his presence or absence, entails no fault.”*
-
-<!-- Source PDF pp. 49–50. -->
-
-The commentator distinguishes the prescribed acknowledgement of a subordinate deity from worship of that deity as a supreme, independent object. In the mantras of the prescribed duties that mention Sūrya and others, the reference may be understood as finally denoting the Supreme Self who has those deities as His body. The teaching of the *Gītā* concerning worshippers of the gods is recalled here. A faithful wife's attendance upon those beloved of her husband is not an infringement of fidelity to him. Likewise, service to pure Bhagavatas is not opposed to the exclusive disposition of one who has surrendered.
-
-Why, then, is the worship of Brahmā, Rudra, and others forbidden when they too belong to the Lord? The distinction is explained by another verse of the *Pauṣkarasaṃhitā* [restored from an uncertain reading]:
-
-विष्णोराप्तश्चानाप्तश्च द्विधा परिकरः स्मृतः ।
-नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः ॥
-
-*Viṣṇu's retinue is said to be of two kinds: those intimately united with Him and those not so situated. Those who belong to the eternal order are to be honoured by seekers of liberation, but not the non-eternal, who remain subject to karma.*
-
-The Bhagavatas discussed here belong to the class associated with the eternals and the liberated and, upon the end of bodily life, quickly obtain the manifestation of their true nature in liberation. They are to be honoured. Brahmā, Rudra, and similar beings, on the other hand, are still bound by karma and belong to the non-eternal class. The passage does not authorize their independent worship as a separate supreme refuge. All sentient beings belong to the Lord; yet a distinction remains within His retinue between those to be honoured in this manner and those not to be so worshipped. The faithful wife's conduct must follow the wish of her husband; the surrendered devotee's conduct must follow the wish of the Lord of the world. This is the *pati-cittānuvartana*, conformity to the husband's mind, that the illustration intends. It is especially fitting for exclusive dedication, not a departure from it.
-
-The teaching further states that the wife does not serve her husband's associates for wealth, desire, or another ulterior gain. Correspondingly, a surrendered soul does not serve Bhagavatas for any lesser pleasure. It acts from knowledge that its very nature is to belong to the Lord alone. For this reason the service of Bhagavatas is not an incompatible second dependence. The phrase “knowledge of belonging to no other” establishes both the soul's essential servitude to the Supreme Lord and the inappropriateness of worshipping another as an independent deity.
-
-<!-- Source PDF pp. 51–52. -->
-
-**Is service to Bhagavatas natural or dependent on circumstances?** It is both *svābhāvika*, inherent in one's nature, and *aupādhika*, arising in relation to some occasion or condition. A relation that persists at all times is called natural. One that arises owing to a non-eternal condition, as a particular marriage relation does, is conditional. The soul's servitude to Bhagavān is natural because it arises from what the soul is and is eternal. The Bhagavata relation is also natural in an important sense. A passage describing the liberated speaks of their “ever-cherished condition of being mutually humble”:
-
-नित्याभिवाञ्छितपरस्परनीचभावैः ।
-
-*Those who always desire to be in the lower, serving position toward one another.*
-
-This disposition continues even in the liberated state and thus lasts as long as the soul's nature itself. What is intrinsic to the self is pure, consisting in knowledge and the other qualities proper to it; association with matter conceals its manifestation, which appears fully at liberation. The scriptural phrase “He manifests in his own nature” is recalled. So is the *Gītā*'s declaration:
-
-ममैवांशो जीवलोके जीवभूतः सनातनः ॥ (१५.७)
-
-*An eternal portion of Mine becomes the individual soul in the world of living beings.*
-
-Since each soul belongs to the Lord as His inseparable dependent, the souls have the natural ground for mutual service. As evidence, the commentator quotes a verse of Kureśa, disciple of Rāmānuja [the opening lines are partly uncertain in the scanned reading]:
-
-कैङ्कर्यनित्यनिरतैर्भवदेकभोगैः
-नित्यैरनुक्षणनवीनरसार्द्रभावैः ।
-नित्याभिवाञ्छितपरस्परनीचभावैः
-मद्देवतैः परिजनैस्तव सङ्ग्रहीय ॥
-
-*May I be gathered among Your attendants—eternally engaged in service, finding their sole enjoyment in You, whose feelings are ever moistened by constantly fresh delight, who eternally desire to be humble servants of one another, and who are my objects of veneration.* The commentary begins to expound each epithet of these attendants; its sentence continues on the following page.
-
-<!-- Source PDF pp. 53–54. -->
-
-**The conditional aspect and the possibility of reciprocal dependence.** Kureśa prays, in the verse just cited, to be received among the Lord's servants who are themselves as deities to him. The Bhagavatas' mutual wish to occupy the serving position thus persists even in liberation. Yet this raises two questions. First, if such a relation arises from the nature of every soul, why single out the exalted devotees rather than treat every sentient being indiscriminately as an object of this service? Second, how can two people each be both the other's *śeṣa* and the other's *śeṣin*? Are not these predicates opposed?
-
-The first difficulty is answered by saying that Bhagavata-*śeṣatva* is also *aupādhika*: it arises through a distinct, particular knowledge of the Bhagavata's relationship to Bhagavān. One recognizes the person as a Bhagavata precisely because that person is the Lord's servant and, as the declaration “He is exceedingly dear to Me” teaches, is dear to Him. Recognition of this relation is the condition of one's service. Thus it is both intrinsic, since it accords with the soul's enduring nature, and conditional, since its particular exercise depends upon knowledge of the other person's connexion with the Lord. The latter qualification explains why one specially approaches great Bhagavatas rather than indiscriminately addressing every embodied being in the same fashion. The condition is not a karmically produced, independent allegiance to another deity. It therefore entails no violation of belonging to the Lord alone. This explains the earlier insistence that the natural relation was “without conditions such as karma.”
-
-The second difficulty is answered by the familiar possibility of two persons benefiting one another. Someone can confer a benefit and receive a benefit from the same friend; neither description makes the other impossible. The same is true of Bhagavatas' reciprocal relation of servant and master. The two aspects may even arise at the same time. The argument is not based upon a merely casual analogy: its form is also recognized by the Mīmāṃsakas, whose analysis of ritual distinguishes different relations according to their respective standpoints.
-
-<!-- Source PDF pp. 55–56. -->
-
-Consider a sacrificial act and its performer. From the standpoint of the person seeking the fruit (*adhikāry-avasthā*), the act serves him by conferring the intended result; the ritual action is then the *śeṣa*, while the sacrificer who receives that result is the *śeṣin*. But from the standpoint of actually performing the action (*kartṛ-avasthā*), the sacrificer acts to bring the action to completion. He contributes what the action requires and is, with reference to it, the *śeṣa*; the action, as that for which his effort is expended, is the *śeṣin*. These descriptions concern differing relations and do not cancel each other. The same sacrificer can therefore be regarded as the dependent and the one depended upon, according to what is being considered. This is the purport of the Mīmāṃsā example.
-
-Exactly so, the Bhagavatas bring excellence to one another and receive excellence from one another. No expectation of repayment is necessary. If each acted only in order to receive a compensating benefit, the service would be a transaction and not the disposition here taught. They serve the other without calculating such a return, wishing that the Lord of Śrī, dwelling within all, should be pleased. As persons who cause the other's excellence they are *śeṣas*. As persons in whom the other's service finds its recipient they are *śeṣins*. Both descriptions are therefore appropriate to both persons. There is no defect in saying that they each receive and confer this excellence.
-
-<!-- Source PDF pp. 57–58. -->
-
-**The Lord's will is the source of the mutual relation.** A subtler objection concerns the very definition of a *śeṣa*: “that whose nature is to be available through the wish that excellence be produced in another.” The servant certainly wishes to serve another Bhagavata, but what corresponding wish makes the recipient a *śeṣin*? Does not his freedom from egoistic possession exclude the desire to have another serve him? Further, if the definition rests on the devotees' personal wishes, does it not bypass the will of God, by which all things exist—“By Your will alone all the objects of the world have their being”?
-
-The answer distinguishes the *wish* and the *being employed* in the definition. The controlling wish here is the will of the Lord of Śrī, and “being available” means being appointed by that Lord. He wishes two Bhagavatas to bring excellence to one another, and He employs each in that way. This is why their reciprocal service has scriptural authority; it is neither an autonomous pact that supersedes divine dependence nor a second independent ownership. Bhagavata-*śeṣatva* is the divinely appointed extension of service to Bhagavān to the service of His devotees.
-
-Dependence upon the Lord is an inexhaustible delight, for He is the ocean of auspicious attributes; subjection to a worldly being lacking such attributes can be painful, as in the lament “Alas for subjection to another!” But a Bhagavata is free from blameworthy dispositions and possesses auspicious qualities. Dependence upon such a person causes no comparable distress. The surrendered person's own desire, captivated by those virtues, joins the Lord's will. Thus the service that arises both toward the Lord and toward His devotee increases the servant's delight and excellence. Here *dāsatva*, servanthood, is the conscious recognition of one's *śeṣatva*. The phrase “captivated by qualities” explains why this dependence brings joy.
-
-<!-- Source PDF pp. 59–60. -->
-
-This does not deny the agency of the soul acting in conformity with God. The exposition recalls the teaching of the aphorisms concerning the Supreme's granting of agency. Divine appointment does not extinguish the Bhagavata's desire to serve another Bhagavata; the person's own assent, drawn by the recipient's excellence, is present as well. The case of Ayodhyā's citizens illustrates it. They gathered before Daśaratha and expressed the wish that his mighty son Rāma should become their ruler:
-
-इच्छामो हि महाबाहुं रघुवीरं महाबलम् ।
-
-*We desire the long-armed, powerful hero of Raghu's family.* [The scanned quotation is abbreviated.] Daśaratha wondered why they sought another ruler even though he had governed them according to righteousness and had endeavoured to make them happy. The citizens replied:
-
-बहवो नृप कल्याणगुणाः पुत्रस्य सन्ति ते ।
-
-*O king, Your son possesses many auspicious qualities.*
-
-They enumerated some of those qualities and desired Rāma, possessed of good attributes and truthful valour, comparable to the protectors of the world, to rule the earth. It was the attraction of Rāma's virtues that moved them to choose Him. Lakṣmaṇa's statement has already shown the same movement of the heart:
-
-अहमस्यावरो भ्राता गुणैर्दास्यमुपागतः ।
-
-*I am His younger brother, yet His virtues brought me into service.*
-
-The name Lakṣmaṇa itself is interpreted as indicating the wealth of service to Rāma. In the same way a surrendered person is drawn by the Bhagavata's auspicious qualities. Madhurakavi Āḻvār is a particularly apt illustration. He saw those virtues in his teacher Nammāḻvār and praised him in the *Kaṇṇiṇuṇ Ciṟuttāmpu*, expressing that the service of Śaṭhakopa is itself the supreme benefit:
-
-[Conjectural Tamil restoration from the quoted transliteration:]
-
-தக்கசீர்ச் சடகோபன் என் நம்பிக்கு ஆள் உரிய காதல் அடிமைப் பயன் அன்றே?
-
-*Is loving servitude to my lord Śaṭhakopa, possessed of fitting excellence, not itself the fruit of service?* [Exact words uncertain.] He regards his teacher as the foremost among Bhagavatas, without any trace of ignorance, and fit to be his supreme guide. His desire to belong to him springs from admiration of those virtues. This is a further example of the assertion that such service “increases enjoyment and constitutes an excellence for oneself.”
-
-Why does it increase enjoyment? Even though Bhagavata-service is performed in accordance with the Supreme Lord's will, it is accomplished through this servant. The thought “I have become an instrument by whom His pleasure is occasioned” produces joy. The comparison is with a king. The Supreme Lord grants the subjects their happiness through the order of the realm; the king, functioning as the occasion through which that happiness is distributed, nevertheless feels delight. So too the surrendered person rejoices in being the instrument of service to Bhagavatas. One may also say that by attaining the highest end in such service, the servant causes the Lord to enjoy the exercise of His lordship and the delight of His play. Thus the relation arises through both the Lord's wish and the devotee's willing, virtuous attraction.
-
-<!-- Source PDF pp. 61–62. -->
-
-**A distinction between Bhagavata-*śeṣatva* and Bhagavata-*śeṣitva*.** A further question concerns the position of receiving service. A Bhagavata must not regard himself as independently entitled to possess another. His own wish, infected with “mine-making” (*mamakāra*), cannot be the origin of a claim to be another's *śeṣin*. That relation is established by the Lord's will alone. Would even a relation given by the Lord infringe the devotee's dependence if he accepted it? No: acceptance of an office the Lord commands is itself an expression of dependence, not an assertion of independent possession. Bharata's governance of Ayodhyā at Rāma's command is given as the illustration. Although he governed, he did not thereby regard the kingdom as his personal property.
-
-In the relation of *śeṣatva*, both wishes have a place: the Supreme Lord appoints His dependants, and the Bhagavata joyfully wishes to serve. In the relation of *śeṣitva*, the divine wish alone establishes the recipient's position. The exposition expresses the distinction thus: by His wish supported by unrestricted independence, the Lord makes all Bhagavatas recipients of service; together with their willing assent, He also makes them servants of one another. Because He is wholly independent and sovereign over all beings, His appointment cannot be thwarted. This is the point of calling His wish “accompanied by independence.” The Lord's freedom cannot be accused of improperly assigning such positions to His own dependants. For their part, devotees fear the self-assertion involved in claiming mastery, but when commanded by Him they can accept the position as obedience. Their being recipients of service is then an act of *kaiṅkarya* to the appointing Lord and in no way foreign to their nature. The text recalls that the Lord's independence admits no higher authority to call it to account.
-
-<!-- Source PDF pp. 63–64. -->
-
-Having established this distinction, the exposition says that when two Bhagavatas take their places in the reciprocal relation as persons freely assignable to the Lord's purposes, both attain their proper nature. Each knows that he is not independently either master or servant. Rather, the Lord may employ either in the serving position or in the receiving position, and both accept His direction as an expression of complete dependence. This is why both are said to have “attained their true nature.”
-
-There is more than recognition of nature here. Each also attains the **highest limit of the human goal**. Bhagavata-*śeṣatva* is desired from the heart; Bhagavata-*kaiṅkarya* is the fruit and effective accomplishment of that desire. When both are established, the servant realizes not merely the abstract truth of belonging to God but the highest excellence of the purpose for which that relation exists. The two devotees perform service for each other from complete confidence and delight, and this is described as attaining the *puruṣārtha-kāṣṭhā*, the very culmination of the end sought. The discourse calls particular attention to the distinction between the general condition of belonging to Bhagavān and the special culmination of serving His devotees; reciprocal service is an especially expressive instance. Finally it turns to what the Lord Himself gains by arranging this reciprocal relation: He appoints both persons as servant and recipient in turn, and takes delight in their conduct as His play. In doing so His lordship—the power to direct and employ those who belong to Him—is manifested. The rest of the sentence carries over into the next page.
-
-<!-- Source PDF pp. 65–66. -->
-
-**How the Lord's own enjoyment is served.** By appointing Bhagavatas to serve one another, the Lord enjoys His play, and in that act His lordship and His position as the one who enjoys are manifested. His rule includes pervading, sustaining, and governing the sentient and insentient worlds. The *Gītārthasaṅgraha* and the fifteenth chapter of the *Gītā* are cited to distinguish Him from what He pervades and supports. To be Lord there must be something that belongs to Him and power to direct it. The old statement that the individual's status as property is situated in the self, whereas the ownership of it is situated in Brahman, expresses the same relation. Therefore the Bhagavatas' reciprocal service is not outside the Supreme's delight: He directs it, delights in it, and thereby manifests Himself as its sovereign enjoyer.
-
-When the Bhagavatas understand that their relations of servant and recipient, and likewise their praises and acts of worship, are subordinate to the Lord's enjoyment, each attains the faultless culmination of the human goal. They serve and accept service by His will and know that He is delighted by it. The teaching of the chapter is now brought to its conclusion: for those who have surrendered, it is **the grace of the supremely single-minded devotees**, not another reward, that is to be sought. A person who has already performed *bhara-nyāsa* is *kṛtakṛtya*, one whose required means has been accomplished. Having understood that service to Bhagavatas is the culmination of the end, such a person seeks the gracious disposition of those excellent devotees without treating it as a means to some further private gain.
-
-<!-- Source PDF pp. 67–68. -->
-
-What sort of *paramaikāntins* are meant? They are free of five defects. They have no relish for offences, that is, no liking for conduct contrary to the scriptural commands and prohibitions. They have no mistrust or doubt in the authoritative teaching. They have no association with the independent worship of other deities. They do not imagine that their capacity for enjoyment and their fortunes are under their own autonomous control. Nor do they suppose that things exist solely for their personal enjoyment. They are detached from worldly rewards, possessed of knowledge and devotion, and free from the desire to make another benefit the price of their favour. A surrendered person wishes for their graciousness as a benefit in itself, not for a reward to be obtained from it.
-
-The first prohibition, against attachment to wrongdoing, also points forward to the next chapter, which deals with scriptural regulation. Doubt is opposed to confidence. The third fault is the taking of Brahmā, Rudra, and others as independently worshipful ends. The fourth is the mistaken attribution of one's happiness and achievement to autonomous self-effort; the fifth is the assumption that every pleasure is for one's own sake. A person without these defects may be worthy of the title *paramaikāntin*, a wholly dedicated Bhagavata. Such service to a purified Bhagavata, culminating in that devotee's favour, is what the accomplished surrendered person wishes for.
-
-An introductory question accompanies the Tamil verse that follows. Does the instruction to serve Bhagavatas entail identical forms of personal subjection to one's child, disciple, or a member of another social order simply because that person is a devotee? The commentator answers by insisting that the devotee must also act according to the bounds of scriptural conduct. The forms of dependence and honour described here are directed in particular to great Bhagavatas, such as teachers, and must not be made a pretext for ignoring the duties appropriate to the persons concerned. The commentator takes this to be an implication of the verse, while noting that related questions receive separate treatment later.
-
-<!-- Source PDF pp. 68–70. -->
-
-The concluding Tamil verse [conjectural reconstruction from the Kannada transliteration; individual word forms are uncertain] runs in substance:
-
-வேதம் அறிந்த பகவர் வியக்க விளங்கிய சீர்நாதன் வகுத்தவகை பெறுநாம்;
-அவனல்லடியார் மிக்க அடிமை இசைந்து, அழியா மறைநூல் நீதி நிறுத்த நிலை குலையாவகை நின்றோமே.
-
-*We have received, through the ordinance of our Lord of splendid auspicious qualities, a fortune at which devotees versed in the Veda marvel. We willingly accept heartfelt service to His servants, without departing from the enduring order established by the imperishable Vedic scriptures.*
-
-The expression “devotees learned in the Veda” does not mean those who merely carry its words as a donkey carries a load. It means those who have studied its meaning, recognized its hidden essence, and conduct themselves accordingly. They rejoice to see surrendered persons who have grasped that essence and act upon it through Bhagavata-service. By contrast, an interpretation that thrusts mutually contradictory or improper meanings upon the Veda does not deserve such approval. The learned marvel that the subtle truth of the boundless Veda has been found and made effective in conduct.
-
-The Lord is our independent master, and we are His servants. He could assign us to any work He chose; in His kindness He has appointed us to serve those who dwell here as His devotees. Such an appointment must not be confused with the destructive orders of a vicious lord, as Rāvaṇa's use of Mārīca might be. The Supreme, the ocean of auspicious qualities, directs His dependants toward their highest good and joy. This is why the verse calls Him the Lord whose splendid qualities shine forth and calls the service thus received a fortunate acquisition. Once Bhagavata-*śeṣatva* is established, its practical act of service must be undertaken with marked affection. That is the import of willingly accepting “great service” to His servants.
-
-Nevertheless the verse expressly preserves the Veda's imperishable rule. The surrendered person has already completed the means by laying his burden upon the Lord; he has nothing further to add in order to make the means effective. This does **not** license neglect of the duties enjoined for his particular life and position. Those prescribed observances are not to be discarded merely because a Bhagavata disapproves or because the performer has attained certainty about surrender. The commentary understands “without disturbing the condition established by Vedic law” to safeguard appropriate social and religious conduct. Questions about the forms of honour owed to devotees of other orders, and about children and pupils, must be handled without setting aside that law. Here the essential desire remains to please Bhagavān's devotees by a willing, scripturally ordered service.
-
-<!-- Source PDF pp. 71–72. -->
-
-**The concluding verse on the grace of the single-minded devotees.** To make explicit the last instruction, a Sanskrit verse declares that the accomplished person does not ask the Lord for earthly happiness, heaven, the solitary enjoyment of the self, or even liberation as an object still to be obtained. Instead, he desires the grace of the perfectly devoted. The following restoration follows the damaged printed transcription and is uncertain in parts:
-
-नाथे नस्तृणमन्यदन्यदपि ना तन्नाभिनालीकिनी-
-नालीके स्पृहणीयसौरभमुचा वाचा न याचामहे ।
-शुद्धानां तु लभेमहि स्थिरधियां शुद्धान्तसिद्धान्तिनां
-मुक्तैश्वर्यदिनप्रभातसमयासक्तिं प्रसत्तिं मुहुः ॥३७॥
-
-*In the presence of our Lord we do not ask, with words whose fragrance even the lotus springing from the lotus-pool of His navel would desire, for those other things which are like grass to us, nor even for the other thing beyond them. Rather, may we repeatedly obtain the gracious favour of the pure, steadfast in understanding, established in the doctrine of the inner apartments—a favour linked to the dawn before the day of the liberated one's glory.*
-
-The commentary parses the verse. “For us,” since we are naturally servants and have understood the excellence of Bhagavata-service; “in the presence of the Lord,” since He is the sovereign who directs us for our welfare. “As grass” refers to the enjoyments of this world and heaven. “Another” designates the isolated enjoyment of one's self, *kaivalya*, regarded as somewhat different from those worldly enjoyments. “Even the other” includes liberation itself. The particle “even” is meaningful: liberation is immeasurably superior to the former ends, but the surrendered person does not **ask** for it as if it had not already been entrusted to the Lord. The first half says “we do not petition”; the second says “may we obtain.” The choice of verb is deliberate.
-
-The verse likens its own speech to a fragrance that the lotus of the Lord's navel would desire. The lotus may be pictured as a flower in the pool of His navel, from which four-faced Brahmā arose. This comparison admits several explanations: the poet's speech is free from treating Brahmā or any other deity as an independent object, whereas the lotus is associated with Brahmā; alternatively, the Vedas uttered from Brahmā's four mouths may be likened to the fragrance arising from that flower, while the poet's speech expresses the yet subtler essence of the Vedas; again, the Vedas can be the flower and the Upaniṣads its fragrance, or the Upaniṣads the flower and the three secret mantras its fragrance. In each interpretation, the intention is that the words of the teachers diffuse the concentrated fragrance of the highest truth. The figure of a lake with lotus flowers is also read as allowing for the many universes that the Lord sustains.
-
-<!-- Source PDF pp. 73–74. -->
-
-The “Lord” has already undertaken to grant what is good for one who has surrendered. His self-originating compassion makes further petition unnecessary. The verse asks, in effect: what could one suitably request of Him? Worldly prosperity and the enjoyments of Indra's heaven are grasslike. The *Gītā* says:
-
-ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।
-आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥
-
-*Enjoyments born of contact are indeed sources of suffering; they have a beginning and an end, O son of Kuntī, so the wise do not delight in them.*
-
-The same work elsewhere treats those craving such pleasures as hardly different from the grass they seek. Heavenly pleasures end and the enjoyer returns when merit is exhausted. Thus the *Gītā* declares that after enjoying the vast heavenly world they return to mortal life once their merit is spent; it also states that worlds up to Brahmā's are subject to return. These too are no fitting object of petition. Isolated self-enjoyment is the next end mentioned; even that is inferior to the condition sought by the single-minded servant. The *Bhāgavata* verse concerning those who have taken refuge in the dust of the Lord's feet is cited [some words in the quotation are damaged]:
-
-न नाकपृष्ठं न च सार्वभौमं न पारमेष्ठ्यं न रसाधिपत्यम् ।
-न योगसिद्धीरपुनर्भवं वा वाञ्छन्ति यत्पादरजःप्रपन्नाः ॥
-
-*Those surrendered to the dust of His feet desire neither heaven, nor sovereignty over the earth, nor Brahmā's position, nor lordship over the lower worlds, nor yogic powers, nor even freedom from rebirth.*
-
-Such rewards are described elsewhere not merely as grass but, from the standpoint of those who delight in Bhagavān alone, as akin to a prison. Why not ask, at least, for liberation, which yields full experience of Brahman and service to Him? Because it is already secured by surrender, with the end of this body as the appointed occasion. The Lord's own assurances—“Never shall it be lost,” “I shall liberate you; do not grieve,” “I give this as My vow,” and “Having reached Me there is no further birth”—are invoked. To demand again what His unmotivated grace has promised would dishonour His greatness and one's own condition of trust. “We do not ask” thus does not express indifference to the highest experience; it expresses certainty that the Lord will bestow what He has pledged.
-
-<!-- Source PDF pp. 75–76. -->
-
-Returning to the fragrant speech, the expositor offers the alternative explanations of the navel-lotus in fuller detail. The flower is connected with Brahmā, whereas the utterance under discussion has no separate attachment to a deity besides the Lord. The fragrance of the Vedic utterance can carry references to Brahmā, Rudra, Indra, and the offerings involving them; the present speech, unentangled in independent worship of another, celebrates exclusive dedication. Another explanation is that the Upaniṣads are the fragrant essence of the Vedas and that the three secrets express the concentrated import of that essence. Another is that the Vedas are the flower and their fragrance the Upaniṣadic meaning expounded by the Vedānta teacher. The *Gītā*'s instruction to stand beyond the three guṇas to which much Vedic ritual discourse pertains is recalled. All these explanations serve to show why the poet calls his utterance superior in fragrance even to the Lord's lotus.
-
-After refusing to ask for lesser rewards, is there absolutely nothing to desire? There is one thing, and the omniscient Lord already knows it. Hence “may we obtain” rather than “we beg.” It is the repeated favour of those whose devotion is single-minded. The particle *tu*, “rather,” contrasts their grace with all the ends dismissed in the opening half. Who are these devotees? They are **pure**, free from relish for offences and the other defects just described; **steadfast in understanding**, lacking the wavering, mistrust, and confused doubts that obstruct great confidence in the refuge; and **established in the doctrine of the inner apartments**. The last epithet invokes the most faithful wives of a royal household: the mind of such a wife rests solely on her husband. In the same way the most devoted Bhagavatas look only to the Supreme Person as their protector, their refuge and their end.
-
-Sītā supplies the illustration. In the Aśoka grove, Hanumān observes her unwavering absorption in Rāma:
-
-नैषा पश्यति राक्षस्यो नेमान् पुष्पफलद्रुमान् ।
-एकस्थहृदया नूनं राममेवानुपश्यति ॥
-
-*She does not look at these rākṣasī guards or these trees laden with flowers and fruit. With her heart fixed in one place, she surely beholds Rāma alone.* [Verse wording restored from the damaged transcription.] She neither dwells on surrounding misery nor delights in the attractive objects before her, but holds Him alone in mind.
-
-<!-- Source PDF pp. 77–78. -->
-
-Sītā likewise trusts that Rāma Himself will come as the effective means of rescue. She sends the message that if He, who can destroy the enemy's forces, should cover Laṅkā with arrows and take her away, that would be conduct worthy of Him. The devoted soul similarly entrusts its release from the prison of embodiment to the Lord's own power; the text compares the living body to Laṅkā and the syllable *praṇava* to the bow with which He will accomplish that release. It will then be worthy of the compassionate Lord to bring that soul to divine Vaikuṇṭha. This, rather than reliance on an independent means, is what the epithet “established in the doctrine of the inner apartments” conveys.
-
-The grace of such great devotees is compared to **the dawn immediately before the day of the liberated one's prosperity**. The daylight is the uninterrupted, fully revealed experience of Brahman in freedom. The blessing of the Bhagavata is like the morning that precedes it. Day follows dawn; similarly the full experience of freedom follows this grace. The simile has another implication: the day of liberation is not followed by a night of destruction. The scriptural affirmation of a day that does not end is recalled. The exposition credits Śrī Vedāntarāmānuja Mahādeśika with unfolding further correspondences between this Sanskrit verse and Nammāḻvār's *Tiruvāymoḻi*, eighth decad, tenth *tiruvāymoḻi*, beginning “Neḍumāṟkaḍimai.”
-
-The first Tamil hymn says, in substance, that even dominion over the three worlds is not equal to servitude to the Lord's servants: hence the Sanskrit verse calls that sovereignty “grass.” The second says that even self-enjoyment, and the conceit of complete self-sufficiency, cannot compare with Bhagavata-*śeṣatva*: hence the first “other.” The next “other,” with the inclusive particle “even,” is explained through the later hymns as extending the comparison to liberation itself, not because liberation is worthless, but because the delight of Bhagavata-service is the culmination of the end. In the seventh hymn, the embrace of the great devotees who belong at the feet of Śrī's Lord is celebrated as a pleasure one might receive **every day**. This illuminates the Sanskrit *muhuḥ*, “again and again,” and its *labhemahi*, “may we obtain.” The Tamil likewise speaks of obtaining such service, not of bargaining for it.
-
-<!-- Source PDF pp. 79–80. -->
-
-Other expressions in the verse are similarly mapped to the Tamil decad. The reference to fragrant speech gathers the hymns' celebration of poetry concerning the Supreme's auspicious qualities. “Pure and steadfast” recalls the devotees whose service is not debased by a calculation of personal reward; “established in the doctrine of the inner apartments” recalls those who never turn away from the Lord's uninterrupted presence. “The dawn of the day of the liberated one's glory” interprets the “good attainment” described in the closing hymn as the very best end. The plural “may **we** obtain” corresponds to the Āḻvār's wish that **we and those connected with us** become a community belonging to those devotees. “Lord” recalls the Supreme whom the hymn names as the one to be approached. The Sanskrit verse is thus read as a concise gathering of the meaning of the entire *Neḍumāṟkaḍimai* decad.
-
-The commentator concludes that even in the Lord's presence one does not ask for liberation as a fresh personal acquisition. Bhagavad-*śeṣatva* and Bhagavad-*kaiṅkarya* are the supreme human end, and Bhagavata-*śeṣatva* and Bhagavata-*kaiṅkarya* its culmination. A *Viṣṇusaṃhitā* passage is cited [wording restored provisionally]:
-
-मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत् ।
-तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः ॥
-
-*My affection is particularly great toward the devotees of My devotees; therefore the devotees of My devotees are especially to be honoured.*
-
 The Lord showed the principle in His own incarnations: as Kṛṣṇa, by serving and pleasing Sāndīpani and Sudāmā; as Rāma, by serving and pleasing Viśvāmitra and the sages of Daṇḍaka forest. His love for His devotees also provides the context for the special esteem in which the tradition holds surrender and instruction mediated by an ācārya, rather than claims to wholly independent self-reliance. The Kannada exposition to the sixteenth chapter, *Puruṣārtha-kāṣṭhādhikāra*, here ends, with obeisance to Śrīnivāsa Mahādeśika.
 
 <!-- Source PDF pp. 81–82. -->
 </details>
 
 <details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
-
-**षोडश अधिकार : पुरुषार्थकाष्ठाधिकार**
-
-**मङ्गलाचरण :**
-
-श्रीः। श्रीनिवासाय नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
-
-*श्री, श्रीनिवास को नमस्कार, श्रीरामानुज को नमस्कार तथा श्रीनिगमान्तमहादेशिक को नमस्कार।*
-
-स्वतन्त्रस्वामित्वात् स्वबहुमतिपात्रेषु नियतं ।
-श्रियःकान्तो देवः स खलु विनियुङ्क्ते चिदचितौ ॥
-
-*श्रीपति भगवान् स्वतन्त्र तथा सम्पूर्ण वस्तुओं के स्वामी होने के कारण चेतन और अचेतन को अपनी अत्यन्त प्रिय व्यक्तियों की सेवा में अवश्य नियुक्त करते हैं।*
-
-**अवतारिका।** पूर्व अधिकार के अन्त में यह कहा गया है कि दूसरे का उत्कर्ष करने की इच्छा से उसके उपयोग में आने का स्वभाव जिस वस्तु का हो, वही *शेष* है; और जिसके उत्कर्ष के लिए वह प्रयुक्त होती है, वह *शेषी* है। *वेदार्थसंग्रह* में प्राप्त इस लक्षण के अनुसार सेवा का मुख्य आशय शेषी के उत्कर्ष में प्रवृत्त होना है। मूलमन्त्र में चेतन जीव का भगवान् के प्रति शेषत्व ही प्रधान है। जो किसी दूसरे के उत्कर्ष का अभिलाषी होकर उसी के प्रयोजन के लिए उपस्थित रहता है, वह उसका शेष कहलाता है; और जिसका उत्कर्ष अपेक्षित है, वही शेषी है। इस प्रकार भगवान् शेषी और जीव उनका शेष है।
-
-परन्तु यदि अपना पराधीनत्वस्वरूप केवल परमात्मा के प्रति ही उचित है, तो आळ्वारों, आचार्यों तथा भगवद्भक्तों के प्रति भी शेषत्व कैसे सिद्ध होगा? यदि भगवत्कैङ्कर्य ही जीव की स्वाभाविक सेवा है, तो भागवतों की सेवा करना उसका अनिवार्य कर्तव्य कैसे कहा जा सकता है? इन शङ्काओं का समाधान इस अधिकार में किया जाता है। शास्त्रप्रमाण के आधार पर यह स्थापित किया जाता है कि भगवत्कैङ्कर्य की व्याप्ति भागवतकैङ्कर्य तक है।
-
-**श्लोक का पदार्थ।** *श्रियःकान्तः*—समस्त आश्रितों द्वारा आश्रय की जानेवाली लक्ष्मी के पति। *सः*—वे प्रसिद्ध भगवान्; शरणागतवत्सलता के कारण उनका ऐसा प्रसिद्ध होना है। *देवः*—लीलापरायण स्वतन्त्र स्वामी। *चिदचितौ*—चेतन तथा अचेतन। *स्वबहुमतिपात्रेषु*—वे भागवत जो भगवान् की विशेष प्रीति के पात्र हैं। *नियतं*—सदा, नियमानुसार। *विनियुङ्क्ते खलु*—निश्चय ही सेवा के लिए नियुक्त करते हैं। समस्त चेतनाचेतन उनके शेष हैं; अतः उनकी आज्ञा से वे उनके प्रिय भागवतों के भी, उचित सम्बन्ध में, शेष होते हैं। यह प्रमाणसिद्ध सिद्धान्त है।
-
-अब प्रश्न होता है कि भगवान् अपने भक्तों के अधीन सबको नियुक्त कर सकते हैं, यह स्वीकार करने पर भी उन भक्तों की सेवा करना आवश्यक क्यों होगा? उत्तरश्लोक में लोकव्यवहार, श्रुति तथा पूर्वाचार्यों के आचरण का अनुसरण करके समाधान दिया जाता है। प्रतिलिपि में श्लोक के कुछ शब्द नष्ट हैं; उसके स्पष्ट भाग इस प्रकार हैं—
-
-> यथालोकाम्नायं यतिपतिमुखैः … ।
-> ततो नः कैङ्कर्यं … अभवत् ॥
->
-> [पाठ संदिग्ध : मध्य के शब्द इस प्रति से निश्चयपूर्वक पुनः स्थापित नहीं किए जा सकते।]
-
-लोकरीति, वेद तथा श्रीभाष्यकार श्रीरामानुज आदि पूर्वाचार्यों के आचरण के अनुसार भगवान् का अभिमत कैङ्कर्य भागवतकैङ्कर्य में पर्यवसित होता है। उन्हीं गुरुओं की शिक्षा का अनुसरण करनेवाले हमारे लिए भगवत्कैङ्कर्य भागवतों की सेवा तक विस्तृत हुआ है। इसका आशय भगवत्सेवा का त्याग नहीं, प्रत्युत भगवान् के अत्यन्त प्रिय भक्तों तक उसका विस्तार है।
-
-<!-- मूल पीडीएफ पृष्ठ ५–६। -->
-
-**तात्पर्य।** श्रीसहित परमेश्वर सदा लीला करते हुए जगत् की सृष्टि, स्थिति तथा लय आदि सम्पादित करते हैं। वे सर्वतन्त्रस्वतन्त्र हैं। चेतनाचेतन समस्त वस्तुएँ उनकी सम्पत्ति हैं; वे सबके स्वामी हैं। हम उनके अधीन हैं और वे अपनी इच्छा के अनुसार हमें नियुक्त करने में समर्थ हैं। परमभागवतोत्तम उन्हें अत्यन्त प्रिय हैं। उन भागवतों के शेष होकर उनकी सेवा करना भी परमेश्वर को अत्यन्त अभिमत है। इस प्रकार सोलहवें अधिकार में यह सिद्ध किया जाता है कि भगवत्कैङ्कर्य का पर्यवसान भागवतकैङ्कर्य में है। इसीलिए इसका नाम *पुरुषार्थकाष्ठाधिकार* है।
-
-भगवत्कैङ्कर्य का वास्तविक क्षेत्र क्या है? भगवान् को जो कुछ अत्यन्त प्रिय हो, वही उनकी सेवा है। उन्हें प्रिय भागवतों की सेवा भी उन्हें प्रिय होती है; अतः वह भगवत्कैङ्कर्य में ही अन्तर्भूत है। इस अधिकार में विशेष रूप से इसी भागवतकैङ्कर्य का निरूपण किया जा रहा है।
-
-यहाँ *श्रियःकान्तः* तथा *देवः* शब्दों का विशेष प्रयोजन है। भगवान् कभी लक्ष्मी से रहित नहीं होते। श्री के साथ ही वे सृष्टि, पालन, नियमन आदि जगत्सम्बन्धी लीलाओं में रमते हैं। इसी बात को प्रकट करने के लिए *श्रियःकान्तो देवः* कहा गया है। श्री यतिराजकृत *वेदान्तदीप* के प्रथम श्लोक में भी इसी प्रकार का प्रयोग है। लक्ष्मी सहित परमेश्वर के सृष्ट्यादि-लीलानुभव का जो श्रुत्यर्थ है, उसी का यहाँ समर्थन किया गया है। इसीलिए कहा गया है कि वे चेतन और अचेतन, दोनों का अपनी इच्छा के अनुसार नियमन करते हैं। दोनों उनके हैं, उनसे सम्बन्धित हैं तथा उन्हीं के द्वारा नियन्त्रित होते हैं।
-
-भोक्ता भोग्यं प्रेरितारं च मत्वा … ।
-
-*भोक्ता, भोग्य और उन्हें प्रेरित करनेवाले नियन्ता को जानकर …* [उद्धरण का शेष अंश यहाँ स्पष्ट नहीं है।]
-
-इस श्रुतिवाक्य के अनुसार चेतन भोक्ता है और अचेतन भोग्य है; भगवान् उन दोनों के प्रेरक एवं नियामक हैं। *स्वतन्त्रस्वामित्वात्* से यह प्रतिपादित है कि इच्छानुसार नियमन के लिए उनमें स्वतन्त्रता और स्वामित्व, दोनों विद्यमान हैं। स्वतन्त्र व्यक्ति ही अपने पराधीन को नियन्त्रित कर सकता है। किन्तु केवल स्वतन्त्र होने से वह पराई वस्तु का मनमाना नियमन नहीं कर सकता। इसी प्रकार केवल स्वामित्व होने पर भी स्वतन्त्रता के अभाव में वास्तविक नियमन सम्भव नहीं। समस्त जगत् भगवान् की सम्पत्ति है, वे सभी के स्वामी हैं। एक घर किसी व्यक्ति का हो सकता है; किन्तु यदि वह उस घर का उपभोग दूसरे को दे दे, तो मालिक होते हुए भी उसका प्रयोग अपनी इच्छा से करने में बाधा हो सकती है। इसलिए स्वतन्त्रता तथा स्वामित्व—दोनों आवश्यक हैं और दोनों भगवान् में पूर्ण रूप से विद्यमान हैं।
-
-इन दोनों के होने से वे अपने अत्यन्त विश्वासपात्र, ज्ञानी, परमैकान्ति भागवतों की सेवा में चेतन और अचेतन को नियुक्त कर सकते हैं। उन भक्तों में श्रीपति का विशेष विश्वास सुप्रसिद्ध है; इस प्रसिद्धि का संकेत *सः* शब्द से किया गया है। वे भगवान् के *बहुमतिपात्र* अर्थात् विशेष आदर के पात्र हैं। भगवान् स्वयं कहते हैं—
-
-ज्ञानी त्वात्मैव मे मतम्।
-
-*ज्ञानी तो मेरे मत में मेरा आत्मा ही है।*
-
-अहं भक्तपराधीनः।
-
-*मैं अपने भक्त के अधीन हूँ।*
-
-जब भगवान् स्वयं को भक्ताधीन बताते हैं, तो अपने दासभूत हम लोगों को उन भक्तों के अधीन नियुक्त क्यों नहीं कर सकते? श्रीराम और लक्ष्मण ने विश्वामित्रमुनि की सब प्रकार से सहायता करके अपने को कृतार्थ समझा और उन्हें प्रणाम करके कुछ निवेदन किया। [आगे उल्लिखित श्लोक अगले पृष्ठ से सम्बद्ध है।]
-
-<!-- मूल पीडीएफ पृष्ठ ७। -->
-
-उस वचन का आशय यह है कि भगवान् भक्त की सेवा के लिए स्वयं उपस्थित रहते हैं। वे भक्त से क्षणमात्र का वियोग भी सहन नहीं करते। भक्त को भगवान् की खोज में जाने की आवश्यकता नहीं; वे स्वयं भक्त के निवासस्थान पर पहुँचकर उसकी इच्छाएँ पूरी करते हैं। गजेन्द्र और प्रह्लाद भगवान् के पास नहीं गए; भगवान् स्वयं उनके समीप जाकर उनकी रक्षा करने लगे। भक्त को आज्ञा देने की बात तो दूर रही, वे भक्त की इच्छा को ही अपने लिए आज्ञा मानते हैं। भक्त अपनी इच्छानुसार व्यवहार करे, तब भी भगवान् उसकी इच्छा के अनुसार कार्य करते हैं। वे भक्त के कथन को शिरोधार्य करके उसे पूरा करते हैं।
-
-इस प्रकार अपने भक्तों के प्रति अत्यन्त अनुराग के कारण वे स्वयं उनके शेष बनकर उनके कार्य सम्पादित करते हैं। फिर अपने दासों को भी ऐसे भक्तों की सेवा में नियुक्त करना क्यों अनुचित होगा? श्लोक का *खलु* पद इसी युक्तिसङ्गतता को स्पष्ट करता है। अपने उत्तम भक्तों के अधीन सेवकों को नियुक्त करना और उनसे भक्तों का कैङ्कर्य कराना शास्त्रविहित प्रसिद्ध विषय है।
-
-अब लोकरीति, शास्त्ररीति और पूर्वाचार्यों की अनुष्ठानरीति से यह बताया जाता है कि भगवत्कैङ्कर्य भागवतकैङ्कर्य तक विस्तृत है। *यथा लोकम्*—जैसे संसार में राजा अपने भृत्यों तथा अपने उपयुक्त आभूषणों, उपाधियों और अन्य वस्तुओं को अपनी प्रिय पत्नी तथा सन्तानों की सेवा में लगा देते हैं। राजा की अपनी सम्पत्ति ऐसे प्रिय पात्रों की सेवा में नियोजित होती है।
-
-<!-- मूल पीडीएफ पृष्ठ ८। -->
-
-*यथा आम्नायम्*—वेद के अनुसार भी ऐसा ही है। श्रुति तथा स्मृति में गुरु का देववत् आदर करने की आज्ञा है। उदाहरणार्थ—
-
-देवमिवाचार्यमुपासीत।
-
-*आचार्य की उपासना देवता के समान करनी चाहिए।*
-
-यथा देवे परा भक्तिर्यथा देवे तथा गुरौ।
-
-*जैसी परमभक्ति देव में है, वैसी ही गुरु में भी हो।*
-
-आचार्यदेवो भव।
-
-*आचार्य को देवस्वरूप माननेवाले बनो।*
-
-मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत्।
-तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः॥
-
-*मेरे भक्तों के भक्तों में मेरी प्रीति अत्यधिक होती है; इसलिए मेरे भक्तों के भक्त भी विशेष रूप से पूजनीय हैं।*
-
-इन श्रुति-स्मृतिवचनों को समाहित करने के लिए *यथाम्नायम्* का प्रयोग है। पूर्वाचार्यों की अनुष्ठानपद्धति भी इसी के अनुकूल है। हम, हमारे आचार्य, उनके पूर्वाचार्य यामुन आदि तथा यतिराज की परम्परा में आनेवाले शिक्षक—सभी की बुद्धि ऐसी ही शिक्षा से संस्कारित है।
-
-श्रीभाष्यकार ने शेष का लक्षण इस प्रकार निर्दिष्ट किया है कि जिसके स्वरूप में दूसरे के उत्कर्ष की इच्छा से उसके उपयोग में आना ही निहित हो, वह शेष है। अतः सेवा की वृत्ति अर्थात् कैङ्कर्य न रहे, तो शेषी का उत्कर्ष सिद्ध नहीं होगा और शेषत्व के स्वरूप में ही हानि होगी। जब भगवान् ने चेतनाचेतन को भागवतों के शेषरूप में नियुक्त किया है, तब हमारे लिए भगवत्कैङ्कर्य भागवतकैङ्कर्यपर्यन्त हो गया है। परमभागवत को की गई सेवा को परमेश्वर स्वयं प्रत्यक्ष भगवत्सेवा से भी अधिक प्रिय मानकर स्वीकार करते हैं। इसी आशय का कथन उद्धृत है—
-
-श्रीमद्भागवतार्चाविधिर्भरत पूजाविधेरुत्तमम्।
-
-[दूषित उद्धरण का सम्भावित पाठ; आशय:] *भगवद्भक्त की पूजा, भगवान् की पूजा से भी श्रेष्ठ कही गई है।*
-
-**शङ्का।** भगवत्कैङ्कर्य का भागवतकैङ्कर्य तक जाना अनिवार्य क्यों है? अब तक यह तो सिद्ध हुआ कि जीव भगवान् का शेष है; किन्तु शेषत्व का स्वरूप पारतन्त्र्य भी तो हो सकता है। उसमें सक्रिय सेवा की आवश्यकता, और विशेषकर भागवतसेवा की आवश्यकता, कैसे सिद्ध होगी? इस शङ्का का निराकरण करने के लिए *वेदार्थसंग्रह* में प्रतिपादित शेषत्वलक्षण फिर प्रस्तुत किया जाता है।
-
-<!-- मूल पीडीएफ पृष्ठ ९–१०। -->
-
-तमिळ मूल में शङ्का का अभिप्राय यह है—“भगवत्कैङ्कर्य का भागवतकैङ्कर्य में पर्यवसान किस प्रकार होता है?” समाधान के लिए *वेदार्थसंग्रह* का लक्षण उद्धृत किया जाता है—
-
-परगत-अतिशयाधानेच्छया उपादेयत्वमेव यस्य स्वरूपं स शेषः; परः शेषी।
-
-*दूसरे का उत्कर्ष उत्पन्न करने की इच्छा से उसके द्वारा ग्रहण किए जाने योग्य होना जिसका स्वरूप है, वह शेष कहलाता है; और वह दूसरा शेषी कहलाता है।*
-
-*पर*—दूसरा, अर्थात् शेषी; *गत*—उससे सम्बन्धित; *अतिशय*—उत्कर्ष अथवा महिमा; *आधानेच्छया*—उस उत्कर्ष को उत्पन्न करने की इच्छा से; *उपादेयत्वमेव यस्य स्वरूपम्*—उस प्रयोजन से ग्रहण किए जाने के योग्य होना ही जिसका स्वभाव है। वही शेष है और जिसके लिए उसका उपयोग होता है, वह शेषी है। *वेदार्थसंग्रह* में दिए इस लक्षण के अनुसार परमेश्वर का शेषभूत जीव उनकी महिमा का उत्कर्ष करने के योग्य है। दूसरों का ऐसा उत्कर्ष करके उनके प्रयोजन का साधन करना ही अपना प्रयोजन मानना शेष का स्वरूप है।
-
-यहाँ *वेदार्थसंग्रह* के रचयिता का नाम बताना आवश्यक नहीं समझा गया। श्रीभाष्यकार सर्वलोकप्रसिद्ध हैं और परमपूजनीय गुरु हैं। उन्होंने इस वचन से *शेष* और *शेषी* का लक्षण निर्दिष्ट किया है। शेषी का उत्कर्ष हो—ऐसी किसी चेतन की इच्छा अपेक्षित होती है। वह इच्छा शेषी में हो सकती है, शेष में हो सकती है, दोनों में हो सकती है अथवा किसी अन्य मध्यस्थ में भी हो सकती है। जैसे “भार्या अपने भर्ता का उत्कर्ष करती है” इस व्यवहार में पति का उत्कर्ष चाहनेवाला पति स्वयं हो सकता है, पत्नी हो सकती है, दोनों हो सकते हैं अथवा कोई तीसरा भी। उत्कर्ष उत्पन्न होने के सम्बन्ध से ही शेष-शेषी का व्यवहार सम्भव है।
-
-इस व्यवहार के लिए इच्छावान चेतन का होना आवश्यक है; किन्तु उत्कर्ष देनेवाली वस्तु और उसे ग्रहण करनेवाली वस्तु, दोनों का चेतन होना आवश्यक नहीं। वे चेतन अथवा अचेतन हो सकती हैं। “यह आभूषण उस स्त्री की शोभा बढ़ाता है”—इसमें आभूषण उत्कर्ष उत्पन्न करने के कारण शेष है और जिसकी शोभा बढ़ती है वह स्त्री शेषी है। इसी प्रकार समस्त चेतनाचेतन परमेश्वर के उत्कर्ष के साधन हैं, इसलिए परमेश्वर उनके शेषी हैं।
-
-उत्कर्ष उत्पन्न करने की इच्छा स्वयं परमेश्वर में भी हो सकती है, जैसा “उदाराः सर्व एवैते”, “अहं भक्तपराधीनः” तथा सुग्रीवसम्बन्धी वचन में सूचित है। वह शेष में भी हो सकती है, जैसा “पिता त्वं माता त्वम्”, “तवाहमस्मि” आदि भक्तवचनों में प्रकट होता है। दोनों में भी वह इच्छा सम्भव है। गीता में प्रेमपूर्वक भजन करनेवालों को भगवान् बुद्धियोग देते हैं; वहाँ निर्दिष्ट *प्रीतिपूर्वक* भाव का सम्बन्ध भक्त के प्रेमपूर्ण भजन तथा भगवान् के प्रेमपूर्ण अनुग्रह—दोनों से समझा जा सकता है। अथवा यह इच्छा किसी तीसरे पुरुष में भी सम्भव है।
-
-<!-- मूल पीडीएफ पृष्ठ ११। -->
-
-इस अन्तिम पक्ष के लिए वचन उद्धृत किया गया है—
-
-यस्य प्रसादे सततं प्रसीदेयुरिमाः प्रजाः ।
-स रामो वानरेन्द्रस्य प्रसादमभिकाङ्क्षते ॥
-
-*जिनके अनुग्रह से ये समस्त प्रजाजन सदा सुखी हो सकते हैं, वही श्रीराम वानरराज सुग्रीव के अनुग्रह की आकाङ्क्षा करते हैं।*
-
-इस प्रकार उत्कर्ष उत्पन्न करने की इच्छा शेष तथा शेषी से भिन्न लक्ष्मण अथवा महर्षि जैसे किसी तीसरे पुरुष में भी हो सकती है। लक्षण में कही हुई इच्छा को केवल उत्कर्ष ग्रहण करनेवाले अथवा देनेवाले तक सीमित समझने की आवश्यकता नहीं।
-
-अब यदि कोई कहे कि शेष-शेषी का लक्षण जीव की भगवान् के प्रति परतन्त्रता तो बताता है, किन्तु अचेतन की शेषता नहीं, तो उसके निराकरण के लिए अगले पाँच वाक्यों में कहा जाता है कि उक्त उत्कर्ष वस्तु की शक्ति के अनुरूप होना चाहिए। जिस वस्तु में उत्कर्ष उत्पन्न करने की शक्ति हो, उसका शेष होना सिद्ध है। उसका स्वयं आनन्दानुभव करने में समर्थ होना आवश्यक नहीं है। कोई शेष पदार्थ जड हो और सुखानुभव न कर सके, तो उससे शेषत्व की हानि नहीं होती; उसमें उत्कर्ष उत्पन्न करने की सामर्थ्य पर्याप्त है।
-
-उदाहरणार्थ, वेतन लेनेवाला सेवक हमारे लिए कुछ समय शेषभूत हो सकता है। वेतन मिलते रहने तक उसका सेवकत्व रहता है; सदा और स्वभावतः नहीं। इस सेवा से होनेवाला उत्कर्ष किसी बाह्य उपाधि के कारण है; अतः वह हमारे स्वरूपगत शेषत्व का उदाहरण नहीं है। हमारा परमेश्वर के साथ सम्बन्ध भिन्न है। कहा गया है—
-
-दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः।
-
-*समस्त जीवात्माएँ स्वभावतः परमात्मा की दासभूत हैं।*
-
-यहाँ उनका शेषत्व वस्तु के स्वरूप के अनुसार है। इसलिए परमेश्वर शेषी और हम उनके शेष हैं। इसी प्रकार सम्पूर्ण अचेतन जगत् भी परमेश्वर का उत्कर्ष करनेवाला है, इसलिए वह सब भी उनका शेष है। अब चेतन और अचेतन से होनेवाले उत्कर्ष का भेद बताया जाता है।
-
-<!-- मूल पीडीएफ पृष्ठ १२। -->
-
-तमिळ वचन का आशय है—जीवात्मा परमेश्वर के लिए कौन-सा उत्कर्ष उत्पन्न करता है, इसका विचार करने पर ज्ञात होता है कि उनका शरीर होना आदि कारणों से उत्कर्ष उत्पन्न करने की शक्ति चेतन और अचेतन, दोनों में समान है। श्रुति में समस्त चेतनाचेतन को श्रीहरि का शरीर कहा गया है। वे उनके अपृथक्सिद्ध विशेषण अथवा प्रकार हैं। शरीररूप से भगवान् की महिमा को अभिव्यक्त करने की क्षमता दोनों में विद्यमान है।
-
-किन्तु क्या चेतन होने से जीवात्मा में अचेतन से पृथक् कोई विशेषता नहीं होगी? क्या उसका उत्कर्ष केवल उतना ही है जितना जड पदार्थ का? इसका उत्तर है कि जीवात्मा अपनी चेतनापूर्वक प्रवृत्ति तथा सेवा से भगवान् के लीलारस और भोगरस के प्राकट्य का निमित्त बन सकता है। इस प्रकार वह विशेष उत्कर्ष का साधन होता है।
-
-चेतनातिशयाधाने अचेतनाद्विशेषः।
-
-*उत्कर्ष उत्पन्न करने में चेतन की अचेतन से विशेषता है।*
-
-इस जीव का विशिष्ट अतिशय *चैतन्यमुखेन*—चेतनापूर्वक होनेवाला है; अर्थात् उसकी अपनी प्रवृत्ति एवं कैङ्कर्य द्वारा। यह क्षमता चेतन में ही पाई जाती है। किन्तु इससे यह नहीं मानना चाहिए कि प्रत्येक चेतनापूर्वक किया गया कार्य भगवान् का प्रिय कैङ्कर्य है। यदि ऐसा माना जाए, तो स्वेच्छाचार से चलनेवाले नास्तिक की प्रवृत्ति और भक्त की सेवा में अन्तर ही नहीं बचेगा। अतः चेतन के उत्कर्षकारक होने के अनेक प्रकार समझने चाहिए।
-
-<!-- मूल पीडीएफ पृष्ठ १३। -->
-
-यदि कोई जीव शास्त्रनिषिद्ध आचरण करता है, तब दण्डधारी शासक भगवान् उस अपराधी को उचित दण्ड देकर अपनी शासनलीला का रस प्रकट करते हैं। इस दृष्टि से अपराधी की प्रवृत्ति भी ईश्वर की लीला के एक पक्ष का निमित्त बनती है; किन्तु वह भगवान् का प्रिय कैङ्कर्य नहीं है। यदि इसे सर्वथा न मानें, तो शास्त्रविरोधी जीव का शेषत्व ही असिद्ध होगा। और यदि प्रत्येक प्रकार के उत्कर्ष को इच्छित कैङ्कर्य मान लें, तो आज्ञापालन तथा आज्ञाभङ्ग में भेद न रहेगा। इसी प्रकार केवल शास्त्रविहित कर्म को लक्षण मानने पर शास्त्रीय नियन्त्रण से परे नित्य तथा मुक्त आत्माओं के शेषत्व का भी अनावश्यक निषेध हो जाएगा।
-
-इसलिए अधिकारीभेद के अनुसार अतिशयाधान के प्रकार भिन्न हैं। अगले तीन वाक्यों से यह बताया जाता है। जीव जब शास्त्र के विरुद्ध अर्थात् अधर्मानुकूल आचरण करता है, तब दण्डधारी ईश्वर, जो ऐसे अधर्मप्रवृत्त को शासन करते हैं, उस प्रवृत्ति से केवल अपनी लीलारस की अभिव्यक्ति करते हैं। इसी माध्यम से वह अपराधी उनके उत्कर्ष का एक निमित्त बनता है।
-
-पापकृत्पापमश्नुते।
-
-*पाप करनेवाला पाप का फल भोगता है।*
-
-इस वचन के अनुसार ईश्वर शासक बनकर पापी से उसके कर्मफल का अनुभव कराते हैं। वह कर्म ईश्वर की जगन्नियमनलीला में तो आता है, किन्तु उनके अभिमत कैङ्कर्य में नहीं।
-
-<!-- मूल पीडीएफ पृष्ठ १४–१५। -->
-
-जब जीव शास्त्रानुकूल आचरण करता है, तब स्थिति दूसरी होती है। प्रमाणवचन है—
-
-शुभे त्वसौ तुष्यति दुष्कृते तु न तुष्यतेऽसौ परमशरीरी।
-
-*शुभ कर्म होने पर वह परमशरीरी भगवान् प्रसन्न होते हैं; दुष्कर्म होने पर प्रसन्न नहीं होते।*
-
-धर्मानुकूल प्रवृत्ति से ईश्वर को सन्तोष होता है। साथ ही उनके औदार्य, सौलभ्य, सौशील्य, वात्सल्य, कारुण्य आदि गुणों की अभिव्यक्ति होती है। व्याख्याकार के तमिळ दृष्टान्त का आशय है कि जैसे किसी कन्या के लिए अनुरूप वर मिलने से उसकी दशा सार्थक होती है, वैसे ही ईश्वर के इन कल्याणगुणों की अभिव्यक्ति के लिए पात्र भक्त मिलते हैं; गुण व्यर्थ नहीं रह जाते। तब भगवान् स्वयं ऐसे भक्तों की प्रशंसा करते हैं—
-
-उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।
-आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥
-
-*ये सब निश्चय ही उदार हैं, किन्तु ज्ञानी तो मेरे मत में मेरा आत्मा ही है; क्योंकि समाहितचित्त होकर उसने मुझे ही अनुत्तम गति के रूप में स्वीकार किया है।*
-
-शुभ कर्म से भगवान् प्रसन्न होते हैं—यह वचन पूर्वकृत कर्मफल की प्राप्ति के प्रसङ्ग में आता है। जैसे मछली प्रवाह के विरुद्ध चलती है, वैसे ही जीव अपने पूर्व कर्म का फल प्राप्त करता है—इस प्रकार का दृष्टान्त मूल में उद्धृत है। यहाँ अभिप्राय इतना है कि शास्त्रसम्मत कर्म से भगवान् प्रसन्न होकर अनुग्रह करते हैं, जबकि निषिद्ध कर्म से अप्रसन्न होकर उसका उपयुक्त फल प्रदान करते हैं। भगवदाज्ञा का पालन करनेवाला अनुग्रहपात्र होता है, आज्ञाभङ्ग करनेवाला निग्रहपात्र। यहाँ *परमशरीरी* पद से स्पष्ट है कि प्रसन्न और अप्रसन्न होनेवाले समस्त जगत् के अन्तर्यामी परमेश्वर हैं, जीवमात्र नहीं।
-
-शास्त्रानुसार कर्म करनेवाला केवल भगवदनुग्रह ही नहीं पाता; वह भगवान् के कल्याणगुणों की अभिव्यक्ति का निमित्त भी होता है और स्वयं भगवान् उसकी उदार कहकर प्रशंसा करते हैं। गीता के उक्त श्लोक का प्रसङ्ग भी समझना चाहिए। श्रीकृष्ण ने पहले चार प्रकार के भक्त बताए: अपना खोया हुआ ऐश्वर्य फिर चाहनेवाला आर्त, नवीन ऐश्वर्य चाहनेवाला अर्थार्थी, जीवात्मविषयक ज्ञान का जिज्ञासु और परमेश्वर को ही परमप्राप्य माननेवाला ज्ञानी। इनमें ज्ञानी अत्यन्त प्रिय है, यह कहकर भगवान् चारों को उदार बताते हैं। सभी अपने अभिलषित फल के लिए उन्हीं की उपासना करते हैं। अपने लिए की गई अल्प-सी सेवा को भी भगवान् ऐसा मानते हैं मानो सेवक ने उन्हें सब कुछ दे दिया हो। ज्ञानी तो अपना आत्मधारण भी परमेश्वराधीन समझता है और उन्हें ही सर्वोत्कृष्ट प्राप्य मानता है; उनके बिना उसका आत्मधारण सम्भव नहीं। यही श्लोक का विशेष अभिप्राय है।
-
-<!-- मूल पीडीएफ पृष्ठ १६। -->
-
-अब नित्यों, मुक्तों और शरणागत प्रपन्नों का विषय कहा जाता है। शास्त्रानुकूल प्रवृत्ति उत्कर्ष का साधन कैसे है, यह निरूपित हो चुका है। नित्य और मुक्त जनों की सेवा में विशेषता है: वे परमेश्वर के अभिप्राय को प्रत्यक्ष जानकर उसके अनुसार कैङ्कर्य करते हैं। अतः उनका कैङ्कर्य भगवान् के लिए परमभोग्य और विशेष उत्कर्षकारक होता है। इसी प्रकार भारन्यास कर चुके कृतकृत्य प्रपन्न की शास्त्रानुगत सेवा भी भगवदभिप्राय के अनुसार होने से नित्यमुक्तों के कैङ्कर्य के समान प्रिय तथा भोग्य मानी जाती है।
-
-*स्तोत्ररत्न* का वचन है—
-
-प्रहर्षयिष्यामि सनाथजीवितः।
-
-*नाथ को पाकर सार्थक जीवनवाला होकर मैं आपको अत्यन्त हर्षित करूँगा।*
-
-सेवक की अभिलाषा है कि वह “मैं स्वतन्त्र कर्ता हूँ”, “फल मेरा है”, “मैं ही उसका भोक्ता हूँ” आदि भ्रमों को छोड़कर निरुपाधिक कैङ्कर्य करे और भगवान् को प्रसन्न करे। यही उसका प्रधान प्रयोजन है। नित्य तथा मुक्त जन सीधे भगवदभिप्राय जानकर सेवा करते हैं; उनके कार्य भगवान् में विशिष्ट भोगरस उत्पन्न करते हैं, अतः वे विशेष अतिशयाधायक हैं। भारन्यास कर चुका प्रपन्न अभी शास्त्र के माध्यम से भगवदभिप्राय जानता है; पर उसका कैङ्कर्य भी उसी उद्देश्य से होता है। इसीलिए यहाँ मुक्तों और प्रपन्नों की सेवा की तुलना की जाती है, उनकी अवस्थाओं को एक ही नहीं माना जाता।
-
-<!-- मूल पीडीएफ पृष्ठ १७–१८। -->
-
-प्रस्तुत *स्तोत्ररत्न* का सम्पूर्ण श्लोक है—
-
-भवन्तमेवानुचरन्निरन्तरं
-प्रशान्तनिःशेषमनोरथान्तरः ।
-कदाहमैकान्तिकनित्यकिङ्करः
-प्रहर्षयिष्यामि सनाथजीवितः ॥
-
-*समस्त अन्य मनोरथ पूर्णतः शान्त हो जाने पर, केवल आपका निरन्तर अनुसरण करनेवाला, आपका एकान्तिक नित्यकिङ्कर बनकर, नाथ की प्राप्ति से सार्थक जीवनवाला हुआ मैं कब आपको परम हर्षित करूँगा?*
-
-यहाँ इहलोक तथा स्वर्ग आदि के मनोरथों का सर्वात्मना परित्याग करके, भगवान् के दासभूत भक्त निरुपाधिक कैङ्कर्य की प्राप्ति के लिए प्रार्थना करते हैं। *भवन्तमेव*—अन्य किसी को अभिलषित किए बिना, प्राप्ता और प्राप्य दोनों सम्बन्धों में सर्वथा योग्य आपको ही। *निरन्तरम् अनुचरन्*—अन्यत्र मन न देकर, प्रत्येक अवस्था के अनुरूप सेवाओं द्वारा निरन्तर आपका अनुसरण करते हुए। *प्रशान्तनिःशेषमनोरथान्तरः*—इस कैङ्कर्यप्राप्ति की तीव्र इच्छा से अन्य सभी मनोरथ पूर्णतः शान्त हो गए हैं। *ऐकान्तिकनित्यकिङ्करः*—मन केवल आपमें स्थित होने से अन्य किसी का नहीं, सदा आपका ही सेवक। *कदाहम्*—मैं कब? *सनाथजीवितः*—अब तक अपने नाथ को न जानने से जो दैन्य था वह दूर हो, नाथ की प्राप्ति से जीवन सार्थक होकर। *प्रहर्षयिष्यामि*—निर्हेतुक कैङ्कर्य से आपको आनन्दित करूँगा। यही श्लोक का अभिप्राय है।
-
-पूर्वोक्त भेद इस प्रकार हैं—बद्धजीव शास्त्रविरुद्ध प्रवृत्ति द्वारा भगवान् की शासनलीला का निमित्त होकर अतिशयाधायक है; शास्त्रसम्मत प्रवृत्ति द्वारा उनके करुणा आदि गुणों की अभिव्यक्ति कराता है; नित्य और मुक्त जन अहङ्कार-ममकाररहित कैङ्कर्य से भोगरस उत्पन्न करते हैं। उद्धृत स्तोत्र में इस अन्तिम प्रकार की अभिलाषा बताई गई है।
-
-अगले तमिळ वचन का सम्भावित पाठ—
-
-> இப்பிரகாரம் சாஸ்த்ரமுகத்தாலே ஈச்வராபிப்ராயத்தை அறிந்து கைங்கர்யம் பண்ணுகிற க்ருதக்ருத்யனுக்கும் ஸமானம்.
->
-> [कन्नड-लिप्यन्तरण से प्रसङ्गानुसार सम्भावित तमिळ पाठ।]
-
-*इसी प्रकार शास्त्र के द्वारा ईश्वराभिप्राय जानकर कैङ्कर्य करनेवाले कृतकृत्य पुरुष के विषय में भी वही बात लागू होती है।* यहाँ कृतकृत्य वह है जिसने भारन्यास किया है। वह भगवदाज्ञारूप विधि-निषेधवाक्यों का अनुसरण कर शास्त्रसम्मत कैङ्कर्य करता है। भगवान् उससे प्रसन्न होते हैं और उसकी सेवा उनके लिए भोग्य बनती है; इस प्रकार प्रपन्न भी नित्य-मुक्तों के समान विशेष अतिशयाधायक है। सार यह हुआ कि निषिद्ध कर्म ईश्वर की दण्डलीला का, विहित कर्म उनकी प्रसन्नता एवं प्रशंसा का, नित्यमुक्तों का कैङ्कर्य विशेष भोगरस का तथा भारन्यास कर चुके पुरुष का कैङ्कर्य भी भगवदभिप्रायानुकूल सुख का साधन है।
-
-<!-- मूल पीडीएफ पृष्ठ १९–२०। -->
-
-अब सेवक को स्वयं प्राप्त होनेवाले फल का भेद बताया जाता है। बद्धजीव के निषिद्ध कर्म जब केवल दण्डलीला का निमित्त होते हैं, तब उसके लिए उन्हीं कर्मों का पर्यवसान नरक, हीन जन्म आदि अनेक अनर्थों में होता है। उस समय वे कर्म उसे प्रिय प्रतीत हों, तब भी वे भगवदभिमत के विरोधी हैं। भगवदाज्ञा का छेदन और आज्ञाकर्ता से द्रोह करने के कारण वह निग्रहपात्र होता है। इसलिए भगवान् की शासनलीला का निमित्त बनना उस अपराध का अनुमोदन नहीं है।
-
-दूसरी ओर बद्धावस्था तथा मुक्तावस्था में भगवान् के अभिप्राय को जानकर उसके अनुसार चलने पर परिणाम भिन्न है। बद्धजीव का ज्ञान सङ्कुचित है; अतः शास्त्र उसका ज्ञानचक्षु है और उसी के द्वारा वह ईश्वराभिप्राय जानता है। मुक्तावस्था में ज्ञान पूर्ववत् सङ्कुचित नहीं रहता, इसलिए वहाँ वह अभिप्राय प्रत्यक्ष ज्ञात होता है। उसके अनुरूप प्रवृत्तियाँ भगवल्लीलारस तथा भोगरस उत्पन्न करती हैं और कैङ्कर्यरूप हो जाती हैं। साथ ही सेवक अपना अभिमत पुरुषार्थ—परमपुरुष के कैङ्कर्य की प्राप्ति—पाता है। भगवान् को लीलारस तथा भोगरस का प्रयोजन प्राप्त होता है और जीव को अपना स्वाभाविक अभिलषित पुरुषार्थ। बद्धदशा में शास्त्र और मुक्तदशा में प्रत्यक्ष ज्ञान, दोनों उसी ईश्वराभिप्राय को जानने के विभिन्न साधन हैं।
-
-अब प्रश्न है कि ऐसा कैङ्कर्य भागवतकैङ्कर्यपर्यन्त कैसे है। लोक में राजा की अपेक्षा किसी अन्य की सेवा करनेवाले सेवक से राजा रुष्ट हो सकता है। किन्तु वही सेवक जब राजकुमार का अनुरागपूर्वक पालन-पोषण करता है, तो राजा को विशेष आनन्द होता है। इसी प्रकार भगवान् के अत्यन्त प्रिय व्यक्तियों का कैङ्कर्य भगवान् के लिए परमभोग्य है।
-
-<!-- मूल पीडीएफ पृष्ठ २०–२१। -->
-
-तमिळ तर्क का अभिप्राय है—
-
-> ஆனபின்பு சேதனனான இவன் புத்திபூர்வகமாக ஒரு ப்ரவ்ருத்தி பண்ணும்போது, தன் புருஷார்த்தமும் அனுஷங்கிகமாகிலும் புகவேண்டியதாய் வரும்போது, ஈச்வராபிப்ராயவிசேஷமுடையதாக வரவேண்டுகையால், அதற்காக ஈச்வராபிப்ராயத்தை ஆராய்ந்தவிடத்தில் பாகவத கைங்கர்யம் அவனுக்கு ஸர்வத்திலும் அபிமதமாயிருந்தது.
->
-> [कुछ तमिळ शब्द कन्नड प्रतिलिपि से प्रसङ्गानुसार पुनः स्थापित हैं।]
-
-*जब चेतन पुरुष बुद्धिपूर्वक कोई प्रवृत्ति करता है और उसमें उसका अपना पुरुषार्थ कम से कम आनुषङ्गिक रूप से आना चाहिए, तब वह प्रवृत्ति ईश्वर के विशेष अभिप्रायानुसार होनी चाहिए। उस अभिप्राय का विचार करने पर भागवतकैङ्कर्य भगवान् को सबसे अधिक प्रिय दिखाई देता है।*
-
-यहाँ अपने पुरुषार्थ का उल्लेख इस अर्थ में नहीं कि अपना लाभ भगवान् के सन्तोष से ऊपर रखा जाए। आशय यह है कि बुद्धिपूर्वक कर्म का सेवक को प्राप्त होनेवाला फल भी भगवान् के अभिमत के अनुरूप होना चाहिए। इसलिए ईश्वर के विशेष सङ्कल्प का विचार आवश्यक है। भगवान् के प्रीतिपात्र भागवतों की सेवा उन्हें अत्यन्त प्रिय है। अथवा अनेक प्रिय कार्यों में वह विशेष प्रधान है। अन्य प्राणियों से भिन्न मनुष्य को परमेश्वर ने बुद्धि प्रदान की है; अतः उसकी प्रवृत्तियाँ शास्त्रधर्म और ईश्वराभिप्राय पर आधारित होनी चाहिए। इनके विवेचन से भागवतकैङ्कर्य की विशेष प्रियता ज्ञात होती है। अब अनेक प्रमाण दिए जाते हैं।
-
-<!-- मूल पीडीएफ पृष्ठ २१–२२। -->
-
-प्रथम दो प्रमाण इस प्रकार हैं—
-
-आराधनानां सर्वेषां विष्णोराराधनं परम् ।
-तस्मात् परतरं प्रोक्तं तदीयाराधनं परम् ॥
-
-[प्रसङ्गानुसार पाठ-संशोधन; मुद्रित प्रतिलिपि का संस्कृत पाठ विकृत है।]
-
-*सभी आराधनाओं में विष्णु की आराधना श्रेष्ठ है; उससे भी उत्कृष्ट उन भगवान् से सम्बन्धित व्यक्तियों की आराधना कही गई है।*
-
-मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका भवेत् ।
-तस्मान्मद्भक्तभक्ताश्च पूजनीया विशेषतः ॥
-
-*मेरे भक्तों के भक्तों के प्रति मेरी प्रीति अत्यधिक होती है; अतः मेरे भक्तों के भक्त भी विशेष रूप से पूजनीय हैं।*
-
-पहला प्रमाण कहता है कि अन्य आराधनाओं से विष्ण्वाराधना श्रेष्ठ है; पर परमभागवतों की आराधना प्रत्यक्ष भगवदाराधना से भी अधिक प्रिय है। दूसरा प्रमाण उससे आगे बढ़कर भक्तों के भक्तों के प्रति भी भगवान् की विशेष प्रीति बताता है। भगवान् स्वयं की सामान्य आराधना से प्रसन्न होते हैं; भक्तिपूर्वक आराधना से अधिक प्रसन्न होते हैं; अपने भक्तों से उनकी और भी अधिक प्रीति है। अतः उन प्रीतिपात्रों की सेवा उन्हें विशेष सन्तोष देनेवाली है। पहले प्रमाण में भागवतकैङ्कर्य का माहात्म्य सिद्ध हुआ; दूसरे में भागवतों के भक्तों के कैङ्कर्य की विशेषता बताई गई।
-
-तीसरे प्रमाण से भगवद्भक्त के लक्षण कहे जाते हैं—
-
-मद्भक्तजनवात्सल्यं पूजायां चानुमोदनम् ।
-मत्कथाश्रवणे भक्तिः स्वरनेत्राङ्गविक्रिया ॥
-स्वयमाराधने यत्नो ममार्थे दम्भवर्जनम् ।
-ममानुस्मरणं नित्यं यच्च मां नोपजीवति ॥
-भक्तिरष्टविधा ह्येषा यस्मिन्म्लेच्छेऽपि वर्तते ।
-स विप्रेन्द्रो मुनिः श्रीमान् स यतिः स च पण्डितः ॥
-तस्मै देयं ततो ग्राह्यं स च पूज्यो यथा ह्यहम् ॥
-
-[दीर्घ उद्धरण में स्पष्ट रूप से दूषित अक्षरों को प्रसङ्गानुसार सुधारा गया है; पाठान्तर के लिए मूल मुद्रित प्रति देखनी चाहिए।]
-
-<!-- मूल पीडीएफ पृष्ठ २३–२४। -->
-
-भक्ति के आठ लक्षण क्रमशः समझाए जाते हैं। (१) *मद्भक्तजनवात्सल्यम्*—मेरे भक्तजनों में स्नेह एवं विश्वास। (२) *पूजायां चानुमोदनम्*—अन्य लोगों द्वारा की जानेवाली मेरी पूजा में आनन्द, अथवा मेरे भक्तों की पूजा में आनन्द। यहाँ *च* का प्रयोग होने से व्याख्याकार को भागवतों की पूजा का अर्थ भी उचित प्रतीत होता है। (३) *मत्कथाश्रवणे भक्तिः*—मेरी दिव्य चरितकथाएँ सुनने में अनुराग। (४) *स्वरनेत्राङ्गविक्रिया*—भक्ति से स्वर, नेत्र तथा अंगों में विकार। स्वर गद्गद होना, नेत्रों से आनन्दाश्रु बहना और शरीर में रोमाञ्च होना इसके उदाहरण हैं। भक्तिभाव से भगवान् के चरणकमलों का ध्यान करनेवालों के विषय में गद्गद कण्ठ, अश्रुपूर्ण नेत्र और रोमाञ्च का वर्णन किया गया है।
-
-(५) *स्वयमाराधने यत्नः*—स्वयं भगवान् की आराधना करने का प्रयत्न। (६) *ममार्थे दम्भवर्जनम्*—भगवान् के निमित्त किए जानेवाले कार्य में दिखावे का परित्याग। (७) *ममानुस्मरणं नित्यम्*—प्रतिदिन, अथवा सर्वदा, भगवान् का स्मरण। (८) *यच्च मां नोपजीवति*—भगवान् को मोक्ष से भिन्न फल प्राप्त करने का साधन न बनाना। ये आठ प्रकार की भक्ति जिस व्यक्ति में हों, वह म्लेच्छकुल में जन्मा हो तब भी अग्रगण्य ब्राह्मण के समान, मननशील मुनि, ज्ञानसम्पन्न, जितेन्द्रिय संन्यासी और पण्डित के समान माननीय है। इससे प्रत्येक वैदिक कर्म का अधिकार सभी के लिए समान हो जाना अभिप्रेत नहीं; यह कथन उसके आध्यात्मिक माहात्म्य और आदरयोग्यता को दर्शाता है।
-
-*तस्मै देयम्*—उसे देना चाहिए। *ततो ग्राह्यम्*—उससे ग्रहण करना चाहिए। *स च पूज्यो यथा ह्यहम्*—वह वैसे ही पूजनीय है जैसे मैं स्वयं। ग्रहण और दान के विषय में व्यवहारगत मर्यादा है। जहाँ ऐसे पुरुष से द्रव्य ग्रहण निषिद्ध है, वहाँ “ग्रहण” को विशेषतः ज्ञानग्रहण समझना उचित है—विशेषकर जब किसी तत्त्वविषयक संशय के निराकरण के लिए उसके पास निश्चयात्मक ज्ञान हो। जिन उपदेशों का अधिकार पृथक् नियमों से निर्धारित है, वे इस वचन से स्वतः सबके लिए अनुमत नहीं हो जाते। महाज्ञानी विदुर ने धृतराष्ट्र को नीति आदि का उपदेश दिया; ब्रह्मविद्या का ज्ञान होते हुए भी उसका उपदेश करने के लिए सनत्सुजात को प्रस्तुत किया। इससे ज्ञानी का सम्मान और विशिष्ट उपदेश के अधिकारी होने का भेद स्पष्ट होता है।
-
-इस उद्धरण से भागवतों के प्रति स्नेह और उनकी पूजा, दोनों का प्रतिपादन हुआ। भागवत निम्न वर्ण में उत्पन्न हो, तब भी उसकी महनीयता प्रकट हुई। हमारे कुछ आळ्वार ब्राह्मणवर्ण में उत्पन्न न होने पर भी नित्यसूरियों के अंशावतार तथा परमज्ञाननिधि हैं; इसीलिए पूर्वाचार्यों ने उन्हें गुरुपरम्परा में विशेष आदरपूर्वक स्थान दिया है।
-
-चतुर्थ प्रमाण में भगवान् अपने भक्त का लक्षण बताते हैं—
-
-अनन्यदेवता भक्ताः ये मद्भक्तजनप्रियाः ।
-मामेव शरणं प्राप्तास्ते मद्भक्ताः प्रकीर्तिताः ॥
-
-*जो अन्य देवता को परम आश्रय मानकर भक्ति नहीं करते, जो मेरे भक्तजनों के प्रिय हैं और उन्हें प्रिय रखते हैं, तथा जो मेरी ही शरण प्राप्त हुए हैं, वे मेरे भक्त कहलाते हैं।*
-
-*अनन्यदेवताभक्ताः*—अन्य देवता में परदेवताबुद्धि से भक्ति न रखनेवाले। *मद्भक्तजनप्रियाः*—मेरे भक्तजनों को प्रिय और मेरे भक्तजनों से प्रेम करनेवाले। *मामेव शरणं प्राप्ताः*—केवल मेरी ही शरण ग्रहण करनेवाले। *ते मद्भक्ताः प्रकीर्तिताः*—वे मेरे भक्त कहे गए हैं। जब भागवतों के प्रति प्रेम को भगवद्भक्त का लक्षण बताया गया, तब भागवतकैङ्कर्य का भगवान् को प्रिय होना भी प्रमाणित है। अन्य देवता को परदेवता न मानना और भगवद्भक्तों का विशेष आदर करना—दोनों यहाँ साथ-साथ प्रकट हैं।
-
-<!-- मूल पीडीएफ पृष्ठ २५–२६। -->
-
-पञ्चम प्रमाण भगवान् के वराहावतार के विषय में है—
-
-तस्य यज्ञवराहस्य विष्णोरमिततेजसः ।
-प्रणामं येऽपि कुर्वन्ति तेषामपि नमो नमः ॥
-
-*अपरिमित तेजस्वी यज्ञवराहस्वरूप विष्णु को जो प्रणाम भी करते हैं, उनको भी पुनः पुनः नमस्कार है।*
-
-*तस्य*—उन परमप्रसिद्ध भगवान् का; *यज्ञवराहस्य*—यज्ञस्वरूप श्रीवराहावतारी का; *अमिततेजसः*—अपरिमित तेजस्वी का; *येऽपि प्रणामं कुर्वन्ति*—जो केवल नमस्कार तक करते हैं; *तेषामपि नमो नमः*—ऐसे भागवतों को भी बारम्बार नमस्कार। भगवान् के समान उनके उत्तम भक्त भी प्रणाम के योग्य कहे गए हैं। श्रीवराह के दिव्यमङ्गलविग्रह को यज्ञमय बताया गया है। *विष्णुपुराण* के उद्धरण के अनुसार उनके चरणों में वेद, शरीर में यूप, दाँतों में यज्ञ, अन्य अंगों में अग्नि तथा विभिन्न कर्म और रोमों में दर्भ हैं। इस प्रकार, “हे स्वामिन्, आप ही यज्ञपुरुष हैं।” *श्रीमद्भागवत* में इसी भाव का अधिक विस्तार मिलता है।
-
-षष्ठ प्रमाण में कहा गया है कि भगवान् के आश्रित का आश्रय करने से, तथा ऐसे आश्रित की सेवा करनेवाले का भी सेवन करने से, संसार के लोग सब पापों से शुद्ध हो जाते हैं। उद्धरण के कुछ भाग प्रति में अपठनीय हैं; अन्त का भाव स्पष्ट है—“इस संसार में मनुष्य समस्त पापों से शुद्ध होते हैं।” व्याख्या में भागवतों की परम्परा का उल्लेख है: पहले भगवदाश्रित भागवत, फिर उसके आश्रित भागवत और फिर उसके सेवक। इस प्रकार निरन्तर सत्सङ्ग से वे पापों को दूर करते हैं। यह भी कहा गया है कि तीर्थ समयान्तर में शुद्ध करते हैं, पर साधुपुरुष दर्शनमात्र से पवित्र करते हैं। ऐसे प्रमाणों के विचार से भागवतकैङ्कर्य की प्रधानता सिद्ध होती है।
-
-कन्नड में लिप्यन्तरित तमिळ वाक्य का सम्भावित रूप है—
-
-> ராஜகுமாரோபலாளனம்போலே பாகவத கைங்கர்யம் பகவானுக்கு அபிமதமாயிருக்கையாலே, சேஷபூதனான இவன் செய்யும் கிஞ்சித்கார்யங்களில் பாகவத கைங்கர்யம் ப்ரதானமாயிற்று.
->
-> [कन्नड-लिप्यन्तरण से प्रसङ्गानुसार पुनः स्थापित।]
-
-*जैसे राजकुमार का लालन-पालन राजा को अत्यन्त प्रिय होता है, वैसे ही भगवान् को भागवतकैङ्कर्य प्रिय होने के कारण उनके शेषभूत जीव के छोटे-बड़े सेवाकार्यों में भागवतकैङ्कर्य प्रधान हो गया है।* जीव अनेक प्रकार की सेवा करता है; उनमें श्रीपति सर्वशेषी की विशेष प्रीति का पात्र यही कैङ्कर्य है। जैसे नित्य तथा नैमित्तिक कर्मों में अग्नि एवं आदित्य का आराधन उनके अन्तर्यामी भगवान् का ही आराधन होता है, वैसे ही भागवतों की सेवा भी उनके अन्तर्यामी भगवान् की सेवा बनती है। भगवान् के प्रिय भक्तों के कारण तथा उनके अन्तर्यामी होने के कारण यह उन्हें अत्यन्त प्रिय है।
-
-अब प्रश्न उठता है कि अनन्यार्हशेषत्ववाला प्रपन्न भगवान् के अतिरिक्त अन्य व्यक्तियों की आराधना करे, तो उसके एकनिष्ठ शेषत्व से विरोध नहीं होगा? आगे उत्तर है कि विरोध नहीं है।
-
-<!-- मूल पीडीएफ पृष्ठ २७–२८। -->
-
-**भागवतकैङ्कर्य स्वयं भगवदाराधन है।**
-
-प्रथम प्रमाण का उपलब्ध पाठ है—
-
-ये यजन्ति पितॄन् देवान् ब्राह्मणान् सहुताशनान् ।
-सर्वभूतान्तरात्मानं विष्णुमेव यजन्ति ते ॥
-
-[अत्यन्त विकृत मुद्रित पाठ से सम्भावित पुनर्निर्माण; आगे पाठान्तर दिया जाता है।]
-
-*जो पितरों, देवताओं तथा अग्निसहित ब्राह्मणों का यजन करते हैं, वे वस्तुतः सर्वभूतान्तर्यामी विष्णु का ही यजन करते हैं।*
-
-बाह्य रूप में पितर, इन्द्रादि देवता और अग्निमुख से यज्ञ-होम सम्पन्न करनेवाले ब्राह्मण आराध्य प्रतीत होते हैं। किन्तु उनके अन्तर्यामी भगवान् ही उस आराधना के परम आश्रय हैं। आशय यह नहीं कि किसी अन्य देवता को स्वतन्त्र परमेश्वर मानना उचित है; बल्कि यह कि शरीर-शरीरीसम्बन्ध से सबके अन्तर्यामी परमेश्वर ही तच्छरीरक रूप में आराधित होते हैं। इसी प्रकार भागवत का कैङ्कर्य होने पर उस भागवत के अन्तर्यामी भगवान् ही उसका परम ग्रहण करते हैं।
-
-व्याख्याकार ने बताया है कि कुम्भकोणम् में मुद्रित प्रति में इस श्लोक का दूसरा पाठ मिलता है। उसमें कर्म, मन तथा वाणी से पितर, देवता, गुरु, गौ, द्विज, माता-पिता आदि का यजन करके विष्णु के यजन की बात कही गई है। दोनों पाठों के शब्दों में पर्याप्त अन्तर है, यद्यपि अभिप्राय में अन्तर नहीं। अपनी कवित्वशक्ति से मनमाने पाठान्तर गढ़ने की प्रवृत्ति को वे शोचनीय कहते हैं। यहाँ पाठभेद को यथावत् निर्दिष्ट किया गया है, उसे छिपाकर किसी एक पाठ में नहीं मिलाया गया।
-
-भगवद्गीता में कहा गया है—
-
-यो यो यां यां तनुं भक्तः श्रद्धयार्चितुमिच्छति ।
-तस्य तस्याचलां श्रद्धां तामेव विदधाम्यहम् ॥
-
-*जो-जो भक्त जिस-जिस रूप की श्रद्धापूर्वक अर्चना करना चाहता है, मैं उसी रूप में उसकी श्रद्धा को स्थिर करता हूँ।*
-
-अग्निमुख से किए गए होम तथा ब्राह्मणसन्तर्पण के द्वारा भगवान् प्रसन्न होते हैं, जब उनका सम्बन्ध उनके अन्तर्यामी के रूप में समझा जाए। भागवत में भी कहा गया है कि सर्वयज्ञभोक् भगवान् को अग्निमुख से दी गई हवि की अपेक्षा विप्रमुख में दी गई हवि से अधिक प्रीति होती है। इससे उनके अन्तर्यामी होने पर आश्रित व्यक्तियों के आदर की महिमा दिखाई गई है।
-
-परन्तु यह आवश्यक भेद है। गीता कहती है—
-
-येऽप्यन्यदेवताभक्ता यजन्ते श्रद्धयान्विताः ।
-तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम् ॥
-अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च ।
-न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते ॥
-
-*हे कौन्तेय, अन्य देवताओं के भक्त भी श्रद्धापूर्वक यजन करते हुए मेरा ही यजन करते हैं, किन्तु विधिपूर्वक नहीं। समस्त यज्ञों का भोक्ता और स्वामी मैं ही हूँ; वे मुझे यथार्थतः नहीं जानते, इसलिए अपेक्षित परमफल से च्युत होते हैं।*
-
-<!-- मूल पीडीएफ पृष्ठ २९–३०। -->
-
-अन्य देवता को स्वतन्त्र परब्रह्म मानकर आराधना करनेवाला परमेश्वर के तत्त्व को नहीं जानता। उसका यजन अन्ततः अन्तर्यामी भगवान् तक पहुँचता है, फिर भी यथार्थ तत्त्वज्ञान और समुचित विधि के अभाव से परमफल का साधन नहीं बनता। भागवताराधना इससे भिन्न है। इसमें भगवान् के अत्यन्त प्रिय भक्त का उनके अन्तर्यामीसम्बन्ध को जानकर आदर किया जाता है; अतः स्वयं भगवान् उससे विशेष सन्तुष्ट होते हैं।
-
-गीता का अगला प्रमाण है—
-
-तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते ।
-प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥
-
-*उन चार भक्तों में निरन्तर मुझसे युक्त, एकनिष्ठ भक्तिवाला ज्ञानी विशिष्ट है। मैं ज्ञानी को अत्यन्त प्रिय हूँ और वह भी मुझे अत्यन्त प्रिय है।*
-
-*तेषाम्*—पहले कहे हुए चार भक्तों में। *ज्ञानी*—वह ज्ञानी भक्त। *नित्ययुक्तः*—साधनदशा तथा प्राप्यदशा दोनों में सदा मुझसे युक्त। *एकभक्तिः*—प्रह्लाद के समान केवल मुझमें भक्ति रखनेवाला। *विशिष्यते*—विशेष माहात्म्य से सम्पन्न और भगवान् को अत्यन्त प्रिय। *अहम्*—सर्वज्ञ-सर्वशक्तिमान् मैं; *ज्ञानिनः अत्यर्थं प्रियः*—उस ज्ञानी को अवर्णनीय रूप से प्रिय हूँ। *स च मम प्रियः*—वह भी मुझे उसी प्रकार अत्यन्त प्रिय है। परमैकान्ति की ओर भगवान् के इस प्रेमपरतन्त्र स्वभाव का विचार करने पर उनका अगला वचन समझ में आता है—
-
-ज्ञानी त्वात्मैव मे मतम्।
-
-*ज्ञानी तो मेरे मत में मेरा आत्मा ही है।*
-
-जैसे ज्ञानी भगवान् से पृथक् अपना आत्मधारण सम्भव न समझकर उन्हें अपना आत्मा मानता है, वैसे ही भगवान् अत्यन्त स्नेहवश कहते हैं कि उस ज्ञानी के बिना वे भी नहीं रह सकते; अतः उसे अपना आत्मा मानते हैं। इसी कारण भगवान् अपने अन्तर्यामीसम्बन्ध से भागवत को की गई सेवा अपने को की गई सेवा समझकर प्रसन्न होते हैं। तमिळ वचन का यही भाव है कि भागवतकैङ्कर्य को भगवान् अपने अन्तर्यामीस्वरूप के प्रति अर्पित सेवा मानते हैं।
-
-“वह मुझे ही अनुत्तम गति मानकर स्थित है”—गीता के अगले पद ज्ञानी की इस विशेष प्रियता का कारण बताते हैं। उसके आत्मधारण का आधार भगवान् के अतिरिक्त कुछ नहीं। भगवान् इसी प्रेमभाषा में ज्ञानी को अपने लिए अनिवार्य बताते हैं। यहाँ जीव की तात्त्विक परतन्त्रता के समानार्थक कोई परमेश्वरपरतन्त्रता अभिप्रेत नहीं, अपितु भगवान् का भक्तवात्सल्य और भक्तसेवा से होनेवाला सन्तोष प्रतिपादित है।
-
-<!-- मूल पीडीएफ पृष्ठ ३१–३२। -->
-
-*यतीन्द्रमतदीपिका* में एकान्ति और परमैकान्ति दो प्रकार के प्रपन्नों का भेद कहा गया है। एकान्ति मोक्ष के साथ किसी अन्य फल की भी अपेक्षा कर सकता है; परमैकान्ति भगवान् से भक्ति, ज्ञान और परमप्राप्य से अतिरिक्त कुछ नहीं चाहता। परमेश्वर को *प्रकारी* कहने से यह बताया गया है कि जीव उनके अपृथक्सिद्ध विशेषणरूप प्रकार हैं। *श्रीमद्रामायण* में यह सम्बन्ध सुन्दर प्रकार से प्रदर्शित है।
-
-लक्ष्मण श्रीराम से कहते हैं—
-
-न च सीता त्वया हीना न चाहमपि राघव ।
-मुहूर्तमपि जीवावो जलान्मत्स्याविवोद्धृतौ ॥
-
-*हे राघव! न तो सीता आपसे पृथक् और न ही मैं आपसे पृथक् क्षणमात्र भी जीवित रह सकते हैं; जल से निकाली हुई मछलियों की भाँति हम दोनों की दशा होगी।*
-
-सीता और लक्ष्मण श्रीराम के अपृथक्सिद्ध प्रकार हैं; उनके बिना उनकी स्थिति सम्भव नहीं। सुग्रीव से सम्बन्धित रामायण-वचनों में भी भगवान् के अनन्यार्ह शेष होने तथा उन्हीं के तेज से अपनी सत्ता और सामर्थ्य बने रहने का भाव प्रकट है। दूसरी ओर जब श्रीराम कहते हैं कि सुग्रीव को विपत्ति आ जाए तो उन्हें सीता से भी क्या प्रयोजन, तब ज्ञानी भक्त का संरक्षण भगवान् के लिए कितना प्रिय है, यह व्यक्त होता है। ऐसे प्रसङ्ग “ज्ञानी मेरा आत्मा है” का भाव स्पष्ट करते हैं।
-
-इस प्रकार भगवान् प्रेमवश ज्ञानी को अपने आत्मा के समान मानते हैं; इसलिए उस ज्ञानी को की हुई सेवा अपने को की हुई सेवा समझकर आनन्दित होते हैं। पूर्ववाक्य में भागवतशेषत्व तथा भागवतकैङ्कर्य का भगवान् को प्रत्यक्ष और परोक्ष, दोनों प्रकार से अभिमत होना बताया गया। आगे दोनों सम्बन्धों का भेद स्पष्ट होता है—
-
-यथा भागवते शेषत्वं सद्वारकाद्वारभेदेन द्विविधं तथा भागवते कैङ्कर्यमपि द्विविधम्।
-
-*जैसे भागवत के प्रति शेषत्व सद्वारक और अद्वारक—दो प्रकार का है, वैसे ही भागवतकैङ्कर्य भी दो प्रकार का है।*
-
-केवल इतना ही नहीं कि भगवदभिमत होने से भागवतशेषत्व और भागवतकैङ्कर्य उचित हैं; स्वयं भागवत के शेष होने का सम्बन्ध भी भगवान् के माध्यम से प्राप्त होता है। इसीलिए भागवतसेवा प्रत्यक्ष तथा भगवान् द्वारा माध्यमभूत—दोनों प्रकार से सम्भव है। अगले वाक्यों में यह भेद विकसित करके *नित्यं श्रिया* से आरम्भ होनेवाली स्वकारिका दी जाती है। परमात्मा का हम पर स्वाभाविक शेषित्व “सब आत्माएँ स्वभावतः दास हैं” इस प्रमाण के अनुसार अद्वारक है; उनके प्रिय भागवतों के द्वारा सद्वारक सम्बन्ध भी प्राप्त होता है।
-
-<!-- मूल पीडीएफ पृष्ठ ३३–३४। -->
-
-आचार्य की स्वकारिका इस प्रकार है—
-
-नित्यं श्रिया समेतस्य भक्तैरात्मवतस्तथा ।
-सद्वारकं च स्वाशेषित्वं परमात्मनः ॥
-
-[पाठ संदिग्ध : मुद्रित कारिका के मध्य तथा अन्तिम अक्षर विकृत हैं; उसका व्याख्यात अर्थ नीचे दिया जा रहा है।]
-
-*जो परमात्मा सदा श्रीसहित हैं और जिनके भक्त उनके आत्मा के समान प्रिय हैं, उनका शेषित्व अद्वारक भी है तथा उन प्रियजनों के माध्यम से सद्वारक भी।*
-
-*नित्यम्*—सर्वदा; *श्रिया समेतस्य*—महालक्ष्मी से कभी पृथक् न होनेवाले; *भक्तैः*—परमभागवतोत्तमों से; *सदा*—हर समय; *आत्मवतः*—अपने भक्तों को आत्मतुल्य माननेवाले, अथवा उन्हें अपने स्वरूप से सम्बन्धित रखनेवाले; *परमात्मनः*—निरतिशय परमेश्वर का; *शेषित्वम्*—शेषी होने का भाव; *सह*—अद्वारक सम्बन्ध के साथ; *सद्वारकं च स्यात्*—भागवतों के माध्यम से भी शेषित्व होता है।
-
-प्रमाणों में भगवान् की लीलाविभूति तथा नित्यविभूति को श्रीपति और उनकी पत्नी लक्ष्मी—दोनों की शेषभूत कहा गया है। एक ही शेषित्व श्रीलक्ष्मीनारायण दोनों में उचित रूप से विद्यमान है। जैसे जीव परमात्मा का साक्षात् शेष है और श्री के माध्यम से भी उनसे सम्बन्ध रखता है, वैसे ही भगवान् का शेषित्व साक्षात् और प्रिय भागवतों के माध्यम से, दोनों प्रकार से कहा जा सकता है। देवदत्त का गृह साक्षात् देवदत्त का है, फिर भी देवदत्त के सम्बन्ध से उसकी पत्नी और पुत्रों का भी है। यह दूसरे प्रकार का सम्बन्ध मिथ्या नहीं, किन्तु पहले स्वामित्व से पृथक् स्वतन्त्र स्वामित्व भी नहीं है। उसी प्रकार भगवान् अपने दासों को अपने प्रिय भागवतों की सेवा में नियुक्त करें, यह सर्वथा युक्तिसङ्गत है।
-
-कारिका की दूसरी प्रकार से भी व्याख्या सम्भव है। “सदा श्रीसहित” से उस भगवान् का बोध होता है जिनका श्री के साथ एक शेषित्व है; “भक्तों से, जो उनके आत्मा के समान हैं” से उनके माध्यम से होनेवाला शेषित्व बताया जाता है। अथवा सदा लक्ष्मीसहित तथा भक्तों से संयुक्त भगवान् का अपने आत्मतुल्य ज्ञानियों के प्रति प्रत्यक्ष एवं परोक्ष शेषित्व समझा जा सकता है। लक्ष्मी के लिए मात्र “समेतस्य” कहा गया, किन्तु भक्तों के विषय में “आत्मवतः” जैसी विशेषता है; इससे परमभागवतों के प्रति भगवान् की अत्यन्त आत्मीय प्रीति प्रकट होती है। रामायण के प्रमाण से इसकी पुष्टि की जाती है—
-
-अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम् ।
-न हि प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः ॥
-
-*हे सीते, मैं प्राण भी त्याग सकता हूँ; लक्ष्मण सहित तुम्हें भी त्याग सकता हूँ; किन्तु विशेषकर ब्राह्मणों को दी हुई प्रतिज्ञा का त्याग नहीं कर सकता।*
-
-यह श्लोक अत्यन्त अर्थगर्भित है। प्रतिज्ञा छोड़ने की अपेक्षा श्रीराम अपने अत्यन्त प्रिय प्राणों को भी छोड़ देंगे। जिस प्रतिज्ञा का पालन ब्राह्मणों के लिए किया गया है, वह उनके लिए आत्मस्वरूप के समान प्रिय है। सीता प्राणों से भी अधिक प्रिय हैं; तथापि उनके परित्याग का उल्लेख करते हैं। लक्ष्मण के लिए “देश-देश में पत्नी और बन्धु मिल जाते हैं, पर सहोदर भाई कहाँ मिलता है” यह स्मरणीय है; वह सीता से भी प्रिय है। तथापि प्रतिज्ञा की रक्षा के लिए इन सबका त्याग सम्भावित बताते हैं। इन सबमें परमप्रिय सत्यसङ्कल्प है, विशेषतः शरणागत संरक्षण के लिए दी हुई प्रतिज्ञा। इससे जिनके संरक्षण का भार भगवान् ने स्वीकार किया, उनके प्रति उनकी असाधारण प्रीति प्रतिपादित होती है।
-
-<!-- मूल पीडीएफ पृष्ठ ३५–३६। -->
-
-**भगवच्छेषत्व का भागवतपर्यन्त होने में लौकिक दृष्टान्त और प्रमाण।**
-
-पुनः यह शङ्का उठती है कि प्रपन्न श्रीपति का निरुपाधिक शेष है, जबकि महाभागवत का शेष सापेक्ष सम्बन्ध से है। तब दूसरे सम्बन्ध को पहले की अनिवार्य पराकाष्ठा कैसे माना जाए? समाधान में राजा का लौकिक उदाहरण दिया जाता है। स्वतन्त्र और स्वच्छन्द लीलापरायण राजा अपने शरीर में पहने आभूषण तथा पुष्पमाला अपने सेवकों के गलों में, हाथियों और घोड़ों के गलों में भी, इच्छानुसार पहना देता है। जो वस्तुएँ पहले राजा के अलङ्कार थीं, वे राजा की इच्छा से उसके आश्रितों के अलङ्कार बन जाती हैं।
-
-इस दृष्टान्त में आभूषण तथा माला के स्थान पर प्रपन्न जीव, सेवक एवं हाथी-घोड़ों के स्थान पर परमभागवतोत्तम और राजा के स्थान पर श्रीपति ग्रहण किए जाने चाहिए। जैसे राजा ऐसा करने में स्वतन्त्र है, वैसे ही श्रीपति अपने शेषभूत प्रपन्न को भागवतों का शेष बनाकर प्रसन्न हो सकते हैं। यह नहीं कहना चाहिए कि प्रपन्न चेतन है और माला अचेतन, इसलिए दृष्टान्त अनुचित है। जिस विषय के लिए दृष्टान्त दिया गया है, उस विषय में प्रपन्न भी अपने परमस्वामी के अधीन है और उनकी इच्छानुसार नियुक्त होने योग्य है। “पहना देना” का प्रयोग उसी पूर्ण पारतन्त्र्य को दर्शाता है। अब आळ्वारसूक्तियों और पुराणप्रमाणों से इसकी पुष्टि की जाती है।
-
-*अमलनादिपिरान्* का वचन है—
-
-> அடியார்க்கு என்னை ஆட்படுத்த விமலன் …
->
-> *जिस निर्मल प्रभु ने मुझे अपने भक्तों का दास बनाया …*
-
-सम्पूर्ण पाशुर में श्रीरङ्गनाथ की स्तुति है। वे निर्मल आदिकारण हैं, नित्यविभूति के स्वामी हैं, वेङ्कटाचल के सुगन्धित उद्यानों के अधिपति हैं; उनके कमलचरण गायक के नेत्रों में प्रविष्ट हुए हैं। टीका में पदों का अर्थ क्रमशः किया जाता है। *अमलन्*—दोषरहित होने से निर्मल। *आदिपिरान्*—जगदुत्पत्तिकारण तथा समस्त चेतनों के महान् उपकारी। *अडियार्क्कु एन्नै आट्पडुत्त*—जिसने मुझे अपने सेवकों की सेवा में लगाया। *विमलन्*—अनुग्रह और संरक्षण से प्रकाशित। वह नित्यमुक्तों के स्वामी और लीलाविभूति में भी विराजमान हैं। तिरुवेङ्कट के पुष्पित उपवन और सप्तप्राकारयुक्त दिव्य श्रीरङ्गम उनकी लीलास्थली हैं।
-
-गायक अपने नीच जन्म के कारण परमस्वामी का दर्शन अपने लिए असम्भव मानता था। किन्तु भगवान् की निर्हेतुक कृपा से उनके कमल के सदृश श्रेष्ठ दोनों चरण उसकी दृष्टि में आ गए। ऐसे दिव्यदर्शन की प्राप्ति दयावात्सल्यसम्पन्न स्वामी तथा अनन्यगति दास के सम्बन्ध के अनुरूप है। विशेषतः पाशुर भगवान् के उस महोपकार की प्रशंसा करता है, जिसके द्वारा उन्होंने गायक को अपने भक्तों की सेवा में नियुक्त किया।
-
-<!-- मूल पीडीएफ पृष्ठ ३७। -->
-
-दूसरा प्रमाण नारदजी का वचन है—
-
-नारदोऽहमनुप्राप्तस्त्वद्दर्शनकुतूहलात् ।
-प्रभवो भगवद्भक्ता मादृशां सततं द्विज ॥
-
-*हे द्विज! मैं नारद तुम्हारा दर्शन करने की उत्कण्ठा से यहाँ आया हूँ। हमारे जैसे लोगों के लिए भगवद्भक्त सदा स्वामी हैं।*
-
-*अहं नारदः*—मैं नारद; *हे द्विज*—हे ब्राह्मण; *त्वद्दर्शनकुतूहलात् अनुप्राप्तः*—तुम्हें देखने के उत्कण्ठाभाव से तुम्हारे निकट आया हूँ। इसका कारण यह है कि *भगवद्भक्ताः*—भगवान् के अन्तरङ्ग भक्त अर्थात् परमभागवतोत्तम, *मादृशाम्*—हम जैसे भागवतनिष्ठ प्रपन्नों के, *सततम्*—सर्वदा, *प्रभवः*—स्वामी हैं। नारद मुनि ने अपने को परमभागवतों का दास स्पष्ट कहा है। उक्त आळ्वार-पाशुर में भी भगवान् नित्यमुक्तों के नियामक, नित्यविभूति के स्वामी और लीलाविभूति में अवस्थित हैं। उनके चरणों का दर्शन गायक भगवान् का निर्हेतुक उपकार और अपना परम सौभाग्य समझता है।
-
-<!-- मूल पीडीएफ पृष्ठ ३८–३९। -->
-
-किन्तु नारद ने *सततम्* अर्थात् सदैव क्यों कहा, जबकि पृथ्वीलोक के भागवतों का दास्य केवल यहाँ के कुछ समय में ही प्राप्त होता दिखाई देता है? आचार्य की कारिका में भी *सदा* कहा गया है। परमभागवतों को केवल सामान्य मनुष्य नहीं मानना चाहिए। वे कभी भगवदंश अथवा नित्य-मुक्तों के अंशरूप भी हो सकते हैं; देहावसान के बाद उन्हें मुक्ति प्राप्त होती है। अतः उनसे सम्बन्धित यह दास्य नित्यरूप से भी संगत है। मुख्य बात यह है कि जीव का भगवच्छेषत्व स्वरूपतः प्राप्त है, बाह्य उपाधि से नहीं। “दासभूताः स्वतः सर्वे” में भी यही अभिप्राय है। जब भगवच्छेषत्व जीव का स्वाभाविक सम्बन्ध है, तब भगवत्सम्बन्धियों के प्रति उसका उचित शेषत्व भी स्वरूपतः सम्बद्ध माना जा सकता है।
-
-दूसरा आळ्वारवचन इस प्रकार अर्थ देता है—
-
-> மற்றோர் தெய்வம் உளதென்றிருப்பாரோடு ஒத்திலேன்; உற்றதும் உன்னடியார்க்கடிமை.
->
-> [कन्नड-प्रतिलेख से प्रसङ्गानुसार सम्भावित तमिळ पुनर्निर्माण; प्रमाणित पाठ से मिलान अपेक्षित।]
->
-> *जो श्रीपति से भिन्न किसी अन्य परमदेवता का प्रतिपादन करते हैं, उनका मैं संग नहीं करता। मैंने प्रेमपूर्वक आपकी चरणसेवा करनेवाले भक्तों का दास्य ही स्वीकार किया है।*
-
-इस पाशुर की व्याख्या परदेवतापारमार्थ्याधिकार में पहले की गई है। यहाँ उसी का स्मरण कराया गया है। श्रीपति का अत्यन्त परतन्त्र प्रपन्न उनकी इच्छानुसार नियुक्त होने योग्य है; इसीलिए उसका भगवच्छेषत्व भागवतशेषत्व तक पहुँचता है। “आत्मस्वरूप के अनुरूप सम्बन्ध” कहने से कोई क्षणिक, केवल व्यवहारगत दास्य नहीं, अपितु स्वयं जीव के स्वभाव पर आधारित सम्बन्ध अभिप्रेत है।
-
-अब तक के प्रमाणों से यह निष्कर्ष जीव के स्वरूप तथा भगवान् की इच्छा द्वारा सिद्ध हुआ। अगला वाक्य यह भी दिखाता है कि भगवान् तथा उनके भक्तों के गुणज्ञान द्वारा यह शेषत्व स्वेच्छा से स्वीकार किया जा सकता है। नारदजी के “भगवद्भक्त हमारे स्वामी हैं” कथन का दूसरा पक्ष यही है।
-
-<!-- मूल पीडीएफ पृष्ठ ४०–४१। -->
-
-तमिळ व्याख्यान के अनुसार भागवतशेषत्व दो प्रकार से उत्पन्न होता है। प्रथम, जीव के स्वरूप तथा भगवान् की इच्छा के कारण। द्वितीय, भागवतों के उत्कृष्ट गुणों को जानकर अपनी स्वतन्त्र अभिलाषा से। नारद के वचन में *भगवद्भक्ताः* और *मादृशाम्* इन दोनों पदों से इन दोनों अर्थों का संकेत है। मूलरूप से भगवद्दास होने के कारण भगवान् अपने संकल्प से जीव को भक्तों की सेवा में नियुक्त करते हैं। फिर भागवतों के ज्ञान, भक्ति तथा वैराग्यादि उत्कृष्ट गुण देखकर जीव स्वयं भी उनका दास्य ग्रहण करता है।
-
-दूसरे पक्ष में रामायण से लक्ष्मणजी का प्रमाण है—
-
-अहमस्यावरो भ्राता गुणैर्दास्यमुपागतः ।
-कृतज्ञस्य बहुज्ञस्य लक्ष्मणो नाम नामतः ॥
-सुखार्हस्य महार्हस्य सर्वभूतहितात्मनः ।
-ऐश्वर्येण च हीनस्य वनवासाश्रितस्य च ॥
-
-*मैं इनका छोटा भाई हूँ, किन्तु इनके गुणों के कारण इनका दास बना हूँ। मेरा नाम लक्ष्मण है। मैं उस उपकारज्ञ, उपकार को महान् माननेवाले, सुख और परमसम्मान के अधिकारी तथा समस्त प्राणियों का हित चाहनेवाले श्रीराम का सेवक हूँ—चाहे वे ऐश्वर्यसम्पन्न हों अथवा राज्य खोकर वनवास में स्थित हों।*
-
-“मैं इनका छोटा भाई हूँ”—इससे जन्मसम्बन्ध ज्ञात होता है; “गुणों से दास्य को प्राप्त हुआ हूँ”—इससे हृदय की अभिलाषा का कारण ज्ञात होता है। वे गुण कौन-से हैं? राम थोड़ा-सा किया हुआ उपकार भी भूलते नहीं; अत्यल्प सेवा को महान् मानकर आनन्दित होते हैं। सब जीवों का कल्याण चाहते हैं। ऐसे उत्कृष्ट गुणों के ज्ञान से लक्ष्मण स्वयं उनका कैङ्कर्य ग्रहण करते हैं। “लक्ष्मण” नाम का भी अर्थ कैङ्कर्यलक्ष्मी से सम्पन्न बताया जाता है। यह दास्य किसी एक देश, काल अथवा परिस्थिति का नहीं है। श्रीराम राजभोग भोगें, राज्य से वञ्चित हों या वन में निवास करें—हर दशा में लक्ष्मण की स्वेच्छा से की जानेवाली सेवा अपरिवर्तित रहती है।
-
-क्या ऐसा पारतन्त्र्य दुःखदायक नहीं? जब वह गुणानुराग और अपनी प्रीति से उत्पन्न हो, तब कदापि दुःखदायक नहीं। परवशता यदि सीताजी को अशोकवन में मिली विवशता की भाँति बलात् और अनिच्छया हो, तब “धिक् परवशताम्”—पराधीनता को धिक्कार—कहना पड़ता है। राम के प्रति लक्ष्मण का पारतन्त्र्य उस प्रकार नहीं; वह उनका परम हित है।
-
-<!-- मूल पीडीएफ पृष्ठ ४२। -->
-
-लक्ष्मणजी एक अन्य प्रसङ्ग में अपने स्वाभाविक पारतन्त्र्य को कहते हैं—
-
-सीतासमक्षं काकुत्स्थमिदं वचनमब्रवीत् ।
-परवानस्मि काकुत्स्थ त्वयि वर्षशतं स्थिते ॥
-
-[दूसरी पङ्क्ति का पाठ संदिग्ध; व्याख्या में “मैं आपके अधीन हूँ” और “सौ वर्ष तक” स्पष्ट हैं।]
-
-जब श्रीराम ने शीतल जल और छाया वाले किसी रमणीय स्थान में पर्णशाला बनाने को कहा, तो लक्ष्मण को स्थान चुनने की स्वतन्त्रता दी। इससे लक्ष्मण को वनगमन के समय की वह घटना स्मरण हुई जब श्रीराम ने उन्हें अयोध्या में रहने को कहा था और उन्होंने साथ जाने की इच्छा से वह आज्ञा न मानी थी। उस समय अपने स्वाभाविक पारतन्त्र्य की मर्यादा विस्मृत हुई थी। अब श्री के पुरुषकार की साक्षात् प्रतीक सीताजी के समक्ष श्रीराम से कहते हैं—“मैं आपका परतन्त्र हूँ। आप जिस स्थान को अपने लिए रमणीय समझते हैं, वहीं आश्रम बनाने की मुझे आज्ञा दें। मैं सदा आपका कैङ्कर्य करूँगा।” “शतवर्ष” से उस दास्य की सार्वकालिकता व्यक्त होती है।
-
-व्याख्याकार इस प्रसङ्ग में द्वयमन्त्रार्थ का भी संकेत देखते हैं। लक्ष्मण ने अञ्जलिबद्ध होकर निवेदन किया—इसमें भारन्यास की सूचना है। *सीतासमक्षम्* में *श्रीमत्* पद का अभिप्राय प्रकाशित है। “मुझे करने के लिए कहें” में प्रभु की आज्ञा से कैङ्कर्य करने का अर्थ है। इस प्रकार लक्ष्मण ने स्वरूपतः तथा गुणतः, दोनों प्रकार का दास्य प्रतिपादित किया। प्रपन्न भी परमभागवत का इन्हीं दो आधारों से शेष है: भगवान् से अपना स्वाभाविक सम्बन्ध और भागवत के गुणों का ज्ञान पाकर किया हुआ स्वेच्छापूर्वक स्वीकार।
-
-<!-- मूल पीडीएफ पृष्ठ ४३–४४। -->
-
-**भागवत का अपने शेषभूत जन को नियुक्त करने का अधिकार।** अब व्याख्याकार पेरियाऴ्वार के वचन का उल्लेख करते हैं। वे कल्पसूत्र के व्याख्याता भी थे। उनका आशय है कि भगवन्नाम का सङ्कीर्तन करनेवाले भागवत अपने शेषभूत हम लोगों को क्रय-विक्रय करने तक के अधिकारी हैं। यह केवल अतिशयोक्ति नहीं। साधारण व्यवहार में चोर चुराई हुई वस्तु को बेचे तो उसका विक्रय मान्य नहीं होता; वह उसकी सम्पत्ति नहीं है। किन्तु भागवत-शेषत्व ऐसा नहीं। भागवत का अपने शेषभूत जन की सेवा पर वास्तविक अधिकार है। अतः वहाँ क्रय और विक्रय का उदाहरण युक्तिसङ्गत है।
-
-[निम्नलिखित तमिऴ् पाशुरम् का पाठ कन्नड-लिप्यन्तरण के आधार पर सम्भावित रूप में दिया गया है। अन्न के परिमाण और विक्रय सम्बन्धी आरम्भिक पदों को किसी प्रामाणिक *पेरियाऴ्वार तिरुमोऴि* संस्करण से मिलाना अभी शेष है।]
-
-காசும் ... நெற்கிலும் கரவாது ... சோறிட்டு
-தேசவார்த்தை படைக்கும் வண்கையினார்கள் வாழ் திருக்கோட்டியூர்;
-கேசவா! புருடோத்தமா! கிளர் சோதியாய்! குறளா! என்று
-பேசுவார் அடியார்கள் எம் தம்மை விற்கவும் பெறுவார்களே.
-
-*तिरुक्कोट्टियूर में उदारहृदय जन रहते हैं। अनाज को थोड़े मूल्य पर, थोड़ी मात्रा में बेचने की स्थिति में भी वे कल की चिन्ता से भोजन रोककर नहीं रखते; अतिथि को अन्न देते हैं और अपने नगर की कीर्ति बढ़ाते हैं। उसी स्थान में ‘हे केशव! हे पुरुषोत्तम! हे प्रकाशमय प्रभु! हे वामन!’ कहनेवाले भगवान् के सेवक हमको भी बेचने और मोल लेने के अधिकारी हैं।*
-
-जब एक कास के बदले मुट्ठी-भर धान का व्यवहार हो, तब भी वे उदार जन “आगे आवश्यकता होगी” सोचकर अन्न नहीं छिपाते। प्रत्युपकार की आकाङ्क्षा के बिना भोजन कराते हैं। अतिथिसत्कार की शास्त्रीय विधि, समस्त जनों का भगवद्विभूति में अन्तर्भाव तथा दीनों पर करुणा—इन तीनों भावों से ऐसा करते हैं। उनके हाथों की उदारता नगर को प्रसिद्ध करती है। उस तिरुक्कोट्टियूर में निवास को वे अपना सौभाग्य समझते हैं। ऐसे स्थान पर केशव, पुरुषोत्तम, तेजोमय प्रभु और वामन का नाम लेनेवाले भगवद्दास हमारे विषय में क्रय-विक्रय का अधिकार रखते हैं। कारण, हम उनके शेष हैं और वे इच्छानुसार हमारी सेवा को नियोजित कर सकते हैं।
-
-इसी अर्थ का प्रतिपादन स्वामी देशिक ने *यतिराजसप्तति* के अठारहवें श्लोक में किया है; यह उपदेश श्री यतिराज से प्राप्त बताया गया है—
-
-अभिगम्य सम्यगनघाः सुमेधसः
-यतिचक्रवर्तिपदपद्मपत्तनम् ।
-हरिभक्तदास्यरसिकाः परस्परं
-क्रयविक्रयार्हदशया समिन्धते ॥१८॥
-
-*निर्मल और सुबुद्धि जन संन्यासियों के चक्रवर्ती के चरणकमलरूपी नगर को सम्यक् आश्रय करके हरिभक्तों के दास्यरस के आस्वादक होते हैं। वे परस्पर ऐसे सम्बन्ध से शोभित होते हैं, जिसमें एक दूसरे का क्रय-विक्रय भी कर सकता है।*
-
-रामानुज के चरणकमल का आश्रय लेने से वे पापगन्धरहित और उत्तम बुद्धि से सम्पन्न होते हैं। वे पहचानते हैं कि श्रीवैष्णवों का कैङ्कर्य ही उनका स्वरूपगत धन है। इसीलिए वे परस्पर एक-दूसरे के अधीन होकर क्रय-विक्रययोग्य शेषभाव में सुशोभित होते हैं। पेरियाऴ्वार का वचन विशेष आदर से उद्धृत किया गया है। उन्होंने गुरु से साधारण रीति से पढ़कर ही नहीं, अपितु श्रीपति की कृपा से प्राप्त बुद्धियोग और विशेष ज्ञान द्वारा तत्त्व समझा। कल्पसूत्र के व्याख्याता होने के कारण अङ्ग-अङ्गी का सम्बन्ध, शेष और शेषी की परिभाषा तथा सोमक्रय के नियम भी जानते थे। अतः क्रय-विक्रय के उनके प्रयोग को असावधान शब्द मानना उचित नहीं। जैसे कल्पसूत्र नित्य-नैमित्तिक कर्म के सूक्ष्म विधान को क्रम से बताता है, वैसे ही उनके *पेरियाऴ्वार तिरुमोऴि* में कृष्ण के मथुरा-अवतरण से अवतारसमापन तक दिव्य चरित्र क्रमपूर्वक वर्णित है। उनके अभिप्राय का यही प्रामाण्य और महत्त्व है।
-
-<!-- मूल पीडीएफ पृष्ठ ४५–४६। -->
-
-**मूलमन्त्र में भागवत-शेषत्व का स्थान।** प्रपन्न भागवत के परतन्त्र होने से भागवत उसको अपने गृह, क्षेत्र अथवा रत्नादि की भाँति इच्छानुसार सेवा में लगा सकता है। तथापि भगवच्छेषत्व और भागवतशेषत्व में विशेष भेद है। प्रपन्न भागवत परस्पर एक-दूसरे के शेष होते हैं; उनका शेषभाव पारस्परिक है। भगवान् के प्रति शेषत्व इस प्रकार का नहीं: हम सर्वदा उनके शेष हैं, किन्तु वे उसी प्रकार हमारे शेष नहीं हैं।
-
-यदि यह अत्यन्त मुख्य शिक्षा है, तो मूलमन्त्र में कहाँ सूचित है? उत्तर है—उसके मध्यम पद, *नमः*, में। “मेरे लिए नहीं” कहने से सेवा का फल मेरा स्वतन्त्र भोग नहीं रहता। समस्त सेवा श्रीमन्नारायण के ही लिए है। मैं पूर्णतया उनके परतन्त्र होने से वे इच्छानुसार मुझे नियोजित करने में स्वतन्त्र हैं। भागवत उन्हें परमप्रिय हैं; अतः वे मुझ जैसे अपने शेषभूत को उनके कैङ्कर्य में लगाना चाहते हैं। इस प्रकार *नमः* में भागवतशेषत्व का तात्पर्य निहित है।
-
-फिर शङ्का होती है। प्रमाणों और मूलमन्त्र से भागवतशेषत्व सिद्ध हो, तब भी जैसे पतिव्रता केवल पति की सेवा करती है, वैसे प्रपन्न के लिए भगवदेककैङ्कर्य ही आवश्यक क्यों न हो? किसी अन्य की सेवा अनिवार्य कैसे हुई? समाधान यह है कि शेष होना ही किङ्कर होना है, और किङ्कर की वृत्ति कैङ्कर्य है। इसीलिए शेषत्व के साथ उसकी सेवावृत्ति भी आवश्यक है। भगवान् के प्रति हमारा शेषत्व साक्षात्, किसी मध्यस्थ के बिना (*अद्वारक*), तथा भागवत के माध्यम से (*सद्वारक*)—दोनों प्रकार से स्थित है। उसकी वृत्ति भी दोनों प्रकार की है। भागवत की सेवा भगवान् की ही सेवा का रूप है। इससे दूसरे स्वतन्त्र शेषी अथवा दूसरे परमप्रयोजन की स्थापना नहीं होती।
-
-<!-- मूल पीडीएफ पृष्ठ ४७–४८। -->
-
-**कैङ्कर्य की पराकाष्ठा तथा एकान्तनिष्ठा की शङ्का।** अपनी सामर्थ्यानुसार कैङ्कर्य को उसकी पूर्ण सीमा, अर्थात् भागवतकैङ्कर्य, तक पहुँचाना चाहिए। कोई उत्तम खेत को कण्टक और खरपतवार से भरा वन नहीं बनने देता। उत्तम बीज बोए हुए खेत से खरपतवार न निकाला जाए तो सम्पूर्ण फल नहीं मिलता। उसी प्रकार भागवतसेवा को छोड़ देने से भगवत्सेवाजन्य फल की पूर्णता प्राप्त नहीं होती। खरपतवार से जैसे खेत की दशा बिगड़ती है, वैसे भागवतकैङ्कर्य के अभाव से भगवत्कैङ्कर्य की पूर्णता में बाधा होती है। इसीलिए अपनी शक्ति के अनुसार इस सेवा का विशेष अनुष्ठान आवश्यक है।
-
-परन्तु अन्यशेषत्व और अन्यकैङ्कर्य से प्रपन्न की अनन्यशेषत्वनिष्ठा एवं परमैकान्तित्व का विरोध नहीं होगा? पतिव्रता केवल अपने पति में एकान्तभाव रखती है; प्रपन्न भी भगवान् में ही क्यों न रहे? उत्तर है—पतिव्रता पति के परमप्रिय बन्धु और सेवक का सत्कार करे तो पतिव्रताधर्म का विरोध नहीं होता। वह पति की प्रसन्नता के लिए करती है, किसी प्रतिस्पर्धी स्वामिभाव से नहीं। इसी प्रकार भगवान् के प्रिय भागवतों की सेवा भगवदेकान्तित्व के अनुकूल है।
-
-इस शङ्का और समाधान के समर्थन में *पौष्करसंहिता* का वचन उद्धृत है। वहाँ चतुर्मुख ब्रह्मा भगवान् से पूछते हैं: परदेवता की आराधना स्वस्वरूपविरोधी बताकर निषिद्ध की गयी है; दूसरी ओर वर्णाश्रमधर्म के आवश्यक कर्मों में उन्हीं देवताओं का उल्लेख है। इन दोनों में विरोध क्यों नहीं? भगवान् उत्तर देते हैं—[क्षतिग्रस्त कन्नड-पाठ से सम्भावित संस्कृत पुनर्निर्माण; कतिपय पद संदिग्ध हैं।]
-
-श्रीभगवानुवाच—
-सत्यमेतन्महाबुद्धे यथा सञ्चोदितं त्वया ।
-किन्तु क्रियान्तरे प्राप्ते न दोषोऽस्त्यधिकारिणाम् ॥
-यस्मात् सर्वपरत्वं हि तेषामस्याच्युतं प्रति ।
-तदाश्रयत्वाद् देवानामन्येषां पूजनं तु वै ॥
-न दोषो हि यथा लोके भर्तुर्भृत्यगणस्य च ।
-माननाद् धर्मपत्नीनां समक्षे वा परोक्षतः ॥
-
-*हे महाबुद्धिमान्! तुम्हारी शङ्का युक्त है। किन्तु जब विधिसम्मत दूसरा कर्म उपस्थित होता है, उसके अधिकारी के लिए दोष नहीं। ये देवता अच्युत के अधीन और उन्हीं के आश्रित हैं। इसलिए उचित आशय से उनके आश्रित जनों का आदर करने में दोष नहीं, जैसे पतिव्रता अपने पति के सामने अथवा उसकी अनुपस्थिति में भी पति के सेवकसमूह का मान करे तो दोष नहीं होता।*
-
-<!-- मूल पीडीएफ पृष्ठ ४९–५०। -->
-
-व्याख्याकार विधिविहित कर्म में किसी अधीन देवता के उल्लेख और उसे स्वतन्त्र परमदेव मानकर पूजने में भेद बताते हैं। वर्णाश्रमधर्म के सूर्यादि सम्बन्धी मन्त्रों का अन्तिम बोध उस परमात्मा में समझा जा सकता है जिनका शरीर वे देवता हैं। देवताओं की आराधना विषयक गीता-वचन भी इसी प्रसङ्ग में स्मरण कराया गया है। पतिसेवापरायणा स्त्री पति के प्रियजनों की सेवा करे तो उसकी पतिनिष्ठा दूषित नहीं होती। इसी प्रकार निर्मल भागवतों का सत्कार प्रपन्न के परमैकान्तित्व के विरुद्ध नहीं है।
-
-तब प्रश्न है कि ब्रह्मा, रुद्र आदि भगवान् के आश्रित हैं तो उनकी आराधना निषिद्ध क्यों? इसके लिए *पौष्करसंहिता* के एक अन्य वचन का आशय बताया गया है—[पाठ का सम्भावित पुनर्निर्माण]:
-
-विष्णोराप्तश्चानाप्तश्च द्विधा परिकरः स्मृतः ।
-नित्यो वन्द्यो न चानित्यः कर्मवश्यो मुमुक्षुभिः ॥
-
-*विष्णु का परिकर दो प्रकार का कहा गया है—आप्त और अनाप्त। नित्यवर्ग मोक्षार्थियों के लिए वन्दनीय है, किन्तु कर्मवश होनेवाला अनित्यवर्ग उस प्रकार वन्दनीय नहीं।*
-
-यहाँ विचाराधीन भागवत नित्य-मुक्तवर्ग से सम्बद्ध हैं; शरीरान्त पर उनका स्वरूपाविर्भाव तथा मुक्ति होती है, इसलिए वे आदरणीय हैं। ब्रह्मा, रुद्र आदि अभी कर्माधीन हैं; अतः उन्हें स्वतन्त्र परमाश्रय मानकर आराधना करने का विधान यहाँ नहीं है। सभी चेतन भगवान् के शेष होने से उनका परिकर कहलाते हैं, परन्तु उस परिकर में यहाँ अपेक्षित वन्दनीयता का भेद है। पतिव्रता का आचरण अपने पति की इच्छा का अनुवर्तन है; प्रपन्न का आचरण जगत्पति की इच्छा का अनुवर्तन। यही *पतिचित्तानुवर्तन* दृष्टान्त का सार है और परमैकान्तित्व के सर्वथा अनुकूल है।
-
-स्त्री पति के सम्बन्धियों की सेवा धन, काम अथवा किसी अन्य स्वार्थ के लिए नहीं करती। उसी प्रकार प्रपन्न क्षुद्र भोग पाने के हेतु भागवतसेवा नहीं करता। वह इस ज्ञान से सेवा करता है कि स्वरूपतः वह केवल भगवान् का शेष है। इसीलिए भागवतसेवा किसी प्रतिस्पर्धी स्वामित्व की स्थापना नहीं करती। “अनन्यार्हशेषत्वज्ञान” से ईश्वर के अतिरिक्त किसी की स्वतन्त्र उपासना का निषेध और ईश्वरप्रेम से उनके प्रियजनों की सेवा—दोनों अर्थ स्पष्ट होते हैं।
-
-<!-- मूल पीडीएफ पृष्ठ ५१–५२। -->
-
-**भागवतशेषत्व स्वाभाविक है अथवा औपाधिक?** वह स्वाभाविक भी है और औपाधिक भी। जो सम्बन्ध सर्वकाल रहता है वह स्वाभाविक है। जो किसी अनित्य निमित्त से उत्पन्न होता है, जैसे किसी विशेष दम्पती का लौकिक सम्बन्ध, वह औपाधिक है। भगवान् के प्रति जीव का दास्य स्वरूपसिद्ध और नित्य है, इसलिए स्वाभाविक है। भागवतशेषत्व के स्वाभाविक होने का भी आधार है। मुक्तों के विषय में कहा है—
-
-नित्याभिवाञ्छितपरस्परनीचभावैः ।
-
-*जो नित्य परस्पर एक-दूसरे के सम्मुख सेवक एवं नम्र बने रहने की इच्छा करते हैं।*
-
-मुक्तदशा में भी यह भाव बना रहता है, इसलिए आत्मस्वरूप के रहने तक रहता है। आत्मा ज्ञानादिस्वरूप से शुद्ध है, किन्तु प्रकृतिसम्बन्ध से उसका पूर्ण आविर्भाव ढक जाता है। मुक्ति में “अपने स्वरूप में प्रकट होता है” इस श्रुतिवचन का अर्थ सिद्ध होता है। गीता भी कहती है—
-
-ममैवांशो जीवलोके जीवभूतः सनातनः ॥ (१५.७)
-
-*इस जीवलोक में मेरा ही सनातन अंश जीव हुआ है।*
-
-चूँकि सभी जीव भगवान् के अभिन्न आश्रित हैं, उनके परस्पर दास्य का आधार भी स्वरूप में ही है। इस अर्थ में भागवतशेषत्व स्वाभाविक है। प्रमाणार्थ श्रीरामानुज के शिष्य कूरेश का श्लोक देते हैं—[मुद्रित पाठ की आरम्भिक पङ्क्तियों में कुछ सन्देह है।]
-
-कैङ्कर्यनित्यनिरतैर्भवदेकभोगैः
-नित्यैरनुक्षणनवीनरसार्द्रभावैः ।
-नित्याभिवाञ्छितपरस्परनीचभावैः
-मद्देवतैः परिजनैस्तव सङ्ग्रहीय ॥
 
 *हे प्रभो! मुझे अपने ऐसे परिजनों में सम्मिलित कीजिए जो सदा कैङ्कर्य में निरत हैं, केवल आपके अनुभव को भोग मानते हैं, जिनका हृदय प्रतिक्षण नवीन रस से स्निग्ध होता है, जो नित्य परस्पर नीच अर्थात् सेवक बनना चाहते हैं और जो मेरे वन्दनीय हैं।* व्याख्याकार इन पदों का अर्थ कहना आरम्भ करते हैं; वाक्य अगले पृष्ठ में चलता है।
 
@@ -9929,74 +10362,5 @@ The Lord showed the principle in His own incarnations: as Kṛṣṇa, by servin
 भगवान् ने स्वयं अवतारों में उदाहरण दिखाया। कृष्णरूप में सान्दीपनि और सुदामा के प्रति सेवा तथा प्रसन्नता; रामरूप में विश्वामित्र एवं दण्डकारण्य के ऋषियों के प्रति सेवा और प्रसन्नता प्रकट की। भक्तों के प्रति उनके इसी विशेष प्रेम के कारण आचार्यमार्ग से सम्पन्न शरणागति और उपदेश की विशेष महिमा भी समझी जाती है। यहाँ *पुरुषार्थकाष्ठाधिकार* की विजयराघवाचार्यकृत कन्नड व्याख्या समाप्त होती है। अन्त में श्रीनिवास महादेशिक को प्रणाम है।
 
 <!-- मूल पीडीएफ पृष्ठ ८१–८२। -->
-</details>
-
-<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
-
-१६. पुरुषार्थकाष्ठाधिकारः (हमारे परम लक्ष्य (पुरुषार्थ) की चरम सीमा)
-
-लौकिक जगत् में, राजा कभी-कभी अपने आश्रितों तथा आभूषणों का उपयोग अपने प्रियजनों—जैसे पुत्रों, पत्नियों आदि—के प्रयोजनों की सिद्धि के लिए करता है; और वेदों में यह घोषित है कि समस्त देव भक्त को अपनी आहुतियाँ अर्पित करते हैं। इसी प्रकार, लक्ष्मीपति, चेतन प्राणियों तथा अचेतन पदार्थों का उपयोग उन जनों के प्रयोजनों की नित्य सिद्धि के लिए करते हैं जिन्होंने उनकी कृपा जीत ली है, क्योंकि वे स्वतन्त्र हैं और उनके स्वामी हैं। अतएव, हम जैसे जनों के लिए, जिनके मन संन्यासियों के शिरोमणि (अर्थात् श्रीरामानुज) जैसे महात्माओं के उपदेश से अनुशासित हुए हैं, भगवान् की सेवा उनके प्रियजनों (भागवतों) की सेवा-पर्यन्त विस्तृत है।
-
-भागवतों की सेवा के कारण
-
-यदि यह प्रश्न किया जाए कि यह कैसे कहा जा सकता है कि भगवान् की सेवा उनके भक्तों (भागवतों) की सेवा-पर्यन्त विस्तृत है, तो इसका उत्तर इस प्रकार है—वेदार्थसंग्रह में कहा गया है—'शेष वह है जिसका स्वरूप ऐसा है जो किसी अन्य की महिमा (अतिशय) बढ़ाने की इच्छा के कारण चुना जाता है, और वह अन्य ही शेषी है।' अतएव सर्वेश्वर के सम्बन्ध में, जीव, जो शेष है, उनकी महिमा बढ़ाने के लिए बद्ध है। वह महिमा शेष के स्वभाव पर निर्भर करेगी—चाहे वह चेतन हो अथवा अचेतन।
-
-यहाँ यह प्रश्न किया जा सकता है—'वह महिमा क्या है जो जीव परमेश्वर को प्रदान करने में समर्थ है?' अपने शरीर आदि से वह केवल वही महिमा प्रदान कर सकता है जो अचेतन पदार्थ करते हैं। अतएव यह सेवा उसमें तथा अचित् में समान है। वह विशेष महिमा, जिसके बढ़ाने का वह कारण बन सकता है, अवश्य ही उसकी बुद्धि अथवा चैतन्य के द्वारा होगी।
-
-जब जीव शास्त्रों की भावना के विरुद्ध आचरण करता है, तब ईश्वर, जो शासक तथा दण्डदाता हैं, केवल लीला के आनन्द अथवा आस्वाद का ही अनुभव करते हैं और इस प्रकार अतिशय महिमा प्राप्त करते हैं। कहा गया है—'भगवान्, जिनका शरीर समस्त प्राणी हैं, तब आनन्दित होते हैं जब जीव शुभ कर्म करता है, और तब आनन्दित नहीं होते जब कर्म अशुभ हो।' जब मनुष्य शास्त्रों के अनुसार आचरण करता है, तब वह इससे भगवान् को आनन्द देता है और इस प्रकार उनकी उदारता तथा अन्य गुणों को व्यर्थ नहीं जाने देता, अपितु भगवान् की महिमा बढ़ाता है, जिससे वे उसकी इन शब्दों में प्रशंसा करते हैं—'ये सब निश्चय ही उदार हैं।'
-
-जिस प्रकार मुक्त आत्माएँ तथा नित्य (सूरि) भगवान् के संकल्प का साक्षात् प्रत्यक्ष करके और उन्हें भोग अथवा आनन्द देने वाले ढंग से आचरण करके उनकी महिमा बढ़ाते हैं, उसी प्रकार प्रपन्न भी भगवान् को एक विशिष्ट प्रकार का भोग अथवा आनन्द उत्पन्न करा सकते हैं और इस प्रकार उनकी महिमा बढ़ा सकते हैं, जैसा अग्रलिखित श्लोक में कहा गया है—'कब मैं सदा आपका सेवक बनूँगा, आपको अपना स्वामी मानूँगा, और इस प्रकार आपको आनन्द दूँगा?' प्रपन्न भगवान् के संकल्प को शास्त्रों से सीखता है (यद्यपि साक्षात् नहीं) और भगवान् की सेवा करता है। जब मनुष्य शास्त्रों के विरुद्ध कर्मों से ईश्वर के लीला-रस को उत्पन्न करता है, तब उसका अन्त उसके विनाश में होता है।
-
-भगवान् अपने भक्तों की सेवा से प्रसन्न होते हैं
-
-यदि वह बन्धन की अवस्था में शास्त्रों में प्रकट भगवान् के संकल्प के अनुसार, और मोक्ष की अवस्था में भगवान् के संकल्प के साक्षात् प्रत्यक्ष के द्वारा आचरण करे, तो वह न केवल भगवान् के लीला-रस तथा भोग को बढ़ाएगा, अपितु प्रासंगिक रूप से अपने अभिलषित प्रयोजनों को भी प्राप्त करेगा। जब जीव किसी भी अवसर पर सचेत रूप से आचरण करता है, तब चूँकि उसका अभिलषित फल, यद्यपि वह प्रासंगिक हो, भगवान् के संकल्प से ही आना है, अतएव उस संकल्प को शास्त्रों से निश्चित करना पड़ता है, जो यह प्रकट करते हैं कि उनके भक्तों की की गई सेवा उन्हें सर्वाधिक प्रिय है।
-
-इस सम्बन्ध में अग्रलिखित प्रामाणिक वचनों का अध्ययन किया जा सकता है—
-
-'समस्त प्रकार के नमन में, विष्णु को किया गया नमन श्रेष्ठ है, किन्तु इससे भी श्रेष्ठ है विष्णु के भक्तों को अर्पित उत्तम नमन अथवा आराधना।'
-
-'जो मेरे भक्तों में अनुरक्त हैं, उनके प्रति मेरा महान् स्नेह है। अतएव मनुष्य को उनकी भक्तिपूर्वक सेवा करनी चाहिए।'
-
-'मेरे प्रति भक्ति आठ प्रकार की है—(1) मेरे भक्तों के प्रति, उनके दोषों का कोई विचार किए बिना, प्रेम; (2) किसी अन्य द्वारा मुझे अर्पित आराधना पर आनन्दित होना; (3) मेरे विषयक कथाओं को सुनने में आनन्द; (4) ऐसी कथाओं को सुनते समय स्वर में, नेत्रों में तथा शरीर में परिवर्तन; (5) मुझे आराधना अर्पित करने का प्रयत्न; (6) मेरे साथ अपने सम्बन्ध में कपट का अभाव; (7) सर्वदा मेरा ध्यान; तथा (8) मुझे ऐसा न मानना जिससे लौकिक लाभ प्राप्त किए जा सकें। यदि इन आठ रूपों वाली भक्ति किसी म्लेच्छ में भी पाई जाए, तो उसका ज्ञान तथा भक्ति से युक्त श्रेष्ठ ब्राह्मण के समान आदर करना चाहिए; वही यथार्थ संन्यासी है, वही ज्ञानी है, और उसे शास्त्रों का उपदेश दिया जा सकता है, तथा उससे सत्य सीखा जा सकता है। वह मेरे ही समान आराधना के योग्य है।'
-
-'वे ही मेरे भक्त हैं जो किसी अन्य देवता के प्रति भक्ति नहीं दिखाते, जो मेरे भक्तों से प्रेम करते हैं, और जिन्होंने मुझे अपना उपाय बनाया है।'
-
-'मैं उनको भी आराधना अर्पित करता हूँ जो उस यज्ञवराह को आराधना अर्पित करते हैं, जो असीम तेज वाले हैं।'
-
-'जो भगवान् को अपना आश्रय मानते हैं उनकी शरण लेकर, और जो उस भक्त में अनुरक्त है—जो बदले में भगवान् के भक्त में अनुरक्त है—उसकी सेवा करके, ऐसा करने से मनुष्य अपने समस्त पापों से मुक्त हो जाते हैं।'
-
-जब हम इन वचनों का अध्ययन करते हैं, तब यह स्पष्ट हो जाता है कि भगवान् का शेष जितने प्रकार की सेवाएँ कर सकता है, उन सबमें भागवतों की की गई सेवा सर्वाधिक महत्त्वपूर्ण है और भगवान् को सर्वाधिक प्रिय है—ठीक वैसे ही जैसे राजकुमार का लाड़-प्यार राजा को सर्वाधिक प्रिय होता है।
-
-इस विषय में, यदि हम प्रमाणों के मार्ग का परीक्षण करें—'जो पितरों, देवों, ब्राह्मणों तथा अग्नि की उपासना करते हैं—वे केवल उन भगवान् की ही उपासना करते हैं जो समस्त प्राणियों के अन्तरात्मा हैं।' ईश्वर, जिनका शरीर भागवत है, उपासना के विषय हैं, जैसा उपर्युक्त श्लोक में घोषित है। जैसा कहा गया है—'वह मुझे भी प्रिय है।' इसके विपरीत, यदि हम उस प्रकारी (शेषी) के भाव पर विचार करें, जो अपने प्रति अनन्य भक्त के, उसके प्रति अपने प्रेम के कारण, सदा अधीन रहते हैं, जैसा श्लोक में कहा गया है—'इनमें ज्ञानी मेरा ही स्वरूप है'—तो भगवान् भागवत की की गई सेवा से इस प्रकार प्रसन्न होंगे मानो वह उनके अपने अन्तरात्मा को साक्षात् की गई सेवा हो, न कि उनके शरीर को की गई।
-
-शेषी को आनन्द देने के अतिरिक्त, जीव का ईश्वर के प्रति शेष-रूप सम्बन्ध भागवत के माध्यम से भी (परम्परया) है। अतएव भगवान् की उसकी सेवा भी भागवत के माध्यम से हो सकती है। इसकी व्याख्या इस प्रकार की जा सकती है—परमेश्वर, जो सदा लक्ष्मी के साथ हैं और जो अपने भक्तों को अपना ही स्वरूप मानते हैं, उनका शेषी होने का धर्म दो प्रकार से हो सकता है—लक्ष्मी के साथ शेषी होकर, और भक्तों के माध्यम से (परम्परया) शेषी होकर। अर्थात्, जो अपने को उनके भक्तों का शेष मानते हैं, वे इन भक्तों के माध्यम से (परम्परया) स्वयं भगवान् के शेष हैं।
-
-स्वतन्त्र राजा, जो अपनी इच्छानुसार आचरण करने में आनन्द लेता है, अपने द्वारा पहने गए आभूषण तथा मालाएँ अपने सेवकों के तथा अपने हाथियों एवं अश्वों के गले में डाल देता है। तिरुप्पाण् आळ्वार कहते हैं—'वे भगवान् जो निर्मल हैं और जिन्होंने मुझे अपने सेवकों का सेवक बना दिया है।' इसी प्रकार नारद कहते हैं—'मैं, नारद, आपको देखने की उत्कट अभिलाषा से यहाँ आया हूँ। हे ब्राह्मण! मुझ जैसे जनों के लिए, जो भगवान् के भक्त हैं, वे ही स्वामी हैं।' और पुनः, तिरुमङ्गै आळ्वार कहते हैं—'मैं उन जनों के संग में नहीं रहूँगा जो यह मानते हैं कि आपसे भिन्न कोई अन्य देवता आराधना के योग्य है; और जो मैंने आनन्द से स्वीकार किया है, वह है आपके भक्तों की सेवा का कर्तव्य।'
-
-इन वचनों के अनुसार, चूँकि जीव पूर्णतः भगवान् के संकल्प के अधीन है और चूँकि शेष की सेवा उन जनों को भी देय है जो भगवान् के प्रियपात्र हैं, अतएव भगवान् के प्रति हमारा शेष होना भागवतों तक भी विस्तृत है और तब तक बना रहना चाहिए जब तक आत्मा बनी रहती है। भागवतों के प्रति हमारा शेष होना उनके भगवद्भक्त होने से उत्पन्न होता है और हमारे स्वरूप से सम्बद्ध है। यह उनके गुणों तथा ज्ञान से भी उत्पन्न होता है, जो हममें उनकी सेवा की इच्छा उत्पन्न करते हैं। जैसा लक्ष्मण कहते हैं—'मैं (जन्म से) उनका अनुज हूँ; मैं उनके गुणों से उनका सेवक बन गया हूँ।' यह कि शेष होने का यह सम्बन्ध हमारे स्वरूप से तथा उनके ज्ञान एवं चरित्र के प्रति हमारी श्रद्धा—दोनों से उत्पन्न होता है, यह भी उपर्युक्त उद्धृत नारद के कथन में क्रमशः 'भगवान् के भक्त' तथा 'मुझ जैसे जनों के लिए' इन दो वाक्यांशों में इंगित है।
-
-'ये जो भागवतों के सेवक हैं और जो भगवान् के नामों का उच्चारण करते हैं, वे हमें बेच देने के भी अधिकारी हैं।' कल्पसूत्रों के महान् व्याख्याकार पेरियाळ्वार ने इस सम्बन्ध में कहा—यही तिरुमन्त्र के मध्यपद, अर्थात् 'नमः' (न मम, 'मेरे लिए नहीं'), का तात्पर्य है। यदि हम इस तात्पर्य पर विचार करें, तो भगवान् के प्रति हमारा शेष होना दोनों प्रकार का है—परम्परया (भागवतों के माध्यम से) तथा साक्षात् (उन्हें प्रत्यक्ष)। तदनुसार, शेष द्वारा की जाने वाली सेवा भी परम्परया तथा साक्षात्—दोनों प्रकार की है।
-
-अतएव, प्रपन्न की सेवा की चरम सीमा यह है कि वह अपनी सामर्थ्य भर भागवत की सेवा करे, क्योंकि यह भगवान् के शेष के कर्तव्य का अंश है। अतएव भागवतों की सेवा के इस बाह्यतम क्षेत्र को भलीभाँति कर्षित (जोता हुआ) रखना चाहिए, जिससे वह खरपतवार से भरी परती भूमि न बन जाए। 'विवाहिता स्त्री के लिए अपने पति का तथा उसके सेवकों का सम्मान करना—चाहे उसकी उपस्थिति में हो अथवा अनुपस्थिति में—अनुचित नहीं है।' 'भगवान् के परिजनों में दो वर्ग हैं—वे जो उन्हें प्रिय हैं और उनके विश्वास के योग्य हैं, तथा वे जो नहीं हैं। पूर्व वर्ग में नित्य, मुक्त तथा भागवत आते हैं। उत्तर वर्ग में ब्रह्मा तथा अन्य देव आते हैं जो पूर्वकर्म के अधीन हैं। मोक्षार्थी को उत्तर (वर्ग) की आराधना नहीं करनी चाहिए।' जैसा पौष्करसंहिता के उपर्युक्त श्लोकों में कहा गया है, अतएव जो भक्त भगवान् के प्रति अनन्य रूप से अनुरक्त है और जिसका धर्म पतिव्रता स्त्री के धर्म के सदृश है, वह अपने प्रभु के संकल्प के अनुसार आचरण करने में ही भला करेगा।
-
-चूँकि भागवतों के प्रति शेष का सम्बन्ध इस ज्ञान के अतिरिक्त किसी अन्य कारण से उत्पन्न नहीं होता कि हम केवल भगवान् के ही शेष हैं और किसी अन्य के नहीं, अतएव भागवतों की यह सेवा अनुचित नहीं है, क्योंकि यह धन अथवा सत्ता की अभिलाषा जैसे अन्य कारणों से उत्पन्न नहीं होती।
-
-भागवत परस्पर एक-दूसरे के शेष हैं
-
-यदि यह प्रश्न किया जाए कि भागवतों के प्रति शेष होने का यह सम्बन्ध स्वभाव से है अथवा औपाधिक (उपाधि के कारण) है, तो उत्तर यह है कि वह स्वाभाविक तथा औपाधिक—दोनों है। क्या कूरत्ताळ्वान् नहीं कहते—'कब मैं उन नित्यसूरियों में सम्मिलित होऊँगा जो सदा परस्पर एक-दूसरे के शेष बनने के लिए उत्सुक रहते हैं?' शेष का यह सम्बन्ध बन्धन से मुक्ति के पश्चात् भी बना रहेगा। चूँकि वह तब तक बना रहता है जब तक आत्मा बनी रहती है और मोक्ष की अवस्था में भी बना रहेगा, अतएव उसे स्वाभाविक कहा जा सकता है। उसे औपाधिक भी (उपाधि अथवा शर्तों के कारण) कहा जा सकता है, क्योंकि वह भगवान् के प्रति अपने सम्बन्ध के ज्ञान से उत्पन्न होता है।
-
-यदि ऐसा है, तो यह प्रश्न किया जा सकता है—'यदि दोनों भागवत हैं, तो क्या यह असंगत न होगा कि वे परस्पर एक-दूसरे के शेष तथा शेषी दोनों हों?' उत्तर इस प्रकार है—इसमें कुछ भी असंगत नहीं, क्योंकि यह सम्भव है कि एक ही व्यक्ति किसी अन्य को सहायता प्रदान करे और उससे सहायता ग्रहण भी करे। यज्ञ के सम्पादन में, वह यजमान जो किसी लाभ अथवा फल के लिए उसे करता है, शेषी है; किन्तु जब उसे यज्ञ का कर्ता माना जाता है, तब वह यज्ञ के सम्बन्ध में शेष है।
-
-इसी प्रकार, जब दोनों भागवतों में से प्रत्येक दूसरे की महिमा (अतिशय) बढ़ाने पर उद्यत है, और दोनों में से कोई उस महिमा की अपेक्षा नहीं करता, तब वे दूसरे की महिमा बढ़ाने का कारण होने से शेष बन जाते हैं; और वे शेषी भी हैं, क्योंकि वे महिमा (अतिशय) के प्राप्तिस्थान हैं, यद्यपि वे स्वयं उसकी अभिलाषा न करें। चूँकि उन्हें ईश्वर के संकल्प द्वारा एक-दूसरे की महिमा बढ़ाने का निर्देश दिया गया है, अतएव भागवतों के प्रति शेष होने का सम्बन्ध, दोनों के विषय में, शास्त्र-प्रमाण पर आधारित है।
-
-भगवान् तथा भागवतों के गुणों अथवा चरित्र की प्रशंसा के कारण उनका दास (सेवक) होने का सम्बन्ध मनुष्य के आनन्द अथवा भोग को बढ़ाता है और उसके अपने उत्कर्ष को प्रोत्साहित करता है। इसमें, ईश्वर, अपनी सर्वशक्तिमत्ता तथा उसके साथ रहने वाले अपने संकल्प के द्वारा, समस्त भागवतों को शेषी बनने में समर्थ बनाते हैं। उनकी इच्छा को भी अपने संकल्प के साथ लेकर, ईश्वर उन्हें भागवतों का शेष बना देते हैं।
-
-चूँकि दोनों भागवत परस्पर एक-दूसरे के प्रति शेषी के सम्बन्ध में स्थित हैं, इस रूप में कि वे स्वामी द्वारा उनका संकल्प करने का निर्देश पाने के योग्य रहे हैं, अतएव वे दोनों अपने यथार्थ एवं आवश्यक स्वरूप को प्राप्त करते हैं। वे अपने पुरुषार्थ अथवा जीवन-लक्ष्य की चरम सीमा को प्राप्त करते हैं, क्योंकि वे शेष होने का वह सम्बन्ध प्राप्त करते हैं जिसे पाने के लिए वे उत्सुक हैं, और उससे उत्पन्न भागवत की सेवा करने का सौभाग्य भी। चूँकि ईश्वर उन्हें एक-दूसरे का शेष तथा शेषी बनने का निर्देश देने में आनन्दित होते हैं, अतएव ईश्वर ईश्वर अथवा शासक होने की तथा भोक्ता होने की अवस्था प्राप्त करते हैं। चूँकि वे स्पष्ट रूप से यह अनुभव करते हैं कि परस्पर एक-दूसरे का शेष तथा शेषी होने का यह सम्बन्ध ईश्वर के भोग में योगदान करता है, अतएव वे पुरुषार्थ की निर्दोष एवं चरम सीमा को प्राप्त करते हैं।
-
-जिन्होंने वह कर लिया है जो करणीय था (प्रपन्नों) और जो इस सूक्ष्म सत्य को समझते हैं तथा इसके प्रति दृढ़ विश्वास रखते हैं, उनके द्वारा भगवान् के प्रति अनन्य एवं परम रूप से अनुरक्त भक्तों की कृपा स्वयं में साध्य के रूप में अभिलषित होगी—वे भक्त जो अग्रलिखित दोषों से रहित हैं—भगवान् की आज्ञाओं के उल्लंघन की अभिलाषा, अत्यधिक सन्देह, अन्य देवताओं से सम्बन्ध, अपने प्रयत्न पर आश्रित भोग, तथा अपने ही लिए भोग।
-
-हम, जो उन भगवान् द्वारा विहित आचार-संहिता को स्वीकार करते हैं, जिनके मंगलमय गुण वेदों के अर्थ को समझने वाले भागवतों को भी विस्मय से भर देते हैं, अपने को इस प्रकार आचरित करते हैं कि हम उनके सद्भक्तों की, उनके प्रति परम श्रद्धा के साथ, सेवा करने में नित्य वेदों में विहित धर्ममार्ग से विचलित न हों।
-
-अपने उन वचनों से, जो ऐसी सुगन्ध छोड़ते हैं जिसकी भगवान् की नाभि-रूपी सरोवर में उत्पन्न कमल भी उत्कट अभिलाषा करे, हम भगवान् से न इस लोक तथा स्वर्ग के सुख माँगते हैं, जो तृण के समान हैं, न कैवल्य, और न मोक्ष भी। हम केवल यह प्रार्थना करते हैं कि हमें उन शुद्ध एवं दृढ़चित्त भागवतों की कृपा प्राप्त हो, जो राजमहल की पतिव्रता स्त्रियों के समान हैं; क्योंकि उनकी कृपा उस उषा के समान है जो मोक्ष के तेज के दिवस का सूत्रपात करती है।
 </details>
 </details>

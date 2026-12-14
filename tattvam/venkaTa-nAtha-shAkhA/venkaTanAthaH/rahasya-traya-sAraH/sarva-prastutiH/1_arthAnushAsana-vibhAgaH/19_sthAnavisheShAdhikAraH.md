@@ -84,6 +84,11 @@ Muchos lugares que **han sido recetados** (para la **morada**) por los sabios
 generalmente **tienen** esta aptitud (en estos dos aspectos).
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+१९. वासस्थलाधिकारः (प्रपन्न के निवास के लिए उपयुक्त स्थान)
+</details>
+
 <details><summary>मूलम् (सं॰प॰)</summary>
 
 यत्रैकाग्र्यं भवति भगवत्पादसेवार्चनादेः  
@@ -350,6 +355,199 @@ generalmente **tienen** esta aptitud (en estos dos aspectos).
 सॊऩ्ऩवऱ्ऱै विड विट्टवैयुम् अदिगमागविरुक्कलाम्.  
 ताम्रपर्णी नदी यत्र ऎऩ्ऱु तॊडङ्गिच् चिऱ्सिल तेसङ्गळै मट्टुम् सॊऩ्ऩऩरे.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Nineteenth Adhikāra: The Special Place of Residence (*Sthānaviśeṣādhikāra*)**
+
+श्रियै नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
+
+*Obeisance to Śrī; obeisance to Śrī Rāmānuja; obeisance to Śrī Nigamānta Mahādeśika.*
+
+यत्रैकाग्र्यं च भगवत्पादसेवार्चनादेः
+यत्रैकान्त्यव्यवसितधियो यस्य कस्यापि लाभः।
+वासस्थानं तदिह कृतिनां भाति वैकुण्ठकल्पं
+प्रायो देशा मुनिभिरुदिताः प्रायिकौचित्यवन्तः॥ ४२॥
+
+*Where the mind can be concentrated on serving and worshipping the Lord's feet, and where one can obtain the company of even a single person whose understanding is firmly settled in exclusive devotion, that dwelling place appears, in this world, like Vaikuṇṭha to those whose task has been accomplished. The places celebrated by sages as holy generally receive that distinction because they possess such suitable conditions.* [Conjectural restoration: some words of the verse are reconstructed from the visible Kannada explanations; the printed verse is damaged at the line-breaks.]
+
+**Introduction.** The preceding chapter explained that a prapanna who has awakened to the truth does not deliberately incur fresh transgressions after surrender; if such a transgression nevertheless occurs, he remedies it through the expiation prescribed for him. Deliberate subsequent offences arise through the influence of *rajas* and *tamas*. A wise person ought to counter those qualities and nourish *sattva*. The present chapter accordingly teaches the kind of place in which an enlightened prapanna should reside so that *sattva* may increase.
+
+**Word-meaning.** *Yatra* means “in whichever sacred place.” *Bhagavat-pāda-sevārcanādeḥ* means service to, worship of, and other acts directed towards the Lord's feet. The suffix *ādi*, “and so forth,” includes all the kinds of service indicated by the ninefold enumeration:
+
+श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्।
+अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्॥
+
+*Hearing of Viṣṇu, praising Him, remembering Him, serving His feet, worshipping, bowing down, serving as His servant, friendship, and surrendering oneself.* Here the author particularly mentions service and worship, but includes every one of these activities in his meaning. A place that allows one-pointed attention in these services is desirable. If this is not available to everyone, another mark of a suitable place is the possibility of associating with an exclusively devoted person, whose presence helps to restrain *rajas* and *tamas* and increase *sattva*.
+
+<!-- Source PDF p. 4; printed p. 1612. -->
+*Vyavasita-dhiyaḥ*: someone who has a settled understanding of what the discipline of the supreme exclusive devotee requires and what it rejects. *Yasya kasyāpi*: of any such person at all, without restricting the person to a particular caste or stage of life. *Lābhaḥ*: the possibility of finding that person. *Tat*: just such a place. *Kṛtinām*: for those who, by making *bharanyāsa*, have completed what was to be done. *Vāsasthānam*: a place fit for dwelling. *Iha*: in this world. *Vaikuṇṭha-kalpam bhāti*: it shines forth as comparable with Vaikuṇṭha itself. *Prāyo deśāḥ*: the places generally celebrated as holy. *Munibhir uditāḥ*: described and praised by the sages. *Prāyika-aucityavantaḥ*: their excellence generally rests on their being fit for such concentration or on their being frequented by the Lord's devotees.
+
+**Purport.** What place should one who has performed surrender and thereby fulfilled the principal task choose for dwelling until the end of the body? Divine places such as Śrīraṅgam supply the answer. There one can concentrate the mind on service to Bhagavān and meditation on Him. The intensity of *sattva* then rises, the intention of committing further wrongs falls away, and dispassion develops towards worldly matters. The mind can thus rest in service to the Lord and His devotees, which accords with its nature. Moreover, numerous other surrendered, wise people gather there: their company makes the practical observance of the preceding instructions easier. Four sacred places are named especially in the following verse, which begins:
+
+श्रीरङ्गमङ्गलमणिं करुणानिवासं ।
+श्रीवेङ्कटाद्रिशिखरालयकालमेघम् ।
+
+*The auspicious jewel of Śrīraṅgam, the abode of compassion; the dark cloud dwelling on the peak of Śrī Veṅkaṭādri …* [The remaining lines continue on the next page.]
+
+<!-- Source PDF p. 5; printed p. 1613. -->
+श्रीहस्तिशैलशिखरोज्ज्वलपारिजातं ।
+श्रीशं नमामि शिरसा यदुशैलदीपम् ॥
+
+*I bow my head to the Lord of Śrī, who is the resplendent pārijāta of Hastigiri and the lamp of Yaduśaila.* These four celebrated shrines are Śrīraṅgam, Tirumalai, Kāñcīpuram, and Melukote. Many more such sacred places lie in the southern country, including Vānamāmalai, Āḻvār Tirunagari, Śrīvilliputtūr, and Kumbhakoṇam; one may dwell in these also.
+
+The author of the Śrībhāṣya, Śrī Rāmānuja, had profound love for Śrīraṅgam. In the *Śaraṇāgati-gadya*, the Lord's instruction to him is cited as:
+
+यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व।
+
+*Dwell here happily in Śrīraṅgam until the body falls.* [Conjectural restoration: the final wording is normalized from a damaged citation.] In his concern for his disciples' welfare, Rāmānuja handed on the purport of that command. At Tirunārāyaṇapuram he likewise instructed his disciples to arrange a small dwelling and reside there.
+
+In these divine places, one comes into the sight of the Lord, who is visibly present in the *arcā* form and makes Himself available even to people without special qualifications. The resulting remembrance of Him removes the *rajas* and *tamas* which give rise to sorrow, and augments *sattva*. There, too, one enters the sight of eminent devotees who worship Him without divided allegiance; through their presence the decline of *rajas* and *tamas* and the growth of *sattva* become still more pronounced. Scripture speaks of the sanctifying power of beholding the holy and of the destruction of sin in even a short period of their company. Such places therefore have two special advantages: the presence of the Lord and the presence of His devotees. But bodily maintenance may make residence in a shrine difficult. What is to be done then? The verse answers that residence near even one supremely exclusive devotee is appropriate.
+
+<!-- Source PDF p. 6; printed p. 1614. -->
+If the devotee available for companionship belongs to a highly esteemed order and is able to give instruction, so much the better. But if none such is available, a devotee from the kṣatriya, vaiśya, or śūdra communities is not on that account to be disregarded: one should dwell near that devotee. A genuine Bhagavata has knowledge firmly directed towards God, contemplates Him with a concentrated mind, and performs service to Him and His devotees. Association with such a person prompts the prapanna to do likewise. The Gītā says:
+
+यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।
+
+*Whatever a distinguished person does, others follow that very conduct.* Therefore Vidura, Tiruppāṇāḻvār, and other distinguished devotees command particular regard. Yudhiṣṭhira speaks of Vidura in this way:
+
+भवद्विधा भागवतास्तीर्थभूताः स्वयं विभो।
+तीर्थीकुर्वन्ति तीर्थानि स्वान्तःस्थेन गदाभृता॥
+
+*O lord, devotees such as you are themselves places of pilgrimage; they make even the places of pilgrimage holy because the wielder of the mace resides in their hearts.* Their hearts are kept pure by their continual remembrance of Nārāyaṇa. Thus a sacred site itself receives sanctity from them.
+
+गृहीतेन्द्रियग्रामो यत्र यत्र वसेन्नरः।
+स तत्र कुरुक्षेत्रं नैमिषं पुष्करं तथा॥
+
+*Wherever a person who has brought the senses under control dwells, there are Kurukṣetra, Naimiṣa, and Puṣkara.* Following this line of thought, Deśika declares that such a dwelling is *vaikuṇṭha-kalpam*, like Vaikuṇṭha. Even while one remains in this world of transmigration, it is like the divine realm: it allows undisturbed contemplation of the Supreme Lord and the enjoyment of that contemplation. Service to Bhagavān and, in addition, the special service of His devotees are available there. That is the reason for the expression “it shines like Vaikuṇṭha.”
+
+<!-- Source PDF p. 7; printed p. 1615. -->
+In the *Abhītistava* Deśika similarly compares places associated with such devotees to the hermitages headed by Badarikāśrama and to the Lord's enduring capital, the supreme abode:
+
+तदक्षततपोवनं तव च राजधानी स्थिरा …।
+
+*That is your unviolated grove of austerity and your permanent capital …* [The citation is abbreviated in the printed commentary.]
+
+A question may be raised. Do not texts call such places as Mathurā, Māyā, Kāśī, Kāñcī, Avantikā, Purī, and Dvāravatī bestowers of liberation? How is their merit to be reconciled with the rule just given? The answer is contained in the verse's phrase “the holy places mentioned by sages are generally appropriate.” Their excellence is not a mere geographical name. They are places dear to the foremost Bhagavatas, where a person can receive those devotees' kindly look, blessing, instruction, and assistance in single-minded contemplation.
+
+Bharata praises Citrakūṭa as especially lovely because Rāma, the lotus-eyed and splendid Lord, dwelt there. Rāma himself says that he chose that mountain as a residence because eminent sages lived upon it:
+
+मुनयश्च महात्मानो वसन्त्यस्मिञ्शिलोच्चये।
+अयं वासोऽस्तु नः सौम्य …॥
+
+*Great sages live upon this mountain. Therefore, dear brother, let this be our dwelling …* [Rāmāyaṇa, Ayodhyākāṇḍa 56.15; the closing words are partly unclear.] Another passage teaches that, for so long as a person beholds the peaks of Citrakūṭa, the mind inclines towards auspicious actions and does not turn towards sinful ones. It is precisely the presence of those radiant sages that gives the mountain this special effect.
+
+<!-- Source PDF p. 8; printed p. 1616. -->
+On another occasion Rāma had restored Sugrīva to sovereignty and the enjoyment of royal prosperity. As the rainy season approached, Rāma addressed Lakṣmaṇa: the search for Sītā and the related enterprises could not now be pursued in the usual way. The nearby Prasravaṇa mountain possessed a broad cave in which they could reside comfortably. Rāma said:
+
+दृढं रम्यं सौमित्रे साध्वत्र निवसावहे।
+
+*Dear son of Sumitrā, this is truly pleasant; let us dwell here.* He praised the surrounding land and the nearby river, beautiful and frequented by groups of sages whose bathing purified it. The place's beauty and suitability for dwelling were bound up with its being resorted to by sages. The same consideration explains Rāma's affectionate visits to the hermitages of Bharadvāja and the other ṛṣis, upon whom he bestowed the sight of himself.
+
+It is therefore necessary for the prapanna to reside in the company of Bhagavatas. Besides being appropriate to his nature as the Lord's servant, their company suppresses *rajas* and *tamas*, increases *sattva*, and turns his mind away from knowingly committed subsequent offences. The Gītā explains:
+
+सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।
+प्रमादमोहौ तमसो भवतोऽज्ञानमेव च॥
+
+*Knowledge arises from sattva, greed from rajas, and heedlessness, delusion and ignorance from tamas.* Greed, heedlessness, confusion, and ignorance are occasions of offences; living among Bhagavatas helps remove them and cultivate sound knowledge. Śrīraṅgam is especially celebrated because it was beloved to Toṇḍaraḍippoḍi Āḻvār, Tiruppāṇāḻvār, Tirumaṅgai Āḻvār, Yāmunācārya, Rāmānuja, Parāśara Bhaṭṭar, and many other teachers. A supreme exclusive devotee need not seek a large city or a place where his own relatives and caste-fellows live. What matters is residence at Viṣṇu's sacred site and in the company of His devotees.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**उन्नीसवाँ अधिकार : स्थानविशेषाधिकार**
+
+श्रियै नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
+
+*श्रीदेवी को नमस्कार; श्रीरामानुज को नमस्कार; श्रीनिगमान्तमहादेशिक को नमस्कार।*
+
+यत्रैकाग्र्यं च भगवत्पादसेवार्चनादेः
+यत्रैकान्त्यव्यवसितधियो यस्य कस्यापि लाभः।
+वासस्थानं तदिह कृतिनां भाति वैकुण्ठकल्पं
+प्रायो देशा मुनिभिरुदिताः प्रायिकौचित्यवन्तः॥ ४२॥
+
+*जिस स्थान में भगवान् के चरणों की सेवा, पूजा आदि में चित्त की एकाग्रता सुलभ हो और जहाँ किसी एक भी ऐसे पुरुष का सङ्ग प्राप्त हो सके जिसकी बुद्धि एकान्तभक्ति में दृढ़ता से स्थिर है, वह निवासस्थान अपने कर्तव्य को सम्पन्न कर चुके प्रपन्नों के लिए इस संसार में वैकुण्ठ के तुल्य शोभित होता है। मुनियों के द्वारा प्रशंसित पुण्यदेशों की महिमा प्रायः ऐसी अनुकूलता के कारण होती है।* [प्रसङ्गानुसार सम्भावित पाठ : श्लोक की कुछ पदावली मुद्रित पङ्क्तियों के क्षतिग्रस्त होने के कारण कन्नड पदार्थानुसार संयोजित की गई है।]
+
+**अवतारिका।** पूर्व अधिकार में बताया गया कि तत्त्वज्ञान प्राप्त प्रपन्न समर्पण के अनन्तर जानबूझकर नये अपराध नहीं करता; फिर भी कभी ऐसा अपराध हो जाए, तो उसके लिए निर्दिष्ट प्रायश्चित्त से उसका परिहार करता है। समर्पण के बाद बुद्धिपूर्वक अपराध होने का कारण रजोगुण और तमोगुण का प्रभाव है। प्राज्ञ मनुष्य का कर्तव्य इन दोनों गुणों को घटाना और सत्त्वगुण को बढ़ाना है। इसीलिए अब यह उपदेश दिया जाता है कि प्राज्ञ प्रपन्न को सत्त्ववृद्धि के लिए किस प्रकार के विशेष स्थान में रहना चाहिए।
+
+**पदार्थ।** *यत्र*—जिस दिव्य स्थान में। *भगवत्पादसेवार्चनादेः*—भगवान् के पादों की सेवा, अर्चना और उन-जैसे दूसरे कार्यों में। यहाँ *आदि* शब्द से निम्न नौ प्रकार की सेवाएँ भी सङ्गृहीत हैं—
+
+श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्।
+अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्॥
+
+*भगवान् विष्णु का श्रवण, कीर्तन, स्मरण, पादसेवन, अर्चन, वन्दन, दास्य, सख्य तथा आत्मनिवेदन।* व्याख्या में पादसेवन और अर्चन को विशेष रूप से कहकर इन सभी कैङ्कर्यों का ग्रहण किया गया है। जिस स्थान में इन सबमें एकाग्रता प्राप्त हो, वह निवास के योग्य है। यदि सबके लिए ऐसी सुविधा न हो, तो भी वहाँ कम-से-कम एक ऐसे एकान्तिक भक्त का सङ्ग सुलभ हो जो रजस् तथा तमस् की प्रवृत्ति को दबाकर सत्त्ववृद्धि में सहायक हो।
+
+<!-- मूल पीडीएफ पृष्ठ ४; मुद्रित पृष्ठ १६१२। -->
+*व्यवसितधियः*—परमैकान्तिक धर्म में क्या त्याज्य है और क्या उपादेय, इस विषय में निश्चयात्मक बुद्धिवाला पुरुष। *यस्य कस्यापि*—किसी एक का भी, वर्ण तथा आश्रम के भेद का यहाँ कोई प्रतिबन्ध नहीं है। *लाभः*—उसका प्राप्त होना। *तत्*—वैसा ही स्थान। *कृतिनाम्*—भरन्यास करके कृतकृत्य हुए प्रपन्नों के लिए। *वासस्थानम्*—रहने योग्य स्थान। *इह*—इस भूतल पर। *वैकुण्ठकल्पं भाति*—वैकुण्ठ के समान प्रकाशमान होता है। *प्रायो देशाः*—प्रसिद्ध पुण्यप्रदेश। *मुनिभिरुदिताः*—मुनियों द्वारा प्रशंसित। *प्रायिकौचित्यवन्तः*—प्रायः उनके भक्तों के निवास अथवा भगवत्सेवा में एकाग्रता के अनुकूल होने से उन स्थानों को महिमा प्राप्त है।
+
+**तात्पर्य।** भरन्यास करके मुख्य कर्तव्य को पूर्ण कर चुके प्रपन्न को देहान्त तक किस स्थान में रहना चाहिए? श्रीरङ्गम् आदि दिव्यक्षेत्र ऐसे स्थान हैं। वहाँ भगवान् की चरणसेवा तथा ध्यान में चित्त एकाग्र रह सकता है। इससे सत्त्व का उत्कर्ष होता है, बुद्धिपूर्वक अपराध करने की कामना घटती है तथा ऐहिक विषयों से विरक्ति उत्पन्न होती है। तब जीव अपने स्वरूप के अनुरूप भगवद्भागवतकैङ्कर्य में स्थिर रह सकता है। अनेक ज्ञानी प्रपन्नों के वहाँ एकत्र होने से पूर्वोक्त सभी विधियों का पालन भी सुगम होता है। आगे चार प्रधान पुण्यक्षेत्रों की प्रशंसा में श्लोक कहा जाता है—
+
+श्रीरङ्गमङ्गलमणिं करुणानिवासं ।
+श्रीवेङ्कटाद्रिशिखरालयकालमेघम् ।
+
+*श्रीरङ्गम् के मङ्गलमय रत्न और करुणा के निवास; श्रीवेङ्कटाद्रि के शिखर पर विराजमान श्याममेघ के समान भगवान् …* [शेष दो चरण अगले पृष्ठ पर हैं।]
+
+<!-- मूल पीडीएफ पृष्ठ ५; मुद्रित पृष्ठ १६१३। -->
+श्रीहस्तिशैलशिखरोज्ज्वलपारिजातं ।
+श्रीशं नमामि शिरसा यदुशैलदीपम् ॥
+
+*हस्तिगिरि के शिखर पर शोभित पारिजात तथा यदुशैल के दीपकस्वरूप श्रीपति को मैं सिर झुकाकर नमस्कार करता हूँ।* इन चार विशेष क्षेत्रों के नाम श्रीरङ्गम्, तिरुमलै, काञ्चीपुरम् तथा मेलुकोटे हैं। दक्षिणदेश में ऐसे अनेक और दिव्यक्षेत्र हैं। वानमामलै, आळ्वार्तिरुनगरी, श्रीविल्लिपुत्तूर तथा कुम्भकोणम् आदि पुण्यस्थानों में भी वास किया जा सकता है।
+
+श्रीभाष्यकार श्रीरामानुज का श्रीरङ्गक्षेत्र में अत्यन्त अनुराग था। *शरणागतिगद्य* में श्रीरङ्गनाथ के आदेश का भाव उद्धृत है—
+
+यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व।
+
+*शरीरपात होने तक यहीं श्रीरङ्गम् में सुखपूर्वक निवास करो।* [प्रसङ्गानुसार सम्भावित पाठ : मूल उद्धरण का अन्तिम अंश अस्पष्ट है।] श्रीरामानुज ने अपने शिष्यों के परम हित के लिए इस आदेश का तात्पर्य समझाया। इसी प्रकार तिरुनारायणपुरम् में भी उन्होंने शिष्यों को एक कुटीर बनाकर रहने का निर्देश दिया।
+
+ऐसे दिव्यक्षेत्रों में भगवान् अर्चावताररूप से सबको सुलभ होते हैं। उनके दर्शन और स्मरण से शोक के कारणभूत रजस् तथा तमस् का निराकरण होकर सत्त्ववृद्धि होती है। वहाँ निष्कपट एकान्तभक्ति से उनकी आराधना करनेवाले परमभागवत भी रहते हैं; उन महात्माओं की दृष्टि के अन्तर्गत आने से उक्त सत्त्ववृद्धि और भी अधिक होती है। शास्त्रों में सज्जनों के दर्शन का पवित्र करनेवाला प्रभाव और थोड़े-से सङ्ग से पापक्षय होना वर्णित है। इस प्रकार वहाँ दो लाभ हैं—भगवान् की उपस्थिति तथा भगवद्भक्तों की उपस्थिति। तथापि कभी शरीर-निर्वाह की कठिनाई के कारण प्रसिद्ध तीर्थ में रहना सम्भव नहीं होता। ऐसी स्थिति में भी कम-से-कम एक परमैकान्तिक भक्त के समीप रहना उचित है।
+
+<!-- मूल पीडीएफ पृष्ठ ६; मुद्रित पृष्ठ १६१४। -->
+यदि ऐसा भक्त किसी विशेष सम्मानित वर्ण में हो और उपदेश दे सके, तो वह उत्तम स्थिति है। किन्तु वैसा कोई न मिले तो क्षत्रिय, वैश्य अथवा शूद्र वर्ण के भागवत की उपेक्षा भी नहीं करनी चाहिए; उसके समीप ही वास करना चाहिए। सच्चा भागवत भगवज्ज्ञान में स्थिर होकर एकाग्रचित्त से भगवान् का चिन्तन करता तथा भगवद्भागवतकैङ्कर्य करता है। उसके समीप रहने से प्रपन्न भी उसी प्रकार आचरण करने के लिए प्रेरित होता है। गीता कहती है—
+
+यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।
+
+*श्रेष्ठ पुरुष जैसा आचरण करता है, दूसरे लोग भी उसका अनुसरण करते हैं।* इसीलिए परमभागवत विदुर और तिरुप्पाणाळ्वार् आदि अत्यन्त आदरणीय हैं। युधिष्ठिर ने विदुर की स्तुति में कहा—
+
+भवद्विधा भागवतास्तीर्थभूताः स्वयं विभो।
+तीर्थीकुर्वन्ति तीर्थानि स्वान्तःस्थेन गदाभृता॥
+
+*हे प्रभो! आपके जैसे भागवत स्वयं तीर्थस्वरूप हैं। आपके अन्तःकरण में विराजमान गदाधर भगवान् के कारण तीर्थ भी आपके द्वारा पवित्र होते हैं।* ऐसे महात्मा निरन्तर अपने हृदय में नारायण को धारण करते हैं; अतः उनके सङ्ग से स्वयं पुण्यतीर्थों का पावनत्व बढ़ता है।
+
+गृहीतेन्द्रियग्रामो यत्र यत्र वसेन्नरः।
+स तत्र कुरुक्षेत्रं नैमिषं पुष्करं तथा॥
+
+*जिस स्थान में इन्द्रियसमूह को वश में रखनेवाला मनुष्य निवास करता है, वही कुरुक्षेत्र, नैमिष तथा पुष्कर के सदृश है।* इसी भाव का अनुसरण करके स्वामी देशिक कहते हैं कि ऐसा निवासस्थान वैकुण्ठ के समान है। जीव अभी संसारमण्डल में ही रहता है, तथापि वहाँ परमात्मचिन्तन के लिए वैकुण्ठ के सदृश एकाग्रता और उससे प्राप्त होनेवाला सुख सुलभ होता है। भगवत्कैङ्कर्य और विशेष रूप से भागवतकैङ्कर्य भी वहाँ उपलब्ध होते हैं। इसी कारण *वैकुण्ठकल्पं भाति* कहा गया है।
+
+<!-- मूल पीडीएफ पृष्ठ ७; मुद्रित पृष्ठ १६१५। -->
+*अभीतिस्तव* में श्रीनिगमान्तदेशिक ऐसे क्षेत्रों की तुलना बदरिकाश्रम आदि तपोवनों तथा भगवान् की शाश्वत राजधानी परमपद से करते हैं—
+
+तदक्षततपोवनं तव च राजधानी स्थिरा …।
+
+*वह आपका अक्षत तपोवन और आपकी स्थिर राजधानी है …* [उद्धरण इस प्रतिलिपि में सङ्क्षिप्त रूप से आया है।]
+
+अब शङ्का हो सकती है—मथुरा, माया, काशी, काञ्ची, अवन्तिका, पुरी तथा द्वारवती आदि को मोक्षदायक कहा गया है; फिर यहाँ अलग कसौटी क्यों बताई जा रही है? उत्तर अधिकारश्लोक के “मुनियों द्वारा प्रशंसित प्रदेश प्रायः अनुकूल होते हैं” पदों में है। उनका माहात्म्य केवल नगर के नाम में नहीं है। परमभागवतों को वे स्थान प्रिय होते हैं। उनके कटाक्ष, प्रसन्नता, उपदेश एवं चित्तैकाग्रता की सुविधा उन प्रदेशों में प्राप्त होती है; इसी से उनकी वास्तविक महिमा है।
+
+भरत ने चित्रकूट को मनोहर कहा, क्योंकि कमलनयन, महातेजस्वी श्रीराम वहाँ निवास करते थे। स्वयं राम ने कहा कि महात्मा मुनियों के वहाँ रहने के कारण उस पर्वत में आश्रम बनाकर रहना उचित है—
+
+मुनयश्च महात्मानो वसन्त्यस्मिञ्शिलोच्चये।
+अयं वासोऽस्तु नः सौम्य …॥
+
+*हे सौम्य! इस पर्वत पर महामुनि निवास करते हैं; अतः यही हमारा निवासस्थान हो …।* [रामायण, अयोध्याकाण्ड ५६.१५; अन्तिम पद अस्पष्ट हैं।] अन्य वचन में कहा गया कि जब तक मनुष्य चित्रकूट की शिखरमाला को देखता रहता है, तब तक उसका मन मङ्गलमय कर्मों में प्रवृत्त होता है, पापकर्म में नहीं। तेजस्वी मुनियों की उपस्थिति ही इस प्रभाव का प्रधान कारण है।
+
+<!-- मूल पीडीएफ पृष्ठ ८; मुद्रित पृष्ठ १६१६। -->
+दूसरे प्रसङ्ग में श्रीराम ने सुग्रीव को राज्य लौटाकर उसे राजसम्पत्ति का सुख प्राप्त कराया। वर्षा ऋतु आने पर उन्होंने लक्ष्मण से कहा कि अभी सीता की खोज आदि कार्य वैसे नहीं हो सकते। समीप के प्रस्रवणपर्वत में एक विशाल गुफा है; हम वहाँ सुखपूर्वक रह सकते हैं—
+
+दृढं रम्यं सौमित्रे साध्वत्र निवसावहे।
+
+*हे सुमित्रानन्दन! यह स्थान अत्यन्त रमणीय है; यहीं हमारा निवास उचित है।* श्रीराम ने उस भूभाग की शोभा और समीप प्रवाहित उस रमणीय नदी की स्तुति की जिसे मुनिसमूह अपने स्नानादि से पवित्र करते थे। इस प्रकार पर्वत और नदी की रमणीयता में मुनियों द्वारा उनका सेवन प्रधान था। इसी कारण श्रीराम ने भरद्वाज आदि ऋषियों के आश्रमों में विशेष आदरपूर्वक जाकर उन्हें अपने दर्शन से कृतार्थ किया।
+
+अतः प्रपन्न के लिए भागवतों के निकट निवास आवश्यक है। वह जीव के स्वरूप के अनुकूल तो है ही, उससे रजस् और तमस् का क्षय तथा सत्त्ववृद्धि होने के कारण बुद्धिपूर्वक उत्तरापराध करने में भी मन की रुचि नहीं रहती। भगवद्गीता में कहा है—
+
+सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।
+प्रमादमोहौ तमसो भवतोऽज्ञानमेव च॥
+
+*सत्त्व से ज्ञान, रजस् से लोभ तथा तमस् से प्रमाद, मोह और अज्ञान उत्पन्न होते हैं।* लोभ, प्रमाद, मोह तथा अज्ञान अपराधों के हेतु हैं। इनकी निवृत्ति और सुज्ञान की वृद्धि के लिए भागवतों के मध्य रहना चाहिए। तोण्डरडिप्पोडि आळ्वार्, तिरुप्पाणाळ्वार्, तिरुमङ्गै आळ्वार्, यामुनाचार्य, श्रीभाष्यकार रामानुज, पराशर भट्ट आदि को अत्यन्त प्रिय होने से श्रीरङ्गम् की दिव्यदेशरूप महिमा विशेष है। परमैकान्तिक को बड़े नगर, अपने बन्धु-बान्धवों अथवा जातिजनों के निवासस्थान का आग्रह नहीं है; विष्णु का दिव्यक्षेत्र तथा वैष्णवभागवतों का सङ्ग ही मुख्य हैं।
+</details>
+
 </details>
 
 ## न स्व-स्व-देश-विशेष-बन्धः
@@ -398,6 +596,11 @@ in a manner that would be inoffensive and agreeable to the Lord.
 Como fin en sí mismo,
 La Prapanna **es deseosa y ansiosa por vivir** el resto de su vida  
 de una manera que **sería inofensiva y agradable** para el Señor.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+स्वयं में साध्य के रूप में, प्रपन्न अपने शेष जीवन को ऐसी रीति से बिताने का अभिलाषी एवं उत्सुक रहता है जो भगवान् के प्रति निरपराध एवं अनुकूल हो।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -451,6 +654,23 @@ de una manera que **sería inofensiva y agradable** para el Señor.
 
 उळ्ळाऩ् ऎऩ्ऱाल् - एकान्ती व्यबदेष्टव्यो नैव क्राम कुलादिबि: विष्णुना व्यबदेष्टव्य: तस्य सर्वम् स एव हि – मऱ्ऱ तेवदैगळैप् पऱ्ऱाद परमबागवदऩैप् पऱ्ऱिक् कुऱिप्पिडुम्बोदु अवऩुडैय ऊर्, कुलम् मुदलाऩवऱ्ऱैक् कॊण्डु अवऩैक् कुऱिप्पिडक्कूडादु; अवऩुक्कु ऎम्बॆरुमाऩुडऩ् उळ्ळ तॊडर्बैक् कूऱिये कूऱवेण्डुम्; कारणम्, अवऩुक्कु अऩैत्तुमाग ऎम्बॆरुमाऩे अल्लवो उळ्ळाऩ् – ऎऩ्ऱु विष्वक्सेन सम्हितै कूऱुवदऩ् मूलम् अऱियलाम्। आग इप्पडिप्पट्ट परमैगान्दिगळ् वसिप्पदऱ्कु एऱ्ऱ इडम् ऎवै ऎऩ्ऱाल्: आर्यावर्त्तम् ऎऩ्बदाऩ इमयमलै मऱ्ऱुम् विन्दियमलै आगियवऱ्ऱिऩ् इडैये उळ्ळ पगुदियाऩदु युगङ्गळिऩ् माऱुबाडु कारणमाग निलैगुलैन्दुळ्ळदु। आगवे नाऩ्गु वर्णङ्गळुक्कुम् एऱ्ऱबडियाऩ धर्मङ्गळ् ऎन्द इडङ्गळिल् कडैबिडिक्कप्पडुगिऩ्ऱऩवो, अप्पडिप्पट्ट इडङ्गळे परमैगान्दिगळ् वसिक्कत्तक्कवै आगुम्।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 9; printed p. 1617. -->
+**Residence where religious duties are maintained**
+
+The teaching is now stated in terms of the life the prapanna should lead for as long as he remains in the world. He understands his own dependence upon Bhagavān, as explained in the earlier chapter on the fulfilled person. He faithfully undertakes the prescribed and permitted forms of service described in the chapter on scriptural regulation. As the chapter on subsequent duties taught, he regards the performance of service itself—not a separate reward produced by it—as his purpose. He is fond of conduct agreeable to Bhagavān and His devotees and free from offences, and is eager for opportunities to serve them. In particular, the mention of freedom from offences excludes deliberately incurred later transgressions, while agreeable conduct includes the service of Bhagavatas taught in the chapter on the ultimate human goal.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृष्ठ ९; मुद्रित पृष्ठ १६१७। -->
+**जिस प्रदेश में धर्म का पालन होता है, वहाँ निवास**
+
+अब बताया जाता है कि प्रपन्न को जीवन भर किस प्रकार रहना है। *कृतकृत्याधिकार* के अनुसार वह अपने शेषत्व को जानता है; *शास्त्रीयनियमनाधिकार* में कहे गए आज्ञा-अनुज्ञारूप कैङ्कर्य को शास्त्रानुसार करता है; और *उत्तरकृत्याधिकार* के अनुसार सेवा से पृथक् किसी फल की अपेक्षा न करके सेवा करना ही प्रयोजन मानता है। उसे निरपराध तथा भगवान् और उनके भक्तों के अनुकूल आचरण में रुचि रहती है। भागवतकैङ्कर्य का अवसर प्राप्त करने की उत्कण्ठा भी उसमें होती है। “निरपराध” पद से जानबूझकर उत्तरापराध न करना सूचित है, और “अनुकूल वृत्ति” से *पुरुषार्थकाष्ठाधिकार* में प्रतिपादित भागवतसेवा तथा भागवतप्रसन्नता की अभिलाषा सूचित है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -492,6 +712,11 @@ de una manera que **sería inofensiva y agradable** para el Señor.
 > **no debe describirse o designarse** como **perteneciente** a un cierto pueblo o una determinada familia,  
 > Pero como **perteneciente** a Bhagavān,  
 > Porque Bhagavān solo lo **es** todo para él.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जो भक्त भगवान् के प्रति अनन्य रूप से अनुरक्त है, उसका वर्णन अथवा परिचय किसी अमुक ग्राम अथवा अमुक कुल का बताकर नहीं किया जाना चाहिए, अपितु भगवान् का बताकर, क्योंकि उसके लिए केवल भगवान् ही सब कुछ हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -545,6 +770,37 @@ de una manera que **sería inofensiva y agradable** para el Señor.
 
 एकान्ती इदि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The word *ekāntin* in this passage is explained in the sense of *paramaikāntin*, the devotee who desires no fruit separate from the Lord. The cited teaching distinguishes the person who seeks other rewards along with liberation from the one who seeks Bhagavān without any such additional end; the rest of the explanation continues on the following page.
+
+एकान्ती व्यपदेष्टव्यो नैव ग्रामकुलादिभिः।
+विष्णुना व्यपदेष्टव्यस्तस्य सर्वं स एव हि॥
+
+*An exclusive devotee should not be identified by village or lineage. He is to be identified by Viṣṇu, for Viṣṇu alone is everything to him.* [The printed citation and its attribution are partly damaged.]
+
+If, because of difficulty maintaining the body, the prapanna cannot live in one of the most celebrated holy sites, he should still live wherever he can obtain the company of even a single supreme devotee. This is the central instruction of the verse.
+
+<!-- Source PDF p. 10; printed p. 1618. -->
+An *ekāntin*, according to one cited definition, desires liberation from Bhagavān without resort to another deity, though he may also ask Him for other benefits. A *paramaikāntin* asks no fruit of Bhagavān apart from loving devotion and knowledge of Him; his heart has no desire for worldly acquisitions. He is not to gain a reputation by saying, “I am from this famous town” or “I belong to this eminent family.” His proper identifying relation is to Viṣṇu. As men came to be known as Kāñcīpūrṇa or Śrīśailapūrṇa because of their devotional relationship, so the prapanna should be known by his belonging to Śrī's Lord. The words *tasya sarvaṃ sa eva hi* say that the Lord is his means, his end, his benefactor, and everything else. Thus *ekāntin* here is properly understood in the stronger sense of *paramaikāntin*, as Deśika himself later explains.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यहाँ *एकान्ती* शब्द का अर्थ *परमैकान्ती* लिया गया है। किसी दूसरे देवता का आश्रय छोड़कर केवल भगवान् से मोक्ष एवं अन्य फल चाहनेवाले भक्त और भगवान् के अतिरिक्त किसी फल की इच्छा ही न रखनेवाले परमैकान्तिक में भेद है। यह भेद आगे स्पष्ट किया जाता है—
+
+एकान्ती व्यपदेष्टव्यो नैव ग्रामकुलादिभिः।
+विष्णुना व्यपदेष्टव्यस्तस्य सर्वं स एव हि॥
+
+*एकान्तिक की पहचान ग्राम और कुल से नहीं, विष्णु से होनी चाहिए; क्योंकि उसके लिए विष्णु ही सब कुछ हैं।* [प्रमाण का एक भाग और उसका निर्देश स्कैन में संदिग्ध है।]
+
+यदि शरीरनिर्वाह की कठिनाई से किसी विशेष तीर्थ में रहना सम्भव न हो, तो भी जहाँ एक परमभागवत उपस्थित हो, उसके समीप रहना चाहिए। अधिकारश्लोक का यह प्रधान अभिप्राय है।
+
+<!-- मूल पीडीएफ पृष्ठ १०; मुद्रित पृष्ठ १६१८। -->
+एक उद्धृत परिभाषा के अनुसार *एकान्ती* अन्य देवता से नहीं, भगवान् से ही मोक्षफल के साथ कुछ अन्य फलों की भी इच्छा कर सकता है। परन्तु *परमैकान्ती* प्रेममयी भक्ति और भगवज्ज्ञान के अतिरिक्त भगवान् से किसी फल की याचना नहीं करता; उसके मन में ऐहिक पदार्थों की कामना नहीं रहती। उसे “मैं प्रसिद्ध नगर का निवासी हूँ” अथवा “मैं बड़े कुल में जन्मा हूँ” कहकर अपनी पहचान नहीं बनानी चाहिए। उसकी पहचान विष्णुसम्बन्ध से होनी चाहिए। काञ्चीपूर्ण और श्रीशैलपूर्ण आदि इसी सम्बन्ध से विख्यात हुए। *तस्य सर्वं स एव हि* का भाव है कि श्रीपति ही उसका उपाय, उपेय, परमोपकारक और समस्त आश्रय हैं। इसलिए इस प्रसङ्ग में *एकान्ती* शब्द से वस्तुतः *परमैकान्ती* का ही ग्रहण है, जैसा स्वामी देशिक आगे स्पष्ट करते हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -581,6 +837,13 @@ cuál es el lugar **adecuado** para su **residencia**,
 **La respuesta** es la siguiente:-
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वह भगवान् के प्रति अनन्य एवं परम रूप से अनुरक्त है, जैसा श्लोक में वर्णित है। यदि यह प्रश्न किया जाए कि उसके निवास के लिए उपयुक्त स्थान कौन-सा है, तो उत्तर इस प्रकार है—
+
+भागवतों द्वारा बसाए गए स्थान सर्वाधिक उपयुक्त हैं
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऎऩ्ऩुम्बडियायिरुक्किऱ परमैकान्तिक्कु वृत्तिक्कनुगुणमागवासस्थानविशेषमॆदॆऩ्ऩिल्,
@@ -614,6 +877,17 @@ cuál es el lugar **adecuado** para su **residencia**,
 देवतान्दर सङ्गमऱ्ऱवर् अवरुडैय क्रामम्, कुलम्, वृत्ति मुदलाऩवऱ्ऱैक् कॊण्डु सॊल्लत् तक्कवरागार्.  
 विष्णुसम्बन्धत्तै इट्टे सॊल्लत्तक्कवर्, अवरुक्कु विष्णु ताऩे माता पिता भ्राता
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+What dwelling is appropriate to such a person, for whom Mahāviṣṇu is everything? The traditional answer first mentions holy countries such as Āryāvarta. The lexicon describes Āryāvarta as the sacred tract between the eastern and western seas and the Himālaya and Vindhya ranges. Manu also praises this region:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+जिसके लिए महाविष्णु ही सब कुछ हैं, उसके आचरण के अनुरूप निवासस्थान कैसा हो? पहले आर्यावर्त आदि पुण्यदेशों की चर्चा होती है। अमरकोष में पूर्व तथा पश्चिम समुद्रों और हिमालय तथा विन्ध्य पर्वतों के मध्य के प्रदेश को आर्यावर्त कहा गया है। मनु भी कहते हैं—
+</details>
+
 </details>
 
 ## भागवतोत्तर-देशः
@@ -667,6 +941,15 @@ Las regiones sagradas como Aryavarta ahora, debido a la   naturaleza de la yuga 
 Debido a los ritos de Varṇa y āśrama, **se mezclan**.  
 Por lo tanto, el lugar **adecuado** para la residencia en la actualidad  
 **es** cualquier lugar donde la práctica del dharma de los cuatro varṇas **esté bien establecido**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+आर्यावर्त जैसे पवित्र प्रदेश अब, युग (कलि) के स्वभाव के कारण, वर्ण तथा आश्रम के अनुष्ठानों के परस्पर मिश्रित हो जाने के कारण, निवास के अयोग्य हो गए हैं। अतएव वर्तमान में निवास के लिए उपयुक्त स्थान कोई भी वह स्थान है जहाँ चारों वर्णों के धर्म का पालन भलीभाँति प्रतिष्ठित है।
+
+कहा गया है—
+
+'उन्होंने अपने पूर्वजन्मों में कौन-से तप किए होंगे—वे, जो ऐसे स्थानों में निवास करते हैं जहाँ ऐसे भक्त हैं जो हाथ जोड़कर श्रीकृष्ण की, जिनका वर्ण श्याम मेघ के सदृश है, आराधना करते हैं और उन्हें अपना रक्षक मानते हैं?'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -799,6 +1082,61 @@ Por lo tanto, el lugar **adecuado** para la residencia en la actualidad
 तक्षिणदेशमुम् प्रबल वैष्णव सम्बन्धम् पॆऱ्ऱिऱिरुप्पदु श्रीबागव
 तत्तिलुम् प्रसिद्धम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+आ समुद्राच्च वै पूर्वादासमुद्राच्च पश्चिमात्।
+तयोरेवान्तरं गिर्योरार्यावर्तं विदुर्बुधाः॥
+
+*Wise men call the region between those two mountains, reaching from the eastern sea to the western sea, Āryāvarta.* It received this name because righteous people and Bhagavatas once dwelt there, and was therefore called a holy land. Yet, the author proceeds to warn, conditions change with the character of the age. The present state of a place, rather than its ancient reputation alone, must be examined. The next page explains this further.
+
+<!-- SOURCE: cmv_19-20_alt.pdf, physical pp. 11–20; alternate scan missing.pdf corresponds to source pp. 13–15. -->
+
+<!-- Source PDF p. 11; printed p. 1619. -->
+**The special qualification of a place in the present age**
+
+**“What particular difference is meant?”** The purport of saying that one should now dwell where the dharma of the four social orders is established is this: regions such as Āryāvarta, formerly celebrated as meritorious countries, have, through the character of the present age, become disturbed. What is acceptable *now* is residence in a place where the duties of the four orders remain established. The violation of dharma consumes or destroys the service commanded and permitted by revelation. The following is also cited:
+
+> कलौ कृतयुगं धर्मं कर्तुमिच्छति यो नरः।
+> स्वामिद्रोहीति तं मत्वा तस्मै प्रद्विषते कलिः॥
+
+*In the Kali age, if a person wishes to perform the dharma of the Kṛta age, Kali regards him as disloyal to his own master and hates him.* Kali is described as hating the person because that person abandons the conduct favoured by Kali and undertakes the dharma opposed to it. Thus the words “have now become disturbed” explain that a place may have been a celebrated pilgrimage site formerly and yet no longer have a functioning order of religious duties. “Where the dharma of the four orders has become established” refers to the observance of the respective duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras. The prescription to live in such a place is the practical rule for the present age.
+
+**Purport.** Merely having been a famous holy place at some earlier time does not make a place suitable for the prapanna's residence if the disciplines of the orders and stages of life have now fallen into disuse there. A place where those disciplines are properly observed is to be preferred. A sage praised Ayodhyā on the ground that its religious duties were practised in the prescribed manner:
+
+> क्षत्रं ब्रह्ममुखं चासीद्वैश्याः क्षत्रमनुव्रताः।
+> शूद्राः स्वधर्मनिरताः स्वान्वर्णानुपचारिणः॥
+
+*The kṣatriyas honoured the brāhmaṇas; the vaiśyas followed the kṣatriyas; and the śūdras adhered to their own duties without transgressing the duties of their order.* [Reading of the first line uncertain in the source scan.] The formerly praised countries of Āryāvarta were once abundant in such conduct; the author says that, where this has been overturned, their earlier designation is not enough. Regions of the south, in which the practice of the duties of the orders is encouraged, are therefore mentioned as acceptable. The following passage goes on to explain which places even within those regions are especially to be embraced.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+आ समुद्राच्च वै पूर्वादासमुद्राच्च पश्चिमात्।
+तयोरेवान्तरं गिर्योरार्यावर्तं विदुर्बुधाः॥
+
+*पूर्व समुद्र से पश्चिम समुद्र तक, और उन दोनों पर्वतों के मध्य के भूभाग को विद्वान् आर्यावर्त कहते हैं।* वहाँ पूर्वकाल में धर्मनिष्ठ जन और भागवत निवास करते थे, इसलिए उसकी पुण्यभूमि के रूप में प्रशंसा की गई। किन्तु युग का स्वभाव बदलने से देश की वर्तमान स्थिति भी बदलती है। केवल पुरानी प्रसिद्धि से आज का निवास उचित नहीं मानना चाहिए। अगले पृष्ठ में यही विषय विस्तृत है।
+
+<!-- मूल: cmv_19-20_alt.pdf के भौतिक पृष्ठ 11–20; missing.pdf में मूल के पृष्ठ 13–15 की दूसरी प्रतियाँ हैं। -->
+
+<!-- मूल पीडीएफ पृ. 11; मुद्रित पृ. 1619। -->
+**वर्तमान युग में निवासस्थान की विशेष योग्यता**
+
+**‘इसमें क्या विशेष भेद है?’** आर्यावर्त आदि पूर्वकाल में प्रसिद्ध पुण्यदेशों की दशा युगस्वभाव के कारण अब विचलित हो गयी है। अतः ‘चारों वर्णों के धर्म जहाँ प्रतिष्ठित हों, वहीं निवास करना चाहिए’—इस कथन का प्रयोजन यह है कि आज के समय में धर्माचरण का स्थिर रहना ही ग्राह्य निवासस्थान की पहचान है। धर्म की अवहेलना से श्रुति में विहित आज्ञा और अनुज्ञा के रूप में होने वाले कैङ्कर्य का नाश होता है। इस विषय में एक वचन भी दिया गया है—
+
+> कलौ कृतयुगं धर्मं कर्तुमिच्छति यो नरः।
+> स्वामिद्रोहीति तं मत्वा तस्मै प्रद्विषते कलिः॥
+
+अर्थ—कलियुग में जो मनुष्य कृतयुग के धर्म का अनुष्ठान करना चाहता है, कलि उसे अपने स्वामी से द्रोह करने वाला समझकर उससे द्वेष करता है। अर्थात् वह कलि की रुचि के अधर्म को छोड़कर उसके प्रतिकूल धर्माचरण करता है; इसलिए कलि उससे द्वेष करता है। ‘अब व्याकुल हो गये हैं’ कहने का अभिप्राय है कि कोई स्थान पहले विख्यात तीर्थ रहा हो, पर आज वहाँ धर्मों का निर्वाह न होता हो। ‘चातुर्वर्ण्यधर्म प्रतिष्ठित है’ का अर्थ ब्राह्मण, क्षत्रिय, वैश्य और शूद्र—इन चारों के अपने-अपने कर्तव्यों का यथाविधि पालन होना है। ऐसे स्थान में निवास करना इस युग में हमारे लिए ग्रहणीय नियम है।
+
+**तात्पर्य।** कोई स्थान केवल इसलिए प्रपन्न के निवास के योग्य नहीं माना जा सकता कि वह किसी बीते काल में प्रसिद्ध पुण्यक्षेत्र था, जबकि वहाँ अब वर्णाश्रमधर्म लुप्त हो चुके हों। उससे वह स्थान अधिक ग्राह्य है जहाँ इन धर्मों का समुचित अनुष्ठान हो। एक महर्षि ने अयोध्या की प्रशंसा इस कारण की कि वहाँ धर्म शास्त्रोक्त विधि से चलता था—
+
+> क्षत्रं ब्रह्ममुखं चासीद्वैश्याः क्षत्रमनुव्रताः।
+> शूद्राः स्वधर्मनिरताः स्वान्वर्णानुपचारिणः॥
+
+अर्थ—क्षत्रिय ब्राह्मणों का आदर करते थे; वैश्य क्षत्रियों के अनुचर थे; तथा शूद्र अपनी वर्णोचित मर्यादाओं का उल्लङ्घन न कर अपने धर्म में निरत रहते थे। [पहली पङ्क्ति का पाठ मूल छवि में अस्पष्ट है।] इस प्रकार कभी आर्यावर्त के नाम से प्रशंसित देश धर्मप्रधान थे, पर वर्तमान में उन मर्यादाओं के विपर्यय के कारण पुराने नाममात्र से वे उतने ग्राह्य नहीं रह जाते। दक्षिण के प्रदेशों में वर्णाश्रमधर्म का पोषण होने के कारण वे स्वीकार्य कहे गये हैं। आगे बतलाते हैं कि उनमें भी किस प्रकार के प्रदेश अधिक स्वीकार करने योग्य हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -911,6 +1249,42 @@ Se **ha dicho**:-
 
 ऎऩ्ऱु कूऱुवदु पोऩ्ऱु, भागवदर्गळ् वसिक्कुम् इडङ्गळैये कैक्कॊळ्ळत् तक्कदागक् कॊळ्ळवेण्डुम्। श्रीविष्णुबुराणम् (६-१-५०) - कलौ जगत्पदिम् विष्णुम् सर्वचन्द्रष्टारमीच्वरम् नार्सयिष्यन्दि मैत्रेय पाषण्डोबहदा जना: - मैत्रेयरे! इन्दक् कलियुगत्तिल् पाषाण्डिगळाल् मऩम् कॆडुक्कप्पट्ट मऩिदर्गळ्, अऩैत्तिऱ्कुम् नादऩाग अऩैत्तैयुम् पडैत्त विष्णुवै आरादऩै सॆय्यमाट्टऩर् – ऎऩ्ऱु कूऱियबोदिलुम्, कलियुगत्तिल् भागवदर्गळ् ऎङ्गु वाऴ्गिऩ्ऱऩर् ऎऩ्ऱु श्रीमत्भागवदम् (११ -५ - ३८ , ३९ , ४०) पिऩ्वरुमाऱु कूऱुगिऱदु - कलौ कलु पविष्यन्दि नारायणबरायणा: क्वसित्क्वसिन्महाबागात्रमिडेषु स पूरिस: ताम्रबर्णी नदी यत्र कृतमाला पयस्विनी कावेरि स महाबागाप्रदीसी स महानदी ये पिबन्दि जलम् तासाम् मऩुजा मऩुजेच्वर प्रायो पक्ता भगवदि वासुदेवे अमलासया: - नारायणऩे अडैयवेण्डिय इलक्कु ऎऩ्ऱु उणर्गिऩ्ऱ परमैगान्दिगळ् कलियुगत्तिल् इङ्गुम् अङ्गुमागप् पल इडङ्गळिल् पिऱप्पार्गळ्; अवर्गळ् तमिऴ्नाट्टिल् उळ्ळ तामिरबरणि, कृतमाला, पालाऱु, कावेरि मुदलाऩ नदिक्करैगळिलुम् मेऱ्कु नोक्किप् पाय्गिऩ्ऱ नदिक्करैगळिलुम् पिऱप्पार्गळ्; इप्पडिप्पट्ट पावऩमाऩ नदिगळिऩ् तीर्त्तङ्गळैप् परुगुबवर्गळ् तूय्मैयाऩ मऩम् कॊण्डवर्गळाग, वासुदेवऩिडम् मिगुन्द पक्तियै उडैयवर्गळाग इरुप्पार्गळ् – ऎऩ्ऱदु। इप्पडियाग इन्दक् कलियुगत्तिल् भागवदर्गळ् वाऴ्गिऩ्ऱ इडङ्गळे परमैगान्दिगळ् वाऴ्वदऱ्कु एऱ्ऱ इडम् ऎऩ्ऱु कूऱप्पट्टुळ्ळऩ।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 12; printed p. 1620. -->
+**Why a country inhabited by eminent Bhagavatas is especially desirable**
+
+The author now establishes, through an Āḻvār's utterance, that a place in which eminent Bhagavatas live deserves particular acceptance:
+
+> அன்னிடங்கள் தன்னிலும் கருந்தட முகில் வண்ணனைக்
+> கடைக்கொண்டு கைதொழும் பத்தர்கள் இருந்த ஊரில்
+> இருக்கும் மானிடர் எத்தவம் செய்தார் கொலோ?
+
+*[Tamil quotation reconstructed from the Kannada-script transcription; spacing and individual letters should be collated against the Tamil edition.]*
+
+*Even among those places, what austerities must the human beings have performed who dwell in the town in which devotees live, taking refuge in and worshipping with folded hands the Lord whose colour is that of a dense dark cloud?*
+
+The words “even among those places” mean: even among the regions in which duties associated with the orders and stages of life are firmly maintained. *Karu* means dark; *taḍa* means massive or dense; *mugil* means cloud; *vaṇṇan* is the One of that colour, the dark-cloud-hued Lord. The cloud comparison suggests His power to remove the heat and affliction of those who approach Him. *Kaḍaikkoṇḍu* means taking Him as their protector and surrendering to Him. An alternative explanation takes *kaḍai* as lowliness: the worshippers place their own littleness before Him. *Kai-toḻum* signifies engaging in various acts of service. *Pattarkaḷ* means devotees, here the Bhagavatas who have made surrender. *Irunda ūr-il* means “in the town where they dwell”; *irukkum māniḍar* means the human beings dwelling there; and *ettavam seydār kolō* asks what extraordinary meritorious deeds they must have performed. Such is the purport of this Āḻvār's saying. “A country abundant in Bhagavatas” means a country in which many such devotees reside. The aspirant for liberation should choose it for residence until the body's end.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 12; मुद्रित पृ. 1620। -->
+**जहाँ श्रेष्ठ भगवद्भक्त रहते हैं, वह देश विशेष रूप से ग्राह्य क्यों है**
+
+आळ्वार के दिव्य वचन का प्रमाण देकर यह स्थापित करते हैं कि जहाँ महान् भागवत रहते हैं, वह स्थान विशेष रूप से स्वीकार करने योग्य है—
+
+> அன்னிடங்கள் தன்னிலும் கருந்தட முகில் வண்ணனைக்
+> கடைக்கொண்டு கைதொழும் பத்தர்கள் இருந்த ஊரில்
+> இருக்கும் மானிடர் எத்தவம் செய்தார் கொலோ?
+
+[यह तमिळ पाठ मूल की कन्नड-लिप्यन्तरित पङ्क्तियों से पुनः स्थापित किया गया है; पदविभाग और कुछ अक्षरों की तमिळ मूलसंस्करण से तुलना शेष है।]
+
+अर्थ—उन स्थानों में भी, उस नगर में निवास करने वाले मनुष्यों ने कौन-सा महान् तप किया होगा, जहाँ श्याम और सघन मेघ के समान वर्ण वाले भगवान् को रक्षक मानकर, उनकी शरण लेकर, हाथ जोड़कर सेवा करने वाले भक्त रहते हैं?
+
+‘उन स्थानों में भी’ का अभिप्राय उन प्रदेशों में भी है जहाँ वर्णाश्रमधर्म स्थिर है। *करु* का अर्थ काला, *तड* का अर्थ घना अथवा विशाल, *मुगिल्* का अर्थ मेघ, और *वण्णन्* उस मेघ के समान श्यामवर्ण भगवान् हैं। मेघ की उपमा से शरणागत का ताप मिटाने का सामर्थ्य सूचित होता है। *कडैकोण्डु* का एक अर्थ उन्हें अपना रक्षक मानकर शरण लेना है; दूसरे अर्थ में *कडै* दीनता अथवा नीचभाव है—अर्थात् भक्त अपनी अल्पता सामने रखकर उनकी शरण लेते हैं। *कैतॊळुम्* विभिन्न प्रकार की सेवा करना है। *पत्तर्गळ्* भक्त हैं, अर्थात् शरणागत भागवत। *इरुन्द ऊरिल्* जहाँ वे निवास करते हैं उस नगर में, *इरुक्कुम् मानिडर्* वहाँ रहने वाले मनुष्य, और *एत्तवम् सेय्दार् कोलो* उन्होंने कौन-सा पुण्य अथवा तप किया होगा—ऐसा आश्चर्य व्यक्त किया गया है। आळ्वार के कथन का यही आशय है। ‘भागवतों से समृद्ध प्रदेश’ का तात्पर्य वह स्थान है जहाँ बहुत-से भागवत निवास करते हों। मुमुक्षु प्रपन्न को अपने शरीर के अन्त तक वहीं रहना चाहिए।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -938,6 +1312,11 @@ those regions which are inhabited by Bhāgavatas are to be chosen by (the prapan
 Incluso entre estos lugares,  
 Esas regiones que **están habitadas** por Bhāgavatas  
 **deben ser elegidas** por (la Prapanna) deseosa de Mokṣa.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इन स्थानों में से भी, वे प्रदेश जो भागवतों द्वारा बसाए गए हैं, मोक्षाभिलाषी प्रपन्न द्वारा चुने जाने चाहिए।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1033,6 +1412,51 @@ Esas regiones que **están habitadas** por Bhāgavatas
 वि.  
 पु 6-1-50.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+In this connection a verse ascribed here to the Mārkaṇḍeya Purāṇa is recalled, counselling companionship with the good and the abandonment of bad company. [The Kannada-script Sanskrit citation is badly damaged; its exact wording has not been restored.] So too another citation speaks of **संभाषणं दर्शनं स्पर्शः कीर्तनं स्मरणं नतिः**—conversation with the Lord's devotees, seeing them, touching them, praising them, remembering them and bowing to them—as sanctifying activities that remove sins. The commentator notes this as the authority for seeking their society. Śrī Yāmunācārya's prayer begins here and continues on the next page.
+
+<!-- Source PDF p. 13; printed p. 1621; also missing.pdf p. 1. -->
+The closing words of Yāmunācārya's prayer are cited in the form **तव दासदासगणनां ... तृणकीटजन्म मे** [reading incomplete in this scan]: he would consider even birth as a blade of grass or an insect in the households of those devoted to the Lord a blessing. Thus what is supremely appropriate is residence in a place within the circle of the Bhagavatas' affection. Why is it so? A verse is cited to the effect that cattle, human beings, birds and other creatures dwelling under the shelter of Vaiṣṇavas reach Viṣṇu's highest station:
+
+> पशुर्मनुष्यः पक्षी वा ये च वैष्णवसंश्रयाः।
+> ते नैव ते प्रयास्यन्ति तद्विष्णोः परमं पदम्॥
+
+*[Conjectural reading: this verse is visibly damaged; in particular the second line requires collation. Its sense, not every syllable, is recoverable.]* *Even those creatures attain liberation through finding shelter among Vaiṣṇava Bhagavatas.* In commenting on this, Śrī Deśika quotes further authorities:
+
+> तस्माद्विष्णुप्रसादाय वैष्णवान् परितोषयेत्।
+
+*Therefore one should please the Vaiṣṇavas in order to obtain Viṣṇu's favour.*
+
+> केवलं भगवत्पादसेवया विमलं मनः।
+> न जायते यथा नित्यं तद्भक्तचरणार्चनात्॥
+
+*The mind is not purified by merely serving Bhagavān's feet in the same way that it is purified by continually worshipping the feet of His devotees.* [Quotation normalized from damaged print; the precise source reading is uncertain.] Other passages of the same kind are also cited. The sixteenth chapter, on the highest human end, has already established that obtaining the pleasure of the Bhagavata is the prapanna's principal concern after accomplishing surrender. Hence he should dwell in the Bhagavatas' midst. The words “even among those places” make a further point: a country with both the proper observance of religious duties **and** the presence of Bhagavatas is the most desirable.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इस प्रसङ्ग में मार्कण्डेयपुराण के नाम से उद्धृत एक श्लोक में सज्जनों का सङ्ग ग्रहण करने तथा दुर्जनों का सङ्ग छोड़ने की शिक्षा दी गयी है। [मूल में संस्कृत उद्धरण बुरी तरह विकृत है; उसके अक्षरों का विश्वसनीय पुनर्निर्माण सम्भव नहीं हुआ।] अन्य प्रमाण में **संभाषणं दर्शनं स्पर्शः कीर्तनं स्मरणं नतिः**—भगवद्भक्तों से वार्तालाप, उनका दर्शन, स्पर्श, कीर्तन, स्मरण और नमस्कार—इनसे पापों के दूर होने तथा पवित्रता की प्राप्ति का वर्णन है। इसी से भागवत-संसर्ग की अपेक्षा सिद्ध होती है। श्री यामुनाचार्य की प्रार्थना आरम्भ होकर अगले पृष्ठ पर पूर्ण होती है।
+
+<!-- मूल पीडीएफ पृ. 13; मुद्रित पृ. 1621; missing.pdf पृ. 1 भी देखें। -->
+यहाँ श्री यामुनाचार्य की प्रार्थना के अन्तिम शब्द **तव दासदासगणनां ... तृणकीटजन्म मे** [मूल में पूरा पाठ अस्पष्ट] उद्धृत हैं। उनका आशय है कि भगवान् के सेवकों के घर में तिनके अथवा कीड़े का जन्म भी मुझे श्रेष्ठ है। अतः भागवतों के स्नेह से सम्बद्ध प्रदेश में निवास करना परम उपयुक्त है। ऐसा क्यों? एक प्रमाण बतलाता है कि वैष्णवों की शरण में रहने वाले पशु, मनुष्य, पक्षी आदि भी विष्णु का परम पद प्राप्त करते हैं—
+
+> पशुर्मनुष्यः पक्षी वा ये च वैष्णवसंश्रयाः।
+> ते नैव ते प्रयास्यन्ति तद्विष्णोः परमं पदम्॥
+
+[अनुमानित पाठ: दूसरी पङ्क्ति विशेष रूप से क्षतिग्रस्त है; यहाँ उसके सभी अक्षरों के बजाय भाव का प्रमाण मिलता है।] अर्थ—वैष्णव भागवत के आश्रय से इन प्राणियों को भी मोक्ष मिलता है। इस श्लोक की व्याख्या में श्री देशिक ने आगे ये प्रमाण भी दिये हैं—
+
+> तस्माद्विष्णुप्रसादाय वैष्णवान् परितोषयेत्।
+
+अर्थ—इसलिए भगवान् विष्णु की प्रसन्नता के लिए वैष्णवों को प्रसन्न करना चाहिए।
+
+> केवलं भगवत्पादसेवया विमलं मनः।
+> न जायते यथा नित्यं तद्भक्तचरणार्चनात्॥
+
+अर्थ—केवल भगवान् के चरणों की सेवा से मन उसी प्रकार निर्मल नहीं होता, जिस प्रकार उनके भक्तों के चरणों की नित्य सेवा से निर्मल होता है। [श्लोक की वर्तनी क्षतिग्रस्त मुद्रण के आधार पर व्यवस्थित की गयी है; यथावत् मूलपाठ अनिश्चित है।] इसी आशय के दूसरे प्रमाण भी दिये गये हैं। पहले पुरुषार्थकाष्ठाधिकार में स्थापित किया जा चुका है कि शरणागति करके कृतकृत्य हुए प्रपन्न का प्रधान प्रयोजन भागवत की प्रसन्नता प्राप्त करना है। अतः उसे भागवतों के बीच ही निवास करना चाहिए। ‘उन स्थानों में भी’ कहकर यह भी बताया गया कि जहाँ वर्णाश्रमधर्म का पालन और भागवतों की उपस्थिति—दोनों हों, वही देश विशेष योग्य है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1077,6 +1501,13 @@ Aunque se dice
 > Los hombres **engañados** por los herejes **no adorarán** a Viṣṇu,  
 > El Señor del mundo,  
 > el gobernante que **creó** todas las cosas ",
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यद्यपि कहा गया है—
+
+'हे मैत्रेय! कलियुग में, पाखण्डियों द्वारा भ्रमित मनुष्य विष्णु की—जो जगत् के स्वामी हैं, जिन्होंने समस्त वस्तुओं की सृष्टि की, उन शासक की—आराधना नहीं करेंगे,'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1131,6 +1562,29 @@ Aunque se dice
 कलियिल्
 मऩिदर्गळ् पाषण्डिगळाले कॆडुक्कप्पट्टु जगत्तुक्कु स्वामियुम्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The preceding statement judged the name Āryāvarta insufficient where its earlier discipline has declined; it now favours a country rich in Bhagavatas. To establish this with an utterance of Parāśara, the author turns to a celebrated account of the Draviḍa country. The prediction is introduced with its negative counterpart: in the Kali age, O Maitreya, people misled by *pāṣaṇḍas* will fail to worship Viṣṇu, Lord and creator of all. The commentator derives the term *pāṣaṇḍa* from the promulgation of doctrines that maintain bondage and enumerates Buddhists, Kāpālikas, Kṣapaṇakas and others whom he classifies as standing outside Vedic authority. *Sarva-sraṣṭāram* means the Creator of all; *īśvaram* means He who sustains, owns and governs everything. These explanations of the introductory verse continue on the next page.
+
+<!-- Source PDF p. 14; printed p. 1622; also missing.pdf p. 2. -->
+> कलौ जगत्पतिं विष्णुं सर्वस्रष्टारमीश्वरम्।
+> नार्चयिष्यन्ति मैत्रेय पाषण्डोपहता जनाः॥
+
+*O Maitreya, in the Kali age people deluded by heretical teaching will fail to worship Viṣṇu, Lord of the world, Creator and Ruler of all.* [“Jagatpatiṃ” follows the source's explanation as “protector of the world”; the printed Sanskrit word is imperfectly legible.] Yet another pronouncement says:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इसके पहले बताया गया कि केवल आर्यावर्त का पुराना नाम इस समय पर्याप्त नहीं, तथा श्रेष्ठ भागवतों से पूर्ण प्रदेश अधिक ग्राह्य है। इसके समर्थन में श्री पराशर के दिव्य वचन का प्रमाण देते हैं, जिसमें द्रविड़देश का वर्णन है। पहले उसके विपरीत सामान्य दशा बतायी जाती है—हे मैत्रेय! कलियुग में पाषण्डियों से भ्रमित लोग समस्त जगत् के सृष्टिकर्ता और स्वामी विष्णु की पूजा नहीं करेंगे। व्याख्याकार पाषण्ड शब्द की व्युत्पत्ति उन असच्छास्त्रों का उपदेश करने वालों के अर्थ में करते हैं जो संसारबन्धन का कारण होते हैं; इसमें बौद्ध, कापालिक, क्षपणक आदि को वे वेद-बाह्य मतों में गिनते हैं। *सर्वस्रष्टारम्* समस्त का सृष्टिकर्ता है; *ईश्वरम्* सबका धारणकर्ता, स्वामी और नियामक है। पहले श्लोक की यह व्याख्या अगले पृष्ठ पर पूर्ण होती है।
+
+<!-- मूल पीडीएफ पृ. 14; मुद्रित पृ. 1622; missing.pdf पृ. 2 भी देखें। -->
+> कलौ जगत्पतिं विष्णुं सर्वस्रष्टारमीश्वरम्।
+> नार्चयिष्यन्ति मैत्रेय पाषण्डोपहता जनाः॥
+
+अर्थ—हे मैत्रेय! कलियुग में पाषण्डमत से भ्रमित मनुष्य समस्त जगत् के स्वामी, सृष्टिकर्ता और नियन्ता भगवान् विष्णु की आराधना नहीं करेंगे। [‘जगत्पतिं’ का पाठ व्याख्या में जगत्पालक के अर्थ के अनुकूल रखा है; छपा हुआ शब्द पूरी तरह स्पष्ट नहीं है।] इसके बाद दूसरा वचन है—
+</details>
+
 </details>
 
 ### द्रमिडेषु
@@ -1173,6 +1627,11 @@ Aunque se dice
 > **Nacerán** en números en Tamil Nad  
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+और पुनः—
+</details>
+
 <details><summary>मूलम्</summary>
 
 कलौ खलु भविष्यन्ति  
@@ -1211,6 +1670,7 @@ Aunque se dice
 अन्द तेसत्तिल् अप्पडि यिरुन्दालुम् अक् कलियिलेये तॆऩ्देशत्तिल् अदिगमागवुम्, वडदेशत्तिल् सिऱ्सिल विडङ्गळिलुम् श्रीवैष्णव सम्बत्तिरुक्कुमॆऩ्ऱु श्रीबागवदत्तिल् व्यक्तमाय् पारासर्यराऩ व्यासर् अरुळिऩार्.  
 कलौ खलु इति.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1276,6 +1736,15 @@ Y de nuevo:
 > y muy **dedicado** a Bhagavān que se llama Vāsudeva ".
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'कलियुग में, कहीं-कहीं ऐसी उदार आत्माएँ उत्पन्न होंगी जो यह मानती हैं कि नारायण ही परम प्राप्तव्य हैं। वे ताम्रपर्णी, कृतमाला, पालार, प्रसिद्ध कावेरी, तथा पश्चिम की ओर बहने वाली नदी के तटों पर, तमिल देश में बहुसंख्या में उत्पन्न होंगी।'
+
+और पुनः—
+
+'जो इन नदियों का जल पीते हैं, हे राजन्, वे मन में शुद्ध हो जाते हैं और वासुदेव कहलाने वाले भगवान् के प्रति परम अनुरक्त हो जाते हैं।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ताम्रपर्णी नदी यत्र  
@@ -1329,6 +1798,45 @@ Y de nuevo:
 [[P1622]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> कलौ खलु भविष्यन्ति नारायणपरायणाः।
+> क्वचित्क्वचिन्महाभागा द्रविडेषु च भूरिशः॥
+> ताम्रपर्णी नदी यत्र कृतमाला पयस्विनी।
+> कावेरी च महाभागा प्रतीची च महानदी॥
+
+*In Kali there will indeed be fortunate persons wholly devoted to Nārāyaṇa, here and there in other lands, but in large numbers in the Draviḍa regions—where flow the Tāmraparṇī, Kṛtamālā, Payasvinī, holy Kāverī, and the great westward-flowing river.* The verse is spread across these pages; the remaining lines follow on page 15.
+
+The first statement says people influenced by doctrines opposed to Vedic truth will not worship Viṣṇu, the world's protector. In spite of that general condition, because of distinctive past merit and because the means of approaching the Supreme Lord can be readily practised in Kali, people whose minds belong wholly to Nārāyaṇa will be born. These are *mahābhāgas*: highly fortunate eminent Bhagavatas. Elsewhere they will appear only *kvacit kvacit*, here and there; in the Draviḍa countries, *bhūriśaḥ*, in great numbers. Where particularly in those regions? Along the Tāmraparṇī: this alludes to the place where Nammāḻvār, foremost among the Āḻvārs, appeared. Along the Kṛtamālā, identified here with the Vaigai: Periyāḻvār was born in Śrīvilliputtūr near its bank. Along the Payasvinī, explained as the Pālār: Tirumaḻisai Āḻvār and others appeared. Along the holy Kāverī: Toṇḍaraḍippoḍi Āḻvār, Tiruppāṇāḻvār and others appeared at Śrīraṅgam. Along the famous west-flowing great river, the commentator places the manifestation of Kulaśekhara Āḻvār. To this geographical enumeration the address “O lord of men” and the statement about the people who drink those waters are added on the next page.
+
+<!-- Source PDF p. 15; printed p. 1623; also missing.pdf p. 3. -->
+> कावेरी च महाभागा प्रतीची च महानदी।
+> ये पिबन्ति जलं तासां मनुजा मनुजेश्वर।
+> प्रायो भक्ता भगवति वासुदेवेऽमलाशयाः॥
+
+*O king, those human beings who drink the waters of those rivers generally become devotees of Bhagavān Vāsudeva, with minds free from impurity.* Here *jalaṃ* means the waters of those rivers, *pibanti* means drink, *prāyaḥ* means in general, *bhaktāḥ* means devotees, and *amalāśayāḥ* means persons whose minds have become pure: their disposition is not set upon sinful deeds. The passage is taken to describe the distinctive countries where Bhagavatas dwell in the Kali age, so that **within** these regions it is the localities welcomed by Bhagavatas that a prapanna should especially accept. Such a place is worthy of his attachment; it is his proper dwelling. Its acceptability is not merely a matter of the Lord's presence; the Bhagavatas' fondness for it gives it a special value. The text also cites a rule of residence:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> कलौ खलु भविष्यन्ति नारायणपरायणाः।
+> क्वचित्क्वचिन्महाभागा द्रविडेषु च भूरिशः॥
+> ताम्रपर्णी नदी यत्र कृतमाला पयस्विनी।
+> कावेरी च महाभागा प्रतीची च महानदी॥
+
+अर्थ—कलियुग में भी नारायणपरायण महाभागवत अन्य देशों में कहीं-कहीं और द्रविड़प्रदेशों में बहुत अधिक होंगे; उन प्रदेशों में जहाँ ताम्रपर्णी, कृतमाला, पयस्विनी, पुण्यकावेरी और पश्चिम दिशा में बहने वाली महानदी प्रवाहित होती हैं। श्लोक का शेष अगले पृष्ठ पर है।
+
+पहले वचन का आशय है कि पाषण्डमत से प्रभावित बहुत-से लोग जगत्पालक विष्णु की आराधना न करेंगे। इसके बाद भी विशिष्ट पुण्य के कारण, और इस युग में परमेश्वरप्राप्ति के साधन का अनुष्ठान अपेक्षाकृत सुकर होने के कारण, नारायण में चित्त लगाए हुए महाभागवत उत्पन्न होंगे। *भविष्यन्ति* का अर्थ होंगे अथवा जन्म लेंगे; *महाभागाः* बड़े पुण्यवान् श्रेष्ठ भागवत हैं। अन्य देशों में *क्वचित्क्वचित्*, अर्थात् कहीं-कहीं ही होंगे, पर द्रविड़प्रदेशों में *भूरिशः*, अर्थात् बहुत अधिक होंगे। विशेष रूप से कहाँ? ताम्रपर्णी के समीप—यहाँ आळ्वारों में श्रेष्ठ नम्माळ्वार के अवतारस्थान का निर्देश है। कृतमाला अथवा वैगई नदी के समीप—उसके तटवर्ती श्रीविल्लिपुत्तूर में पेरियाळ्वार प्रकट हुए। पयस्विनी अथवा पालार के समीप—तिरुमळिशै आळ्वार आदि प्रकट हुए। पवित्र कावेरी के तट पर श्रीरङ्गम् में तोण्डरडिप्पोडि आळ्वार और तिरुप्पाणाळ्वार आदि प्रकट हुए। पश्चिमवाहिनी महानदी के तट से कुलशेखर आळ्वार का अवतार जोड़ा गया है। आगे ‘हे मनुजेश्वर’ सम्बोधन के साथ उन नदियों का जल पीने वाले मनुष्यों का विशेष वर्णन है।
+
+<!-- मूल पीडीएफ पृ. 15; मुद्रित पृ. 1623; missing.pdf पृ. 3 भी देखें। -->
+> कावेरी च महाभागा प्रतीची च महानदी।
+> ये पिबन्ति जलं तासां मनुजा मनुजेश्वर।
+> प्रायो भक्ता भगवति वासुदेवेऽमलाशयाः॥
+
+अर्थ—हे राजन्! जो मनुष्य इन नदियों का जल पीते हैं, वे प्रायः निर्मल अन्तःकरण से युक्त होकर भगवान् वासुदेव के भक्त बनते हैं। यहाँ *जलम्* उन नदियों का जल है, *पिबन्ति* पीते हैं, *प्रायः* सामान्यतः, *भक्ताः* भक्त होते हैं, और *अमलाशयाः* निर्मल चित्त वाले—जिनकी वृत्ति पापाचार की ओर न हो। ऐसे अनेक प्रमाणों में कलियुग में भागवतों के वासस्थानों का उल्लेख होने से सिद्ध है कि इन द्रविड़देशों में भी जहाँ भागवतों का विशेष आदर हो, वही स्थान प्रपन्न के लिए ग्राह्य हैं। उसे उसी स्थान से अनुराग रखना उचित है। इसका आशय है कि भगवान् से सम्बद्ध किसी स्थान के साथ यदि भगवान् के भक्तों का भी विशेष स्नेह जुड़ा है, तो उस स्थान का महत्त्व अधिक है। यहाँ एक अन्य वचन है—
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1354,6 +1862,13 @@ Y de nuevo:
 (Así) también se nos **informa** sobre lugares donde **vive** Bhāgavatas en Kali Yuga
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रकार हमें उन स्थानों के विषय में भी बताया गया है जहाँ कलियुग में भागवत निवास करते हैं।
+
+जैसा इन वचनों में कहा गया है, इस कलियुग में प्रपन्न के निवास के लिए ये ही भागवतों द्वारा बसाए गए स्थान उपयुक्त हैं।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्यादिगळिले कलियुगत्तिल् भागवतर्गळ् वसिक्कुम् देशविशेषञ्जॊल्लुगैयाले 
@@ -1369,6 +1884,7 @@ Y de nuevo:
 **इत्यादिगळिले** - ऎम्बिवे मॊदलाद प्रमाणगळल्लि, कलि-युगदल्लि भागवतरुगळु, **वसिक्कुम्** - वास माडुव, देश-विशेषवन्नु, **शॊल्लुगैयाले** - हेळुवदरिन्द, 
 
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1461,6 +1977,36 @@ que **son adecuados** para la **residencia** de la Prapanna en este Kali Yuga.
 इन्द तेसङ्गळिलुम् एदेऩुम् कारणत्तिऩाल् भागवदर् वसिक्कामलिरुक्कुम् पोदु अवऱ्ऱैक् कॊळ्ळलागादॆऩ्ऱऱिविप्पदऱ्काग इत्तेसङ्गळिल् भागवदबरिगृहीतमाऩ स्तलङ्गळे.  
 ऎऩ्ऱु अरुळिऩार्.  
 सुत्त स्तलमुम् आस्तिग परिक्रहमिल्लाद पोदु विडत्तक्कदॆऩ्बदै पारदत्तिलिरुन्दु निरूपिक्किऱार्.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> यत्र यत्र हि वैष्णवी शिष्टसम्मता।
+> तत्र तत्र वसेन्नित्यं नान्यत्रेति मम मतम्॥
+
+*[First line mutilated; the sentence's sense is clear.]* *Wherever there is the Vaiṣṇava place approved by the worthy, one should always dwell there and nowhere else—this is my view.*
+
+A doubt may be raised that Parāśara's first statement seems to deny the existence of Bhagavatas anywhere in Kali, whereas the subsequent pronouncement describes them in numbers. That is not the intended distinction. Parāśara says that people misled by false doctrines are numerous and that they do not worship Viṣṇu. His grandson Śuka, in the phrase *kvacit kvacit mahābhāgāḥ*, explains that highly fortunate devotees are to be found here and there despite the general condition. The reasoning is completed on the next page. [The commentator's reference is to Viṣṇupurāṇa 6.1.50 and Bhāgavata 11.5.38–39, as printed.]
+
+<!-- Source PDF p. 16; printed p. 1624. -->
+Śuka thus speaks of great Bhagavatas who are very rare in certain other lands but numerous beside the rivers named in the Draviḍa country. There is therefore no disagreement between the two speakers. That Vyāsa and his son Śuka, through their far-seeing insight, should have foretold the incarnations of the Āḻvārs and ācāryas near these rivers is presented as wonderful. They are said to be distinguished by steadfast knowledge and conduct, to compose divine *prabandhas*, and through their utterances to dispel the darkness of ordinary people. One should therefore receive the works of such trustworthy teachers as authoritative.
+
+**A further objection.** Earlier, the sages praised regions which were dear to Śrī Mahāviṣṇu at that time. Is it correct now to set those aside and accept regions that are dear to Bhagavatas? To support his answer the author adduces a passage from the *Nārāyaṇīya* section of the *Śāntiparvan* of the Mahābhārata. In its setting, Bhagavān Nārāyaṇa, in the form of the sage Nārāyaṇa dwelling with Nara at Badarikāśrama, instructs the other sages. They ask:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> यत्र यत्र हि वैष्णवी शिष्टसम्मता।
+> तत्र तत्र वसेन्नित्यं नान्यत्रेति मम मतम्॥
+
+[पहली पङ्क्ति का कुछ अंश नष्ट है।] अर्थ—जहाँ शिष्टजनों से सम्मत वैष्णव स्थान हो, वहीं सदा निवास करना चाहिए, अन्यत्र नहीं—यही मेरा मत है।
+
+अब एक शङ्का हो सकती है कि पराशर के पहले कथन से तो मानो कलियुग में कहीं भागवत हैं ही नहीं, जबकि दूसरे कथन में बहुत-से भागवतों का वर्णन है। पर यह विरोध अभिप्रेत नहीं है। पराशर का कथन सामान्यतः पाषण्ड से प्रभावित लोगों की अधिकता और विष्णुपूजा से उनकी विमुखता बताता है। उन्हीं के पौत्र शुक महर्षि का *क्वचित्क्वचिन्महाभागाः* कथन समझाता है कि सामान्य स्थिति ऐसी होने पर भी कहीं-कहीं श्रेष्ठ भक्त होंगे। अगले पृष्ठ पर यही समाधान पूर्ण किया गया है। [मूल में विष्णुपुराण 6.1.50 और श्रीमद्भागवत 11.5.38–39 के सन्दर्भ दिये गये हैं।]
+
+<!-- मूल पीडीएफ पृ. 16; मुद्रित पृ. 1624। -->
+इसी प्रकार शुक कहते हैं कि अन्य देशों में महाभागवत अत्यन्त विरल होंगे, जबकि द्रविड़देश की ऊपर बतायी नदियों के तटों पर प्रचुर होंगे। अतः पराशर और शुक के वचनों में कोई विरोध नहीं है। महाभागवतों के रूप में ज्ञान और कर्म की दृढ़ निष्ठा से शोभित, अपने दिव्य उपदेशों से सामान्य जन के अज्ञानरूपी अन्धकार का निवारण करने वाले और दिव्य प्रबन्ध रचने वाले आळ्वारों तथा आचार्यों के अवतार इन नदियों के समीप होंगे—व्यास और उनके पुत्र ने दिव्यदृष्टि से पहले ही यह बतलाया, ऐसा मानकर व्याख्याकार आश्चर्य व्यक्त करते हैं। इसलिए ऐसे परम आप्तजनों से अनुगृहीत ग्रन्थ को प्रमाण मानकर ग्रहण करना आवश्यक है।
+
+**अगली शङ्का।** किसी काल में भगवान् श्रीमहाविष्णु को प्रिय रहे, तथा ऋषियों से प्रशंसित देशों को छोड़कर अब भागवतप्रिय स्थानों को ग्रहण करना क्या उचित है? इस प्रश्न का समाधान देने के लिए महाभारत के शान्तिपर्व के नारायणीय प्रकरण से प्रमाण दिया जाता है। उस प्रसङ्ग में बदरिकाश्रम में नर और नारायण के रूप में विराजमान भगवान् नारायण ऋषि दूसरे ऋषियों को उपदेश करते हैं। ऋषिगण पूछते हैं—
 </details>
 </details>
 
@@ -1567,6 +2113,28 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 तिरुनारायणीयत्तिल् इति.  
 मुदलिल् नालु पादङ्गळोडिरुन्द धर्ममॆऩ्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> एकपादस्थिते धर्मे यत्र क्वचन गामिनि।
+> कथं वस्तव्यमस्माभिर्भगवन् वद नः प्रभो॥
+
+*O Bhagavān, when dharma stands on only one foot and wanders wherever it can, how are we to dwell? Lord, please tell us.* The image of one foot indicates that only a quarter of dharma remains active in Kali and the other three quarters have been displaced by adharma: the convention speaks of four feet in the Kṛta age, three in Tretā, two in Dvāpara and one in Kali. Thus *yatra kvacana gāmini* means that even the surviving portion goes only here and there; *asmābhiḥ* designates those afraid of adharma; *kathaṃ vastavyam* asks how and where they are to live. The speaker is the fullness of auspicious qualities, Bhagavān. The reply follows.
+
+<!-- Source PDF p. 17; printed p. 1625. -->
+The gods and sages make this request for guidance: “O Master, please tell us, who depend upon Your mercy.” Bhagavān answers with the following prescription:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> एकपादस्थिते धर्मे यत्र क्वचन गामिनि।
+> कथं वस्तव्यमस्माभिर्भगवन् वद नः प्रभो॥
+
+अर्थ—हे भगवन्, जब धर्म एक ही पाद पर स्थिर है और कहीं-कहीं ही चल रहा है, तब हमें कहाँ और कैसे निवास करना चाहिए? कृपा करके बताइये। एक पाद का अभिप्राय कलियुग में धर्म के केवल चौथाई अंश के बने रहने और तीन चौथाई के स्थान पर अधर्म के होने से है। परम्परागत उपमा में कृतयुग में धर्म चारों पादों पर, त्रेता में तीन पर, द्वापर में दो पर और कलि में एक पर रहता है। *यत्र क्वचन गामिनि*—उसका बचा हुआ अंश भी इधर-उधर विरल रूप से चलता है। *अस्माभिः*—अधर्म से भयभीत हम लोगों को; *कथं वस्तव्यम्*—कैसे निवास करना चाहिए? जिस भगवान् से प्रश्न है, वे समस्त कल्याणगुणों से पूर्ण हैं। उनका उत्तर आगे आता है।
+
+<!-- मूल पीडीएफ पृ. 17; मुद्रित पृ. 1625। -->
+देवता और ऋषि विनयपूर्वक प्रार्थना करते हैं—स्वामिन्, हम आपकी कृपा पर आश्रित हैं; हमारे लिए उचित स्थान बताइये। भगवान् कहते हैं—
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1601,6 +2169,13 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 > Donde los gurús de buen carácter  
 > y **poseído** de autocontrol **se mantienen en reverencia**  
 > y donde el dharma **no ha sufrido** ningún deterioro.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+श्रीनारायणीय में, देवों तथा ऋषियों ने कहा—
+
+'जब धर्म एक ही पैर पर खड़ा अन्यत्र जाने को उद्यत हो, तब हम कैसे रहें, हे प्रभो? कृपया हमें यह बताइए।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1666,6 +2241,29 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 अप्पोदु उङ्गळिडम् अधर्मत्तिऩ् काल्
 पडादु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> गुरवो यत्र पूज्यन्ते साधुवृत्ताः शमान्विताः।
+> वस्तव्यं तत्र युष्माभिर्यत्र धर्मो न हीयते॥
+> यत्र वेदाश्च यज्ञाश्च तपः सत्यं दमस्तथा।
+> हिंसा च धर्मसंयुक्ता प्रचरेयुः सुरोत्तमाः॥
+> स वै देशो हि वः सेव्यो मा वोऽधर्मः सदा स्पृशेत्॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> गुरवो यत्र पूज्यन्ते साधुवृत्ताः शमान्विताः।
+> वस्तव्यं तत्र युष्माभिर्यत्र धर्मो न हीयते॥
+> यत्र वेदाश्च यज्ञाश्च तपः सत्यं दमस्तथा।
+> हिंसा च धर्मसंयुक्ता प्रचरेयुः सुरोत्तमाः॥
+> स वै देशो हि वः सेव्यो मा वोऽधर्मः सदा स्पृशेत्॥
+
+अर्थ—हे श्रेष्ठ देवगण! जहाँ सदाचार और शम से युक्त गुरु पूजित होते हैं, जहाँ धर्म का ह्रास नहीं होता, जहाँ वेदाध्ययन, यज्ञ, तप, सत्य, दम और धार्मिक अनुष्ठान के अन्तर्गत स्वीकृत हिंसादि का अनुष्ठान होता है, वहीं तुम्हें निवास करना चाहिए। वही तुम्हारे रहने योग्य देश है; अधर्म तुम्हारा स्पर्श भी न करे। [श्लोक का उत्तरार्ध कन्नड-लिपि के क्षतिग्रस्त मुद्रण से व्यवस्थित किया गया है। व्याख्याकार ‘हिंसा च’ और ‘अहिंसा’ पाठों का विवेचन अगले पृष्ठ पर करते हैं।]
+
+*साधुवृत्ताः*—जो शास्त्र के विधिनिषेध का अनुसरण करके प्रवृत्ति और निवृत्ति करते हैं, अर्थात् धर्मपालन में तत्पर हैं। *शमान्विताः*—जिनके मन में शान्ति तथा निग्रह है। *गुरवः*—जो अज्ञान का अन्धकार दूर करके यथार्थज्ञान का उपदेश करते हैं। *यत्र पूज्यन्ते*—जहाँ उनका आदर किया जाता है। *यत्र धर्मो न हीयते*—जहाँ वैदिक धर्म, विशेषतः वर्णाश्रम के कर्तव्य, क्षीण नहीं होते। *युष्माभिर्वस्तव्यम्*—तुम्हें वहीं रहना चाहिए। *वेदाः*—वेदाध्ययन आदि। *यज्ञाः*—पञ्चमहायज्ञ और वेदविहित अन्य यज्ञ। *तपः*—कृच्छ्र, चान्द्रायण, एकादशी-उपवास आदि। *सत्यम्*—यथार्थ, प्रिय और हितकर वाणी। *दमः*—बाह्य इन्द्रियों का निग्रह। *हिंसा च धर्मसंयुक्ता*—इस ऐतिहासिक टीकाकार की व्याख्या में ऐसी हिंसा जो विशिष्ट वैदिक कर्म के अन्तर्गत शास्त्रानुमत मानी जाती है; सामान्य अहिंसा-विधान के होते हुए भी *पशुमालभेत* जैसे विशेष विधान का उदाहरण लेकर वे ज्योतिष्टोम, राजसूय आदि यज्ञों की पशुहिंसा का उल्लेख करते हैं। मूल व्याख्या इन्हें उस स्थान में चलने वाले शास्त्रनियन्त्रित धर्माचरण में सम्मिलित करती है। *सुरोत्तमाः*—हे श्रेष्ठ देवो! *स वै देशः*—वही देश, *वः सेव्यो*—तुम्हारे रहने योग्य है। वचन का अन्तिम अंश अगले पृष्ठ पर है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1694,6 +2292,13 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 > **son** aquellos donde **florecen** los Vedas, Yajṇas, austeridades (tapas), verdad, control de los sentidos  
 > y la **matanza** de animales solo por el bien del dharma (sacrificios).  
 > Adharma **no te tocará** con su pie ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जिसके उत्तर में भगवान् ने कहा—
+
+'तुम्हें ऐसे स्थानों में निवास करना चाहिए जहाँ सदाचारी एवं संयमी गुरुओं का आदर होता है और जहाँ धर्म में कोई ह्रास नहीं हुआ है। हे भक्तश्रेष्ठ! तुम्हारे द्वारा चुने जाने योग्य स्थान वे हैं जहाँ वेद, यज्ञ, तप, सत्य, इन्द्रिय-संयम तथा केवल धर्म (यज्ञ) के लिए ही पशुओं का वध—ये फलते-फूलते हैं। अधर्म तुम्हें अपने पैर से नहीं छुएगा।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1732,6 +2337,19 @@ En Śrī Narayaniya los Devas y los Rishis **dijeron**:
 
 अधर्मम् उङ्गळै मिदिक्कादॆऩ्ऱार्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+*You should live where teachers, whose behaviour is good and who are endowed with tranquillity, are honoured, and where dharma does not decline; where the Vedas, sacrifices, austerity, truthfulness, restraint and such injury as is sanctioned within the religious rites are practised. O excellent gods, such a country is fit for you to dwell in; may adharma never touch you.* [The latter half of the Sanskrit citation is normalized from the badly broken Kannada-script print. The commentator explicitly debates “hiṃsā ca” versus “ahiṃsā”; see next page.]
+
+*Sadhu-vṛttāḥ* describes people who observe the activities prescribed and prohibited in śāstra, hence people attentive to dharma. *Śama-anvitāḥ* means endowed with inner restraint and tranquillity. *Guravaḥ* are the preceptors who dispel the darkness of ignorance and teach true knowledge. *Yatra pūjyante* means “where they are honoured.” *Yatra dharmo na hīyate* means “where Vedic dharma is not impaired,” and specifically where the obligations of the orders and stages of life are not neglected. *Yūṣmābhiḥ vastavyam* commands the questioners to dwell there. *Vedāḥ* refers to Vedic study and related practices; *yajñāḥ* to the five great sacrifices as well as other rites taught by the Veda; *tapaḥ* to observances such as Kṛcchra, Cāndrāyaṇa and fasting on Ekādaśī; *satyam* to speech which is accurate, agreeable and beneficial; *damaḥ* to the restraint of the external sense organs. *Hiṃsā ca dharmasaṃyuktā* refers, according to this historical commentator, to injury within rites that particular Vedic injunctions permit notwithstanding the general prohibition on harming. He mentions the Jyotiṣṭoma and Rājasūya sacrifices and the special injunction *paśum ālabheta*. These practices are understood by the source as included in the scripturally regulated life of that country. *Surōttamāḥ* addresses the distinguished gods, and *sa vai deśaḥ* designates that very country as a fitting place of residence. The last phrase continues over the page-break.
+
+<!-- Source PDF p. 18; printed p. 1626. -->
+*Vāḥ ... mā spṛśet* asks that adharma not touch them, not even with its foot: in the intended sense adharma will have no hold over those dwelling in the described place. This is Bhagavān Nārāyaṇa's instruction to the gods and sages. The point of the whole passage is that wherever Bhagavatas competent to teach, radiant with the disciplined performance of action and knowledge, dwell; wherever Vedic study, social and religious duties, sacrifices and the other prescribed services actually continue; those places are suitable for the seekers. Adharma cannot establish itself there, because the lived practice of dharma overwhelms it.
+
+**A textual observation by the Kannada commentator.** In the passage above, he reports that some more recent printed copies give **अहिंसा धर्मसंयुक्ता** in place of the older **हिंसा च धर्मसंयुक्ता**. He argues that those who prohibit direct animal sacrifice have altered the sages' words to conform to their own doctrine, which he considers impermissible. He takes the wording *hiṃsā ca dharmasaṃyuktā* in the Mahābhārata available to Vedānta Deśika as evidence for the older reading. This is the commentator's explicit text-critical and ritual position; it is not silently made into a claim about every manuscript tradition.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1754,6 +2372,13 @@ Bhagavān replied as ~~follows~~ above.
 <details><summary>Español</summary>
 
 Bhagavān **respondió** como ~~ sigue ~~ arriba.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वे पवित्र स्थान जहाँ भगवान् मन्दिरों में पूजित हैं, विशेष रूप से उपयुक्त हैं
+
+इनमें से, वे पवित्र स्थान जहाँ भगवान् ने अर्चा के रूप में विद्यमान रहना चुना है, प्रपन्न के निवास के लिए उपयुक्त होंगे। उसे इनमें से किसी एक में, जो भगवान् की उसकी सेवा के लिए उपयुक्त हो, स्थायी रूप से निवास करना चाहिए।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1808,6 +2433,15 @@ Bhagavān **respondió** como ~~ sigue ~~ arriba.
 कर्यम् ऎङ्गु ऎऩ्बदैयुम् कवऩिक्क वेण्डुमॆऩ्गिऱार् अव्विडङ्गळ्
 तम्मिल् इदि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 18; मुद्रित पृ. 1626। -->
+*माऽस्पृशेत्*—अधर्म तुम्हें अपने पाँव से भी न छुए, अर्थात् ऐसे स्थानों में अधर्म तुम्हारे ऊपर अपना प्रभाव नहीं जमा सकेगा। भगवान् नारायण ने देवताओं और ऋषियों को यही उपदेश दिया। सम्पूर्ण प्रकरण का तात्पर्य है कि जिन स्थानों में कर्मनिष्ठा और ज्ञाननिष्ठा से प्रकाशित उपदेशयोग्य श्रेष्ठ भागवत रहते हैं, जहाँ वेदाध्ययन, वर्णाश्रमधर्म, यज्ञ तथा अन्य शास्त्रविहित कैङ्कर्य चलते हैं, वहाँ निवास करना योग्य है। वहाँ चलने वाला धर्म अधर्म को दबा देता है; अधर्म उनके निकट पाँव भी नहीं रख सकता।
+
+**कन्नड व्याख्याकार का पाठसम्बन्धी विशेष कथन।** वे बताते हैं कि ऊपर के श्लोक में पुराने **हिंसा च धर्मसंयुक्ता** पाठ के स्थान पर कुछ नये मुद्रणों में **अहिंसा धर्मसंयुक्ता** मिलता है। उनका कहना है कि प्रत्यक्ष पशुवध का निषेध करने वाले कुछ लोग अपने सिद्धान्त के अनुरूप महर्षि-वाक्य बदल देते हैं, जो उन्हें उचित नहीं लगता। वे निष्कर्ष करते हैं कि श्री वेदान्तदेशिक के काल में उपलब्ध महाभारत में *हिंसा च धर्मसंयुक्ता* पाठ था। यहाँ टीकाकार का अपना पाठालोचन और कर्मकाण्ड-सम्बन्धी मत बताया जा रहा है; इसे सभी हस्तलिखित प्रतियों के पाठ का स्वतः सिद्ध निर्णय नहीं बनाया गया है।
+</details>
+
 </details>
 
 ## अर्चा-विशिष्टानि
@@ -1933,6 +2567,22 @@ que **es adecuado** para su **servicio** al Señor.
 तिव्य तेसमे तगुम्.  
 सौकर्यमिल्लैयागिल् वेऱिडम् सॆल्ललामॆऩ्ऱु कुऱिक्कप्पॆऱ्ऱदु.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The discussion resumes its main thread. **“Among those places, one ought to live constantly in the divine countries dear to the eminent Bhagavatas, at a place convenient for one's service.”** *Avviḍaṅgaḷ taṉṉil* means “among the places just described as suitable for the prapanna.” *Ugandarulina* means those of which great Bhagavatas spoke affectionately as appropriate. *Divyadeśaṅgaḷil* refers to the divine places, such as Śrīraṅgam, Kāñcīpuram, Tirumalai, Tirunārāyaṇapuram, Āḻvār Tirunagari, Śrīvilliputtūr and Vānamāmalai. *Taṉakku* means “for himself, the prapanna”; *kaiṅkaryattukku* means “for his service to Bhagavān and the Bhagavatas”; *saukaryamuḷḷa* means “where that service is practicable.”
+
+<!-- Source PDF p. 19; printed p. 1627. -->
+*Iḍattilē vāsaṃ paṇṇa ucitam* completes the instruction: he should live in that suitable place. The conclusion is that the prapanna should reside up to the end of life in a divyadeśa frequented and cherished by Bhagavatas. The commentary now adduces the view of Rāmānuja, founder of the system, and then adds further authorities. In this connection it quotes the divine utterance found in the *Śaraṇāgati-gadya*:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+मुख्य विषय पर लौटकर कहते हैं—‘इन स्थानों में भी, श्रेष्ठ भागवतों को प्रिय दिव्यदेशों में, जहाँ अपने कैङ्कर्य की सुविधा हो, वहाँ निरन्तर रहना उचित है।’ *अव्विडङ्गळ् तन्निल्*—प्रपन्न के निवासयोग्य बताये गये उन्हीं स्थानों में। *उगन्दरुळिन*—जिन्हें महान् भागवतों ने प्रेमपूर्वक स्वीकार करके उचित कहा है। *दिव्यदेशङ्गळिल्*—श्रीरङ्गम्, काञ्चीपुरम्, तिरुमलै, तिरुनारायणपुरम्, आळ्वार तिरुनगरि, श्रीविल्लिपुत्तूर, वानमामलै आदि दिव्यदेशों में। *तनक्कु*—स्वयं उस प्रपन्न के लिए। *कैङ्कर्यत्तुक्कु*—भगवान् और भागवतों की सेवा के लिए। *सौकर्यमुळ्ळ*—जहाँ अनुष्ठान में अनुकूलता हो।
+
+<!-- मूल पीडीएफ पृ. 19; मुद्रित पृ. 1627। -->
+*इडत्तिले वासं पण्ण उचितम्*—उसी अनुकूल स्थान में निवास करना उचित है। फलतः प्रपन्न को जीवनपर्यन्त भागवतों से समृद्ध और उन्हें प्रिय दिव्यदेश में रहना चाहिए। इस नियम की पुष्टि के लिए दर्शन के प्रतिष्ठापक श्री रामानुजाचार्य का मत दिया जाता है और उसके बाद अन्य प्रमाण लाये जाते हैं। शरणागतिगद्य में भगवान् का यह दिव्य वचन है—
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1978,6 +2628,13 @@ donde Sattva **es predominante**,
 > **vives** en paz aquí en Śrīraṅgam ".
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+उन पवित्र स्थानों के उदाहरण के रूप में जहाँ सत्त्व प्रधान है, अग्रलिखित वचन में श्रीरङ्गम् इंगित किया गया है—
+
+'शरीर के पतन-पर्यन्त, यहीं श्रीरङ्गम् में शान्ति से निवास करो।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्तै ‘‘यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व’’(शरणागति-गद्यम्) ऎऩ्ऱु सत्त्वोत्तरङ्गळाऩ भगवत्क्षेत्रङ्गळुक्कु प्रदर्शनार्थमागवरुळिच्चॆय्दार्। 
@@ -2021,6 +2678,21 @@ donde Sattva **es predominante**,
 
 [^mk_481_1]: (5) (6) भारत शांति पर्व 349-85, 86.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व।
+
+*Dwell happily here in Śrīraṅgam itself until the body's fall.* The phrase *yāvac-charīra-pātam* means until death, *atraiva śrīraṅge* in this very Śrīraṅgam, and *sukham āsva* dwell happily. The description “places that are exceptionally endowed with sattva” points to divyadeśas filled with Bhagavatas, whose lives are characterised by sattva. Śrīraṅgam is named specifically, yet the quotation is meant, by exemplary mention, to indicate the other divine places rich in eminent devotees as well. The words belong to the *Pṛthu-gadya*, also called the *Śaraṇāgati-gadya*, which is presented as a dialogue of Yatīśvara Rāmānuja with Lord Raṅganātha. In particular, they are an instruction imparted by Raṅganātha to Rāmānuja, and therefore the commentator treats them as supremely acceptable to his own community.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व।
+
+अर्थ—जब तक शरीर का पतन न हो, तब तक इसी श्रीरङ्गम् में सुखपूर्वक निवास करो। *यावच्छरीरपातम्*—जीवन के अन्त तक; *अत्रैव श्रीरङ्गे*—इसी श्रीरङ्गम् में; *सुखमास्व*—सुख से रहो। ‘सत्त्वोत्तर भगवत्क्षेत्र’ कहने का अभिप्राय उन दिव्यदेशों से है जहाँ भागवतों का बाहुल्य होने से सत्त्वगुण की प्रचुरता है। श्रीरङ्गम् का विशेष नाम लेकर भी दूसरे ऐसे दिव्यदेशों का उदाहरणरूप से बोध कराया गया है जिनमें महान् भगवद्भक्त प्रचुर हों। यह वचन श्री यतिराजकृत पृथुगद्य अथवा शरणागतिगद्य में मिलता है। वह ग्रन्थ यतीश्वर और रङ्गेश्वर के संवाद के रूप में प्रस्तुत होता है। विशेषतः ‘श्रीरङ्गे सुखमास्व’ भगवान् रङ्गनाथ का श्री रामानुज को दिया हुआ आदेश है; इसलिए टीकाकार उसे अपने समुदाय के लिए अत्यन्त ग्राह्य मानते हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2047,6 +2719,11 @@ by the great sage (Vyāsa) thus :-
 Que solo los lugares santos de Bhagavān  
 **son adecuados** para la residencia del hombre sabio **ha sido declarado**  
 por la gran salvia (Vyāsa) así:-
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+केवल भगवान् के पवित्र स्थान ही बुद्धिमान् मनुष्य के निवास के लिए उपयुक्त हैं—यह महर्षि व्यास ने इस प्रकार कहा है—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2103,6 +2780,23 @@ por la gran salvia (Vyāsa) así:-
 प्रपन्नऩाऩ पिऱगु मोक्ष पलऩुक्काग अङ्गे वसिप्पदिल्लैयाऩालुम् भगवत्कैङ्कर्यम् मट्टुमऩ्ऱि सर्वसाधारणमाग वेऱु पलऩुमुण्डॆऩ्ऱऱिविक्किऱार्.  
 यत्रेति—88-27ल् पूर्वार्त्तम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 20; printed p. 1628. -->
+**Additional authorities concerning Bhagavān's holy places**
+
+Other testimonies are offered where the text calls Viṣṇu's sacred places appropriate for a discerning person's dwelling. “Bhagavat-kṣetra” means those divine places where there are temples of Mahāviṣṇu, especially places notable for the quality of sattva. *Vivekikku* describes the knower able to discriminate the substantial from the insubstantial. The author is deliberately explicit that *even such a discerning prapanna* should select a holy place dear to Bhagavatas; one should not reason, “The ignorant need sacred places, but a knower may reside anywhere whatsoever.”
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 20; मुद्रित पृ. 1628। -->
+**भगवत्क्षेत्रों के निवासयोग्य होने के अन्य प्रमाण**
+
+अब अन्य प्रमाण दिये जाते हैं कि विवेकशील पुरुष को भगवत्क्षेत्र में निवास करना चाहिए। *भगवत्क्षेत्र*—महाविष्णु के मन्दिरों वाले, विशेषतः सत्त्वप्रधान दिव्य स्थान। *विवेकि*—सारासार का निर्णय करने वाला ज्ञानी। ज्ञानी प्रपन्न के लिए भी भगवद्भक्तों को प्रिय पुण्यक्षेत्र आवश्यक हैं—यह स्पष्ट इसलिए कहा है कि कोई ऐसा न समझे, ‘अज्ञानी को ही तीर्थ में रहना चाहिए; ज्ञानी तो कहीं भी रह सकता है।’
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2148,6 +2842,11 @@ por la gran salvia (Vyāsa) así:-
 > Ese es el lugar del agua sagrada que purifica;  
 > Ese es el lugar apto para austeridades;  
 > Ese es el lugar donde los Videntes Divinos y los Siddhas y todos los **demás realizan penitencia** ",
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'जहाँ परमपुरुष, नित्य देव नारायण निवास करते हैं—वह स्थान पवित्र है; वह परम पावन है; वह उस पवित्र जल का स्थान है जो शुद्ध करता है; वह तप के योग्य स्थान है; वह वह स्थान है जहाँ दिव्य ऋषि तथा सिद्ध और अन्य समस्त तप करते हैं,'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2197,6 +2896,25 @@ por la gran salvia (Vyāsa) así:-
 तत्पुण्यमॆऩ्ऱदु 28ल् पूर्वार्त्तम्.  
 तत्र देवर्षय ऎऩ्ऱदु 30ल् पूर्वार्त्तम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+> यत्र नारायणो देवः परमात्मा सनातनः।
+> तत्पुण्यं तत्परं ब्रह्म तत्तीर्थं तत्तपोवनम्।
+> तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः॥
+
+*Where the eternal Lord Nārāyaṇa, the Supreme Self, resides, that place is holy, that is the supreme Brahman, that is the pilgrimage place and the grove of austerities; there dwell the divine sages, perfected ones and all those rich in austerity.* [Lineation normalized; the source's printed verse is defective.] This is cited from the *Tīrthayātrā* account in the *Āraṇyakaparvan* of the Mahābhārata: the sage Dhaumya praises northern pilgrimage sites, including Badarikāśrama, its hot-water spring and the cold waters of the Gaṅgā, while instructing Yudhiṣṭhira during the forest exile. *Sanātanaḥ* means without beginning; *paramātmā* the Supreme Person; and *Nārāyaṇo devaḥ* the Lord Nārāyaṇa. *Tat puṇyam* means that very locality purifies greatly. *Tat paraṃ brahma* is explained as that place being associated with the Supreme Brahman. *Tat tīrtham* signifies that it is itself a sacred ford—one need seek no separate tīrtha. *Tat tapovanam* declares it fit for austerity. *Tatra* indicates that gods' sages, accomplished persons and ascetics reside there. Consequently this authority praises not only the Lord's presence but, by speaking of the holy people living there, the value of Bhagavata companionship as a condition of proper residence. A second quotation from the Bhīṣmaparvan begins on this page but is too damaged in the text layer to transcribe securely; it continues on the following page.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+> यत्र नारायणो देवः परमात्मा सनातनः।
+> तत्पुण्यं तत्परं ब्रह्म तत्तीर्थं तत्तपोवनम्।
+> तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः॥
+
+अर्थ—जहाँ अनादि परमात्मा भगवान् नारायण विराजते हैं, वही पवित्र स्थान है, वही परब्रह्म से सम्बद्ध परमस्थान, वही तीर्थ और तपोवन है। वहाँ देवर्षि, सिद्ध तथा तप की सम्पदा वाले मुनिगण रहते हैं। [मूल मुद्रण में श्लोक की पङ्क्तियाँ विकृत हैं; पदविन्यास व्यवस्थित किया गया है।] यह प्रमाण महाभारत के आरण्यकपर्व की तीर्थयात्रा कथा से है। वनवास में युधिष्ठिर को उपदेश देते हुए धौम्य ऋषि बदरिकाश्रम, वहाँ की गरम और ठण्डे जल वाली गङ्गा आदि उत्तरदेशीय तीर्थों की प्रशंसा करते हैं। *सनातनः*—अनादि; *परमात्मा*—पुरुषोत्तम; *नारायणो देवः*—समस्त के ईश्वर नारायण। *तत्पुण्यम्*—वह स्थान महान् पवित्र करने वाला है। *तत्परं ब्रह्म*—वह परब्रह्म का अधिष्ठान होने से परम महत्त्व का है। *तत्तीर्थम्*—वही तीर्थ है, किसी दूसरे की अपेक्षा नहीं; *तत्तपोवनम्*—वही तप के योग्य प्रदेश है। *तत्र*—वहाँ देवर्षि, सिद्ध और तपोधन रहते हैं। इसलिए प्रमाण में भगवान् की उपस्थिति के साथ ऐसे भगवद्भक्तों का निवास भी बताया गया है; निवासस्थान की उपयुक्तता में उनके सङ्ग का महत्त्व है। इसी पृष्ठ पर भीष्मपर्व का दूसरा उद्धरण आरम्भ होता है, पर मूल पीडीएफ की पाठ-परत इतनी भ्रष्ट है कि उसे यहाँ अक्षरशः स्थापित नहीं किया जा सकता; उसकी चर्चा आगे चलती है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2223,6 +2941,11 @@ in the context of the places of pilgrimage in Āranya Parva
 En el contexto de los lugares de **peregrinación** en āranya parva
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+—यह आरण्यपर्व में तीर्थस्थानों के प्रसंग में (कहा गया है)।
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऎऩ्ऱु आरण्यपर्वत्तिल् तीर्थयात्रैयिलुम्, 
@@ -2241,6 +2964,7 @@ En el contexto de los lugares de **peregrinación** en āranya parva
 धौम्यर् धर्मबुत्ररुक्कुच् चॊल्वदु.  
 प्रुगुमहर्षि तवम् पुरिन्द भृगुतुङ्गमलैक्कुप् पिऱगु पदर्याच्रमत्तै प्रस्तावित्तु अदु नारायणाच्रमम् अदुवे परब्रह्म स्वरूपम्, परमसुत्तमाऩदॆऩ्ऱदोडु, अङ्गे तेवरिषि चित्तादिगळ् वसिक्किऱार्गळॆऩ्ऱदाल् वासस्त्ताऩमॆऩ्ऱदाम्.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2283,6 +3007,11 @@ En el contexto de los lugares de **peregrinación** en āranya parva
 > Quién es **cantado** en himnos (allí) por aquellos que **desean** mokṣa ".
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'हे राजन्! गोमन्त नामक एक पर्वत है, जो समस्त खनिजों से परिपूर्ण है। उस पर्वत पर कमल-नयन भगवान् नारायण, लक्ष्मीपति, निवास करते हैं, जिनकी स्तुति मोक्षाभिलाषी जन स्तोत्रों में करते हैं।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘‘गोमन्तः पर्वतो राजन् सुमहान् सर्वधातुमान् ।  
@@ -2317,6 +3046,31 @@ En el contexto de los lugares de **peregrinación** en āranya parva
 
 गोमन्त इत्यादि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 21; printed p. 1629. -->
+The foregoing also shows that, because a place is suitable for ascetics possessing austerity, it is likewise suitable for a prapanna who has accomplished his purpose. Another example concerns the island of Krauñca. Sañjaya, in speaking to King Dhṛtarāṣṭra, describes the great mountain Gomanta there, rich in minerals such as red ochre:
+
+> गोमन्तः पर्वतो राजन्सुमहान्सर्वधातुमान्।
+> वसते भगवान्यत्र श्रीमान्कमललोचनः।
+> मोक्षिभिः संस्तुतो नित्यं प्रभुर्नारायणो हरिः॥
+
+*[Conjectural restoration: the first and second pādas are visibly disordered in the scanned printing.]* “O king,” says Sañjaya, describing Dhṛtarāṣṭra's realm of discussion; “on the great Gomanta mountain dwells Bhagavān Nārāyaṇa: possessing Śrī, lotus-eyed, the Lord and destroyer of sins, continually praised by those who seek liberation.” *Sumahān* means exceedingly great, *sarvadhātumān* filled with mineral substances; *śrīmān* endowed with Lakṣmī; *kamalalocana* the lotus-eyed One whose glance indicates grace to His devotees; *bhagavān* filled with auspicious qualities; *prabhuḥ* Lord; *hariḥ* remover of sin; and *mokṣibhiḥ* those longing for release. Even in the other island, Krauñcadvīpa, Vyāsa's pronouncement thus praises a place where the Lord dwells and seekers of liberation gather to praise Him. The term *mokṣibhiḥ* also suggests that such a residence is fitting for one seeking liberation at the body's end.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 21; मुद्रित पृ. 1629। -->
+पिछले प्रमाण से यह भी निकलता है कि तपोधन मुनियों के लिए उपयुक्त स्थान शरणागति करके कृतकृत्य हुए प्रपन्न के लिए भी उपयुक्त है। दूसरे उदाहरण में क्रौञ्चद्वीप का वर्णन आता है। संजय राजा धृतराष्ट्र को उस द्वीप में स्थित, गेरू आदि सभी प्रकार की धातुओं से सम्पन्न, गोमन्त नामक विशाल पर्वत का परिचय देते हैं—
+
+> गोमन्तः पर्वतो राजन्सुमहान्सर्वधातुमान्।
+> वसते भगवान्यत्र श्रीमान्कमललोचनः।
+> मोक्षिभिः संस्तुतो नित्यं प्रभुर्नारायणो हरिः॥
+
+[अनुमानित पाठ: पहली और दूसरी पङ्क्ति के अनेक अक्षर स्कैन में विकृत हैं।] अर्थ—हे राजन्! उस विशाल गोमन्त पर्वत पर श्रीसहित कमलनयन, समस्त पापों को हरने वाले स्वामी भगवान् नारायण निवास करते हैं; मोक्ष की अभिलाषा रखने वाले लोग उनकी नित्य स्तुति करते हैं। *सुमहान्*—अत्यन्त विशाल; *सर्वधातुमान्*—गैरिक आदि सब धातुओं से सम्पन्न; *श्रीमान्*—लक्ष्मी से युक्त; *कमललोचनः*—जिनके कमलनेत्र भक्तों पर कृपा का प्रकाश करते हैं; *भगवान्*—समस्त कल्याणगुणों से परिपूर्ण; *प्रभुः*—स्वामी; *हरिः*—पापनाशक; *मोक्षिभिः*—मुक्ति की अभिलाषा रखने वालों से। इस प्रकार दूसरे द्वीप, क्रौञ्चद्वीप में भी, महर्षि व्यास उस स्थान की स्तुति करते हैं जहाँ भगवान् निवास करते और मुमुक्षु उनकी आराधना करते हैं। *मोक्षिभिः* शब्द यह भी सूचित करता है कि जीवन के अन्त में मोक्ष की प्रतीक्षा करने वाले के लिए ऐसा स्थान उचित है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2339,6 +3093,11 @@ and (in another context) elsewhere, we find (the above)
 <details><summary>Español</summary>
 
 y (en otro contexto) en otro lugar, encontramos (lo anterior)
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+और अन्यत्र किसी अन्य प्रसंग में, हमें उपर्युक्त प्राप्त होता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2378,6 +3137,7 @@ y (en otro contexto) en otro lugar, encontramos (lo anterior)
 सञ्जयर् त्रुदराष्ट्ररुक्कु पूमि विस्तारम् सॊल्लुम् पोदु (पीष्म पर्वम् 12-8) क्रौञ्जत्वीबत्तिल् सादुर्वर्ण्यमुळ्ळदाऩ ऒरु मलैयैच् चॊल्लिविट्टु वर्णप्पॊडिगळुम् सुवर्णादिगळुमुळ्ळ कोमन्दमॆऩ्गिऱ मलै सॆन्दामरैक् कण्णऩाऩ तिरुमालुक्किडमाय् मुमुक्षुक्कळ् निऱैन्दिरुप्पदॆऩ्ऱार्.  
 इदऩाल् भगवत्क्षेत्रम् मुमुक्षुक्कळुक्कु वासस्तानमॆऩ्ऱदाम्.
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2426,6 +3186,13 @@ Bhagavān Vālmīki también ha declarado:-
 > está **poseído** de gloria,  
 > Para Śrī Rāma **nacido** de la raza de Kakustha  
 > **Pone** en ello como Kubera en Nandana ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+भगवान् वाल्मीकि ने भी कहा है—
+
+'यह चित्रकूट पर्वत, जो पर्वतराज हिमवान् के सदृश है, महिमा से युक्त है, क्योंकि ककुत्स्थ के वंश में उत्पन्न श्रीराम इस पर वैसे ही निवास करते हैं जैसे कुबेर नन्दन (वन) में।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2482,6 +3249,29 @@ Bhagavān Vālmīki también ha declarado:-
 गिरिराजम् तिरुमलैयॆऩ्ऱ पक्षत्तिल् रामऩ् ऎऴुन्दरुळियदाल् सौबाक्यम् पॆऱ्ऱु तिरुवेङ्गडत्तुक्कु समाऩमायिऱ्ऱॆऩ्ऱ पॊरुळाम्.  
 इन्द मलैयिल् श्रीरामऩ् इन्द्रऩुडैय नन्दऩवऩत्तिल् कुबेरऩ् वसिप्पदु पोल्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+In some modern printed copies, the words that describe Bhagavān dwelling on that mountain differ: instead of *vasate bhagavān yatra* they read *nityaṃ nivasati*. The commentator remarks that many such textual variants exist; though the sense is practically the same, one cannot ascertain solely from the printed differences which words the sage originally used. He next proceeds to an example from Vālmīki's description of Citrakūṭa.
+
+<!-- Source PDF p. 22; printed p. 1630. -->
+> सुभगश्चित्रकूटोऽसौ गिरिराजोपमो गिरिः।
+> यस्मिन्वसति काकुत्स्थः कुबेर इव नन्दने॥
+
+*That lovely mountain Citrakūṭa is comparable with the king of mountains; on it the descendant of Kakutstha dwells as Kubera dwells in his pleasure grove.* The word *girirājopama* may compare it with the mighty Himālaya, or with Śrī Veṅkaṭādri, the high mountain which houses Śrīnivāsa. Just as Veṅkaṭādri is the Lord's residence, so Citrakūṭa, honoured by Śrī Rāma's dwelling, becomes a special place. *Kākutsthaḥ* means Rāma of the Kakutstha lineage; *kuvera iva nandane* pictures him there as Kubera amid the garden of delight. The term *subhaga*, beautiful and blessed, signals that the place inhabited by the Lord deserves to be approached and visited. This is the author's reason for quoting Vālmīki.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+आधुनिक मुद्रित प्रतियों में *वसते भगवान् यत्र* के स्थान पर *नित्यं निवसति* आदि पाठ मिलते हैं। टीकाकार कहते हैं कि ऐसे पाठान्तर बहुत हैं। अर्थ में बड़ा भेद न होते हुए भी इन भिन्न मुद्रणों के आधार पर महर्षि के मूल शब्दों का निश्चय कर लेना सम्भव नहीं। इसके आगे वाल्मीकि के चित्रकूटवर्णन का प्रमाण दिया जाता है।
+
+<!-- मूल पीडीएफ पृ. 22; मुद्रित पृ. 1630। -->
+> सुभगश्चित्रकूटोऽसौ गिरिराजोपमो गिरिः।
+> यस्मिन्वसति काकुत्स्थः कुबेर इव नन्दने॥
+
+अर्थ—यह सुन्दर चित्रकूट पर्वत गिरिराज के समान है, जिसमें काकुत्स्थवंशी श्रीराम ऐसे निवास करते हैं जैसे नन्दनवन में कुबेर। *गिरिराजोपमः* से हिमालय के समान विशाल पर्वत, अथवा श्रीनिवास के निवासस्थान श्रेष्ठ श्रीवेङ्कटाद्रि के तुल्य पर्वत, दोनों अर्थ ग्रहण किये गये हैं। जिस प्रकार वेङ्कटाद्रि सर्वेश्वर का निवास है, उसी प्रकार श्रीराम के निवास से चित्रकूट भी महत्त्वशाली है। *काकुत्स्थः*—काकुत्स्थकुल में जन्मे श्रीराम; *कुबेर इव नन्दने*—मानो कुबेर अपने आनन्दवन में हों। *सुभग* शब्द से भगवान् से अधिष्ठित क्षेत्र की मनोहरता और वहाँ जाने की उपयुक्तता सूचित हुई है। इसी कारण वाल्मीकि का वचन यहाँ उद्धृत है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2510,6 +3300,11 @@ as one to be visited for having been the residence of Bhagavān.
 La palabra subhaga en este shloka  
 se **refiere** a la gloria de esa montaña  
 como uno para **ser visitado** por **haber sido la residencia** de Bhagavān.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस श्लोक में 'सुभग' शब्द उस पर्वत की उस महिमा को निर्दिष्ट करता है कि वह भगवान् का निवास होने के कारण दर्शनीय है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2561,6 +3356,17 @@ como uno para **ser visitado** por **haber sido la residencia** de Bhagavān.
 विबवमूर्त्तियिऩ् स्तानम् पोले अर्च्चामूर्त्तिस्तानङ्गळुम् वासार्हमॆऩ्बदै यऱिविक्किऱार्.  
 श्रीभागवतेति.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The further statement **मुनयश्च महात्मानो वसन्त्यस्मिञ्शिलोच्चये**, “great-souled sages also dwell on this mountain,” explains why Rāma judged the mountain fit for residence and directed Lakṣmaṇa to construct their hermitage there. Thus Citrakūṭa is profoundly holy, charming and dear to the prapanna, and suitable for dwelling. The same point was explained earlier (printed p. 1615): a place honoured by the Lord **and** beloved to His devotees is a fitting residence. Of the four authorities adduced here, the first, from Rāmānuja, concerns a place where the Lord abides as *arcā*, and is directly compelling. The Gomanta example, from another island, may seem less relevant; and the places praised because of an avatāra received their particular fame from His residence there at that time. The next passage therefore establishes the distinction and excellence of the Lord's permanent temple manifestations.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+आगे **मुनयश्च महात्मानो वसन्त्यस्मिञ्शिलोच्चये**—‘इस पर्वत पर महानुभाव मुनि भी रहते हैं’—कहा है। उन महात्माओं के रहने से भी श्रीराम को चित्रकूट निवास के योग्य लगा और उन्होंने लक्ष्मण से वहीं आश्रम बनवाया। इसलिए वह पर्वत अत्यन्त पुण्यदायक, प्रपन्नजनों का प्रिय, रमणीय और निवासयोग्य माना गया। ऊपर मुद्रित पृष्ठ 1615 पर भी यह बात कही गयी है कि भगवान् से अधिष्ठित और उनके भक्तों को प्रिय प्रदेश में निवास करना चाहिए। अभी दिये गये चार प्रमाणों में पहला, श्रीभाष्यकार का कथन, अर्चावतार के अधिष्ठान से सम्बन्धित है और सीधे ग्राह्य है। गोमन्त का दूसरा उदाहरण दूरवर्ती द्वीप का होने से हमसे असम्बद्ध-सा लग सकता है। अवतार के समय भगवान् जिन स्थानों में रहे, उनकी महिमा भी उसी निवास से प्रसिद्ध हुई। आगे नित्य अर्चावतार से सम्बन्धित क्षेत्रों के प्रमाण दिये जाते हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2596,6 +3402,11 @@ los que **fueron** establecidos por Siddhās
 y los fundados por devotos  
 y los grados de santidad unidos a ellos  
 **se describen** por separado
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+सात्त्वत शास्त्रों में भी, वे पवित्र स्थान जहाँ भगवान् की स्वयम्भू अभिव्यक्तियाँ हैं, वे जो सिद्धों द्वारा स्थापित किए गए, और वे जो भक्तों द्वारा संस्थापित किए गए, तथा उनसे सम्बद्ध पवित्रता की मात्राएँ—ये सब पृथक्-पृथक् वर्णित हैं।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2680,6 +3491,41 @@ y los grados de santidad unidos a ellos
 इप्पडि चित्तसुत्ति येऱ्पट्टाल् ताऩ् पण्णिय उत्तरगाल पाबङ्गळुक्कु ऎम्बॆरुमाऩै क्षमै कॊळ्ळ प्रवृत्ति युण्डागुम्.  
 इप्पडि ऎम्बॆरुमाऩै निऩैप्पदाल् अन्तिम स्मृतियुम् अनायासमाय् चित्तिक्कुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 23; printed p. 1631. -->
+**The Lord's self-manifested and consecrated sacred sites**
+
+One may object that the places praised in the last two quotations acquired their excellence from an avatāra's temporary presence: what testimony establishes the special value of places where He dwells in His image or *arcā* manifestation? The *Sātvata Saṃhitā* and other Bhagavat-śāstras explicitly teach the fruits of dwelling in such places. They distinguish *svayaṃvyakta* places, where the Supreme Lord manifests Himself of His own resolve, from *siddha* places established by perfected beings and Vaiṣṇava places whose images were duly installed by eminent devotees according to the Āgamas. Places consecrated by certain devas are included in the discussion of sacred sites.
+
+The text cites an enumeration of eight particularly celebrated self-manifested places, beginning:
+
+> आद्यं स्वयं व्यक्तं विमानं रङ्गसंज्ञिकम्।
+> श्रीमुष्णं वेङ्कटाद्रिं च शालग्रामं च नैमिषम्।
+> तोताद्रिं पुष्करं चैव नरनारायणाह्वयम्।
+> अष्टौ मे मूर्तयः स्वयं व्यक्ता महीतले॥
+
+*First is the self-manifested shrine called Raṅga; then Śrīmuṣṇam, Veṅkaṭādri, Śālagrāma, Naimiṣāraṇya, Totādri [Vānamāmalai], Puṣkara, and the place called Nara-Nārāyaṇa [Badarikāśrama]. These are My eight self-manifested forms on earth.* [Verse reconstructed from the printed Kannada-script citation; collate wording with the Sanskrit *Sātvata Saṃhitā* before treating it as an exact critical text.] The Lord Himself is described as saying that His auspicious divine forms exist in those eight places. *Siddha* refers to places consecrated by accomplished beings; *Vaiṣṇava* to temples established by Vaiṣṇava Bhagavatas following āgamic rites. The author says that, after identifying the different kinds of great shrines, the text individually explains the higher and lower degrees of their sanctity and the fruits associated with residence within their bounds. A quotation on the purifying power of Nārāyaṇa's abode follows.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 23; मुद्रित पृ. 1631। -->
+**स्वयम् व्यक्त, सिद्धप्रतिष्ठित और वैष्णवप्रतिष्ठित क्षेत्र**
+
+यह आपत्ति उठ सकती है कि पहले जिन स्थानों की प्रशंसा हुई, उनमें अवतारी भगवान् किसी समय निवास करते थे; तो अर्चारूप में स्थायी रूप से विराजने वाले उनके मन्दिरों की विशेष महिमा किस प्रमाण से ज्ञात होगी? सात्वतसंहिता आदि भगवच्छास्त्रों में ऐसे क्षेत्रों के निवास का विशेष फल बताया गया है। पहले *स्वयम् व्यक्त* स्थान हैं, जहाँ सर्वेश्वर अपने सङ्कल्प से अर्चारूप में प्रकट होते हैं। इसके अतिरिक्त *सिद्ध* स्थान हैं, जो सिद्धपुरुषों से प्रतिष्ठित हुए; तथा *वैष्णव* स्थान हैं, जहाँ महान् वैष्णवों ने आगमविधि से भगवान् की प्रतिमा प्रतिष्ठित की। कुछ देवताओं द्वारा प्रतिष्ठित देवालय भी दिव्यक्षेत्रों की चर्चा में आते हैं।
+
+स्वयम् व्यक्त आठ दिव्यस्थान गिनाने वाला वचन उद्धृत है—
+
+> आद्यं स्वयं व्यक्तं विमानं रङ्गसंज्ञिकम्।
+> श्रीमुष्णं वेङ्कटाद्रिं च शालग्रामं च नैमिषम्।
+> तोताद्रिं पुष्करं चैव नरनारायणाह्वयम्।
+> अष्टौ मे मूर्तयः स्वयं व्यक्ता महीतले॥
+
+अर्थ—प्रथम रङ्ग नामक स्वयंव्यक्त विमान है; फिर श्रीमुष्णम्, वेङ्कटाद्रि, शालग्राम, नैमिषारण्य, तोताद्रि अर्थात् वानमामलै, पुष्कर और नरनारायण कहलाने वाला बदरिकाश्रम—ये पृथ्वी पर मेरी आठ स्वयंप्रकट मूर्तियाँ हैं। [यह श्लोक कन्नड-लिपि में छपे खण्डित संस्कृत पाठ से पुनः स्थापित है; इसे सात्वतसंहिता के संस्कृत संस्करण से मिलाये बिना निर्णायक पाठ न माना जाए।] भगवान् स्वयं इन आठ स्थानों में अपने दिव्यमङ्गलविग्रह का निवास बताते हैं। सिद्धजनों से प्रतिष्ठित स्थान *सिद्ध*, और आगम की रीति से वैष्णव भागवतों द्वारा प्रतिष्ठित देवालय *वैष्णव* कहे गये हैं। इनके नाम गिनाकर शास्त्र में इनकी सीमाओं के भीतर निवास करने से मिलने वाले फल तथा उनके तारतम्य का पृथक्-पृथक् वर्णन है। आगे नारायणालय की पवित्रता का विशेष प्रमाण है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2725,6 +3571,11 @@ y los grados de santidad unidos a ellos
 > Por **residencia** en la **morada** de Nārāyaṇa ".
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'मनुष्य का मन, जो मलिन इन्द्रियों के अधीन है, सदा अशुद्ध प्रभावों से घिरा रहता है। तथापि वह अन्तिम क्षणों में नारायण के धाम में निवास से शुद्ध हो जाता है।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘‘दुष्टेन्द्रियवशाच्चित्तं नृणां यत्कल्मषैर्वृतम् ।  
@@ -2765,6 +3616,36 @@ y los grados de santidad unidos a ellos
 [[P1631]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 24; printed p. 1632. -->
+> दुष्टेन्द्रियवशाच्चित्तं नृणां यत्कल्मषैर्वृतम्।
+> तदन्तकाले संशुद्धिं याति नारायणालये॥
+
+*[Conjectural restoration from the Kannada gloss; the precise Sanskrit syllables are uncertain.]* *The human mind, overpowered by unruly senses and covered with faults, becomes cleansed at life's end in Nārāyaṇa's dwelling.* *Nārāyaṇālaye* denotes the sacred place dear to Nārāyaṇa; *saṃśuddhiṃ yāti* means attaining purity, the removal of sin. The cited Āgama thereby states the special benefit enjoyed at the time of leaving the body by someone who has resided within a temple's hallowed limits.
+
+The Lord can be pleased with the least act of genuine service. As Rāma says, **कथंचिदुपकारेण कृतेनैकेन तुष्यति**, “he is pleased even by one service rendered somehow,” and he **न स्मरत्यपकाराणां शतमप्यात्मवत्तया**, “does not recall even a hundred offences.” [The second quotation is damaged in the source; wording provisional.] Thus a person who repents of previous sin, resolves not to repeat it and renders even some small service may receive forgiveness and the Lord's direct favour. But the statement about the holy place must not be made absurdly unconditional. Some persons dwell in sacred sites with a mind wholly contrary to the Lord, or even settle there to steal from pilgrims and commit serious crimes for gain. One must not conclude that their offences automatically vanish at death or that they all attain blessed worlds simply by dying at the shrine. Their conduct can instead incur stronger divine censure. The significance of the sacred residence is that it helps the mind rest upon the Supreme Lord and, as death approaches, gives the person occasion to seek the remedy for past wrongdoing. In this way it enables purification. The person must take the opportunity that residence offers rather than treat the place as permission to injure others.
+
+<!-- Source PDF p. 25; printed p. 1633 [source scan numeral broken]. -->
+Accordingly *saṃśuddhiṃ yāti*, “attains cleansing,” is explained as the mind becoming purified through such a connection, not as a reward for persisting in offences. The expression **यद्वाद्रिगिरिं दृष्ट्वा ... दुष्कृतं दूरं गच्छति** [source wording defective] indicates that the wrongs of a person who beholds Yādavādri with sincere faith, recognising it as the dwelling of Lakṣmī and Nārāyaṇa, withdraw. This does not excuse notorious offenders who deliberately violate the sanctity of the place: such people increase the grounds of the Lord's displeasure. It is possible that some among them, after exhausting the fruits of prior karma and after receiving the compassionate glance of Yādavādri's Lord, obtain a better end, but the commentator says such a case is exceedingly rare.
+
+Why did the previous verse call the senses *duṣṭa*, unruly or wicked? The Gītā states:
+
+> इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः। (२.६०)
+
+*The turbulent senses forcibly carry away the mind.* When the senses are strengthened by conceit they seize the mind. Scripture likens the senses to unruly horses, the mind to the reins, and the intellect to the driver. If the intellect lacks discrimination it is a feeble driver, slackens the reins, and lets the horses precipitate the individual self into the ditch. An intellect endowed with discernment keeps a firm hold upon the mind, checks those horses and preserves the self. The commentator then anticipates another objection. Dwelling in a holy place beloved to Bhagavān and His devotees while engaging in their service is evidently fitting for someone able to worship with body and voice. But what of one too weak even for such acts? The text will say that such a prapanna also benefits by dwelling there.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 24; मुद्रित पृ. 1632। -->
+> दुष्टेन्द्रियवशाच्चित्तं नृणां यत्कल्मषैर्वृतम्।
+> तदन्तकाले संशुद्धिं याति नारायणालये॥
+
+[अनुमानित पाठ: मूल के कन्नड अर्थ से अर्थ स्पष्ट है, पर संस्कृत का पूरा अक्षरक्रम अनिश्चित है।] अर्थ—मनुष्यों का जो चित्त दुर्दान्त इन्द्रियों के वश में होकर पापों से ढक गया है, वह नारायण के आलय में अन्तकाल पर शुद्धि प्राप्त करता है। *नारायणालये*—भगवान् नारायण को प्रिय दिव्यदेश में; *संशुद्धिं याति*—पाप से निवृत्ति, निर्मलता प्राप्त करता है। इससे भगवत्क्षेत्र की मर्यादा में रहने वाले को देहत्याग के समय प्राप्त होने वाला विशेष लाभ कहा गया है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2793,6 +3674,11 @@ will attain a special boon at the time of their laying down the body.
 Así ~~ y ~~ también se dice que  
 aquellos que **habitan** dentro de los límites de estos lugares sagrados  
 **alcanzará** una bendición especial en el momento de que partida del cuerpo.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+इस प्रकार वहाँ यह भी कहा गया है कि जो इन पवित्र स्थानों की सीमाओं के भीतर निवास करते हैं, वे अपने शरीर-त्याग के समय एक विशेष वरदान प्राप्त करेंगे।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2859,6 +3745,21 @@ aquellos que **habitan** dentro de los límites de estos lugares sagrados
 क्षेत्रवासत्तिल् अर्च्चैगळिलीडुबट्टवर्गळुक्कु वाचकालम् मुऴुमैयुम् नऱ्पलऩॆऩ्बदु स्पष्टमे.  
 इप्पडि क्षेत्रवासत्ताल् पाबम् पोमॆऩ्ऱिरुप्पदाल् भगवत् त्रोहिगळाग अङ्गे वसिप्पवर्गळुक्कुम् नऩ्मै युण्डो ऎऩ्गिऱ शङ्कैयैप्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+भगवान् थोड़ी-सी सच्ची सेवा से भी प्रसन्न होते हैं। श्रीराम के सम्बन्ध में **कथंचिदुपकारेण कृतेनैकेन तुष्यति**—‘किसी प्रकार से किये गये एक उपकार से भी प्रसन्न हो जाते हैं’—और **न स्मरत्यपकाराणां शतमप्यात्मवत्तया**—‘सौ अपकारों का भी स्मरण नहीं करते’—कहा गया है। [दूसरे उद्धरण के अक्षर विकृत हैं।] अतः यदि कोई अपने पुराने पापों पर पश्चात्ताप करके उन्हें दुबारा न करने का निश्चय करे और थोड़ा-सा भी भगवत्कैङ्कर्य करे, तो उससे प्रसन्न भगवान् उसके अपराध क्षमा करके अपना साक्षात्कार दे सकते हैं। किन्तु इस प्रमाण का यह अर्थ कदापि नहीं कि जो महापापी तीर्थ में रहकर भी भगवान् से विरुद्ध मन रखते हैं, अथवा यात्रियों का धन लूटने, धन के लिए हत्या करने और ऐसे अपराधों के लिए वहीं बसे रहते हैं, वे केवल उस स्थान पर मृत्यु होने से पापमुक्त हो जाएँगे। ऐसे अपराध तो भगवान् के अधिक निग्रह का कारण हो सकते हैं। पवित्र निवास का प्रयोजन मन को परमात्मा की ओर लगाने और मृत्युसमय निकट होने पर पूर्वपापों के परिहार का अवसर देने में है। उस अवसर का सदुपयोग करने से चित्त का शोधन होता है; केवल स्थान का नाम पापकर्म की छूट नहीं देता।
+
+<!-- मूल पीडीएफ पृ. 25; मुद्रित पृ. 1633 [अङ्क अस्पष्ट]। -->
+इसलिए *संशुद्धिं याति* का अर्थ मन का इस प्रकार शुद्ध होना है। एक प्रमाण में **यद्वाद्रिगिरिं दृष्ट्वा ... दुष्कृतं दूरं गच्छति** [क्षतिग्रस्त पाठ] से कहा है कि यादवगिरि को लक्ष्मीनारायण का निवास समझकर दृढ़ भक्ति और विश्वास से देखने वाले का पाप दूर होता है। इससे अपराध में लगे रहने वाले प्रसिद्ध पापियों को निर्दोष नहीं ठहराया जा सकता। वे भगवत्क्षेत्र में पाप करके और अधिक भगवन्निग्रह के पात्र होते हैं। हाँ, उनमें से कोई अपने प्रारब्धजनित पापकर्म का फल भोग लेने के बाद यादवगिरि के स्वामी के कृपाकटाक्ष से सद्गति पा सकता है; पर ऐसा प्रसङ्ग अत्यन्त विरल बताया गया है।
+
+पहले श्लोक में इन्द्रियों को *दुष्ट* क्यों कहा? गीता में है—
+
+> इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः। (२.६०)
+
+अर्थ—उच्छृङ्खल इन्द्रियाँ मन को बलपूर्वक हर लेती हैं। अहङ्कार से उन्मत्त और बलवान् इन्द्रियाँ मन को अपने अधिकार में कर लेती हैं। श्रुति में इन्द्रियों की मदोन्मत्त घोड़ों से, मन की लगाम से और बुद्धि की सारथी से उपमा दी है। अविवेकी बुद्धि निर्बल सारथी की भाँति मनरूपी लगाम ढीली छोड़ देती है और इन्द्रियरूपी घोड़े आत्मा को गड्ढे में गिरा देते हैं। विवेकी बुद्धि समर्थ सारथी होकर मन को कसकर पकड़ती, उन दुष्ट घोड़ों को रोकती और आत्मा की रक्षा करती है। अब एक शङ्का का उत्तर देते हैं। भागवतप्रिय तीर्थ में रहकर भगवद्भागवत सेवा करने की शिक्षा तो उचित है; किन्तु शरीर या वाणी से भी सेवा करने में जो असमर्थ हैं, उनके वहाँ रहने का क्या प्रयोजन? व्याख्याकार बताते हैं कि उनके लिए भी दिव्यदेशवास फलदायक है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2914,6 +3815,13 @@ Por lo tanto, como **se indica** en el Śloka:-
 > y **hacer** algún tipo de **servicio** (allí).  
 > Si **no puede realizar** ningún servicio,  
 > **Debería** al menos **abstenerse** de lo que está prohibido ";
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अतएव, जैसा श्लोक में कहा गया है—
+
+'मनुष्य को ऐसे स्थान में निवास करना चाहिए जहाँ विष्णु का मन्दिर हो, और वहाँ किसी प्रकार की सेवा करनी चाहिए। यदि वह कोई सेवा करने में असमर्थ हो, तो उसे कम से कम निषिद्ध कर्मों से विरत रहना चाहिए,'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3010,6 +3918,27 @@ Por lo tanto, como **se indica** en el Śloka:-
 पदिऩोर् इन्द्रियङ्गळैयुम् अडक्किक् कॊण्डु, क्षेत्त्र वासमूलमाग ऎऩ्ऩ पलऩो अदै अदु इरामले पॆऱ्ऱिरुप्पवऩ् ऎङ्गु वळित्तालुम् अदे कुरुक्षेत्त्रादि सकल क्षेत्त्र समाऩमागुमॆऩ्ऱाल्, ताऩिरुप्पदाले इदु तिव्य क्षेत्त्रमायिऱ्ऱॆऩ्ऱु अवऩ् निऩैप्पदागुमो?  
 अवऩिरुप्पदु कारणमाग अदै तिव्य क्षेत्त्र सममागक् कॊण्डु पिऱर् क्षेत्त्र वासबलऩ् पॆऱलाम् प्रदानमाऩवऩ् तऩक्कु तिव्य क्षेत्त्र वासचित्तिक्काग कुरुक्षेत्त्रादिगळिलेये
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 26; printed p. 1634. -->
+> यत्किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्।
+> न किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्॥
+
+*If able to do even a little, let him dwell in Viṣṇu's temple; even if unable to do anything at all, let him dwell in Viṣṇu's temple.* The first line includes whatever mental, verbal or physical service is within one's power. The Lord, who is pleased with the least genuine service, will welcome a small offering directed to Him. Even a little service to Bhagavatas may secure their pleasure—of special importance to the prapanna—and thereby Bhagavān's pleasure. The second line considers one unable to undertake acts of service permitted by the śāstra. He should nevertheless reside in a place containing Viṣṇu's shrine. Though unable to carry out the positive injunctions, he can perform the service that consists in refraining from forbidden deeds and in avoiding what is unfavourable. That itself can please the Lord; after remaining there for a time, by His grace, he may also gain the strength to perform more positive services.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 26; मुद्रित पृ. 1634। -->
+> यत्किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्।
+> न किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्॥
+
+अर्थ—कुछ भी करने में समर्थ हो तो विष्णुमन्दिर में रहे; कुछ भी करने में असमर्थ हो, तब भी विष्णुमन्दिर में रहे। पहली पङ्क्ति में शक्ति के अनुसार अल्प-से-अल्प मानसिक, वाचिक अथवा कायिक कैङ्कर्य भी आता है। एक छोटे-से भगवत्कैङ्कर्य से भी श्रीपति प्रसन्न होते हैं। थोड़ी-सी भागवतसेवा से उनके प्रसन्न होने पर, प्रपन्न के लिए विशेष महत्त्वपूर्ण भागवतप्रसन्नता और उसके द्वारा भगवत्प्रीति भी मिलती है। दूसरी पङ्क्ति उस व्यक्ति के लिए है जो शास्त्रानुज्ञात कर्मों की सेवा भी नहीं कर सकता। उसे भी विष्णु के आलय वाले पुण्यस्थान में रहना चाहिए। सकारात्मक विधिविहित कर्म करने की शक्ति न होने पर निषिद्ध कर्मों से विरत रहना और अनुकूल आचरण करना तो सम्भव है। वह भी निवृत्तिरूप कैङ्कर्य है। उसी से सर्वेश्वर प्रसन्न हो सकते हैं, और वहाँ कुछ काल रहने से उनकी कृपा द्वारा सकारात्मक कैङ्कर्य की शक्ति भी प्राप्त हो सकती है।
+
+अतः शास्त्रविहित *प्रवृत्ति* तथा शास्त्रनिषिद्ध से *निवृत्ति*—दोनों रूपों में अपनी सामर्थ्य के अनुसार सेवा करते हुए भगवान् और भागवतों के प्रेम का पात्र, सत्त्वप्रधान दिव्यक्षेत्र में निवास करना कृतकृत्य प्रपन्न के स्वरूप के अनुरूप है। इस कथन से अध्याय की प्रधान शिक्षा स्पष्ट हुई। फिर भी पहले कहा गया था कि एक महान् भागवत के रहने मात्र से दूसरा स्थान भी उपयुक्त हो जाता है। क्या उससे साधारण स्थान और दिव्यक्षेत्र में कोई भेद नहीं रहा? अगले वाक्य में उस कथन की सीमा स्पष्ट की गयी है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3041,6 +3970,11 @@ and capable of promoting sattva guṇa.
 La Prapanna haría bien en **vivir** en un lugar  
 **Santificado** por la presencia de Bhagavān y Bhāgavatas  
 y **capaz de promover** Sattva Guṇa.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+—प्रपन्न ऐसे स्थान में निवास करने में भला करेगा जो भगवान् तथा भागवतों की उपस्थिति से पवित्र है और सत्त्वगुण को बढ़ाने में समर्थ है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3081,6 +4015,12 @@ y **capaz de promover** Sattva Guṇa.
 [[P1634]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Thus, whether through prescribed engagement (*pravṛtti*) or abstention from prohibited conduct (*nivṛtti*), he should perform what service he can and dwell in a place abundant in *sattva* and honoured by Bhagavān and Bhagavatas. Such residence accords with the essential nature of the surrendered person whose principal task is completed. This establishes the chief recommendation of the chapter. Yet the author has also said that the presence of even a single great Bhagavata can make another locality suitable. Does that saying equate any place with the specially sacred sites? The next passage explains its intended scope.
+</details>
+
 </details>
 
 ## आपद्-वासः
@@ -3127,6 +4067,13 @@ Es cierto que **se dice**:
 
 > “Los lugares donde **vive** un hombre en pleno control de sus sentidos -  
 > Ese lugar **tiene** en él Kurukṣetra, Naimisa y, del mismo modo, Pushkaram ".
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यह सत्य है कि कहा गया है—
+
+'जिन स्थानों में अपनी इन्द्रियों पर पूर्ण नियन्त्रण रखने वाला मनुष्य निवास करता है—उस स्थान में कुरुक्षेत्र, नैमिष तथा इसी प्रकार पुष्कर विद्यमान हैं।'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3187,6 +4134,29 @@ Es cierto que **se dice**:
 
 इतिहास समुच्चयम् (२५-१८) - निगृहीतेन्द्रिय क्रामो यत्र यत्र वसेन्नर: तत्र तत्र कुरुक्षेत्रम् नैमिसम् पुष्करम् तदा – ऎन्द ऒरुवऩ् तऩदु पुलऩ्गळ् अऩैत्तैयुम् तऩ्वसप्पडुत्तियबडि वाऴ्गिऩ्ऱाऩो, अन्द मऩिदऩ् वाऴुम् इडत्तिल् कुरुक्षेत्रम्, नैमिसारण्यम्, पुष्करम् पोऩ्ऱ अऩैत्तु तिव्यदेशङ्गळुम् उळ्ळऩ – ऎऩ्ऱदु काण्ग। इदऩ् करुत्तु ऎऩ्ऩ? उयर्न्द तिव्यदेशङ्गळिल् उऩ्ऩदमाऩ ऒरुवऩ् वसिक्क इयलादबोदु, अवऩ् मऱ्ऱ इडङ्गळिल् वचित्तालुम् अन्द इडम् इवऩ् वसिप्पदऩ् कारणमागवे उयर्गिऱदु। इदऩै साण्डिली सरिदत्तिल् काण्ग (इदु पदिऩॆट्टावदु अत्यायत्तिल् उळ्ळदु).
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 27; printed p. 1635. -->
+**The honour of a place occupied by a single great Bhagavata when no alternative is available**
+
+> गृहीतेन्द्रियग्रामो यत्र यत्र वसेन्नरः।
+> स तत्र कुरुक्षेत्रं नैमिषं पुष्करं तथा॥
+
+*Wherever a man who has mastered the company of the senses resides, that place is for him Kurukṣetra, Naimiṣāraṇya and Puṣkara.* [The initial word is also printed as *nigṛhītendriyagrāmaḥ*; both express control of the senses.] *Indriya-grāma*, the host of senses, includes five organs of action, five of knowledge and the mind; though eleven in enumeration, their troublesome multiplicity warrants the term “host.” A person has mastered them who restrains them all. *Yatra yatra* means wherever he dwells, *tatra tatra* there; the named pilgrimage places signify that his presence can confer a holy character upon the locality. The Gītā's **वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता** supports the description of such a devotee as possessing settled knowledge. The author does not mean that the distinction between an ordinary settlement and the Lord's divyadeśas has disappeared. The quotation concerns *gatyantarābhāva*, the situation in which residence at a recognised shrine is impracticable. Then even a locality otherwise lacking that standing becomes worthy through the presence of a foremost Bhagavata. The note cites *Itihāsasamuccaya* 27.18.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 27; मुद्रित पृ. 1635। -->
+**दूसरा उपाय न होने पर एक महाभागवत के निवासस्थान की प्रशंसा**
+
+> गृहीतेन्द्रियग्रामो यत्र यत्र वसेन्नरः।
+> स तत्र कुरुक्षेत्रं नैमिषं पुष्करं तथा॥
+
+अर्थ—जिस-जिस स्थान में इन्द्रियों को वश में रखने वाला मनुष्य रहता है, वहाँ-वहाँ कुरुक्षेत्र, नैमिषारण्य तथा पुष्कर के समान पवित्रता होती है। [पहला पद *निगृहीतेन्द्रियग्रामः* भी पाठ में मिलता है; दोनों का आशय इन्द्रियनिग्रह है।] पाँच कर्मेन्द्रियाँ, पाँच ज्ञानेन्द्रियाँ और मन—ये ग्यारह हैं; किन्तु इनके उपद्रव की बहुलता से *इन्द्रियग्राम* कहा है। जिसने इन्हें निगृहीत किया, वह *नरः* है। *यत्र यत्र*—वह जहाँ-जहाँ रहता है; *तत्र तत्र*—वहाँ-वहाँ कुरुक्षेत्र, नैमिष और पुष्कर जैसे स्वयंव्यक्त तीर्थों की पवित्रता माननी चाहिए। गीता का **वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता** वचन ऐसे भागवत की स्थिर प्रज्ञा को पुष्ट करता है। किन्तु इससे साधारण गाँव और भगवद्दिव्यदेश की विशिष्ट मर्यादा का अन्तर समाप्त नहीं होता। यह कथन *गत्यन्तराभाव*, अर्थात् तीर्थ में निवास करना असम्भव होने की दशा के लिए है। उस समय किसी दूसरे साधारण स्थान में भी यदि स्थिरप्रज्ञ महाभागवत रहता है, तो उसके निवास से वह देश रहने योग्य हो जाता है। मूल में *इतिहाससमुच्चय* 27.18 का प्रमाण दिया है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3329,6 +4299,15 @@ sus alas **fueron quemadas**
 y él **recuperó su uso** solo después de **obtener** su perdón.]
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+किन्तु इसका अर्थ यह समझना चाहिए कि जब कोई धर्मात्मा मनुष्य, अन्यत्र निवास करने में असमर्थ होने के कारण, किसी तुच्छ स्थान में निवास करता है, तब वह स्थान उसके निवास से पवित्र हो जाता है।
+
+यह शाण्डिली के प्रसंग में उदाहृत है।
+
+शाण्डिली, भगवान् की एक महान् भक्त, समुद्र के एक द्वीप में निवास करती थीं। गरुड ने, जिसने यह देखा, आश्चर्य किया कि वे ऐसे तुच्छ स्थान में क्यों निवास करती हैं। इस अपराधपूर्ण विचार के कारण, उसके पंख जलकर भस्म हो गए, और उसने उनका उपयोग तभी पुनः प्राप्त किया जब उसने उनसे क्षमा प्राप्त कर ली।
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदुक्कु शाण्डिलीवृत्तान्तमुदाहरणमागक् कण्डुगॊळ्वदु। 
@@ -3361,6 +4340,19 @@ y él **recuperó su uso** solo después de **obtener** su perdón.]
 इरुक्कवेण्डुमॆऩ्ऱे एऱ्पडुवदाल् अवऩ् वेऱिडत्तिलिरुप्पदु अगदिग
 तसैयिले यॆऩ्ऱुम् चित्तिक्कुमॆऩ्ऱबडि.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 28; printed p. 1636. -->
+The event concerning Śāṇḍilī is offered as an illustration. Deśika also cited it in the chapter on the remedy for offences (printed p. 1557). Śāṇḍilī was an eminent woman devotee living on a mountain of an island in the sea. Garuḍa (Vainateya) saw her there and entertained the disparaging thought that such a person ought not live in so base a place. Because of that offence, his wings were burnt; they were restored only when she became pleased with him. Thus an otherwise uncelebrated residence may deserve the highest regard because of the Bhagavata who inhabits it.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 28; मुद्रित पृ. 1636। -->
+शाण्डिली का वृत्तान्त उदाहरण है। श्री देशिक ने अपराधपरिहाराधिकार में भी उसका उल्लेख किया था (मुद्रित पृष्ठ 1557)। शाण्डिली नाम की महान् भगवद्भक्त समुद्र के एक द्वीप के पर्वत पर रहती थीं। गरुड, अर्थात् वैनतेय, ने उन्हें वहाँ देखकर मन में सोचा कि ऐसी महाभागवता को इस हीन प्रदेश में कैसे रहना चाहिए। इसी तिरस्काररूप अपराध के फल से उनके पक्ष जल गये। शाण्डिली के प्रसन्न होने पर ही पक्ष फिर पूर्ववत् हुए। अतः किसी देश का सामान्य रूप उसकी महिमा का निर्णायक नहीं है; वहाँ रहने वाले भागवत से उसकी महिमा होती है।
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -3427,6 +4419,13 @@ Por lo tanto, la declaración en el siguiente Śloka:-
 > Donde **sea** que **pueda morir, perdiendo** su conciencia  
 > ya **sea** en un lugar sagrado de peregrinación  
 > o la casa de alguien que **come** carne de perro "
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अतएव अग्रलिखित श्लोक का कथन—
+
+'जो मनुष्य इस ज्ञान की प्राप्ति के ठीक समय पर इस मन्त्र का उच्चारण करके प्रपत्ति करता है—वह मनुष्य मोक्ष प्राप्त करता है, चाहे वह कहीं भी अपनी चेतना खोकर मरे, चाहे वह किसी पवित्र तीर्थस्थान में हो अथवा किसी श्वपच (कुत्ते का मांस खाने वाले) के घर में,'
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3528,6 +4527,32 @@ Por lo tanto, la declaración en el siguiente Śloka:-
 इप्पडि तेसनियमत्तै स्ताबित्तु विट्टु मुदल् च्लोकत्तिल् भगवत्-
 क्षेत्रमुं भागवद स्ताऩमुम् सॊल्लियिरुक्कुम् क्रमत्तै यॊट्टि भगवत्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Another objection arises. If śāstra declares that the prapanna attains liberation no matter where the body falls, how can the chapter prescribe a particular kind of residence? The author quotes a verse of the *Varāha Purāṇa* which says that one who has surrendered while knowledge is clear may attain liberation without sorrow even if death occurs in a tīrtha or in the home of a caṇḍāla, and even if consciousness or recollection is absent at death:
+
+> ज्ञानसमकाले ... तीर्थे श्वपचगृहे वा।
+> नष्टस्मृतिरपि ... कैवल्यं याति ...॥
+
+*[Fragment only: the printed quotation is too broken to recover fully and its omitted words have not been fabricated.]* In this citation *jñāna-samakāle* indicates the earlier occasion when knowledge was intact, *uktvā* uttering the dvaya or making surrender, *gataśokaḥ* free from sorrow, *tīrthe* in a great pilgrimage place, *śvapaca-gṛhe* in an outcaste's dwelling, *naṣṭasmṛtiḥ api* even if recollection has failed, and *kaivalya* is here used in the sense of mokṣa. The word *deham parityajya* and its import continue onto the next page.
+
+<!-- Source PDF p. 29; printed p. 1637. -->
+The verse continues, *dehaṃ parityajya ... yāti*: after leaving the body, he attains liberation. The statement that there is **no regulation of a special place for the body's fall** is concerned with the constancy of the **fruit**, not with the relative suitability of places for residence. The prapanna's liberation is certain whether he dies in a great tīrtha or a caṇḍāla's home, remembering Hari lucidly or without the ability to recall anything at the last moment. It does not follow that every place is equally appropriate as a dwelling for one still able to choose how to live. Thus this testimony in the *Varāha Purāṇa* removes doubt about the **place and mental condition of death**; it is not a praise of all places as equal dwellings. The Chāndogya is also cited to support the absence of a mandatory time or place for the prapanna's departure.
+
+The commentator gives another verse whose readable parts state that whether the surrendered soul leaves the body at a self-manifested shrine, in a desolate wood, in a revered place or in a disreputable one, and at one time or another, Mukunda, whose greatness the Veda proclaims, brings that person without impediment to His divine Vaikuṇṭha. [The Sanskrit wording is corrupt in the source; its full text is not reconstructed.] That serves the same conclusion: the Lord's gift is not invalidated by the scene of a helpless person's death. The reference to “the fall of the body” anticipates the following chapter, *Niryāṇādhikāra*, which will explain the departure itself.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अब एक और शङ्का है। यदि शास्त्र कहता है कि प्रपन्न जहाँ कहीं भी शरीर त्यागे, उसे मोक्ष मिलेगा, तो विशेष प्रकार का निवासस्थान क्यों निश्चित किया गया? वराहपुराण का वचन है कि स्वस्थ ज्ञान रहने के समय शरणागति करने वाला व्यक्ति, महान् तीर्थ में अथवा चाण्डाल के घर में मृत्यु होने पर भी, तथा अन्तकाल में स्मृति न रहने पर भी, दुःखरहित होकर मोक्ष प्राप्त करता है—
+
+> ज्ञानसमकाले ... तीर्थे श्वपचगृहे वा।
+> नष्टस्मृतिरपि ... कैवल्यं याति ...॥
+
+[यह केवल बचा हुआ पाठखण्ड है; मूल के नष्ट अक्षर कल्पित नहीं किये गये हैं।] *ज्ञानसमकाले*—जिस अच्छे अवसर में ज्ञान ठीक था। *उक्त्वा*—द्वयमन्त्र का उच्चारण अथवा शरणागति सम्पन्न करना। *गतशोकः*—शोकरहित। *तीर्थे*—गङ्गा, प्रयाग आदि महातीर्थ में; *श्वपचगृहे*—चाण्डाल के घर में; *नष्टस्मृतिरपि*—मृत्युसमय स्मरणशक्ति न होने पर भी। यहाँ *कैवल्य* शब्द मोक्ष के अर्थ में प्रयुक्त है। *देहं परित्यज्य* का अर्थ अगले पृष्ठ पर समझाया गया है।
+</details>
+
 </details>
 
 ## मोक्षे नान्तरम्
@@ -3562,6 +4587,11 @@ as pointing out that this will be no hindrance to the attainment of mokṣa .
 Esta afirmación de que **no hay** un lugar especial prescrito para la muerte,  
 también **debe entenderse** a la luz de lo que se **ha dicho** anteriormente,  
 como **señalar** que esto **no será obstáculo** para el **logro** de Mokṣa.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+—मृत्यु के लिए कोई विशेष स्थान विहित नहीं है, इस कथन को भी उपर्युक्त कथन के आलोक में समझना चाहिए, इस रूप में कि यह मोक्ष-प्राप्ति में कोई बाधा नहीं होगी।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3679,6 +4709,15 @@ como **señalar** que esto **no será obstáculo** para el **logro** de Mokṣa.
 [[P1637]]
 
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 29; मुद्रित पृ. 1637। -->
+*देहं परित्यज्य ... याति*—शरीर छोड़कर मोक्ष प्राप्त करता है। ‘देहपात के लिए कोई विशेष देशनियम नहीं’ का अभिप्राय **फल में कोई कमी न होने** से है; निवासस्थान की सभी दृष्टियों से समान उपयुक्तता इससे सिद्ध नहीं होती। प्रपन्न का महातीर्थ या चाण्डालगृह में, भगवत्स्मरण करते अथवा अचेतन दशा में, कहीं भी शरीरपात हो—मोक्ष में संशय नहीं। इससे यह निष्कर्ष निकालना उचित नहीं कि जीवित रहते हुए स्वेच्छा से रहने के लिए सभी देश बराबर हैं। अतः वराहपुराण का वचन **मृत्यु का देश और उस समय की स्मृतिदशा** के विषय में आश्वासन देता है; निवासयोग्य प्रदेशों की प्रशंसा के प्रसङ्ग का वचन नहीं है। प्रपन्न के देहत्याग के लिए अनिवार्य देशकाल-नियम न होने का समर्थन छान्दोग्यश्रुति से भी किया जाता है।
+
+एक दूसरा उद्धरण भी है, जिसके बचे हुए शब्दों का आशय यह है कि प्रपन्न का शरीर स्वयंव्यक्त क्षेत्र में, निर्जन वन में, अच्छे अथवा बुरे प्रदेश में, किसी भी समय छूटे, तो वेदप्रसिद्ध महिमाशाली मुकुन्द बिना किसी विघ्न के उसे अपने दिव्य वैकुण्ठ तक पहुँचा देते हैं। [मूल संस्कृत पाठ अत्यधिक भ्रष्ट है; उसका पूरा पाठ अनुमान से नहीं बनाया गया है।] अतः असहाय मृत्यु की बाह्य परिस्थिति भगवान् के मोक्षप्रदान को बाधित नहीं करती। ‘शरीरपात’ का उल्लेख अगले निर्याणाधिकार की ओर भी सङ्केत करता है, जहाँ शरीर से निर्गमन की प्रक्रिया कही जाएगी।
+</details>
+
 </details>
 
 ## दिव्य-देश-प्राशस्तयः
@@ -3744,6 +4783,11 @@ el templo o vimāna, que **asegura** todo tipo de beneficios inalcanzables en ot
 el templo o vimāna que **tiene** la forma de praṇava,  
 el templo o vimāna que **destruye** todos los pecados, por insuperables que sean,  
 Ese templo de Śrīraṅgam **está lleno** del néctar de gracia que **nunca se siente**.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वह मन्दिर अथवा विमान जो श्रीरङ्गम् के नाम से विख्यात है, वह विमान जो कमल से उत्पन्न ब्रह्मा द्वारा अयोध्या के शासकों को प्रदान किया गया, वह विमान जहाँ अजेय एवं अनुपम श्रीराम ने आराधना की, वह विमान जो श्रीराम के सहयोगी विभीषण का आश्रय है, वह विमान जो ऐसे समस्त लाभ प्राप्त कराता है जो अन्यत्र अप्राप्य हैं, वह विमान जो प्रणव के आकार वाला है, वह विमान जो समस्त पापों का—चाहे वे कितने ही दुर्लंघ्य क्यों न हों—नाश करता है, वह श्रीरङ्गम् का मन्दिर वस्तुतः उस कृपा के अमृत से परिपूर्ण है जिससे कभी अघाया नहीं जाता।
 </details>
 
 <details><summary>मूलम् (त॰प॰)</summary>
@@ -4083,6 +5127,105 @@ Ese templo de Śrīraṅgam **está lleno** del néctar de gracia que **nunca se
 प्रणवम् अदऩाल् सेर्न्द = तऩ् उरुवागक् कॊळ्ळप्पॆऱ्ऱदुम् (प्रणवा
 कारमाय्) तऩक्कुप् पॊरुळाऩ ऎम्बॆरुमाऩाले अडैयप्पट्टदुमाऩ विमाऩम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 30; printed p. 1638. -->
+**Three principal divyadeśas: praise of Śrīraṅgam begins**
+
+The author now names the principal divine places that are particularly fitted for the prapanna's residence, in three Tamil devotional stanzas. Śrīraṅgam, with its self-manifested shrine, is described first. Śrī Rāmānuja's instruction *atraiva śrīraṅge sukham āsva* and the affection of numerous Āḻvārs and ācāryas give it special prominence. The first stanza begins:
+
+> ஆராத அருளமுதம் பொதிந்த கோயில்
+> அம்புயத்தோன் அயோத்தி மன்னர்க்களித்த கோயில்
+> தோராத தனிவீரன் தொழுத கோயில்
+> துணையான வீடணற்குத் துணையான கோயில்
+> சேராத பயனெல்லாம் சேர்க்கும் கோயில்
+> செழுமறையின் முதலெழுத்துச் சேர்ந்த கோயில்
+> தீராத வினையனைத்தும் தீர்க்கும் கோயில் ...
+
+*[Tamil-script reconstruction from the author's Kannada transliteration; the stanza continues on the next page.]*
+
+The temple is an abode of the inexhaustible nectar of grace: *ārāda* means never yielding the feeling “enough”; *aruḷ-amudam* the nectar of compassion; *podinda* filled or overflowing; and *kōyil* means the shrine, the dwelling of the Lord. It is the temple that the lotus-seated four-faced Brahmā, *ambuyattōn*, bestowed upon the kings of Ayodhyā, *ayōtti maṉṉar*. It is the temple worshipped by *tōrāda taṉi-vīraṉ*, the incomparable hero Rāma whom none could defeat. For *vīḍaṇaṉ*, Vibhīṣaṇa, who had become Rāma's ally, it was itself an ally, helping him overcome the fear of saṃsāra. It is a shrine that bestows all the difficult-to-obtain aims of human life. *Ceḻu-maṟai* means the magnificent, boundless Vedas, *mutal-eḻuttu* their first letter, the praṇava, and *cērnda kōyil* the temple in which that sacred syllable is present. The remaining expressions will be glossed on the following page.
+
+<!-- Source PDF p. 31; printed p. 1639. -->
+The Tamil stanza of the preceding page concludes:
+
+> தீராத வினையனைத்தும் தீர்க்கும் கோயில்
+> திருவரங்கமெனத் திகழும் கோயில் தானே॥
+
+*The temple that dispels every sin which otherwise cannot be removed is precisely the temple renowned as Śrīraṅgam.* *Tīrāda vinai* means faults not easily extinguished by expiation or by undergoing their consequences; *anaittum* means every one of them; *tīrkkum kōyil* the shrine which removes them; and *tiruv-araṅgam eṉat tikaḻum* means shining under the famous name Śrīraṅgam.
+
+**Purport.** Why does the commentary give Śrīraṅgam the first place? First, the Lord has declared in the enumeration of self-manifested sites **आद्यं स्वयमिदं व्यक्तं विमानं रङ्गसंज्ञिकम्**, “first among the self-manifested shrines is the one called Raṅga.” Secondly it is cherished by numerous Āḻvārs and ācāryas. Thirdly it was especially loved by Rāmānuja, founder of the tradition, as expressed by the instruction in the *Gadya* to dwell in Śrīraṅgam until the body falls. For these reasons Raṅgavimāna is treated as particularly eminent. The opening phrase, “the temple filled with inexhaustible nectar of grace,” admits two grammatical constructions. If *ārāda* qualifies *aruḷ*, the nectar-stream of Raṅganātha's grace never dries up however many souls it benefits. If *aruḷ-amudam* describes Raṅganātha Himself as the nectar of grace, the shrine is filled with Him, and no amount of beholding, serving or enjoying Him ever brings the beholder to the point of saying “enough.” The term *āsecanaka* describes the beloved object whose vision never satiates. The quotation defining it begins at the page-break.
+
+<!-- Source PDF p. 32; printed p. 1640. -->
+The definition of *āsecanaka* is cited: **तृप्तेर्नास्त्यन्तो यस्य दर्शनात्**, “whose sight brings no end to the wish to behold.” Even repeated viewing of such a beloved object leaves the longing to look again. Calling the Lord *amudam*, nectar, indicates that the Raṅga shrine affords supreme tranquillity and freedom from fear to souls distressed by the heat of saṃsāra.
+
+“Temple given to the kings of Ayodhyā”: the Raṅga shrine was worshipped by the Ikṣvāku dynasty. A citation from the *Padma Purāṇa* relates Rāma saying to Vibhīṣaṇa, “So long as the sun and moon, and the earth, endure, reign in your kingdom. Take this supreme possession of mine,” and giving him the Raṅga shrine with the Lord whom the Ikṣvāku family worshipped. Taking the shrine, Vibhīṣaṇa proceeded towards Laṅkā. The quoted verses open **यावच्चन्द्रश्च सूर्यश्च यावत् तिष्ठति मेदिनी ...** and end **रङ्गं विमानमादाय लङ्कां प्रायाद्विभीषणः** [the intermediate line is badly corrupted in the scan]. Thus the Lord of Raṅga is presented as the family's supreme deity.
+
+In the coronation account of the *Vālmīki Rāmāyaṇa* there is also **लब्ध्वा कुलधनं राजा लङ्कां प्रायाद्विभीषणः**, “the king Vibhīṣaṇa obtained the family treasure and went to Laṅkā.” The “family treasure” is not explicitly identified there. Govindarāja and other interpreters, says the commentator, take it as the treasure of the Ikṣvāku family, namely Śrī Raṅganātha. Others, among them Maheśatīrtha, argue from a later passage of the *Uttarakāṇḍa* beginning **किञ्चान्यद्वक्तुमिच्छामि राक्षसेन्द्र महाबल ... आराधय जगन्नाथम् इक्ष्वाकुकुलदैवतम्** that the image was bestowed at the close of Rāma's avatāra, rather than at the earlier coronation; they therefore understand the “family treasure” received at the coronation as the kingship of Laṅkā. The commentator proceeds to examine that explanation rather than merely accepting it.
+
+<!-- Source PDF p. 33; printed p. 1641. -->
+He finds the alternative reading unpersuasive. Vibhīṣaṇa had been installed as king even before the army crossed the ocean; after Rāvaṇa's death he was installed again to secure the actual kingship. If Rāma is said to have bestowed the same kingship *again* at his own coronation, what answer is there to the objection that the same thing was given over and over? Further, one could not then say that Vibhīṣaṇa received no distinct gift at that ceremony.
+
+The later *Rāmāyaṇa* passage, as the commentator reads it, first commands Vibhīṣaṇa: “Regard my command as dear to you; preserve your people in righteousness. Do not neglect my instruction.” Rāma regards Vibhīṣaṇa as an intimate surrendered friend. Since the avatāra's object is the establishment of dharma, the rākṣasas require just governance, and Vibhīṣaṇa is intelligent and attached to dharma, Rāma instructs him to protect the people of Laṅkā by that rule. Although Vibhīṣaṇa cannot bear to be separated from Rāma, he should obey the Lord's order. The later exhortation **आराधय जगन्नाथम् इक्ष्वाकुकुलदैवतम् ... आराधनीयमनिशं सर्वैर्देवैः सवासवैः** commands him to worship the Lord of the world, the deity of the Ikṣvāku family, worthy of perpetual worship by all the gods with Indra. The passage says this much: by that worship Vibhīṣaṇa remains linked to Rāma and serves Him. It does not itself require the inference that the shrine was first given only at that late point. The commentator therefore rejects the reading he attributed to Maheśatīrtha.
+
+What, then, of the *Padma Purāṇa* account? Since Vālmīki's text is the principal authority for the Rāma narrative, one should not impose a contrary chronology merely through other retellings. Yet the *Padma Purāṇa* establishes the traditional identification of the Ikṣvāku family's divine Lord with Raṅganātha, even if Vālmīki does not directly name him as such. The next page draws together the descriptions of that Lord in Vālmīki's own text.
+
+<!-- Source PDF p. 34; printed p. 1642. -->
+Vālmīki uses the designations Nārāyaṇa and Jagannātha for the family deity. Rāma's instruction *ārādhaya jagannātham* refers to the Lord of the world. Elsewhere in the *Ayodhyākāṇḍa*, when Kausalyā hears that Rāma's installation as heir apparent will take place the next day, she meditates upon and worships Janārdana: **प्राणायामेन पुरुषं ध्यायमाना जनार्दनम्** (2.4.33, as cited). In another passage she performs worship of Viṣṇu for her son's well-being: **प्रभाते त्वकरोत्पूजां विष्णोः पुत्रहितैषिणी** (2.20.14 in the source). Rāma with Sītā also approaches Nārāyaṇa for worship: **सह पत्न्या विशालाक्ष्या नारायणमुपागमत्** (2.6.1 as cited). The commentator accepts that these names—Jagannātha, Janārdana, Viṣṇu and Nārāyaṇa—refer to the one worshipped as Raṅganātha. The local temple account also describes Raṅganātha as the deity worshipped by Vibhīṣaṇa. Accordingly he sees no obstacle to the traditional identification.
+
+“Temple worshipped by the incomparable hero”: Rāma's unequalled courage is praised in utterances such as **अहो वीर्यमहो दार्ढ्यं विष्णोरिव हि दृश्यते** [source wording damaged], in Hanumān's remark about no one being able to stand against him in battle, and in a claim that even with the tip of a finger he could destroy his enemies. The poet therefore calls Rāma *tōrāda taṉi-vīraṉ*, the peerless, unconquered hero, and praises the temple worshipped by that hero.
+
+“Temple that became a support to Vibhīṣaṇa, the supporter”: Rāma saw Vibhīṣaṇa as one who had helped him and was devoted to him. He instructs that Vibhīṣaṇa be consecrated over Laṅkā; he acknowledges that his own task was completed with his friend's help and that he ought to repay that aid. The *Yuddhakāṇḍa* citations beginning **विभीषणमिमं सौम्य लङ्कायामभिषेचय** are invoked in that connection. The remainder of the explanation follows.
+
+<!-- Source PDF p. 35; printed p. 1643. -->
+Vibhīṣaṇa is the *tuṇai*, ally, because of his great help. Rāma reciprocated with benefits suited to that help: Vibhīṣaṇa was acknowledged as the king of Laṅkā even before Sītā was recovered, and, in relation to the self-surrender implicit in his appeal *nivedaya*, was assured of the supreme abode. The commentator refers to Deśika's *Abhayapradānasāra* for this interpretation. Hence the temple, the shelter that Vibhīṣaṇa received, is called his *tuṇai*, supporter. Rāma's words *ārādhaya jagannātham* also show that continuing the worship of the Lord brings the highest welfare.
+
+The stanza evokes a traditional account: Raṅganātha manifested Himself with His shrine from the eternal realm in Brahmā's world; from there the shrine came to Ayodhyā and became the Ikṣvāku kings' family deity; it was worshipped by their descendant Rāma; then it passed into the custody of Vibhīṣaṇa Āḻvār; finally He came to rest in Śrīraṅgam. But why did He remain upon the island between the branches of the Kāverī and offer worship to ordinary people, instead of being carried all the way to Laṅkā? The *Raṅgamāhātmya* account answers. On the journey Vibhīṣaṇa encountered Dharmavarman, the Cola king of Nicuḷāpura, now called Uṟaiyūr. The king earnestly begged that the chariot-festival associated with the Ikṣvāku rulers be performed there also. The Lord had promised to dwell in that king's land. Meanwhile Kāverī had performed austerity with the wish to be acclaimed even above Gaṅgā. To fulfil both purposes the Lord prompted Vibhīṣaṇa to agree. Dharmavarman arranged a splendid festival for fifteen days, worshipping Raṅganātha there with great honour. At its conclusion, no effort could raise the shrine for onward travel to Laṅkā: “It could not be moved, despite every attempt,” says the local account. Vibhīṣaṇa was overcome with sorrow.
+
+<!-- Source PDF p. 36; printed p. 1644. -->
+Vibhīṣaṇa asks Raṅganātha how he can receive all other gifts yet be deprived of the very form by which he can attain liberation. The Lord consoles him with the declaration:
+
+> तवाभिमुखमेवात्र शयिष्येऽहं विभीषण।
+
+*Vibhīṣaṇa, I shall repose here facing you*—that is, facing south, towards Laṅkā. Vibhīṣaṇa meditates upon the surrender he has made and receives the Lord's further instruction that, by abandoning other karmas and relinquishing attachment to the fruits of both obligatory and permitted service, he will attain liberation. With the Lord's command he returns to Laṅkā. Because his surrender is a complete surrender and has relinquished worldly claims, there is no doubt that he will reach the highest abode when the body comes to an end.
+
+Once the Lord is pleased, nothing truly needed remains unattainable: **तस्मिन् प्रसन्ने किमिहास्त्यलभ्यम्**. If a person seeks Raṅganātha faithfully, what human end could be withheld? Of all ends the attainment of the divine Vaikuṇṭha is exceedingly hard. When this Lord, through accessibility and affable condescension (*saulabhya* and *sauśīlya*), has undertaken to bestow even Vaikuṇṭha upon the surrendered, He can grant the lesser fruits too. This is why the verse calls His temple the shrine which gathers together every difficult-to-gain benefit.
+
+A further excellence of Raṅgavimāna appears in “temple in which the first syllable of the rich Vedas resides.” The Vedas are limitless; the *praṇava*, **ॐ**, is their first syllable and is pronounced at their opening and close. The author cites **यद्वेदादौ स्वरः प्रोक्तो वेदान्ते च प्रतिष्ठितः** and **आद्यन्तु त्र्यक्षरं ब्रह्म त्रयायस्मिन् प्रतिष्ठिताः** [second citation uncertain], explaining that the shrine both has the visible shape of the praṇava and discloses its meaning. The praṇava chiefly reveals four truths about the Supreme Lord, enumerated on the next page.
+
+<!-- Source PDF p. 37; printed p. 1645. -->
+The praṇava proclaims the Supreme Lord as (1) the primal cause of all; (2) the protector of all; (3) the universal *śeṣin*, the One to whom everything belongs for service; and (4) the spouse of Śrī. Raṅgeśa resides within the Raṅgavimāna, whose exterior form resembles the *a*-element or the praṇava; the form of the shrine therefore vividly expresses these properties. Citations beginning **प्रणवाकारं वेदशृङ्गं महाद्भुतम्** and **प्रपद्ये प्रणवाकारं** are adduced in support [their fuller wording is damaged in the print]. “Temple which removes all endlessly enduring sins” means that, when a prapanna recollects the refuge taken at Raṅganātha's feet, even grave and persistent sins can be removed. A scriptural citation compares their destruction to burning: **एवं हास्य सर्वे पाप्मानः प्रदूयन्ते** [source spelling uncertain]. The same shrine therefore bears the name “the temple resplendent as Śrīraṅgam.” Its high repute is conveyed in the familiar expression **गङ्गे रङ्गमिति ब्रूयात्** and in the daily *sāttumurai* prayers for its untroubled prosperity.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+<!-- मूल पीडीएफ पृ. 30; मुद्रित पृ. 1638। -->
+**मुख्य दिव्यदेशों में श्रीरङ्गम् की प्रशंसा**
+
+अब तीन तमिळ पाशुरों से प्रपन्न के अत्यन्त प्रिय तीन महाक्षेत्रों की प्रशंसा की जाती है। उनमें सबसे पहले स्वयंव्यक्त श्रीरङ्गविमान वाले श्रीरङ्गम् का वर्णन है। श्री रामानुज का *अत्रैव श्रीरङ्गे सुखमास्व* आदेश और अनेक आळ्वाराचार्यों का उस क्षेत्र के प्रति अनुराग इसका विशेष कारण है। पहला पद्य आरम्भ होता है—
+
+> ஆராத அருளமுதம் பொதிந்த கோயில்
+> அம்புயத்தோன் அயோத்தி மன்னர்க்களித்த கோயில்
+> தோராத தனிவீரன் தொழுத கோயில்
+> துணையான வீடணற்குத் துணையான கோயில்
+> சேராத பயனெல்லாம் சேர்க்கும் கோயில்
+> செழுமறையின் முதலெழுத்துச் சேர்ந்த கோயில்
+> தீராத வினையனைத்தும் தீர்க்கும் கோயில் ...
+
+[यह मूल कन्नड-लिप्यन्तरण से पुनः स्थापित तमिळ पाठ है। पाशुर अगले पृष्ठ पर पूरा होता है।]
+
+यह मन्दिर कभी तृप्ति न देने वाले कृपामृत का धाम है। *आराद*—जितना भी मिले, फिर भी ‘पर्याप्त है’ ऐसा न लगे। *अरुळमुदम्*—कृपारूपी अमृत। *पॊदिन्त*—जिसमें वह पूर्णतः भरा अथवा प्रवाहित होता है। *कोयिल्*—भगवान् का निवास या देवालय। *अम्बुयत्तोन्*—कमलासन चतुर्मुख ब्रह्मा; उनके द्वारा *अयोत्ति मन्नर्गळ्*, अर्थात् अयोध्या के राजाओं को प्रदत्त मन्दिर। *तोराद तनिवीरन्*—अजेय, अद्वितीय पराक्रमी श्रीराम; उनके द्वारा पूजित देवालय। *तुणैयान वीडणर्क्कु तुणैयान्*—श्रीराम के सहयोगी विभीषण का सहायक बना हुआ मन्दिर, अर्थात् संसारभय को मिटाने का आधार। *शेराद पयनेल्लाम् शेर्क्कुम्*—दुर्लभ चारों पुरुषार्थों को भी प्राप्त कराने वाला देवालय। *शेळुमरै*—समृद्ध तथा अनन्त वेद; *मुदलेळुत्तु*—उनका पहला अक्षर, प्रणव; *शेर्न्द कोयिल्*—जहाँ वह प्रणव प्रतिष्ठित है। शेष पदों का अर्थ अगले पृष्ठ पर दिया गया है।
+
+<!-- मूल पीडीएफ पृ. 31; मुद्रित पृ. 1639। -->
+पिछले पृष्ठ के तमिळ पाशुर का अन्त है—
+
+> தீராத வினையனைத்தும் தீர்க்கும் கோயில்
+> திருவரங்கமெனத் திகழும் கோயில் தானே॥
+
+अर्थ—जिन पापों का दूसरे उपायों से निवारण नहीं होता, उन सबको दूर करने वाला, श्रीरङ्गम् नाम से प्रकाशित वही दिव्यमन्दिर है। *तीराद विनै*—प्रायश्चित्त अथवा कर्मफल भोग से भी दूर करना कठिन ऐसे पाप। *अनैत्तुम्*—सब। *तीर्क्कुम् कोयिल्*—उन सबका विनाश करने वाला देवालय। *तिरुवरङ्गम् एनत्तिगळुम्*—श्रीरङ्गम् नाम से विख्यात होकर प्रकाशित।
+</details>
+
 </details>
 
 ### वेङ्कटगिरिः
@@ -4149,6 +5292,11 @@ La montaña que **asegura** todos los placeres de Paramapada (la región de oro 
 La montaña anhela los Suris eternos y la gente de esta tierra -  
 Esa montaña **es** solo la montaña **descrita** en los Vedas  
 y **famosa** como las colinas de Venkata.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+वह पर्वत जो हमें श्रीकृष्ण के दोनों चरणों का दर्शन कराता है, वह पर्वत जहाँ दुष्ट पापी अपने पुण्य तथा पाप—दोनों से मुक्त हो जाते हैं, वह पर्वत जो वस्तुतः मोक्ष-स्वरूप होने के कारण विख्यात है, वह पर्वत जिस पर स्वच्छ जल वाली पवित्र धाराएँ बहती हैं, वह पर्वत जो समस्त धर्मकर्मों के आवास के रूप में प्रशंसित है, वह पर्वत जो परमपद (देदीप्यमान स्वर्ण के लोक) के समस्त भोग प्राप्त कराता है, वह पर्वत जिसकी अभिलाषा नित्यसूरि तथा इस पृथ्वी के जन करते हैं—वह पर्वत केवल वही पर्वत है जो वेदों में वर्णित है और वेंकट पर्वत के नाम से प्रसिद्ध है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4392,6 +5540,51 @@ y **famosa** como las colinas de Venkata.
 मऱ्ऱ विरिवुम् अङ्गे काण्ग, इऩि वेदात्मावायिरुक्किऩ्ऱ गरुडऩे मलैयागविरुप्पदाल् गरुडाचलमॆऩ्ऱु इदऱ्कुप् पॆयरुण्डु; अदऩालुम् वेदवॆऱ्पागिऱदु.  
 मुऩ् पाट्टिले ओर् अडियाल् कोयिलै युद्देशित्तु कोयिल् ऎऩ्गिऱ
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Introduction to the next hymn.** The inherited devotional interpretation treats Raṅganātha as especially associated with Rāma, Śrīnivāsa with Kṛṣṇa, and Varadarāja with both. Accordingly, after singing of Raṅganātha, Deśika's next stanza praises the Lord of Veṅkaṭādri; the subsequent stanza will praise the Lord of Hastigiri.
+
+<!-- Source PDF p. 38; printed p. 1646. -->
+**A hymn to Veṅkaṭādri**
+
+The Tamil hymn describes the mountain which reveals Kṛṣṇa's feet and brings release:
+
+> கண்ணன் அடியிணை எமக்குக் காட்டும் வெற்பு
+> கடுவினையர் இருவினையும் கடியும் வெற்பு
+> திண்ணம் இது வீடென்னத் திகழும் வெற்பு
+> தெளிந்த பெரும் தீர்த்தங்கள் செறிந்த வெற்பு
+> புண்ணியத்தின் புகலிதெனப் புகழும் வெற்பு
+> பொன்னுலகில் போகமெல்லாம் புணர்க்கும் வெற்பு
+> விண்ணவரும் மண்ணவரும் விரும்பும் வெற்பு
+> வேங்கட வெற்பென விளங்கும் வேத வெற்பே॥
+
+*[Tamil text reconstructed from Kannada transliteration; especially the last pāda should be checked against a Tamil edition.]*
+
+*The hill that reveals to us the pair of Kṛṣṇa's feet; that removes the twofold karma of those afflicted by grievous sin; that shines so that one says with certainty, “This is liberation itself!”; where great clear and sacred waters gather; praised as a refuge for merit; giving access to all the enjoyment of the golden world; loved by both the heavenly and earthly inhabitants; the renowned Veṅkaṭa hill, praised in the Veda.*
+
+The commentary gives a word-by-word interpretation. *Kaṇṇan*, Kṛṣṇa, manifests here as Śrīnivāsa; *aḍi-iṇai* is His pair of lotus feet; *emakku*, to us who are so insignificant compared with Him; *kāṭṭum*, showing directly; and *veṟpu*, the mountain. One construction says that Śrīnivāsa Himself shows His own feet by the gesture of His right hand, indicating those feet as both the supreme means and the supreme goal. *Kaḍuviṉaiyar* are people burdened by cruel offences; *iruviṉai* are the twofold stocks of karmic merit and demerit; *kaḍiyum* means that the mountain cuts them off. One earlier teacher is cited as glossing *iruviṉai* with particular emphasis on a great accumulation of sins. *Tiṇṇam* means certainly; *idu vīḍeṉṉa* “one may say this is Vaikuṇṭha”; *tikaḻum* it shines; *teḷinda perum tīrttaṅgaḷ* are the excellent pure springs and pools, such as Ākāśagaṅgā, Pāpanāśinī and the Pāṇḍava tīrthas; *ceṟinda* means gathered abundantly. *Puṇṇiyattiṉ pugal* describes it as a refuge of blessedness. *Poṉ-ulagu* is the golden or resplendent supreme abode; *pōgam ellām puṇarkkum* means making available its fullness of bliss. *Viṇṇavar* are the heavenly beings, *maṇṇavar* earthly people, and *virumbum* loved and sought by both. The stanza concludes by celebrating the renowned mountain Śrī Veṅkaṭādri.
+
+<!-- Source PDF p. 39; printed p. 1647 [scan numeral broken]. -->
+**Purport.** The hill's renown is already established; the stanza now says why it is an appropriate residence. *Kaṇṇan aḍi-iṇai emakku kāṭṭum veṟpu* permits two readings. It may denote the mountain showing Kṛṣṇa's feet as a rescuer to us who are sinking in saṃsāra. Or it may refer to Śrīnivāsa, Kṛṣṇa Himself, instructing devotees not to fear or grieve but to take His two feet alone as their means and end, and pointing down to them through His hand in the *abhaya* gesture. The mountain is thus the place of the Lord's gracious public teaching.
+
+*Kaḍuviṉaiyar iruviṉaiyum kaḍiyum* teaches that even among offenders the mountain gives occasion for release from merit and demerit alike. Deśika's *Dayāśataka* 37 addresses the Lord's compassion at Vṛṣagiri: those who, though defiled by many faults, come to live near the hill even under an ordinary pretext—such as securing bodily maintenance—may gradually obtain penitence through His grace and have their faults remedied. For an aspirant to the final state, meritorious karma itself can obstruct release as surely as sinful karma, since both bind the self to their respective fruits. The cited śruti **पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति** teaches the discarding of both. Residence is not necessarily limited to an incidental pretext: the prapanna who deliberately meditates upon the Lord has even greater reason for confidence. The scriptural claim about the protection of Viṣṇu's weapons opens the next page.
+
+<!-- Source PDF p. 40; printed p. 1648. -->
+The *Viṣṇudharma* is cited: **तानि कृष्णस्य चक्रादीन्यायुधानि ... रक्षन्ति सकलापद्भ्यः**, “Kṛṣṇa's weapons, beginning with the discus, protect from every peril.” The greatest peril for the embodied soul is saṃsāra; other perils spring from it. Śrīnivāsa's weapons protect from all these. Even someone who initially takes residence at the sacred hill on an ordinary pretext may, in time, develop sincere devotion. Nammāḻvār calls the Lord of Tiruveṅkaṭam the medicine that dispels the severe karmic disorders and their attendant suffering, in the line **செடியார் வினைகள் தீர்மருந்தே திருவேங்கடத்தெம்பெருமானே** [Tamil wording partially restored from the Kannada transcription; cf. *Tiruvāymoḻi* 6.10.7].
+
+*Tiṇṇam idu vīḍeṉṉa tikaḻum veṟpu*: this mountain shines like Vaikuṇṭha manifest on earth, because the experiences sought in the transcendent realm can be found here—exclusive enjoyment of the Supreme Lord and the service which gives Him pleasure. It is therefore called a *bhū-Vaikuṇṭha*. A further verse pictures Śrīnivāsa on Añjanādri revealing, with His auspicious hand, “this is Vaikuṇṭha,” even to celestial beings and asuras; it describes the primal cosmic Lord bearing Lakṣmī upon His chest [Sanskrit original damaged in the source]. Just as Śrī's Lord is attended there by the eternally liberated ones, so He is served by them here. Nammāḻvār's verses to Tiruveṅkaṭam call Him the Lord of the celestials and of the *nityasūris*, describe the immortal host standing in praise of Him, and call Him the Lord of Veṅkaṭam whom the great companies of the immortals desire to worship. The commentator points particularly to the tenth decad of the sixth centum of the *Tiruvāymoḻi*. The discussion continues on the next page.
+
+<!-- Source PDF p. 41; printed p. 1649. -->
+The mountain is praised as one where all enjoyments of the golden world are obtained and as a mountain sought both by dwellers in heaven and by human beings. “A mountain where clear and abundant holy waters gather” refers to its tīrthas. Near Śrīnivāsa's abode flows the concealed Ākāśagaṅgā; Pāpanāśinī descends as a rapid waterfall. Each day clear water from Ākāśagaṅgā is brought in a silver vessel for the Lord's bathing. The water is pure as the mind of a virtuous man, as the cited sage's saying describes it. The further designation, “mountain where abundant holy waters gather,” also indicates the people who assemble there: those without children, those deprived of sight, the ill, and others afflicted in many ways seek Śrīnivāsa, receive what they requested, and return even from far away in gratitude to worship and perform service. Attaining peace of mind, they go back to their own homes, declaring this Lord the giver of every good. The mountain is thus a refuge for welfare of every kind. Dharma which accomplishes the highest good is called **वैष्णवं धर्मं सनातनम्**, the eternal Vaiṣṇava dharma. Śrīnivāsa, who embodies that dharma, dwells here: **वैकुण्ठं परमं मुक्त्वा स्वामिपुष्करिणीतटे रमया सह मोदते**—“Leaving supreme Vaikuṇṭha, He delights on the bank of Svāmipuṣkariṇī with Ramā.” “Leaving” does not imply that He has ceased to dwell in Vaikuṇṭha. This is the mountain praised in the Veda in the words beginning **अरायि काणे विकटे गिरिं गच्छ सदाश्वे** [the transmitted citation is damaged]; hence it is described as the hill extolled by the Vedas.
+
+<!-- Source PDF p. 42; printed p. 1650. -->
+The foregoing reveals that Tirumala too is a worthy residence for a prapanna. The next stanza establishes that Kāñcī, beloved of the Lord and His devotees, is equally a place where he may live. The deity dwelling there is understood in the form of both Rāma and Kṛṣṇa. The first half of the Tamil stanza praises Hastigiri as the dwelling of Rāma, the latter half as the dwelling of Kṛṣṇa:
+
+> உத்தம அமர்த்தலம் அமைத்ததோர் எழில் தனு உயர்த்த கணையால்
+> அத்திரவரக்கன் முடி பத்தும் ஒரு கொத்தென உதிர்த்த திறலோன் ...
+</details>
+
 </details>
 
 ### हस्ति-गिरिः
@@ -4466,6 +5659,11 @@ Este hastigiri **corta** los pecados de los devotos
 **No dejando rastro** de ellos atrás.  
 Lo **hace**, por sí mismo, la **obra** del chakra del Señor  
 y **deja que este** último **permanezca** como un mero adorno a su mano.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+हस्तिगिरि (काञ्चीपुरम्), जहाँ श्रीराम निवास करते हैं, जिन्होंने अपने पराक्रम से और महासंग्राम में अपने सुन्दर धनुष से छोड़े गए अपने बाण से, अस्त्रों के प्रयोग में समर्थ उस राक्षस के दस मस्तकों के समूह को गिरा दिया; और जहाँ श्रीकृष्ण भी निवास करते हैं, जो मनुष्य के महान् मित्र हैं, जिन्होंने प्रचुर दही को, जिसमें मथानी दबाई गई थी, मथने के पश्चात् यशोदा द्वारा रखे गए उभरते हुए (ताजे) मक्खन को खाया—यह हस्तिगिरि भक्तों के पापों को इस प्रकार काट देता है कि उनका कोई चिह्न पीछे नहीं रहता। यह स्वयं ही भगवान् के चक्र का कार्य कर देता है और चक्र को उनके हाथ के मात्र आभूषण के रूप में रहने देता है।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4761,6 +5959,38 @@ y **deja que este** último **permanezca** como un mero adorno a su mano.
 अप्पॆरुमाऩुक्कु अलङ्गारमे यागुम्.  
 उत्तम
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+[The joined Tamil wording is restored from Kannada-script transliteration; compare the next page.] *Uttama amar* is the unsurpassable battle between Rāma and Rāvaṇa. The familiar expression **रामरावणयोर्युद्धं रामरावणयोरिव** says that their combat could be compared only with itself: there is no other example. *Talam* is the field of battle; *amaitta ... eḻil taṉu* indicates the singular, resplendent bow, suitably prepared and set in use; *uyartta kaṇaiyāl* means “by the arrow mounted upon it.” The opponent Rāvaṇa, furnished with potent weapons, had claimed **द्विधा भज्येयमेवं वा न नमेयं कथंचन**—that he might be cut in two but would never bend to anyone. Rāma, by his arrow, cast down all ten of that Rāvaṇa's heads like one bunch falling to the earth. If the source is read as *aruḷōṉ*, it emphasizes the compassion of Rāma, who by destroying the wicked accomplished the world's good. The hymn then turns to His Kṛṣṇa-incarnation: *mattu-uṟu mikutta tayir* refers to the thick, plentiful curd vigorously churned with a churning-stick, and the next expressions refer to the butter that results from it.
+
+<!-- Source PDF p. 43; printed p. 1651. -->
+The stanza continues:
+
+> மத்து உறு மிகுத்த தயிர் மொய்த்த வெண்ணெய் வைத்தது உண்ணும் அத்தே
+> அத்திகிரி பத்தர் வினை தொத்தற அறுக்கும் அணி அத்திகிரியே॥
+
+[Tamil restoration uncertain at the opening; the Kannada copy clearly gives the sense of butter, Hastigiri and the discus.] When abundant thick curd has been churned well, butter collects. Yaśodā and the other cowherd women put it away, but Kṛṣṇa, the perfect Lord, eats that very butter. Hastigiri at Kāñcī, where Śrī Varadarāja resides, is the abode of Him who appeared both as Rāma and as Kṛṣṇa. The word *pattar* refers to devotees who have sought Him; *viṉai* to their sins; the mountain cuts off these sins so entirely that they have no remaining connection with the devotees. Since Hastigiri itself accomplishes the removal of the devotee's hostile sins, the Lord's divine discus (*āḻi/cakra*) is, as it were, merely an ornament (*aṇi*) on Him. The point is not that Sudarśana is powerless, but that Hastigiri's gracious power already performs what the weapon ordinarily would accomplish.
+
+**Purport.** Rāma's war with Rāvaṇa is named *uttama amar*, for it was fearful, awe-inspiring and beyond comparison. One says “the sky is like the sky; the sea is like the sea” because those have no sufficient comparison. In just that fashion, “Rāma's and Rāvaṇa's battle is like Rāma's and Rāvaṇa's battle.” The shining, unmatched bow carried there is the *eḻil taṉu* of the verse. Its history follows.
+
+<!-- Source PDF p. 44; printed p. 1652. -->
+Formerly Viśvakarman fashioned two bows to test the supremacy of Viṣṇu and Rudra for the gods. Viṣṇu's power rendered Śiva's bow powerless, as the citation states: **जृम्भितं तद्धनुः शैवं विष्णुपराक्रमैः। अधिकं मेनिरे विष्णुं देवाः सर्षिगणास्तदा॥**—“The Śaiva bow was made to slacken through Viṣṇu's power; the gods and the seers then regarded Viṣṇu as superior.” Rudra gave his bow to King Devarāta of Videha. Viṣṇu deposited His bow at the hermitage of Ṛcīka. In Janaka's hall Rāma, who was an avatāra of Viṣṇu Himself, broke the Śaiva bow with ease and married Sītā. The Vaiṣṇava bow passed from Ṛcīka through his son Jamadagni to his grandson Paraśurāma. Hearing that Rāma had broken Śiva's bow, Paraśurāma challenged him. He offered Rāma the Vaiṣṇava bow and an arrow, declaring that he would regard him as fit for single combat if he could string the bow and shoot. Rāma immediately bent and strung it and mounted the arrow. Seeing this, Paraśurāma surrendered that bow and his arrows to Rāma and went to Mount Mahendra, bringing his avatāra to its close. Rāma afterwards entrusted the bow to Varuṇa; through Indra it came into Agastya's possession. That sage bestowed it upon Rāma, saying **इदं दिव्यं महच्चापं हेमरत्नविभूषितम्। वैष्णवं पुरुषव्याघ्र निर्मितं विश्वकर्मणा॥**—“Here is the great divine Vaiṣṇava bow adorned with gold and gems, O tiger among men, fashioned by Viśvakarman.” He also gave Rāma a supreme Brahmā-given arrow and a sword. This celebrated bow was the one with which Rāvaṇa was slain. Thus it is rightly called an exceptionally radiant bow. Prompted by Mātali, Rāma used Agastya's dazzling arrow, cited as **ब्रह्मदत्तं महाबाणम् अमोघं युधि वीर्यवत्** [exact ending uncertain in the copy].
+
+<!-- Source PDF p. 45; printed p. 1653. -->
+It was with that missile that Rāma accomplished Rāvaṇa's death. Nor was Rāvaṇa an ordinary adversary: he had immense strength and command of astras and weapons. The compound *attira-varakkaṉ* marks his power in arms. When Rāvaṇa hurled his eight-belled spear at Vibhīṣaṇa, Lakṣmaṇa, fearing for Vibhīṣaṇa, interposed himself. His arrows failed to strike down the spear; it pierced his chest and left him unconscious. Such was Rāvaṇa's weapon-power. Against this foe Rāma cast down the ten heads as a single cluster, revealing extraordinary heroism. The Kāñcī Lord is praised as that very Rāma.
+
+The hymn then adores Him as Kṛṣṇa. Yaśodā and other cowherd women churned butter from the thick curd, and to keep Kṛṣṇa from it set it up beyond his reach. Nevertheless he ate it, accompanied by his friends. The commentator recalls Kureśa's thirty-eighth verse of the *Atimānuṣastava*, which asks Kṛṣṇa: “Although your own house had abundant milk, curd and butter, why did you steal them from neighbouring houses? Having eaten, why did you break the pots containing what remained, before the women's eyes? Why did you cover yourself in milk and butter and become the object of their laughter?” The scan preserves the beginning **सत्येन गव्यनिवहे निजधाम्नि भूम्ना ...** and an ending **... गोपीजनस्य परिहासपदं ...** [middle words corrupt]. That apparently childish theft displays how freely the Supreme Lord comes among those who rely on Him—His *saulabhya*, *sauśīlya* and *vātsalya*. As Rāma He protected those taking refuge and destroyed their adversaries; as Kṛṣṇa He revealed unusual intimacy and love towards His devotees.
+
+<!-- Source PDF p. 46; printed p. 1654. -->
+In both avatāras He made the protection of those who surrender His firm purpose. Rāma declares **सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम॥**—“To one who has surrendered even once, saying ‘I am Yours,’ I grant freedom from fear from all beings: this is my vow.” Kṛṣṇa declares **मामेकं शरणं व्रज। अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥**—“Seek refuge in Me alone. I shall free you from all sins; do not grieve.” By His *sauśīlya*, accessibility, affection and mercy He saved, among others, the vulture, monkey, crow and rākṣasa, and the cowherd women, Akrūra, Uddhava and the garland-maker. He is therefore called the supremely trustworthy friend, *attaṉ*. Rāma is **रामो द्विर्नाभिभाषते**, one who does not speak twice: His utterance never fails. Kṛṣṇa likewise assures Draupadī that the sky might fall, earth split, Himālaya shatter and the ocean dry up, but His word would never prove vain: **द्यौः पतेत् पृथिवी शीर्येत् ... न मे मोघं वचो भवेत्** [middle portion damaged]. Rāma tells Sītā **अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम्। न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः॥**—“I would relinquish life, you, Sītā, and Lakṣmaṇa, but not break my pledge, especially one made to Brahmins.” His pledge to surrendered persons is thus inviolate. Since Hastigiri is the dwelling of such a trustworthy protector, it is a fitting place for a prapanna. There is also no fear that living there will expose him to newly accumulated deliberate sin: Hastigiri destroys the sins of those who worship. [The last lines of this page are badly damaged and continue on the next.]
+
+<!-- Source PDF p. 47; printed p. 1655. -->
+In the *Sudarśanāṣṭaka* the discus is praised as **निखिलदुष्कर्मकर्शन** [orthography uncertain], “the remover of all evil deeds.” But at Hastigiri the mountain itself fulfils that task, so that the discus held in the Lord's hand is poetically described as an ornament. By these three Tamil hymns the glories of Śrīraṅgam, Tirumala and Kāñcī have been shown, and these three are recommended as principal residences for the surrendered person.
+
+A second consideration is concealed in this threefold arrangement. The prapanna continually savours meditation upon the Lord's lotus feet, and the *rahasya-traya*, the three sacred secrets, are of special importance to him. These three shrines are expounded as bearing the meaning of those three mantras. (1) The Śrīraṅgam stanza: expressions about the first, richly endowed syllable convey the meaning of the *praṇava* in the *mūlamantra*; that about removing all sins signifies the whole meaning of *namaḥ*; the temple as support to Vibhīṣaṇa gives the import of *namaḥ* as complete dependence; the inexhaustible grace conveys the *Nārāyaṇa* word; and the temple worshipped by the Lord's servant conveys the dative ending, service for His sake. [The precise segmentation of two damaged expressions remains uncertain.] (2) In the Tirumala stanza, “the mountain praised as refuge of the meritorious” brings out the first member of the *dvaya*; “the mountain joining [its people] to the golden world” indicates its second member. (3) The Hastigiri stanza describes the compassionate Rāma removing the harm created by the senses, tenfold like Rāvaṇa's heads, and addresses devotees whose sins He cuts away. Thus it conveys **अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि** and **मामेकं शरणं व्रज**, the Lord's promise and command in the *caramaśloka*.
+</details>
+
 </details>
 
 ## उपसंहारः
@@ -4799,6 +6029,11 @@ que **anhelan** el mundo anterior (Paramapada)
 que es la famosa residencia de Nārāyaṇa, el Señor de Lakṣmī, nacido del loto **lleno** de miel (polen) -  
 Ese lugar **es** tan sagrado como el Himalaya **rodeado** de bosques,  
 El Gaṅga, el Cauvery, el Mar, las Ciudades Sagradas (como Ayodhya, Mathura, Kasi y Kanchi) y Śrī Vaikuntha, todo en uno.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+पृथ्वी पर वह स्थान जहाँ भगवान् के वे भक्त निवास करते हैं, जो उस ऊर्ध्व लोक (परमपद) की अभिलाषा करते हैं जो मधु (पराग) से परिपूर्ण कमल में उत्पन्न लक्ष्मीपति नारायण का विख्यात धाम है—वह स्थान उतना ही पवित्र है जितने वनों से घिरा हिमालय, गंगा, कावेरी, समुद्र, अयोध्या, मथुरा, काशी तथा काञ्ची जैसी पवित्र नगरियाँ, और श्रीवैकुण्ठ—ये सब एक साथ मिलकर।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4970,6 +6205,28 @@ El Gaṅga, el Cauvery, el Mar, las Ciudades Sagradas (como Ayodhya, Mathura, Ka
 इप्पडिप्पट्ट परमैगान्दि सिऱ्सिल समयङ्गळिल् पॆरिय क्षेत्रङ्गळिलुम् इरामलिरुक्कलाम्.  
 पासुरत्तिऩ् पॊरुळावदु—तेऩ् आर् मगरन्दम् निऱैन्द कमलम्—तामरैप्पूविल् वसिक्कुम् तिरुमगळ्—पॆरिय पिराट्टियारुक्कु नादऩ्—प्रियऩाऩ परवासुदेवऩ् तिगऴ्न्दु उऱैयुम्—सर्वोत् कृष्टऩाग विळङ्गिक् कॊण्डु वासम् सॆय्युम् वाऩ् नाडु—परमपदमॆऩ्गिऱ मेल् उलगै, उगन्दवर्—परम प्राप्यमाग अपेक्षित्तिरुक्कुम् परमैगान्दिगळ् वैयत्तु—पूमियिल् इरुप्पिडम्—वसिक्कुमिडमाऩ, तरुमम्—निवृत्ति धर्मङ्गळुक्कुरिय
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 48; printed p. 1656. -->
+Kṛṣṇa's charioteering promise to Arjuna is an unfailing word, just as Rāma's own solemn pledge **सकृदेव प्रपन्नाय ...** is traditionally treated as the Rāma-*caramaśloka*. This explains the description of the Hastigiri Lord as the Lord of supreme fidelity to His speech. The three hymns establish that the main sites frequented by God and His servants are suitable places to spend one's life after surrender. But if a person cannot dwell in any of them because of the demands of bodily maintenance, what then? The author gathers the chapter's whole teaching into another Tamil verse: the place where a supremely wise and single-minded Bhagavata dwells should be considered the gathering place of every sacred river and site. As the citations put it, **वसन्ति वैष्णवा यत्र तत्र सन्निहितो हरिः**—“Where Vaiṣṇavas reside, Hari is present”; and **निरपेक्षं मुनिं शान्तं निर्वैरं समदर्शिनम्। अनुव्रजाम्यहं नित्यं पूयेयेत्यङ्घ्रिरेणुभिः॥**—“I continually follow the unselfish, peaceful sage, free of enmity and equal in vision, so that I may be purified by the dust of his feet.”
+
+The next Tamil stanza begins with *tēṉ-ār kamalat tirumakaḷ nātaṉ*, “the Lord of Śrī, who was born upon a lotus overflowing with nectar.” Its opening designates Lakṣmī as the lotus-born woman, the supreme among women, and God as Her consort. [The other opening words are legible only in fragments in the printed Kannada transliteration; the stanza's concluding half is treated on the next page.]
+
+<!-- Source PDF p. 49; printed p. 1657. -->
+The final part of the Tamil verse names the great places:
+
+> ... கானறியும் கங்கையும் காவிரியும் கடலும்
+> நானா நகரும் நாகமும் கூடிய நன்னிலமே॥
+
+[Reconstructed Tamil: the Kannada reading of the first words, particularly *kāṉ-aṟiyum*, is uncertain.] The Lord, consort of Śrī, shines in His eternal abode, the luminous *paramapada*. *Tikaḻntu* may alternatively qualify the heaven as self-luminous. *Uṟaiyum* means that He dwells there permanently. The persons delighting in that world without hankering after other ends seek the Lord's service alone. Wherever such exalted devotees dwell on earth, that place is to be accounted a noble region assembling in itself the benefits of the renowned sacred regions: the wooded Himālaya and Badarikāśrama, Gaṅgā and its sanctified banks—Haridvāra, Prayāga, Kāśī and others—the Kāverī and the holy places on its banks, including Śrīraṅgam and Śrīraṅgapaṭṭana, the seaside tīrthas of Darbhaśayana, Janārdana and Setu, and many cities, including Avantī, Mathurā and Māyā. Even *nāka*, the supreme divine abode, is said to be there. The expression “wooded” is construed by some commentators with Himālaya alone, but it may also qualify these other regions insofar as they are all places sustaining the dharmas prescribed by scripture. In this sense the home of a distinguished Bhagavata is the excellent site in which all such places are gathered.
+
+<!-- Source PDF p. 50; printed p. 1658. -->
+**Purport.** Best is the region where devotion to God and a multitude of Bhagavatas coexist. If that cannot be attained, one should live where at least one person shines with the qualities of a true devotee. Contact with such a saint cleanses sin, as in the sayings **दर्शनेन साधवः** and **अघं विधुन्वन्ति मुहूर्तसेवया** [first citation incomplete in print]. The benefits of bathing in sea, Gaṅgā and Kāverī, or residing in celebrated cities and shrines, may be had there too.
+
+*Tēṉ-ār kamalat tirumakaḷ* portrays Lakṣmī as springing from a nectar-filled lotus and therefore endowed with tenderness, beauty and the very embodiment of divine grace. She is not disposed to harshness against those who seek Her. Such persons' prayers need not remain unfulfilled. As the mediating *puruṣakāra*, She moves the Lord to protect even where He would otherwise act as disciplinarian and punish. The designation “Lord of Śrī” also indicates that She remains inseparably with Him in supreme Vaikuṇṭha. The expression therefore intimates the meaning of the *Śrīmat* element in the latter half of the *dvaya*. The noble devotees dwelling in the earthly abode of that Lord are precisely those who delight in His service alone; their dwelling becomes the meeting point of all holy sites and the eternal realm. The *Abhītistava* similarly describes such an abode as **तदक्षयतपोवनं तव च राजधानी स्थिरा ...**, an enduring hermitage, the Lord's permanent capital, a seat of blessed enjoyment, and the fortified abode of noble deeds. By naming Vaikuṇṭha, the verse also points forward to the subsequent chapter, which will describe departure towards the final end.
+</details>
+
 </details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -5167,6 +6424,30 @@ que **se deleitan** en la Ambrosia de las historias relacionadas con Bhagavān (
 
 इति श्री मद्रहस्यत्रय सारदल्लि “स्थानविशेषाधिकारक्कॆ” “सारचंद्रिका” व्याख्यानवु समाप्त.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+<!-- Source PDF p. 51; printed p. 1659. -->
+Prahlāda's Lord Narahari tells him, in a *Bhāgavata* verse beginning **यत्र यत्र च मद्भक्ताः प्रशान्ताः समदर्शिनः ...** (7.10 in the source), that wherever his devotees dwell—people who have mastered inner and outer faculties, regard all things equally because they are pervaded by God, do good to others, and abide in devotion to the teacher and in knowledge—they sanctify the place. Even those born in lands otherwise deemed ritually alien are holy through this devotion. The introduction recapitulates the chapter: a person who has completed surrender should, until the body ends, seek a place beloved by the Lord and His devotees. Where that cannot be found, living beside even one exalted Bhagavata and gaining his pleasure is equal in benefit to life among all sacred places. This has been stated positively in the initial verse: the sages call holy those places generally suited to the Lord's devotees. The closing verse now states the converse. However famous a place once was for the Lord's residence and the esteem of the ancient seers, if it is no longer dear to people who relish the nectar of Vaikuṇṭha's stories, it is not automatically fit as a residence. *Vaikuṇṭha-kathā-sudhārasa-bhujām* means those who drink as nectar the stories of Śrīman Nārāyaṇa's divine actions; *cētase* refers to their minds. Their actual delight, not a place's reputation alone, is the touchstone.
+
+<!-- Source PDF p. 52; printed p. 1660. -->
+The chapter's verse reads, with uncertain words supplied from the explanatory prose:
+
+> सा काशीति न चाकशीति भुवि सायोध्येति नाध्यास्यते।
+> सावन्तीति न कल्मषादवति साकाञ्चीति नोदञ्चति।
+> धत्ते सा मथुरेति नोत्तमधुरं मान्या हि नान्या पुरी।
+> या वैकुण्ठकथासुधारसभुजां रोचेत नो चेतसे॥ ४३॥
+
+“That city which does not please the minds of those who drink the nectar of Vaikuṇṭha's stories shines no more merely because it is called Kāśī; is not made a dwelling merely by the name Ayodhyā; does not protect from stain merely by being called Avantī; does not rise in distinction merely by being called Kāñcī; does not bear supreme sweetness [or the highest burden] merely by the name Mathurā; and no other city is held worthy merely by reputation.”
+
+The commentary explains each word-play. Kāśī's famous name and the Gaṅgā baths available there cannot alone render a place luminous where the devotees do not rejoice to reside. Ayodhyā, Rāma's birthplace, literally an “unconquerable” city, does not by that name alone become a desirable residence for the surrendered. Even Avantī, although famed in former days, cannot by its name alone protect one from sin. Kāñcī, made illustrious by Varadarāja's presence, derives living importance also from its festivals, the worship dear to the Bhagavatas, Vedic chant and the chanting of the Tamil Veda. Without the devotees' affection, mere possession of a shrine is not the whole criterion of eminence. Nor does the name of Mathurā, Kṛṣṇa's birthplace, by itself secure supreme sweetness or the burden of guiding to Vaikuṇṭha. Māyā and every other celebrated city are judged in like fashion. The central consideration is where the Lord's devotees themselves rejoice to live.
+
+<!-- Source PDF p. 53; printed p. 1661. -->
+Scripture lists Śrīmuṣṇam, Veṅkaṭādri, Śālagrāma, Naimiṣāraṇya, Totādri, Puṣkara, Badarikāśrama and the seven liberation-bestowing cities—Ayodhyā, Mathurā, Māyā, Kāśī, Kāñcī, Avantī and Dvārakā. Such places have indeed been celebrated. The opening of the chapter explained that their fame arose because they were dear to the Lord's devotees. The last verse clarifies that an old reputation does not settle the present question of residence: should those places cease to enjoy the esteem and company of exalted Bhagavatas, a prapanna need not choose them merely for their names. The presence of a single nominal Vaiṣṇava does not make an entire city suitable; proximity to an outstanding devotee whom one can serve and please does. Those here called the drinkers of the nectar of Vaikuṇṭha's stories find the Lord's divine acts inexhaustible, as the *Bhāgavata* saying **को नाम तृप्येद् रसवित् कथायां ...** suggests. Nor is the term confined to successful hearing. It also signifies the right occupation of all the senses: **मनः कृष्णपदारविन्दयोर्वचांसि वैकुण्ठगुणानुवर्णने**—the mind at Kṛṣṇa's lotus feet and words in describing Vaikuṇṭha's virtues; hands in worship; eyes in contemplating the Lord's icon and shrine; the nose in enjoying the fragrance of tulasī laid upon His feet; the feet in walking to His temple; the head in bowing at His feet. The remainder of the enumeration and its concluding qualification appear on the next page.
+
+<!-- Source PDF p. 54; printed p. 1662. -->
+Such saints have made every bodily faculty fruitful through devotion. For the eyes the author recalls **मुकुन्दलिङ्गालयदर्शने दृशौ**—sight devoted to Mukunda's form and temple; for the feet **पादौ हरेः क्षेत्रपदानुसर्पणे**; for the head **शिरो हृषीकेशपदाभिवन्दने**. A place famous by name but not attractive to persons of this kind is not by that fact alone the ideal home for a prapanna. An objection may be made: suppose a person who has duly surrendered must earn a living in an obscure village, unable to dwell either in a great Vaiṣṇava settlement or near an exalted devotee. Does liberation then become doubtful? No. The promise of liberation given by surrender is not withdrawn. But such a place supplies little help for avoiding deliberate later sins or developing knowledge. Consequently, as far as possible, the prapanna ought to make an effort to live in the sort of place set out above. Here ends the Kannada explanation and purport entitled **Ācārya-hṛdayānveṣiṇī**, by Tirunārāyaṇapuram Vijayarāghava Śarma, of the nineteenth chapter, **Sthāna-viśeṣādhikāra**, of *Śrīmad Rahasyatrayasāra*. **श्रीमते श्रीनिवासमहादेशिकाय नमः**—Homage to Śrīnivāsa Mahādeśika.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5179,6 +6460,11 @@ que **se deleitan** en la Ambrosia de las historias relacionadas con Bhagavān (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जो स्थान भगवान् की कथाओं के अमृत का आस्वादन करने वालों के मन को प्रिय नहीं है—वह स्थान जगत् में केवल इसलिए देदीप्यमान नहीं होता कि वह 'काशी' कहलाता है; वह केवल इसलिए निवास के योग्य नहीं हो जाता कि वह 'अयोध्या' कहलाता है; वह हमें हमारे पापों से केवल इसलिए नहीं बचाता कि वह 'अवन्ती' कहलाता है; 'काञ्ची' अपने नाम के कारण उत्कृष्ट नहीं है; और न 'मधुरा' केवल इसलिए उत्कर्ष का स्थान मानी जाती है कि वह 'मधुरा' कहलाती है। इसी प्रकार अन्य नगरियाँ भी केवल अपने नामों के कारण योग्य नहीं हो जातीं, यदि वे उन जनों को प्रिय न हों जो भगवद्-विषयक कथाओं के अमृत में आनन्दित होते हैं।
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5262,870 +6548,7 @@ que **se deleitan** en la Ambrosia de las historias relacionadas con Bhagavān (
 स्तान विशेषादिगारम् मुऱ्ऱुम्.
 </details>
 
-<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
-
-**Nineteenth Adhikāra: The Special Place of Residence (*Sthānaviśeṣādhikāra*)**
-
-श्रियै नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
-
-*Obeisance to Śrī; obeisance to Śrī Rāmānuja; obeisance to Śrī Nigamānta Mahādeśika.*
-
-यत्रैकाग्र्यं च भगवत्पादसेवार्चनादेः
-यत्रैकान्त्यव्यवसितधियो यस्य कस्यापि लाभः।
-वासस्थानं तदिह कृतिनां भाति वैकुण्ठकल्पं
-प्रायो देशा मुनिभिरुदिताः प्रायिकौचित्यवन्तः॥ ४२॥
-
-*Where the mind can be concentrated on serving and worshipping the Lord's feet, and where one can obtain the company of even a single person whose understanding is firmly settled in exclusive devotion, that dwelling place appears, in this world, like Vaikuṇṭha to those whose task has been accomplished. The places celebrated by sages as holy generally receive that distinction because they possess such suitable conditions.* [Conjectural restoration: some words of the verse are reconstructed from the visible Kannada explanations; the printed verse is damaged at the line-breaks.]
-
-**Introduction.** The preceding chapter explained that a prapanna who has awakened to the truth does not deliberately incur fresh transgressions after surrender; if such a transgression nevertheless occurs, he remedies it through the expiation prescribed for him. Deliberate subsequent offences arise through the influence of *rajas* and *tamas*. A wise person ought to counter those qualities and nourish *sattva*. The present chapter accordingly teaches the kind of place in which an enlightened prapanna should reside so that *sattva* may increase.
-
-**Word-meaning.** *Yatra* means “in whichever sacred place.” *Bhagavat-pāda-sevārcanādeḥ* means service to, worship of, and other acts directed towards the Lord's feet. The suffix *ādi*, “and so forth,” includes all the kinds of service indicated by the ninefold enumeration:
-
-श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्।
-अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्॥
-
-*Hearing of Viṣṇu, praising Him, remembering Him, serving His feet, worshipping, bowing down, serving as His servant, friendship, and surrendering oneself.* Here the author particularly mentions service and worship, but includes every one of these activities in his meaning. A place that allows one-pointed attention in these services is desirable. If this is not available to everyone, another mark of a suitable place is the possibility of associating with an exclusively devoted person, whose presence helps to restrain *rajas* and *tamas* and increase *sattva*.
-
-<!-- Source PDF p. 4; printed p. 1612. -->
-*Vyavasita-dhiyaḥ*: someone who has a settled understanding of what the discipline of the supreme exclusive devotee requires and what it rejects. *Yasya kasyāpi*: of any such person at all, without restricting the person to a particular caste or stage of life. *Lābhaḥ*: the possibility of finding that person. *Tat*: just such a place. *Kṛtinām*: for those who, by making *bharanyāsa*, have completed what was to be done. *Vāsasthānam*: a place fit for dwelling. *Iha*: in this world. *Vaikuṇṭha-kalpam bhāti*: it shines forth as comparable with Vaikuṇṭha itself. *Prāyo deśāḥ*: the places generally celebrated as holy. *Munibhir uditāḥ*: described and praised by the sages. *Prāyika-aucityavantaḥ*: their excellence generally rests on their being fit for such concentration or on their being frequented by the Lord's devotees.
-
-**Purport.** What place should one who has performed surrender and thereby fulfilled the principal task choose for dwelling until the end of the body? Divine places such as Śrīraṅgam supply the answer. There one can concentrate the mind on service to Bhagavān and meditation on Him. The intensity of *sattva* then rises, the intention of committing further wrongs falls away, and dispassion develops towards worldly matters. The mind can thus rest in service to the Lord and His devotees, which accords with its nature. Moreover, numerous other surrendered, wise people gather there: their company makes the practical observance of the preceding instructions easier. Four sacred places are named especially in the following verse, which begins:
-
-श्रीरङ्गमङ्गलमणिं करुणानिवासं ।
-श्रीवेङ्कटाद्रिशिखरालयकालमेघम् ।
-
-*The auspicious jewel of Śrīraṅgam, the abode of compassion; the dark cloud dwelling on the peak of Śrī Veṅkaṭādri …* [The remaining lines continue on the next page.]
-
-<!-- Source PDF p. 5; printed p. 1613. -->
-श्रीहस्तिशैलशिखरोज्ज्वलपारिजातं ।
-श्रीशं नमामि शिरसा यदुशैलदीपम् ॥
-
-*I bow my head to the Lord of Śrī, who is the resplendent pārijāta of Hastigiri and the lamp of Yaduśaila.* These four celebrated shrines are Śrīraṅgam, Tirumalai, Kāñcīpuram, and Melukote. Many more such sacred places lie in the southern country, including Vānamāmalai, Āḻvār Tirunagari, Śrīvilliputtūr, and Kumbhakoṇam; one may dwell in these also.
-
-The author of the Śrībhāṣya, Śrī Rāmānuja, had profound love for Śrīraṅgam. In the *Śaraṇāgati-gadya*, the Lord's instruction to him is cited as:
-
-यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व।
-
-*Dwell here happily in Śrīraṅgam until the body falls.* [Conjectural restoration: the final wording is normalized from a damaged citation.] In his concern for his disciples' welfare, Rāmānuja handed on the purport of that command. At Tirunārāyaṇapuram he likewise instructed his disciples to arrange a small dwelling and reside there.
-
-In these divine places, one comes into the sight of the Lord, who is visibly present in the *arcā* form and makes Himself available even to people without special qualifications. The resulting remembrance of Him removes the *rajas* and *tamas* which give rise to sorrow, and augments *sattva*. There, too, one enters the sight of eminent devotees who worship Him without divided allegiance; through their presence the decline of *rajas* and *tamas* and the growth of *sattva* become still more pronounced. Scripture speaks of the sanctifying power of beholding the holy and of the destruction of sin in even a short period of their company. Such places therefore have two special advantages: the presence of the Lord and the presence of His devotees. But bodily maintenance may make residence in a shrine difficult. What is to be done then? The verse answers that residence near even one supremely exclusive devotee is appropriate.
-
-<!-- Source PDF p. 6; printed p. 1614. -->
-If the devotee available for companionship belongs to a highly esteemed order and is able to give instruction, so much the better. But if none such is available, a devotee from the kṣatriya, vaiśya, or śūdra communities is not on that account to be disregarded: one should dwell near that devotee. A genuine Bhagavata has knowledge firmly directed towards God, contemplates Him with a concentrated mind, and performs service to Him and His devotees. Association with such a person prompts the prapanna to do likewise. The Gītā says:
-
-यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।
-
-*Whatever a distinguished person does, others follow that very conduct.* Therefore Vidura, Tiruppāṇāḻvār, and other distinguished devotees command particular regard. Yudhiṣṭhira speaks of Vidura in this way:
-
-भवद्विधा भागवतास्तीर्थभूताः स्वयं विभो।
-तीर्थीकुर्वन्ति तीर्थानि स्वान्तःस्थेन गदाभृता॥
-
-*O lord, devotees such as you are themselves places of pilgrimage; they make even the places of pilgrimage holy because the wielder of the mace resides in their hearts.* Their hearts are kept pure by their continual remembrance of Nārāyaṇa. Thus a sacred site itself receives sanctity from them.
-
-गृहीतेन्द्रियग्रामो यत्र यत्र वसेन्नरः।
-स तत्र कुरुक्षेत्रं नैमिषं पुष्करं तथा॥
-
-*Wherever a person who has brought the senses under control dwells, there are Kurukṣetra, Naimiṣa, and Puṣkara.* Following this line of thought, Deśika declares that such a dwelling is *vaikuṇṭha-kalpam*, like Vaikuṇṭha. Even while one remains in this world of transmigration, it is like the divine realm: it allows undisturbed contemplation of the Supreme Lord and the enjoyment of that contemplation. Service to Bhagavān and, in addition, the special service of His devotees are available there. That is the reason for the expression “it shines like Vaikuṇṭha.”
-
-<!-- Source PDF p. 7; printed p. 1615. -->
-In the *Abhītistava* Deśika similarly compares places associated with such devotees to the hermitages headed by Badarikāśrama and to the Lord's enduring capital, the supreme abode:
-
-तदक्षततपोवनं तव च राजधानी स्थिरा …।
-
-*That is your unviolated grove of austerity and your permanent capital …* [The citation is abbreviated in the printed commentary.]
-
-A question may be raised. Do not texts call such places as Mathurā, Māyā, Kāśī, Kāñcī, Avantikā, Purī, and Dvāravatī bestowers of liberation? How is their merit to be reconciled with the rule just given? The answer is contained in the verse's phrase “the holy places mentioned by sages are generally appropriate.” Their excellence is not a mere geographical name. They are places dear to the foremost Bhagavatas, where a person can receive those devotees' kindly look, blessing, instruction, and assistance in single-minded contemplation.
-
-Bharata praises Citrakūṭa as especially lovely because Rāma, the lotus-eyed and splendid Lord, dwelt there. Rāma himself says that he chose that mountain as a residence because eminent sages lived upon it:
-
-मुनयश्च महात्मानो वसन्त्यस्मिञ्शिलोच्चये।
-अयं वासोऽस्तु नः सौम्य …॥
-
-*Great sages live upon this mountain. Therefore, dear brother, let this be our dwelling …* [Rāmāyaṇa, Ayodhyākāṇḍa 56.15; the closing words are partly unclear.] Another passage teaches that, for so long as a person beholds the peaks of Citrakūṭa, the mind inclines towards auspicious actions and does not turn towards sinful ones. It is precisely the presence of those radiant sages that gives the mountain this special effect.
-
-<!-- Source PDF p. 8; printed p. 1616. -->
-On another occasion Rāma had restored Sugrīva to sovereignty and the enjoyment of royal prosperity. As the rainy season approached, Rāma addressed Lakṣmaṇa: the search for Sītā and the related enterprises could not now be pursued in the usual way. The nearby Prasravaṇa mountain possessed a broad cave in which they could reside comfortably. Rāma said:
-
-दृढं रम्यं सौमित्रे साध्वत्र निवसावहे।
-
-*Dear son of Sumitrā, this is truly pleasant; let us dwell here.* He praised the surrounding land and the nearby river, beautiful and frequented by groups of sages whose bathing purified it. The place's beauty and suitability for dwelling were bound up with its being resorted to by sages. The same consideration explains Rāma's affectionate visits to the hermitages of Bharadvāja and the other ṛṣis, upon whom he bestowed the sight of himself.
-
-It is therefore necessary for the prapanna to reside in the company of Bhagavatas. Besides being appropriate to his nature as the Lord's servant, their company suppresses *rajas* and *tamas*, increases *sattva*, and turns his mind away from knowingly committed subsequent offences. The Gītā explains:
-
-सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।
-प्रमादमोहौ तमसो भवतोऽज्ञानमेव च॥
-
-*Knowledge arises from sattva, greed from rajas, and heedlessness, delusion and ignorance from tamas.* Greed, heedlessness, confusion, and ignorance are occasions of offences; living among Bhagavatas helps remove them and cultivate sound knowledge. Śrīraṅgam is especially celebrated because it was beloved to Toṇḍaraḍippoḍi Āḻvār, Tiruppāṇāḻvār, Tirumaṅgai Āḻvār, Yāmunācārya, Rāmānuja, Parāśara Bhaṭṭar, and many other teachers. A supreme exclusive devotee need not seek a large city or a place where his own relatives and caste-fellows live. What matters is residence at Viṣṇu's sacred site and in the company of His devotees.
-
-<!-- Source PDF p. 9; printed p. 1617. -->
-**Residence where religious duties are maintained**
-
-The teaching is now stated in terms of the life the prapanna should lead for as long as he remains in the world. He understands his own dependence upon Bhagavān, as explained in the earlier chapter on the fulfilled person. He faithfully undertakes the prescribed and permitted forms of service described in the chapter on scriptural regulation. As the chapter on subsequent duties taught, he regards the performance of service itself—not a separate reward produced by it—as his purpose. He is fond of conduct agreeable to Bhagavān and His devotees and free from offences, and is eager for opportunities to serve them. In particular, the mention of freedom from offences excludes deliberately incurred later transgressions, while agreeable conduct includes the service of Bhagavatas taught in the chapter on the ultimate human goal.
-
-The word *ekāntin* in this passage is explained in the sense of *paramaikāntin*, the devotee who desires no fruit separate from the Lord. The cited teaching distinguishes the person who seeks other rewards along with liberation from the one who seeks Bhagavān without any such additional end; the rest of the explanation continues on the following page.
-
-एकान्ती व्यपदेष्टव्यो नैव ग्रामकुलादिभिः।
-विष्णुना व्यपदेष्टव्यस्तस्य सर्वं स एव हि॥
-
-*An exclusive devotee should not be identified by village or lineage. He is to be identified by Viṣṇu, for Viṣṇu alone is everything to him.* [The printed citation and its attribution are partly damaged.]
-
-If, because of difficulty maintaining the body, the prapanna cannot live in one of the most celebrated holy sites, he should still live wherever he can obtain the company of even a single supreme devotee. This is the central instruction of the verse.
-
-<!-- Source PDF p. 10; printed p. 1618. -->
-An *ekāntin*, according to one cited definition, desires liberation from Bhagavān without resort to another deity, though he may also ask Him for other benefits. A *paramaikāntin* asks no fruit of Bhagavān apart from loving devotion and knowledge of Him; his heart has no desire for worldly acquisitions. He is not to gain a reputation by saying, “I am from this famous town” or “I belong to this eminent family.” His proper identifying relation is to Viṣṇu. As men came to be known as Kāñcīpūrṇa or Śrīśailapūrṇa because of their devotional relationship, so the prapanna should be known by his belonging to Śrī's Lord. The words *tasya sarvaṃ sa eva hi* say that the Lord is his means, his end, his benefactor, and everything else. Thus *ekāntin* here is properly understood in the stronger sense of *paramaikāntin*, as Deśika himself later explains.
-
-What dwelling is appropriate to such a person, for whom Mahāviṣṇu is everything? The traditional answer first mentions holy countries such as Āryāvarta. The lexicon describes Āryāvarta as the sacred tract between the eastern and western seas and the Himālaya and Vindhya ranges. Manu also praises this region:
-
-आ समुद्राच्च वै पूर्वादासमुद्राच्च पश्चिमात्।
-तयोरेवान्तरं गिर्योरार्यावर्तं विदुर्बुधाः॥
-
-*Wise men call the region between those two mountains, reaching from the eastern sea to the western sea, Āryāvarta.* It received this name because righteous people and Bhagavatas once dwelt there, and was therefore called a holy land. Yet, the author proceeds to warn, conditions change with the character of the age. The present state of a place, rather than its ancient reputation alone, must be examined. The next page explains this further.
-
-<!-- SOURCE: cmv_19-20_alt.pdf, physical pp. 11–20; alternate scan missing.pdf corresponds to source pp. 13–15. -->
-
-<!-- Source PDF p. 11; printed p. 1619. -->
-**The special qualification of a place in the present age**
-
-**“What particular difference is meant?”** The purport of saying that one should now dwell where the dharma of the four social orders is established is this: regions such as Āryāvarta, formerly celebrated as meritorious countries, have, through the character of the present age, become disturbed. What is acceptable *now* is residence in a place where the duties of the four orders remain established. The violation of dharma consumes or destroys the service commanded and permitted by revelation. The following is also cited:
-
-> कलौ कृतयुगं धर्मं कर्तुमिच्छति यो नरः।
-> स्वामिद्रोहीति तं मत्वा तस्मै प्रद्विषते कलिः॥
-
-*In the Kali age, if a person wishes to perform the dharma of the Kṛta age, Kali regards him as disloyal to his own master and hates him.* Kali is described as hating the person because that person abandons the conduct favoured by Kali and undertakes the dharma opposed to it. Thus the words “have now become disturbed” explain that a place may have been a celebrated pilgrimage site formerly and yet no longer have a functioning order of religious duties. “Where the dharma of the four orders has become established” refers to the observance of the respective duties of brāhmaṇas, kṣatriyas, vaiśyas and śūdras. The prescription to live in such a place is the practical rule for the present age.
-
-**Purport.** Merely having been a famous holy place at some earlier time does not make a place suitable for the prapanna's residence if the disciplines of the orders and stages of life have now fallen into disuse there. A place where those disciplines are properly observed is to be preferred. A sage praised Ayodhyā on the ground that its religious duties were practised in the prescribed manner:
-
-> क्षत्रं ब्रह्ममुखं चासीद्वैश्याः क्षत्रमनुव्रताः।
-> शूद्राः स्वधर्मनिरताः स्वान्वर्णानुपचारिणः॥
-
-*The kṣatriyas honoured the brāhmaṇas; the vaiśyas followed the kṣatriyas; and the śūdras adhered to their own duties without transgressing the duties of their order.* [Reading of the first line uncertain in the source scan.] The formerly praised countries of Āryāvarta were once abundant in such conduct; the author says that, where this has been overturned, their earlier designation is not enough. Regions of the south, in which the practice of the duties of the orders is encouraged, are therefore mentioned as acceptable. The following passage goes on to explain which places even within those regions are especially to be embraced.
-
-<!-- Source PDF p. 12; printed p. 1620. -->
-**Why a country inhabited by eminent Bhagavatas is especially desirable**
-
-The author now establishes, through an Āḻvār's utterance, that a place in which eminent Bhagavatas live deserves particular acceptance:
-
-> அன்னிடங்கள் தன்னிலும் கருந்தட முகில் வண்ணனைக்
-> கடைக்கொண்டு கைதொழும் பத்தர்கள் இருந்த ஊரில்
-> இருக்கும் மானிடர் எத்தவம் செய்தார் கொலோ?
-
-*[Tamil quotation reconstructed from the Kannada-script transcription; spacing and individual letters should be collated against the Tamil edition.]*
-
-*Even among those places, what austerities must the human beings have performed who dwell in the town in which devotees live, taking refuge in and worshipping with folded hands the Lord whose colour is that of a dense dark cloud?*
-
-The words “even among those places” mean: even among the regions in which duties associated with the orders and stages of life are firmly maintained. *Karu* means dark; *taḍa* means massive or dense; *mugil* means cloud; *vaṇṇan* is the One of that colour, the dark-cloud-hued Lord. The cloud comparison suggests His power to remove the heat and affliction of those who approach Him. *Kaḍaikkoṇḍu* means taking Him as their protector and surrendering to Him. An alternative explanation takes *kaḍai* as lowliness: the worshippers place their own littleness before Him. *Kai-toḻum* signifies engaging in various acts of service. *Pattarkaḷ* means devotees, here the Bhagavatas who have made surrender. *Irunda ūr-il* means “in the town where they dwell”; *irukkum māniḍar* means the human beings dwelling there; and *ettavam seydār kolō* asks what extraordinary meritorious deeds they must have performed. Such is the purport of this Āḻvār's saying. “A country abundant in Bhagavatas” means a country in which many such devotees reside. The aspirant for liberation should choose it for residence until the body's end.
-
-In this connection a verse ascribed here to the Mārkaṇḍeya Purāṇa is recalled, counselling companionship with the good and the abandonment of bad company. [The Kannada-script Sanskrit citation is badly damaged; its exact wording has not been restored.] So too another citation speaks of **संभाषणं दर्शनं स्पर्शः कीर्तनं स्मरणं नतिः**—conversation with the Lord's devotees, seeing them, touching them, praising them, remembering them and bowing to them—as sanctifying activities that remove sins. The commentator notes this as the authority for seeking their society. Śrī Yāmunācārya's prayer begins here and continues on the next page.
-
-<!-- Source PDF p. 13; printed p. 1621; also missing.pdf p. 1. -->
-The closing words of Yāmunācārya's prayer are cited in the form **तव दासदासगणनां ... तृणकीटजन्म मे** [reading incomplete in this scan]: he would consider even birth as a blade of grass or an insect in the households of those devoted to the Lord a blessing. Thus what is supremely appropriate is residence in a place within the circle of the Bhagavatas' affection. Why is it so? A verse is cited to the effect that cattle, human beings, birds and other creatures dwelling under the shelter of Vaiṣṇavas reach Viṣṇu's highest station:
-
-> पशुर्मनुष्यः पक्षी वा ये च वैष्णवसंश्रयाः।
-> ते नैव ते प्रयास्यन्ति तद्विष्णोः परमं पदम्॥
-
-*[Conjectural reading: this verse is visibly damaged; in particular the second line requires collation. Its sense, not every syllable, is recoverable.]* *Even those creatures attain liberation through finding shelter among Vaiṣṇava Bhagavatas.* In commenting on this, Śrī Deśika quotes further authorities:
-
-> तस्माद्विष्णुप्रसादाय वैष्णवान् परितोषयेत्।
-
-*Therefore one should please the Vaiṣṇavas in order to obtain Viṣṇu's favour.*
-
-> केवलं भगवत्पादसेवया विमलं मनः।
-> न जायते यथा नित्यं तद्भक्तचरणार्चनात्॥
-
-*The mind is not purified by merely serving Bhagavān's feet in the same way that it is purified by continually worshipping the feet of His devotees.* [Quotation normalized from damaged print; the precise source reading is uncertain.] Other passages of the same kind are also cited. The sixteenth chapter, on the highest human end, has already established that obtaining the pleasure of the Bhagavata is the prapanna's principal concern after accomplishing surrender. Hence he should dwell in the Bhagavatas' midst. The words “even among those places” make a further point: a country with both the proper observance of religious duties **and** the presence of Bhagavatas is the most desirable.
-
-The preceding statement judged the name Āryāvarta insufficient where its earlier discipline has declined; it now favours a country rich in Bhagavatas. To establish this with an utterance of Parāśara, the author turns to a celebrated account of the Draviḍa country. The prediction is introduced with its negative counterpart: in the Kali age, O Maitreya, people misled by *pāṣaṇḍas* will fail to worship Viṣṇu, Lord and creator of all. The commentator derives the term *pāṣaṇḍa* from the promulgation of doctrines that maintain bondage and enumerates Buddhists, Kāpālikas, Kṣapaṇakas and others whom he classifies as standing outside Vedic authority. *Sarva-sraṣṭāram* means the Creator of all; *īśvaram* means He who sustains, owns and governs everything. These explanations of the introductory verse continue on the next page.
-
-<!-- Source PDF p. 14; printed p. 1622; also missing.pdf p. 2. -->
-> कलौ जगत्पतिं विष्णुं सर्वस्रष्टारमीश्वरम्।
-> नार्चयिष्यन्ति मैत्रेय पाषण्डोपहता जनाः॥
-
-*O Maitreya, in the Kali age people deluded by heretical teaching will fail to worship Viṣṇu, Lord of the world, Creator and Ruler of all.* [“Jagatpatiṃ” follows the source's explanation as “protector of the world”; the printed Sanskrit word is imperfectly legible.] Yet another pronouncement says:
-
-> कलौ खलु भविष्यन्ति नारायणपरायणाः।
-> क्वचित्क्वचिन्महाभागा द्रविडेषु च भूरिशः॥
-> ताम्रपर्णी नदी यत्र कृतमाला पयस्विनी।
-> कावेरी च महाभागा प्रतीची च महानदी॥
-
-*In Kali there will indeed be fortunate persons wholly devoted to Nārāyaṇa, here and there in other lands, but in large numbers in the Draviḍa regions—where flow the Tāmraparṇī, Kṛtamālā, Payasvinī, holy Kāverī, and the great westward-flowing river.* The verse is spread across these pages; the remaining lines follow on page 15.
-
-The first statement says people influenced by doctrines opposed to Vedic truth will not worship Viṣṇu, the world's protector. In spite of that general condition, because of distinctive past merit and because the means of approaching the Supreme Lord can be readily practised in Kali, people whose minds belong wholly to Nārāyaṇa will be born. These are *mahābhāgas*: highly fortunate eminent Bhagavatas. Elsewhere they will appear only *kvacit kvacit*, here and there; in the Draviḍa countries, *bhūriśaḥ*, in great numbers. Where particularly in those regions? Along the Tāmraparṇī: this alludes to the place where Nammāḻvār, foremost among the Āḻvārs, appeared. Along the Kṛtamālā, identified here with the Vaigai: Periyāḻvār was born in Śrīvilliputtūr near its bank. Along the Payasvinī, explained as the Pālār: Tirumaḻisai Āḻvār and others appeared. Along the holy Kāverī: Toṇḍaraḍippoḍi Āḻvār, Tiruppāṇāḻvār and others appeared at Śrīraṅgam. Along the famous west-flowing great river, the commentator places the manifestation of Kulaśekhara Āḻvār. To this geographical enumeration the address “O lord of men” and the statement about the people who drink those waters are added on the next page.
-
-<!-- Source PDF p. 15; printed p. 1623; also missing.pdf p. 3. -->
-> कावेरी च महाभागा प्रतीची च महानदी।
-> ये पिबन्ति जलं तासां मनुजा मनुजेश्वर।
-> प्रायो भक्ता भगवति वासुदेवेऽमलाशयाः॥
-
-*O king, those human beings who drink the waters of those rivers generally become devotees of Bhagavān Vāsudeva, with minds free from impurity.* Here *jalaṃ* means the waters of those rivers, *pibanti* means drink, *prāyaḥ* means in general, *bhaktāḥ* means devotees, and *amalāśayāḥ* means persons whose minds have become pure: their disposition is not set upon sinful deeds. The passage is taken to describe the distinctive countries where Bhagavatas dwell in the Kali age, so that **within** these regions it is the localities welcomed by Bhagavatas that a prapanna should especially accept. Such a place is worthy of his attachment; it is his proper dwelling. Its acceptability is not merely a matter of the Lord's presence; the Bhagavatas' fondness for it gives it a special value. The text also cites a rule of residence:
-
-> यत्र यत्र हि वैष्णवी शिष्टसम्मता।
-> तत्र तत्र वसेन्नित्यं नान्यत्रेति मम मतम्॥
-
-*[First line mutilated; the sentence's sense is clear.]* *Wherever there is the Vaiṣṇava place approved by the worthy, one should always dwell there and nowhere else—this is my view.*
-
-A doubt may be raised that Parāśara's first statement seems to deny the existence of Bhagavatas anywhere in Kali, whereas the subsequent pronouncement describes them in numbers. That is not the intended distinction. Parāśara says that people misled by false doctrines are numerous and that they do not worship Viṣṇu. His grandson Śuka, in the phrase *kvacit kvacit mahābhāgāḥ*, explains that highly fortunate devotees are to be found here and there despite the general condition. The reasoning is completed on the next page. [The commentator's reference is to Viṣṇupurāṇa 6.1.50 and Bhāgavata 11.5.38–39, as printed.]
-
-<!-- Source PDF p. 16; printed p. 1624. -->
-Śuka thus speaks of great Bhagavatas who are very rare in certain other lands but numerous beside the rivers named in the Draviḍa country. There is therefore no disagreement between the two speakers. That Vyāsa and his son Śuka, through their far-seeing insight, should have foretold the incarnations of the Āḻvārs and ācāryas near these rivers is presented as wonderful. They are said to be distinguished by steadfast knowledge and conduct, to compose divine *prabandhas*, and through their utterances to dispel the darkness of ordinary people. One should therefore receive the works of such trustworthy teachers as authoritative.
-
-**A further objection.** Earlier, the sages praised regions which were dear to Śrī Mahāviṣṇu at that time. Is it correct now to set those aside and accept regions that are dear to Bhagavatas? To support his answer the author adduces a passage from the *Nārāyaṇīya* section of the *Śāntiparvan* of the Mahābhārata. In its setting, Bhagavān Nārāyaṇa, in the form of the sage Nārāyaṇa dwelling with Nara at Badarikāśrama, instructs the other sages. They ask:
-
-> एकपादस्थिते धर्मे यत्र क्वचन गामिनि।
-> कथं वस्तव्यमस्माभिर्भगवन् वद नः प्रभो॥
-
-*O Bhagavān, when dharma stands on only one foot and wanders wherever it can, how are we to dwell? Lord, please tell us.* The image of one foot indicates that only a quarter of dharma remains active in Kali and the other three quarters have been displaced by adharma: the convention speaks of four feet in the Kṛta age, three in Tretā, two in Dvāpara and one in Kali. Thus *yatra kvacana gāmini* means that even the surviving portion goes only here and there; *asmābhiḥ* designates those afraid of adharma; *kathaṃ vastavyam* asks how and where they are to live. The speaker is the fullness of auspicious qualities, Bhagavān. The reply follows.
-
-<!-- Source PDF p. 17; printed p. 1625. -->
-The gods and sages make this request for guidance: “O Master, please tell us, who depend upon Your mercy.” Bhagavān answers with the following prescription:
-
-> गुरवो यत्र पूज्यन्ते साधुवृत्ताः शमान्विताः।
-> वस्तव्यं तत्र युष्माभिर्यत्र धर्मो न हीयते॥
-> यत्र वेदाश्च यज्ञाश्च तपः सत्यं दमस्तथा।
-> हिंसा च धर्मसंयुक्ता प्रचरेयुः सुरोत्तमाः॥
-> स वै देशो हि वः सेव्यो मा वोऽधर्मः सदा स्पृशेत्॥
-
-*You should live where teachers, whose behaviour is good and who are endowed with tranquillity, are honoured, and where dharma does not decline; where the Vedas, sacrifices, austerity, truthfulness, restraint and such injury as is sanctioned within the religious rites are practised. O excellent gods, such a country is fit for you to dwell in; may adharma never touch you.* [The latter half of the Sanskrit citation is normalized from the badly broken Kannada-script print. The commentator explicitly debates “hiṃsā ca” versus “ahiṃsā”; see next page.]
-
-*Sadhu-vṛttāḥ* describes people who observe the activities prescribed and prohibited in śāstra, hence people attentive to dharma. *Śama-anvitāḥ* means endowed with inner restraint and tranquillity. *Guravaḥ* are the preceptors who dispel the darkness of ignorance and teach true knowledge. *Yatra pūjyante* means “where they are honoured.” *Yatra dharmo na hīyate* means “where Vedic dharma is not impaired,” and specifically where the obligations of the orders and stages of life are not neglected. *Yūṣmābhiḥ vastavyam* commands the questioners to dwell there. *Vedāḥ* refers to Vedic study and related practices; *yajñāḥ* to the five great sacrifices as well as other rites taught by the Veda; *tapaḥ* to observances such as Kṛcchra, Cāndrāyaṇa and fasting on Ekādaśī; *satyam* to speech which is accurate, agreeable and beneficial; *damaḥ* to the restraint of the external sense organs. *Hiṃsā ca dharmasaṃyuktā* refers, according to this historical commentator, to injury within rites that particular Vedic injunctions permit notwithstanding the general prohibition on harming. He mentions the Jyotiṣṭoma and Rājasūya sacrifices and the special injunction *paśum ālabheta*. These practices are understood by the source as included in the scripturally regulated life of that country. *Surōttamāḥ* addresses the distinguished gods, and *sa vai deśaḥ* designates that very country as a fitting place of residence. The last phrase continues over the page-break.
-
-<!-- Source PDF p. 18; printed p. 1626. -->
-*Vāḥ ... mā spṛśet* asks that adharma not touch them, not even with its foot: in the intended sense adharma will have no hold over those dwelling in the described place. This is Bhagavān Nārāyaṇa's instruction to the gods and sages. The point of the whole passage is that wherever Bhagavatas competent to teach, radiant with the disciplined performance of action and knowledge, dwell; wherever Vedic study, social and religious duties, sacrifices and the other prescribed services actually continue; those places are suitable for the seekers. Adharma cannot establish itself there, because the lived practice of dharma overwhelms it.
-
-**A textual observation by the Kannada commentator.** In the passage above, he reports that some more recent printed copies give **अहिंसा धर्मसंयुक्ता** in place of the older **हिंसा च धर्मसंयुक्ता**. He argues that those who prohibit direct animal sacrifice have altered the sages' words to conform to their own doctrine, which he considers impermissible. He takes the wording *hiṃsā ca dharmasaṃyuktā* in the Mahābhārata available to Vedānta Deśika as evidence for the older reading. This is the commentator's explicit text-critical and ritual position; it is not silently made into a claim about every manuscript tradition.
-
-The discussion resumes its main thread. **“Among those places, one ought to live constantly in the divine countries dear to the eminent Bhagavatas, at a place convenient for one's service.”** *Avviḍaṅgaḷ taṉṉil* means “among the places just described as suitable for the prapanna.” *Ugandarulina* means those of which great Bhagavatas spoke affectionately as appropriate. *Divyadeśaṅgaḷil* refers to the divine places, such as Śrīraṅgam, Kāñcīpuram, Tirumalai, Tirunārāyaṇapuram, Āḻvār Tirunagari, Śrīvilliputtūr and Vānamāmalai. *Taṉakku* means “for himself, the prapanna”; *kaiṅkaryattukku* means “for his service to Bhagavān and the Bhagavatas”; *saukaryamuḷḷa* means “where that service is practicable.”
-
-<!-- Source PDF p. 19; printed p. 1627. -->
-*Iḍattilē vāsaṃ paṇṇa ucitam* completes the instruction: he should live in that suitable place. The conclusion is that the prapanna should reside up to the end of life in a divyadeśa frequented and cherished by Bhagavatas. The commentary now adduces the view of Rāmānuja, founder of the system, and then adds further authorities. In this connection it quotes the divine utterance found in the *Śaraṇāgati-gadya*:
-
-> यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व।
-
-*Dwell happily here in Śrīraṅgam itself until the body's fall.* The phrase *yāvac-charīra-pātam* means until death, *atraiva śrīraṅge* in this very Śrīraṅgam, and *sukham āsva* dwell happily. The description “places that are exceptionally endowed with sattva” points to divyadeśas filled with Bhagavatas, whose lives are characterised by sattva. Śrīraṅgam is named specifically, yet the quotation is meant, by exemplary mention, to indicate the other divine places rich in eminent devotees as well. The words belong to the *Pṛthu-gadya*, also called the *Śaraṇāgati-gadya*, which is presented as a dialogue of Yatīśvara Rāmānuja with Lord Raṅganātha. In particular, they are an instruction imparted by Raṅganātha to Rāmānuja, and therefore the commentator treats them as supremely acceptable to his own community.
-
-<!-- Source PDF p. 20; printed p. 1628. -->
-**Additional authorities concerning Bhagavān's holy places**
-
-Other testimonies are offered where the text calls Viṣṇu's sacred places appropriate for a discerning person's dwelling. “Bhagavat-kṣetra” means those divine places where there are temples of Mahāviṣṇu, especially places notable for the quality of sattva. *Vivekikku* describes the knower able to discriminate the substantial from the insubstantial. The author is deliberately explicit that *even such a discerning prapanna* should select a holy place dear to Bhagavatas; one should not reason, “The ignorant need sacred places, but a knower may reside anywhere whatsoever.”
-
-> यत्र नारायणो देवः परमात्मा सनातनः।
-> तत्पुण्यं तत्परं ब्रह्म तत्तीर्थं तत्तपोवनम्।
-> तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः॥
-
-*Where the eternal Lord Nārāyaṇa, the Supreme Self, resides, that place is holy, that is the supreme Brahman, that is the pilgrimage place and the grove of austerities; there dwell the divine sages, perfected ones and all those rich in austerity.* [Lineation normalized; the source's printed verse is defective.] This is cited from the *Tīrthayātrā* account in the *Āraṇyakaparvan* of the Mahābhārata: the sage Dhaumya praises northern pilgrimage sites, including Badarikāśrama, its hot-water spring and the cold waters of the Gaṅgā, while instructing Yudhiṣṭhira during the forest exile. *Sanātanaḥ* means without beginning; *paramātmā* the Supreme Person; and *Nārāyaṇo devaḥ* the Lord Nārāyaṇa. *Tat puṇyam* means that very locality purifies greatly. *Tat paraṃ brahma* is explained as that place being associated with the Supreme Brahman. *Tat tīrtham* signifies that it is itself a sacred ford—one need seek no separate tīrtha. *Tat tapovanam* declares it fit for austerity. *Tatra* indicates that gods' sages, accomplished persons and ascetics reside there. Consequently this authority praises not only the Lord's presence but, by speaking of the holy people living there, the value of Bhagavata companionship as a condition of proper residence. A second quotation from the Bhīṣmaparvan begins on this page but is too damaged in the text layer to transcribe securely; it continues on the following page.
-
-<!-- Source PDF p. 21; printed p. 1629. -->
-The foregoing also shows that, because a place is suitable for ascetics possessing austerity, it is likewise suitable for a prapanna who has accomplished his purpose. Another example concerns the island of Krauñca. Sañjaya, in speaking to King Dhṛtarāṣṭra, describes the great mountain Gomanta there, rich in minerals such as red ochre:
-
-> गोमन्तः पर्वतो राजन्सुमहान्सर्वधातुमान्।
-> वसते भगवान्यत्र श्रीमान्कमललोचनः।
-> मोक्षिभिः संस्तुतो नित्यं प्रभुर्नारायणो हरिः॥
-
-*[Conjectural restoration: the first and second pādas are visibly disordered in the scanned printing.]* “O king,” says Sañjaya, describing Dhṛtarāṣṭra's realm of discussion; “on the great Gomanta mountain dwells Bhagavān Nārāyaṇa: possessing Śrī, lotus-eyed, the Lord and destroyer of sins, continually praised by those who seek liberation.” *Sumahān* means exceedingly great, *sarvadhātumān* filled with mineral substances; *śrīmān* endowed with Lakṣmī; *kamalalocana* the lotus-eyed One whose glance indicates grace to His devotees; *bhagavān* filled with auspicious qualities; *prabhuḥ* Lord; *hariḥ* remover of sin; and *mokṣibhiḥ* those longing for release. Even in the other island, Krauñcadvīpa, Vyāsa's pronouncement thus praises a place where the Lord dwells and seekers of liberation gather to praise Him. The term *mokṣibhiḥ* also suggests that such a residence is fitting for one seeking liberation at the body's end.
-
-In some modern printed copies, the words that describe Bhagavān dwelling on that mountain differ: instead of *vasate bhagavān yatra* they read *nityaṃ nivasati*. The commentator remarks that many such textual variants exist; though the sense is practically the same, one cannot ascertain solely from the printed differences which words the sage originally used. He next proceeds to an example from Vālmīki's description of Citrakūṭa.
-
-<!-- Source PDF p. 22; printed p. 1630. -->
-> सुभगश्चित्रकूटोऽसौ गिरिराजोपमो गिरिः।
-> यस्मिन्वसति काकुत्स्थः कुबेर इव नन्दने॥
-
-*That lovely mountain Citrakūṭa is comparable with the king of mountains; on it the descendant of Kakutstha dwells as Kubera dwells in his pleasure grove.* The word *girirājopama* may compare it with the mighty Himālaya, or with Śrī Veṅkaṭādri, the high mountain which houses Śrīnivāsa. Just as Veṅkaṭādri is the Lord's residence, so Citrakūṭa, honoured by Śrī Rāma's dwelling, becomes a special place. *Kākutsthaḥ* means Rāma of the Kakutstha lineage; *kuvera iva nandane* pictures him there as Kubera amid the garden of delight. The term *subhaga*, beautiful and blessed, signals that the place inhabited by the Lord deserves to be approached and visited. This is the author's reason for quoting Vālmīki.
-
-The further statement **मुनयश्च महात्मानो वसन्त्यस्मिञ्शिलोच्चये**, “great-souled sages also dwell on this mountain,” explains why Rāma judged the mountain fit for residence and directed Lakṣmaṇa to construct their hermitage there. Thus Citrakūṭa is profoundly holy, charming and dear to the prapanna, and suitable for dwelling. The same point was explained earlier (printed p. 1615): a place honoured by the Lord **and** beloved to His devotees is a fitting residence. Of the four authorities adduced here, the first, from Rāmānuja, concerns a place where the Lord abides as *arcā*, and is directly compelling. The Gomanta example, from another island, may seem less relevant; and the places praised because of an avatāra received their particular fame from His residence there at that time. The next passage therefore establishes the distinction and excellence of the Lord's permanent temple manifestations.
-
-<!-- Source PDF p. 23; printed p. 1631. -->
-**The Lord's self-manifested and consecrated sacred sites**
-
-One may object that the places praised in the last two quotations acquired their excellence from an avatāra's temporary presence: what testimony establishes the special value of places where He dwells in His image or *arcā* manifestation? The *Sātvata Saṃhitā* and other Bhagavat-śāstras explicitly teach the fruits of dwelling in such places. They distinguish *svayaṃvyakta* places, where the Supreme Lord manifests Himself of His own resolve, from *siddha* places established by perfected beings and Vaiṣṇava places whose images were duly installed by eminent devotees according to the Āgamas. Places consecrated by certain devas are included in the discussion of sacred sites.
-
-The text cites an enumeration of eight particularly celebrated self-manifested places, beginning:
-
-> आद्यं स्वयं व्यक्तं विमानं रङ्गसंज्ञिकम्।
-> श्रीमुष्णं वेङ्कटाद्रिं च शालग्रामं च नैमिषम्।
-> तोताद्रिं पुष्करं चैव नरनारायणाह्वयम्।
-> अष्टौ मे मूर्तयः स्वयं व्यक्ता महीतले॥
-
-*First is the self-manifested shrine called Raṅga; then Śrīmuṣṇam, Veṅkaṭādri, Śālagrāma, Naimiṣāraṇya, Totādri [Vānamāmalai], Puṣkara, and the place called Nara-Nārāyaṇa [Badarikāśrama]. These are My eight self-manifested forms on earth.* [Verse reconstructed from the printed Kannada-script citation; collate wording with the Sanskrit *Sātvata Saṃhitā* before treating it as an exact critical text.] The Lord Himself is described as saying that His auspicious divine forms exist in those eight places. *Siddha* refers to places consecrated by accomplished beings; *Vaiṣṇava* to temples established by Vaiṣṇava Bhagavatas following āgamic rites. The author says that, after identifying the different kinds of great shrines, the text individually explains the higher and lower degrees of their sanctity and the fruits associated with residence within their bounds. A quotation on the purifying power of Nārāyaṇa's abode follows.
-
-<!-- Source PDF p. 24; printed p. 1632. -->
-> दुष्टेन्द्रियवशाच्चित्तं नृणां यत्कल्मषैर्वृतम्।
-> तदन्तकाले संशुद्धिं याति नारायणालये॥
-
-*[Conjectural restoration from the Kannada gloss; the precise Sanskrit syllables are uncertain.]* *The human mind, overpowered by unruly senses and covered with faults, becomes cleansed at life's end in Nārāyaṇa's dwelling.* *Nārāyaṇālaye* denotes the sacred place dear to Nārāyaṇa; *saṃśuddhiṃ yāti* means attaining purity, the removal of sin. The cited Āgama thereby states the special benefit enjoyed at the time of leaving the body by someone who has resided within a temple's hallowed limits.
-
-The Lord can be pleased with the least act of genuine service. As Rāma says, **कथंचिदुपकारेण कृतेनैकेन तुष्यति**, “he is pleased even by one service rendered somehow,” and he **न स्मरत्यपकाराणां शतमप्यात्मवत्तया**, “does not recall even a hundred offences.” [The second quotation is damaged in the source; wording provisional.] Thus a person who repents of previous sin, resolves not to repeat it and renders even some small service may receive forgiveness and the Lord's direct favour. But the statement about the holy place must not be made absurdly unconditional. Some persons dwell in sacred sites with a mind wholly contrary to the Lord, or even settle there to steal from pilgrims and commit serious crimes for gain. One must not conclude that their offences automatically vanish at death or that they all attain blessed worlds simply by dying at the shrine. Their conduct can instead incur stronger divine censure. The significance of the sacred residence is that it helps the mind rest upon the Supreme Lord and, as death approaches, gives the person occasion to seek the remedy for past wrongdoing. In this way it enables purification. The person must take the opportunity that residence offers rather than treat the place as permission to injure others.
-
-<!-- Source PDF p. 25; printed p. 1633 [source scan numeral broken]. -->
-Accordingly *saṃśuddhiṃ yāti*, “attains cleansing,” is explained as the mind becoming purified through such a connection, not as a reward for persisting in offences. The expression **यद्वाद्रिगिरिं दृष्ट्वा ... दुष्कृतं दूरं गच्छति** [source wording defective] indicates that the wrongs of a person who beholds Yādavādri with sincere faith, recognising it as the dwelling of Lakṣmī and Nārāyaṇa, withdraw. This does not excuse notorious offenders who deliberately violate the sanctity of the place: such people increase the grounds of the Lord's displeasure. It is possible that some among them, after exhausting the fruits of prior karma and after receiving the compassionate glance of Yādavādri's Lord, obtain a better end, but the commentator says such a case is exceedingly rare.
-
-Why did the previous verse call the senses *duṣṭa*, unruly or wicked? The Gītā states:
-
-> इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः। (२.६०)
-
-*The turbulent senses forcibly carry away the mind.* When the senses are strengthened by conceit they seize the mind. Scripture likens the senses to unruly horses, the mind to the reins, and the intellect to the driver. If the intellect lacks discrimination it is a feeble driver, slackens the reins, and lets the horses precipitate the individual self into the ditch. An intellect endowed with discernment keeps a firm hold upon the mind, checks those horses and preserves the self. The commentator then anticipates another objection. Dwelling in a holy place beloved to Bhagavān and His devotees while engaging in their service is evidently fitting for someone able to worship with body and voice. But what of one too weak even for such acts? The text will say that such a prapanna also benefits by dwelling there.
-
-<!-- Source PDF p. 26; printed p. 1634. -->
-> यत्किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्।
-> न किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्॥
-
-*If able to do even a little, let him dwell in Viṣṇu's temple; even if unable to do anything at all, let him dwell in Viṣṇu's temple.* The first line includes whatever mental, verbal or physical service is within one's power. The Lord, who is pleased with the least genuine service, will welcome a small offering directed to Him. Even a little service to Bhagavatas may secure their pleasure—of special importance to the prapanna—and thereby Bhagavān's pleasure. The second line considers one unable to undertake acts of service permitted by the śāstra. He should nevertheless reside in a place containing Viṣṇu's shrine. Though unable to carry out the positive injunctions, he can perform the service that consists in refraining from forbidden deeds and in avoiding what is unfavourable. That itself can please the Lord; after remaining there for a time, by His grace, he may also gain the strength to perform more positive services.
-
-Thus, whether through prescribed engagement (*pravṛtti*) or abstention from prohibited conduct (*nivṛtti*), he should perform what service he can and dwell in a place abundant in *sattva* and honoured by Bhagavān and Bhagavatas. Such residence accords with the essential nature of the surrendered person whose principal task is completed. This establishes the chief recommendation of the chapter. Yet the author has also said that the presence of even a single great Bhagavata can make another locality suitable. Does that saying equate any place with the specially sacred sites? The next passage explains its intended scope.
-
-<!-- Source PDF p. 27; printed p. 1635. -->
-**The honour of a place occupied by a single great Bhagavata when no alternative is available**
-
-> गृहीतेन्द्रियग्रामो यत्र यत्र वसेन्नरः।
-> स तत्र कुरुक्षेत्रं नैमिषं पुष्करं तथा॥
-
-*Wherever a man who has mastered the company of the senses resides, that place is for him Kurukṣetra, Naimiṣāraṇya and Puṣkara.* [The initial word is also printed as *nigṛhītendriyagrāmaḥ*; both express control of the senses.] *Indriya-grāma*, the host of senses, includes five organs of action, five of knowledge and the mind; though eleven in enumeration, their troublesome multiplicity warrants the term “host.” A person has mastered them who restrains them all. *Yatra yatra* means wherever he dwells, *tatra tatra* there; the named pilgrimage places signify that his presence can confer a holy character upon the locality. The Gītā's **वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता** supports the description of such a devotee as possessing settled knowledge. The author does not mean that the distinction between an ordinary settlement and the Lord's divyadeśas has disappeared. The quotation concerns *gatyantarābhāva*, the situation in which residence at a recognised shrine is impracticable. Then even a locality otherwise lacking that standing becomes worthy through the presence of a foremost Bhagavata. The note cites *Itihāsasamuccaya* 27.18.
-
-<!-- Source PDF p. 28; printed p. 1636. -->
-The event concerning Śāṇḍilī is offered as an illustration. Deśika also cited it in the chapter on the remedy for offences (printed p. 1557). Śāṇḍilī was an eminent woman devotee living on a mountain of an island in the sea. Garuḍa (Vainateya) saw her there and entertained the disparaging thought that such a person ought not live in so base a place. Because of that offence, his wings were burnt; they were restored only when she became pleased with him. Thus an otherwise uncelebrated residence may deserve the highest regard because of the Bhagavata who inhabits it.
-
-Another objection arises. If śāstra declares that the prapanna attains liberation no matter where the body falls, how can the chapter prescribe a particular kind of residence? The author quotes a verse of the *Varāha Purāṇa* which says that one who has surrendered while knowledge is clear may attain liberation without sorrow even if death occurs in a tīrtha or in the home of a caṇḍāla, and even if consciousness or recollection is absent at death:
-
-> ज्ञानसमकाले ... तीर्थे श्वपचगृहे वा।
-> नष्टस्मृतिरपि ... कैवल्यं याति ...॥
-
-*[Fragment only: the printed quotation is too broken to recover fully and its omitted words have not been fabricated.]* In this citation *jñāna-samakāle* indicates the earlier occasion when knowledge was intact, *uktvā* uttering the dvaya or making surrender, *gataśokaḥ* free from sorrow, *tīrthe* in a great pilgrimage place, *śvapaca-gṛhe* in an outcaste's dwelling, *naṣṭasmṛtiḥ api* even if recollection has failed, and *kaivalya* is here used in the sense of mokṣa. The word *deham parityajya* and its import continue onto the next page.
-
-<!-- Source PDF p. 29; printed p. 1637. -->
-The verse continues, *dehaṃ parityajya ... yāti*: after leaving the body, he attains liberation. The statement that there is **no regulation of a special place for the body's fall** is concerned with the constancy of the **fruit**, not with the relative suitability of places for residence. The prapanna's liberation is certain whether he dies in a great tīrtha or a caṇḍāla's home, remembering Hari lucidly or without the ability to recall anything at the last moment. It does not follow that every place is equally appropriate as a dwelling for one still able to choose how to live. Thus this testimony in the *Varāha Purāṇa* removes doubt about the **place and mental condition of death**; it is not a praise of all places as equal dwellings. The Chāndogya is also cited to support the absence of a mandatory time or place for the prapanna's departure.
-
-The commentator gives another verse whose readable parts state that whether the surrendered soul leaves the body at a self-manifested shrine, in a desolate wood, in a revered place or in a disreputable one, and at one time or another, Mukunda, whose greatness the Veda proclaims, brings that person without impediment to His divine Vaikuṇṭha. [The Sanskrit wording is corrupt in the source; its full text is not reconstructed.] That serves the same conclusion: the Lord's gift is not invalidated by the scene of a helpless person's death. The reference to “the fall of the body” anticipates the following chapter, *Niryāṇādhikāra*, which will explain the departure itself.
-
-<!-- Source PDF p. 30; printed p. 1638. -->
-**Three principal divyadeśas: praise of Śrīraṅgam begins**
-
-The author now names the principal divine places that are particularly fitted for the prapanna's residence, in three Tamil devotional stanzas. Śrīraṅgam, with its self-manifested shrine, is described first. Śrī Rāmānuja's instruction *atraiva śrīraṅge sukham āsva* and the affection of numerous Āḻvārs and ācāryas give it special prominence. The first stanza begins:
-
-> ஆராத அருளமுதம் பொதிந்த கோயில்
-> அம்புயத்தோன் அயோத்தி மன்னர்க்களித்த கோயில்
-> தோராத தனிவீரன் தொழுத கோயில்
-> துணையான வீடணற்குத் துணையான கோயில்
-> சேராத பயனெல்லாம் சேர்க்கும் கோயில்
-> செழுமறையின் முதலெழுத்துச் சேர்ந்த கோயில்
-> தீராத வினையனைத்தும் தீர்க்கும் கோயில் ...
-
-*[Tamil-script reconstruction from the author's Kannada transliteration; the stanza continues on the next page.]*
-
-The temple is an abode of the inexhaustible nectar of grace: *ārāda* means never yielding the feeling “enough”; *aruḷ-amudam* the nectar of compassion; *podinda* filled or overflowing; and *kōyil* means the shrine, the dwelling of the Lord. It is the temple that the lotus-seated four-faced Brahmā, *ambuyattōn*, bestowed upon the kings of Ayodhyā, *ayōtti maṉṉar*. It is the temple worshipped by *tōrāda taṉi-vīraṉ*, the incomparable hero Rāma whom none could defeat. For *vīḍaṇaṉ*, Vibhīṣaṇa, who had become Rāma's ally, it was itself an ally, helping him overcome the fear of saṃsāra. It is a shrine that bestows all the difficult-to-obtain aims of human life. *Ceḻu-maṟai* means the magnificent, boundless Vedas, *mutal-eḻuttu* their first letter, the praṇava, and *cērnda kōyil* the temple in which that sacred syllable is present. The remaining expressions will be glossed on the following page.
-
-<!-- Source PDF p. 31; printed p. 1639. -->
-The Tamil stanza of the preceding page concludes:
-
-> தீராத வினையனைத்தும் தீர்க்கும் கோயில்
-> திருவரங்கமெனத் திகழும் கோயில் தானே॥
-
-*The temple that dispels every sin which otherwise cannot be removed is precisely the temple renowned as Śrīraṅgam.* *Tīrāda vinai* means faults not easily extinguished by expiation or by undergoing their consequences; *anaittum* means every one of them; *tīrkkum kōyil* the shrine which removes them; and *tiruv-araṅgam eṉat tikaḻum* means shining under the famous name Śrīraṅgam.
-
-**Purport.** Why does the commentary give Śrīraṅgam the first place? First, the Lord has declared in the enumeration of self-manifested sites **आद्यं स्वयमिदं व्यक्तं विमानं रङ्गसंज्ञिकम्**, “first among the self-manifested shrines is the one called Raṅga.” Secondly it is cherished by numerous Āḻvārs and ācāryas. Thirdly it was especially loved by Rāmānuja, founder of the tradition, as expressed by the instruction in the *Gadya* to dwell in Śrīraṅgam until the body falls. For these reasons Raṅgavimāna is treated as particularly eminent. The opening phrase, “the temple filled with inexhaustible nectar of grace,” admits two grammatical constructions. If *ārāda* qualifies *aruḷ*, the nectar-stream of Raṅganātha's grace never dries up however many souls it benefits. If *aruḷ-amudam* describes Raṅganātha Himself as the nectar of grace, the shrine is filled with Him, and no amount of beholding, serving or enjoying Him ever brings the beholder to the point of saying “enough.” The term *āsecanaka* describes the beloved object whose vision never satiates. The quotation defining it begins at the page-break.
-
-<!-- Source PDF p. 32; printed p. 1640. -->
-The definition of *āsecanaka* is cited: **तृप्तेर्नास्त्यन्तो यस्य दर्शनात्**, “whose sight brings no end to the wish to behold.” Even repeated viewing of such a beloved object leaves the longing to look again. Calling the Lord *amudam*, nectar, indicates that the Raṅga shrine affords supreme tranquillity and freedom from fear to souls distressed by the heat of saṃsāra.
-
-“Temple given to the kings of Ayodhyā”: the Raṅga shrine was worshipped by the Ikṣvāku dynasty. A citation from the *Padma Purāṇa* relates Rāma saying to Vibhīṣaṇa, “So long as the sun and moon, and the earth, endure, reign in your kingdom. Take this supreme possession of mine,” and giving him the Raṅga shrine with the Lord whom the Ikṣvāku family worshipped. Taking the shrine, Vibhīṣaṇa proceeded towards Laṅkā. The quoted verses open **यावच्चन्द्रश्च सूर्यश्च यावत् तिष्ठति मेदिनी ...** and end **रङ्गं विमानमादाय लङ्कां प्रायाद्विभीषणः** [the intermediate line is badly corrupted in the scan]. Thus the Lord of Raṅga is presented as the family's supreme deity.
-
-In the coronation account of the *Vālmīki Rāmāyaṇa* there is also **लब्ध्वा कुलधनं राजा लङ्कां प्रायाद्विभीषणः**, “the king Vibhīṣaṇa obtained the family treasure and went to Laṅkā.” The “family treasure” is not explicitly identified there. Govindarāja and other interpreters, says the commentator, take it as the treasure of the Ikṣvāku family, namely Śrī Raṅganātha. Others, among them Maheśatīrtha, argue from a later passage of the *Uttarakāṇḍa* beginning **किञ्चान्यद्वक्तुमिच्छामि राक्षसेन्द्र महाबल ... आराधय जगन्नाथम् इक्ष्वाकुकुलदैवतम्** that the image was bestowed at the close of Rāma's avatāra, rather than at the earlier coronation; they therefore understand the “family treasure” received at the coronation as the kingship of Laṅkā. The commentator proceeds to examine that explanation rather than merely accepting it.
-
-<!-- Source PDF p. 33; printed p. 1641. -->
-He finds the alternative reading unpersuasive. Vibhīṣaṇa had been installed as king even before the army crossed the ocean; after Rāvaṇa's death he was installed again to secure the actual kingship. If Rāma is said to have bestowed the same kingship *again* at his own coronation, what answer is there to the objection that the same thing was given over and over? Further, one could not then say that Vibhīṣaṇa received no distinct gift at that ceremony.
-
-The later *Rāmāyaṇa* passage, as the commentator reads it, first commands Vibhīṣaṇa: “Regard my command as dear to you; preserve your people in righteousness. Do not neglect my instruction.” Rāma regards Vibhīṣaṇa as an intimate surrendered friend. Since the avatāra's object is the establishment of dharma, the rākṣasas require just governance, and Vibhīṣaṇa is intelligent and attached to dharma, Rāma instructs him to protect the people of Laṅkā by that rule. Although Vibhīṣaṇa cannot bear to be separated from Rāma, he should obey the Lord's order. The later exhortation **आराधय जगन्नाथम् इक्ष्वाकुकुलदैवतम् ... आराधनीयमनिशं सर्वैर्देवैः सवासवैः** commands him to worship the Lord of the world, the deity of the Ikṣvāku family, worthy of perpetual worship by all the gods with Indra. The passage says this much: by that worship Vibhīṣaṇa remains linked to Rāma and serves Him. It does not itself require the inference that the shrine was first given only at that late point. The commentator therefore rejects the reading he attributed to Maheśatīrtha.
-
-What, then, of the *Padma Purāṇa* account? Since Vālmīki's text is the principal authority for the Rāma narrative, one should not impose a contrary chronology merely through other retellings. Yet the *Padma Purāṇa* establishes the traditional identification of the Ikṣvāku family's divine Lord with Raṅganātha, even if Vālmīki does not directly name him as such. The next page draws together the descriptions of that Lord in Vālmīki's own text.
-
-<!-- Source PDF p. 34; printed p. 1642. -->
-Vālmīki uses the designations Nārāyaṇa and Jagannātha for the family deity. Rāma's instruction *ārādhaya jagannātham* refers to the Lord of the world. Elsewhere in the *Ayodhyākāṇḍa*, when Kausalyā hears that Rāma's installation as heir apparent will take place the next day, she meditates upon and worships Janārdana: **प्राणायामेन पुरुषं ध्यायमाना जनार्दनम्** (2.4.33, as cited). In another passage she performs worship of Viṣṇu for her son's well-being: **प्रभाते त्वकरोत्पूजां विष्णोः पुत्रहितैषिणी** (2.20.14 in the source). Rāma with Sītā also approaches Nārāyaṇa for worship: **सह पत्न्या विशालाक्ष्या नारायणमुपागमत्** (2.6.1 as cited). The commentator accepts that these names—Jagannātha, Janārdana, Viṣṇu and Nārāyaṇa—refer to the one worshipped as Raṅganātha. The local temple account also describes Raṅganātha as the deity worshipped by Vibhīṣaṇa. Accordingly he sees no obstacle to the traditional identification.
-
-“Temple worshipped by the incomparable hero”: Rāma's unequalled courage is praised in utterances such as **अहो वीर्यमहो दार्ढ्यं विष्णोरिव हि दृश्यते** [source wording damaged], in Hanumān's remark about no one being able to stand against him in battle, and in a claim that even with the tip of a finger he could destroy his enemies. The poet therefore calls Rāma *tōrāda taṉi-vīraṉ*, the peerless, unconquered hero, and praises the temple worshipped by that hero.
-
-“Temple that became a support to Vibhīṣaṇa, the supporter”: Rāma saw Vibhīṣaṇa as one who had helped him and was devoted to him. He instructs that Vibhīṣaṇa be consecrated over Laṅkā; he acknowledges that his own task was completed with his friend's help and that he ought to repay that aid. The *Yuddhakāṇḍa* citations beginning **विभीषणमिमं सौम्य लङ्कायामभिषेचय** are invoked in that connection. The remainder of the explanation follows.
-
-<!-- Source PDF p. 35; printed p. 1643. -->
-Vibhīṣaṇa is the *tuṇai*, ally, because of his great help. Rāma reciprocated with benefits suited to that help: Vibhīṣaṇa was acknowledged as the king of Laṅkā even before Sītā was recovered, and, in relation to the self-surrender implicit in his appeal *nivedaya*, was assured of the supreme abode. The commentator refers to Deśika's *Abhayapradānasāra* for this interpretation. Hence the temple, the shelter that Vibhīṣaṇa received, is called his *tuṇai*, supporter. Rāma's words *ārādhaya jagannātham* also show that continuing the worship of the Lord brings the highest welfare.
-
-The stanza evokes a traditional account: Raṅganātha manifested Himself with His shrine from the eternal realm in Brahmā's world; from there the shrine came to Ayodhyā and became the Ikṣvāku kings' family deity; it was worshipped by their descendant Rāma; then it passed into the custody of Vibhīṣaṇa Āḻvār; finally He came to rest in Śrīraṅgam. But why did He remain upon the island between the branches of the Kāverī and offer worship to ordinary people, instead of being carried all the way to Laṅkā? The *Raṅgamāhātmya* account answers. On the journey Vibhīṣaṇa encountered Dharmavarman, the Cola king of Nicuḷāpura, now called Uṟaiyūr. The king earnestly begged that the chariot-festival associated with the Ikṣvāku rulers be performed there also. The Lord had promised to dwell in that king's land. Meanwhile Kāverī had performed austerity with the wish to be acclaimed even above Gaṅgā. To fulfil both purposes the Lord prompted Vibhīṣaṇa to agree. Dharmavarman arranged a splendid festival for fifteen days, worshipping Raṅganātha there with great honour. At its conclusion, no effort could raise the shrine for onward travel to Laṅkā: “It could not be moved, despite every attempt,” says the local account. Vibhīṣaṇa was overcome with sorrow.
-
-<!-- Source PDF p. 36; printed p. 1644. -->
-Vibhīṣaṇa asks Raṅganātha how he can receive all other gifts yet be deprived of the very form by which he can attain liberation. The Lord consoles him with the declaration:
-
-> तवाभिमुखमेवात्र शयिष्येऽहं विभीषण।
-
-*Vibhīṣaṇa, I shall repose here facing you*—that is, facing south, towards Laṅkā. Vibhīṣaṇa meditates upon the surrender he has made and receives the Lord's further instruction that, by abandoning other karmas and relinquishing attachment to the fruits of both obligatory and permitted service, he will attain liberation. With the Lord's command he returns to Laṅkā. Because his surrender is a complete surrender and has relinquished worldly claims, there is no doubt that he will reach the highest abode when the body comes to an end.
-
-Once the Lord is pleased, nothing truly needed remains unattainable: **तस्मिन् प्रसन्ने किमिहास्त्यलभ्यम्**. If a person seeks Raṅganātha faithfully, what human end could be withheld? Of all ends the attainment of the divine Vaikuṇṭha is exceedingly hard. When this Lord, through accessibility and affable condescension (*saulabhya* and *sauśīlya*), has undertaken to bestow even Vaikuṇṭha upon the surrendered, He can grant the lesser fruits too. This is why the verse calls His temple the shrine which gathers together every difficult-to-gain benefit.
-
-A further excellence of Raṅgavimāna appears in “temple in which the first syllable of the rich Vedas resides.” The Vedas are limitless; the *praṇava*, **ॐ**, is their first syllable and is pronounced at their opening and close. The author cites **यद्वेदादौ स्वरः प्रोक्तो वेदान्ते च प्रतिष्ठितः** and **आद्यन्तु त्र्यक्षरं ब्रह्म त्रयायस्मिन् प्रतिष्ठिताः** [second citation uncertain], explaining that the shrine both has the visible shape of the praṇava and discloses its meaning. The praṇava chiefly reveals four truths about the Supreme Lord, enumerated on the next page.
-
-<!-- Source PDF p. 37; printed p. 1645. -->
-The praṇava proclaims the Supreme Lord as (1) the primal cause of all; (2) the protector of all; (3) the universal *śeṣin*, the One to whom everything belongs for service; and (4) the spouse of Śrī. Raṅgeśa resides within the Raṅgavimāna, whose exterior form resembles the *a*-element or the praṇava; the form of the shrine therefore vividly expresses these properties. Citations beginning **प्रणवाकारं वेदशृङ्गं महाद्भुतम्** and **प्रपद्ये प्रणवाकारं** are adduced in support [their fuller wording is damaged in the print]. “Temple which removes all endlessly enduring sins” means that, when a prapanna recollects the refuge taken at Raṅganātha's feet, even grave and persistent sins can be removed. A scriptural citation compares their destruction to burning: **एवं हास्य सर्वे पाप्मानः प्रदूयन्ते** [source spelling uncertain]. The same shrine therefore bears the name “the temple resplendent as Śrīraṅgam.” Its high repute is conveyed in the familiar expression **गङ्गे रङ्गमिति ब्रूयात्** and in the daily *sāttumurai* prayers for its untroubled prosperity.
-
-**Introduction to the next hymn.** The inherited devotional interpretation treats Raṅganātha as especially associated with Rāma, Śrīnivāsa with Kṛṣṇa, and Varadarāja with both. Accordingly, after singing of Raṅganātha, Deśika's next stanza praises the Lord of Veṅkaṭādri; the subsequent stanza will praise the Lord of Hastigiri.
-
-<!-- Source PDF p. 38; printed p. 1646. -->
-**A hymn to Veṅkaṭādri**
-
-The Tamil hymn describes the mountain which reveals Kṛṣṇa's feet and brings release:
-
-> கண்ணன் அடியிணை எமக்குக் காட்டும் வெற்பு
-> கடுவினையர் இருவினையும் கடியும் வெற்பு
-> திண்ணம் இது வீடென்னத் திகழும் வெற்பு
-> தெளிந்த பெரும் தீர்த்தங்கள் செறிந்த வெற்பு
-> புண்ணியத்தின் புகலிதெனப் புகழும் வெற்பு
-> பொன்னுலகில் போகமெல்லாம் புணர்க்கும் வெற்பு
-> விண்ணவரும் மண்ணவரும் விரும்பும் வெற்பு
-> வேங்கட வெற்பென விளங்கும் வேத வெற்பே॥
-
-*[Tamil text reconstructed from Kannada transliteration; especially the last pāda should be checked against a Tamil edition.]*
-
-*The hill that reveals to us the pair of Kṛṣṇa's feet; that removes the twofold karma of those afflicted by grievous sin; that shines so that one says with certainty, “This is liberation itself!”; where great clear and sacred waters gather; praised as a refuge for merit; giving access to all the enjoyment of the golden world; loved by both the heavenly and earthly inhabitants; the renowned Veṅkaṭa hill, praised in the Veda.*
-
-The commentary gives a word-by-word interpretation. *Kaṇṇan*, Kṛṣṇa, manifests here as Śrīnivāsa; *aḍi-iṇai* is His pair of lotus feet; *emakku*, to us who are so insignificant compared with Him; *kāṭṭum*, showing directly; and *veṟpu*, the mountain. One construction says that Śrīnivāsa Himself shows His own feet by the gesture of His right hand, indicating those feet as both the supreme means and the supreme goal. *Kaḍuviṉaiyar* are people burdened by cruel offences; *iruviṉai* are the twofold stocks of karmic merit and demerit; *kaḍiyum* means that the mountain cuts them off. One earlier teacher is cited as glossing *iruviṉai* with particular emphasis on a great accumulation of sins. *Tiṇṇam* means certainly; *idu vīḍeṉṉa* “one may say this is Vaikuṇṭha”; *tikaḻum* it shines; *teḷinda perum tīrttaṅgaḷ* are the excellent pure springs and pools, such as Ākāśagaṅgā, Pāpanāśinī and the Pāṇḍava tīrthas; *ceṟinda* means gathered abundantly. *Puṇṇiyattiṉ pugal* describes it as a refuge of blessedness. *Poṉ-ulagu* is the golden or resplendent supreme abode; *pōgam ellām puṇarkkum* means making available its fullness of bliss. *Viṇṇavar* are the heavenly beings, *maṇṇavar* earthly people, and *virumbum* loved and sought by both. The stanza concludes by celebrating the renowned mountain Śrī Veṅkaṭādri.
-
-<!-- Source PDF p. 39; printed p. 1647 [scan numeral broken]. -->
-**Purport.** The hill's renown is already established; the stanza now says why it is an appropriate residence. *Kaṇṇan aḍi-iṇai emakku kāṭṭum veṟpu* permits two readings. It may denote the mountain showing Kṛṣṇa's feet as a rescuer to us who are sinking in saṃsāra. Or it may refer to Śrīnivāsa, Kṛṣṇa Himself, instructing devotees not to fear or grieve but to take His two feet alone as their means and end, and pointing down to them through His hand in the *abhaya* gesture. The mountain is thus the place of the Lord's gracious public teaching.
-
-*Kaḍuviṉaiyar iruviṉaiyum kaḍiyum* teaches that even among offenders the mountain gives occasion for release from merit and demerit alike. Deśika's *Dayāśataka* 37 addresses the Lord's compassion at Vṛṣagiri: those who, though defiled by many faults, come to live near the hill even under an ordinary pretext—such as securing bodily maintenance—may gradually obtain penitence through His grace and have their faults remedied. For an aspirant to the final state, meritorious karma itself can obstruct release as surely as sinful karma, since both bind the self to their respective fruits. The cited śruti **पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति** teaches the discarding of both. Residence is not necessarily limited to an incidental pretext: the prapanna who deliberately meditates upon the Lord has even greater reason for confidence. The scriptural claim about the protection of Viṣṇu's weapons opens the next page.
-
-<!-- Source PDF p. 40; printed p. 1648. -->
-The *Viṣṇudharma* is cited: **तानि कृष्णस्य चक्रादीन्यायुधानि ... रक्षन्ति सकलापद्भ्यः**, “Kṛṣṇa's weapons, beginning with the discus, protect from every peril.” The greatest peril for the embodied soul is saṃsāra; other perils spring from it. Śrīnivāsa's weapons protect from all these. Even someone who initially takes residence at the sacred hill on an ordinary pretext may, in time, develop sincere devotion. Nammāḻvār calls the Lord of Tiruveṅkaṭam the medicine that dispels the severe karmic disorders and their attendant suffering, in the line **செடியார் வினைகள் தீர்மருந்தே திருவேங்கடத்தெம்பெருமானே** [Tamil wording partially restored from the Kannada transcription; cf. *Tiruvāymoḻi* 6.10.7].
-
-*Tiṇṇam idu vīḍeṉṉa tikaḻum veṟpu*: this mountain shines like Vaikuṇṭha manifest on earth, because the experiences sought in the transcendent realm can be found here—exclusive enjoyment of the Supreme Lord and the service which gives Him pleasure. It is therefore called a *bhū-Vaikuṇṭha*. A further verse pictures Śrīnivāsa on Añjanādri revealing, with His auspicious hand, “this is Vaikuṇṭha,” even to celestial beings and asuras; it describes the primal cosmic Lord bearing Lakṣmī upon His chest [Sanskrit original damaged in the source]. Just as Śrī's Lord is attended there by the eternally liberated ones, so He is served by them here. Nammāḻvār's verses to Tiruveṅkaṭam call Him the Lord of the celestials and of the *nityasūris*, describe the immortal host standing in praise of Him, and call Him the Lord of Veṅkaṭam whom the great companies of the immortals desire to worship. The commentator points particularly to the tenth decad of the sixth centum of the *Tiruvāymoḻi*. The discussion continues on the next page.
-
-<!-- Source PDF p. 41; printed p. 1649. -->
-The mountain is praised as one where all enjoyments of the golden world are obtained and as a mountain sought both by dwellers in heaven and by human beings. “A mountain where clear and abundant holy waters gather” refers to its tīrthas. Near Śrīnivāsa's abode flows the concealed Ākāśagaṅgā; Pāpanāśinī descends as a rapid waterfall. Each day clear water from Ākāśagaṅgā is brought in a silver vessel for the Lord's bathing. The water is pure as the mind of a virtuous man, as the cited sage's saying describes it. The further designation, “mountain where abundant holy waters gather,” also indicates the people who assemble there: those without children, those deprived of sight, the ill, and others afflicted in many ways seek Śrīnivāsa, receive what they requested, and return even from far away in gratitude to worship and perform service. Attaining peace of mind, they go back to their own homes, declaring this Lord the giver of every good. The mountain is thus a refuge for welfare of every kind. Dharma which accomplishes the highest good is called **वैष्णवं धर्मं सनातनम्**, the eternal Vaiṣṇava dharma. Śrīnivāsa, who embodies that dharma, dwells here: **वैकुण्ठं परमं मुक्त्वा स्वामिपुष्करिणीतटे रमया सह मोदते**—“Leaving supreme Vaikuṇṭha, He delights on the bank of Svāmipuṣkariṇī with Ramā.” “Leaving” does not imply that He has ceased to dwell in Vaikuṇṭha. This is the mountain praised in the Veda in the words beginning **अरायि काणे विकटे गिरिं गच्छ सदाश्वे** [the transmitted citation is damaged]; hence it is described as the hill extolled by the Vedas.
-
-<!-- Source PDF p. 42; printed p. 1650. -->
-The foregoing reveals that Tirumala too is a worthy residence for a prapanna. The next stanza establishes that Kāñcī, beloved of the Lord and His devotees, is equally a place where he may live. The deity dwelling there is understood in the form of both Rāma and Kṛṣṇa. The first half of the Tamil stanza praises Hastigiri as the dwelling of Rāma, the latter half as the dwelling of Kṛṣṇa:
-
-> உத்தம அமர்த்தலம் அமைத்ததோர் எழில் தனு உயர்த்த கணையால்
-> அத்திரவரக்கன் முடி பத்தும் ஒரு கொத்தென உதிர்த்த திறலோன் ...
-
-[The joined Tamil wording is restored from Kannada-script transliteration; compare the next page.] *Uttama amar* is the unsurpassable battle between Rāma and Rāvaṇa. The familiar expression **रामरावणयोर्युद्धं रामरावणयोरिव** says that their combat could be compared only with itself: there is no other example. *Talam* is the field of battle; *amaitta ... eḻil taṉu* indicates the singular, resplendent bow, suitably prepared and set in use; *uyartta kaṇaiyāl* means “by the arrow mounted upon it.” The opponent Rāvaṇa, furnished with potent weapons, had claimed **द्विधा भज्येयमेवं वा न नमेयं कथंचन**—that he might be cut in two but would never bend to anyone. Rāma, by his arrow, cast down all ten of that Rāvaṇa's heads like one bunch falling to the earth. If the source is read as *aruḷōṉ*, it emphasizes the compassion of Rāma, who by destroying the wicked accomplished the world's good. The hymn then turns to His Kṛṣṇa-incarnation: *mattu-uṟu mikutta tayir* refers to the thick, plentiful curd vigorously churned with a churning-stick, and the next expressions refer to the butter that results from it.
-
-<!-- Source PDF p. 43; printed p. 1651. -->
-The stanza continues:
-
-> மத்து உறு மிகுத்த தயிர் மொய்த்த வெண்ணெய் வைத்தது உண்ணும் அத்தே
-> அத்திகிரி பத்தர் வினை தொத்தற அறுக்கும் அணி அத்திகிரியே॥
-
-[Tamil restoration uncertain at the opening; the Kannada copy clearly gives the sense of butter, Hastigiri and the discus.] When abundant thick curd has been churned well, butter collects. Yaśodā and the other cowherd women put it away, but Kṛṣṇa, the perfect Lord, eats that very butter. Hastigiri at Kāñcī, where Śrī Varadarāja resides, is the abode of Him who appeared both as Rāma and as Kṛṣṇa. The word *pattar* refers to devotees who have sought Him; *viṉai* to their sins; the mountain cuts off these sins so entirely that they have no remaining connection with the devotees. Since Hastigiri itself accomplishes the removal of the devotee's hostile sins, the Lord's divine discus (*āḻi/cakra*) is, as it were, merely an ornament (*aṇi*) on Him. The point is not that Sudarśana is powerless, but that Hastigiri's gracious power already performs what the weapon ordinarily would accomplish.
-
-**Purport.** Rāma's war with Rāvaṇa is named *uttama amar*, for it was fearful, awe-inspiring and beyond comparison. One says “the sky is like the sky; the sea is like the sea” because those have no sufficient comparison. In just that fashion, “Rāma's and Rāvaṇa's battle is like Rāma's and Rāvaṇa's battle.” The shining, unmatched bow carried there is the *eḻil taṉu* of the verse. Its history follows.
-
-<!-- Source PDF p. 44; printed p. 1652. -->
-Formerly Viśvakarman fashioned two bows to test the supremacy of Viṣṇu and Rudra for the gods. Viṣṇu's power rendered Śiva's bow powerless, as the citation states: **जृम्भितं तद्धनुः शैवं विष्णुपराक्रमैः। अधिकं मेनिरे विष्णुं देवाः सर्षिगणास्तदा॥**—“The Śaiva bow was made to slacken through Viṣṇu's power; the gods and the seers then regarded Viṣṇu as superior.” Rudra gave his bow to King Devarāta of Videha. Viṣṇu deposited His bow at the hermitage of Ṛcīka. In Janaka's hall Rāma, who was an avatāra of Viṣṇu Himself, broke the Śaiva bow with ease and married Sītā. The Vaiṣṇava bow passed from Ṛcīka through his son Jamadagni to his grandson Paraśurāma. Hearing that Rāma had broken Śiva's bow, Paraśurāma challenged him. He offered Rāma the Vaiṣṇava bow and an arrow, declaring that he would regard him as fit for single combat if he could string the bow and shoot. Rāma immediately bent and strung it and mounted the arrow. Seeing this, Paraśurāma surrendered that bow and his arrows to Rāma and went to Mount Mahendra, bringing his avatāra to its close. Rāma afterwards entrusted the bow to Varuṇa; through Indra it came into Agastya's possession. That sage bestowed it upon Rāma, saying **इदं दिव्यं महच्चापं हेमरत्नविभूषितम्। वैष्णवं पुरुषव्याघ्र निर्मितं विश्वकर्मणा॥**—“Here is the great divine Vaiṣṇava bow adorned with gold and gems, O tiger among men, fashioned by Viśvakarman.” He also gave Rāma a supreme Brahmā-given arrow and a sword. This celebrated bow was the one with which Rāvaṇa was slain. Thus it is rightly called an exceptionally radiant bow. Prompted by Mātali, Rāma used Agastya's dazzling arrow, cited as **ब्रह्मदत्तं महाबाणम् अमोघं युधि वीर्यवत्** [exact ending uncertain in the copy].
-
-<!-- Source PDF p. 45; printed p. 1653. -->
-It was with that missile that Rāma accomplished Rāvaṇa's death. Nor was Rāvaṇa an ordinary adversary: he had immense strength and command of astras and weapons. The compound *attira-varakkaṉ* marks his power in arms. When Rāvaṇa hurled his eight-belled spear at Vibhīṣaṇa, Lakṣmaṇa, fearing for Vibhīṣaṇa, interposed himself. His arrows failed to strike down the spear; it pierced his chest and left him unconscious. Such was Rāvaṇa's weapon-power. Against this foe Rāma cast down the ten heads as a single cluster, revealing extraordinary heroism. The Kāñcī Lord is praised as that very Rāma.
-
-The hymn then adores Him as Kṛṣṇa. Yaśodā and other cowherd women churned butter from the thick curd, and to keep Kṛṣṇa from it set it up beyond his reach. Nevertheless he ate it, accompanied by his friends. The commentator recalls Kureśa's thirty-eighth verse of the *Atimānuṣastava*, which asks Kṛṣṇa: “Although your own house had abundant milk, curd and butter, why did you steal them from neighbouring houses? Having eaten, why did you break the pots containing what remained, before the women's eyes? Why did you cover yourself in milk and butter and become the object of their laughter?” The scan preserves the beginning **सत्येन गव्यनिवहे निजधाम्नि भूम्ना ...** and an ending **... गोपीजनस्य परिहासपदं ...** [middle words corrupt]. That apparently childish theft displays how freely the Supreme Lord comes among those who rely on Him—His *saulabhya*, *sauśīlya* and *vātsalya*. As Rāma He protected those taking refuge and destroyed their adversaries; as Kṛṣṇa He revealed unusual intimacy and love towards His devotees.
-
-<!-- Source PDF p. 46; printed p. 1654. -->
-In both avatāras He made the protection of those who surrender His firm purpose. Rāma declares **सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम॥**—“To one who has surrendered even once, saying ‘I am Yours,’ I grant freedom from fear from all beings: this is my vow.” Kṛṣṇa declares **मामेकं शरणं व्रज। अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥**—“Seek refuge in Me alone. I shall free you from all sins; do not grieve.” By His *sauśīlya*, accessibility, affection and mercy He saved, among others, the vulture, monkey, crow and rākṣasa, and the cowherd women, Akrūra, Uddhava and the garland-maker. He is therefore called the supremely trustworthy friend, *attaṉ*. Rāma is **रामो द्विर्नाभिभाषते**, one who does not speak twice: His utterance never fails. Kṛṣṇa likewise assures Draupadī that the sky might fall, earth split, Himālaya shatter and the ocean dry up, but His word would never prove vain: **द्यौः पतेत् पृथिवी शीर्येत् ... न मे मोघं वचो भवेत्** [middle portion damaged]. Rāma tells Sītā **अप्यहं जीवितं जह्यां त्वां वा सीते सलक्ष्मणाम्। न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः॥**—“I would relinquish life, you, Sītā, and Lakṣmaṇa, but not break my pledge, especially one made to Brahmins.” His pledge to surrendered persons is thus inviolate. Since Hastigiri is the dwelling of such a trustworthy protector, it is a fitting place for a prapanna. There is also no fear that living there will expose him to newly accumulated deliberate sin: Hastigiri destroys the sins of those who worship. [The last lines of this page are badly damaged and continue on the next.]
-
-<!-- Source PDF p. 47; printed p. 1655. -->
-In the *Sudarśanāṣṭaka* the discus is praised as **निखिलदुष्कर्मकर्शन** [orthography uncertain], “the remover of all evil deeds.” But at Hastigiri the mountain itself fulfils that task, so that the discus held in the Lord's hand is poetically described as an ornament. By these three Tamil hymns the glories of Śrīraṅgam, Tirumala and Kāñcī have been shown, and these three are recommended as principal residences for the surrendered person.
-
-A second consideration is concealed in this threefold arrangement. The prapanna continually savours meditation upon the Lord's lotus feet, and the *rahasya-traya*, the three sacred secrets, are of special importance to him. These three shrines are expounded as bearing the meaning of those three mantras. (1) The Śrīraṅgam stanza: expressions about the first, richly endowed syllable convey the meaning of the *praṇava* in the *mūlamantra*; that about removing all sins signifies the whole meaning of *namaḥ*; the temple as support to Vibhīṣaṇa gives the import of *namaḥ* as complete dependence; the inexhaustible grace conveys the *Nārāyaṇa* word; and the temple worshipped by the Lord's servant conveys the dative ending, service for His sake. [The precise segmentation of two damaged expressions remains uncertain.] (2) In the Tirumala stanza, “the mountain praised as refuge of the meritorious” brings out the first member of the *dvaya*; “the mountain joining [its people] to the golden world” indicates its second member. (3) The Hastigiri stanza describes the compassionate Rāma removing the harm created by the senses, tenfold like Rāvaṇa's heads, and addresses devotees whose sins He cuts away. Thus it conveys **अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि** and **मामेकं शरणं व्रज**, the Lord's promise and command in the *caramaśloka*.
-
-<!-- Source PDF p. 48; printed p. 1656. -->
-Kṛṣṇa's charioteering promise to Arjuna is an unfailing word, just as Rāma's own solemn pledge **सकृदेव प्रपन्नाय ...** is traditionally treated as the Rāma-*caramaśloka*. This explains the description of the Hastigiri Lord as the Lord of supreme fidelity to His speech. The three hymns establish that the main sites frequented by God and His servants are suitable places to spend one's life after surrender. But if a person cannot dwell in any of them because of the demands of bodily maintenance, what then? The author gathers the chapter's whole teaching into another Tamil verse: the place where a supremely wise and single-minded Bhagavata dwells should be considered the gathering place of every sacred river and site. As the citations put it, **वसन्ति वैष्णवा यत्र तत्र सन्निहितो हरिः**—“Where Vaiṣṇavas reside, Hari is present”; and **निरपेक्षं मुनिं शान्तं निर्वैरं समदर्शिनम्। अनुव्रजाम्यहं नित्यं पूयेयेत्यङ्घ्रिरेणुभिः॥**—“I continually follow the unselfish, peaceful sage, free of enmity and equal in vision, so that I may be purified by the dust of his feet.”
-
-The next Tamil stanza begins with *tēṉ-ār kamalat tirumakaḷ nātaṉ*, “the Lord of Śrī, who was born upon a lotus overflowing with nectar.” Its opening designates Lakṣmī as the lotus-born woman, the supreme among women, and God as Her consort. [The other opening words are legible only in fragments in the printed Kannada transliteration; the stanza's concluding half is treated on the next page.]
-
-<!-- Source PDF p. 49; printed p. 1657. -->
-The final part of the Tamil verse names the great places:
-
-> ... கானறியும் கங்கையும் காவிரியும் கடலும்
-> நானா நகரும் நாகமும் கூடிய நன்னிலமே॥
-
-[Reconstructed Tamil: the Kannada reading of the first words, particularly *kāṉ-aṟiyum*, is uncertain.] The Lord, consort of Śrī, shines in His eternal abode, the luminous *paramapada*. *Tikaḻntu* may alternatively qualify the heaven as self-luminous. *Uṟaiyum* means that He dwells there permanently. The persons delighting in that world without hankering after other ends seek the Lord's service alone. Wherever such exalted devotees dwell on earth, that place is to be accounted a noble region assembling in itself the benefits of the renowned sacred regions: the wooded Himālaya and Badarikāśrama, Gaṅgā and its sanctified banks—Haridvāra, Prayāga, Kāśī and others—the Kāverī and the holy places on its banks, including Śrīraṅgam and Śrīraṅgapaṭṭana, the seaside tīrthas of Darbhaśayana, Janārdana and Setu, and many cities, including Avantī, Mathurā and Māyā. Even *nāka*, the supreme divine abode, is said to be there. The expression “wooded” is construed by some commentators with Himālaya alone, but it may also qualify these other regions insofar as they are all places sustaining the dharmas prescribed by scripture. In this sense the home of a distinguished Bhagavata is the excellent site in which all such places are gathered.
-
-<!-- Source PDF p. 50; printed p. 1658. -->
-**Purport.** Best is the region where devotion to God and a multitude of Bhagavatas coexist. If that cannot be attained, one should live where at least one person shines with the qualities of a true devotee. Contact with such a saint cleanses sin, as in the sayings **दर्शनेन साधवः** and **अघं विधुन्वन्ति मुहूर्तसेवया** [first citation incomplete in print]. The benefits of bathing in sea, Gaṅgā and Kāverī, or residing in celebrated cities and shrines, may be had there too.
-
-*Tēṉ-ār kamalat tirumakaḷ* portrays Lakṣmī as springing from a nectar-filled lotus and therefore endowed with tenderness, beauty and the very embodiment of divine grace. She is not disposed to harshness against those who seek Her. Such persons' prayers need not remain unfulfilled. As the mediating *puruṣakāra*, She moves the Lord to protect even where He would otherwise act as disciplinarian and punish. The designation “Lord of Śrī” also indicates that She remains inseparably with Him in supreme Vaikuṇṭha. The expression therefore intimates the meaning of the *Śrīmat* element in the latter half of the *dvaya*. The noble devotees dwelling in the earthly abode of that Lord are precisely those who delight in His service alone; their dwelling becomes the meeting point of all holy sites and the eternal realm. The *Abhītistava* similarly describes such an abode as **तदक्षयतपोवनं तव च राजधानी स्थिरा ...**, an enduring hermitage, the Lord's permanent capital, a seat of blessed enjoyment, and the fortified abode of noble deeds. By naming Vaikuṇṭha, the verse also points forward to the subsequent chapter, which will describe departure towards the final end.
-
-<!-- Source PDF p. 51; printed p. 1659. -->
-Prahlāda's Lord Narahari tells him, in a *Bhāgavata* verse beginning **यत्र यत्र च मद्भक्ताः प्रशान्ताः समदर्शिनः ...** (7.10 in the source), that wherever his devotees dwell—people who have mastered inner and outer faculties, regard all things equally because they are pervaded by God, do good to others, and abide in devotion to the teacher and in knowledge—they sanctify the place. Even those born in lands otherwise deemed ritually alien are holy through this devotion. The introduction recapitulates the chapter: a person who has completed surrender should, until the body ends, seek a place beloved by the Lord and His devotees. Where that cannot be found, living beside even one exalted Bhagavata and gaining his pleasure is equal in benefit to life among all sacred places. This has been stated positively in the initial verse: the sages call holy those places generally suited to the Lord's devotees. The closing verse now states the converse. However famous a place once was for the Lord's residence and the esteem of the ancient seers, if it is no longer dear to people who relish the nectar of Vaikuṇṭha's stories, it is not automatically fit as a residence. *Vaikuṇṭha-kathā-sudhārasa-bhujām* means those who drink as nectar the stories of Śrīman Nārāyaṇa's divine actions; *cētase* refers to their minds. Their actual delight, not a place's reputation alone, is the touchstone.
-
-<!-- Source PDF p. 52; printed p. 1660. -->
-The chapter's verse reads, with uncertain words supplied from the explanatory prose:
-
-> सा काशीति न चाकशीति भुवि सायोध्येति नाध्यास्यते।
-> सावन्तीति न कल्मषादवति साकाञ्चीति नोदञ्चति।
-> धत्ते सा मथुरेति नोत्तमधुरं मान्या हि नान्या पुरी।
-> या वैकुण्ठकथासुधारसभुजां रोचेत नो चेतसे॥ ४३॥
-
-“That city which does not please the minds of those who drink the nectar of Vaikuṇṭha's stories shines no more merely because it is called Kāśī; is not made a dwelling merely by the name Ayodhyā; does not protect from stain merely by being called Avantī; does not rise in distinction merely by being called Kāñcī; does not bear supreme sweetness [or the highest burden] merely by the name Mathurā; and no other city is held worthy merely by reputation.”
-
-The commentary explains each word-play. Kāśī's famous name and the Gaṅgā baths available there cannot alone render a place luminous where the devotees do not rejoice to reside. Ayodhyā, Rāma's birthplace, literally an “unconquerable” city, does not by that name alone become a desirable residence for the surrendered. Even Avantī, although famed in former days, cannot by its name alone protect one from sin. Kāñcī, made illustrious by Varadarāja's presence, derives living importance also from its festivals, the worship dear to the Bhagavatas, Vedic chant and the chanting of the Tamil Veda. Without the devotees' affection, mere possession of a shrine is not the whole criterion of eminence. Nor does the name of Mathurā, Kṛṣṇa's birthplace, by itself secure supreme sweetness or the burden of guiding to Vaikuṇṭha. Māyā and every other celebrated city are judged in like fashion. The central consideration is where the Lord's devotees themselves rejoice to live.
-
-<!-- Source PDF p. 53; printed p. 1661. -->
-Scripture lists Śrīmuṣṇam, Veṅkaṭādri, Śālagrāma, Naimiṣāraṇya, Totādri, Puṣkara, Badarikāśrama and the seven liberation-bestowing cities—Ayodhyā, Mathurā, Māyā, Kāśī, Kāñcī, Avantī and Dvārakā. Such places have indeed been celebrated. The opening of the chapter explained that their fame arose because they were dear to the Lord's devotees. The last verse clarifies that an old reputation does not settle the present question of residence: should those places cease to enjoy the esteem and company of exalted Bhagavatas, a prapanna need not choose them merely for their names. The presence of a single nominal Vaiṣṇava does not make an entire city suitable; proximity to an outstanding devotee whom one can serve and please does. Those here called the drinkers of the nectar of Vaikuṇṭha's stories find the Lord's divine acts inexhaustible, as the *Bhāgavata* saying **को नाम तृप्येद् रसवित् कथायां ...** suggests. Nor is the term confined to successful hearing. It also signifies the right occupation of all the senses: **मनः कृष्णपदारविन्दयोर्वचांसि वैकुण्ठगुणानुवर्णने**—the mind at Kṛṣṇa's lotus feet and words in describing Vaikuṇṭha's virtues; hands in worship; eyes in contemplating the Lord's icon and shrine; the nose in enjoying the fragrance of tulasī laid upon His feet; the feet in walking to His temple; the head in bowing at His feet. The remainder of the enumeration and its concluding qualification appear on the next page.
-
-<!-- Source PDF p. 54; printed p. 1662. -->
-Such saints have made every bodily faculty fruitful through devotion. For the eyes the author recalls **मुकुन्दलिङ्गालयदर्शने दृशौ**—sight devoted to Mukunda's form and temple; for the feet **पादौ हरेः क्षेत्रपदानुसर्पणे**; for the head **शिरो हृषीकेशपदाभिवन्दने**. A place famous by name but not attractive to persons of this kind is not by that fact alone the ideal home for a prapanna. An objection may be made: suppose a person who has duly surrendered must earn a living in an obscure village, unable to dwell either in a great Vaiṣṇava settlement or near an exalted devotee. Does liberation then become doubtful? No. The promise of liberation given by surrender is not withdrawn. But such a place supplies little help for avoiding deliberate later sins or developing knowledge. Consequently, as far as possible, the prapanna ought to make an effort to live in the sort of place set out above. Here ends the Kannada explanation and purport entitled **Ācārya-hṛdayānveṣiṇī**, by Tirunārāyaṇapuram Vijayarāghava Śarma, of the nineteenth chapter, **Sthāna-viśeṣādhikāra**, of *Śrīmad Rahasyatrayasāra*. **श्रीमते श्रीनिवासमहादेशिकाय नमः**—Homage to Śrīnivāsa Mahādeśika.
-</details>
-
 <details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
-
-**उन्नीसवाँ अधिकार : स्थानविशेषाधिकार**
-
-श्रियै नमः। श्रीमते रामानुजाय नमः। श्रीमते निगमान्तमहादेशिकाय नमः॥
-
-*श्रीदेवी को नमस्कार; श्रीरामानुज को नमस्कार; श्रीनिगमान्तमहादेशिक को नमस्कार।*
-
-यत्रैकाग्र्यं च भगवत्पादसेवार्चनादेः
-यत्रैकान्त्यव्यवसितधियो यस्य कस्यापि लाभः।
-वासस्थानं तदिह कृतिनां भाति वैकुण्ठकल्पं
-प्रायो देशा मुनिभिरुदिताः प्रायिकौचित्यवन्तः॥ ४२॥
-
-*जिस स्थान में भगवान् के चरणों की सेवा, पूजा आदि में चित्त की एकाग्रता सुलभ हो और जहाँ किसी एक भी ऐसे पुरुष का सङ्ग प्राप्त हो सके जिसकी बुद्धि एकान्तभक्ति में दृढ़ता से स्थिर है, वह निवासस्थान अपने कर्तव्य को सम्पन्न कर चुके प्रपन्नों के लिए इस संसार में वैकुण्ठ के तुल्य शोभित होता है। मुनियों के द्वारा प्रशंसित पुण्यदेशों की महिमा प्रायः ऐसी अनुकूलता के कारण होती है।* [प्रसङ्गानुसार सम्भावित पाठ : श्लोक की कुछ पदावली मुद्रित पङ्क्तियों के क्षतिग्रस्त होने के कारण कन्नड पदार्थानुसार संयोजित की गई है।]
-
-**अवतारिका।** पूर्व अधिकार में बताया गया कि तत्त्वज्ञान प्राप्त प्रपन्न समर्पण के अनन्तर जानबूझकर नये अपराध नहीं करता; फिर भी कभी ऐसा अपराध हो जाए, तो उसके लिए निर्दिष्ट प्रायश्चित्त से उसका परिहार करता है। समर्पण के बाद बुद्धिपूर्वक अपराध होने का कारण रजोगुण और तमोगुण का प्रभाव है। प्राज्ञ मनुष्य का कर्तव्य इन दोनों गुणों को घटाना और सत्त्वगुण को बढ़ाना है। इसीलिए अब यह उपदेश दिया जाता है कि प्राज्ञ प्रपन्न को सत्त्ववृद्धि के लिए किस प्रकार के विशेष स्थान में रहना चाहिए।
-
-**पदार्थ।** *यत्र*—जिस दिव्य स्थान में। *भगवत्पादसेवार्चनादेः*—भगवान् के पादों की सेवा, अर्चना और उन-जैसे दूसरे कार्यों में। यहाँ *आदि* शब्द से निम्न नौ प्रकार की सेवाएँ भी सङ्गृहीत हैं—
-
-श्रवणं कीर्तनं विष्णोः स्मरणं पादसेवनम्।
-अर्चनं वन्दनं दास्यं सख्यमात्मनिवेदनम्॥
-
-*भगवान् विष्णु का श्रवण, कीर्तन, स्मरण, पादसेवन, अर्चन, वन्दन, दास्य, सख्य तथा आत्मनिवेदन।* व्याख्या में पादसेवन और अर्चन को विशेष रूप से कहकर इन सभी कैङ्कर्यों का ग्रहण किया गया है। जिस स्थान में इन सबमें एकाग्रता प्राप्त हो, वह निवास के योग्य है। यदि सबके लिए ऐसी सुविधा न हो, तो भी वहाँ कम-से-कम एक ऐसे एकान्तिक भक्त का सङ्ग सुलभ हो जो रजस् तथा तमस् की प्रवृत्ति को दबाकर सत्त्ववृद्धि में सहायक हो।
-
-<!-- मूल पीडीएफ पृष्ठ ४; मुद्रित पृष्ठ १६१२। -->
-*व्यवसितधियः*—परमैकान्तिक धर्म में क्या त्याज्य है और क्या उपादेय, इस विषय में निश्चयात्मक बुद्धिवाला पुरुष। *यस्य कस्यापि*—किसी एक का भी, वर्ण तथा आश्रम के भेद का यहाँ कोई प्रतिबन्ध नहीं है। *लाभः*—उसका प्राप्त होना। *तत्*—वैसा ही स्थान। *कृतिनाम्*—भरन्यास करके कृतकृत्य हुए प्रपन्नों के लिए। *वासस्थानम्*—रहने योग्य स्थान। *इह*—इस भूतल पर। *वैकुण्ठकल्पं भाति*—वैकुण्ठ के समान प्रकाशमान होता है। *प्रायो देशाः*—प्रसिद्ध पुण्यप्रदेश। *मुनिभिरुदिताः*—मुनियों द्वारा प्रशंसित। *प्रायिकौचित्यवन्तः*—प्रायः उनके भक्तों के निवास अथवा भगवत्सेवा में एकाग्रता के अनुकूल होने से उन स्थानों को महिमा प्राप्त है।
-
-**तात्पर्य।** भरन्यास करके मुख्य कर्तव्य को पूर्ण कर चुके प्रपन्न को देहान्त तक किस स्थान में रहना चाहिए? श्रीरङ्गम् आदि दिव्यक्षेत्र ऐसे स्थान हैं। वहाँ भगवान् की चरणसेवा तथा ध्यान में चित्त एकाग्र रह सकता है। इससे सत्त्व का उत्कर्ष होता है, बुद्धिपूर्वक अपराध करने की कामना घटती है तथा ऐहिक विषयों से विरक्ति उत्पन्न होती है। तब जीव अपने स्वरूप के अनुरूप भगवद्भागवतकैङ्कर्य में स्थिर रह सकता है। अनेक ज्ञानी प्रपन्नों के वहाँ एकत्र होने से पूर्वोक्त सभी विधियों का पालन भी सुगम होता है। आगे चार प्रधान पुण्यक्षेत्रों की प्रशंसा में श्लोक कहा जाता है—
-
-श्रीरङ्गमङ्गलमणिं करुणानिवासं ।
-श्रीवेङ्कटाद्रिशिखरालयकालमेघम् ।
-
-*श्रीरङ्गम् के मङ्गलमय रत्न और करुणा के निवास; श्रीवेङ्कटाद्रि के शिखर पर विराजमान श्याममेघ के समान भगवान् …* [शेष दो चरण अगले पृष्ठ पर हैं।]
-
-<!-- मूल पीडीएफ पृष्ठ ५; मुद्रित पृष्ठ १६१३। -->
-श्रीहस्तिशैलशिखरोज्ज्वलपारिजातं ।
-श्रीशं नमामि शिरसा यदुशैलदीपम् ॥
-
-*हस्तिगिरि के शिखर पर शोभित पारिजात तथा यदुशैल के दीपकस्वरूप श्रीपति को मैं सिर झुकाकर नमस्कार करता हूँ।* इन चार विशेष क्षेत्रों के नाम श्रीरङ्गम्, तिरुमलै, काञ्चीपुरम् तथा मेलुकोटे हैं। दक्षिणदेश में ऐसे अनेक और दिव्यक्षेत्र हैं। वानमामलै, आळ्वार्तिरुनगरी, श्रीविल्लिपुत्तूर तथा कुम्भकोणम् आदि पुण्यस्थानों में भी वास किया जा सकता है।
-
-श्रीभाष्यकार श्रीरामानुज का श्रीरङ्गक्षेत्र में अत्यन्त अनुराग था। *शरणागतिगद्य* में श्रीरङ्गनाथ के आदेश का भाव उद्धृत है—
-
-यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व।
-
-*शरीरपात होने तक यहीं श्रीरङ्गम् में सुखपूर्वक निवास करो।* [प्रसङ्गानुसार सम्भावित पाठ : मूल उद्धरण का अन्तिम अंश अस्पष्ट है।] श्रीरामानुज ने अपने शिष्यों के परम हित के लिए इस आदेश का तात्पर्य समझाया। इसी प्रकार तिरुनारायणपुरम् में भी उन्होंने शिष्यों को एक कुटीर बनाकर रहने का निर्देश दिया।
-
-ऐसे दिव्यक्षेत्रों में भगवान् अर्चावताररूप से सबको सुलभ होते हैं। उनके दर्शन और स्मरण से शोक के कारणभूत रजस् तथा तमस् का निराकरण होकर सत्त्ववृद्धि होती है। वहाँ निष्कपट एकान्तभक्ति से उनकी आराधना करनेवाले परमभागवत भी रहते हैं; उन महात्माओं की दृष्टि के अन्तर्गत आने से उक्त सत्त्ववृद्धि और भी अधिक होती है। शास्त्रों में सज्जनों के दर्शन का पवित्र करनेवाला प्रभाव और थोड़े-से सङ्ग से पापक्षय होना वर्णित है। इस प्रकार वहाँ दो लाभ हैं—भगवान् की उपस्थिति तथा भगवद्भक्तों की उपस्थिति। तथापि कभी शरीर-निर्वाह की कठिनाई के कारण प्रसिद्ध तीर्थ में रहना सम्भव नहीं होता। ऐसी स्थिति में भी कम-से-कम एक परमैकान्तिक भक्त के समीप रहना उचित है।
-
-<!-- मूल पीडीएफ पृष्ठ ६; मुद्रित पृष्ठ १६१४। -->
-यदि ऐसा भक्त किसी विशेष सम्मानित वर्ण में हो और उपदेश दे सके, तो वह उत्तम स्थिति है। किन्तु वैसा कोई न मिले तो क्षत्रिय, वैश्य अथवा शूद्र वर्ण के भागवत की उपेक्षा भी नहीं करनी चाहिए; उसके समीप ही वास करना चाहिए। सच्चा भागवत भगवज्ज्ञान में स्थिर होकर एकाग्रचित्त से भगवान् का चिन्तन करता तथा भगवद्भागवतकैङ्कर्य करता है। उसके समीप रहने से प्रपन्न भी उसी प्रकार आचरण करने के लिए प्रेरित होता है। गीता कहती है—
-
-यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।
-
-*श्रेष्ठ पुरुष जैसा आचरण करता है, दूसरे लोग भी उसका अनुसरण करते हैं।* इसीलिए परमभागवत विदुर और तिरुप्पाणाळ्वार् आदि अत्यन्त आदरणीय हैं। युधिष्ठिर ने विदुर की स्तुति में कहा—
-
-भवद्विधा भागवतास्तीर्थभूताः स्वयं विभो।
-तीर्थीकुर्वन्ति तीर्थानि स्वान्तःस्थेन गदाभृता॥
-
-*हे प्रभो! आपके जैसे भागवत स्वयं तीर्थस्वरूप हैं। आपके अन्तःकरण में विराजमान गदाधर भगवान् के कारण तीर्थ भी आपके द्वारा पवित्र होते हैं।* ऐसे महात्मा निरन्तर अपने हृदय में नारायण को धारण करते हैं; अतः उनके सङ्ग से स्वयं पुण्यतीर्थों का पावनत्व बढ़ता है।
-
-गृहीतेन्द्रियग्रामो यत्र यत्र वसेन्नरः।
-स तत्र कुरुक्षेत्रं नैमिषं पुष्करं तथा॥
-
-*जिस स्थान में इन्द्रियसमूह को वश में रखनेवाला मनुष्य निवास करता है, वही कुरुक्षेत्र, नैमिष तथा पुष्कर के सदृश है।* इसी भाव का अनुसरण करके स्वामी देशिक कहते हैं कि ऐसा निवासस्थान वैकुण्ठ के समान है। जीव अभी संसारमण्डल में ही रहता है, तथापि वहाँ परमात्मचिन्तन के लिए वैकुण्ठ के सदृश एकाग्रता और उससे प्राप्त होनेवाला सुख सुलभ होता है। भगवत्कैङ्कर्य और विशेष रूप से भागवतकैङ्कर्य भी वहाँ उपलब्ध होते हैं। इसी कारण *वैकुण्ठकल्पं भाति* कहा गया है।
-
-<!-- मूल पीडीएफ पृष्ठ ७; मुद्रित पृष्ठ १६१५। -->
-*अभीतिस्तव* में श्रीनिगमान्तदेशिक ऐसे क्षेत्रों की तुलना बदरिकाश्रम आदि तपोवनों तथा भगवान् की शाश्वत राजधानी परमपद से करते हैं—
-
-तदक्षततपोवनं तव च राजधानी स्थिरा …।
-
-*वह आपका अक्षत तपोवन और आपकी स्थिर राजधानी है …* [उद्धरण इस प्रतिलिपि में सङ्क्षिप्त रूप से आया है।]
-
-अब शङ्का हो सकती है—मथुरा, माया, काशी, काञ्ची, अवन्तिका, पुरी तथा द्वारवती आदि को मोक्षदायक कहा गया है; फिर यहाँ अलग कसौटी क्यों बताई जा रही है? उत्तर अधिकारश्लोक के “मुनियों द्वारा प्रशंसित प्रदेश प्रायः अनुकूल होते हैं” पदों में है। उनका माहात्म्य केवल नगर के नाम में नहीं है। परमभागवतों को वे स्थान प्रिय होते हैं। उनके कटाक्ष, प्रसन्नता, उपदेश एवं चित्तैकाग्रता की सुविधा उन प्रदेशों में प्राप्त होती है; इसी से उनकी वास्तविक महिमा है।
-
-भरत ने चित्रकूट को मनोहर कहा, क्योंकि कमलनयन, महातेजस्वी श्रीराम वहाँ निवास करते थे। स्वयं राम ने कहा कि महात्मा मुनियों के वहाँ रहने के कारण उस पर्वत में आश्रम बनाकर रहना उचित है—
-
-मुनयश्च महात्मानो वसन्त्यस्मिञ्शिलोच्चये।
-अयं वासोऽस्तु नः सौम्य …॥
-
-*हे सौम्य! इस पर्वत पर महामुनि निवास करते हैं; अतः यही हमारा निवासस्थान हो …।* [रामायण, अयोध्याकाण्ड ५६.१५; अन्तिम पद अस्पष्ट हैं।] अन्य वचन में कहा गया कि जब तक मनुष्य चित्रकूट की शिखरमाला को देखता रहता है, तब तक उसका मन मङ्गलमय कर्मों में प्रवृत्त होता है, पापकर्म में नहीं। तेजस्वी मुनियों की उपस्थिति ही इस प्रभाव का प्रधान कारण है।
-
-<!-- मूल पीडीएफ पृष्ठ ८; मुद्रित पृष्ठ १६१६। -->
-दूसरे प्रसङ्ग में श्रीराम ने सुग्रीव को राज्य लौटाकर उसे राजसम्पत्ति का सुख प्राप्त कराया। वर्षा ऋतु आने पर उन्होंने लक्ष्मण से कहा कि अभी सीता की खोज आदि कार्य वैसे नहीं हो सकते। समीप के प्रस्रवणपर्वत में एक विशाल गुफा है; हम वहाँ सुखपूर्वक रह सकते हैं—
-
-दृढं रम्यं सौमित्रे साध्वत्र निवसावहे।
-
-*हे सुमित्रानन्दन! यह स्थान अत्यन्त रमणीय है; यहीं हमारा निवास उचित है।* श्रीराम ने उस भूभाग की शोभा और समीप प्रवाहित उस रमणीय नदी की स्तुति की जिसे मुनिसमूह अपने स्नानादि से पवित्र करते थे। इस प्रकार पर्वत और नदी की रमणीयता में मुनियों द्वारा उनका सेवन प्रधान था। इसी कारण श्रीराम ने भरद्वाज आदि ऋषियों के आश्रमों में विशेष आदरपूर्वक जाकर उन्हें अपने दर्शन से कृतार्थ किया।
-
-अतः प्रपन्न के लिए भागवतों के निकट निवास आवश्यक है। वह जीव के स्वरूप के अनुकूल तो है ही, उससे रजस् और तमस् का क्षय तथा सत्त्ववृद्धि होने के कारण बुद्धिपूर्वक उत्तरापराध करने में भी मन की रुचि नहीं रहती। भगवद्गीता में कहा है—
-
-सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।
-प्रमादमोहौ तमसो भवतोऽज्ञानमेव च॥
-
-*सत्त्व से ज्ञान, रजस् से लोभ तथा तमस् से प्रमाद, मोह और अज्ञान उत्पन्न होते हैं।* लोभ, प्रमाद, मोह तथा अज्ञान अपराधों के हेतु हैं। इनकी निवृत्ति और सुज्ञान की वृद्धि के लिए भागवतों के मध्य रहना चाहिए। तोण्डरडिप्पोडि आळ्वार्, तिरुप्पाणाळ्वार्, तिरुमङ्गै आळ्वार्, यामुनाचार्य, श्रीभाष्यकार रामानुज, पराशर भट्ट आदि को अत्यन्त प्रिय होने से श्रीरङ्गम् की दिव्यदेशरूप महिमा विशेष है। परमैकान्तिक को बड़े नगर, अपने बन्धु-बान्धवों अथवा जातिजनों के निवासस्थान का आग्रह नहीं है; विष्णु का दिव्यक्षेत्र तथा वैष्णवभागवतों का सङ्ग ही मुख्य हैं।
-
-<!-- मूल पीडीएफ पृष्ठ ९; मुद्रित पृष्ठ १६१७। -->
-**जिस प्रदेश में धर्म का पालन होता है, वहाँ निवास**
-
-अब बताया जाता है कि प्रपन्न को जीवन भर किस प्रकार रहना है। *कृतकृत्याधिकार* के अनुसार वह अपने शेषत्व को जानता है; *शास्त्रीयनियमनाधिकार* में कहे गए आज्ञा-अनुज्ञारूप कैङ्कर्य को शास्त्रानुसार करता है; और *उत्तरकृत्याधिकार* के अनुसार सेवा से पृथक् किसी फल की अपेक्षा न करके सेवा करना ही प्रयोजन मानता है। उसे निरपराध तथा भगवान् और उनके भक्तों के अनुकूल आचरण में रुचि रहती है। भागवतकैङ्कर्य का अवसर प्राप्त करने की उत्कण्ठा भी उसमें होती है। “निरपराध” पद से जानबूझकर उत्तरापराध न करना सूचित है, और “अनुकूल वृत्ति” से *पुरुषार्थकाष्ठाधिकार* में प्रतिपादित भागवतसेवा तथा भागवतप्रसन्नता की अभिलाषा सूचित है।
-
-यहाँ *एकान्ती* शब्द का अर्थ *परमैकान्ती* लिया गया है। किसी दूसरे देवता का आश्रय छोड़कर केवल भगवान् से मोक्ष एवं अन्य फल चाहनेवाले भक्त और भगवान् के अतिरिक्त किसी फल की इच्छा ही न रखनेवाले परमैकान्तिक में भेद है। यह भेद आगे स्पष्ट किया जाता है—
-
-एकान्ती व्यपदेष्टव्यो नैव ग्रामकुलादिभिः।
-विष्णुना व्यपदेष्टव्यस्तस्य सर्वं स एव हि॥
-
-*एकान्तिक की पहचान ग्राम और कुल से नहीं, विष्णु से होनी चाहिए; क्योंकि उसके लिए विष्णु ही सब कुछ हैं।* [प्रमाण का एक भाग और उसका निर्देश स्कैन में संदिग्ध है।]
-
-यदि शरीरनिर्वाह की कठिनाई से किसी विशेष तीर्थ में रहना सम्भव न हो, तो भी जहाँ एक परमभागवत उपस्थित हो, उसके समीप रहना चाहिए। अधिकारश्लोक का यह प्रधान अभिप्राय है।
-
-<!-- मूल पीडीएफ पृष्ठ १०; मुद्रित पृष्ठ १६१८। -->
-एक उद्धृत परिभाषा के अनुसार *एकान्ती* अन्य देवता से नहीं, भगवान् से ही मोक्षफल के साथ कुछ अन्य फलों की भी इच्छा कर सकता है। परन्तु *परमैकान्ती* प्रेममयी भक्ति और भगवज्ज्ञान के अतिरिक्त भगवान् से किसी फल की याचना नहीं करता; उसके मन में ऐहिक पदार्थों की कामना नहीं रहती। उसे “मैं प्रसिद्ध नगर का निवासी हूँ” अथवा “मैं बड़े कुल में जन्मा हूँ” कहकर अपनी पहचान नहीं बनानी चाहिए। उसकी पहचान विष्णुसम्बन्ध से होनी चाहिए। काञ्चीपूर्ण और श्रीशैलपूर्ण आदि इसी सम्बन्ध से विख्यात हुए। *तस्य सर्वं स एव हि* का भाव है कि श्रीपति ही उसका उपाय, उपेय, परमोपकारक और समस्त आश्रय हैं। इसलिए इस प्रसङ्ग में *एकान्ती* शब्द से वस्तुतः *परमैकान्ती* का ही ग्रहण है, जैसा स्वामी देशिक आगे स्पष्ट करते हैं।
-
-जिसके लिए महाविष्णु ही सब कुछ हैं, उसके आचरण के अनुरूप निवासस्थान कैसा हो? पहले आर्यावर्त आदि पुण्यदेशों की चर्चा होती है। अमरकोष में पूर्व तथा पश्चिम समुद्रों और हिमालय तथा विन्ध्य पर्वतों के मध्य के प्रदेश को आर्यावर्त कहा गया है। मनु भी कहते हैं—
-
-आ समुद्राच्च वै पूर्वादासमुद्राच्च पश्चिमात्।
-तयोरेवान्तरं गिर्योरार्यावर्तं विदुर्बुधाः॥
-
-*पूर्व समुद्र से पश्चिम समुद्र तक, और उन दोनों पर्वतों के मध्य के भूभाग को विद्वान् आर्यावर्त कहते हैं।* वहाँ पूर्वकाल में धर्मनिष्ठ जन और भागवत निवास करते थे, इसलिए उसकी पुण्यभूमि के रूप में प्रशंसा की गई। किन्तु युग का स्वभाव बदलने से देश की वर्तमान स्थिति भी बदलती है। केवल पुरानी प्रसिद्धि से आज का निवास उचित नहीं मानना चाहिए। अगले पृष्ठ में यही विषय विस्तृत है।
-
-<!-- मूल: cmv_19-20_alt.pdf के भौतिक पृष्ठ 11–20; missing.pdf में मूल के पृष्ठ 13–15 की दूसरी प्रतियाँ हैं। -->
-
-<!-- मूल पीडीएफ पृ. 11; मुद्रित पृ. 1619। -->
-**वर्तमान युग में निवासस्थान की विशेष योग्यता**
-
-**‘इसमें क्या विशेष भेद है?’** आर्यावर्त आदि पूर्वकाल में प्रसिद्ध पुण्यदेशों की दशा युगस्वभाव के कारण अब विचलित हो गयी है। अतः ‘चारों वर्णों के धर्म जहाँ प्रतिष्ठित हों, वहीं निवास करना चाहिए’—इस कथन का प्रयोजन यह है कि आज के समय में धर्माचरण का स्थिर रहना ही ग्राह्य निवासस्थान की पहचान है। धर्म की अवहेलना से श्रुति में विहित आज्ञा और अनुज्ञा के रूप में होने वाले कैङ्कर्य का नाश होता है। इस विषय में एक वचन भी दिया गया है—
-
-> कलौ कृतयुगं धर्मं कर्तुमिच्छति यो नरः।
-> स्वामिद्रोहीति तं मत्वा तस्मै प्रद्विषते कलिः॥
-
-अर्थ—कलियुग में जो मनुष्य कृतयुग के धर्म का अनुष्ठान करना चाहता है, कलि उसे अपने स्वामी से द्रोह करने वाला समझकर उससे द्वेष करता है। अर्थात् वह कलि की रुचि के अधर्म को छोड़कर उसके प्रतिकूल धर्माचरण करता है; इसलिए कलि उससे द्वेष करता है। ‘अब व्याकुल हो गये हैं’ कहने का अभिप्राय है कि कोई स्थान पहले विख्यात तीर्थ रहा हो, पर आज वहाँ धर्मों का निर्वाह न होता हो। ‘चातुर्वर्ण्यधर्म प्रतिष्ठित है’ का अर्थ ब्राह्मण, क्षत्रिय, वैश्य और शूद्र—इन चारों के अपने-अपने कर्तव्यों का यथाविधि पालन होना है। ऐसे स्थान में निवास करना इस युग में हमारे लिए ग्रहणीय नियम है।
-
-**तात्पर्य।** कोई स्थान केवल इसलिए प्रपन्न के निवास के योग्य नहीं माना जा सकता कि वह किसी बीते काल में प्रसिद्ध पुण्यक्षेत्र था, जबकि वहाँ अब वर्णाश्रमधर्म लुप्त हो चुके हों। उससे वह स्थान अधिक ग्राह्य है जहाँ इन धर्मों का समुचित अनुष्ठान हो। एक महर्षि ने अयोध्या की प्रशंसा इस कारण की कि वहाँ धर्म शास्त्रोक्त विधि से चलता था—
-
-> क्षत्रं ब्रह्ममुखं चासीद्वैश्याः क्षत्रमनुव्रताः।
-> शूद्राः स्वधर्मनिरताः स्वान्वर्णानुपचारिणः॥
-
-अर्थ—क्षत्रिय ब्राह्मणों का आदर करते थे; वैश्य क्षत्रियों के अनुचर थे; तथा शूद्र अपनी वर्णोचित मर्यादाओं का उल्लङ्घन न कर अपने धर्म में निरत रहते थे। [पहली पङ्क्ति का पाठ मूल छवि में अस्पष्ट है।] इस प्रकार कभी आर्यावर्त के नाम से प्रशंसित देश धर्मप्रधान थे, पर वर्तमान में उन मर्यादाओं के विपर्यय के कारण पुराने नाममात्र से वे उतने ग्राह्य नहीं रह जाते। दक्षिण के प्रदेशों में वर्णाश्रमधर्म का पोषण होने के कारण वे स्वीकार्य कहे गये हैं। आगे बतलाते हैं कि उनमें भी किस प्रकार के प्रदेश अधिक स्वीकार करने योग्य हैं।
-
-<!-- मूल पीडीएफ पृ. 12; मुद्रित पृ. 1620। -->
-**जहाँ श्रेष्ठ भगवद्भक्त रहते हैं, वह देश विशेष रूप से ग्राह्य क्यों है**
-
-आळ्वार के दिव्य वचन का प्रमाण देकर यह स्थापित करते हैं कि जहाँ महान् भागवत रहते हैं, वह स्थान विशेष रूप से स्वीकार करने योग्य है—
-
-> அன்னிடங்கள் தன்னிலும் கருந்தட முகில் வண்ணனைக்
-> கடைக்கொண்டு கைதொழும் பத்தர்கள் இருந்த ஊரில்
-> இருக்கும் மானிடர் எத்தவம் செய்தார் கொலோ?
-
-[यह तमिळ पाठ मूल की कन्नड-लिप्यन्तरित पङ्क्तियों से पुनः स्थापित किया गया है; पदविभाग और कुछ अक्षरों की तमिळ मूलसंस्करण से तुलना शेष है।]
-
-अर्थ—उन स्थानों में भी, उस नगर में निवास करने वाले मनुष्यों ने कौन-सा महान् तप किया होगा, जहाँ श्याम और सघन मेघ के समान वर्ण वाले भगवान् को रक्षक मानकर, उनकी शरण लेकर, हाथ जोड़कर सेवा करने वाले भक्त रहते हैं?
-
-‘उन स्थानों में भी’ का अभिप्राय उन प्रदेशों में भी है जहाँ वर्णाश्रमधर्म स्थिर है। *करु* का अर्थ काला, *तड* का अर्थ घना अथवा विशाल, *मुगिल्* का अर्थ मेघ, और *वण्णन्* उस मेघ के समान श्यामवर्ण भगवान् हैं। मेघ की उपमा से शरणागत का ताप मिटाने का सामर्थ्य सूचित होता है। *कडैकोण्डु* का एक अर्थ उन्हें अपना रक्षक मानकर शरण लेना है; दूसरे अर्थ में *कडै* दीनता अथवा नीचभाव है—अर्थात् भक्त अपनी अल्पता सामने रखकर उनकी शरण लेते हैं। *कैतॊळुम्* विभिन्न प्रकार की सेवा करना है। *पत्तर्गळ्* भक्त हैं, अर्थात् शरणागत भागवत। *इरुन्द ऊरिल्* जहाँ वे निवास करते हैं उस नगर में, *इरुक्कुम् मानिडर्* वहाँ रहने वाले मनुष्य, और *एत्तवम् सेय्दार् कोलो* उन्होंने कौन-सा पुण्य अथवा तप किया होगा—ऐसा आश्चर्य व्यक्त किया गया है। आळ्वार के कथन का यही आशय है। ‘भागवतों से समृद्ध प्रदेश’ का तात्पर्य वह स्थान है जहाँ बहुत-से भागवत निवास करते हों। मुमुक्षु प्रपन्न को अपने शरीर के अन्त तक वहीं रहना चाहिए।
-
-इस प्रसङ्ग में मार्कण्डेयपुराण के नाम से उद्धृत एक श्लोक में सज्जनों का सङ्ग ग्रहण करने तथा दुर्जनों का सङ्ग छोड़ने की शिक्षा दी गयी है। [मूल में संस्कृत उद्धरण बुरी तरह विकृत है; उसके अक्षरों का विश्वसनीय पुनर्निर्माण सम्भव नहीं हुआ।] अन्य प्रमाण में **संभाषणं दर्शनं स्पर्शः कीर्तनं स्मरणं नतिः**—भगवद्भक्तों से वार्तालाप, उनका दर्शन, स्पर्श, कीर्तन, स्मरण और नमस्कार—इनसे पापों के दूर होने तथा पवित्रता की प्राप्ति का वर्णन है। इसी से भागवत-संसर्ग की अपेक्षा सिद्ध होती है। श्री यामुनाचार्य की प्रार्थना आरम्भ होकर अगले पृष्ठ पर पूर्ण होती है।
-
-<!-- मूल पीडीएफ पृ. 13; मुद्रित पृ. 1621; missing.pdf पृ. 1 भी देखें। -->
-यहाँ श्री यामुनाचार्य की प्रार्थना के अन्तिम शब्द **तव दासदासगणनां ... तृणकीटजन्म मे** [मूल में पूरा पाठ अस्पष्ट] उद्धृत हैं। उनका आशय है कि भगवान् के सेवकों के घर में तिनके अथवा कीड़े का जन्म भी मुझे श्रेष्ठ है। अतः भागवतों के स्नेह से सम्बद्ध प्रदेश में निवास करना परम उपयुक्त है। ऐसा क्यों? एक प्रमाण बतलाता है कि वैष्णवों की शरण में रहने वाले पशु, मनुष्य, पक्षी आदि भी विष्णु का परम पद प्राप्त करते हैं—
-
-> पशुर्मनुष्यः पक्षी वा ये च वैष्णवसंश्रयाः।
-> ते नैव ते प्रयास्यन्ति तद्विष्णोः परमं पदम्॥
-
-[अनुमानित पाठ: दूसरी पङ्क्ति विशेष रूप से क्षतिग्रस्त है; यहाँ उसके सभी अक्षरों के बजाय भाव का प्रमाण मिलता है।] अर्थ—वैष्णव भागवत के आश्रय से इन प्राणियों को भी मोक्ष मिलता है। इस श्लोक की व्याख्या में श्री देशिक ने आगे ये प्रमाण भी दिये हैं—
-
-> तस्माद्विष्णुप्रसादाय वैष्णवान् परितोषयेत्।
-
-अर्थ—इसलिए भगवान् विष्णु की प्रसन्नता के लिए वैष्णवों को प्रसन्न करना चाहिए।
-
-> केवलं भगवत्पादसेवया विमलं मनः।
-> न जायते यथा नित्यं तद्भक्तचरणार्चनात्॥
-
-अर्थ—केवल भगवान् के चरणों की सेवा से मन उसी प्रकार निर्मल नहीं होता, जिस प्रकार उनके भक्तों के चरणों की नित्य सेवा से निर्मल होता है। [श्लोक की वर्तनी क्षतिग्रस्त मुद्रण के आधार पर व्यवस्थित की गयी है; यथावत् मूलपाठ अनिश्चित है।] इसी आशय के दूसरे प्रमाण भी दिये गये हैं। पहले पुरुषार्थकाष्ठाधिकार में स्थापित किया जा चुका है कि शरणागति करके कृतकृत्य हुए प्रपन्न का प्रधान प्रयोजन भागवत की प्रसन्नता प्राप्त करना है। अतः उसे भागवतों के बीच ही निवास करना चाहिए। ‘उन स्थानों में भी’ कहकर यह भी बताया गया कि जहाँ वर्णाश्रमधर्म का पालन और भागवतों की उपस्थिति—दोनों हों, वही देश विशेष योग्य है।
-
-इसके पहले बताया गया कि केवल आर्यावर्त का पुराना नाम इस समय पर्याप्त नहीं, तथा श्रेष्ठ भागवतों से पूर्ण प्रदेश अधिक ग्राह्य है। इसके समर्थन में श्री पराशर के दिव्य वचन का प्रमाण देते हैं, जिसमें द्रविड़देश का वर्णन है। पहले उसके विपरीत सामान्य दशा बतायी जाती है—हे मैत्रेय! कलियुग में पाषण्डियों से भ्रमित लोग समस्त जगत् के सृष्टिकर्ता और स्वामी विष्णु की पूजा नहीं करेंगे। व्याख्याकार पाषण्ड शब्द की व्युत्पत्ति उन असच्छास्त्रों का उपदेश करने वालों के अर्थ में करते हैं जो संसारबन्धन का कारण होते हैं; इसमें बौद्ध, कापालिक, क्षपणक आदि को वे वेद-बाह्य मतों में गिनते हैं। *सर्वस्रष्टारम्* समस्त का सृष्टिकर्ता है; *ईश्वरम्* सबका धारणकर्ता, स्वामी और नियामक है। पहले श्लोक की यह व्याख्या अगले पृष्ठ पर पूर्ण होती है।
-
-<!-- मूल पीडीएफ पृ. 14; मुद्रित पृ. 1622; missing.pdf पृ. 2 भी देखें। -->
-> कलौ जगत्पतिं विष्णुं सर्वस्रष्टारमीश्वरम्।
-> नार्चयिष्यन्ति मैत्रेय पाषण्डोपहता जनाः॥
-
-अर्थ—हे मैत्रेय! कलियुग में पाषण्डमत से भ्रमित मनुष्य समस्त जगत् के स्वामी, सृष्टिकर्ता और नियन्ता भगवान् विष्णु की आराधना नहीं करेंगे। [‘जगत्पतिं’ का पाठ व्याख्या में जगत्पालक के अर्थ के अनुकूल रखा है; छपा हुआ शब्द पूरी तरह स्पष्ट नहीं है।] इसके बाद दूसरा वचन है—
-
-> कलौ खलु भविष्यन्ति नारायणपरायणाः।
-> क्वचित्क्वचिन्महाभागा द्रविडेषु च भूरिशः॥
-> ताम्रपर्णी नदी यत्र कृतमाला पयस्विनी।
-> कावेरी च महाभागा प्रतीची च महानदी॥
-
-अर्थ—कलियुग में भी नारायणपरायण महाभागवत अन्य देशों में कहीं-कहीं और द्रविड़प्रदेशों में बहुत अधिक होंगे; उन प्रदेशों में जहाँ ताम्रपर्णी, कृतमाला, पयस्विनी, पुण्यकावेरी और पश्चिम दिशा में बहने वाली महानदी प्रवाहित होती हैं। श्लोक का शेष अगले पृष्ठ पर है।
-
-पहले वचन का आशय है कि पाषण्डमत से प्रभावित बहुत-से लोग जगत्पालक विष्णु की आराधना न करेंगे। इसके बाद भी विशिष्ट पुण्य के कारण, और इस युग में परमेश्वरप्राप्ति के साधन का अनुष्ठान अपेक्षाकृत सुकर होने के कारण, नारायण में चित्त लगाए हुए महाभागवत उत्पन्न होंगे। *भविष्यन्ति* का अर्थ होंगे अथवा जन्म लेंगे; *महाभागाः* बड़े पुण्यवान् श्रेष्ठ भागवत हैं। अन्य देशों में *क्वचित्क्वचित्*, अर्थात् कहीं-कहीं ही होंगे, पर द्रविड़प्रदेशों में *भूरिशः*, अर्थात् बहुत अधिक होंगे। विशेष रूप से कहाँ? ताम्रपर्णी के समीप—यहाँ आळ्वारों में श्रेष्ठ नम्माळ्वार के अवतारस्थान का निर्देश है। कृतमाला अथवा वैगई नदी के समीप—उसके तटवर्ती श्रीविल्लिपुत्तूर में पेरियाळ्वार प्रकट हुए। पयस्विनी अथवा पालार के समीप—तिरुमळिशै आळ्वार आदि प्रकट हुए। पवित्र कावेरी के तट पर श्रीरङ्गम् में तोण्डरडिप्पोडि आळ्वार और तिरुप्पाणाळ्वार आदि प्रकट हुए। पश्चिमवाहिनी महानदी के तट से कुलशेखर आळ्वार का अवतार जोड़ा गया है। आगे ‘हे मनुजेश्वर’ सम्बोधन के साथ उन नदियों का जल पीने वाले मनुष्यों का विशेष वर्णन है।
-
-<!-- मूल पीडीएफ पृ. 15; मुद्रित पृ. 1623; missing.pdf पृ. 3 भी देखें। -->
-> कावेरी च महाभागा प्रतीची च महानदी।
-> ये पिबन्ति जलं तासां मनुजा मनुजेश्वर।
-> प्रायो भक्ता भगवति वासुदेवेऽमलाशयाः॥
-
-अर्थ—हे राजन्! जो मनुष्य इन नदियों का जल पीते हैं, वे प्रायः निर्मल अन्तःकरण से युक्त होकर भगवान् वासुदेव के भक्त बनते हैं। यहाँ *जलम्* उन नदियों का जल है, *पिबन्ति* पीते हैं, *प्रायः* सामान्यतः, *भक्ताः* भक्त होते हैं, और *अमलाशयाः* निर्मल चित्त वाले—जिनकी वृत्ति पापाचार की ओर न हो। ऐसे अनेक प्रमाणों में कलियुग में भागवतों के वासस्थानों का उल्लेख होने से सिद्ध है कि इन द्रविड़देशों में भी जहाँ भागवतों का विशेष आदर हो, वही स्थान प्रपन्न के लिए ग्राह्य हैं। उसे उसी स्थान से अनुराग रखना उचित है। इसका आशय है कि भगवान् से सम्बद्ध किसी स्थान के साथ यदि भगवान् के भक्तों का भी विशेष स्नेह जुड़ा है, तो उस स्थान का महत्त्व अधिक है। यहाँ एक अन्य वचन है—
-
-> यत्र यत्र हि वैष्णवी शिष्टसम्मता।
-> तत्र तत्र वसेन्नित्यं नान्यत्रेति मम मतम्॥
-
-[पहली पङ्क्ति का कुछ अंश नष्ट है।] अर्थ—जहाँ शिष्टजनों से सम्मत वैष्णव स्थान हो, वहीं सदा निवास करना चाहिए, अन्यत्र नहीं—यही मेरा मत है।
-
-अब एक शङ्का हो सकती है कि पराशर के पहले कथन से तो मानो कलियुग में कहीं भागवत हैं ही नहीं, जबकि दूसरे कथन में बहुत-से भागवतों का वर्णन है। पर यह विरोध अभिप्रेत नहीं है। पराशर का कथन सामान्यतः पाषण्ड से प्रभावित लोगों की अधिकता और विष्णुपूजा से उनकी विमुखता बताता है। उन्हीं के पौत्र शुक महर्षि का *क्वचित्क्वचिन्महाभागाः* कथन समझाता है कि सामान्य स्थिति ऐसी होने पर भी कहीं-कहीं श्रेष्ठ भक्त होंगे। अगले पृष्ठ पर यही समाधान पूर्ण किया गया है। [मूल में विष्णुपुराण 6.1.50 और श्रीमद्भागवत 11.5.38–39 के सन्दर्भ दिये गये हैं।]
-
-<!-- मूल पीडीएफ पृ. 16; मुद्रित पृ. 1624। -->
-इसी प्रकार शुक कहते हैं कि अन्य देशों में महाभागवत अत्यन्त विरल होंगे, जबकि द्रविड़देश की ऊपर बतायी नदियों के तटों पर प्रचुर होंगे। अतः पराशर और शुक के वचनों में कोई विरोध नहीं है। महाभागवतों के रूप में ज्ञान और कर्म की दृढ़ निष्ठा से शोभित, अपने दिव्य उपदेशों से सामान्य जन के अज्ञानरूपी अन्धकार का निवारण करने वाले और दिव्य प्रबन्ध रचने वाले आळ्वारों तथा आचार्यों के अवतार इन नदियों के समीप होंगे—व्यास और उनके पुत्र ने दिव्यदृष्टि से पहले ही यह बतलाया, ऐसा मानकर व्याख्याकार आश्चर्य व्यक्त करते हैं। इसलिए ऐसे परम आप्तजनों से अनुगृहीत ग्रन्थ को प्रमाण मानकर ग्रहण करना आवश्यक है।
-
-**अगली शङ्का।** किसी काल में भगवान् श्रीमहाविष्णु को प्रिय रहे, तथा ऋषियों से प्रशंसित देशों को छोड़कर अब भागवतप्रिय स्थानों को ग्रहण करना क्या उचित है? इस प्रश्न का समाधान देने के लिए महाभारत के शान्तिपर्व के नारायणीय प्रकरण से प्रमाण दिया जाता है। उस प्रसङ्ग में बदरिकाश्रम में नर और नारायण के रूप में विराजमान भगवान् नारायण ऋषि दूसरे ऋषियों को उपदेश करते हैं। ऋषिगण पूछते हैं—
-
-> एकपादस्थिते धर्मे यत्र क्वचन गामिनि।
-> कथं वस्तव्यमस्माभिर्भगवन् वद नः प्रभो॥
-
-अर्थ—हे भगवन्, जब धर्म एक ही पाद पर स्थिर है और कहीं-कहीं ही चल रहा है, तब हमें कहाँ और कैसे निवास करना चाहिए? कृपा करके बताइये। एक पाद का अभिप्राय कलियुग में धर्म के केवल चौथाई अंश के बने रहने और तीन चौथाई के स्थान पर अधर्म के होने से है। परम्परागत उपमा में कृतयुग में धर्म चारों पादों पर, त्रेता में तीन पर, द्वापर में दो पर और कलि में एक पर रहता है। *यत्र क्वचन गामिनि*—उसका बचा हुआ अंश भी इधर-उधर विरल रूप से चलता है। *अस्माभिः*—अधर्म से भयभीत हम लोगों को; *कथं वस्तव्यम्*—कैसे निवास करना चाहिए? जिस भगवान् से प्रश्न है, वे समस्त कल्याणगुणों से पूर्ण हैं। उनका उत्तर आगे आता है।
-
-<!-- मूल पीडीएफ पृ. 17; मुद्रित पृ. 1625। -->
-देवता और ऋषि विनयपूर्वक प्रार्थना करते हैं—स्वामिन्, हम आपकी कृपा पर आश्रित हैं; हमारे लिए उचित स्थान बताइये। भगवान् कहते हैं—
-
-> गुरवो यत्र पूज्यन्ते साधुवृत्ताः शमान्विताः।
-> वस्तव्यं तत्र युष्माभिर्यत्र धर्मो न हीयते॥
-> यत्र वेदाश्च यज्ञाश्च तपः सत्यं दमस्तथा।
-> हिंसा च धर्मसंयुक्ता प्रचरेयुः सुरोत्तमाः॥
-> स वै देशो हि वः सेव्यो मा वोऽधर्मः सदा स्पृशेत्॥
-
-अर्थ—हे श्रेष्ठ देवगण! जहाँ सदाचार और शम से युक्त गुरु पूजित होते हैं, जहाँ धर्म का ह्रास नहीं होता, जहाँ वेदाध्ययन, यज्ञ, तप, सत्य, दम और धार्मिक अनुष्ठान के अन्तर्गत स्वीकृत हिंसादि का अनुष्ठान होता है, वहीं तुम्हें निवास करना चाहिए। वही तुम्हारे रहने योग्य देश है; अधर्म तुम्हारा स्पर्श भी न करे। [श्लोक का उत्तरार्ध कन्नड-लिपि के क्षतिग्रस्त मुद्रण से व्यवस्थित किया गया है। व्याख्याकार ‘हिंसा च’ और ‘अहिंसा’ पाठों का विवेचन अगले पृष्ठ पर करते हैं।]
-
-*साधुवृत्ताः*—जो शास्त्र के विधिनिषेध का अनुसरण करके प्रवृत्ति और निवृत्ति करते हैं, अर्थात् धर्मपालन में तत्पर हैं। *शमान्विताः*—जिनके मन में शान्ति तथा निग्रह है। *गुरवः*—जो अज्ञान का अन्धकार दूर करके यथार्थज्ञान का उपदेश करते हैं। *यत्र पूज्यन्ते*—जहाँ उनका आदर किया जाता है। *यत्र धर्मो न हीयते*—जहाँ वैदिक धर्म, विशेषतः वर्णाश्रम के कर्तव्य, क्षीण नहीं होते। *युष्माभिर्वस्तव्यम्*—तुम्हें वहीं रहना चाहिए। *वेदाः*—वेदाध्ययन आदि। *यज्ञाः*—पञ्चमहायज्ञ और वेदविहित अन्य यज्ञ। *तपः*—कृच्छ्र, चान्द्रायण, एकादशी-उपवास आदि। *सत्यम्*—यथार्थ, प्रिय और हितकर वाणी। *दमः*—बाह्य इन्द्रियों का निग्रह। *हिंसा च धर्मसंयुक्ता*—इस ऐतिहासिक टीकाकार की व्याख्या में ऐसी हिंसा जो विशिष्ट वैदिक कर्म के अन्तर्गत शास्त्रानुमत मानी जाती है; सामान्य अहिंसा-विधान के होते हुए भी *पशुमालभेत* जैसे विशेष विधान का उदाहरण लेकर वे ज्योतिष्टोम, राजसूय आदि यज्ञों की पशुहिंसा का उल्लेख करते हैं। मूल व्याख्या इन्हें उस स्थान में चलने वाले शास्त्रनियन्त्रित धर्माचरण में सम्मिलित करती है। *सुरोत्तमाः*—हे श्रेष्ठ देवो! *स वै देशः*—वही देश, *वः सेव्यो*—तुम्हारे रहने योग्य है। वचन का अन्तिम अंश अगले पृष्ठ पर है।
-
-<!-- मूल पीडीएफ पृ. 18; मुद्रित पृ. 1626। -->
-*माऽस्पृशेत्*—अधर्म तुम्हें अपने पाँव से भी न छुए, अर्थात् ऐसे स्थानों में अधर्म तुम्हारे ऊपर अपना प्रभाव नहीं जमा सकेगा। भगवान् नारायण ने देवताओं और ऋषियों को यही उपदेश दिया। सम्पूर्ण प्रकरण का तात्पर्य है कि जिन स्थानों में कर्मनिष्ठा और ज्ञाननिष्ठा से प्रकाशित उपदेशयोग्य श्रेष्ठ भागवत रहते हैं, जहाँ वेदाध्ययन, वर्णाश्रमधर्म, यज्ञ तथा अन्य शास्त्रविहित कैङ्कर्य चलते हैं, वहाँ निवास करना योग्य है। वहाँ चलने वाला धर्म अधर्म को दबा देता है; अधर्म उनके निकट पाँव भी नहीं रख सकता।
-
-**कन्नड व्याख्याकार का पाठसम्बन्धी विशेष कथन।** वे बताते हैं कि ऊपर के श्लोक में पुराने **हिंसा च धर्मसंयुक्ता** पाठ के स्थान पर कुछ नये मुद्रणों में **अहिंसा धर्मसंयुक्ता** मिलता है। उनका कहना है कि प्रत्यक्ष पशुवध का निषेध करने वाले कुछ लोग अपने सिद्धान्त के अनुरूप महर्षि-वाक्य बदल देते हैं, जो उन्हें उचित नहीं लगता। वे निष्कर्ष करते हैं कि श्री वेदान्तदेशिक के काल में उपलब्ध महाभारत में *हिंसा च धर्मसंयुक्ता* पाठ था। यहाँ टीकाकार का अपना पाठालोचन और कर्मकाण्ड-सम्बन्धी मत बताया जा रहा है; इसे सभी हस्तलिखित प्रतियों के पाठ का स्वतः सिद्ध निर्णय नहीं बनाया गया है।
-
-मुख्य विषय पर लौटकर कहते हैं—‘इन स्थानों में भी, श्रेष्ठ भागवतों को प्रिय दिव्यदेशों में, जहाँ अपने कैङ्कर्य की सुविधा हो, वहाँ निरन्तर रहना उचित है।’ *अव्विडङ्गळ् तन्निल्*—प्रपन्न के निवासयोग्य बताये गये उन्हीं स्थानों में। *उगन्दरुळिन*—जिन्हें महान् भागवतों ने प्रेमपूर्वक स्वीकार करके उचित कहा है। *दिव्यदेशङ्गळिल्*—श्रीरङ्गम्, काञ्चीपुरम्, तिरुमलै, तिरुनारायणपुरम्, आळ्वार तिरुनगरि, श्रीविल्लिपुत्तूर, वानमामलै आदि दिव्यदेशों में। *तनक्कु*—स्वयं उस प्रपन्न के लिए। *कैङ्कर्यत्तुक्कु*—भगवान् और भागवतों की सेवा के लिए। *सौकर्यमुळ्ळ*—जहाँ अनुष्ठान में अनुकूलता हो।
-
-<!-- मूल पीडीएफ पृ. 19; मुद्रित पृ. 1627। -->
-*इडत्तिले वासं पण्ण उचितम्*—उसी अनुकूल स्थान में निवास करना उचित है। फलतः प्रपन्न को जीवनपर्यन्त भागवतों से समृद्ध और उन्हें प्रिय दिव्यदेश में रहना चाहिए। इस नियम की पुष्टि के लिए दर्शन के प्रतिष्ठापक श्री रामानुजाचार्य का मत दिया जाता है और उसके बाद अन्य प्रमाण लाये जाते हैं। शरणागतिगद्य में भगवान् का यह दिव्य वचन है—
-
-> यावच्छरीरपातमत्रैव श्रीरङ्गे सुखमास्व।
-
-अर्थ—जब तक शरीर का पतन न हो, तब तक इसी श्रीरङ्गम् में सुखपूर्वक निवास करो। *यावच्छरीरपातम्*—जीवन के अन्त तक; *अत्रैव श्रीरङ्गे*—इसी श्रीरङ्गम् में; *सुखमास्व*—सुख से रहो। ‘सत्त्वोत्तर भगवत्क्षेत्र’ कहने का अभिप्राय उन दिव्यदेशों से है जहाँ भागवतों का बाहुल्य होने से सत्त्वगुण की प्रचुरता है। श्रीरङ्गम् का विशेष नाम लेकर भी दूसरे ऐसे दिव्यदेशों का उदाहरणरूप से बोध कराया गया है जिनमें महान् भगवद्भक्त प्रचुर हों। यह वचन श्री यतिराजकृत पृथुगद्य अथवा शरणागतिगद्य में मिलता है। वह ग्रन्थ यतीश्वर और रङ्गेश्वर के संवाद के रूप में प्रस्तुत होता है। विशेषतः ‘श्रीरङ्गे सुखमास्व’ भगवान् रङ्गनाथ का श्री रामानुज को दिया हुआ आदेश है; इसलिए टीकाकार उसे अपने समुदाय के लिए अत्यन्त ग्राह्य मानते हैं।
-
-<!-- मूल पीडीएफ पृ. 20; मुद्रित पृ. 1628। -->
-**भगवत्क्षेत्रों के निवासयोग्य होने के अन्य प्रमाण**
-
-अब अन्य प्रमाण दिये जाते हैं कि विवेकशील पुरुष को भगवत्क्षेत्र में निवास करना चाहिए। *भगवत्क्षेत्र*—महाविष्णु के मन्दिरों वाले, विशेषतः सत्त्वप्रधान दिव्य स्थान। *विवेकि*—सारासार का निर्णय करने वाला ज्ञानी। ज्ञानी प्रपन्न के लिए भी भगवद्भक्तों को प्रिय पुण्यक्षेत्र आवश्यक हैं—यह स्पष्ट इसलिए कहा है कि कोई ऐसा न समझे, ‘अज्ञानी को ही तीर्थ में रहना चाहिए; ज्ञानी तो कहीं भी रह सकता है।’
-
-> यत्र नारायणो देवः परमात्मा सनातनः।
-> तत्पुण्यं तत्परं ब्रह्म तत्तीर्थं तत्तपोवनम्।
-> तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः॥
-
-अर्थ—जहाँ अनादि परमात्मा भगवान् नारायण विराजते हैं, वही पवित्र स्थान है, वही परब्रह्म से सम्बद्ध परमस्थान, वही तीर्थ और तपोवन है। वहाँ देवर्षि, सिद्ध तथा तप की सम्पदा वाले मुनिगण रहते हैं। [मूल मुद्रण में श्लोक की पङ्क्तियाँ विकृत हैं; पदविन्यास व्यवस्थित किया गया है।] यह प्रमाण महाभारत के आरण्यकपर्व की तीर्थयात्रा कथा से है। वनवास में युधिष्ठिर को उपदेश देते हुए धौम्य ऋषि बदरिकाश्रम, वहाँ की गरम और ठण्डे जल वाली गङ्गा आदि उत्तरदेशीय तीर्थों की प्रशंसा करते हैं। *सनातनः*—अनादि; *परमात्मा*—पुरुषोत्तम; *नारायणो देवः*—समस्त के ईश्वर नारायण। *तत्पुण्यम्*—वह स्थान महान् पवित्र करने वाला है। *तत्परं ब्रह्म*—वह परब्रह्म का अधिष्ठान होने से परम महत्त्व का है। *तत्तीर्थम्*—वही तीर्थ है, किसी दूसरे की अपेक्षा नहीं; *तत्तपोवनम्*—वही तप के योग्य प्रदेश है। *तत्र*—वहाँ देवर्षि, सिद्ध और तपोधन रहते हैं। इसलिए प्रमाण में भगवान् की उपस्थिति के साथ ऐसे भगवद्भक्तों का निवास भी बताया गया है; निवासस्थान की उपयुक्तता में उनके सङ्ग का महत्त्व है। इसी पृष्ठ पर भीष्मपर्व का दूसरा उद्धरण आरम्भ होता है, पर मूल पीडीएफ की पाठ-परत इतनी भ्रष्ट है कि उसे यहाँ अक्षरशः स्थापित नहीं किया जा सकता; उसकी चर्चा आगे चलती है।
-
-<!-- मूल पीडीएफ पृ. 21; मुद्रित पृ. 1629। -->
-पिछले प्रमाण से यह भी निकलता है कि तपोधन मुनियों के लिए उपयुक्त स्थान शरणागति करके कृतकृत्य हुए प्रपन्न के लिए भी उपयुक्त है। दूसरे उदाहरण में क्रौञ्चद्वीप का वर्णन आता है। संजय राजा धृतराष्ट्र को उस द्वीप में स्थित, गेरू आदि सभी प्रकार की धातुओं से सम्पन्न, गोमन्त नामक विशाल पर्वत का परिचय देते हैं—
-
-> गोमन्तः पर्वतो राजन्सुमहान्सर्वधातुमान्।
-> वसते भगवान्यत्र श्रीमान्कमललोचनः।
-> मोक्षिभिः संस्तुतो नित्यं प्रभुर्नारायणो हरिः॥
-
-[अनुमानित पाठ: पहली और दूसरी पङ्क्ति के अनेक अक्षर स्कैन में विकृत हैं।] अर्थ—हे राजन्! उस विशाल गोमन्त पर्वत पर श्रीसहित कमलनयन, समस्त पापों को हरने वाले स्वामी भगवान् नारायण निवास करते हैं; मोक्ष की अभिलाषा रखने वाले लोग उनकी नित्य स्तुति करते हैं। *सुमहान्*—अत्यन्त विशाल; *सर्वधातुमान्*—गैरिक आदि सब धातुओं से सम्पन्न; *श्रीमान्*—लक्ष्मी से युक्त; *कमललोचनः*—जिनके कमलनेत्र भक्तों पर कृपा का प्रकाश करते हैं; *भगवान्*—समस्त कल्याणगुणों से परिपूर्ण; *प्रभुः*—स्वामी; *हरिः*—पापनाशक; *मोक्षिभिः*—मुक्ति की अभिलाषा रखने वालों से। इस प्रकार दूसरे द्वीप, क्रौञ्चद्वीप में भी, महर्षि व्यास उस स्थान की स्तुति करते हैं जहाँ भगवान् निवास करते और मुमुक्षु उनकी आराधना करते हैं। *मोक्षिभिः* शब्द यह भी सूचित करता है कि जीवन के अन्त में मोक्ष की प्रतीक्षा करने वाले के लिए ऐसा स्थान उचित है।
-
-आधुनिक मुद्रित प्रतियों में *वसते भगवान् यत्र* के स्थान पर *नित्यं निवसति* आदि पाठ मिलते हैं। टीकाकार कहते हैं कि ऐसे पाठान्तर बहुत हैं। अर्थ में बड़ा भेद न होते हुए भी इन भिन्न मुद्रणों के आधार पर महर्षि के मूल शब्दों का निश्चय कर लेना सम्भव नहीं। इसके आगे वाल्मीकि के चित्रकूटवर्णन का प्रमाण दिया जाता है।
-
-<!-- मूल पीडीएफ पृ. 22; मुद्रित पृ. 1630। -->
-> सुभगश्चित्रकूटोऽसौ गिरिराजोपमो गिरिः।
-> यस्मिन्वसति काकुत्स्थः कुबेर इव नन्दने॥
-
-अर्थ—यह सुन्दर चित्रकूट पर्वत गिरिराज के समान है, जिसमें काकुत्स्थवंशी श्रीराम ऐसे निवास करते हैं जैसे नन्दनवन में कुबेर। *गिरिराजोपमः* से हिमालय के समान विशाल पर्वत, अथवा श्रीनिवास के निवासस्थान श्रेष्ठ श्रीवेङ्कटाद्रि के तुल्य पर्वत, दोनों अर्थ ग्रहण किये गये हैं। जिस प्रकार वेङ्कटाद्रि सर्वेश्वर का निवास है, उसी प्रकार श्रीराम के निवास से चित्रकूट भी महत्त्वशाली है। *काकुत्स्थः*—काकुत्स्थकुल में जन्मे श्रीराम; *कुबेर इव नन्दने*—मानो कुबेर अपने आनन्दवन में हों। *सुभग* शब्द से भगवान् से अधिष्ठित क्षेत्र की मनोहरता और वहाँ जाने की उपयुक्तता सूचित हुई है। इसी कारण वाल्मीकि का वचन यहाँ उद्धृत है।
-
-आगे **मुनयश्च महात्मानो वसन्त्यस्मिञ्शिलोच्चये**—‘इस पर्वत पर महानुभाव मुनि भी रहते हैं’—कहा है। उन महात्माओं के रहने से भी श्रीराम को चित्रकूट निवास के योग्य लगा और उन्होंने लक्ष्मण से वहीं आश्रम बनवाया। इसलिए वह पर्वत अत्यन्त पुण्यदायक, प्रपन्नजनों का प्रिय, रमणीय और निवासयोग्य माना गया। ऊपर मुद्रित पृष्ठ 1615 पर भी यह बात कही गयी है कि भगवान् से अधिष्ठित और उनके भक्तों को प्रिय प्रदेश में निवास करना चाहिए। अभी दिये गये चार प्रमाणों में पहला, श्रीभाष्यकार का कथन, अर्चावतार के अधिष्ठान से सम्बन्धित है और सीधे ग्राह्य है। गोमन्त का दूसरा उदाहरण दूरवर्ती द्वीप का होने से हमसे असम्बद्ध-सा लग सकता है। अवतार के समय भगवान् जिन स्थानों में रहे, उनकी महिमा भी उसी निवास से प्रसिद्ध हुई। आगे नित्य अर्चावतार से सम्बन्धित क्षेत्रों के प्रमाण दिये जाते हैं।
-
-<!-- मूल पीडीएफ पृ. 23; मुद्रित पृ. 1631। -->
-**स्वयम् व्यक्त, सिद्धप्रतिष्ठित और वैष्णवप्रतिष्ठित क्षेत्र**
-
-यह आपत्ति उठ सकती है कि पहले जिन स्थानों की प्रशंसा हुई, उनमें अवतारी भगवान् किसी समय निवास करते थे; तो अर्चारूप में स्थायी रूप से विराजने वाले उनके मन्दिरों की विशेष महिमा किस प्रमाण से ज्ञात होगी? सात्वतसंहिता आदि भगवच्छास्त्रों में ऐसे क्षेत्रों के निवास का विशेष फल बताया गया है। पहले *स्वयम् व्यक्त* स्थान हैं, जहाँ सर्वेश्वर अपने सङ्कल्प से अर्चारूप में प्रकट होते हैं। इसके अतिरिक्त *सिद्ध* स्थान हैं, जो सिद्धपुरुषों से प्रतिष्ठित हुए; तथा *वैष्णव* स्थान हैं, जहाँ महान् वैष्णवों ने आगमविधि से भगवान् की प्रतिमा प्रतिष्ठित की। कुछ देवताओं द्वारा प्रतिष्ठित देवालय भी दिव्यक्षेत्रों की चर्चा में आते हैं।
-
-स्वयम् व्यक्त आठ दिव्यस्थान गिनाने वाला वचन उद्धृत है—
-
-> आद्यं स्वयं व्यक्तं विमानं रङ्गसंज्ञिकम्।
-> श्रीमुष्णं वेङ्कटाद्रिं च शालग्रामं च नैमिषम्।
-> तोताद्रिं पुष्करं चैव नरनारायणाह्वयम्।
-> अष्टौ मे मूर्तयः स्वयं व्यक्ता महीतले॥
-
-अर्थ—प्रथम रङ्ग नामक स्वयंव्यक्त विमान है; फिर श्रीमुष्णम्, वेङ्कटाद्रि, शालग्राम, नैमिषारण्य, तोताद्रि अर्थात् वानमामलै, पुष्कर और नरनारायण कहलाने वाला बदरिकाश्रम—ये पृथ्वी पर मेरी आठ स्वयंप्रकट मूर्तियाँ हैं। [यह श्लोक कन्नड-लिपि में छपे खण्डित संस्कृत पाठ से पुनः स्थापित है; इसे सात्वतसंहिता के संस्कृत संस्करण से मिलाये बिना निर्णायक पाठ न माना जाए।] भगवान् स्वयं इन आठ स्थानों में अपने दिव्यमङ्गलविग्रह का निवास बताते हैं। सिद्धजनों से प्रतिष्ठित स्थान *सिद्ध*, और आगम की रीति से वैष्णव भागवतों द्वारा प्रतिष्ठित देवालय *वैष्णव* कहे गये हैं। इनके नाम गिनाकर शास्त्र में इनकी सीमाओं के भीतर निवास करने से मिलने वाले फल तथा उनके तारतम्य का पृथक्-पृथक् वर्णन है। आगे नारायणालय की पवित्रता का विशेष प्रमाण है।
-
-<!-- मूल पीडीएफ पृ. 24; मुद्रित पृ. 1632। -->
-> दुष्टेन्द्रियवशाच्चित्तं नृणां यत्कल्मषैर्वृतम्।
-> तदन्तकाले संशुद्धिं याति नारायणालये॥
-
-[अनुमानित पाठ: मूल के कन्नड अर्थ से अर्थ स्पष्ट है, पर संस्कृत का पूरा अक्षरक्रम अनिश्चित है।] अर्थ—मनुष्यों का जो चित्त दुर्दान्त इन्द्रियों के वश में होकर पापों से ढक गया है, वह नारायण के आलय में अन्तकाल पर शुद्धि प्राप्त करता है। *नारायणालये*—भगवान् नारायण को प्रिय दिव्यदेश में; *संशुद्धिं याति*—पाप से निवृत्ति, निर्मलता प्राप्त करता है। इससे भगवत्क्षेत्र की मर्यादा में रहने वाले को देहत्याग के समय प्राप्त होने वाला विशेष लाभ कहा गया है।
-
-भगवान् थोड़ी-सी सच्ची सेवा से भी प्रसन्न होते हैं। श्रीराम के सम्बन्ध में **कथंचिदुपकारेण कृतेनैकेन तुष्यति**—‘किसी प्रकार से किये गये एक उपकार से भी प्रसन्न हो जाते हैं’—और **न स्मरत्यपकाराणां शतमप्यात्मवत्तया**—‘सौ अपकारों का भी स्मरण नहीं करते’—कहा गया है। [दूसरे उद्धरण के अक्षर विकृत हैं।] अतः यदि कोई अपने पुराने पापों पर पश्चात्ताप करके उन्हें दुबारा न करने का निश्चय करे और थोड़ा-सा भी भगवत्कैङ्कर्य करे, तो उससे प्रसन्न भगवान् उसके अपराध क्षमा करके अपना साक्षात्कार दे सकते हैं। किन्तु इस प्रमाण का यह अर्थ कदापि नहीं कि जो महापापी तीर्थ में रहकर भी भगवान् से विरुद्ध मन रखते हैं, अथवा यात्रियों का धन लूटने, धन के लिए हत्या करने और ऐसे अपराधों के लिए वहीं बसे रहते हैं, वे केवल उस स्थान पर मृत्यु होने से पापमुक्त हो जाएँगे। ऐसे अपराध तो भगवान् के अधिक निग्रह का कारण हो सकते हैं। पवित्र निवास का प्रयोजन मन को परमात्मा की ओर लगाने और मृत्युसमय निकट होने पर पूर्वपापों के परिहार का अवसर देने में है। उस अवसर का सदुपयोग करने से चित्त का शोधन होता है; केवल स्थान का नाम पापकर्म की छूट नहीं देता।
-
-<!-- मूल पीडीएफ पृ. 25; मुद्रित पृ. 1633 [अङ्क अस्पष्ट]। -->
-इसलिए *संशुद्धिं याति* का अर्थ मन का इस प्रकार शुद्ध होना है। एक प्रमाण में **यद्वाद्रिगिरिं दृष्ट्वा ... दुष्कृतं दूरं गच्छति** [क्षतिग्रस्त पाठ] से कहा है कि यादवगिरि को लक्ष्मीनारायण का निवास समझकर दृढ़ भक्ति और विश्वास से देखने वाले का पाप दूर होता है। इससे अपराध में लगे रहने वाले प्रसिद्ध पापियों को निर्दोष नहीं ठहराया जा सकता। वे भगवत्क्षेत्र में पाप करके और अधिक भगवन्निग्रह के पात्र होते हैं। हाँ, उनमें से कोई अपने प्रारब्धजनित पापकर्म का फल भोग लेने के बाद यादवगिरि के स्वामी के कृपाकटाक्ष से सद्गति पा सकता है; पर ऐसा प्रसङ्ग अत्यन्त विरल बताया गया है।
-
-पहले श्लोक में इन्द्रियों को *दुष्ट* क्यों कहा? गीता में है—
-
-> इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः। (२.६०)
-
-अर्थ—उच्छृङ्खल इन्द्रियाँ मन को बलपूर्वक हर लेती हैं। अहङ्कार से उन्मत्त और बलवान् इन्द्रियाँ मन को अपने अधिकार में कर लेती हैं। श्रुति में इन्द्रियों की मदोन्मत्त घोड़ों से, मन की लगाम से और बुद्धि की सारथी से उपमा दी है। अविवेकी बुद्धि निर्बल सारथी की भाँति मनरूपी लगाम ढीली छोड़ देती है और इन्द्रियरूपी घोड़े आत्मा को गड्ढे में गिरा देते हैं। विवेकी बुद्धि समर्थ सारथी होकर मन को कसकर पकड़ती, उन दुष्ट घोड़ों को रोकती और आत्मा की रक्षा करती है। अब एक शङ्का का उत्तर देते हैं। भागवतप्रिय तीर्थ में रहकर भगवद्भागवत सेवा करने की शिक्षा तो उचित है; किन्तु शरीर या वाणी से भी सेवा करने में जो असमर्थ हैं, उनके वहाँ रहने का क्या प्रयोजन? व्याख्याकार बताते हैं कि उनके लिए भी दिव्यदेशवास फलदायक है।
-
-<!-- मूल पीडीएफ पृ. 26; मुद्रित पृ. 1634। -->
-> यत्किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्।
-> न किञ्चिदपि कुर्वाणो विष्णोरायतने वसेत्॥
-
-अर्थ—कुछ भी करने में समर्थ हो तो विष्णुमन्दिर में रहे; कुछ भी करने में असमर्थ हो, तब भी विष्णुमन्दिर में रहे। पहली पङ्क्ति में शक्ति के अनुसार अल्प-से-अल्प मानसिक, वाचिक अथवा कायिक कैङ्कर्य भी आता है। एक छोटे-से भगवत्कैङ्कर्य से भी श्रीपति प्रसन्न होते हैं। थोड़ी-सी भागवतसेवा से उनके प्रसन्न होने पर, प्रपन्न के लिए विशेष महत्त्वपूर्ण भागवतप्रसन्नता और उसके द्वारा भगवत्प्रीति भी मिलती है। दूसरी पङ्क्ति उस व्यक्ति के लिए है जो शास्त्रानुज्ञात कर्मों की सेवा भी नहीं कर सकता। उसे भी विष्णु के आलय वाले पुण्यस्थान में रहना चाहिए। सकारात्मक विधिविहित कर्म करने की शक्ति न होने पर निषिद्ध कर्मों से विरत रहना और अनुकूल आचरण करना तो सम्भव है। वह भी निवृत्तिरूप कैङ्कर्य है। उसी से सर्वेश्वर प्रसन्न हो सकते हैं, और वहाँ कुछ काल रहने से उनकी कृपा द्वारा सकारात्मक कैङ्कर्य की शक्ति भी प्राप्त हो सकती है।
-
-अतः शास्त्रविहित *प्रवृत्ति* तथा शास्त्रनिषिद्ध से *निवृत्ति*—दोनों रूपों में अपनी सामर्थ्य के अनुसार सेवा करते हुए भगवान् और भागवतों के प्रेम का पात्र, सत्त्वप्रधान दिव्यक्षेत्र में निवास करना कृतकृत्य प्रपन्न के स्वरूप के अनुरूप है। इस कथन से अध्याय की प्रधान शिक्षा स्पष्ट हुई। फिर भी पहले कहा गया था कि एक महान् भागवत के रहने मात्र से दूसरा स्थान भी उपयुक्त हो जाता है। क्या उससे साधारण स्थान और दिव्यक्षेत्र में कोई भेद नहीं रहा? अगले वाक्य में उस कथन की सीमा स्पष्ट की गयी है।
-
-<!-- मूल पीडीएफ पृ. 27; मुद्रित पृ. 1635। -->
-**दूसरा उपाय न होने पर एक महाभागवत के निवासस्थान की प्रशंसा**
-
-> गृहीतेन्द्रियग्रामो यत्र यत्र वसेन्नरः।
-> स तत्र कुरुक्षेत्रं नैमिषं पुष्करं तथा॥
-
-अर्थ—जिस-जिस स्थान में इन्द्रियों को वश में रखने वाला मनुष्य रहता है, वहाँ-वहाँ कुरुक्षेत्र, नैमिषारण्य तथा पुष्कर के समान पवित्रता होती है। [पहला पद *निगृहीतेन्द्रियग्रामः* भी पाठ में मिलता है; दोनों का आशय इन्द्रियनिग्रह है।] पाँच कर्मेन्द्रियाँ, पाँच ज्ञानेन्द्रियाँ और मन—ये ग्यारह हैं; किन्तु इनके उपद्रव की बहुलता से *इन्द्रियग्राम* कहा है। जिसने इन्हें निगृहीत किया, वह *नरः* है। *यत्र यत्र*—वह जहाँ-जहाँ रहता है; *तत्र तत्र*—वहाँ-वहाँ कुरुक्षेत्र, नैमिष और पुष्कर जैसे स्वयंव्यक्त तीर्थों की पवित्रता माननी चाहिए। गीता का **वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता** वचन ऐसे भागवत की स्थिर प्रज्ञा को पुष्ट करता है। किन्तु इससे साधारण गाँव और भगवद्दिव्यदेश की विशिष्ट मर्यादा का अन्तर समाप्त नहीं होता। यह कथन *गत्यन्तराभाव*, अर्थात् तीर्थ में निवास करना असम्भव होने की दशा के लिए है। उस समय किसी दूसरे साधारण स्थान में भी यदि स्थिरप्रज्ञ महाभागवत रहता है, तो उसके निवास से वह देश रहने योग्य हो जाता है। मूल में *इतिहाससमुच्चय* 27.18 का प्रमाण दिया है।
-
-<!-- मूल पीडीएफ पृ. 28; मुद्रित पृ. 1636। -->
-शाण्डिली का वृत्तान्त उदाहरण है। श्री देशिक ने अपराधपरिहाराधिकार में भी उसका उल्लेख किया था (मुद्रित पृष्ठ 1557)। शाण्डिली नाम की महान् भगवद्भक्त समुद्र के एक द्वीप के पर्वत पर रहती थीं। गरुड, अर्थात् वैनतेय, ने उन्हें वहाँ देखकर मन में सोचा कि ऐसी महाभागवता को इस हीन प्रदेश में कैसे रहना चाहिए। इसी तिरस्काररूप अपराध के फल से उनके पक्ष जल गये। शाण्डिली के प्रसन्न होने पर ही पक्ष फिर पूर्ववत् हुए। अतः किसी देश का सामान्य रूप उसकी महिमा का निर्णायक नहीं है; वहाँ रहने वाले भागवत से उसकी महिमा होती है।
-
-अब एक और शङ्का है। यदि शास्त्र कहता है कि प्रपन्न जहाँ कहीं भी शरीर त्यागे, उसे मोक्ष मिलेगा, तो विशेष प्रकार का निवासस्थान क्यों निश्चित किया गया? वराहपुराण का वचन है कि स्वस्थ ज्ञान रहने के समय शरणागति करने वाला व्यक्ति, महान् तीर्थ में अथवा चाण्डाल के घर में मृत्यु होने पर भी, तथा अन्तकाल में स्मृति न रहने पर भी, दुःखरहित होकर मोक्ष प्राप्त करता है—
-
-> ज्ञानसमकाले ... तीर्थे श्वपचगृहे वा।
-> नष्टस्मृतिरपि ... कैवल्यं याति ...॥
-
-[यह केवल बचा हुआ पाठखण्ड है; मूल के नष्ट अक्षर कल्पित नहीं किये गये हैं।] *ज्ञानसमकाले*—जिस अच्छे अवसर में ज्ञान ठीक था। *उक्त्वा*—द्वयमन्त्र का उच्चारण अथवा शरणागति सम्पन्न करना। *गतशोकः*—शोकरहित। *तीर्थे*—गङ्गा, प्रयाग आदि महातीर्थ में; *श्वपचगृहे*—चाण्डाल के घर में; *नष्टस्मृतिरपि*—मृत्युसमय स्मरणशक्ति न होने पर भी। यहाँ *कैवल्य* शब्द मोक्ष के अर्थ में प्रयुक्त है। *देहं परित्यज्य* का अर्थ अगले पृष्ठ पर समझाया गया है।
-
-<!-- मूल पीडीएफ पृ. 29; मुद्रित पृ. 1637। -->
-*देहं परित्यज्य ... याति*—शरीर छोड़कर मोक्ष प्राप्त करता है। ‘देहपात के लिए कोई विशेष देशनियम नहीं’ का अभिप्राय **फल में कोई कमी न होने** से है; निवासस्थान की सभी दृष्टियों से समान उपयुक्तता इससे सिद्ध नहीं होती। प्रपन्न का महातीर्थ या चाण्डालगृह में, भगवत्स्मरण करते अथवा अचेतन दशा में, कहीं भी शरीरपात हो—मोक्ष में संशय नहीं। इससे यह निष्कर्ष निकालना उचित नहीं कि जीवित रहते हुए स्वेच्छा से रहने के लिए सभी देश बराबर हैं। अतः वराहपुराण का वचन **मृत्यु का देश और उस समय की स्मृतिदशा** के विषय में आश्वासन देता है; निवासयोग्य प्रदेशों की प्रशंसा के प्रसङ्ग का वचन नहीं है। प्रपन्न के देहत्याग के लिए अनिवार्य देशकाल-नियम न होने का समर्थन छान्दोग्यश्रुति से भी किया जाता है।
-
-एक दूसरा उद्धरण भी है, जिसके बचे हुए शब्दों का आशय यह है कि प्रपन्न का शरीर स्वयंव्यक्त क्षेत्र में, निर्जन वन में, अच्छे अथवा बुरे प्रदेश में, किसी भी समय छूटे, तो वेदप्रसिद्ध महिमाशाली मुकुन्द बिना किसी विघ्न के उसे अपने दिव्य वैकुण्ठ तक पहुँचा देते हैं। [मूल संस्कृत पाठ अत्यधिक भ्रष्ट है; उसका पूरा पाठ अनुमान से नहीं बनाया गया है।] अतः असहाय मृत्यु की बाह्य परिस्थिति भगवान् के मोक्षप्रदान को बाधित नहीं करती। ‘शरीरपात’ का उल्लेख अगले निर्याणाधिकार की ओर भी सङ्केत करता है, जहाँ शरीर से निर्गमन की प्रक्रिया कही जाएगी।
-
-<!-- मूल पीडीएफ पृ. 30; मुद्रित पृ. 1638। -->
-**मुख्य दिव्यदेशों में श्रीरङ्गम् की प्रशंसा**
-
-अब तीन तमिळ पाशुरों से प्रपन्न के अत्यन्त प्रिय तीन महाक्षेत्रों की प्रशंसा की जाती है। उनमें सबसे पहले स्वयंव्यक्त श्रीरङ्गविमान वाले श्रीरङ्गम् का वर्णन है। श्री रामानुज का *अत्रैव श्रीरङ्गे सुखमास्व* आदेश और अनेक आळ्वाराचार्यों का उस क्षेत्र के प्रति अनुराग इसका विशेष कारण है। पहला पद्य आरम्भ होता है—
-
-> ஆராத அருளமுதம் பொதிந்த கோயில்
-> அம்புயத்தோன் அயோத்தி மன்னர்க்களித்த கோயில்
-> தோராத தனிவீரன் தொழுத கோயில்
-> துணையான வீடணற்குத் துணையான கோயில்
-> சேராத பயனெல்லாம் சேர்க்கும் கோயில்
-> செழுமறையின் முதலெழுத்துச் சேர்ந்த கோயில்
-> தீராத வினையனைத்தும் தீர்க்கும் கோயில் ...
-
-[यह मूल कन्नड-लिप्यन्तरण से पुनः स्थापित तमिळ पाठ है। पाशुर अगले पृष्ठ पर पूरा होता है।]
-
-यह मन्दिर कभी तृप्ति न देने वाले कृपामृत का धाम है। *आराद*—जितना भी मिले, फिर भी ‘पर्याप्त है’ ऐसा न लगे। *अरुळमुदम्*—कृपारूपी अमृत। *पॊदिन्त*—जिसमें वह पूर्णतः भरा अथवा प्रवाहित होता है। *कोयिल्*—भगवान् का निवास या देवालय। *अम्बुयत्तोन्*—कमलासन चतुर्मुख ब्रह्मा; उनके द्वारा *अयोत्ति मन्नर्गळ्*, अर्थात् अयोध्या के राजाओं को प्रदत्त मन्दिर। *तोराद तनिवीरन्*—अजेय, अद्वितीय पराक्रमी श्रीराम; उनके द्वारा पूजित देवालय। *तुणैयान वीडणर्क्कु तुणैयान्*—श्रीराम के सहयोगी विभीषण का सहायक बना हुआ मन्दिर, अर्थात् संसारभय को मिटाने का आधार। *शेराद पयनेल्लाम् शेर्क्कुम्*—दुर्लभ चारों पुरुषार्थों को भी प्राप्त कराने वाला देवालय। *शेळुमरै*—समृद्ध तथा अनन्त वेद; *मुदलेळुत्तु*—उनका पहला अक्षर, प्रणव; *शेर्न्द कोयिल्*—जहाँ वह प्रणव प्रतिष्ठित है। शेष पदों का अर्थ अगले पृष्ठ पर दिया गया है।
-
-<!-- मूल पीडीएफ पृ. 31; मुद्रित पृ. 1639। -->
-पिछले पृष्ठ के तमिळ पाशुर का अन्त है—
-
-> தீராத வினையனைத்தும் தீர்க்கும் கோயில்
-> திருவரங்கமெனத் திகழும் கோயில் தானே॥
-
-अर्थ—जिन पापों का दूसरे उपायों से निवारण नहीं होता, उन सबको दूर करने वाला, श्रीरङ्गम् नाम से प्रकाशित वही दिव्यमन्दिर है। *तीराद विनै*—प्रायश्चित्त अथवा कर्मफल भोग से भी दूर करना कठिन ऐसे पाप। *अनैत्तुम्*—सब। *तीर्क्कुम् कोयिल्*—उन सबका विनाश करने वाला देवालय। *तिरुवरङ्गम् एनत्तिगळुम्*—श्रीरङ्गम् नाम से विख्यात होकर प्रकाशित।
 
 **तात्पर्य।** पहले श्रीरङ्गक्षेत्र की ही प्रशंसा क्यों? प्रथम, स्वयंव्यक्तक्षेत्रों की गणना में **आद्यं स्वयमिदं व्यक्तं विमानं रङ्गसंज्ञिकम्** कहकर इसे प्रथम कहा गया है। द्वितीय, यह अनेक आळ्वाराचार्यों का प्रिय दिव्यस्थान है। तृतीय, दर्शनप्रतिष्ठापक श्री रामानुजाचार्य को भी यह अत्यन्त प्रिय था, जैसा उनके गद्य में जीवनपर्यन्त श्रीरङ्गम् में रहने का आदेश दिखाता है। अतः रङ्गविमान दिव्यक्षेत्रों में विशेष प्रधान है। ‘असीम कृपामृत से भरा मन्दिर’ पद के दो अन्वय सम्भव हैं। यदि *आराद* ‘अरुळ्’ का विशेषण है, तो श्रीरङ्गनाथ की कृपामृतधारा कभी क्षीण नहीं होती, चाहे उससे कितने ही जीवों का उपकार हो। यदि *अरुळमुदम्* से कृपामृतस्वरूप स्वयं रङ्गनाथ अभिप्रेत हैं, तो उनका मन्दिर उन्हीं से परिपूर्ण है; जितना भी उनका दर्शन, सेवन और अनुभव हो, कभी तृप्ति नहीं होती। इसके लिए *आसेचनक* शब्द है—ऐसा प्रिय रूप जिसे देखकर देखने की अभिलाषा का अन्त न हो। उसका प्रमाण अगले पृष्ठ पर आता है।
 
@@ -6278,110 +6701,4 @@ Such saints have made every bodily faculty fruitful through devotion. For the ey
 ऐसे महात्माओं ने शरीर के समस्त अवयवों को भगवत्सेवा में सफल किया है। आँखों के विषय में **मुकुन्दलिङ्गालयदर्शने दृशौ**, पैरों के विषय में **पादौ हरेः क्षेत्रपदानुसर्पणे**, सिर के विषय में **शिरो हृषीकेशपदाभिवन्दने** आदि प्रमाण बताए गए हैं। किसी भी स्थान की पुरानी ख्याति बहुत हो, किन्तु ऐसे महात्माओं को वह रुचिकर न हो, तो अकेली प्रसिद्धि उसे प्रपन्न का सर्वोचित निवास नहीं बनाती। एक शङ्का है: यदि विधिपूर्वक प्रपत्ति किए हुए व्यक्ति को आजीविका के कारण ऐसी साधारण बस्ती में रहना पड़े जहाँ न कोई विशाल वैष्णवसमाज हो न भागवतोत्तम का सान्निध्य, तो क्या उसके मोक्ष में सन्देह होगा? नहीं; शरणागति के कारण मिला मोक्षवचन इससे नष्ट नहीं होता। तथापि ऐसे स्थान में भावी बुद्धिपूर्वक पापों से बचने और ज्ञान की वृद्धि करने में सहायता कम होगी। इसलिए अपनी सामर्थ्य भर पूर्वोक्त विशेष स्थान में निवास का प्रयत्न उचित है। इस प्रकार *श्रीमद्रहस्यत्रयसार* के उन्नीसवें, **स्थानविशेषाधिकार** का तिरुनारायणपुरम् विजय राघव शर्मा द्वारा रचित **आचार्यहृदयान्वेषिणी** नामक कन्नड अर्थ और तात्पर्य समाप्त हुआ। **श्रीमते श्रीनिवासमहादेशिकाय नमः**—श्रीनिवास महादेशिक को नमस्कार।
 </details>
 
-<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
-
-१९. वासस्थलाधिकारः (प्रपन्न के निवास के लिए उपयुक्त स्थान)
-
-स्वयं में साध्य के रूप में, प्रपन्न अपने शेष जीवन को ऐसी रीति से बिताने का अभिलाषी एवं उत्सुक रहता है जो भगवान् के प्रति निरपराध एवं अनुकूल हो।
-
-जो भक्त भगवान् के प्रति अनन्य रूप से अनुरक्त है, उसका वर्णन अथवा परिचय किसी अमुक ग्राम अथवा अमुक कुल का बताकर नहीं किया जाना चाहिए, अपितु भगवान् का बताकर, क्योंकि उसके लिए केवल भगवान् ही सब कुछ हैं।
-
-वह भगवान् के प्रति अनन्य एवं परम रूप से अनुरक्त है, जैसा श्लोक में वर्णित है। यदि यह प्रश्न किया जाए कि उसके निवास के लिए उपयुक्त स्थान कौन-सा है, तो उत्तर इस प्रकार है—
-
-भागवतों द्वारा बसाए गए स्थान सर्वाधिक उपयुक्त हैं
-
-आर्यावर्त जैसे पवित्र प्रदेश अब, युग (कलि) के स्वभाव के कारण, वर्ण तथा आश्रम के अनुष्ठानों के परस्पर मिश्रित हो जाने के कारण, निवास के अयोग्य हो गए हैं। अतएव वर्तमान में निवास के लिए उपयुक्त स्थान कोई भी वह स्थान है जहाँ चारों वर्णों के धर्म का पालन भलीभाँति प्रतिष्ठित है।
-
-कहा गया है—
-
-'उन्होंने अपने पूर्वजन्मों में कौन-से तप किए होंगे—वे, जो ऐसे स्थानों में निवास करते हैं जहाँ ऐसे भक्त हैं जो हाथ जोड़कर श्रीकृष्ण की, जिनका वर्ण श्याम मेघ के सदृश है, आराधना करते हैं और उन्हें अपना रक्षक मानते हैं?'
-
-इन स्थानों में से भी, वे प्रदेश जो भागवतों द्वारा बसाए गए हैं, मोक्षाभिलाषी प्रपन्न द्वारा चुने जाने चाहिए।
-
-यद्यपि कहा गया है—
-
-'हे मैत्रेय! कलियुग में, पाखण्डियों द्वारा भ्रमित मनुष्य विष्णु की—जो जगत् के स्वामी हैं, जिन्होंने समस्त वस्तुओं की सृष्टि की, उन शासक की—आराधना नहीं करेंगे,'
-
-और पुनः—
-
-'कलियुग में, कहीं-कहीं ऐसी उदार आत्माएँ उत्पन्न होंगी जो यह मानती हैं कि नारायण ही परम प्राप्तव्य हैं। वे ताम्रपर्णी, कृतमाला, पालार, प्रसिद्ध कावेरी, तथा पश्चिम की ओर बहने वाली नदी के तटों पर, तमिल देश में बहुसंख्या में उत्पन्न होंगी।'
-
-और पुनः—
-
-'जो इन नदियों का जल पीते हैं, हे राजन्, वे मन में शुद्ध हो जाते हैं और वासुदेव कहलाने वाले भगवान् के प्रति परम अनुरक्त हो जाते हैं।'
-
-इस प्रकार हमें उन स्थानों के विषय में भी बताया गया है जहाँ कलियुग में भागवत निवास करते हैं।
-
-जैसा इन वचनों में कहा गया है, इस कलियुग में प्रपन्न के निवास के लिए ये ही भागवतों द्वारा बसाए गए स्थान उपयुक्त हैं।
-
-श्रीनारायणीय में, देवों तथा ऋषियों ने कहा—
-
-'जब धर्म एक ही पैर पर खड़ा अन्यत्र जाने को उद्यत हो, तब हम कैसे रहें, हे प्रभो? कृपया हमें यह बताइए।'
-
-जिसके उत्तर में भगवान् ने कहा—
-
-'तुम्हें ऐसे स्थानों में निवास करना चाहिए जहाँ सदाचारी एवं संयमी गुरुओं का आदर होता है और जहाँ धर्म में कोई ह्रास नहीं हुआ है। हे भक्तश्रेष्ठ! तुम्हारे द्वारा चुने जाने योग्य स्थान वे हैं जहाँ वेद, यज्ञ, तप, सत्य, इन्द्रिय-संयम तथा केवल धर्म (यज्ञ) के लिए ही पशुओं का वध—ये फलते-फूलते हैं। अधर्म तुम्हें अपने पैर से नहीं छुएगा।'
-
-वे पवित्र स्थान जहाँ भगवान् मन्दिरों में पूजित हैं, विशेष रूप से उपयुक्त हैं
-
-इनमें से, वे पवित्र स्थान जहाँ भगवान् ने अर्चा के रूप में विद्यमान रहना चुना है, प्रपन्न के निवास के लिए उपयुक्त होंगे। उसे इनमें से किसी एक में, जो भगवान् की उसकी सेवा के लिए उपयुक्त हो, स्थायी रूप से निवास करना चाहिए।
-
-उन पवित्र स्थानों के उदाहरण के रूप में जहाँ सत्त्व प्रधान है, अग्रलिखित वचन में श्रीरङ्गम् इंगित किया गया है—
-
-'शरीर के पतन-पर्यन्त, यहीं श्रीरङ्गम् में शान्ति से निवास करो।'
-
-केवल भगवान् के पवित्र स्थान ही बुद्धिमान् मनुष्य के निवास के लिए उपयुक्त हैं—यह महर्षि व्यास ने इस प्रकार कहा है—
-
-'जहाँ परमपुरुष, नित्य देव नारायण निवास करते हैं—वह स्थान पवित्र है; वह परम पावन है; वह उस पवित्र जल का स्थान है जो शुद्ध करता है; वह तप के योग्य स्थान है; वह वह स्थान है जहाँ दिव्य ऋषि तथा सिद्ध और अन्य समस्त तप करते हैं,'
-
-—यह आरण्यपर्व में तीर्थस्थानों के प्रसंग में (कहा गया है)।
-
-'हे राजन्! गोमन्त नामक एक पर्वत है, जो समस्त खनिजों से परिपूर्ण है। उस पर्वत पर कमल-नयन भगवान् नारायण, लक्ष्मीपति, निवास करते हैं, जिनकी स्तुति मोक्षाभिलाषी जन स्तोत्रों में करते हैं।'
-
-और अन्यत्र किसी अन्य प्रसंग में, हमें उपर्युक्त प्राप्त होता है।
-
-भगवान् वाल्मीकि ने भी कहा है—
-
-'यह चित्रकूट पर्वत, जो पर्वतराज हिमवान् के सदृश है, महिमा से युक्त है, क्योंकि ककुत्स्थ के वंश में उत्पन्न श्रीराम इस पर वैसे ही निवास करते हैं जैसे कुबेर नन्दन (वन) में।'
-
-इस श्लोक में 'सुभग' शब्द उस पर्वत की उस महिमा को निर्दिष्ट करता है कि वह भगवान् का निवास होने के कारण दर्शनीय है।
-
-सात्त्वत शास्त्रों में भी, वे पवित्र स्थान जहाँ भगवान् की स्वयम्भू अभिव्यक्तियाँ हैं, वे जो सिद्धों द्वारा स्थापित किए गए, और वे जो भक्तों द्वारा संस्थापित किए गए, तथा उनसे सम्बद्ध पवित्रता की मात्राएँ—ये सब पृथक्-पृथक् वर्णित हैं।
-
-'मनुष्य का मन, जो मलिन इन्द्रियों के अधीन है, सदा अशुद्ध प्रभावों से घिरा रहता है। तथापि वह अन्तिम क्षणों में नारायण के धाम में निवास से शुद्ध हो जाता है।'
-
-इस प्रकार वहाँ यह भी कहा गया है कि जो इन पवित्र स्थानों की सीमाओं के भीतर निवास करते हैं, वे अपने शरीर-त्याग के समय एक विशेष वरदान प्राप्त करेंगे।
-
-अतएव, जैसा श्लोक में कहा गया है—
-
-'मनुष्य को ऐसे स्थान में निवास करना चाहिए जहाँ विष्णु का मन्दिर हो, और वहाँ किसी प्रकार की सेवा करनी चाहिए। यदि वह कोई सेवा करने में असमर्थ हो, तो उसे कम से कम निषिद्ध कर्मों से विरत रहना चाहिए,'
-
-—प्रपन्न ऐसे स्थान में निवास करने में भला करेगा जो भगवान् तथा भागवतों की उपस्थिति से पवित्र है और सत्त्वगुण को बढ़ाने में समर्थ है।
-
-यह सत्य है कि कहा गया है—
-
-'जिन स्थानों में अपनी इन्द्रियों पर पूर्ण नियन्त्रण रखने वाला मनुष्य निवास करता है—उस स्थान में कुरुक्षेत्र, नैमिष तथा इसी प्रकार पुष्कर विद्यमान हैं।'
-
-किन्तु इसका अर्थ यह समझना चाहिए कि जब कोई धर्मात्मा मनुष्य, अन्यत्र निवास करने में असमर्थ होने के कारण, किसी तुच्छ स्थान में निवास करता है, तब वह स्थान उसके निवास से पवित्र हो जाता है।
-
-यह शाण्डिली के प्रसंग में उदाहृत है।
-
-शाण्डिली, भगवान् की एक महान् भक्त, समुद्र के एक द्वीप में निवास करती थीं। गरुड ने, जिसने यह देखा, आश्चर्य किया कि वे ऐसे तुच्छ स्थान में क्यों निवास करती हैं। इस अपराधपूर्ण विचार के कारण, उसके पंख जलकर भस्म हो गए, और उसने उनका उपयोग तभी पुनः प्राप्त किया जब उसने उनसे क्षमा प्राप्त कर ली।
-
-अतएव अग्रलिखित श्लोक का कथन—
-
-'जो मनुष्य इस ज्ञान की प्राप्ति के ठीक समय पर इस मन्त्र का उच्चारण करके प्रपत्ति करता है—वह मनुष्य मोक्ष प्राप्त करता है, चाहे वह कहीं भी अपनी चेतना खोकर मरे, चाहे वह किसी पवित्र तीर्थस्थान में हो अथवा किसी श्वपच (कुत्ते का मांस खाने वाले) के घर में,'
-
-—मृत्यु के लिए कोई विशेष स्थान विहित नहीं है, इस कथन को भी उपर्युक्त कथन के आलोक में समझना चाहिए, इस रूप में कि यह मोक्ष-प्राप्ति में कोई बाधा नहीं होगी।
-
-वह मन्दिर अथवा विमान जो श्रीरङ्गम् के नाम से विख्यात है, वह विमान जो कमल से उत्पन्न ब्रह्मा द्वारा अयोध्या के शासकों को प्रदान किया गया, वह विमान जहाँ अजेय एवं अनुपम श्रीराम ने आराधना की, वह विमान जो श्रीराम के सहयोगी विभीषण का आश्रय है, वह विमान जो ऐसे समस्त लाभ प्राप्त कराता है जो अन्यत्र अप्राप्य हैं, वह विमान जो प्रणव के आकार वाला है, वह विमान जो समस्त पापों का—चाहे वे कितने ही दुर्लंघ्य क्यों न हों—नाश करता है, वह श्रीरङ्गम् का मन्दिर वस्तुतः उस कृपा के अमृत से परिपूर्ण है जिससे कभी अघाया नहीं जाता।
-
-वह पर्वत जो हमें श्रीकृष्ण के दोनों चरणों का दर्शन कराता है, वह पर्वत जहाँ दुष्ट पापी अपने पुण्य तथा पाप—दोनों से मुक्त हो जाते हैं, वह पर्वत जो वस्तुतः मोक्ष-स्वरूप होने के कारण विख्यात है, वह पर्वत जिस पर स्वच्छ जल वाली पवित्र धाराएँ बहती हैं, वह पर्वत जो समस्त धर्मकर्मों के आवास के रूप में प्रशंसित है, वह पर्वत जो परमपद (देदीप्यमान स्वर्ण के लोक) के समस्त भोग प्राप्त कराता है, वह पर्वत जिसकी अभिलाषा नित्यसूरि तथा इस पृथ्वी के जन करते हैं—वह पर्वत केवल वही पर्वत है जो वेदों में वर्णित है और वेंकट पर्वत के नाम से प्रसिद्ध है।
-
-हस्तिगिरि (काञ्चीपुरम्), जहाँ श्रीराम निवास करते हैं, जिन्होंने अपने पराक्रम से और महासंग्राम में अपने सुन्दर धनुष से छोड़े गए अपने बाण से, अस्त्रों के प्रयोग में समर्थ उस राक्षस के दस मस्तकों के समूह को गिरा दिया; और जहाँ श्रीकृष्ण भी निवास करते हैं, जो मनुष्य के महान् मित्र हैं, जिन्होंने प्रचुर दही को, जिसमें मथानी दबाई गई थी, मथने के पश्चात् यशोदा द्वारा रखे गए उभरते हुए (ताजे) मक्खन को खाया—यह हस्तिगिरि भक्तों के पापों को इस प्रकार काट देता है कि उनका कोई चिह्न पीछे नहीं रहता। यह स्वयं ही भगवान् के चक्र का कार्य कर देता है और चक्र को उनके हाथ के मात्र आभूषण के रूप में रहने देता है।
-
-पृथ्वी पर वह स्थान जहाँ भगवान् के वे भक्त निवास करते हैं, जो उस ऊर्ध्व लोक (परमपद) की अभिलाषा करते हैं जो मधु (पराग) से परिपूर्ण कमल में उत्पन्न लक्ष्मीपति नारायण का विख्यात धाम है—वह स्थान उतना ही पवित्र है जितने वनों से घिरा हिमालय, गंगा, कावेरी, समुद्र, अयोध्या, मथुरा, काशी तथा काञ्ची जैसी पवित्र नगरियाँ, और श्रीवैकुण्ठ—ये सब एक साथ मिलकर।
-
-जो स्थान भगवान् की कथाओं के अमृत का आस्वादन करने वालों के मन को प्रिय नहीं है—वह स्थान जगत् में केवल इसलिए देदीप्यमान नहीं होता कि वह 'काशी' कहलाता है; वह केवल इसलिए निवास के योग्य नहीं हो जाता कि वह 'अयोध्या' कहलाता है; वह हमें हमारे पापों से केवल इसलिए नहीं बचाता कि वह 'अवन्ती' कहलाता है; 'काञ्ची' अपने नाम के कारण उत्कृष्ट नहीं है; और न 'मधुरा' केवल इसलिए उत्कर्ष का स्थान मानी जाती है कि वह 'मधुरा' कहलाती है। इसी प्रकार अन्य नगरियाँ भी केवल अपने नामों के कारण योग्य नहीं हो जातीं, यदि वे उन जनों को प्रिय न हों जो भगवद्-विषयक कथाओं के अमृत में आनन्दित होते हैं।
-</details>
 </details>

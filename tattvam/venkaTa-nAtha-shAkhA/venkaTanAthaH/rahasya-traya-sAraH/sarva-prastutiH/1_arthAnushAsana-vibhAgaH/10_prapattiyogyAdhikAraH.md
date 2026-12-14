@@ -177,6 +177,13 @@ Prapatti is called ṣaḍaṅga yoga, because its six aṅgas are such as anuku
 सत्पथे ऎंदु सामान्यवागि हेळिरुवुदु वैदिकवाद नाम संकीर्तन, अर्चन, प्रणामादिरूप अग्निविद्या साध्यवल्लद सद्धर्मगळल्लि सर्वाधिकारत्ववु उंटॆंबुदु सूचित.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+१०. प्रपत्तियोग्यताधिकारः (प्रपत्ति की योग्यता का अधिकार)
+
+भक्ति अथवा प्रपत्ति की योग्यता किसी कर्म-मार्ग के फलों की अभिलाषा तथा एक त्रिविध सामर्थ्य के संयोग में निहित है—वह त्रिविध सामर्थ्य है—शास्त्रों के अर्थ को समझने की सामर्थ्य, उनमें विहित का सम्पादन करने की सामर्थ्य, तथा जाति, गुण आदि के अनुसार शास्त्रों में निर्धारित योग्यता। मनुष्य की यह योग्यता आठ अंगों वाले योग (भक्तियोग) के लिए विहित शर्तों में तथा छह अंगों वाले योग (प्रपत्ति) के लिए विहित शर्तों में निहित होने के कारण भिन्न-भिन्न होती है। भगवान् ही सबके शरण अथवा रक्षक हैं—यह श्रुति में घोषित तथा स्मृतियों में पुष्ट किया गया है। इस धर्मयुक्त मार्ग, अर्थात् प्रपत्ति, के ग्रहण में सबका अधिकार है—ठीक वैसे ही जैसे सत्य बोलने तथा वेदों में समस्त मनुष्यों के लिए, बिना किसी जाति अथवा आश्रम-भेद के, विहित ऐसे अन्य विधानों में। जो तीन उच्च वर्णों में नहीं आते, उन्हें श्रुतियों में विहित कुछ अनुष्ठानों एवं कर्तव्यों के सम्पादन से निषिद्ध किया गया है, किन्तु यह निषेध 'सत्य बोलो' तथा 'अपनी माता को देवता मानो' जैसे उन विधानों पर लागू नहीं होता, जो भी वेदों में विहित हैं। इसी प्रकार प्रपत्ति भी, यद्यपि वेदों में विहित है, समस्त वर्णों के लिए खुली है। भक्तियोग को अष्टांगयोग कहते हैं, क्योंकि उसके आठ अंग यम, नियम आदि हैं। प्रपत्ति को षडंगयोग कहते हैं, क्योंकि उसके छह अंग हैं—आनुकूल्यसंकल्प, प्रातिकूल्यवर्जन, महाविश्वास, आकिञ्चन्य आदि—जिनका वर्णन आगे किया जाएगा।
+</details>
+
 <details><summary>मूलम् (सं॰प॰)</summary>
 
 अर्थित्वेन समर्थता त्रिकतनुस्संपिण्डिताधिक्रिया  
@@ -456,6 +463,129 @@ Prapatti is called ṣaḍaṅga yoga, because its six aṅgas are such as anuku
 आग अर्थित्व ज्ञानसक्तिकळिऩ् अन्दन्द अवस्तैयिल्लामैयाल् अत्वारगप्रपत्तिक्काऩ अर्दित्व सामर्त्यङ्गळ् पक्तऩिडम् इल्लादबडि व्यवस्तिदमाक्कप्पट्टन वॆऩ्ऱबडि.  
 सत्यादिष्विति.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Prapatti-yogyādhikāra — The Adhikāra on Eligibility for Prapatti**
+
+**Śrīmate Nigamānta Mahādeśikāya namaḥ.**
+
+Having divided the means and established prapatti as a direct and accessible means, the text now examines **who is eligible for prapatti**, what constitutes such eligibility, and what other matters a person entering nyāsa-vidyā must know.
+
+**Opening statement of the Prapatti-yogyādhikāra**
+
+The preceding chapter established that the sādhya-upāyas are of different kinds, that prapatti may function either through another means or directly, that ukti-niṣṭhā and ācārya-niṣṭhā are also valid modes according to the aspirant's condition, and that prapatti possesses a distinctive practical greatness. The present adhikāra now asks whether its eligibility is restricted, as Vedic upāsanā is traditionally restricted, or whether it extends more widely.
+
+The opening kārikā gives the framework:
+
+**Sanskrit mūlam [reading restored from the printed Maṇipravāḷa transcription]:**
+
+> अर्थित्वेन समर्थता त्रिगतया सम्पिण्डिताधिक्रिया ।  
+> सा चाष्टाङ्गषडङ्गयोगनियतावस्था व्यवस्थापिता ।  
+> श्रौती सर्वशरण्यता भगवतः स्मृत्यापि सत्यापिता ।  
+> सत्यादिष्विव नैगमेष्वधिकृतिः सर्वास्पदे सत्पथे ॥ २४ ॥
+
+**Translation:** Eligibility is formed by desire for the fruit together with a threefold competence. Its determinate forms are established as the eight-limbed discipline [in the path of bhakti] and the six-limbed discipline [in prapatti]. The Lord's being the refuge of all is taught by śruti and confirmed also by smṛti. Therefore, just as Vedic requirements such as truthfulness are applicable wherever their occasion occurs, eligibility for this excellent path extends to all who stand in need of it.
+
+The commentary explains that ordinary *adhikāra* depends on two things: **arthitva**, the desire for the fruit, and **sāmarthya**, the ability to undertake the means. Sāmarthya itself is threefold: knowledge of what śāstra actually teaches concerning the act; capacity to perform it accordingly; and possession of the qualifications—such as the requisite status, qualities, and conduct—which śāstra recognizes for that particular discipline.
+
+In bhakti-yoga the discipline is regulated by its eight limbs—yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, and samādhi. In prapatti the relevant structure is the sixfold one: resolve to do what is favorable, avoidance of what is hostile, great confidence, choosing the Lord as protector, kārpaṇya, and self-offering. The precise treatment of those limbs will come later.
+
+**Why prapatti is open to all qualified seekers**
+
+Bhakti-yoga, being a Vedic Brahma-vidyā in the technical sense, is treated in the source as having the traditional restrictions discussed in the *Apaśūdrādhikaraṇa*. The commentary cites the *Brahma-sūtra*:
+
+**Sanskrit mūlam — *Brahma-sūtra* 1.3.34 [traditional numbering may vary by edition]:**
+
+> शुगस्य तदनादरश्रवणात् तदाद्रवणात् सूच्यते हि ॥
+
+**Translation:** [The designation applied to Janaśruti] is indicated by hearing of his grief and his rushing [in distress], not by his social status.
+
+The point developed in the *Śrī-bhāṣya*, as summarized here, is that a Śūdra in the technical varṇa sense is not thereby being admitted to Vedic Brahma-vidyā through that episode. Janaśruti is independently known to be a Kṣatriya; the word *śūdra* addressed to him is explained contextually from his grief. Since Vedic study and the rites preparatory to that study are not available to everyone under the source's traditional scheme, the Vedic upāsanā based upon them is likewise restricted.
+
+Yet, the commentary immediately adds, this creates no deprivation with respect to mokṣa: **prapatti grants the same final fruit more easily and quickly**. Thus women, Śūdras, and members of the twice-born classes who lack the capacity for bhakti-yoga can rely on the easier means. Prapatti is accordingly presented as a path suited to all who possess its own internal qualifications.
+
+The decisive theological reason is the Lord's **sarva-śaraṇyatā**, His being the refuge of all. This is taught by śruti and confirmed by smṛti.
+
+**Sanskrit mūlam — śruti citation:**
+
+> सर्वस्य शरणं सुहृत् ।
+
+**Translation:** He is the refuge and friend of all.
+
+Vibhīṣaṇa's appeal to Rāma is recalled as smṛti evidence that Rāma is the refuge of every being. Above all, Rāma's own vow is quoted:
+
+**Sanskrit mūlam — *Vālmīki-rāmāyaṇa*, Yuddha-kāṇḍa 18.33:**
+
+> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
+
+**Translation:** To one who has come for refuge even once and who pleads, “I am Yours,” I grant fearlessness from all beings. This is My vow.
+
+The commentary reads this vow as an explicit confirmation of the śruti's description of the Lord as the universal refuge and friend.
+
+The *Ahirbudhnya-saṃhitā* is again cited, now with its concluding assertion:
+
+**Sanskrit mūlam — *Ahirbudhnya-saṃhitā* 37.25 ff. [reading restored]:**
+
+> यद्येन कामकामेन न साध्यं साधनान्तरैः ।  
+> मुमुक्षुणा यत् सांख्येन न योगेन न भक्तितः ।  
+> तेन तेनाप्यते तत्तन्न्यासेनैव महामुने ।  
+> परमात्मा च तेनैव प्राप्यते पुरुषोत्तमः ॥
+
+**Translation:** Whatever a seeker of a desired end cannot accomplish through other means, and whatever a seeker of liberation cannot reach through Sāṅkhya, Yoga, or bhakti, that very thing is attained by that person through nyāsa alone, O great sage; and through that very nyāsa the Supreme Self, the Puruṣottama, is attained.
+
+If one objects that prapatti is also taught in Vedic revelation and therefore should carry the same social restriction as Vedic upāsanā, the commentary answers by analogy. Commands such as **“satyam vada”**—“speak truth”—are Vedic commands, yet their ethical requirement is not confined to the three twice-born classes. In the same manner, the declaration that the Lord is the refuge of all must be applied to all and cannot coherently mean that He is the refuge only of some but not of others. The surrender prescribed toward that universal Protector is therefore not restricted merely because śruti also teaches it.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**प्रपत्तियोग्याधिकार — प्रपत्ति के अधिकार का निरूपण**
+
+**श्रीमते निगमान्तमहादेशिकाय नमः।**
+
+उपायों का विभाग कर और प्रपत्ति को प्रत्यक्ष तथा सुलभ उपाय के रूप में स्थापित करने के पश्चात् अब ग्रन्थ यह विचार करता है कि **प्रपत्ति का अधिकारी कौन है**, उस अधिकार का स्वरूप क्या है, और न्यासविद्या में प्रवेश करने वाले व्यक्ति को किन अन्य बातों का ज्ञान होना चाहिए।
+
+**प्रपत्तियोग्याधिकार का आरम्भिक सिद्धान्त**
+
+पिछले अधिकार में यह सिद्ध किया गया कि साध्योपायों के भिन्न-भिन्न रूप हैं, प्रपत्ति किसी अन्य साधन के द्वारा भी कार्य कर सकती है और प्रत्यक्ष भी, उक्तिनिष्ठा तथा आचार्यनिष्ठा भी पात्रता के अनुसार मान्य रूप हैं, और प्रपत्ति में विशेष व्यवहारिक महिमा है। अब यह अधिकार पूछता है कि क्या इसका अधिकार वैदिक उपासना की भाँति सीमित है, अथवा इसका क्षेत्र अधिक व्यापक है।
+
+आरम्भिक कारिका रूपरेखा प्रस्तुत करती है:
+
+**संस्कृत मूल [मुद्रित मणिप्रवाळ लिप्यन्तरण से पाठ पुनर्स्थापित]:**
+
+> अर्थित्वेन समर्थता त्रिगतया सम्पिण्डिताधिक्रिया ।  
+> सा चाष्टाङ्गषडङ्गयोगनियतावस्था व्यवस्थापिता ।  
+> श्रौती सर्वशरण्यता भगवतः स्मृत्यापि सत्यापिता ।  
+> सत्यादिष्विव नैगमेष्वधिकृतिः सर्वास्पदे सत्पथे ॥ २४ ॥
+
+**हिन्दी अनुवाद:** फल की अभिलाषा और त्रिविध सामर्थ्य के संयोग से अधिकार बनता है। उसकी नियत अवस्थाएँ भक्तिमार्ग में अष्टाङ्गयोग और प्रपत्तिमार्ग में षडङ्गयोग के रूप में स्थापित हैं। भगवान् का सर्वशरण्यत्व श्रुति से प्रतिपादित और स्मृति से भी सत्यापित है। अतः जैसे वेद में कहे सत्य आदि धर्म जहाँ-जहाँ प्रसङ्ग हो वहाँ सबके लिए लागू होते हैं, वैसे ही यह श्रेष्ठ शरणागति-पथ भी उसके अधिकारी सभी जनों के लिए उपलब्ध है।
+
+व्याख्या कहती है कि सामान्य *अधिकार* के दो अंग हैं—**अर्थित्व**, अर्थात् फल की इच्छा, और **सामर्थ्य**, अर्थात् उपाय का अनुष्ठान करने की क्षमता। सामर्थ्य स्वयं त्रिविध है: शास्त्र में कही क्रिया और उसके अंगों का यथार्थ ज्ञान; उसे उसी प्रकार करने की शक्ति; और उस विशेष अनुशासन के लिए शास्त्र द्वारा स्वीकार की गई जाति, गुण, आचार आदि योग्यता।
+
+भक्तियोग में यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि—ये आठ अंग नियत हैं। प्रपत्ति में अनुकूल्यसंकल्प, प्रतिकूल्यवर्जन, महाविश्वास, गोप्तृत्ववरण, कार्पण्य और आत्मनिक्षेप—ये छः अंग बताए जाते हैं। इनका विस्तृत निरूपण आगे होगा।
+
+**प्रपत्ति सभी योग्य मुमुक्षुओं के लिए क्यों उपलब्ध है**
+
+स्रोत के पारम्परिक शास्त्रीय दृष्टिकोण में भक्तियोग एक वैदिक ब्रह्मविद्या होने के कारण *अपशूद्राधिकरण* में विवेचित अधिकार-सीमाओं के अधीन है। इस प्रसङ्ग में *ब्रह्मसूत्र* का सूत्र उद्धृत है:
+
+**संस्कृत मूल — *ब्रह्मसूत्र* 1.3.34 [संस्करणानुसार क्रमाङ्क में भेद सम्भव]:**
+
+> शुगस्य तदनादरश्रवणात् तदाद्रवणात् सूच्यते हि ॥
+
+**हिन्दी अनुवाद:** [जानश्रुति के लिए प्रयुक्त पद] उसके शोक और व्याकुल होकर दौड़ने से सूचित है, उसकी सामाजिक जाति से नहीं।
+
+यहाँ *श्रीभाष्य* का आशय इस प्रकार दिया गया है कि जानश्रुति को अन्य प्रमाण से क्षत्रिय जाना जाता है; अतः उसके लिए प्रयुक्त “शूद्र” शब्द को शोकजनित अवस्था से समझा जाता है, न कि उस प्रसङ्ग द्वारा वैदिक ब्रह्मविद्या का सामान्य अधिकार स्थापित किया जाता है। स्रोत की पारम्परिक व्यवस्था में जिनके लिए वेदाध्ययन और उसकी पूर्ववर्ती विधियाँ उपलब्ध नहीं, उनके लिए उसी पर आधारित वैदिक उपासना भी उपलब्ध नहीं मानी गई।
+
+किन्तु व्याख्या तुरन्त जोड़ती है कि इससे मोक्ष के विषय में कोई न्यूनता नहीं होती, क्योंकि **प्रपत्ति उसी परम फल को अधिक सरल और शीघ्र रूप से देती है**। अतः स्त्रियाँ, शूद्र और वे त्रैवर्णिक जो भक्तियोग के कठिन अनुशासन में असमर्थ हैं, इस सुगम उपाय का आश्रय ले सकते हैं। प्रपत्ति अपने आन्तरिक योग्यताधर्म रखने वाले सभी व्यक्तियों के लिए उपयुक्त मार्ग है।
+
+इसका प्रमुख तात्त्विक आधार भगवान् का **सर्वशरण्यत्व** है—वे सबके शरण हैं। यह श्रुति से प्रतिपादित और स्मृति से पुष्ट है।
+
+**संस्कृत मूल — श्रुति-वचन:**
+
+> सर्वस्य शरणं सुहृत् ।
+</details>
+
 </details>
 
 ## अधिकारार्थः
@@ -672,6 +802,36 @@ in the quest for the goal that is desired.
 अदिगारमिरुक्किऱबडियाल् नाऩ् इन्द उपायत्तै यनुष्टिक्किऱेऩ्
 ऎऩ्ऱु उपाया नुष्टानत्तिऱ्कु मुऩ्ऩे चित्तमागच् चॊल्लप्पडुम् अदिगारमाऩदु इन्द फलभोक्तृत्वमागमाट्टादु.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Section Ten: Qualification for Prapatti (*Prapatti-yogya-adhikāra*)**
+
+Glory to Śrī. Salutations to Śrī Rāmānuja. Salutations to Śrī Nigamānta Mahādeśika.
+
+**Mūlam**
+
+Qualification consists in desire for the fruit together with the required capacity. That capacity has three components. **[Opening words reconstructed from the verse and commentaries.]**
+
+**Sāraprakāśikā**
+
+Once the means have been divided, their corresponding classes of qualified persons are likewise distinguishable. The author now wishes to show that the special qualification for *bharanyāsa* undertaken for mokṣa is *ananyagati* qualified by *akiñcanya*. Since a special qualification necessarily includes whatever general qualification is common to the broader class, he first explains the common factors. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The new section begins in order to distinguish the general qualifications for bhakti and prapatti and then the special qualifications proper to prapatti. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**What one entering nyāsa-vidyā must know**
+
+A person who, desiring the promised fruit, has become **free of reliance upon other means** and enters nyāsa-vidyā must understand the special eligibility for this vidyā and the other matters connected with it.
+
+The term *nyāsa* is explained in two closely related ways: placing one's self at the feet of Śrī's Lord, and placing upon Him the burden of one's protection in the confidence that He alone will protect. The second explanation is especially appropriate because this surrender is commonly called **bhara-nyāsa**, depositing the burden. Calling it a *vidyā* also makes clear that prapatti, like upāsanā, is fundamentally a cognition or knowledge-act, though it may receive verbal and bodily expression.
+
+The aspirant must therefore know: the special qualifications required for prapatti; the accessories and supporting dispositions that belong to it, which will be treated in the next adhikāra; and the proper complete mode of its performance, which will be explained thereafter. These matters must be learned not from arbitrary opinion but from reliable pramāṇa and the true sampradāya, especially because divergent interpretations circulate concerning them.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -735,6 +895,13 @@ for the sake of a certain desired result
 and also ability to adopt it. 
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+अधिकार अथवा योग्यता का अर्थ
+
+यह आवश्यक है कि मनुष्य उन विशेष योग्यताओं आदि को जान ले जो उस व्यक्ति में अपेक्षित हैं जो अभिलषित लक्ष्य की खोज में, अन्य उपायों की किसी अभिलाषा के बिना, न्यासविद्या (प्रपत्ति) को ग्रहण करना चाहता है। अधिकार (योग्यता) उस व्यक्ति के, जो किसी अभिलषित फल के लिए उपाय ग्रहण करता है, उस फल की अभिलाषा-रूप धर्म में तथा उसे ग्रहण करने की सामर्थ्य में निहित है। सामर्थ्य का अर्थ है—शास्त्रों के अर्थ को समझने की क्षमता, उनमें विहित का सम्पादन करने की क्षमता, तथा इसी प्रकार शास्त्रों में निर्धारित के अनुसार योग्यता, जैसे जाति, गुण आदि (आचार-संस्कार)। यह योग्यता पहले से ही (उपाय के ग्रहण से पूर्व) विद्यमान रहती है। जिस मनुष्य में यह योग्यता है, उसके लिए जो वस्तु उस साधन द्वारा प्राप्तव्य कही गई है, वही अभिलषित फल है। उपाय वह साधन है जो उस फल की प्राप्ति के लिए विहित अथवा आदिष्ट है।
+</details>
+
 <details><summary>मूलम्</summary>
 
 अधिकारमावदु अव्वो फलोपायङ्गळिले प्रवृत्तऩाम् पुरुषऩुक्कु फलत्तिल् अर्थित्वमुम् उपायत्तिल् सामर्थ्यमुम्। 
@@ -760,6 +927,7 @@ and also ability to adopt it.
 
 (सा।सं) अधिकारविशेषं मुदलाऩवै इति ।
 </details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -860,6 +1028,20 @@ likewise, fitness or competency in accordance with what is prescribed in the ś�
 वक्तुमर्थित्व निरूपक फलस्वरूपं साध्यस्य तस्य साधनं च सयुक्तिकमाह इदुडैयवऩुक्कु
 इत्यादि । एवं फलं तत्साधनं चोक्त्वा तदर्थित्वस्य पक्षेऽनु।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**हिन्दी अनुवाद:** वह सबका शरण और सुहृद् है।
+
+विभीषण का श्रीराम के प्रति आश्रय इसी सर्वशरण्यत्व का स्मृति-प्रमाण माना गया है। विशेषतः श्रीराम की प्रतिज्ञा उद्धृत है:
+
+**संस्कृत मूल — *वाल्मीकि-रामायण*, युद्धकाण्ड 18.33:**
+
+> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
+> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
+
+**हिन्दी अनुवाद:** जो एक बार भी मेरी शरण आकर “मैं आपका हूँ” कहकर याचना करता है, उसे मैं सभी प्राणियों से अभय देता हूँ। यह मेरा व्रत है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -958,6 +1140,32 @@ This competency exists already (before the adoption of the upāya).
 (सा।सं इव् अधिकारम्, उक्तविधान्यधिकारि विशेषणानि । मुऩ्बे सिद्धमायिरुक्कुम् इत्युक्त्या
 प्रपत्तेरधिकार विशेषणत्ववादनिरासः फलितः ।॥।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+व्याख्या इस प्रतिज्ञा को श्रुति के “सबके शरण और सुहृद्” कथन की प्रत्यक्ष पुष्टि मानती है।
+
+*अहिर्बुध्न्यसंहिता* का प्रमाण फिर उद्धृत है, इस बार उसके अन्तिम निष्कर्ष सहित:
+
+**संस्कृत मूल — *अहिर्बुध्न्यसंहिता* 37.25 आदि [पाठ पुनर्स्थापित]:**
+
+> यद्येन कामकामेन न साध्यं साधनान्तरैः ।  
+> मुमुक्षुणा यत् सांख्येन न योगेन न भक्तितः ।  
+> तेन तेनाप्यते तत्तन्न्यासेनैव महामुने ।  
+> परमात्मा च तेनैव प्राप्यते पुरुषोत्तमः ॥
+
+**हिन्दी अनुवाद:** जिस इच्छित फल को कोई व्यक्ति अन्य साधनों से सिद्ध नहीं कर पाता और जिस लक्ष्य को मुमुक्षु सांख्य, योग अथवा भक्ति से प्राप्त नहीं कर पाता, वह उस व्यक्ति द्वारा न्यास से ही प्राप्त होता है, हे महामुने; और उसी न्यास से पुरुषोत्तम परमात्मा भी प्राप्त होते हैं।
+
+यदि कहा जाए कि प्रपत्ति भी श्रुति में कही गई है, इसलिए उस पर भी वैदिक उपासना-जैसा सामाजिक अधिकार-नियम होना चाहिए, तो व्याख्या दृष्टान्त देती है। **“सत्यं वद”**—“सत्य बोलो”—जैसी आज्ञा वेद में है, पर सत्यवचन का धर्म केवल त्रैवर्णिकों तक सीमित नहीं माना जाता। उसी प्रकार “भगवान् सबके शरण हैं” का कथन सब पर लागू होना चाहिए; यह कहना असंगत होगा कि वे कुछ के ही रक्षक हैं और अन्य के नहीं। अतः सार्वभौम रक्षक के प्रति शरणागति केवल इस कारण सीमित नहीं हो जाती कि श्रुति भी उसका उपदेश करती है।
+
+**न्यासविद्या में प्रवेश करने वाले को क्या जानना चाहिए**
+
+जो व्यक्ति अभिमत फल की इच्छा रखता हुआ **अन्य उपायों की अपेक्षा से रहित** होकर न्यासविद्या में प्रवेश करता है, उसे इस विद्या का विशेष अधिकार और उससे सम्बन्धित अन्य विषय जानने चाहिए।
+
+*न्यास* का अर्थ दो निकटवर्ती प्रकारों से समझाया गया है—अपने आत्मा को श्रीपति के चरणों में रख देना, और अपनी रक्षा का भार इस विश्वास से उन्हीं पर रख देना कि वे अवश्य रक्षा करेंगे। दूसरा अर्थ विशेषतः उपयुक्त है, क्योंकि प्रपत्ति को सामान्यतः **भरन्यास** भी कहा जाता है—रक्षणभार का निक्षेप। इसे *विद्या* कहने से यह भी स्पष्ट होता है कि उपासना की भाँति प्रपत्ति मूलतः ज्ञानरूप है, यद्यपि वह वाणी और शरीर से भी प्रकट हो सकती है।
+
+अतः साधक को जानना चाहिए—प्रपत्ति के विशेष अधिकारधर्म; उसके परिकर और सहायकरूप अवस्थाएँ, जिनका अगले अधिकार में निरूपण होगा; और साङ्ग प्रपदन का सम्यक् अनुष्ठान, जिसका उसके बाद वर्णन होगा। इनके विषय में मतभेद पाए जाते हैं, इसलिए उन्हें मनमानी कल्पना से नहीं, प्रमाण और सत्सम्प्रदाय से यथार्थ रूप में समझना आवश्यक है।
+</details>
 </details>
 
 ## फलोपायौ
@@ -1036,6 +1244,123 @@ is the desired result or fruit.
 पॊदुवाग ऎल्ला उपाय विषयमुमागुम्, आऩालुम् अनुष्टिक्कुम् वगै यऱियादवऩुम् सक्तियऱ्ऱवऩुम् सॆय्य प्रसक्तियिल्लैये; अदै अदिगारमाग ऎदऱ्कुक् सॊल्लुवदॆऩिल्-वस्तुस्तिदियै यऱिविक्क वेण्डियदागैयाल् सॊल्लिऱ्ऱु; मेलुम् सिलर् पलत्तिल् उळ्ळ नसैयाले अऱिवैयुम् सक्तियैयुम् आरायामल् इऴिन्दु तडुमाऱुवार्गळ् अदैत् तडुक्क इप्पडि सॊल्वदाम्.  
 अदिगारम्, फलं, उपायम् ऎऩ्ऱ मूऩ्ऱुक्कुमुळ्ळ वासियै यऱिविक्किऱार् इव्विधि; उपायानुष्टानत्तिऱ्कु मुऩ् वेण्डुवदायिरुप्पदु अदिगारम्; उपायम् सॆय्द पिऱगु पिऩ्ऩाल् वरप्पोगिऱदु फलं अदऱ्काग विधिप्पडि सादिक्कप्पडुगिऱदु उपायम्.  
 अदिगारमुळ्ळवऩुक्कु फलं उपायम् इरण्डुम् सात्यमाऩालुम् इवऩ् प्रयत्नत्ताले
+</details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Capacity, whose body is a triad, when combined with desire constitutes qualification. That qualification is arranged in fixed forms corresponding to the eight-limbed and six-limbed yogas. **[Reconstructed from the damaged verse.]**
+
+**Sāraprakāśikā**
+
+The Mīmāṃsakas speak of two elements of eligibility - desire for the result and capacity. The text shows how both are present in the devotee who possesses another means and in the *akiñcana*. “Capacity has three components” means: clarity of knowledge concerning the means, power to perform it, and birth or other qualification not excluded by scripture. Thus the threefold structure is the very body of capacity.
+
+When this capacity is “combined with desire,” the two together constitute qualification. In other words, the general eligibility for an upāya consists of the appropriate desire joined with the threefold power needed for it. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The subject introduced is the common eligibility for bhakti and prapatti. “Desire” means desire for the means together with its fruit. “Capacity” is threefold: (1) clear knowledge of the means, (2) ability to perform it, and (3) possession of the birth, qualities, and other conditions recognized by śāstra as suitable to that means. When united with desire, this capacity constitutes general eligibility. **[Text cut in transcript.]**
+
+**Mūlam**
+
+That eligibility is fixed respectively in the eight-limbed and six-limbed yogas.
+
+**Sāraprakāśikā**
+
+“That” means capacity joined with desire. The “eight-limbed yoga” is bhakti-yoga, whose limbs are yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, and samādhi. The “six-limbed yoga” is *bharanyāsa*, described in the traditional verse:
+
+“Resolve to act favorably, abandonment of what is unfavorable, confidence that He will protect, choosing Him as protector, self-surrender, and helplessness - these are the six limbs.”
+
+Thus scriptural and traditional authority permits the conventional descriptions of bhakti as eight-limbed and prapatti as six-limbed. The “fixed states” are the particular forms of eligibility that pervade each discipline. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+For the eight-limbed yoga, the relevant capacity consists of knowledge of that discipline, power to perform it, and the birth and other conditions appropriate to it; thereby one is established as qualified for that yoga. For the six-limbed yoga, a corresponding knowledge, ability, and suitable condition are required, though their content differs according to the nature of surrender. **[Text cut in transcript.]**
+
+**Mūlam**
+
+The Lord's being a refuge for all is taught by śruti and confirmed also by smṛti. As with Vedic duties such as truth-speaking, eligibility exists in this good path that is open to all. [24] **[Verse reconstructed from the commentary.]**
+
+**Sāraprakāśikā**
+
+The general form of capacity differs in the two disciplines. For bhakti-yoga it consists of correct and detailed knowledge, ability to perform the practice, and a birth or social-religious status suited to that performance. For *bharanyāsa* it consists of knowledge sufficient for surrender with its limbs, the power actually to surrender, and - precisely because elaborate karma-, jñāna-, and bhakti-yoga are not required - absence of any need for the kind of birth and power demanded by those disciplines. Desire for the fruit and the relevant kind of knowledge and ability are common in form, though differently specified.
+
+One may object: if *bharanyāsa* were not taught by the Veda, it would lack authority; but if it were taught by the Veda, its universal eligibility would seemingly fail. The author therefore states that bharanyāsa is indeed established by śruti, while its universal eligibility is likewise supported by śruti and smṛti. It is known from passages such as “He is the refuge and friend of all” and “Desiring liberation, I take refuge.” Smṛti likewise states that what cannot be achieved through other disciplines is attained by nyāsa alone, and that the Supreme Person is reached through it. Just as truthfulness, dharma, and similar Vedic teachings can apply broadly, so the scripturally taught act of surrender can possess universal eligibility. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The special conditions of the six-limbed surrender include *akiñcanya* and *ananyagati*. Scripture declares the Lord to be the refuge of all: “He is the refuge and friend of all.” Smṛti confirms this by calling Rāghava “the refuge of all the worlds.” Thus His universal refuge-hood is firmly established. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“As in the Vedic injunctions concerning truth and the like, eligibility is established in this good path that is an abode for all.” [24]
+
+Thus the śāstras explain the universal eligibility for this means. One must nevertheless understand the special forms of qualification and the further conditions belonging to the nyāsa-vidyā. **[Reconstructed from the damaged continuation.]**
+
+**Sāraprakāśikā**
+
+The earlier authorities, including the statement “to the refuge of all the worlds,” establish the point. “An abode for all” means a path accessible to all without regard to the distinction between brāhmaṇa and non-brāhmaṇa or between male and female. It is a good path appropriate for all who recognize Śrīman Nārāyaṇa as their true śeṣin and desire to attain Him - namely, the path of *bharanyāsa*. Thus eligibility is established. [25]
+
+It might be objected that explicitly teaching eligibility is useless: if someone is in fact qualified, the means should work even without his knowing that he is qualified. But a person cannot properly undertake a means prescribed for a particular class unless he knows himself to belong to that class. Eligibility must therefore be understood. The text accordingly proceeds to the special qualifications. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+There is no conflict with the prohibition on Vedic study for those outside the three varṇas. The comparison is only with universal moral injunctions such as “Speak truth,” not with every Vedic act indiscriminately. “An abode for all” means universally accessible; “the good path” means the easy means consisting of taking refuge. [24]
+
+The special subdivisions of *akiñcanya* gathered in the following verse, together with the conditions that establish the special eligibility and the universal accessibility of surrender, must now be understood. In any means there are in general two factors in the agent: desire for the relevant fruit and capacity for the means. **[Text cut in transcript.]**
+
+**Mūlam**
+
+Among these, “capacity” consists in knowing the means as it really is, being able to act in accordance with that knowledge, and possessing the birth, qualities, or other qualifications admitted by śāstra. These three have already been indicated. For one who possesses this, the object desired as the goal ... **[Text cut in transcript.]**
+
+**Sāraprakāśikā**
+
+The phrase “capacity among these” explains the earlier expression “having a threefold body.” One may ask why eligibility must be known. Such knowledge would have to be either for rejecting the qualification or for acquiring it; otherwise it would seem useless. It is not for rejection, since that is not accepted; nor can it be for acquiring the qualification itself, because qualification is not something subject to arbitrary human choice. The answer is that although knowledge of eligibility is not for producing eligibility itself, it serves the practical purpose of selecting the particular means appropriate to that eligibility. The author therefore shows how all three constituents of capacity are represented in the prapanna as well.
+
+In order next to explain the continuing role of desire for the fruit, he states with reasoning the nature of the fruit that defines such desire, the means that produces it, and the manner in which the desire relates to both. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The necessity of such knowledge is expressed by the maxim:
+
+**Sanskrit mūlam:**
+
+> प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते ।
+
+**Translation:** Without a purpose in view, not even a dull-witted person undertakes an action.
+
+One cannot deliberately enter a means without knowing its promised fruit; and even after knowing the fruit, one must know what the means is and whether one possesses the ability to undertake it. Hence knowledge concerning eligibility is itself necessary to intelligent performance.
+
+**The general nature of adhikāra**
+
+In general, eligibility for a means consists of two factors: **desire for the fruit** and **capacity for the means**. Merely desiring a result without the capacity to perform its means does not establish eligibility; nor does possession of the resources without desire for the result. The commentary gives the simple analogy of building a house: one must both wish to build and possess the necessary resources and ability. Either one without the other is insufficient.
+
+The capacity (*sāmarthya*) relevant to a śāstric means has three aspects:
+
+1. knowing the śāstric teaching concerning that means and its limbs;
+2. being able to act in conformity with what has been understood; and
+3. possessing the status, qualities, conduct, and other qualifications recognized by śāstra for that particular practice.
+
+This is the general definition applicable before the special features of prapatti are introduced.
+
+**Eligibility for independent prapatti exists beforehand**
+
+The commentary next distinguishes independent prapatti from a practice whose eligibility arises only after a long preparatory sequence. In bhakti-yoga, entry into the higher upāsanā is reached after prior disciplines have brought the aspirant to the required state. But for **svatantra-prapatti**, eligibility need not await such maturation. When the specific conditions of surrender are present, its eligibility is already established.
+
+A further distinction is made between **fruit** and **means**. The fruit is what, as the aspirant's desired end, becomes attainable; it is not produced merely because a command orders one to desire it. The upāya, on the other hand, is the action or knowledge-act enjoined for the sake of that end. Thus the fruit is desired, while the means is prescribed.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+इस ज्ञान की आवश्यकता इस न्याय से बताई गई है:
+
+**संस्कृत मूल:**
+
+> प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते ।
+
+**हिन्दी अनुवाद:** किसी प्रयोजन को सामने रखे बिना मन्दबुद्धि व्यक्ति भी किसी क्रिया में प्रवृत्त नहीं होता।
 </details>
 </details>
 
@@ -1128,6 +1453,29 @@ Upāya is the means prescribed or ordained for securing that fruit or result.
 अथ प्रपत्तेर्विशेषाधिकारान्वक्तुमुपक्रमते ।  
 इङ्गु इत्यादिना ।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+फल जाने बिना कोई जान-बूझकर उपाय ग्रहण नहीं कर सकता। फल जान लेने पर भी यह समझना आवश्यक है कि उपाय क्या है और उसके अनुष्ठान का सामर्थ्य अपने में है या नहीं। इसलिए अधिकारसम्बन्धी ज्ञान अनुष्ठान के लिए अनिवार्य है।
+
+**अधिकार का सामान्य स्वरूप**
+
+सामान्यतः किसी उपाय का अधिकार दो बातों से बनता है—**फल की इच्छा** और **उपाय का सामर्थ्य**। केवल फल की इच्छा हो पर साधन करने का सामर्थ्य न हो तो अधिकार पूर्ण नहीं; केवल साधन-सामग्री हो पर फल की इच्छा न हो, तब भी नहीं। व्याख्या घर बनाने का सरल दृष्टान्त देती है—मनुष्य को घर बनाने की इच्छा भी चाहिए और धन-सामग्री तथा क्षमता भी। इनमें से एक अकेला पर्याप्त नहीं।
+
+शास्त्रीय उपाय के लिए *सामर्थ्य* के तीन अंग हैं:
+
+1. उस उपाय और उसके अंगों के विषय में शास्त्रार्थ का ज्ञान;
+2. ज्ञात विधान के अनुसार उसे करने की क्षमता; और
+3. उस अनुष्ठान के लिए शास्त्रसम्मत जाति, गुण, आचार आदि योग्यता।
+
+प्रपत्ति के विशेष अधिकार की चर्चा से पहले यह सामान्य परिभाषा दी गई है।
+
+**स्वतन्त्र प्रपत्ति का अधिकार पूर्वसिद्ध है**
+
+अब स्वतन्त्र प्रपत्ति को उस साधना से अलग किया जाता है जिसकी योग्यता दीर्घ पूर्वसाधना के बाद उत्पन्न होती है। भक्तियोग में उच्च उपासना का प्रवेश पूर्ववर्ती साधनों की परिपक्वता के बाद प्राप्त होता है; पर **स्वतन्त्र प्रपत्ति** में ऐसा अनिवार्य नहीं। शरणागति की विशिष्ट पात्रताएँ उपस्थित होते ही उसका अधिकार पहले से सिद्ध है।
+
+इसके बाद **फल** और **उपाय** में भेद बताया गया है। फल साधक का अभिमत प्रयोजन है जो प्राप्त होने योग्य बनता है; केवल विधि की आज्ञा से मनुष्य को उसे चाहना नहीं पड़ता। उपाय उस फल के लिए शास्त्र द्वारा विहित साध्य क्रिया या ज्ञान है। अतः फल अभिलषित है, उपाय विहित है।
+</details>
 </details>
 
 ## प्रपत्त्य्-अधिकारः
@@ -1192,6 +1540,11 @@ and he should have in addition, the special qualifications of ākiñcanya and an
 प्रयोजनांतर परनिगॆ अनन्यगतित्ववु संभविसुवुदिल्लवादरू, मोक्षोपाय निष्ठनागि प्रपत्तियन्नु माडुववनिगॆ आकिंचन्यानन्यगतित्वगळॆरडू सेरिये अधिकारवागुत्तवॆ ऎंबुदु तात्पर्य.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+जो मनुष्य मुमुक्षु हो गया है और जो मोक्ष के लिए 'साक्षात् एवं स्वतन्त्र प्रपत्ति' नामक विशेष उपाय को ग्रहण करता है, उसमें उपासक (जिसने भक्ति ग्रहण की है) के समान ही, शास्त्रों से प्राप्त वह ज्ञान होना चाहिए—जैसे जीवात्मा तथा परमात्मा के बीच शरीर और आत्मा के सदृश सम्बन्ध का ज्ञान; और इसके अतिरिक्त उसमें आकिञ्चन्य तथा अनन्यगतित्व की विशेष योग्यताएँ भी होनी चाहिए। आकिञ्चन्य का अर्थ है—(व्यक्ति में) अन्य उपायों की सामर्थ्य का अभाव। अनन्यगतित्व का अर्थ है—(मोक्ष से भिन्न) समस्त अन्य प्रयोजनों के प्रति विरक्ति तथा भगवान् से भिन्न समस्त अन्य आश्रयों से विमुखता। उत्तरवर्ती (अनन्यगतित्व) पूर्ववर्ती (आकिञ्चन्य) में, अर्थात् समस्त अन्य प्रयोजनों के प्रति विरक्ति में, अन्तर्निहित है। यह अग्रलिखित जैसे वचनों में देखा जा सकता है—
+</details>
+
 <details><summary>मूलम्</summary>
 
 इङ्गु मुमुक्षुत्वमुण्डाय् स्वतन्त्रप्रपत्तिरूपमोक्षोपायविशेषनिष्ठऩुक्कु शास्त्रजन्यसम्बन्धज्ञानादिगळ् उपासकऩोडु साधारणमायिरुक्क विशेषित्त अधिकारम् - तऩ्ऩुडैय आकिञ्चन्यमुम् अनन्यगतित्वमुम्।  
@@ -1244,6 +1597,40 @@ and he should have in addition, the special qualifications of ākiñcanya and an
 **आकिञ्चन्यम् – अनन्यगदित्वम् ऎऩ्बदऩ् विळक्कम्**  
 ऒरुवऩुक्कु मोक्षत्तिल् विरुप्पम् एऱ्पडलाम्। इवऩ् पक्तियोगत्तिल् ईडुबडुम् ऒरुवऩैप् पोऩ्ऱु, जीवात्मा-परमात्मा कुऱित्त वेऱुबाडुगळै, शास्त्रङ्गळ् मूलमाग अऱिन्दु कॊळ्गिऱाऩ्। इप्पडियाग प्रपत्तियै इवऩ् मोक्ष उपायमागक् कॊळ्ळुम्बोदु, इवऩिडम् आकिञ्चन्यमुम् अनन्यगदित्वमुम् मेलुम् इरण्डु तगुदिगळाग इरुत्तल् वेण्डुम्। आकिञ्चन्यम् ऎऩ्ऱाल् मऱ्ऱ उपायङ्गळिल् ईडुबडत् तिऱऩ् इल्लामै आगुम्। अनन्यगदित्वम् ऎऩ्ऱाल् मोक्षम् तविर्न्द मऱ्ऱ ऎदिलुम् पऱ्ऱु कॊळ्ळामैयुम्, ऎम्बॆरुमाऩ् अल्लामल् वेऱु ऎदऩैयुम् तुणैयागक् कॊळ्ळामैयुम् आगुम्। अनन्यगदित्वत्तिल् उळ्ळ “मऱ्ऱ ऎदिलुम् पऱ्ऱऱ्ऱ तऩ्मै” ऎऩ्बदु आकिञ्चन्यत्तिल् अडक्कमे आगुम्। इदऩै महाबारदम् शान्तिबर्वम् (३५०-३६) - ब्रह्मणम् सिदिगण्डम् स यान्सान्या देवता: स्म्रुदा: प्रदिबुत्ता न स्वन्दे यस्मात् परिमिदम् पलम् – सिऱन्द अऱिवुळ्ळ मुमुक्षुक्कळ् प्रम्मऩ्, रुत्रऩ् पोऩ्ऱवर्गळै वणङ्गुवदिल्लै, कारणम् अवर्गळ् अळिक्कुम् पलऩ्गळ् अऱ्पमाऩवै ऎऩ्ऱु अऱिगिऩ्ऱऩर् – ऎऩ्ऱदु।
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+That which is desired as the principal end is called the *fruit*. That which is accepted as the instrument by which that end is to be obtained is called the *upāya*. In the present context, the desire for mokṣa and the scripturally produced knowledge of one's relationship to the Lord and the other truths are common both to the upāsaka and to one who is established in the independent means of prapatti. **[Reconstructed from the mixed transcript.]**
+
+**Sāraprakāśikā**
+
+Having shown the general continuation of desire, the author now specifies the special eligibility for prapatti: “Here, the desire for mokṣa ...” Desire for mokṣa and knowledge of one's relationship to Bhagavān are common forms of eligibility. Although the upāsaka too has no desire for lordly enjoyments or for isolation as final ends, the special relation of that renunciation to the two means differs. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The foregoing refutes the claim that prapatti is no means at all. The text now begins to state the special qualification for prapatti. “Knowledge of relationship and the rest” includes knowledge of the five truths (*artha-pañcaka*). By expressly speaking of the “special means to mokṣa that is independent prapatti,” the text also distinguishes another surrender that is employed merely to remove sins obstructing the completion of bhakti: that act, although independently efficacious for its own subsidiary purpose, is not the person's immediate means to mokṣa. Thus the prapatti of the *akiñcana* is distinguished from it. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The special eligibility for prapatti**
+
+The seeker of mokṣa who takes **independent prapatti** as the special means shares certain knowledge with the upāsaka: scripturally generated understanding of the relationship between self and Lord, the self's dependence, the Lord's protectorship, and the nature of the goal. What specifically distinguishes the independent prapanna's eligibility, however, is **ākiñcanya** and **ananyagati-tva**.
+
+The source defines them succinctly:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**प्रपत्ति का विशेष अधिकार**
+
+जो मुमुक्षु **स्वतन्त्र प्रपत्ति** को विशेष मोक्षोपाय बनाता है, वह उपासक के साथ कुछ सामान्य ज्ञान साझा करता है—शास्त्रजन्य जीव-ईश्वर-सम्बन्धज्ञान, आत्मा का पारतन्त्र्य, भगवान् का रक्षकत्व और परमप्राप्य का स्वरूप। किन्तु स्वतन्त्र प्रपन्न के अधिकार को विशेष बनाने वाले दो धर्म हैं—**आकिञ्चन्य** और **अनन्यगतित्व**।
+
+स्रोत इनका संक्षिप्त लक्षण देता है:
+</details>
+
 </details>
 
 ### आकिञ्चन्यम्
@@ -1372,6 +1759,29 @@ and he should have in addition, the special qualifications of ākiñcanya and an
 वेण्डुमॆऩ्ऱु अर्थित्वमुडैयराय् उपायत्तिलिऴिगिऩ्ऱवर् ऎल्लो
 रुक्कुम् आकिञ्चन्यम् ताऩे यिरुक्कुम् अवराल् देहावसा नत्तिऱ्कुळ् पक्तियैच् चॆय्यमुडियादे.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The special eligibility consists of one's own *akiñcanya* and *ananyagati*. *Akiñcanya* means the absence of capacity for another means. *Ananyagati* means turning away from every other desired end - and consequently from every other refuge. **[The final phrase is supplied from the commentary.]**
+
+**Sāraprakāśikā**
+
+Bhakti destroys sins other than those whose results have already begun, yet one who undertakes bhakti may still have a subsidiary expectancy for lordly attainments and the like, which are fruits of accumulated merit; were there no such remaining relation, some of the scriptural structure of that discipline would become pointless. In the prapanna, however, the required qualification is freedom from expectation even concerning what is already operative, in the sense of complete aversion to any purpose other than the desired liberation.
+
+The word *gati*, from the root meaning “to be reached,” can denote a goal; accordingly *ananyagati* may be understood as having no other purpose. Scriptural uses such as “You are also the goal of the worlds” support that sense. Yet *gati* can also denote that which is reached as a protector, so the term can point to absence of any other refuge as well. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+- **Ākiñcanya** is the absence of capacity to adopt another independent upāya.
+- **Ananyagati-tva** is turning away from other goals and, correspondingly, from any other supposed protector or refuge.
+
+The word *gati* can indicate the end that is reached; on that derivation, *ananyagati* means that no result other than mokṣa is sought. It can also indicate the one to whom one goes as refuge; in that sense it means that no protector other than Śrīman Nārāyaṇa is accepted. Both meanings are important. The word should not simply be made synonymous with another sādhya-upāya, because then ākiñcanya and ananyagati-tva would collapse into the same idea.
+
+This special ākiñcanya and ananyagati-tva are required of **independent** prapatti. The prapatti that functions merely as an auxiliary within bhakti-yoga does not stand in precisely the same relation to these conditions, because the aspirant is still pursuing bhakti-yoga itself as the prescribed direct discipline and may have to experience the fruit of prārabdha while that practice continues.
+</details>
 </details>
 
 ### अनन्य-गतिकता
@@ -1497,6 +1907,31 @@ and a turning away from all other refuge than Bhagavān.
 विरोधाद्विवक्षाविशेषेण कदाचिच्छक्तित एव शरण्यान्तरवैमुख्योपस्थापनाय तत्तत्सिद्धिं समुच्चिनोति
 वैमुख्यत्तालुम्॥।  
 (सा।सं) मित्यपि शब्दः ।
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Turning away from other goals entails turning away from other refuges**
+
+If one asks whether ananyagati-tva requires only disinterest in non-mokṣa fruits, or also refusal to take other deities as the saving refuge, the commentary says that both are necessary, and that the latter follows naturally from the former. If the independent prapanna has no desire even for the limited fruits that other deities are understood to grant, and if mokṣa itself is grantable only by Śrīman Nārāyaṇa, what reason could remain to approach another deity as the saving refuge?
+
+A Mahābhārata verse is cited:
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+- **आकिञ्चन्य**—किसी अन्य स्वतन्त्र उपाय का अनुष्ठान करने का सामर्थ्य न होना।
+- **अनन्यगतित्व**—अन्य प्रयोजनों से विमुखता और उसी के साथ किसी अन्य कथित रक्षक या शरण से विमुखता।
+
+*गति* शब्द प्राप्तव्य फल के अर्थ में लिया जाए तो *अनन्यगति* का अर्थ है—मोक्ष के अतिरिक्त किसी फल की इच्छा न होना। *गति* शरण या प्राप्त कराने वाले के अर्थ में लिया जाए तो अभिप्राय है—श्रीमन्नारायण के अतिरिक्त किसी अन्य को परम रक्षक न मानना। दोनों अर्थ आवश्यक हैं। *गति* को केवल एक अन्य साध्योपाय का पर्याय मानने पर आकिञ्चन्य और अनन्यगतित्व का अर्थ एक ही हो जाएगा, इसलिए ऐसा नहीं करना चाहिए।
+
+यह विशेष आकिञ्चन्य और अनन्यगतित्व **स्वतन्त्र** प्रपत्ति में अपेक्षित हैं। भक्तियोग के अङ्गरूप प्रपत्ति में स्थिति बिल्कुल वही नहीं, क्योंकि वहाँ साधक स्वयं भक्तियोग को प्रत्यक्ष शास्त्रविहित साधन मानकर चला रहा है और उस दीर्घ साधना में प्रारब्धफल का अनुभव भी शेष रह सकता है।
+
+**अन्य प्रयोजनों से विमुखता अन्य शरणों से भी विमुख करती है**
+
+यदि पूछा जाए कि अनन्यगतित्व में केवल मोक्षेतर फलों से विरक्ति अपेक्षित है या अन्य देवताओं को परम रक्षक न मानना भी, तो व्याख्या कहती है कि दोनों अपेक्षित हैं और दूसरा पहले से स्वाभाविक रूप से सिद्ध होता है। यदि स्वतन्त्र प्रपन्न उन सीमित फलों को भी नहीं चाहता जिन्हें अन्य देवताओं द्वारा प्रदत्त माना गया है, और मोक्ष देने की परम सामर्थ्य केवल श्रीमन्नारायण की है, तो किसी अन्य देवता को परम शरण मानकर ग्रहण करने का कारण ही क्या रहेगा?
+
+इस प्रसङ्ग में महाभारत का वचन उद्धृत है:
 </details>
 </details>
 
@@ -1822,6 +2257,11 @@ This may be seen from such passages as the following :-
 [^mk_291_1]: भारत शांतिपर्व 350-33
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'बुद्धिमान् जन ब्रह्मा, रुद्र आदि की—जो देव कहलाते हैं—उपासना कभी नहीं करते, क्योंकि वे जो वरदान दे सकते हैं, वे परिमित हैं।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 इव्वर्थम् ‘‘ब्रह्माणं शितिकण्ठं च याश्चान्या देवताः स्मृताः । प्रतिबुद्धा न सेवन्ते यस्मात्परिमितं फलम्’’(भारतम् शान्ति-पर्व ३५०-३६।) इत्यादिगळिले कण्डुगॊळ्वदु। 
@@ -1844,6 +2284,268 @@ This may be seen from such passages as the following :-
 देवतान्तर मूर्त्ति
 कळै सेविक्कप् पोवदु निषित्तम्.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Absence of recourse to another protector is also intended. This meaning follows in any case from aversion to other desired ends. Scripture says: “Those who are awakened do not worship Śitikaṇṭha or the other deities that are remembered, because their fruit is limited.” **[Quoted text partially corrupt; sense preserved.]**
+
+**Sāraprakāśikā**
+
+If *gati* is taken in the sense of “that which is reached for protection,” then *ananyagati* means turning away from every other refuge. If both meanings - no other goal and no other protector - were to be independently intended by a single utterance, the word would have to operate twice. If only one were intended, something required might remain unstated. The author therefore selects aversion to other goals as the direct meaning here, because worship of another deity is undertaken for its limited fruit; once one has turned away from such fruits, turning away from the protectors who grant them follows automatically. Hence the text says that aversion to other refuges is established by implication from aversion to other purposes.
+
+The cited authorities show that one who knows the limited character of the fruits granted by other deities does not worship them. A prapanna who is “bold” in the legitimate sense - confident in the Lord's protection - must therefore be free from attachment to such subsidiary goals if he is to possess the required qualification. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Sanskrit mūlam — *Mahābhārata*, Śānti-parvan 350.36 [reading restored from the source transcription]:**
+
+> ब्रह्माणं शितिकण्ठं च याश्चान्या देवताः स्मृताः ।  
+> प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम् ॥
+
+**Translation:** Those who have awakened to discriminating knowledge do not resort to Brahmā, the blue-throated one, or the other deities spoken of, because the fruit obtained from them is limited.
+
+The point is not that those deities are denied their ordained cosmic offices, but that the mumukṣu who seeks the unlimited final end does not take a giver of limited fruits as the ultimate saving refuge. This prepares for the source's following collection of śruti, smṛti, itihāsa, and purāṇa statements concerning Nārāyaṇa's unique status as the final refuge.
+
+**Scriptural dossier on Nārāyaṇa as the final refuge**
+
+At this point the Kannada commentary inserts a dense series of quotations to reinforce the preceding claim: the mumukṣu seeks Śrīman Nārāyaṇa as the final saving refuge because He is presented as the source, inner ruler, support, and ultimate Lord even of Brahmā, Rudra, and the other deities. Several letters in the old print are blurred; where a verse is identifiable from the cited work or from its clearer occurrence elsewhere in the tradition, the mūlam has been restored and marked accordingly.
+
+**Sanskrit mūlam — source fragment [damaged in the scan]:**
+
+> … सर्वेश्वरं हरिम् ।
+
+**Translation:** Apart from Hari, the Lord of all, no other has independent power to grant the final protection intended here.
+
+**Sanskrit mūlam:**
+
+> न विष्णोः परमो देवो विद्यते नृपसत्तम ।
+
+**Translation:** O best of kings, there is no deity higher than Viṣṇu.
+
+**Sanskrit mūlam — Upaniṣadic citation:**
+
+> एको ह वै नारायण आसीत् न ब्रह्मा नेशानः ।
+
+**Translation:** In the beginning Nārāyaṇa alone existed—neither Brahmā nor Īśāna.
+
+**Sanskrit mūlam:**
+
+> नारायणः परं ब्रह्म तत्त्वं नारायणः परः ।  
+> नारायणः परो ज्योतिरात्मा नारायणः परः ॥
+
+**Translation:** Nārāyaṇa is the Supreme Brahman; Nārāyaṇa is the supreme reality. Nārāyaṇa is the supreme light; Nārāyaṇa is the supreme Self.
+
+**Sanskrit mūlam — *Nārāyaṇa-sūkta*:**
+
+> यच्च किंचिज्जगत्सर्वं दृश्यते श्रूयतेऽपि वा ।  
+> अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः ॥
+
+**Translation:** Whatever exists in this entire universe, whether seen or heard—Nārāyaṇa stands pervading all of it, within and without.
+
+**Sanskrit mūlam — *Viṣṇu-purāṇa* 1.1.31:**
+
+> विष्णोः सकाशादुद्भूतं जगत्तत्रैव च स्थितम् ।  
+> स्थितिसंयमकर्ताऽसौ जगतोऽस्य जगच्च सः ॥
+
+**Translation:** The universe arose from Viṣṇu and abides in Him alone. He is the maker of its continuance and withdrawal, and this universe too is dependent upon Him.
+
+**Sanskrit mūlam — *Viṣṇu-purāṇa* 4.1.85:**
+
+> यस्य प्रसादादहमच्युतस्य भूतः प्रजासृष्टिकरोऽन्तकारी ।  
+> क्रोधाच्च रुद्रः स्थितिहेतुभूतो यस्माच्च मध्ये पुरुषः परस्मात् ॥
+
+**Translation:** By the grace of that Acyuta I became the creator of beings and the agent connected with their production; Rudra arose in relation to His wrath, while the Supreme Person stands as the ground of their continuance. [The commentary cites the verse to show the derivative offices of Brahmā and Rudra.]
+
+**Sanskrit mūlam — *Viṣṇu-purāṇa* 6.4.40:**
+
+> परमात्मा च सर्वेषामाधारः परमेश्वरः ।  
+> विष्णुनामा स वेदेषु वेदान्तेषु च गीयते ॥
+
+**Translation:** The Supreme Self, the support of all and the Supreme Lord, is sung in the Vedas and Vedāntas by the name Viṣṇu.
+
+**Sanskrit mūlam — *Mahābhārata*, Śānti-parvan [reading securely identifiable]:**
+
+> चिन्तयन्तो हि यं नित्यं ब्रह्मेशानादयः प्रभुम् ।  
+> निश्चयं नाधिगच्छन्ति तमस्मि शरणं गतः ॥
+
+**Translation:** Brahmā, Īśāna, and the others constantly contemplate that Lord, yet do not reach the limit of His nature; to Him I have gone for refuge.
+
+**Sanskrit mūlam:**
+
+> आद्यो नारायणो देवस्तस्माद् ब्रह्मा ततो भवः ।
+
+**Translation:** The primal deity is Nārāyaṇa; from Him came Brahmā, and thereafter Bhava.
+
+**Sanskrit mūlam — *Varāha-purāṇa* [restored from the cited passage]:**
+
+> परो नारायणो देवस्तस्माज्जातश्चतुर्मुखः ।  
+> तस्माद् रुद्रोऽभवद् देवि स च सर्वज्ञतां गतः ॥
+
+**Translation:** Nārāyaṇa is the Supreme Deity; from Him the four-faced Brahmā was born. From Brahmā arose Rudra, O Goddess, and he attained great knowledge.
+
+**Sanskrit mūlam [as printed in the source tradition]:**
+
+> यदेतत्परमं ब्रह्म वेदवेदेषु गीयते ।  
+> स देवः पुण्डरीकाक्षः स्वयं नारायणः परः ॥
+
+**Translation:** That which is sung in the Vedas as the Supreme Brahman is the lotus-eyed Lord Himself, the Supreme Nārāyaṇa.
+
+**Sanskrit mūlam — *Harivaṃśa* [reading restored]:**
+
+> क इति ब्रह्मणो नाम ईशोऽहं सर्वदेहिनाम् ।  
+> आवां तवाङ्गसम्भूतौ तस्मात् केशवनामवान् ॥
+
+**Translation:** “Ka” is a name of Brahmā, and I am Īśa among embodied beings. We two arose from Your limbs; therefore You bear the name Keśava.
+
+**Sanskrit mūlam:**
+
+> परं हि पुण्डरीकाक्षान्न भूतं न भविष्यति ।  
+> न विष्णोः परमो देवो विद्यते नृपसत्तम ॥
+
+**Translation:** Nothing higher than the lotus-eyed Lord has existed or will exist. O best of kings, there is no deity higher than Viṣṇu.
+
+**Sanskrit mūlam:**
+
+> न दैवं केशवात्परम् ।
+
+**Translation:** There is no divinity higher than Keśava.
+
+**Sanskrit mūlam [final maxim in the printed series]:**
+
+> वेदशास्त्रात्परं नास्ति न देवः केशवात्परः ।
+
+**Translation:** There is no authority higher than Vedic śāstra and no deity higher than Keśava.
+
+[**Textual note:** The printed pages contain a few additional badly blurred fragments within this same dossier. I have retained every securely identifiable quotation in Devanāgarī and have not manufactured complete Sanskrit for fragments whose wording cannot be recovered with confidence. Their stated doctrinal force in the Kannada commentary is uniform: Śrīman Nārāyaṇa is the inner Self and support of Brahmā, Rudra, and all beings; He is the ultimate object of worship and final refuge for the mumukṣu.]
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**संस्कृत मूल — *महाभारत*, शान्तिपर्व 350.36 [स्रोत-लिप्यन्तरण से पुनर्स्थापित]:**
+
+> ब्रह्माणं शितिकण्ठं च याश्चान्या देवताः स्मृताः ।  
+> प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम् ॥
+
+**हिन्दी अनुवाद:** विवेकज्ञान से जागृत मुमुक्षु ब्रह्मा, नीलकण्ठ तथा अन्य कही गई देवताओं को परम शरण बनाकर नहीं सेवते, क्योंकि उनसे प्राप्त फल सीमित है।
+
+यहाँ अन्य देवताओं के शास्त्रविहित लौकिक/दैवी पदों का निषेध अभिप्रेत नहीं; अभिप्राय केवल यह है कि अनन्त परमफल चाहने वाला मुमुक्षु सीमित फलदाता को परम मोक्षशरण नहीं मानता। आगे स्रोत इसी बात को पुष्ट करने के लिए श्रुति, स्मृति, इतिहास और पुराण से श्रीमन्नारायण के परमशरणत्व के अनेक वचन एकत्र करता है।
+
+**श्रीमन्नारायण के परमशरणत्व पर प्रमाणसमूह**
+
+इस स्थान पर कन्नड व्याख्या अनेक प्रमाणवचनों की घनी श्रृंखला देती है। उनका प्रयोजन पूर्वोक्त सिद्धान्त को दृढ़ करना है—मुमुक्षु श्रीमन्नारायण को ही परम मोक्षशरण मानता है, क्योंकि शास्त्र उन्हें ब्रह्मा, रुद्र और अन्य देवताओं का भी कारण, अन्तरात्मा, आधार और परमेश्वर कहता है। पुरानी छपाई में कुछ अक्षर अत्यन्त धुँधले हैं; जहाँ उद्धरण अपने ग्रन्थ से अथवा उसी परम्परा के स्पष्ट पाठ से पहचाना जा सकता है वहाँ मूल पुनर्स्थापित किया गया है, और जहाँ नहीं वहाँ दूषित अंश को गढ़ा नहीं गया है।
+
+**संस्कृत मूल — स्रोत में दूषित अंश:**
+
+> … सर्वेश्वरं हरिम् ।
+
+**हिन्दी अनुवाद:** सर्वेश्वर हरि के अतिरिक्त कोई अन्य यहाँ अभिप्रेत परम रक्षण की स्वतन्त्र सामर्थ्य नहीं रखता।
+
+**संस्कृत मूल:**
+
+> न विष्णोः परमो देवो विद्यते नृपसत्तम ।
+
+**हिन्दी अनुवाद:** हे नृपश्रेष्ठ, विष्णु से श्रेष्ठ कोई देव नहीं है।
+
+**संस्कृत मूल — उपनिषद्-वचन:**
+
+> एको ह वै नारायण आसीत् न ब्रह्मा नेशानः ।
+
+**हिन्दी अनुवाद:** आरम्भ में केवल नारायण थे; न ब्रह्मा थे, न ईशान।
+
+**संस्कृत मूल:**
+
+> नारायणः परं ब्रह्म तत्त्वं नारायणः परः ।  
+> नारायणः परो ज्योतिरात्मा नारायणः परः ॥
+
+**हिन्दी अनुवाद:** नारायण परमब्रह्म हैं; नारायण परम तत्त्व हैं। नारायण परम ज्योति हैं; नारायण परमात्मा हैं।
+
+**संस्कृत मूल — *नारायणसूक्त*:**
+
+> यच्च किंचिज्जगत्सर्वं दृश्यते श्रूयतेऽपि वा ।  
+> अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः ॥
+
+**हिन्दी अनुवाद:** इस सम्पूर्ण जगत् में जो कुछ देखा अथवा सुना जाता है, उस सबके भीतर और बाहर व्याप्त होकर नारायण स्थित हैं।
+
+**संस्कृत मूल — *विष्णुपुराण* 1.1.31:**
+
+> विष्णोः सकाशादुद्भूतं जगत्तत्रैव च स्थितम् ।  
+> स्थितिसंयमकर्ताऽसौ जगतोऽस्य जगच्च सः ॥
+
+**हिन्दी अनुवाद:** यह जगत् विष्णु से उत्पन्न हुआ और उन्हीं में स्थित है। वे इसकी स्थिति और संहार के कर्ता हैं और यह जगत् भी उन्हीं पर आश्रित है।
+
+**संस्कृत मूल — *विष्णुपुराण* 4.1.85:**
+
+> यस्य प्रसादादहमच्युतस्य भूतः प्रजासृष्टिकरोऽन्तकारी ।  
+> क्रोधाच्च रुद्रः स्थितिहेतुभूतो यस्माच्च मध्ये पुरुषः परस्मात् ॥
+
+**हिन्दी अनुवाद:** जिस अच्युत की कृपा से मैं प्रजासृष्टि का कर्ता बना, और जिनके क्रोधसम्बन्ध से रुद्र का पद प्रकट हुआ, वही परमपुरुष जगत् की स्थिति के मूल हैं। [व्याख्या इस श्लोक को ब्रह्मा और रुद्र के पदों की परतन्त्रता दिखाने के लिए उद्धृत करती है।]
+
+**संस्कृत मूल — *विष्णुपुराण* 6.4.40:**
+
+> परमात्मा च सर्वेषामाधारः परमेश्वरः ।  
+> विष्णुनामा स वेदेषु वेदान्तेषु च गीयते ॥
+
+**हिन्दी अनुवाद:** जो परमात्मा सबके आधार और परमेश्वर हैं, वे वेद और वेदान्त में विष्णु नाम से गाए जाते हैं।
+
+**संस्कृत मूल — *महाभारत*, शान्तिपर्व [स्पष्ट रूप से पहचाना गया पाठ]:**
+
+> चिन्तयन्तो हि यं नित्यं ब्रह्मेशानादयः प्रभुम् ।  
+> निश्चयं नाधिगच्छन्ति तमस्मि शरणं गतः ॥
+
+**हिन्दी अनुवाद:** ब्रह्मा, ईशान आदि जिस प्रभु का निरन्तर चिन्तन करते हुए भी उनके स्वरूप की सीमा नहीं पा सकते, उन्हीं की मैं शरण गया हूँ।
+
+**संस्कृत मूल:**
+
+> आद्यो नारायणो देवस्तस्माद् ब्रह्मा ततो भवः ।
+
+**हिन्दी अनुवाद:** आदि देव नारायण हैं; उनसे ब्रह्मा और उसके पश्चात् भव उत्पन्न हुए।
+
+**संस्कृत मूल — *वराहपुराण* [उद्धृत स्थल से पुनर्स्थापित]:**
+
+> परो नारायणो देवस्तस्माज्जातश्चतुर्मुखः ।  
+> तस्माद् रुद्रोऽभवद् देवि स च सर्वज्ञतां गतः ॥
+
+**हिन्दी अनुवाद:** नारायण परमदेव हैं; उनसे चतुर्मुख ब्रह्मा उत्पन्न हुए। उनसे रुद्र उत्पन्न हुए, हे देवि, और उन्होंने महान् ज्ञान प्राप्त किया।
+
+**संस्कृत मूल [स्रोतपरम्परा में मुद्रित]:**
+
+> यदेतत्परमं ब्रह्म वेदवेदेषु गीयते ।  
+> स देवः पुण्डरीकाक्षः स्वयं नारायणः परः ॥
+
+**हिन्दी अनुवाद:** वेदों में जिसे परमब्रह्म कहा गया है, वही कमलनयन देव स्वयं परम नारायण हैं।
+
+**संस्कृत मूल — *हरिवंश* [पाठ पुनर्स्थापित]:**
+
+> क इति ब्रह्मणो नाम ईशोऽहं सर्वदेहिनाम् ।  
+> आवां तवाङ्गसम्भूतौ तस्मात् केशवनामवान् ॥
+
+**हिन्दी अनुवाद:** “क” ब्रह्मा का नाम है और मैं देहधारियों में ईश हूँ। हम दोनों आपके अङ्ग से उत्पन्न हुए; इसलिए आप केशव नाम वाले हैं।
+
+**संस्कृत मूल:**
+
+> परं हि पुण्डरीकाक्षान्न भूतं न भविष्यति ।  
+> न विष्णोः परमो देवो विद्यते नृपसत्तम ॥
+
+**हिन्दी अनुवाद:** पुण्डरीकाक्ष से श्रेष्ठ न कोई पहले हुआ और न भविष्य में होगा। हे नृपश्रेष्ठ, विष्णु से श्रेष्ठ कोई देव नहीं है।
+
+**संस्कृत मूल:**
+
+> न दैवं केशवात्परम् ।
+
+**हिन्दी अनुवाद:** केशव से बढ़कर कोई दैवत नहीं है।
+
+**संस्कृत मूल — मुद्रित प्रमाणमाला का अन्तिम सूत्रवत् वचन:**
+
+> वेदशास्त्रात्परं नास्ति न देवः केशवात्परः ।
+
+**हिन्दी अनुवाद:** वेदशास्त्र से बढ़कर कोई प्रमाण नहीं और केशव से बढ़कर कोई देव नहीं।
+
+[**पाठ-सूचना:** इन पृष्ठों में इसी प्रमाणमाला के कुछ और अंश इतने धुँधले हैं कि पूर्ण संस्कृत पाठ सुरक्षित रूप से पुनःनिर्मित नहीं किया जा सकता। जहाँ पाठ निश्चित रूप से पहचाना गया वहाँ मूल देवनागरी में रखा गया है; अनिश्चित पंक्तियाँ मन से पूर्ण नहीं की गईं। कन्नड व्याख्या उन सबका एक ही तात्पर्य बताती है—श्रीमन्नारायण ब्रह्मा, रुद्र और समस्त जीवों के अन्तरात्मा तथा आधार हैं, मुमुक्षु के परमोपास्य और अन्तिम शरण हैं।]
+</details>
+
 </details>
 
 #### दृप्त-प्रपत्त्या विलम्बः
@@ -1914,6 +2616,11 @@ adopts prapatti for the sake of mokṣa ,
 his mukti will be delayed in proportion to these other interests,
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यदि तत्काल मोक्ष की उत्कट एवं अधीर अभिलाषा के बिना, कोई व्यक्ति जो शरीर के बने रहने अथवा अर्चावतार की उपासना के बने रहने जैसी वस्तुओं की इच्छा रखता है, मोक्ष के लिए प्रपत्ति ग्रहण करता है, तो उसकी मुक्ति इन अन्य प्रयोजनों के अनुपात में विलम्बित होगी। आकिञ्चन्य तथा अनन्यगतित्व इस साधन को ग्रहण करने वाले व्यक्ति के अन्य उपायों के अज्ञान तथा उन्हें ग्रहण करने की असमर्थता से, एवं उसकी मुक्ति-प्राप्ति में विलम्ब न सह सकने की असमर्थता से भी नियन्त्रित (शर्तबद्ध) हैं। भगवान् से भिन्न अन्य रक्षकों से उसकी विमुखता, जैसा श्लोक में कहा गया है—
+</details>
+
 <details><summary>मूलम्</summary>
 
 तीव्रतममाऩ मुमुक्षुत्वमऩ्ऱिक्के देहानुवृत्त्यादिप्रयोजनान्तरसक्तऩाऩवऩ् मोक्षार्थमाग प्रपत्तियैप् पऱ्ऱिऩाल् अव्वो प्रयोजनान्तरङ्गळिल् अळवुक्कीडाग मोक्षम् विलम्बिक्कुम्।  
@@ -1977,6 +2684,40 @@ his mukti will be delayed in proportion to these other interests,
 अळवुक्कीडाग.  
 इवऩिङ्गे यिरुक्क सम्मदित्त मास-संवत्सरादिगळुक्कनुगुणमाग.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+This is to be understood from such authoritative passages. If one whose desire for mokṣa is extremely intense and who has turned away from subsidiary purposes such as continuation in another body takes prapatti as the means to mokṣa, the presence or absence of those subsidiary purposes must be measured against the degree of his desire for immediate release. **[Reconstructed from damaged lines.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The prapanna whose desire for mokṣa is not maximally urgent**
+
+A further qualification is introduced. Independent prapannas are not all identical in the degree of urgency with which they desire the final release. One may perform prapatti for mokṣa while still wishing that the present body continue for some time, or while accepting other harmless goods connected with the continuation of embodied life. In such a case mokṣa is not denied, but its occurrence is deferred in accordance with those remaining desired ends.
+
+Thus the source distinguishes the intensely urgent aspirant, who regards even continued embodied existence as intolerable and seeks release at the end of the present body, from the **dṛpta** prapanna, who is not so impatient. The latter does not desire a new saṃsāric birth; rather, the delay concerns the continuation of the present life according to the measure of the relevant prārabdha and the limited goods that he is willing to receive within it.
+
+This does not destroy his status as a prapanna, provided he is not attached to those lesser fruits as independent ultimate aims. He accepts what the Lord has allotted through prārabdha without turning them into rival goals. Mokṣa remains his final end, and no rebirth is thereby implied.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**जिस प्रपन्न की मोक्ष-उत्कण्ठा अत्यन्त तीव्र नहीं है**
+
+इसके बाद एक और सूक्ष्म भेद बताया गया है। सभी स्वतन्त्र प्रपन्नों में मोक्ष के लिए समान तीव्रता नहीं होती। कोई व्यक्ति मोक्ष के लिए प्रपत्ति करते हुए भी वर्तमान शरीर कुछ समय बना रहे—ऐसी इच्छा रख सकता है, अथवा शरीर के बने रहने से जुड़े कुछ अहानिकर फलों को स्वीकार कर सकता है। ऐसे व्यक्ति का मोक्ष निरस्त नहीं होता, पर उन शेष इच्छित फलों की मर्यादा के अनुसार उसके मोक्षकाल में विलम्ब हो सकता है।
+
+इस प्रकार अत्यन्त तीव्र मुमुक्षु, जो वर्तमान देहस्थिति को भी असह्य मानकर इसी शरीर के अन्त में मुक्ति चाहता है, और **दृप्त** प्रपन्न, जो इतना उतावला नहीं है—इनमें भेद है। दृप्त प्रपन्न नया सांसारिक जन्म नहीं चाहता। यहाँ “विलम्ब” से वर्तमान जीवन का प्रारब्धानुसार कुछ अधिक चलना और उसमें भगवान् द्वारा दिए सीमित भोगों का स्वीकार अभिप्रेत है, पुनर्जन्म नहीं।
+
+यह स्थिति उसके प्रपन्नत्व को नष्ट नहीं करती, जब तक वह उन छोटे फलों को स्वतन्त्र परमप्रयोजन बनाकर उनसे आसक्त नहीं होता। वह प्रारब्धानुसार भगवान् द्वारा दिए हुए को स्वीकार करता है; मोक्ष ही उसका अन्तिम प्रयोजन रहता है।
+
+**आकिञ्चन्य और अनन्यगतित्व के कारण**
+
+अब इन दोनों विशेष अधिकारधर्मों के मूल कारण बताए जाते हैं। अन्य कठिन उपायों के विषय में **अज्ञान अथवा उनके अनुष्ठान की अशक्ति** आकिञ्चन्य का मुख्य कारण है; और फलप्राप्ति के **विलम्ब को सहन न कर सकना** अनन्यगतित्व तथा अन्य छोटे प्रयोजनों से विमुखता का मुख्य कारण है। ये कारण परस्पर सहायक भी हो सकते हैं—अन्य साधनों में असामर्थ्य और मोक्ष की तीव्र उत्कण्ठा मिलकर इस निश्चय को दृढ़ करते हैं कि शरणागति के अतिरिक्त कोई व्यवहार्य स्वतन्त्र उपाय नहीं है।
+</details>
+
 </details>
 
 ## अधिकार-निबन्धनम्
@@ -2147,6 +2888,28 @@ as also his inability to endure delay in attaining mukti.
 पोले सर्वदा भगवत्परतन्त्ररागैयाले अवर्गळ् स्वतन्त्रमागच्
 चय्वदु ऒऩ्ऱु मिल्लै.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Inability to tolerate delay in mokṣa is the basis of this form of non-reliance on other ends. The basis of *akiñcanya* is ignorance of, or inability to perform, the other means; the basis of freedom from other refuges is the conviction of one's sole dependence upon Bhagavān. **[Reconstructed from pages 516-517.]**
+
+**Sāraprakāśikā**
+
+Having defined *akiñcanya* as the absence of performance of another adequate means and *ananyagati* as freedom from other purposes, and having described the confident qualification for *bharanyāsa*, the author now explains the causes that establish these two conditions. Since turning away from other refuges, though already implied, also has a basis that should be understood, he states that as well. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Because any desire for a delayed or secondary attainment would conflict with the qualification of seeking immediate success, aversion to other purposes is necessary. The text demonstrates, through their respective causes, that *akiñcanya* and aversion to other purposes distinguish the prapanna from the practitioner of bhakti. The bhakta is not an *akiñcana*, because he possesses the knowledge and other capacities required for bhakti; nor is he necessarily unable to tolerate delay. The basis of turning away from other refuges is then separately stated. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**The causes of ākiñcanya and ananyagati-tva**
+
+The text now identifies what gives rise to these two distinctive qualifications. The source says that the aspirant's **ignorance of, or incapacity for, other demanding upāyas** is a principal cause of ākiñcanya; and **inability to tolerate delay in attaining the fruit** is a principal cause of ananyagati-tva and of turning away from lesser goals. The two causal factors may overlap: incapacity for other disciplines and intense impatience for liberation together strengthen the conviction that there is no practicable independent means other than surrender.
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2208,6 +2971,11 @@ His turning away from other saviours than Bhagavān, as is stated in the śloka 
 [^mk_291_2]: भारत अरण्यपर्व 39-29.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'हे भरत! जैसे तृण के अग्रभाग पूर्णतः वायु के वेग के अधीन रहते हैं, वैसे ही समस्त प्राणी भगवान् के अधीन रहते हैं।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदिल् शरण्यान्तरवैमुख्यत्तुक्कु निबन्धनम्,  
@@ -2242,6 +3010,65 @@ His turning away from other saviours than Bhagavān, as is stated in the śloka 
 सुणाप्राणि- पुऱ्कळिऩ् मुऩैप्भागङ्गळ् यथा ऎप्पडि वसमागिऩ् ऱऩवो-रत्
 इव्वाऱे सबैभूतानि- ब्रह्मादिगळाऩ सर्व प्राणिगळुम् घातुः जगत् कारणमाऩ परमात्मावुक्कु वशं यान्ति—वसमागिऩ्ऱऩर्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The resolve to depend upon Bhagavān alone is supported by a Mahābhārata image:
+
+**Sanskrit mūlam — *Mahābhārata*, Udyoga-parvan 26.29 [reading as cited]:**
+
+> यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः ।  
+> धातुरेवं वशं यान्ति सर्वभूतानि भारत ॥
+
+**Translation:** As the tips of grasses come under the power of a mighty wind, so, O Bhārata, all beings come under the power of the Creator.
+
+The aspirant therefore recognizes a dependence upon the Lord that is common to oneself and all beings. Joined to disinterest in other fruits, this recognition produces the determination to seek no other saving refuge.
+
+**Completion of the Prapatti-yogyādhikāra**
+
+**Turning away from other refuges**
+
+The discussion now clarifies the causal basis of *śaraṇyāntara-vaimukhya*, the refusal to regard any other being as one’s saving refuge. The inability to endure delay is a cause of turning away from other desired ends, because one who is willing to wait has not yet fully abandoned secondary aims. In this sense impatience for the final fruit reinforces both *ākiñcanya* and *ananyagati-tva*. Likewise ignorance of, or incapacity for, the more difficult alternative disciplines can function as a cause of both. The wording of the preceding sentence may therefore be construed either distributively—one cause corresponding primarily to one qualification—or jointly, both causes contributing to both qualifications.
+
+The text then explains that withdrawal from other possible protectors rests upon two determinations: first, the conviction that oneself and all other finite beings are equally dependent upon Bhagavān; second, indifference to every result other than the supreme result.
+
+**Sanskrit mūlam — *Mahābhārata*, Udyoga-parvan [as cited]:**
+
+> यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः ।  
+> धातुरेवं वशं यान्ति सर्वभूतानि भारत ॥
+
+**Translation:** As the tips of grasses come under the control of a mighty wind, so, O Bhārata, all beings come under the control of the Creator.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+केवल भगवान् पर निर्भर रहने के भाव को महाभारत के दृष्टान्त से पुष्ट किया गया है:
+
+**संस्कृत मूल — *महाभारत*, उद्योगपर्व 26.29 [स्रोतानुसार पाठ]:**
+
+> यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः ।  
+> धातुरेवं वशं यान्ति सर्वभूतानि भारत ॥
+
+**हिन्दी अनुवाद:** जैसे तृणों के अग्रभाग प्रबल वायु के वश में हो जाते हैं, वैसे ही, हे भारत, समस्त प्राणी सृष्टिकर्ता के वश में हैं।
+
+इसलिए साधक अपने और सभी जीवों के भगवान्-परतन्त्र स्वरूप को पहचानता है। जब यह ज्ञान अन्य फलों से विरक्ति के साथ जुड़ता है, तब किसी अन्य को परम रक्षक न मानने का दृढ़ निश्चय उत्पन्न होता है।
+
+**प्रपत्ति-योग्याधिकार का समापन**
+
+**अन्य शरणों से विमुखता**
+
+अब *शरण्यान्तर-विमुखता* के मूल कारण का स्पष्टीकरण किया जाता है। फलप्राप्ति में विलम्ब को सह न सकना अन्य प्रयोजनों से विमुख होने का कारण बनता है, क्योंकि जो विलम्ब सहने को तैयार है उसने गौण प्रयोजनों का पूर्ण परित्याग अभी नहीं किया। इस प्रकार मोक्ष की तीव्र उत्कण्ठा आकिञ्चन्य और अनन्यगतित्व—दोनों को दृढ़ करती है। इसी प्रकार अन्य कठिन उपायों का अज्ञान अथवा उनका अनुष्ठान करने की अशक्ति भी दोनों विशेषताओं का कारण हो सकती है। अतः पूर्ववाक्य में कारणों को एक-एक विशेषता के साथ क्रमशः भी जोड़ा जा सकता है और दोनों कारणों को दोनों विशेषताओं में सहायक भी माना जा सकता है।
+
+अन्य सम्भावित रक्षकों से विमुख होने के दो आधार बताए जाते हैं। पहला—स्वयं और अन्य सभी सीमित जीव भगवान् के ही परतन्त्र हैं। दूसरा—परम मोक्ष के अतिरिक्त किसी अन्य फल की अपेक्षा नहीं है।
+
+**संस्कृत मूल — *महाभारत*, उद्योगपर्व [उद्धृत पाठ]:**
+
+> यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः ।  
+> धातुरेवं वशं यान्ति सर्वभूतानि भारत ॥
+
+**हिन्दी अनुवाद:** जैसे तृणों के अग्रभाग प्रबल वायु के वश में हो जाते हैं, वैसे ही, हे भारत, सभी प्राणी सृष्टिकर्ता के वश में हो जाते हैं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2288,6 +3115,13 @@ and it is conditioned also by his aversion to other interests than mukti,
 इवॆरडू शरण्यान्तर-वैमुख्यक्कॆ मूल कारणगळु ऎम्ब भाववु. अन्य-देवतॆगळाद ब्रह्म-रुद्रेन्द्रादिगळु तनगॆ रक्षकरॆन्दु आश्रयिसदे इरलु ऎरडु कारणगळॆन्दु उपदेशिसुत्तारॆ :-(१) ऒन्दनॆयदु, तानु श्रीयः पतिगॆ मात्रवे पर-तन्त्रनु, ब्रह्म-रुद्रादिगळल्लवु ऎम्ब निश्चय-ज्ञानवु, एकॆन्दरॆ स्थितियल्लि ब्रह्म-रुद्रेन्द्रादिगळिगू नमगू एनॊन्दू व्यत्यासविल्लवु ; नावु हेगॆ जीव-कोटिगॆ सेरि, इन्नू मुक्ति इल्लदे इरुत्तेवो, हागॆये अवरू कूड, लोक-व्यापारगळल्लि हॆच्चु आधिपत्यवन्नु हॊन्दिद्दरू, इन्नू मुक्तियिल्लदे इरुववरु; नावु हेगॆ पर-तन्त्ररो हागॆये अवरू पर-तन्त्ररु; अन्थावरिन्द नमगॆ बेकाद निरतिशय सुख-रूप मोक्ष-प्राप्तियु दॊरकीतॆ ? आदुदरिन्द इन्तह पारतन्त्र्य-ज्ञानदिन्द शरण्यान्तर-वैमुख्य उण्टागुत्तदॆम्ब भाववु. हीगॆ ऎल्लरू पर-तन्त्ररॆम्बुवदक्कॆ भारत-उद्योग-पर्वद (१३०-३४) विदुर-वाक्यवन्नु उदाहरिसिरुत्तारॆ. दुर्योधननु धृतराष्ट्र-गान्धारिगळ बुद्धिवादगळन्नु निराकरिसि, कर्ण मुन्तादवरॆल्लालोचिसि, सन्धिगागि बन्दिरुव कपट-नाटक-सूत्र-धारियाद मुरारियन्नु बन्धिसबेकॆम्ब दुरालोचनॆयन्नु सात्यकिय मूलक विदुरनु तिळिदु परितापदिन्द आ दुरालोचनॆयन्नु धृतराष्ट्रनल्लि तिळिसुव सन्दर्भवु. कॆलवु कोशगळल्लि ई श्लोकद उत्तरार्धवु :- **"तथा चक्र-भृतास् सर्वे वशम् एष्यन्ति करवाः"** * बलवत्तरनाद वायुविगॆ ऎल्ला तृणाग्रगळू हेगॆ वशवो, हागॆये गो-वर्धन-धारियागि पारिजात-हरनागिरुव चक्र-धरनाद केशवनिगॆ इन्द्रादि सकल देवतॆगळू वशरु; हागॆये कौरवरू कूड वशरॆन्दु हेळतक्कद्देनिदॆ ऎम्बभिप्रायवु. ई उत्तरार्धक्कॆ बदलागि इल्लि **"धातुर् एवं वशं यान्ति सर्व-भूतानि भारत"** ऎन्दु इदॆ. इवुगळल्लि इदे सारतरवागिदॆ. (२) ऎरडनेदु, तनगॆ निरतिशयवाद मोक्षवल्लदॆ इन्यावदरल्लू आशॆयिल्लदिरोणवु इन्नॊन्दु कारणवु. श्रीयः पतिगॆ मात्रवे मोक्ष-प्रदत्वविरुवदरिन्द, अन्य-देवतॆगळ आश्रयणवु निरर्थकवागुवदरिन्द शरण्यान्तर-वैमुख्यवु उण्टागुत्तदॆम्ब तात्पर्यवु.
 
 प्रपत्त्यधिकारक्कॆ विशेषगळु आकिञ्चन्यवू अनन्य-गतित्ववू ऎम्बुवदक्कॆ अनेक प्रमाणगळन्नू सम्प्रदायगळन्नू उदाहरिसुत्तारॆ, 
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+—भगवान् पर ही पूर्ण परतन्त्रता के उसके दृढ़ विश्वास से नियन्त्रित है, जो परतन्त्रता उसमें तथा अन्यों में—भगवान् से भिन्न अन्य देवताओं-सहित—समान है; और वह मोक्ष से भिन्न प्रयोजनों के प्रति उसकी विरक्ति से भी नियन्त्रित है।
+
+समर्थक प्रमाण
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2349,6 +3183,17 @@ and it is conditioned also by his aversion to other interests than mukti,
 सः—अन्द कागासुरऩ्.  
 पिता च तगप्पऩाऩ इन्द्रऩालुम्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+Thus Brahmā, Rudra, Indra, and the other deities, however elevated their cosmic offices, are themselves dependent beings. In their essential status they are not independent saviors standing outside the Lord’s rule. They too remain within the class of souls until liberation. Therefore one who seeks unsurpassed mokṣa cannot reasonably regard them as the final refuge. The second ground is that mokṣa alone is desired, and the power to grant that final release belongs properly to Śrīyaḥpati. Resort to another deity is therefore pointless for the mumukṣu. From these two reflections arises *śaraṇyāntara-vaimukhya*.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+अतः ब्रह्मा, रुद्र, इन्द्र आदि देवता चाहे लौकिक-दैवी पदों में कितने ही महान् हों, वे भी भगवान् के परतन्त्र जीव हैं। वे परम स्वतन्त्र रक्षक नहीं हैं। मुक्ति से पूर्व वे भी जीववर्ग में ही आते हैं। इसलिए निरतिशय मोक्ष की इच्छा रखनेवाला उन्हें अन्तिम शरण नहीं मान सकता। दूसरा कारण यह है कि मुमुक्षु को केवल मोक्ष चाहिए और उस परम फल का दाता श्रीपति ही है। इसलिए अन्य देवताओं की शरण ग्रहण करना निष्फल है। इन दोनों विचारों से *शरण्यान्तर-विमुखता* उत्पन्न होती है।
+</details>
+
 </details>
 
 ### प्रमाणानि
@@ -2426,6 +3271,11 @@ and finally took refuge under Rāma alone",
 [^mk_292_2]: अहमस्म्य पराधानामालयोऽकिंचनोऽगतिः ।
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'अपने ही पिता (इन्द्र), देवों तथा महर्षियों द्वारा त्याग दिए जाने पर, वह, अर्थात् काकासुर, तीनों लोकों में भटकता रहा और अन्ततः केवल राम की शरण में आया।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 इप्प्रपत्त्यधिकारविशेषम् ‘‘स पित्रा च परित्यक्तस्सुरैश्च समहर्षिभिः । त्रीन् लोकान् संपरिक्रम्य तमेव शरणं गतः’’ (रामा॰ सुन्दर ३८-३३।)
@@ -2479,6 +3329,70 @@ and finally took refuge under Rāma alone",
 समहर्षिभिः—महर्षिगळुडऩ् सेर्न्द सुरैश्च—तेवर्गळालुम् परित्यक्तः—अऱ विडप्पट्टवऩाय् त्रीन्—मूऩ्ऱु लोकान्...लोकङ्गळैयुम् संपरिक्रम्य—पलगाल् ओडित्तिरिन्दु (वेऱु वऴियिल्लामल् अगिञ्जऩऩाय्) तमेव—आबत्तुक्कु मूलमाऩ रामऩैये शरणं गतः—सरणमडैन्दाऩ्.  
 अहमिति.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The basis of turning away from other refuges is the firm conviction that oneself and all others are equally and exclusively dependent upon Bhagavān, in accordance with the saying: “As the tips of grass come under the control of a stronger wind, so, O Bhārata, all beings come under the control of the Creator.” The basis of aversion to other purposes is intense desire for mokṣa and inability to tolerate delay. **[Reconstructed from the mixed transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The text shows, through its causes, what is common to the bhakta and the prapanna and what is special. *Akiñcanya* and freedom from other protectors are special qualifications common to the forms of surrender under discussion; freedom from other purposes becomes the distinctive qualification specifically when the surrender is made by a mumukṣu for liberation. Hence the text says that aversion to every other purpose is a special qualification for prapatti. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The special qualification for independent prapatti is established by authorities such as: “Abandoned by the gods together with the great sages, he wandered through the three worlds and then went to Him alone as refuge”; “I am an abode of offenses and have no other course”; “O Refuge! I am without resources and have no other destination”; “Even when I survey the endless future, I see no means of crossing saṃsāra apart from Your pair of lotus feet, which alone are for me the wish-fulfilling means”; and the Tamil declaration, “I, Your servant, have no other refuge.” **[Several source readings are damaged; translations follow the recoverable sense.]**
+
+**Sāraprakāśikā**
+
+The author cites authorities for treating *akiñcanya* and *ananyagati* as qualifications. The passage about one who, together with his father, had no other refuge supports the absence of another protector. The statement beginning “even on surveying the endless future” supports the absence of another adequate means. The Tamil words “I have no other refuge” likewise establish that no protector whatsoever is available apart from the Lord.
+
+The additional Tamil declarations say in substance: “I am not even one who possesses bhakti toward You; apart from Your resplendent lotus feet I have no other support. Seeing that You and the slender-bangled Śrī alone stand as my sole Lord and Lady, I have abandoned every other course.” These passages reveal both the absence of another means and the recognition that the Lord together with Śrī alone sustains the existence, continuance, and activity of all. From that recognition follows aversion to every other purpose. **[Some quoted Tamil is corrupt; sense reconstructed.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+These are authorities for the threefold special qualification of independent prapatti. One may now ask: if these special qualifications are required, how can prapatti still be said to be open to all? The next passage answers. **[Text cut in transcript.]**
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Scriptural authorities for ākiñcanya and ananyagati-tva**
+
+The commentator now gathers authorities showing that the special qualifications of the prapatti-adhikārin are precisely *ākiñcanya* and *ananyagati-tva*.
+
+**1. The crow episode in the *Rāmāyaṇa***
+
+The first authority is from the *Sundara-kāṇḍa*, in Sītā’s account of the crow-demon. Abandoned even by those who might have been expected to protect him, and unable to find refuge anywhere in the three worlds from Rāma’s missile, he finally came back to Rāma alone.
+
+**Sanskrit mūlam — *Rāmāyaṇa*, Sundara-kāṇḍa [restored from the cited reading]:**
+
+> स पित्रा च परित्यक्तः सुरैश्च समहर्षिभिः ।  
+> त्रीन् लोकान् सम्परिक्रम्य तमेव शरणं गतः ॥
+
+**Translation:** Abandoned by his own father and by the gods together with the great seers, having wandered through the three worlds, he went to Him alone for refuge.
+
+The abandonment by every other possible protector displays *ākiñcanya*; “he went to Him alone for refuge” displays *ananyagati-tva*.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**आकिञ्चन्य और अनन्यगतित्व के प्रमाण**
+
+अब ग्रन्थकार यह सिद्ध करने के लिए अनेक प्रमाण देते हैं कि प्रपत्ति-अधिकारी की विशेष योग्यता वास्तव में *आकिञ्चन्य* और *अनन्यगतित्व* है।
+
+**१. *रामायण* का काकासुर-प्रसङ्ग**
+
+पहला प्रमाण सुन्दरकाण्ड में सीता द्वारा सुनाए गये काकासुर-वृत्तान्त से है। जिसे सम्भावित सभी रक्षकों ने छोड़ दिया और जो रामबाण से बचने के लिए तीनों लोकों में कहीं शरण न पा सका, वह अन्ततः श्रीराम के पास ही लौटा।
+
+**संस्कृत मूल — *रामायण*, सुन्दरकाण्ड [उद्धृत पाठ से पुनर्निर्मित]:**
+
+> स पित्रा च परित्यक्तः सुरैश्च समहर्षिभिः ।  
+> त्रीन् लोकान् सम्परिक्रम्य तमेव शरणं गतः ॥
+
+**हिन्दी अनुवाद:** अपने पिता तथा देवताओं और महर्षियों द्वारा भी त्यक्त होकर, तीनों लोकों में भटकने के बाद वह उन्हीं की शरण में गया।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2528,6 +3442,11 @@ and I have nothing else to attain besides Thee";
 [^mk_292_3]: नधर्मनिष्ठोऽस्मि न चात्मवेदी नभक्तिमान् त्वच्चरणारविंदे ।
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'मैं समस्त अपराधों का आवास हूँ; अपनी रक्षा का मेरे पास कोई साधन अथवा उपाय नहीं है, और आपके अतिरिक्त मुझे कुछ भी प्राप्तव्य नहीं है।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘‘अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः’’ (अहिर्बुध्न्य-सम् ३७-३०।), 
@@ -2537,6 +3456,33 @@ and I have nothing else to attain besides Thee";
 
 अहम् नाऩ् अपराधानां—अबरादङ्गळुक्कु आलयः—स्त्ताऩमाय् अकिञ्चनः अवऱ्ऱैप् पोक्क उपायमऱ्ऱवऩाय् अगतिः वेऱु पलऩै विरुम्बादवऩुम् अस्मि—आगिऱेऩ्.
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**2. *Ahirbudhnya-saṃhitā***
+
+**Sanskrit mūlam [reading represented by the source]:**
+
+> अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः ।
+
+**Translation:** I am an abode of offences; I possess nothing [as a saving means] and have no other refuge.
+
+Here too the two qualifications are expressed together: absence of another adequate means and absence of another saving resort.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+सब अन्य रक्षकों का अभाव आकिञ्चन्य को और “उन्हीं की शरण में गया” अनन्यगतित्व को दिखाता है।
+
+**२. *अहिर्बुध्न्य-संहिता***
+
+**संस्कृत मूल [स्रोत-पाठानुसार]:**
+
+> अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः ।
+
+**हिन्दी अनुवाद:** मैं अपराधों का आश्रय हूँ; मेरे पास कोई अन्य साधन नहीं, और कोई दूसरी गति नहीं।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2595,6 +3541,11 @@ and nothing else to attain than Thee"
 [^mk_292_4]: . 5), 6), पु. ति. नो.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'हे शरण्य (रक्षक)! मैं आपके चरणों की शरण चाहता हूँ; मेरे पास कोई अन्य उपाय नहीं, और आपसे भिन्न कुछ भी प्राप्तव्य नहीं।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ‘‘अकिञ्चनोऽनन्यगतिश्शरण्य’’ (आळवन्दार्-स्तोत्रम् २२।)
@@ -2628,6 +3579,39 @@ and nothing else to attain than Thee"
 आकिञ्चन्ये सत्यपि प्रयोजनान्तरवैमुख्ये सति शरण्यान्तरवैमुख्या
 भावे भगवति भरन्यासो न सिद्ध्यति ।॥।
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**3. Āḷavandār’s *Stotra-ratna*, verse 22**
+
+**Sanskrit mūlam:**
+
+> न धर्मनिष्ठोऽस्मि न चात्मवेदी  
+> न भक्तिमांस्त्वच्चरणारविन्दे ।  
+> अकिञ्चनोऽनन्यगतिः शरण्य  
+> त्वत्पादमूलं शरणं प्रपद्ये ॥
+
+**Translation:** I am not established in dharma, nor am I a knower of the self; I do not possess devotion to Your lotus feet. Having nothing, having no other refuge, O Refuge of all, I take refuge at the base of Your feet.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यहाँ भी दोनों विशेषताएँ साथ प्रकट होती हैं—स्वतन्त्र उपाय का अभाव और दूसरी रक्षक-गति का अभाव।
+
+**३. आळवन्दार का *स्तोत्ररत्न*, श्लोक २२**
+
+**संस्कृत मूल:**
+
+> न धर्मनिष्ठोऽस्मि न चात्मवेदी  
+> न भक्तिमांस्त्वच्चरणारविन्दे ।  
+> अकिञ्चनोऽनन्यगतिः शरण्य  
+> त्वत्पादमूलं शरणं प्रपद्ये ॥
+
+**हिन्दी अनुवाद:** मैं धर्मनिष्ठ नहीं हूँ, न आत्मतत्त्व का ज्ञाता हूँ; तेरे चरणारविन्दों में भक्ति से भी सम्पन्न नहीं हूँ। मैं आकिञ्चन हूँ, मेरी कोई दूसरी गति नहीं; हे शरण्य, मैं तेरे चरणमूल की शरण ग्रहण करता हूँ।
+
+पूर्वार्ध अन्य मार्गों के लिए आवश्यक योग्यता के अभाव को बताता है; उत्तरार्ध स्पष्ट रूप से आकिञ्चन्य और अनन्यगतित्व बताकर शरणागति करता है। यह सम्प्रदाय का मुख्य प्रमाण है।
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2674,9 +3658,44 @@ even in all the endless future, etc."
 इदरिन्द आकिञ्चनवु उदाहरिसल्पट्टितु. **"निखिल-जन्तु-जात-शरण्य श्रीमन्-नारायण तव चरणारविन्द-युगलं शरणम् अहं प्रपद्ये"** ऎन्दु मुन्दॆ इरुत्तदॆ. अदक्कॆ मुन्दॆ **"न जाने गतिम् अन्यथा"** ऎन्दिरुवदरिन्द श्री-भाष्यकाररवरु आकिञ्चन्य अनन्य-गतित्ववन्नू प्रदर्शिसि, शरणागतियन्ननुष्ठिसिरुवदरिन्द सम्प्रदायक्कॆ प्रमाणवु.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'यह देखकर कि समस्त अनन्त भविष्य में भी संसार को लाँघने का कोई उपाय नहीं, इत्यादि।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनागतानन्तकालसमीक्षयाप्यदृष्टसन्तारोपायः (श्रीरङ्गगद्यम्।), 
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The first half declares lack of the qualifications for other paths; the second explicitly declares *ākiñcanya* and *ananyagati-tva* and then performs surrender. This is a foundational authority of the tradition.
+
+**4. Śrī Rāmānuja’s prose of surrender**
+
+The commentary next cites the prose prayer of the Bhāṣyakāra. The aspirant surveys the endless future and, even after reflection, sees no other way capable of crossing saṃsāra.
+
+**Sanskrit mūlam [reconstructed from the cited prose]:**
+
+> अनागतानन्तकालसमीक्षयाप्यदृष्टसन्तारोपायः ...
+
+**Translation:** Even when I contemplate the endless time yet to come, I see no other means of crossing [this saṃsāra].
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**४. श्रीरामानुज का शरणागति-गद्य**
+
+इसके बाद भाष्यकार के गद्य-वचन का उद्धरण है। साधक अनन्त भविष्यकाल को देखकर भी संसार-सागर पार करने का कोई दूसरा उपाय नहीं पाता।
+
+**संस्कृत मूल [उद्धृत गद्य से पुनर्निर्मित]:**
+
+> अनागतानन्तकालसमीक्षयाप्यदृष्टसन्तारोपायः ...
+
+**हिन्दी अनुवाद:** अनन्त आगामी काल का विचार करने पर भी मुझे इस संसार को पार करानेवाला कोई अन्य उपाय दिखाई नहीं देता ...
+
+आगे वही वचन समस्त जीवसमूह के शरण्य श्रीमन्नारायण के चरणारविन्दों की शरण में पहुँचता है। “मैं किसी अन्य गति को नहीं जानता” का भाव भी इसी में है। अतः आकिञ्चन्य और अनन्यगतित्व दोनों सिद्ध होते हैं।
 </details>
 
 </details>
@@ -2731,6 +3750,13 @@ other than performing prapatti at Thy two lotus-like feet",
 आळ-स्तोत्र 22, कर्मज्ञान भक्तियोगगळन्ननुष्ठिसलु बेकाद ज्ञानशक्तिगळिल्ल, आकिंचननु, अनन्यगति-रक्षकांतररिल्लदवनु शरण्य निन्न पादमूलवन्नु शरणुहॊंदिद्देनॆ.
 </details>
 
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+'मैं, जो यह जानता हूँ कि सहस्रों करोड़ों कल्पों में भी मेरे लिए आपके दोनों कमल-सदृश चरणों में प्रपत्ति करने के अतिरिक्त कोई उपाय नहीं।'
+
+'मैं, जिसका कोई अन्य आश्रय तथा कोई अन्य रक्षक नहीं, इत्यादि।'
+</details>
+
 <details><summary>मूलम्</summary>
 
 ''तत्प्राप्तये च तत्पादाम्बुजद्वयप्रपत्तेरन्यन्न मे कल्पकोटिसहस्रेणापि साधनमस्तीति मन्वानः’’ (श्रीवैकुण्ठ-गद्यम्।),  
@@ -2754,6 +3780,34 @@ other than performing prapatti at Thy two lotus-like feet",
 ब्राह्मणमारभ्य चण्डालपर्यन्तेषु जनेषु उपायान्तराशक्तैरनन्य प्रयोजनैर्मुमुक्षुभिरूपायत्वेनाश्रयणीयं
 निरवधिकनिर्विघातकरूणावरुणालयं भगवन्तं अस्मदाचार्या उपदिदिशुरिति गाथया प्रतिपादयति
 अन्दणर् इति अन्दणर्, ब्राह्मणाः अन्दियर्, अन्त्यजा: ऎल्लैयिल्॥
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+The same passage proceeds to the Lord who is the refuge of the entire multitude of beings and culminates in surrender to the lotus feet of Śrīman Nārāyaṇa. The text also recalls the confession “I know no other course.” Thus both *ākiñcanya* and *ananyagati-tva* are again present.
+
+**5. The *Vaikuṇṭha-gadya***
+
+The next authority is the declaration that even over thousands upon thousands of crores of kalpas there is no means for attaining the desired service other than surrender at the divine pair of lotus feet.
+
+**Sanskrit mūlam [as cited/reconstructed]:**
+
+> तत्पादाम्बुजद्वयप्रपत्तेरन्यन्न मे कल्पकोटिसहस्रेणापि साधनमस्ति इति मन्वानः ...
+
+**Translation:** Reflecting thus: “Other than surrender to that pair of lotus feet, there is for me no means, even in thousands of crores of kalpas ...”
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**५. *वैकुण्ठगद्य***
+
+अगला प्रमाण यह है कि सहस्रों-कोटि कल्प बीत जाने पर भी दिव्य चरणयुगल की प्रपत्ति के अतिरिक्त इच्छित कैङ्कर्य की प्राप्ति का कोई दूसरा साधन नहीं है।
+
+**संस्कृत मूल [उद्धृत पाठ से पुनर्निर्मित]:**
+
+> तत्पादाम्बुजद्वयप्रपत्तेरन्यन्न मे कल्पकोटिसहस्रेणापि साधनमस्ति इति मन्वानः ...
+
+**हिन्दी अनुवाद:** ऐसा मानते हुए कि उस चरणाम्बुजयुगल की प्रपत्ति के अतिरिक्त मेरे लिए सहस्रों-कोटि कल्पों में भी कोई दूसरा साधन नहीं है ...
 </details>
 
 </details>
@@ -2794,6 +3848,32 @@ and, “I who have no other refuge and no other saviour etc."
 
 "पुगलॊऩ्ऱिल्लावडियेऩ्" (तिरुवाय्मॊऴि ६-१०-१०।)
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+This explicitly teaches *ākiñcanya*.
+
+**6. Nammāḻvār**
+
+The commentary then cites *Tiruvāymoḻi* 6.10.10 and takes the phrase “I, Your servant, have no other refuge” as another expression of the same qualification.
+
+**Tamil mūlam — *Tiruvāymoḻi* 6.10.10 [quoted phrase]:**
+
+> புகலொன்றில்லா அடியேன் ...
+
+**Translation:** I, Your servant, have no other refuge ...
+
+The words “no other refuge” teach *ākiñcanya*, while the self-identification as His servant and exclusive turning toward Him expresses *ananyagati-tva*. The commentator concludes that both scripture and the inherited conduct of the elders establish these qualifications.
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+यह स्पष्ट आकिञ्चन्य है।
+
+**६. नम्माळ्वार**
+
+इसके बाद *तिरुवाय्मोऴि* ६.१०.१० की पंक्ति उद्धृत है, जिसमें दास अपने को “किसी अन्य शरण से रहित” कहता है।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2821,6 +3901,13 @@ The nature of the specific competency for prapatti is evident from the above ~~f
 <details><summary>विजय-राघवः (क)</summary>
 
 **ऎन्रु** - ऎम्ब, **इवै मॊदलान** - इवे मॊदलाद **प्रमाण सम्प्रदायङ्गळाले** - प्रमाणवेनु, शिष्टाचारवेनु इवुगळ मूलकवागि, अथवा प्रमाणगळन्ननुसरिसिरुव शिष्टाचारगळ मूलकवागि ऎन्दू अर्थ माडबहुदु; नम्म शिष्टाचारगळु यावुवू प्रमाणगळन्नु दूरीकरिसलिल्लवॆम्ब भाववु; इवुगळिन्द, **प्रपत्त्यधिकार-विशेषवु** - प्रपत्त्यधिकार-विशेषवाद आकिञ्चन्य अनन्य-गतित्वगळु, **सिद्धं** - स्थापितवादवु
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+प्रपत्ति के लिए विशेष योग्यता का स्वरूप उपर्युक्त प्रामाणिक वचनों से तथा आध्यात्मिक परम्परा से स्पष्ट है।
+
+प्रपत्ति सबके लिए खुली है
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2920,6 +4007,16 @@ The nature of the specific competency for prapatti is evident from the above ~~f
 मेले वैगुण्ड कत्यम्—तत्प्राप्ति अन्द ऎम्बॆरुमाऩैप् पॆऱुवदऱ्कु अवऩुडैय तिरुवडित्तामरैयिणैयिले प्रपत्ति सॆय्वदैविड वेऱु उपायमाऩदु कोडियायिरङ्कल्पङ्गळ् सॆऩ्ऱालुम् ऎऩक्किल्लैयॆऩ्ऱु आराय्गिऩ्ऱवऩाय्, पुगलॊऩ्ऱु—(तिरुवाय् 6-10-10) उपायमुम् पलमुम् वेऱॊऩ्ऱु इल्लाद नाऩ्.  
 मुदल् च्लोकत्तिल्
 </details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
+
+**तमिल मूल — *திருவாய்மொழி* ६.१०.१० [उद्धृत अंश]:**
+
+> புகலொன்றில்லா அடியேன் ...
+
+**हिन्दी अनुवाद:** मैं, तेरा दास, जिसके लिए कोई दूसरी शरण नहीं है ...
+</details>
+
 </details>
 
 ## सर्वाधिकारः
@@ -3115,6 +4212,23 @@ since there are no restrictions to it such as caste.
 सर्व पदमाऩदु पक्तियोगत्
 तिऱ्कुप्पोल् इदऱ्कु त्रैवर्णिगरे यदिगारि यॆऩ्बदिल्लै इदु सर्वादि कारमे.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+Once these qualifications are present, no additional rule based on caste or similar distinctions remains; universal eligibility is established. From the brāhmaṇa down to the person at the farthest social boundary, all the world ... **[Verse begins and continues.]**
+
+**Sāraprakāśikā**
+
+The preceding explanation has established *ananya-prayojanatva*. An objection remains: if surrender performed without the stated qualifications is not a valid means, how can prapatti be said to possess universal eligibility? The answer is that once these universally possible inner qualifications are present, there is no further restriction based on caste and the like.
+
+The author has the strength to determine, through the grace of his ācārya, that *bharanyāsa* is to be performed by persons of every social class who possess these conditions, and is not restricted to one birth-group. The verse beginning with “brāhmaṇas” is therefore read in its natural order: from those possessing brāhmaṇa-status down to the lowest social limit, all are included. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Thus the author summarizes the qualification: all human beings from the brāhmaṇa down to the caṇḍāla, once the required inward qualifications are present, fall within the scope of surrender. **[Text cut in transcript.]**
+</details>
 </details>
 
 ## उपसंहारः
@@ -3231,6 +4345,11 @@ approach Him and seek refuge under Him.
 ऋणं प्रवृद्धम् एव मां हृदयान् नापसरति ॥
 
 हागॆये पाण्डवर संरक्षणार्थवागि श्री-कृष्णनु पट्ट प्रयासवन्नु विस्तरिसलु साध्यवल्लवु. आदुदरिन्द वरुन्दिय ऎम्ब प्रयोगवु. सर्वेश्वरनु हीगॆ नम्म विषयदल्लि कृपा-प्रभाव-युक्तनागि, नमगॆ शेषियागि, आत्मानागि, प्रेरकनागि, साधु-मार्ग-प्रवर्तकनागि, मार्ग-दर्शियागि, प्राप्यनागि, सर्व-विध-बन्धुवागि, रक्षिसुवदक्कागि तुम्बा प्रयासवन्नु वहिसुवनागि, इरुवदरिन्दले नम् आन्दमिलादि ऎम्बल्लि **नम्** ऎम्ब प्रयोगवु, **तस्य च वशीकरणं तच्-चरणागतिर् एव** ऎन्दु हेळिरुव हागॆ शरणागतिय अमोघ-माहात्म्येयन्नरितवरु, नम्म आचार्यरे विना इतररल्लवु आ आचार्यरॆन्तवरॆन्दरॆ :- **अन्बर्** - भगवन्तनल्लू तदीयरल्लू निरतिशय-भक्ति-विश्वासवुळ्ळवरु. मेलॆ विवरिसिद रीतियल्लि, नानाविधवागि, आतन दृढतर कृपा-प्रभावदिन्द परमोपकारवन्नु हॊन्दिद बळिक अन्तह कृपा-सागरनल्लू आतन परम-भक्तरल्लू, भक्ति-विश्वासगळिरुवदेनू हॆच्चल्लवु. ई शरणागति-माहात्म्येयन्नु तावु ग्रहिसिदुदू अल्लदॆ, सर्वेश्वरन हागॆ अवरू परमोदार-भाववुळ्ळवरादुदरिन्द, तावु कृतार्थरादन्तॆ सर्वरू उज्जीविसलि, तम्म ईगिरुव दीन-दॆसॆयन्नु नीगिकॊळ्ळलि ऎन्दु, इतररिगू कूड अदर माहात्म्येयन्नु उपदेशिसिरुत्तारॆ. आदुदरिन्द इन्तह हितोपदेशवन्नु माडिद महनीयर उपदेशगळिगॆ पूर्ण गमन कॊट्टु, ई प्रपत्तियन्ननुष्ठिसि, सर्वरू कृतार्थरागतक्कद्दॆम्बुदु मुख्य तात्पर्यवु.
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+यदि ऐसी योग्यताएँ विद्यमान हों, तो प्रपत्ति निश्चय ही उपाय के रूप में सबके लिए खुली है, क्योंकि उस पर जाति जैसा कोई प्रतिबन्ध नहीं है। भगवान् के भक्तों (आचार्यों) ने स्वयं उन नित्य प्रभु को समझा है और हमें भी समझाया है—उन प्रभु को, जो समस्त वस्तुओं के उद्गम हैं और जो करुणा के सामर्थ्य से परिपूर्ण होकर हमें बचाने के लिए उत्सुक हैं—जिससे ब्राह्मण से लेकर चाण्डाल-पर्यन्त समस्त जन, और विशेषतः वे जो संसार के कष्टों को सबसे अधिक अनुभव करते हैं, अपनी असहायता में, बिना किसी अन्य रक्षक अथवा किसी अन्य फल की खोज किए, उनके पास आकर उनकी शरण ग्रहण कर सकें।
 </details>
 
 <details><summary>मूलम् (त॰प॰)</summary>
@@ -3386,6 +4505,38 @@ approach Him and seek refuge under Him.
 इव्विडत्तिल् प्रारप्तावसानत्तिल् मोक्षम् पॆऱवेण्डु
 मॆऩ्गिऱ आसैयिल्लामै यॆऩ्बदऱ्कु प्राप्त कालत्तिऱ्कुळ्ळेये मोक्षम् पॆऱ वेण्डुमॆऩ्गिऱ आसै ऎऩ्बदिले मुडिवु.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+“... all the people of the world, beginning with those afflicted by sorrow, becoming without another refuge, come and reach Him in the proper manner; He, bearing mighty compassion, Himself labors for their sake ...” **[Verse continuation reconstructed from the commentaries.]**
+
+**Sāraprakāśikā**
+
+The words mean all persons in every class down to the condition called caṇḍāla. “Beginning with those afflicted by sorrow” indicates those who, distressed by the lack of another suitable means and by not yet having obtained prapatti, first approach in humility. “Becoming without another” conveys the qualifications of having no other means and no other refuge.
+
+“The manner in which they come and reach Him” means the way in which persons so qualified approach Bhagavān and take refuge. The Lord who is to be approached is described as “bearing mighty compassion and laboring”: because His compassion is powerful, He Himself makes an effort for their attainment of Him. This is the compassion referred to in the teaching: “When the jīva, driven about in saṃsāra by his own karmas, becomes afflicted with suffering, some extraordinary compassion arises in Viṣṇu.” Its strength is illustrated by Rāma's vow, “I shall never abandon one who has come to Me in the attitude of a friend, whatever defect he may possess.” **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+Among all people, the afflicted are first: lacking another means suited to themselves and not yet having obtained surrender, they bow down in distress and helplessness. “Becoming without another” means becoming devoid of another desired end and another refuge. “The manner of coming and reaching” indicates the procedure of approach. The One to be approached is then described: endowed with firm and powerful compassion, He Himself is active for their protection and makes the effort on their behalf. **[Text cut in transcript.]**
+
+**Mūlam**
+
+“... our devotees, having known Him - our beginningless Lord - made Him known to us.” [17]
+
+**Sāraprakāśikā**
+
+The Lord's mighty compassion has the further function, taught in such passages, of forgiving the subsequent faults of those who have taken refuge. “Our beginningless One” means Bhagavān, who is without limitation of place, time, or substance and who is the cause of our true nature, our means, and our supreme goal. “The devotees, having known Him, made Him known to us” means that our ācāryas, knowing Bhagavān in the manner of the saying “Having attained purity of disposition through bhakti, one beholds Janārdana,” instructed us so that He too might be known by us in that same true manner. [17]
+
+Having thus stated the qualification for surrender in one form, the text now shows that, viewed according to the combinations of the defects that exclude one from bhakti-yoga, it is fifteenfold. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+“Our beginningless One” means our Lord, the unlimited primordial cause. “The devotees” are our ācāryas endowed with bhakti; having themselves ascertained through their teachers who is qualified to seek refuge, they instructed us as well. The Lord's compassion also embraces the forgiveness of later faults in those who have surrendered. [17]
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः (सं॰प॰)</summary>
@@ -3508,6 +4659,11 @@ for the attainment of mukti.
 “श्रीशं” ऎंबुदरिंद दिव्यदंपतिगळिब्बरू उपायवॆंबुदु भाव.
 
 श्री मन्निगमांत महादेशिक विरचितवाद प्रपत्त्यधिकारक्कॆ “सारचंद्रिका” व्याख्यानवु समाप्त
+</details>
+
+<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
+
+(1) भक्तियोग जैसे उपायों को ग्रहण करने की असमर्थता, (2) अपेक्षित ज्ञान का अभाव, (3) ऐसे साधनों के ग्रहण का शास्त्रों द्वारा निषेध, तथा (4) मुक्ति-प्राप्ति में किसी विलम्ब को सह न सकने की असमर्थता—ये चार, चाहे अकेले, अथवा दो, तीन या चार के संयोगों में, पूर्वकृत सत्कर्मों से उत्पन्न अदृष्ट के बल पर, लक्ष्मीपति के प्रति साक्षात् एवं स्वतन्त्र प्रपत्ति के सम्पादन के लिए भिन्न-भिन्न प्रकार की योग्यताएँ हैं; और सज्जन इन योग्यताओं तथा समस्त सन्देह से मुक्ति के साथ, मुक्ति-प्राप्ति के लिए इसका आश्रय लेते हैं। जिनमें इन चार में से केवल एक है, वे चार वर्गों के हैं; जिनमें इनमें से कोई दो हैं, वे छह वर्गों के हैं; जिनमें कोई तीन हैं, वे चार वर्गों के हैं; और जिनमें चारों हैं, वे एक वर्ग बनाते हैं।
 </details>
 
 <details><summary>मूलम् (सं॰प॰)</summary>
@@ -3716,6 +4872,83 @@ for the attainment of mukti.
 गळिल् एदेऩुमॊऩ्ऱु पॆऱ्ऱालुम् प्रपत्ति यनुष्टिप्पदऱ्कुरिय ज्ञान
 सक्त्यादिगळ् उळ्ळ पोदु प्रपत्ति योक्यरावर् ऎऩ्ऱबडि.
 </details>
+
+<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
+
+**Mūlam**
+
+The four conditions are: inability with respect to bhakti and the preceding disciplines; lack of the requisite knowledge; exclusion by śāstra; and inability to tolerate the delay involved. By the combinations forced by these conditions, the eligibility for independent surrender is fifteenfold. **[Verse reconstructed from the commentary.]**
+
+**Sāraprakāśikā**
+
+Each of the four absences can independently constitute a qualification for *bharanyāsa*. Hence there are four cases consisting in the absence of one condition at a time; six cases consisting in the combined absence of two at a time; four cases consisting in the combined absence of three; and one case consisting in the absence of all four. Since the absence of distinct counter-conditions is itself distinct, these yield fifteen forms of eligibility. Even a single one of these can suffice where it truly prevents the alternative discipline. **[Text cut in transcript.]**
+
+**Sāraprakāśikāsaṅgraha**
+
+The four single cases are evident. The six double combinations are: inability together with lack of knowledge; lack of knowledge together with scriptural exclusion; scriptural exclusion together with inability to endure delay; inability to endure delay together with inability to perform; inability together with scriptural exclusion; and lack of knowledge together with inability to endure delay. Then come four threefold combinations, each obtained by omitting one of the four factors, and finally the one case in which all four are present. In this way the forms of qualification are mutually distinct. **[Some list words are damaged; the combinatorial structure is explicit in the source.]**
+
+**Mūlam**
+
+By the ordinance prescribing independent prapatti, such persons become free from doubt concerning liberation. [25]
+
+Thus ends the Tenth Section, the *Prapatti-yogya-adhikāra* (Section on Qualification for Prapatti), in the works of Śrī Veṅkaṭanātha, Lion among Poets and Dialecticians and independent master of every discipline.
+
+Salutations to Śrī Nigamānta Mahādeśika.
+
+**Sāraprakāśikā**
+
+The meaning is that Śrīpati Himself, in order to avoid the defects of partiality and cruelty, creates for souls according to their beginningless karma an opening suited to an easy means; He produces the corresponding qualification, causes them to perform *bharanyāsa*, and liberates them. [26]
+
+Thus ends the Tenth Section, the *Prapatti-yogya-adhikāra*, in the *Śrī Sāraprakāśikā*.
+
+**Sāraprakāśikāsaṅgraha**
+
+“By the ordinance of independent surrender” means by the śāstra that causes the performance of independent prapatti. “Free from doubt” means thoroughly rid of doubt, in accordance with teachings such as “It is to be done only once.” [25]
+
+Thus ends the Tenth Section, the *Prapatti-yogya-adhikāra*, in the *Śrī Sāraprakāśikāsaṅgraha*.
+
+---
+</details>
+
+<details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
+
+**Who is eligible for bhakti-yoga, and who for independent prapatti?**
+
+The text now distinguishes the conditions required for bhakti-yoga and the conditions whose absence gives rise to eligibility for independent prapatti. Four factors are relevant to eligibility for bhakti-yoga:
+
+1. **Capacity** to perform the demanding discipline of bhakti-yoga and its auxiliaries.
+2. **Knowledge** of the nature and procedure of that discipline.
+3. **Scriptural eligibility** according to the traditional varṇa-based restrictions governing that upāsanā-path.
+4. **Ability to tolerate delay** in the attainment of mokṣa.
+
+If all four are present together, one possesses the full competence required for the bhakti-path. If one or more are absent, the aspirant may instead become eligible for independent prapatti. The absence of capacity produces practical *ākiñcanya*; absence of the required knowledge does the same; exclusion by the relevant scriptural qualification removes access to the other path; and inability to endure delay makes the long course of bhakti-yoga unsuitable.
+
+The text stresses that these absences are not misfortune in the ultimate sense. By divine ordering they can become the very occasion for entry into the lighter and more direct means of surrender.
+
+**The concluding kārikā**
+
+The entire discussion is gathered into the concluding verse of the adhikāra.
+
+**Sanskrit mūlam [restored from the printed kārikā]:**
+
+> भक्त्यादौ शक्त्यभावः प्रमितिरहितता शास्त्रतोऽप्युदासः  
+> कालक्षेपाक्षमत्वं त्विति नियतिवशात् चतुर्भिः ।  
+> एकद्वित्रादियोगव्यतिभिदुरनिजाधिक्रियाः सन्तः  
+> श्रीशं स्वतन्त्रप्रपदनविधिना मुक्तये निःशङ्कमाश्रयन्ते ॥
+
+[**Textual note:** The old print is damaged in the first two pādas. The reading above follows the sense explicitly supplied by the Kannada commentary: incapacity, lack of knowledge, scriptural exclusion, and inability to tolerate delay, arising under divine ordering; and, in the second half, persons distinguished by combinations of one, two, three, or four of these factors resort independently to Śrīśa through prapatti for liberation.]
+
+**Translation:** Because, under divine ordering, there may be incapacity for bhakti and the other disciplines, lack of the knowledge required for them, scriptural ineligibility, and inability to endure delay, virtuous persons whose particular eligibility is distinguished by combinations of one, two, three, or four of these conditions resort without doubt to Śrīśa, through the ordinance of independent prapatti, for liberation.
+
+The Kannada commentary explains the combinatorics. Taking the four disqualifying conditions as 1, 2, 3, and 4: there are four persons characterized by a single condition; six by combinations of two; four by combinations of three; and one by all four. Thus there are fifteen possible classes. All fifteen may have recourse to independent prapatti.
+
+The words **“Śrīśam”** are deliberate. Surrender is directed to Śrīman Nārāyaṇa, the Lord inseparably united with Śrī. The tradition therefore understands the saving refuge in the form of the divine couple, as made explicit by the meaning of the Dvaya-mantra. Śrī Rāmānuja himself, in the surrender prose, first seeks the mediating grace of Śrī and then surrenders to Nārāyaṇa.
+
+Bhakti-yoga requires the complete conjunction of its necessary competences. Prapatti, however, is precisely the refuge of those for whom one or more of those competences are lacking. Even eminent former teachers who possessed learning, discipline, and social eligibility nevertheless resorted to prapatti because they would not tolerate delay. Such aspirants approach with the *mahā-viśvāsa* indicated by the expression “without doubt.”
+
+The apparent defects of incapacity or exclusion therefore need not signify spiritual ill-fortune. Just as Vyāsa is remembered as declaring the extraordinary fortune of women, Śūdras, and others for whom another path is inaccessible, so here the very absence of the demanding qualifications for bhakti becomes the occasion for obtaining the lighter saving means. The Lord, accepting whatever auspicious disposition has matured in them, brings them to *bhara-nyāsa* and grants liberation.
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3791,686 +5024,7 @@ for the attainment of mukti.
 प्रपत्ति योक्यादिगारम् मुऱ्ऱुम्
 </details>
 
-<details><summary>सार-प्रकाशिका-सङ्ग्रहः (GPT 5.6 Sol.)</summary>
-
-**Section Ten: Qualification for Prapatti (*Prapatti-yogya-adhikāra*)**
-
-Glory to Śrī. Salutations to Śrī Rāmānuja. Salutations to Śrī Nigamānta Mahādeśika.
-
-**Mūlam**
-
-Qualification consists in desire for the fruit together with the required capacity. That capacity has three components. **[Opening words reconstructed from the verse and commentaries.]**
-
-**Sāraprakāśikā**
-
-Once the means have been divided, their corresponding classes of qualified persons are likewise distinguishable. The author now wishes to show that the special qualification for *bharanyāsa* undertaken for mokṣa is *ananyagati* qualified by *akiñcanya*. Since a special qualification necessarily includes whatever general qualification is common to the broader class, he first explains the common factors. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The new section begins in order to distinguish the general qualifications for bhakti and prapatti and then the special qualifications proper to prapatti. **[Text cut in transcript.]**
-
-**Mūlam**
-
-Capacity, whose body is a triad, when combined with desire constitutes qualification. That qualification is arranged in fixed forms corresponding to the eight-limbed and six-limbed yogas. **[Reconstructed from the damaged verse.]**
-
-**Sāraprakāśikā**
-
-The Mīmāṃsakas speak of two elements of eligibility - desire for the result and capacity. The text shows how both are present in the devotee who possesses another means and in the *akiñcana*. “Capacity has three components” means: clarity of knowledge concerning the means, power to perform it, and birth or other qualification not excluded by scripture. Thus the threefold structure is the very body of capacity.
-
-When this capacity is “combined with desire,” the two together constitute qualification. In other words, the general eligibility for an upāya consists of the appropriate desire joined with the threefold power needed for it. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The subject introduced is the common eligibility for bhakti and prapatti. “Desire” means desire for the means together with its fruit. “Capacity” is threefold: (1) clear knowledge of the means, (2) ability to perform it, and (3) possession of the birth, qualities, and other conditions recognized by śāstra as suitable to that means. When united with desire, this capacity constitutes general eligibility. **[Text cut in transcript.]**
-
-**Mūlam**
-
-That eligibility is fixed respectively in the eight-limbed and six-limbed yogas.
-
-**Sāraprakāśikā**
-
-“That” means capacity joined with desire. The “eight-limbed yoga” is bhakti-yoga, whose limbs are yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, and samādhi. The “six-limbed yoga” is *bharanyāsa*, described in the traditional verse:
-
-“Resolve to act favorably, abandonment of what is unfavorable, confidence that He will protect, choosing Him as protector, self-surrender, and helplessness - these are the six limbs.”
-
-Thus scriptural and traditional authority permits the conventional descriptions of bhakti as eight-limbed and prapatti as six-limbed. The “fixed states” are the particular forms of eligibility that pervade each discipline. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-For the eight-limbed yoga, the relevant capacity consists of knowledge of that discipline, power to perform it, and the birth and other conditions appropriate to it; thereby one is established as qualified for that yoga. For the six-limbed yoga, a corresponding knowledge, ability, and suitable condition are required, though their content differs according to the nature of surrender. **[Text cut in transcript.]**
-
-**Mūlam**
-
-The Lord's being a refuge for all is taught by śruti and confirmed also by smṛti. As with Vedic duties such as truth-speaking, eligibility exists in this good path that is open to all. [24] **[Verse reconstructed from the commentary.]**
-
-**Sāraprakāśikā**
-
-The general form of capacity differs in the two disciplines. For bhakti-yoga it consists of correct and detailed knowledge, ability to perform the practice, and a birth or social-religious status suited to that performance. For *bharanyāsa* it consists of knowledge sufficient for surrender with its limbs, the power actually to surrender, and - precisely because elaborate karma-, jñāna-, and bhakti-yoga are not required - absence of any need for the kind of birth and power demanded by those disciplines. Desire for the fruit and the relevant kind of knowledge and ability are common in form, though differently specified.
-
-One may object: if *bharanyāsa* were not taught by the Veda, it would lack authority; but if it were taught by the Veda, its universal eligibility would seemingly fail. The author therefore states that bharanyāsa is indeed established by śruti, while its universal eligibility is likewise supported by śruti and smṛti. It is known from passages such as “He is the refuge and friend of all” and “Desiring liberation, I take refuge.” Smṛti likewise states that what cannot be achieved through other disciplines is attained by nyāsa alone, and that the Supreme Person is reached through it. Just as truthfulness, dharma, and similar Vedic teachings can apply broadly, so the scripturally taught act of surrender can possess universal eligibility. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The special conditions of the six-limbed surrender include *akiñcanya* and *ananyagati*. Scripture declares the Lord to be the refuge of all: “He is the refuge and friend of all.” Smṛti confirms this by calling Rāghava “the refuge of all the worlds.” Thus His universal refuge-hood is firmly established. **[Text cut in transcript.]**
-
-**Mūlam**
-
-“As in the Vedic injunctions concerning truth and the like, eligibility is established in this good path that is an abode for all.” [24]
-
-Thus the śāstras explain the universal eligibility for this means. One must nevertheless understand the special forms of qualification and the further conditions belonging to the nyāsa-vidyā. **[Reconstructed from the damaged continuation.]**
-
-**Sāraprakāśikā**
-
-The earlier authorities, including the statement “to the refuge of all the worlds,” establish the point. “An abode for all” means a path accessible to all without regard to the distinction between brāhmaṇa and non-brāhmaṇa or between male and female. It is a good path appropriate for all who recognize Śrīman Nārāyaṇa as their true śeṣin and desire to attain Him - namely, the path of *bharanyāsa*. Thus eligibility is established. [25]
-
-It might be objected that explicitly teaching eligibility is useless: if someone is in fact qualified, the means should work even without his knowing that he is qualified. But a person cannot properly undertake a means prescribed for a particular class unless he knows himself to belong to that class. Eligibility must therefore be understood. The text accordingly proceeds to the special qualifications. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-There is no conflict with the prohibition on Vedic study for those outside the three varṇas. The comparison is only with universal moral injunctions such as “Speak truth,” not with every Vedic act indiscriminately. “An abode for all” means universally accessible; “the good path” means the easy means consisting of taking refuge. [24]
-
-The special subdivisions of *akiñcanya* gathered in the following verse, together with the conditions that establish the special eligibility and the universal accessibility of surrender, must now be understood. In any means there are in general two factors in the agent: desire for the relevant fruit and capacity for the means. **[Text cut in transcript.]**
-
-**Mūlam**
-
-Among these, “capacity” consists in knowing the means as it really is, being able to act in accordance with that knowledge, and possessing the birth, qualities, or other qualifications admitted by śāstra. These three have already been indicated. For one who possesses this, the object desired as the goal ... **[Text cut in transcript.]**
-
-**Sāraprakāśikā**
-
-The phrase “capacity among these” explains the earlier expression “having a threefold body.” One may ask why eligibility must be known. Such knowledge would have to be either for rejecting the qualification or for acquiring it; otherwise it would seem useless. It is not for rejection, since that is not accepted; nor can it be for acquiring the qualification itself, because qualification is not something subject to arbitrary human choice. The answer is that although knowledge of eligibility is not for producing eligibility itself, it serves the practical purpose of selecting the particular means appropriate to that eligibility. The author therefore shows how all three constituents of capacity are represented in the prapanna as well.
-
-In order next to explain the continuing role of desire for the fruit, he states with reasoning the nature of the fruit that defines such desire, the means that produces it, and the manner in which the desire relates to both. **[Text cut in transcript.]**
-
-**Mūlam**
-
-That which is desired as the principal end is called the *fruit*. That which is accepted as the instrument by which that end is to be obtained is called the *upāya*. In the present context, the desire for mokṣa and the scripturally produced knowledge of one's relationship to the Lord and the other truths are common both to the upāsaka and to one who is established in the independent means of prapatti. **[Reconstructed from the mixed transcript.]**
-
-**Sāraprakāśikā**
-
-Having shown the general continuation of desire, the author now specifies the special eligibility for prapatti: “Here, the desire for mokṣa ...” Desire for mokṣa and knowledge of one's relationship to Bhagavān are common forms of eligibility. Although the upāsaka too has no desire for lordly enjoyments or for isolation as final ends, the special relation of that renunciation to the two means differs. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The foregoing refutes the claim that prapatti is no means at all. The text now begins to state the special qualification for prapatti. “Knowledge of relationship and the rest” includes knowledge of the five truths (*artha-pañcaka*). By expressly speaking of the “special means to mokṣa that is independent prapatti,” the text also distinguishes another surrender that is employed merely to remove sins obstructing the completion of bhakti: that act, although independently efficacious for its own subsidiary purpose, is not the person's immediate means to mokṣa. Thus the prapatti of the *akiñcana* is distinguished from it. **[Text cut in transcript.]**
-
-**Mūlam**
-
-The special eligibility consists of one's own *akiñcanya* and *ananyagati*. *Akiñcanya* means the absence of capacity for another means. *Ananyagati* means turning away from every other desired end - and consequently from every other refuge. **[The final phrase is supplied from the commentary.]**
-
-**Sāraprakāśikā**
-
-Bhakti destroys sins other than those whose results have already begun, yet one who undertakes bhakti may still have a subsidiary expectancy for lordly attainments and the like, which are fruits of accumulated merit; were there no such remaining relation, some of the scriptural structure of that discipline would become pointless. In the prapanna, however, the required qualification is freedom from expectation even concerning what is already operative, in the sense of complete aversion to any purpose other than the desired liberation.
-
-The word *gati*, from the root meaning “to be reached,” can denote a goal; accordingly *ananyagati* may be understood as having no other purpose. Scriptural uses such as “You are also the goal of the worlds” support that sense. Yet *gati* can also denote that which is reached as a protector, so the term can point to absence of any other refuge as well. **[Text cut in transcript.]**
-
-**Mūlam**
-
-Absence of recourse to another protector is also intended. This meaning follows in any case from aversion to other desired ends. Scripture says: “Those who are awakened do not worship Śitikaṇṭha or the other deities that are remembered, because their fruit is limited.” **[Quoted text partially corrupt; sense preserved.]**
-
-**Sāraprakāśikā**
-
-If *gati* is taken in the sense of “that which is reached for protection,” then *ananyagati* means turning away from every other refuge. If both meanings - no other goal and no other protector - were to be independently intended by a single utterance, the word would have to operate twice. If only one were intended, something required might remain unstated. The author therefore selects aversion to other goals as the direct meaning here, because worship of another deity is undertaken for its limited fruit; once one has turned away from such fruits, turning away from the protectors who grant them follows automatically. Hence the text says that aversion to other refuges is established by implication from aversion to other purposes.
-
-The cited authorities show that one who knows the limited character of the fruits granted by other deities does not worship them. A prapanna who is “bold” in the legitimate sense - confident in the Lord's protection - must therefore be free from attachment to such subsidiary goals if he is to possess the required qualification. **[Text cut in transcript.]**
-
-**Mūlam**
-
-This is to be understood from such authoritative passages. If one whose desire for mokṣa is extremely intense and who has turned away from subsidiary purposes such as continuation in another body takes prapatti as the means to mokṣa, the presence or absence of those subsidiary purposes must be measured against the degree of his desire for immediate release. **[Reconstructed from damaged lines.]**
-
-**Mūlam**
-
-Inability to tolerate delay in mokṣa is the basis of this form of non-reliance on other ends. The basis of *akiñcanya* is ignorance of, or inability to perform, the other means; the basis of freedom from other refuges is the conviction of one's sole dependence upon Bhagavān. **[Reconstructed from pages 516-517.]**
-
-**Sāraprakāśikā**
-
-Having defined *akiñcanya* as the absence of performance of another adequate means and *ananyagati* as freedom from other purposes, and having described the confident qualification for *bharanyāsa*, the author now explains the causes that establish these two conditions. Since turning away from other refuges, though already implied, also has a basis that should be understood, he states that as well. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Because any desire for a delayed or secondary attainment would conflict with the qualification of seeking immediate success, aversion to other purposes is necessary. The text demonstrates, through their respective causes, that *akiñcanya* and aversion to other purposes distinguish the prapanna from the practitioner of bhakti. The bhakta is not an *akiñcana*, because he possesses the knowledge and other capacities required for bhakti; nor is he necessarily unable to tolerate delay. The basis of turning away from other refuges is then separately stated. **[Text cut in transcript.]**
-
-**Mūlam**
-
-The basis of turning away from other refuges is the firm conviction that oneself and all others are equally and exclusively dependent upon Bhagavān, in accordance with the saying: “As the tips of grass come under the control of a stronger wind, so, O Bhārata, all beings come under the control of the Creator.” The basis of aversion to other purposes is intense desire for mokṣa and inability to tolerate delay. **[Reconstructed from the mixed transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The text shows, through its causes, what is common to the bhakta and the prapanna and what is special. *Akiñcanya* and freedom from other protectors are special qualifications common to the forms of surrender under discussion; freedom from other purposes becomes the distinctive qualification specifically when the surrender is made by a mumukṣu for liberation. Hence the text says that aversion to every other purpose is a special qualification for prapatti. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The special qualification for independent prapatti is established by authorities such as: “Abandoned by the gods together with the great sages, he wandered through the three worlds and then went to Him alone as refuge”; “I am an abode of offenses and have no other course”; “O Refuge! I am without resources and have no other destination”; “Even when I survey the endless future, I see no means of crossing saṃsāra apart from Your pair of lotus feet, which alone are for me the wish-fulfilling means”; and the Tamil declaration, “I, Your servant, have no other refuge.” **[Several source readings are damaged; translations follow the recoverable sense.]**
-
-**Sāraprakāśikā**
-
-The author cites authorities for treating *akiñcanya* and *ananyagati* as qualifications. The passage about one who, together with his father, had no other refuge supports the absence of another protector. The statement beginning “even on surveying the endless future” supports the absence of another adequate means. The Tamil words “I have no other refuge” likewise establish that no protector whatsoever is available apart from the Lord.
-
-The additional Tamil declarations say in substance: “I am not even one who possesses bhakti toward You; apart from Your resplendent lotus feet I have no other support. Seeing that You and the slender-bangled Śrī alone stand as my sole Lord and Lady, I have abandoned every other course.” These passages reveal both the absence of another means and the recognition that the Lord together with Śrī alone sustains the existence, continuance, and activity of all. From that recognition follows aversion to every other purpose. **[Some quoted Tamil is corrupt; sense reconstructed.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-These are authorities for the threefold special qualification of independent prapatti. One may now ask: if these special qualifications are required, how can prapatti still be said to be open to all? The next passage answers. **[Text cut in transcript.]**
-
-**Mūlam**
-
-Once these qualifications are present, no additional rule based on caste or similar distinctions remains; universal eligibility is established. From the brāhmaṇa down to the person at the farthest social boundary, all the world ... **[Verse begins and continues.]**
-
-**Sāraprakāśikā**
-
-The preceding explanation has established *ananya-prayojanatva*. An objection remains: if surrender performed without the stated qualifications is not a valid means, how can prapatti be said to possess universal eligibility? The answer is that once these universally possible inner qualifications are present, there is no further restriction based on caste and the like.
-
-The author has the strength to determine, through the grace of his ācārya, that *bharanyāsa* is to be performed by persons of every social class who possess these conditions, and is not restricted to one birth-group. The verse beginning with “brāhmaṇas” is therefore read in its natural order: from those possessing brāhmaṇa-status down to the lowest social limit, all are included. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Thus the author summarizes the qualification: all human beings from the brāhmaṇa down to the caṇḍāla, once the required inward qualifications are present, fall within the scope of surrender. **[Text cut in transcript.]**
-
-**Mūlam**
-
-“... all the people of the world, beginning with those afflicted by sorrow, becoming without another refuge, come and reach Him in the proper manner; He, bearing mighty compassion, Himself labors for their sake ...” **[Verse continuation reconstructed from the commentaries.]**
-
-**Sāraprakāśikā**
-
-The words mean all persons in every class down to the condition called caṇḍāla. “Beginning with those afflicted by sorrow” indicates those who, distressed by the lack of another suitable means and by not yet having obtained prapatti, first approach in humility. “Becoming without another” conveys the qualifications of having no other means and no other refuge.
-
-“The manner in which they come and reach Him” means the way in which persons so qualified approach Bhagavān and take refuge. The Lord who is to be approached is described as “bearing mighty compassion and laboring”: because His compassion is powerful, He Himself makes an effort for their attainment of Him. This is the compassion referred to in the teaching: “When the jīva, driven about in saṃsāra by his own karmas, becomes afflicted with suffering, some extraordinary compassion arises in Viṣṇu.” Its strength is illustrated by Rāma's vow, “I shall never abandon one who has come to Me in the attitude of a friend, whatever defect he may possess.” **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-Among all people, the afflicted are first: lacking another means suited to themselves and not yet having obtained surrender, they bow down in distress and helplessness. “Becoming without another” means becoming devoid of another desired end and another refuge. “The manner of coming and reaching” indicates the procedure of approach. The One to be approached is then described: endowed with firm and powerful compassion, He Himself is active for their protection and makes the effort on their behalf. **[Text cut in transcript.]**
-
-**Mūlam**
-
-“... our devotees, having known Him - our beginningless Lord - made Him known to us.” [17]
-
-**Sāraprakāśikā**
-
-The Lord's mighty compassion has the further function, taught in such passages, of forgiving the subsequent faults of those who have taken refuge. “Our beginningless One” means Bhagavān, who is without limitation of place, time, or substance and who is the cause of our true nature, our means, and our supreme goal. “The devotees, having known Him, made Him known to us” means that our ācāryas, knowing Bhagavān in the manner of the saying “Having attained purity of disposition through bhakti, one beholds Janārdana,” instructed us so that He too might be known by us in that same true manner. [17]
-
-Having thus stated the qualification for surrender in one form, the text now shows that, viewed according to the combinations of the defects that exclude one from bhakti-yoga, it is fifteenfold. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-“Our beginningless One” means our Lord, the unlimited primordial cause. “The devotees” are our ācāryas endowed with bhakti; having themselves ascertained through their teachers who is qualified to seek refuge, they instructed us as well. The Lord's compassion also embraces the forgiveness of later faults in those who have surrendered. [17]
-
-**Mūlam**
-
-The four conditions are: inability with respect to bhakti and the preceding disciplines; lack of the requisite knowledge; exclusion by śāstra; and inability to tolerate the delay involved. By the combinations forced by these conditions, the eligibility for independent surrender is fifteenfold. **[Verse reconstructed from the commentary.]**
-
-**Sāraprakāśikā**
-
-Each of the four absences can independently constitute a qualification for *bharanyāsa*. Hence there are four cases consisting in the absence of one condition at a time; six cases consisting in the combined absence of two at a time; four cases consisting in the combined absence of three; and one case consisting in the absence of all four. Since the absence of distinct counter-conditions is itself distinct, these yield fifteen forms of eligibility. Even a single one of these can suffice where it truly prevents the alternative discipline. **[Text cut in transcript.]**
-
-**Sāraprakāśikāsaṅgraha**
-
-The four single cases are evident. The six double combinations are: inability together with lack of knowledge; lack of knowledge together with scriptural exclusion; scriptural exclusion together with inability to endure delay; inability to endure delay together with inability to perform; inability together with scriptural exclusion; and lack of knowledge together with inability to endure delay. Then come four threefold combinations, each obtained by omitting one of the four factors, and finally the one case in which all four are present. In this way the forms of qualification are mutually distinct. **[Some list words are damaged; the combinatorial structure is explicit in the source.]**
-
-**Mūlam**
-
-By the ordinance prescribing independent prapatti, such persons become free from doubt concerning liberation. [25]
-
-Thus ends the Tenth Section, the *Prapatti-yogya-adhikāra* (Section on Qualification for Prapatti), in the works of Śrī Veṅkaṭanātha, Lion among Poets and Dialecticians and independent master of every discipline.
-
-Salutations to Śrī Nigamānta Mahādeśika.
-
-**Sāraprakāśikā**
-
-The meaning is that Śrīpati Himself, in order to avoid the defects of partiality and cruelty, creates for souls according to their beginningless karma an opening suited to an easy means; He produces the corresponding qualification, causes them to perform *bharanyāsa*, and liberates them. [26]
-
-Thus ends the Tenth Section, the *Prapatti-yogya-adhikāra*, in the *Śrī Sāraprakāśikā*.
-
-**Sāraprakāśikāsaṅgraha**
-
-“By the ordinance of independent surrender” means by the śāstra that causes the performance of independent prapatti. “Free from doubt” means thoroughly rid of doubt, in accordance with teachings such as “It is to be done only once.” [25]
-
-Thus ends the Tenth Section, the *Prapatti-yogya-adhikāra*, in the *Śrī Sāraprakāśikāsaṅgraha*.
-
----
-</details>
-
-<details><summary>मूलम् (GPT 5.5 Th? (हिन्दी))</summary>
-
-१०. प्रपत्तियोग्यताधिकारः (प्रपत्ति की योग्यता का अधिकार)
-
-भक्ति अथवा प्रपत्ति की योग्यता किसी कर्म-मार्ग के फलों की अभिलाषा तथा एक त्रिविध सामर्थ्य के संयोग में निहित है—वह त्रिविध सामर्थ्य है—शास्त्रों के अर्थ को समझने की सामर्थ्य, उनमें विहित का सम्पादन करने की सामर्थ्य, तथा जाति, गुण आदि के अनुसार शास्त्रों में निर्धारित योग्यता। मनुष्य की यह योग्यता आठ अंगों वाले योग (भक्तियोग) के लिए विहित शर्तों में तथा छह अंगों वाले योग (प्रपत्ति) के लिए विहित शर्तों में निहित होने के कारण भिन्न-भिन्न होती है। भगवान् ही सबके शरण अथवा रक्षक हैं—यह श्रुति में घोषित तथा स्मृतियों में पुष्ट किया गया है। इस धर्मयुक्त मार्ग, अर्थात् प्रपत्ति, के ग्रहण में सबका अधिकार है—ठीक वैसे ही जैसे सत्य बोलने तथा वेदों में समस्त मनुष्यों के लिए, बिना किसी जाति अथवा आश्रम-भेद के, विहित ऐसे अन्य विधानों में। जो तीन उच्च वर्णों में नहीं आते, उन्हें श्रुतियों में विहित कुछ अनुष्ठानों एवं कर्तव्यों के सम्पादन से निषिद्ध किया गया है, किन्तु यह निषेध 'सत्य बोलो' तथा 'अपनी माता को देवता मानो' जैसे उन विधानों पर लागू नहीं होता, जो भी वेदों में विहित हैं। इसी प्रकार प्रपत्ति भी, यद्यपि वेदों में विहित है, समस्त वर्णों के लिए खुली है। भक्तियोग को अष्टांगयोग कहते हैं, क्योंकि उसके आठ अंग यम, नियम आदि हैं। प्रपत्ति को षडंगयोग कहते हैं, क्योंकि उसके छह अंग हैं—आनुकूल्यसंकल्प, प्रातिकूल्यवर्जन, महाविश्वास, आकिञ्चन्य आदि—जिनका वर्णन आगे किया जाएगा।
-
-अधिकार अथवा योग्यता का अर्थ
-
-यह आवश्यक है कि मनुष्य उन विशेष योग्यताओं आदि को जान ले जो उस व्यक्ति में अपेक्षित हैं जो अभिलषित लक्ष्य की खोज में, अन्य उपायों की किसी अभिलाषा के बिना, न्यासविद्या (प्रपत्ति) को ग्रहण करना चाहता है। अधिकार (योग्यता) उस व्यक्ति के, जो किसी अभिलषित फल के लिए उपाय ग्रहण करता है, उस फल की अभिलाषा-रूप धर्म में तथा उसे ग्रहण करने की सामर्थ्य में निहित है। सामर्थ्य का अर्थ है—शास्त्रों के अर्थ को समझने की क्षमता, उनमें विहित का सम्पादन करने की क्षमता, तथा इसी प्रकार शास्त्रों में निर्धारित के अनुसार योग्यता, जैसे जाति, गुण आदि (आचार-संस्कार)। यह योग्यता पहले से ही (उपाय के ग्रहण से पूर्व) विद्यमान रहती है। जिस मनुष्य में यह योग्यता है, उसके लिए जो वस्तु उस साधन द्वारा प्राप्तव्य कही गई है, वही अभिलषित फल है। उपाय वह साधन है जो उस फल की प्राप्ति के लिए विहित अथवा आदिष्ट है।
-
-जो मनुष्य मुमुक्षु हो गया है और जो मोक्ष के लिए 'साक्षात् एवं स्वतन्त्र प्रपत्ति' नामक विशेष उपाय को ग्रहण करता है, उसमें उपासक (जिसने भक्ति ग्रहण की है) के समान ही, शास्त्रों से प्राप्त वह ज्ञान होना चाहिए—जैसे जीवात्मा तथा परमात्मा के बीच शरीर और आत्मा के सदृश सम्बन्ध का ज्ञान; और इसके अतिरिक्त उसमें आकिञ्चन्य तथा अनन्यगतित्व की विशेष योग्यताएँ भी होनी चाहिए। आकिञ्चन्य का अर्थ है—(व्यक्ति में) अन्य उपायों की सामर्थ्य का अभाव। अनन्यगतित्व का अर्थ है—(मोक्ष से भिन्न) समस्त अन्य प्रयोजनों के प्रति विरक्ति तथा भगवान् से भिन्न समस्त अन्य आश्रयों से विमुखता। उत्तरवर्ती (अनन्यगतित्व) पूर्ववर्ती (आकिञ्चन्य) में, अर्थात् समस्त अन्य प्रयोजनों के प्रति विरक्ति में, अन्तर्निहित है। यह अग्रलिखित जैसे वचनों में देखा जा सकता है—
-
-'बुद्धिमान् जन ब्रह्मा, रुद्र आदि की—जो देव कहलाते हैं—उपासना कभी नहीं करते, क्योंकि वे जो वरदान दे सकते हैं, वे परिमित हैं।'
-
-यदि तत्काल मोक्ष की उत्कट एवं अधीर अभिलाषा के बिना, कोई व्यक्ति जो शरीर के बने रहने अथवा अर्चावतार की उपासना के बने रहने जैसी वस्तुओं की इच्छा रखता है, मोक्ष के लिए प्रपत्ति ग्रहण करता है, तो उसकी मुक्ति इन अन्य प्रयोजनों के अनुपात में विलम्बित होगी। आकिञ्चन्य तथा अनन्यगतित्व इस साधन को ग्रहण करने वाले व्यक्ति के अन्य उपायों के अज्ञान तथा उन्हें ग्रहण करने की असमर्थता से, एवं उसकी मुक्ति-प्राप्ति में विलम्ब न सह सकने की असमर्थता से भी नियन्त्रित (शर्तबद्ध) हैं। भगवान् से भिन्न अन्य रक्षकों से उसकी विमुखता, जैसा श्लोक में कहा गया है—
-
-'हे भरत! जैसे तृण के अग्रभाग पूर्णतः वायु के वेग के अधीन रहते हैं, वैसे ही समस्त प्राणी भगवान् के अधीन रहते हैं।'
-
-—भगवान् पर ही पूर्ण परतन्त्रता के उसके दृढ़ विश्वास से नियन्त्रित है, जो परतन्त्रता उसमें तथा अन्यों में—भगवान् से भिन्न अन्य देवताओं-सहित—समान है; और वह मोक्ष से भिन्न प्रयोजनों के प्रति उसकी विरक्ति से भी नियन्त्रित है।
-
-समर्थक प्रमाण
-
-'अपने ही पिता (इन्द्र), देवों तथा महर्षियों द्वारा त्याग दिए जाने पर, वह, अर्थात् काकासुर, तीनों लोकों में भटकता रहा और अन्ततः केवल राम की शरण में आया।'
-
-'मैं समस्त अपराधों का आवास हूँ; अपनी रक्षा का मेरे पास कोई साधन अथवा उपाय नहीं है, और आपके अतिरिक्त मुझे कुछ भी प्राप्तव्य नहीं है।'
-
-'हे शरण्य (रक्षक)! मैं आपके चरणों की शरण चाहता हूँ; मेरे पास कोई अन्य उपाय नहीं, और आपसे भिन्न कुछ भी प्राप्तव्य नहीं।'
-
-'यह देखकर कि समस्त अनन्त भविष्य में भी संसार को लाँघने का कोई उपाय नहीं, इत्यादि।'
-
-'मैं, जो यह जानता हूँ कि सहस्रों करोड़ों कल्पों में भी मेरे लिए आपके दोनों कमल-सदृश चरणों में प्रपत्ति करने के अतिरिक्त कोई उपाय नहीं।'
-
-'मैं, जिसका कोई अन्य आश्रय तथा कोई अन्य रक्षक नहीं, इत्यादि।'
-
-प्रपत्ति के लिए विशेष योग्यता का स्वरूप उपर्युक्त प्रामाणिक वचनों से तथा आध्यात्मिक परम्परा से स्पष्ट है।
-
-प्रपत्ति सबके लिए खुली है
-
-यदि ऐसी योग्यताएँ विद्यमान हों, तो प्रपत्ति निश्चय ही उपाय के रूप में सबके लिए खुली है, क्योंकि उस पर जाति जैसा कोई प्रतिबन्ध नहीं है। भगवान् के भक्तों (आचार्यों) ने स्वयं उन नित्य प्रभु को समझा है और हमें भी समझाया है—उन प्रभु को, जो समस्त वस्तुओं के उद्गम हैं और जो करुणा के सामर्थ्य से परिपूर्ण होकर हमें बचाने के लिए उत्सुक हैं—जिससे ब्राह्मण से लेकर चाण्डाल-पर्यन्त समस्त जन, और विशेषतः वे जो संसार के कष्टों को सबसे अधिक अनुभव करते हैं, अपनी असहायता में, बिना किसी अन्य रक्षक अथवा किसी अन्य फल की खोज किए, उनके पास आकर उनकी शरण ग्रहण कर सकें।
-
-(1) भक्तियोग जैसे उपायों को ग्रहण करने की असमर्थता, (2) अपेक्षित ज्ञान का अभाव, (3) ऐसे साधनों के ग्रहण का शास्त्रों द्वारा निषेध, तथा (4) मुक्ति-प्राप्ति में किसी विलम्ब को सह न सकने की असमर्थता—ये चार, चाहे अकेले, अथवा दो, तीन या चार के संयोगों में, पूर्वकृत सत्कर्मों से उत्पन्न अदृष्ट के बल पर, लक्ष्मीपति के प्रति साक्षात् एवं स्वतन्त्र प्रपत्ति के सम्पादन के लिए भिन्न-भिन्न प्रकार की योग्यताएँ हैं; और सज्जन इन योग्यताओं तथा समस्त सन्देह से मुक्ति के साथ, मुक्ति-प्राप्ति के लिए इसका आश्रय लेते हैं। जिनमें इन चार में से केवल एक है, वे चार वर्गों के हैं; जिनमें इनमें से कोई दो हैं, वे छह वर्गों के हैं; जिनमें कोई तीन हैं, वे चार वर्गों के हैं; और जिनमें चारों हैं, वे एक वर्ग बनाते हैं।
-</details>
-
 <details><summary>विजय-राघवः (GPT 6 Sol.)</summary>
-
-**Prapatti-yogyādhikāra — The Adhikāra on Eligibility for Prapatti**
-
-**Śrīmate Nigamānta Mahādeśikāya namaḥ.**
-
-Having divided the means and established prapatti as a direct and accessible means, the text now examines **who is eligible for prapatti**, what constitutes such eligibility, and what other matters a person entering nyāsa-vidyā must know.
-
-**Opening statement of the Prapatti-yogyādhikāra**
-
-The preceding chapter established that the sādhya-upāyas are of different kinds, that prapatti may function either through another means or directly, that ukti-niṣṭhā and ācārya-niṣṭhā are also valid modes according to the aspirant's condition, and that prapatti possesses a distinctive practical greatness. The present adhikāra now asks whether its eligibility is restricted, as Vedic upāsanā is traditionally restricted, or whether it extends more widely.
-
-The opening kārikā gives the framework:
-
-**Sanskrit mūlam [reading restored from the printed Maṇipravāḷa transcription]:**
-
-> अर्थित्वेन समर्थता त्रिगतया सम्पिण्डिताधिक्रिया ।  
-> सा चाष्टाङ्गषडङ्गयोगनियतावस्था व्यवस्थापिता ।  
-> श्रौती सर्वशरण्यता भगवतः स्मृत्यापि सत्यापिता ।  
-> सत्यादिष्विव नैगमेष्वधिकृतिः सर्वास्पदे सत्पथे ॥ २४ ॥
-
-**Translation:** Eligibility is formed by desire for the fruit together with a threefold competence. Its determinate forms are established as the eight-limbed discipline [in the path of bhakti] and the six-limbed discipline [in prapatti]. The Lord's being the refuge of all is taught by śruti and confirmed also by smṛti. Therefore, just as Vedic requirements such as truthfulness are applicable wherever their occasion occurs, eligibility for this excellent path extends to all who stand in need of it.
-
-The commentary explains that ordinary *adhikāra* depends on two things: **arthitva**, the desire for the fruit, and **sāmarthya**, the ability to undertake the means. Sāmarthya itself is threefold: knowledge of what śāstra actually teaches concerning the act; capacity to perform it accordingly; and possession of the qualifications—such as the requisite status, qualities, and conduct—which śāstra recognizes for that particular discipline.
-
-In bhakti-yoga the discipline is regulated by its eight limbs—yama, niyama, āsana, prāṇāyāma, pratyāhāra, dhāraṇā, dhyāna, and samādhi. In prapatti the relevant structure is the sixfold one: resolve to do what is favorable, avoidance of what is hostile, great confidence, choosing the Lord as protector, kārpaṇya, and self-offering. The precise treatment of those limbs will come later.
-
-**Why prapatti is open to all qualified seekers**
-
-Bhakti-yoga, being a Vedic Brahma-vidyā in the technical sense, is treated in the source as having the traditional restrictions discussed in the *Apaśūdrādhikaraṇa*. The commentary cites the *Brahma-sūtra*:
-
-**Sanskrit mūlam — *Brahma-sūtra* 1.3.34 [traditional numbering may vary by edition]:**
-
-> शुगस्य तदनादरश्रवणात् तदाद्रवणात् सूच्यते हि ॥
-
-**Translation:** [The designation applied to Janaśruti] is indicated by hearing of his grief and his rushing [in distress], not by his social status.
-
-The point developed in the *Śrī-bhāṣya*, as summarized here, is that a Śūdra in the technical varṇa sense is not thereby being admitted to Vedic Brahma-vidyā through that episode. Janaśruti is independently known to be a Kṣatriya; the word *śūdra* addressed to him is explained contextually from his grief. Since Vedic study and the rites preparatory to that study are not available to everyone under the source's traditional scheme, the Vedic upāsanā based upon them is likewise restricted.
-
-Yet, the commentary immediately adds, this creates no deprivation with respect to mokṣa: **prapatti grants the same final fruit more easily and quickly**. Thus women, Śūdras, and members of the twice-born classes who lack the capacity for bhakti-yoga can rely on the easier means. Prapatti is accordingly presented as a path suited to all who possess its own internal qualifications.
-
-The decisive theological reason is the Lord's **sarva-śaraṇyatā**, His being the refuge of all. This is taught by śruti and confirmed by smṛti.
-
-**Sanskrit mūlam — śruti citation:**
-
-> सर्वस्य शरणं सुहृत् ।
-
-**Translation:** He is the refuge and friend of all.
-
-Vibhīṣaṇa's appeal to Rāma is recalled as smṛti evidence that Rāma is the refuge of every being. Above all, Rāma's own vow is quoted:
-
-**Sanskrit mūlam — *Vālmīki-rāmāyaṇa*, Yuddha-kāṇḍa 18.33:**
-
-> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
-> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
-
-**Translation:** To one who has come for refuge even once and who pleads, “I am Yours,” I grant fearlessness from all beings. This is My vow.
-
-The commentary reads this vow as an explicit confirmation of the śruti's description of the Lord as the universal refuge and friend.
-
-The *Ahirbudhnya-saṃhitā* is again cited, now with its concluding assertion:
-
-**Sanskrit mūlam — *Ahirbudhnya-saṃhitā* 37.25 ff. [reading restored]:**
-
-> यद्येन कामकामेन न साध्यं साधनान्तरैः ।  
-> मुमुक्षुणा यत् सांख्येन न योगेन न भक्तितः ।  
-> तेन तेनाप्यते तत्तन्न्यासेनैव महामुने ।  
-> परमात्मा च तेनैव प्राप्यते पुरुषोत्तमः ॥
-
-**Translation:** Whatever a seeker of a desired end cannot accomplish through other means, and whatever a seeker of liberation cannot reach through Sāṅkhya, Yoga, or bhakti, that very thing is attained by that person through nyāsa alone, O great sage; and through that very nyāsa the Supreme Self, the Puruṣottama, is attained.
-
-If one objects that prapatti is also taught in Vedic revelation and therefore should carry the same social restriction as Vedic upāsanā, the commentary answers by analogy. Commands such as **“satyam vada”**—“speak truth”—are Vedic commands, yet their ethical requirement is not confined to the three twice-born classes. In the same manner, the declaration that the Lord is the refuge of all must be applied to all and cannot coherently mean that He is the refuge only of some but not of others. The surrender prescribed toward that universal Protector is therefore not restricted merely because śruti also teaches it.
-
-**What one entering nyāsa-vidyā must know**
-
-A person who, desiring the promised fruit, has become **free of reliance upon other means** and enters nyāsa-vidyā must understand the special eligibility for this vidyā and the other matters connected with it.
-
-The term *nyāsa* is explained in two closely related ways: placing one's self at the feet of Śrī's Lord, and placing upon Him the burden of one's protection in the confidence that He alone will protect. The second explanation is especially appropriate because this surrender is commonly called **bhara-nyāsa**, depositing the burden. Calling it a *vidyā* also makes clear that prapatti, like upāsanā, is fundamentally a cognition or knowledge-act, though it may receive verbal and bodily expression.
-
-The aspirant must therefore know: the special qualifications required for prapatti; the accessories and supporting dispositions that belong to it, which will be treated in the next adhikāra; and the proper complete mode of its performance, which will be explained thereafter. These matters must be learned not from arbitrary opinion but from reliable pramāṇa and the true sampradāya, especially because divergent interpretations circulate concerning them.
-
-The necessity of such knowledge is expressed by the maxim:
-
-**Sanskrit mūlam:**
-
-> प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते ।
-
-**Translation:** Without a purpose in view, not even a dull-witted person undertakes an action.
-
-One cannot deliberately enter a means without knowing its promised fruit; and even after knowing the fruit, one must know what the means is and whether one possesses the ability to undertake it. Hence knowledge concerning eligibility is itself necessary to intelligent performance.
-
-**The general nature of adhikāra**
-
-In general, eligibility for a means consists of two factors: **desire for the fruit** and **capacity for the means**. Merely desiring a result without the capacity to perform its means does not establish eligibility; nor does possession of the resources without desire for the result. The commentary gives the simple analogy of building a house: one must both wish to build and possess the necessary resources and ability. Either one without the other is insufficient.
-
-The capacity (*sāmarthya*) relevant to a śāstric means has three aspects:
-
-1. knowing the śāstric teaching concerning that means and its limbs;
-2. being able to act in conformity with what has been understood; and
-3. possessing the status, qualities, conduct, and other qualifications recognized by śāstra for that particular practice.
-
-This is the general definition applicable before the special features of prapatti are introduced.
-
-**Eligibility for independent prapatti exists beforehand**
-
-The commentary next distinguishes independent prapatti from a practice whose eligibility arises only after a long preparatory sequence. In bhakti-yoga, entry into the higher upāsanā is reached after prior disciplines have brought the aspirant to the required state. But for **svatantra-prapatti**, eligibility need not await such maturation. When the specific conditions of surrender are present, its eligibility is already established.
-
-A further distinction is made between **fruit** and **means**. The fruit is what, as the aspirant's desired end, becomes attainable; it is not produced merely because a command orders one to desire it. The upāya, on the other hand, is the action or knowledge-act enjoined for the sake of that end. Thus the fruit is desired, while the means is prescribed.
-
-**The special eligibility for prapatti**
-
-The seeker of mokṣa who takes **independent prapatti** as the special means shares certain knowledge with the upāsaka: scripturally generated understanding of the relationship between self and Lord, the self's dependence, the Lord's protectorship, and the nature of the goal. What specifically distinguishes the independent prapanna's eligibility, however, is **ākiñcanya** and **ananyagati-tva**.
-
-The source defines them succinctly:
-
-- **Ākiñcanya** is the absence of capacity to adopt another independent upāya.
-- **Ananyagati-tva** is turning away from other goals and, correspondingly, from any other supposed protector or refuge.
-
-The word *gati* can indicate the end that is reached; on that derivation, *ananyagati* means that no result other than mokṣa is sought. It can also indicate the one to whom one goes as refuge; in that sense it means that no protector other than Śrīman Nārāyaṇa is accepted. Both meanings are important. The word should not simply be made synonymous with another sādhya-upāya, because then ākiñcanya and ananyagati-tva would collapse into the same idea.
-
-This special ākiñcanya and ananyagati-tva are required of **independent** prapatti. The prapatti that functions merely as an auxiliary within bhakti-yoga does not stand in precisely the same relation to these conditions, because the aspirant is still pursuing bhakti-yoga itself as the prescribed direct discipline and may have to experience the fruit of prārabdha while that practice continues.
-
-**Turning away from other goals entails turning away from other refuges**
-
-If one asks whether ananyagati-tva requires only disinterest in non-mokṣa fruits, or also refusal to take other deities as the saving refuge, the commentary says that both are necessary, and that the latter follows naturally from the former. If the independent prapanna has no desire even for the limited fruits that other deities are understood to grant, and if mokṣa itself is grantable only by Śrīman Nārāyaṇa, what reason could remain to approach another deity as the saving refuge?
-
-A Mahābhārata verse is cited:
-
-**Sanskrit mūlam — *Mahābhārata*, Śānti-parvan 350.36 [reading restored from the source transcription]:**
-
-> ब्रह्माणं शितिकण्ठं च याश्चान्या देवताः स्मृताः ।  
-> प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम् ॥
-
-**Translation:** Those who have awakened to discriminating knowledge do not resort to Brahmā, the blue-throated one, or the other deities spoken of, because the fruit obtained from them is limited.
-
-The point is not that those deities are denied their ordained cosmic offices, but that the mumukṣu who seeks the unlimited final end does not take a giver of limited fruits as the ultimate saving refuge. This prepares for the source's following collection of śruti, smṛti, itihāsa, and purāṇa statements concerning Nārāyaṇa's unique status as the final refuge.
-
-**Scriptural dossier on Nārāyaṇa as the final refuge**
-
-At this point the Kannada commentary inserts a dense series of quotations to reinforce the preceding claim: the mumukṣu seeks Śrīman Nārāyaṇa as the final saving refuge because He is presented as the source, inner ruler, support, and ultimate Lord even of Brahmā, Rudra, and the other deities. Several letters in the old print are blurred; where a verse is identifiable from the cited work or from its clearer occurrence elsewhere in the tradition, the mūlam has been restored and marked accordingly.
-
-**Sanskrit mūlam — source fragment [damaged in the scan]:**
-
-> … सर्वेश्वरं हरिम् ।
-
-**Translation:** Apart from Hari, the Lord of all, no other has independent power to grant the final protection intended here.
-
-**Sanskrit mūlam:**
-
-> न विष्णोः परमो देवो विद्यते नृपसत्तम ।
-
-**Translation:** O best of kings, there is no deity higher than Viṣṇu.
-
-**Sanskrit mūlam — Upaniṣadic citation:**
-
-> एको ह वै नारायण आसीत् न ब्रह्मा नेशानः ।
-
-**Translation:** In the beginning Nārāyaṇa alone existed—neither Brahmā nor Īśāna.
-
-**Sanskrit mūlam:**
-
-> नारायणः परं ब्रह्म तत्त्वं नारायणः परः ।  
-> नारायणः परो ज्योतिरात्मा नारायणः परः ॥
-
-**Translation:** Nārāyaṇa is the Supreme Brahman; Nārāyaṇa is the supreme reality. Nārāyaṇa is the supreme light; Nārāyaṇa is the supreme Self.
-
-**Sanskrit mūlam — *Nārāyaṇa-sūkta*:**
-
-> यच्च किंचिज्जगत्सर्वं दृश्यते श्रूयतेऽपि वा ।  
-> अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः ॥
-
-**Translation:** Whatever exists in this entire universe, whether seen or heard—Nārāyaṇa stands pervading all of it, within and without.
-
-**Sanskrit mūlam — *Viṣṇu-purāṇa* 1.1.31:**
-
-> विष्णोः सकाशादुद्भूतं जगत्तत्रैव च स्थितम् ।  
-> स्थितिसंयमकर्ताऽसौ जगतोऽस्य जगच्च सः ॥
-
-**Translation:** The universe arose from Viṣṇu and abides in Him alone. He is the maker of its continuance and withdrawal, and this universe too is dependent upon Him.
-
-**Sanskrit mūlam — *Viṣṇu-purāṇa* 4.1.85:**
-
-> यस्य प्रसादादहमच्युतस्य भूतः प्रजासृष्टिकरोऽन्तकारी ।  
-> क्रोधाच्च रुद्रः स्थितिहेतुभूतो यस्माच्च मध्ये पुरुषः परस्मात् ॥
-
-**Translation:** By the grace of that Acyuta I became the creator of beings and the agent connected with their production; Rudra arose in relation to His wrath, while the Supreme Person stands as the ground of their continuance. [The commentary cites the verse to show the derivative offices of Brahmā and Rudra.]
-
-**Sanskrit mūlam — *Viṣṇu-purāṇa* 6.4.40:**
-
-> परमात्मा च सर्वेषामाधारः परमेश्वरः ।  
-> विष्णुनामा स वेदेषु वेदान्तेषु च गीयते ॥
-
-**Translation:** The Supreme Self, the support of all and the Supreme Lord, is sung in the Vedas and Vedāntas by the name Viṣṇu.
-
-**Sanskrit mūlam — *Mahābhārata*, Śānti-parvan [reading securely identifiable]:**
-
-> चिन्तयन्तो हि यं नित्यं ब्रह्मेशानादयः प्रभुम् ।  
-> निश्चयं नाधिगच्छन्ति तमस्मि शरणं गतः ॥
-
-**Translation:** Brahmā, Īśāna, and the others constantly contemplate that Lord, yet do not reach the limit of His nature; to Him I have gone for refuge.
-
-**Sanskrit mūlam:**
-
-> आद्यो नारायणो देवस्तस्माद् ब्रह्मा ततो भवः ।
-
-**Translation:** The primal deity is Nārāyaṇa; from Him came Brahmā, and thereafter Bhava.
-
-**Sanskrit mūlam — *Varāha-purāṇa* [restored from the cited passage]:**
-
-> परो नारायणो देवस्तस्माज्जातश्चतुर्मुखः ।  
-> तस्माद् रुद्रोऽभवद् देवि स च सर्वज्ञतां गतः ॥
-
-**Translation:** Nārāyaṇa is the Supreme Deity; from Him the four-faced Brahmā was born. From Brahmā arose Rudra, O Goddess, and he attained great knowledge.
-
-**Sanskrit mūlam [as printed in the source tradition]:**
-
-> यदेतत्परमं ब्रह्म वेदवेदेषु गीयते ।  
-> स देवः पुण्डरीकाक्षः स्वयं नारायणः परः ॥
-
-**Translation:** That which is sung in the Vedas as the Supreme Brahman is the lotus-eyed Lord Himself, the Supreme Nārāyaṇa.
-
-**Sanskrit mūlam — *Harivaṃśa* [reading restored]:**
-
-> क इति ब्रह्मणो नाम ईशोऽहं सर्वदेहिनाम् ।  
-> आवां तवाङ्गसम्भूतौ तस्मात् केशवनामवान् ॥
-
-**Translation:** “Ka” is a name of Brahmā, and I am Īśa among embodied beings. We two arose from Your limbs; therefore You bear the name Keśava.
-
-**Sanskrit mūlam:**
-
-> परं हि पुण्डरीकाक्षान्न भूतं न भविष्यति ।  
-> न विष्णोः परमो देवो विद्यते नृपसत्तम ॥
-
-**Translation:** Nothing higher than the lotus-eyed Lord has existed or will exist. O best of kings, there is no deity higher than Viṣṇu.
-
-**Sanskrit mūlam:**
-
-> न दैवं केशवात्परम् ।
-
-**Translation:** There is no divinity higher than Keśava.
-
-**Sanskrit mūlam [final maxim in the printed series]:**
-
-> वेदशास्त्रात्परं नास्ति न देवः केशवात्परः ।
-
-**Translation:** There is no authority higher than Vedic śāstra and no deity higher than Keśava.
-
-[**Textual note:** The printed pages contain a few additional badly blurred fragments within this same dossier. I have retained every securely identifiable quotation in Devanāgarī and have not manufactured complete Sanskrit for fragments whose wording cannot be recovered with confidence. Their stated doctrinal force in the Kannada commentary is uniform: Śrīman Nārāyaṇa is the inner Self and support of Brahmā, Rudra, and all beings; He is the ultimate object of worship and final refuge for the mumukṣu.]
-
-**The prapanna whose desire for mokṣa is not maximally urgent**
-
-A further qualification is introduced. Independent prapannas are not all identical in the degree of urgency with which they desire the final release. One may perform prapatti for mokṣa while still wishing that the present body continue for some time, or while accepting other harmless goods connected with the continuation of embodied life. In such a case mokṣa is not denied, but its occurrence is deferred in accordance with those remaining desired ends.
-
-Thus the source distinguishes the intensely urgent aspirant, who regards even continued embodied existence as intolerable and seeks release at the end of the present body, from the **dṛpta** prapanna, who is not so impatient. The latter does not desire a new saṃsāric birth; rather, the delay concerns the continuation of the present life according to the measure of the relevant prārabdha and the limited goods that he is willing to receive within it.
-
-This does not destroy his status as a prapanna, provided he is not attached to those lesser fruits as independent ultimate aims. He accepts what the Lord has allotted through prārabdha without turning them into rival goals. Mokṣa remains his final end, and no rebirth is thereby implied.
-
-**The causes of ākiñcanya and ananyagati-tva**
-
-The text now identifies what gives rise to these two distinctive qualifications. The source says that the aspirant's **ignorance of, or incapacity for, other demanding upāyas** is a principal cause of ākiñcanya; and **inability to tolerate delay in attaining the fruit** is a principal cause of ananyagati-tva and of turning away from lesser goals. The two causal factors may overlap: incapacity for other disciplines and intense impatience for liberation together strengthen the conviction that there is no practicable independent means other than surrender.
-
-The resolve to depend upon Bhagavān alone is supported by a Mahābhārata image:
-
-**Sanskrit mūlam — *Mahābhārata*, Udyoga-parvan 26.29 [reading as cited]:**
-
-> यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः ।  
-> धातुरेवं वशं यान्ति सर्वभूतानि भारत ॥
-
-**Translation:** As the tips of grasses come under the power of a mighty wind, so, O Bhārata, all beings come under the power of the Creator.
-
-The aspirant therefore recognizes a dependence upon the Lord that is common to oneself and all beings. Joined to disinterest in other fruits, this recognition produces the determination to seek no other saving refuge.
-
-**Completion of the Prapatti-yogyādhikāra**
-
-**Turning away from other refuges**
-
-The discussion now clarifies the causal basis of *śaraṇyāntara-vaimukhya*, the refusal to regard any other being as one’s saving refuge. The inability to endure delay is a cause of turning away from other desired ends, because one who is willing to wait has not yet fully abandoned secondary aims. In this sense impatience for the final fruit reinforces both *ākiñcanya* and *ananyagati-tva*. Likewise ignorance of, or incapacity for, the more difficult alternative disciplines can function as a cause of both. The wording of the preceding sentence may therefore be construed either distributively—one cause corresponding primarily to one qualification—or jointly, both causes contributing to both qualifications.
-
-The text then explains that withdrawal from other possible protectors rests upon two determinations: first, the conviction that oneself and all other finite beings are equally dependent upon Bhagavān; second, indifference to every result other than the supreme result.
-
-**Sanskrit mūlam — *Mahābhārata*, Udyoga-parvan [as cited]:**
-
-> यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः ।  
-> धातुरेवं वशं यान्ति सर्वभूतानि भारत ॥
-
-**Translation:** As the tips of grasses come under the control of a mighty wind, so, O Bhārata, all beings come under the control of the Creator.
-
-Thus Brahmā, Rudra, Indra, and the other deities, however elevated their cosmic offices, are themselves dependent beings. In their essential status they are not independent saviors standing outside the Lord’s rule. They too remain within the class of souls until liberation. Therefore one who seeks unsurpassed mokṣa cannot reasonably regard them as the final refuge. The second ground is that mokṣa alone is desired, and the power to grant that final release belongs properly to Śrīyaḥpati. Resort to another deity is therefore pointless for the mumukṣu. From these two reflections arises *śaraṇyāntara-vaimukhya*.
-
-**Scriptural authorities for ākiñcanya and ananyagati-tva**
-
-The commentator now gathers authorities showing that the special qualifications of the prapatti-adhikārin are precisely *ākiñcanya* and *ananyagati-tva*.
-
-**1. The crow episode in the *Rāmāyaṇa***
-
-The first authority is from the *Sundara-kāṇḍa*, in Sītā’s account of the crow-demon. Abandoned even by those who might have been expected to protect him, and unable to find refuge anywhere in the three worlds from Rāma’s missile, he finally came back to Rāma alone.
-
-**Sanskrit mūlam — *Rāmāyaṇa*, Sundara-kāṇḍa [restored from the cited reading]:**
-
-> स पित्रा च परित्यक्तः सुरैश्च समहर्षिभिः ।  
-> त्रीन् लोकान् सम्परिक्रम्य तमेव शरणं गतः ॥
-
-**Translation:** Abandoned by his own father and by the gods together with the great seers, having wandered through the three worlds, he went to Him alone for refuge.
-
-The abandonment by every other possible protector displays *ākiñcanya*; “he went to Him alone for refuge” displays *ananyagati-tva*.
-
-**2. *Ahirbudhnya-saṃhitā***
-
-**Sanskrit mūlam [reading represented by the source]:**
-
-> अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः ।
-
-**Translation:** I am an abode of offences; I possess nothing [as a saving means] and have no other refuge.
-
-Here too the two qualifications are expressed together: absence of another adequate means and absence of another saving resort.
-
-**3. Āḷavandār’s *Stotra-ratna*, verse 22**
-
-**Sanskrit mūlam:**
-
-> न धर्मनिष्ठोऽस्मि न चात्मवेदी  
-> न भक्तिमांस्त्वच्चरणारविन्दे ।  
-> अकिञ्चनोऽनन्यगतिः शरण्य  
-> त्वत्पादमूलं शरणं प्रपद्ये ॥
-
-**Translation:** I am not established in dharma, nor am I a knower of the self; I do not possess devotion to Your lotus feet. Having nothing, having no other refuge, O Refuge of all, I take refuge at the base of Your feet.
-
-The first half declares lack of the qualifications for other paths; the second explicitly declares *ākiñcanya* and *ananyagati-tva* and then performs surrender. This is a foundational authority of the tradition.
-
-**4. Śrī Rāmānuja’s prose of surrender**
-
-The commentary next cites the prose prayer of the Bhāṣyakāra. The aspirant surveys the endless future and, even after reflection, sees no other way capable of crossing saṃsāra.
-
-**Sanskrit mūlam [reconstructed from the cited prose]:**
-
-> अनागतानन्तकालसमीक्षयाप्यदृष्टसन्तारोपायः ...
-
-**Translation:** Even when I contemplate the endless time yet to come, I see no other means of crossing [this saṃsāra].
-
-The same passage proceeds to the Lord who is the refuge of the entire multitude of beings and culminates in surrender to the lotus feet of Śrīman Nārāyaṇa. The text also recalls the confession “I know no other course.” Thus both *ākiñcanya* and *ananyagati-tva* are again present.
-
-**5. The *Vaikuṇṭha-gadya***
-
-The next authority is the declaration that even over thousands upon thousands of crores of kalpas there is no means for attaining the desired service other than surrender at the divine pair of lotus feet.
-
-**Sanskrit mūlam [as cited/reconstructed]:**
-
-> तत्पादाम्बुजद्वयप्रपत्तेरन्यन्न मे कल्पकोटिसहस्रेणापि साधनमस्ति इति मन्वानः ...
-
-**Translation:** Reflecting thus: “Other than surrender to that pair of lotus feet, there is for me no means, even in thousands of crores of kalpas ...”
-
-This explicitly teaches *ākiñcanya*.
-
-**6. Nammāḻvār**
-
-The commentary then cites *Tiruvāymoḻi* 6.10.10 and takes the phrase “I, Your servant, have no other refuge” as another expression of the same qualification.
-
-**Tamil mūlam — *Tiruvāymoḻi* 6.10.10 [quoted phrase]:**
-
-> புகலொன்றில்லா அடியேன் ...
-
-**Translation:** I, Your servant, have no other refuge ...
-
-The words “no other refuge” teach *ākiñcanya*, while the self-identification as His servant and exclusive turning toward Him expresses *ananyagati-tva*. The commentator concludes that both scripture and the inherited conduct of the elders establish these qualifications.
-
-**Who is eligible for bhakti-yoga, and who for independent prapatti?**
-
-The text now distinguishes the conditions required for bhakti-yoga and the conditions whose absence gives rise to eligibility for independent prapatti. Four factors are relevant to eligibility for bhakti-yoga:
-
-1. **Capacity** to perform the demanding discipline of bhakti-yoga and its auxiliaries.
-2. **Knowledge** of the nature and procedure of that discipline.
-3. **Scriptural eligibility** according to the traditional varṇa-based restrictions governing that upāsanā-path.
-4. **Ability to tolerate delay** in the attainment of mokṣa.
-
-If all four are present together, one possesses the full competence required for the bhakti-path. If one or more are absent, the aspirant may instead become eligible for independent prapatti. The absence of capacity produces practical *ākiñcanya*; absence of the required knowledge does the same; exclusion by the relevant scriptural qualification removes access to the other path; and inability to endure delay makes the long course of bhakti-yoga unsuitable.
-
-The text stresses that these absences are not misfortune in the ultimate sense. By divine ordering they can become the very occasion for entry into the lighter and more direct means of surrender.
-
-**The concluding kārikā**
-
-The entire discussion is gathered into the concluding verse of the adhikāra.
-
-**Sanskrit mūlam [restored from the printed kārikā]:**
-
-> भक्त्यादौ शक्त्यभावः प्रमितिरहितता शास्त्रतोऽप्युदासः  
-> कालक्षेपाक्षमत्वं त्विति नियतिवशात् चतुर्भिः ।  
-> एकद्वित्रादियोगव्यतिभिदुरनिजाधिक्रियाः सन्तः  
-> श्रीशं स्वतन्त्रप्रपदनविधिना मुक्तये निःशङ्कमाश्रयन्ते ॥
-
-[**Textual note:** The old print is damaged in the first two pādas. The reading above follows the sense explicitly supplied by the Kannada commentary: incapacity, lack of knowledge, scriptural exclusion, and inability to tolerate delay, arising under divine ordering; and, in the second half, persons distinguished by combinations of one, two, three, or four of these factors resort independently to Śrīśa through prapatti for liberation.]
-
-**Translation:** Because, under divine ordering, there may be incapacity for bhakti and the other disciplines, lack of the knowledge required for them, scriptural ineligibility, and inability to endure delay, virtuous persons whose particular eligibility is distinguished by combinations of one, two, three, or four of these conditions resort without doubt to Śrīśa, through the ordinance of independent prapatti, for liberation.
-
-The Kannada commentary explains the combinatorics. Taking the four disqualifying conditions as 1, 2, 3, and 4: there are four persons characterized by a single condition; six by combinations of two; four by combinations of three; and one by all four. Thus there are fifteen possible classes. All fifteen may have recourse to independent prapatti.
-
-The words **“Śrīśam”** are deliberate. Surrender is directed to Śrīman Nārāyaṇa, the Lord inseparably united with Śrī. The tradition therefore understands the saving refuge in the form of the divine couple, as made explicit by the meaning of the Dvaya-mantra. Śrī Rāmānuja himself, in the surrender prose, first seeks the mediating grace of Śrī and then surrenders to Nārāyaṇa.
-
-Bhakti-yoga requires the complete conjunction of its necessary competences. Prapatti, however, is precisely the refuge of those for whom one or more of those competences are lacking. Even eminent former teachers who possessed learning, discipline, and social eligibility nevertheless resorted to prapatti because they would not tolerate delay. Such aspirants approach with the *mahā-viśvāsa* indicated by the expression “without doubt.”
-
-The apparent defects of incapacity or exclusion therefore need not signify spiritual ill-fortune. Just as Vyāsa is remembered as declaring the extraordinary fortune of women, Śūdras, and others for whom another path is inaccessible, so here the very absence of the demanding qualifications for bhakti becomes the occasion for obtaining the lighter saving means. The Lord, accepting whatever auspicious disposition has matured in them, brings them to *bhara-nyāsa* and grants liberation.
 
 **Colophon**
 
@@ -4492,367 +5046,6 @@ The last printed page advertises works available from the publisher. It includes
 </details>
 
 <details><summary>विजय-राघवः (GPT 6 Sol. (हिन्दी))</summary>
-
-**प्रपत्तियोग्याधिकार — प्रपत्ति के अधिकार का निरूपण**
-
-**श्रीमते निगमान्तमहादेशिकाय नमः।**
-
-उपायों का विभाग कर और प्रपत्ति को प्रत्यक्ष तथा सुलभ उपाय के रूप में स्थापित करने के पश्चात् अब ग्रन्थ यह विचार करता है कि **प्रपत्ति का अधिकारी कौन है**, उस अधिकार का स्वरूप क्या है, और न्यासविद्या में प्रवेश करने वाले व्यक्ति को किन अन्य बातों का ज्ञान होना चाहिए।
-
-**प्रपत्तियोग्याधिकार का आरम्भिक सिद्धान्त**
-
-पिछले अधिकार में यह सिद्ध किया गया कि साध्योपायों के भिन्न-भिन्न रूप हैं, प्रपत्ति किसी अन्य साधन के द्वारा भी कार्य कर सकती है और प्रत्यक्ष भी, उक्तिनिष्ठा तथा आचार्यनिष्ठा भी पात्रता के अनुसार मान्य रूप हैं, और प्रपत्ति में विशेष व्यवहारिक महिमा है। अब यह अधिकार पूछता है कि क्या इसका अधिकार वैदिक उपासना की भाँति सीमित है, अथवा इसका क्षेत्र अधिक व्यापक है।
-
-आरम्भिक कारिका रूपरेखा प्रस्तुत करती है:
-
-**संस्कृत मूल [मुद्रित मणिप्रवाळ लिप्यन्तरण से पाठ पुनर्स्थापित]:**
-
-> अर्थित्वेन समर्थता त्रिगतया सम्पिण्डिताधिक्रिया ।  
-> सा चाष्टाङ्गषडङ्गयोगनियतावस्था व्यवस्थापिता ।  
-> श्रौती सर्वशरण्यता भगवतः स्मृत्यापि सत्यापिता ।  
-> सत्यादिष्विव नैगमेष्वधिकृतिः सर्वास्पदे सत्पथे ॥ २४ ॥
-
-**हिन्दी अनुवाद:** फल की अभिलाषा और त्रिविध सामर्थ्य के संयोग से अधिकार बनता है। उसकी नियत अवस्थाएँ भक्तिमार्ग में अष्टाङ्गयोग और प्रपत्तिमार्ग में षडङ्गयोग के रूप में स्थापित हैं। भगवान् का सर्वशरण्यत्व श्रुति से प्रतिपादित और स्मृति से भी सत्यापित है। अतः जैसे वेद में कहे सत्य आदि धर्म जहाँ-जहाँ प्रसङ्ग हो वहाँ सबके लिए लागू होते हैं, वैसे ही यह श्रेष्ठ शरणागति-पथ भी उसके अधिकारी सभी जनों के लिए उपलब्ध है।
-
-व्याख्या कहती है कि सामान्य *अधिकार* के दो अंग हैं—**अर्थित्व**, अर्थात् फल की इच्छा, और **सामर्थ्य**, अर्थात् उपाय का अनुष्ठान करने की क्षमता। सामर्थ्य स्वयं त्रिविध है: शास्त्र में कही क्रिया और उसके अंगों का यथार्थ ज्ञान; उसे उसी प्रकार करने की शक्ति; और उस विशेष अनुशासन के लिए शास्त्र द्वारा स्वीकार की गई जाति, गुण, आचार आदि योग्यता।
-
-भक्तियोग में यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि—ये आठ अंग नियत हैं। प्रपत्ति में अनुकूल्यसंकल्प, प्रतिकूल्यवर्जन, महाविश्वास, गोप्तृत्ववरण, कार्पण्य और आत्मनिक्षेप—ये छः अंग बताए जाते हैं। इनका विस्तृत निरूपण आगे होगा।
-
-**प्रपत्ति सभी योग्य मुमुक्षुओं के लिए क्यों उपलब्ध है**
-
-स्रोत के पारम्परिक शास्त्रीय दृष्टिकोण में भक्तियोग एक वैदिक ब्रह्मविद्या होने के कारण *अपशूद्राधिकरण* में विवेचित अधिकार-सीमाओं के अधीन है। इस प्रसङ्ग में *ब्रह्मसूत्र* का सूत्र उद्धृत है:
-
-**संस्कृत मूल — *ब्रह्मसूत्र* 1.3.34 [संस्करणानुसार क्रमाङ्क में भेद सम्भव]:**
-
-> शुगस्य तदनादरश्रवणात् तदाद्रवणात् सूच्यते हि ॥
-
-**हिन्दी अनुवाद:** [जानश्रुति के लिए प्रयुक्त पद] उसके शोक और व्याकुल होकर दौड़ने से सूचित है, उसकी सामाजिक जाति से नहीं।
-
-यहाँ *श्रीभाष्य* का आशय इस प्रकार दिया गया है कि जानश्रुति को अन्य प्रमाण से क्षत्रिय जाना जाता है; अतः उसके लिए प्रयुक्त “शूद्र” शब्द को शोकजनित अवस्था से समझा जाता है, न कि उस प्रसङ्ग द्वारा वैदिक ब्रह्मविद्या का सामान्य अधिकार स्थापित किया जाता है। स्रोत की पारम्परिक व्यवस्था में जिनके लिए वेदाध्ययन और उसकी पूर्ववर्ती विधियाँ उपलब्ध नहीं, उनके लिए उसी पर आधारित वैदिक उपासना भी उपलब्ध नहीं मानी गई।
-
-किन्तु व्याख्या तुरन्त जोड़ती है कि इससे मोक्ष के विषय में कोई न्यूनता नहीं होती, क्योंकि **प्रपत्ति उसी परम फल को अधिक सरल और शीघ्र रूप से देती है**। अतः स्त्रियाँ, शूद्र और वे त्रैवर्णिक जो भक्तियोग के कठिन अनुशासन में असमर्थ हैं, इस सुगम उपाय का आश्रय ले सकते हैं। प्रपत्ति अपने आन्तरिक योग्यताधर्म रखने वाले सभी व्यक्तियों के लिए उपयुक्त मार्ग है।
-
-इसका प्रमुख तात्त्विक आधार भगवान् का **सर्वशरण्यत्व** है—वे सबके शरण हैं। यह श्रुति से प्रतिपादित और स्मृति से पुष्ट है।
-
-**संस्कृत मूल — श्रुति-वचन:**
-
-> सर्वस्य शरणं सुहृत् ।
-
-**हिन्दी अनुवाद:** वह सबका शरण और सुहृद् है।
-
-विभीषण का श्रीराम के प्रति आश्रय इसी सर्वशरण्यत्व का स्मृति-प्रमाण माना गया है। विशेषतः श्रीराम की प्रतिज्ञा उद्धृत है:
-
-**संस्कृत मूल — *वाल्मीकि-रामायण*, युद्धकाण्ड 18.33:**
-
-> सकृदेव प्रपन्नाय तवास्मीति च याचते ।  
-> अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम ॥
-
-**हिन्दी अनुवाद:** जो एक बार भी मेरी शरण आकर “मैं आपका हूँ” कहकर याचना करता है, उसे मैं सभी प्राणियों से अभय देता हूँ। यह मेरा व्रत है।
-
-व्याख्या इस प्रतिज्ञा को श्रुति के “सबके शरण और सुहृद्” कथन की प्रत्यक्ष पुष्टि मानती है।
-
-*अहिर्बुध्न्यसंहिता* का प्रमाण फिर उद्धृत है, इस बार उसके अन्तिम निष्कर्ष सहित:
-
-**संस्कृत मूल — *अहिर्बुध्न्यसंहिता* 37.25 आदि [पाठ पुनर्स्थापित]:**
-
-> यद्येन कामकामेन न साध्यं साधनान्तरैः ।  
-> मुमुक्षुणा यत् सांख्येन न योगेन न भक्तितः ।  
-> तेन तेनाप्यते तत्तन्न्यासेनैव महामुने ।  
-> परमात्मा च तेनैव प्राप्यते पुरुषोत्तमः ॥
-
-**हिन्दी अनुवाद:** जिस इच्छित फल को कोई व्यक्ति अन्य साधनों से सिद्ध नहीं कर पाता और जिस लक्ष्य को मुमुक्षु सांख्य, योग अथवा भक्ति से प्राप्त नहीं कर पाता, वह उस व्यक्ति द्वारा न्यास से ही प्राप्त होता है, हे महामुने; और उसी न्यास से पुरुषोत्तम परमात्मा भी प्राप्त होते हैं।
-
-यदि कहा जाए कि प्रपत्ति भी श्रुति में कही गई है, इसलिए उस पर भी वैदिक उपासना-जैसा सामाजिक अधिकार-नियम होना चाहिए, तो व्याख्या दृष्टान्त देती है। **“सत्यं वद”**—“सत्य बोलो”—जैसी आज्ञा वेद में है, पर सत्यवचन का धर्म केवल त्रैवर्णिकों तक सीमित नहीं माना जाता। उसी प्रकार “भगवान् सबके शरण हैं” का कथन सब पर लागू होना चाहिए; यह कहना असंगत होगा कि वे कुछ के ही रक्षक हैं और अन्य के नहीं। अतः सार्वभौम रक्षक के प्रति शरणागति केवल इस कारण सीमित नहीं हो जाती कि श्रुति भी उसका उपदेश करती है।
-
-**न्यासविद्या में प्रवेश करने वाले को क्या जानना चाहिए**
-
-जो व्यक्ति अभिमत फल की इच्छा रखता हुआ **अन्य उपायों की अपेक्षा से रहित** होकर न्यासविद्या में प्रवेश करता है, उसे इस विद्या का विशेष अधिकार और उससे सम्बन्धित अन्य विषय जानने चाहिए।
-
-*न्यास* का अर्थ दो निकटवर्ती प्रकारों से समझाया गया है—अपने आत्मा को श्रीपति के चरणों में रख देना, और अपनी रक्षा का भार इस विश्वास से उन्हीं पर रख देना कि वे अवश्य रक्षा करेंगे। दूसरा अर्थ विशेषतः उपयुक्त है, क्योंकि प्रपत्ति को सामान्यतः **भरन्यास** भी कहा जाता है—रक्षणभार का निक्षेप। इसे *विद्या* कहने से यह भी स्पष्ट होता है कि उपासना की भाँति प्रपत्ति मूलतः ज्ञानरूप है, यद्यपि वह वाणी और शरीर से भी प्रकट हो सकती है।
-
-अतः साधक को जानना चाहिए—प्रपत्ति के विशेष अधिकारधर्म; उसके परिकर और सहायकरूप अवस्थाएँ, जिनका अगले अधिकार में निरूपण होगा; और साङ्ग प्रपदन का सम्यक् अनुष्ठान, जिसका उसके बाद वर्णन होगा। इनके विषय में मतभेद पाए जाते हैं, इसलिए उन्हें मनमानी कल्पना से नहीं, प्रमाण और सत्सम्प्रदाय से यथार्थ रूप में समझना आवश्यक है।
-
-इस ज्ञान की आवश्यकता इस न्याय से बताई गई है:
-
-**संस्कृत मूल:**
-
-> प्रयोजनमनुद्दिश्य न मन्दोऽपि प्रवर्तते ।
-
-**हिन्दी अनुवाद:** किसी प्रयोजन को सामने रखे बिना मन्दबुद्धि व्यक्ति भी किसी क्रिया में प्रवृत्त नहीं होता।
-
-फल जाने बिना कोई जान-बूझकर उपाय ग्रहण नहीं कर सकता। फल जान लेने पर भी यह समझना आवश्यक है कि उपाय क्या है और उसके अनुष्ठान का सामर्थ्य अपने में है या नहीं। इसलिए अधिकारसम्बन्धी ज्ञान अनुष्ठान के लिए अनिवार्य है।
-
-**अधिकार का सामान्य स्वरूप**
-
-सामान्यतः किसी उपाय का अधिकार दो बातों से बनता है—**फल की इच्छा** और **उपाय का सामर्थ्य**। केवल फल की इच्छा हो पर साधन करने का सामर्थ्य न हो तो अधिकार पूर्ण नहीं; केवल साधन-सामग्री हो पर फल की इच्छा न हो, तब भी नहीं। व्याख्या घर बनाने का सरल दृष्टान्त देती है—मनुष्य को घर बनाने की इच्छा भी चाहिए और धन-सामग्री तथा क्षमता भी। इनमें से एक अकेला पर्याप्त नहीं।
-
-शास्त्रीय उपाय के लिए *सामर्थ्य* के तीन अंग हैं:
-
-1. उस उपाय और उसके अंगों के विषय में शास्त्रार्थ का ज्ञान;
-2. ज्ञात विधान के अनुसार उसे करने की क्षमता; और
-3. उस अनुष्ठान के लिए शास्त्रसम्मत जाति, गुण, आचार आदि योग्यता।
-
-प्रपत्ति के विशेष अधिकार की चर्चा से पहले यह सामान्य परिभाषा दी गई है।
-
-**स्वतन्त्र प्रपत्ति का अधिकार पूर्वसिद्ध है**
-
-अब स्वतन्त्र प्रपत्ति को उस साधना से अलग किया जाता है जिसकी योग्यता दीर्घ पूर्वसाधना के बाद उत्पन्न होती है। भक्तियोग में उच्च उपासना का प्रवेश पूर्ववर्ती साधनों की परिपक्वता के बाद प्राप्त होता है; पर **स्वतन्त्र प्रपत्ति** में ऐसा अनिवार्य नहीं। शरणागति की विशिष्ट पात्रताएँ उपस्थित होते ही उसका अधिकार पहले से सिद्ध है।
-
-इसके बाद **फल** और **उपाय** में भेद बताया गया है। फल साधक का अभिमत प्रयोजन है जो प्राप्त होने योग्य बनता है; केवल विधि की आज्ञा से मनुष्य को उसे चाहना नहीं पड़ता। उपाय उस फल के लिए शास्त्र द्वारा विहित साध्य क्रिया या ज्ञान है। अतः फल अभिलषित है, उपाय विहित है।
-
-**प्रपत्ति का विशेष अधिकार**
-
-जो मुमुक्षु **स्वतन्त्र प्रपत्ति** को विशेष मोक्षोपाय बनाता है, वह उपासक के साथ कुछ सामान्य ज्ञान साझा करता है—शास्त्रजन्य जीव-ईश्वर-सम्बन्धज्ञान, आत्मा का पारतन्त्र्य, भगवान् का रक्षकत्व और परमप्राप्य का स्वरूप। किन्तु स्वतन्त्र प्रपन्न के अधिकार को विशेष बनाने वाले दो धर्म हैं—**आकिञ्चन्य** और **अनन्यगतित्व**।
-
-स्रोत इनका संक्षिप्त लक्षण देता है:
-
-- **आकिञ्चन्य**—किसी अन्य स्वतन्त्र उपाय का अनुष्ठान करने का सामर्थ्य न होना।
-- **अनन्यगतित्व**—अन्य प्रयोजनों से विमुखता और उसी के साथ किसी अन्य कथित रक्षक या शरण से विमुखता।
-
-*गति* शब्द प्राप्तव्य फल के अर्थ में लिया जाए तो *अनन्यगति* का अर्थ है—मोक्ष के अतिरिक्त किसी फल की इच्छा न होना। *गति* शरण या प्राप्त कराने वाले के अर्थ में लिया जाए तो अभिप्राय है—श्रीमन्नारायण के अतिरिक्त किसी अन्य को परम रक्षक न मानना। दोनों अर्थ आवश्यक हैं। *गति* को केवल एक अन्य साध्योपाय का पर्याय मानने पर आकिञ्चन्य और अनन्यगतित्व का अर्थ एक ही हो जाएगा, इसलिए ऐसा नहीं करना चाहिए।
-
-यह विशेष आकिञ्चन्य और अनन्यगतित्व **स्वतन्त्र** प्रपत्ति में अपेक्षित हैं। भक्तियोग के अङ्गरूप प्रपत्ति में स्थिति बिल्कुल वही नहीं, क्योंकि वहाँ साधक स्वयं भक्तियोग को प्रत्यक्ष शास्त्रविहित साधन मानकर चला रहा है और उस दीर्घ साधना में प्रारब्धफल का अनुभव भी शेष रह सकता है।
-
-**अन्य प्रयोजनों से विमुखता अन्य शरणों से भी विमुख करती है**
-
-यदि पूछा जाए कि अनन्यगतित्व में केवल मोक्षेतर फलों से विरक्ति अपेक्षित है या अन्य देवताओं को परम रक्षक न मानना भी, तो व्याख्या कहती है कि दोनों अपेक्षित हैं और दूसरा पहले से स्वाभाविक रूप से सिद्ध होता है। यदि स्वतन्त्र प्रपन्न उन सीमित फलों को भी नहीं चाहता जिन्हें अन्य देवताओं द्वारा प्रदत्त माना गया है, और मोक्ष देने की परम सामर्थ्य केवल श्रीमन्नारायण की है, तो किसी अन्य देवता को परम शरण मानकर ग्रहण करने का कारण ही क्या रहेगा?
-
-इस प्रसङ्ग में महाभारत का वचन उद्धृत है:
-
-**संस्कृत मूल — *महाभारत*, शान्तिपर्व 350.36 [स्रोत-लिप्यन्तरण से पुनर्स्थापित]:**
-
-> ब्रह्माणं शितिकण्ठं च याश्चान्या देवताः स्मृताः ।  
-> प्रतिबुद्धा न सेवन्ते यस्मात् परिमितं फलम् ॥
-
-**हिन्दी अनुवाद:** विवेकज्ञान से जागृत मुमुक्षु ब्रह्मा, नीलकण्ठ तथा अन्य कही गई देवताओं को परम शरण बनाकर नहीं सेवते, क्योंकि उनसे प्राप्त फल सीमित है।
-
-यहाँ अन्य देवताओं के शास्त्रविहित लौकिक/दैवी पदों का निषेध अभिप्रेत नहीं; अभिप्राय केवल यह है कि अनन्त परमफल चाहने वाला मुमुक्षु सीमित फलदाता को परम मोक्षशरण नहीं मानता। आगे स्रोत इसी बात को पुष्ट करने के लिए श्रुति, स्मृति, इतिहास और पुराण से श्रीमन्नारायण के परमशरणत्व के अनेक वचन एकत्र करता है।
-
-**श्रीमन्नारायण के परमशरणत्व पर प्रमाणसमूह**
-
-इस स्थान पर कन्नड व्याख्या अनेक प्रमाणवचनों की घनी श्रृंखला देती है। उनका प्रयोजन पूर्वोक्त सिद्धान्त को दृढ़ करना है—मुमुक्षु श्रीमन्नारायण को ही परम मोक्षशरण मानता है, क्योंकि शास्त्र उन्हें ब्रह्मा, रुद्र और अन्य देवताओं का भी कारण, अन्तरात्मा, आधार और परमेश्वर कहता है। पुरानी छपाई में कुछ अक्षर अत्यन्त धुँधले हैं; जहाँ उद्धरण अपने ग्रन्थ से अथवा उसी परम्परा के स्पष्ट पाठ से पहचाना जा सकता है वहाँ मूल पुनर्स्थापित किया गया है, और जहाँ नहीं वहाँ दूषित अंश को गढ़ा नहीं गया है।
-
-**संस्कृत मूल — स्रोत में दूषित अंश:**
-
-> … सर्वेश्वरं हरिम् ।
-
-**हिन्दी अनुवाद:** सर्वेश्वर हरि के अतिरिक्त कोई अन्य यहाँ अभिप्रेत परम रक्षण की स्वतन्त्र सामर्थ्य नहीं रखता।
-
-**संस्कृत मूल:**
-
-> न विष्णोः परमो देवो विद्यते नृपसत्तम ।
-
-**हिन्दी अनुवाद:** हे नृपश्रेष्ठ, विष्णु से श्रेष्ठ कोई देव नहीं है।
-
-**संस्कृत मूल — उपनिषद्-वचन:**
-
-> एको ह वै नारायण आसीत् न ब्रह्मा नेशानः ।
-
-**हिन्दी अनुवाद:** आरम्भ में केवल नारायण थे; न ब्रह्मा थे, न ईशान।
-
-**संस्कृत मूल:**
-
-> नारायणः परं ब्रह्म तत्त्वं नारायणः परः ।  
-> नारायणः परो ज्योतिरात्मा नारायणः परः ॥
-
-**हिन्दी अनुवाद:** नारायण परमब्रह्म हैं; नारायण परम तत्त्व हैं। नारायण परम ज्योति हैं; नारायण परमात्मा हैं।
-
-**संस्कृत मूल — *नारायणसूक्त*:**
-
-> यच्च किंचिज्जगत्सर्वं दृश्यते श्रूयतेऽपि वा ।  
-> अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः ॥
-
-**हिन्दी अनुवाद:** इस सम्पूर्ण जगत् में जो कुछ देखा अथवा सुना जाता है, उस सबके भीतर और बाहर व्याप्त होकर नारायण स्थित हैं।
-
-**संस्कृत मूल — *विष्णुपुराण* 1.1.31:**
-
-> विष्णोः सकाशादुद्भूतं जगत्तत्रैव च स्थितम् ।  
-> स्थितिसंयमकर्ताऽसौ जगतोऽस्य जगच्च सः ॥
-
-**हिन्दी अनुवाद:** यह जगत् विष्णु से उत्पन्न हुआ और उन्हीं में स्थित है। वे इसकी स्थिति और संहार के कर्ता हैं और यह जगत् भी उन्हीं पर आश्रित है।
-
-**संस्कृत मूल — *विष्णुपुराण* 4.1.85:**
-
-> यस्य प्रसादादहमच्युतस्य भूतः प्रजासृष्टिकरोऽन्तकारी ।  
-> क्रोधाच्च रुद्रः स्थितिहेतुभूतो यस्माच्च मध्ये पुरुषः परस्मात् ॥
-
-**हिन्दी अनुवाद:** जिस अच्युत की कृपा से मैं प्रजासृष्टि का कर्ता बना, और जिनके क्रोधसम्बन्ध से रुद्र का पद प्रकट हुआ, वही परमपुरुष जगत् की स्थिति के मूल हैं। [व्याख्या इस श्लोक को ब्रह्मा और रुद्र के पदों की परतन्त्रता दिखाने के लिए उद्धृत करती है।]
-
-**संस्कृत मूल — *विष्णुपुराण* 6.4.40:**
-
-> परमात्मा च सर्वेषामाधारः परमेश्वरः ।  
-> विष्णुनामा स वेदेषु वेदान्तेषु च गीयते ॥
-
-**हिन्दी अनुवाद:** जो परमात्मा सबके आधार और परमेश्वर हैं, वे वेद और वेदान्त में विष्णु नाम से गाए जाते हैं।
-
-**संस्कृत मूल — *महाभारत*, शान्तिपर्व [स्पष्ट रूप से पहचाना गया पाठ]:**
-
-> चिन्तयन्तो हि यं नित्यं ब्रह्मेशानादयः प्रभुम् ।  
-> निश्चयं नाधिगच्छन्ति तमस्मि शरणं गतः ॥
-
-**हिन्दी अनुवाद:** ब्रह्मा, ईशान आदि जिस प्रभु का निरन्तर चिन्तन करते हुए भी उनके स्वरूप की सीमा नहीं पा सकते, उन्हीं की मैं शरण गया हूँ।
-
-**संस्कृत मूल:**
-
-> आद्यो नारायणो देवस्तस्माद् ब्रह्मा ततो भवः ।
-
-**हिन्दी अनुवाद:** आदि देव नारायण हैं; उनसे ब्रह्मा और उसके पश्चात् भव उत्पन्न हुए।
-
-**संस्कृत मूल — *वराहपुराण* [उद्धृत स्थल से पुनर्स्थापित]:**
-
-> परो नारायणो देवस्तस्माज्जातश्चतुर्मुखः ।  
-> तस्माद् रुद्रोऽभवद् देवि स च सर्वज्ञतां गतः ॥
-
-**हिन्दी अनुवाद:** नारायण परमदेव हैं; उनसे चतुर्मुख ब्रह्मा उत्पन्न हुए। उनसे रुद्र उत्पन्न हुए, हे देवि, और उन्होंने महान् ज्ञान प्राप्त किया।
-
-**संस्कृत मूल [स्रोतपरम्परा में मुद्रित]:**
-
-> यदेतत्परमं ब्रह्म वेदवेदेषु गीयते ।  
-> स देवः पुण्डरीकाक्षः स्वयं नारायणः परः ॥
-
-**हिन्दी अनुवाद:** वेदों में जिसे परमब्रह्म कहा गया है, वही कमलनयन देव स्वयं परम नारायण हैं।
-
-**संस्कृत मूल — *हरिवंश* [पाठ पुनर्स्थापित]:**
-
-> क इति ब्रह्मणो नाम ईशोऽहं सर्वदेहिनाम् ।  
-> आवां तवाङ्गसम्भूतौ तस्मात् केशवनामवान् ॥
-
-**हिन्दी अनुवाद:** “क” ब्रह्मा का नाम है और मैं देहधारियों में ईश हूँ। हम दोनों आपके अङ्ग से उत्पन्न हुए; इसलिए आप केशव नाम वाले हैं।
-
-**संस्कृत मूल:**
-
-> परं हि पुण्डरीकाक्षान्न भूतं न भविष्यति ।  
-> न विष्णोः परमो देवो विद्यते नृपसत्तम ॥
-
-**हिन्दी अनुवाद:** पुण्डरीकाक्ष से श्रेष्ठ न कोई पहले हुआ और न भविष्य में होगा। हे नृपश्रेष्ठ, विष्णु से श्रेष्ठ कोई देव नहीं है।
-
-**संस्कृत मूल:**
-
-> न दैवं केशवात्परम् ।
-
-**हिन्दी अनुवाद:** केशव से बढ़कर कोई दैवत नहीं है।
-
-**संस्कृत मूल — मुद्रित प्रमाणमाला का अन्तिम सूत्रवत् वचन:**
-
-> वेदशास्त्रात्परं नास्ति न देवः केशवात्परः ।
-
-**हिन्दी अनुवाद:** वेदशास्त्र से बढ़कर कोई प्रमाण नहीं और केशव से बढ़कर कोई देव नहीं।
-
-[**पाठ-सूचना:** इन पृष्ठों में इसी प्रमाणमाला के कुछ और अंश इतने धुँधले हैं कि पूर्ण संस्कृत पाठ सुरक्षित रूप से पुनःनिर्मित नहीं किया जा सकता। जहाँ पाठ निश्चित रूप से पहचाना गया वहाँ मूल देवनागरी में रखा गया है; अनिश्चित पंक्तियाँ मन से पूर्ण नहीं की गईं। कन्नड व्याख्या उन सबका एक ही तात्पर्य बताती है—श्रीमन्नारायण ब्रह्मा, रुद्र और समस्त जीवों के अन्तरात्मा तथा आधार हैं, मुमुक्षु के परमोपास्य और अन्तिम शरण हैं।]
-
-**जिस प्रपन्न की मोक्ष-उत्कण्ठा अत्यन्त तीव्र नहीं है**
-
-इसके बाद एक और सूक्ष्म भेद बताया गया है। सभी स्वतन्त्र प्रपन्नों में मोक्ष के लिए समान तीव्रता नहीं होती। कोई व्यक्ति मोक्ष के लिए प्रपत्ति करते हुए भी वर्तमान शरीर कुछ समय बना रहे—ऐसी इच्छा रख सकता है, अथवा शरीर के बने रहने से जुड़े कुछ अहानिकर फलों को स्वीकार कर सकता है। ऐसे व्यक्ति का मोक्ष निरस्त नहीं होता, पर उन शेष इच्छित फलों की मर्यादा के अनुसार उसके मोक्षकाल में विलम्ब हो सकता है।
-
-इस प्रकार अत्यन्त तीव्र मुमुक्षु, जो वर्तमान देहस्थिति को भी असह्य मानकर इसी शरीर के अन्त में मुक्ति चाहता है, और **दृप्त** प्रपन्न, जो इतना उतावला नहीं है—इनमें भेद है। दृप्त प्रपन्न नया सांसारिक जन्म नहीं चाहता। यहाँ “विलम्ब” से वर्तमान जीवन का प्रारब्धानुसार कुछ अधिक चलना और उसमें भगवान् द्वारा दिए सीमित भोगों का स्वीकार अभिप्रेत है, पुनर्जन्म नहीं।
-
-यह स्थिति उसके प्रपन्नत्व को नष्ट नहीं करती, जब तक वह उन छोटे फलों को स्वतन्त्र परमप्रयोजन बनाकर उनसे आसक्त नहीं होता। वह प्रारब्धानुसार भगवान् द्वारा दिए हुए को स्वीकार करता है; मोक्ष ही उसका अन्तिम प्रयोजन रहता है।
-
-**आकिञ्चन्य और अनन्यगतित्व के कारण**
-
-अब इन दोनों विशेष अधिकारधर्मों के मूल कारण बताए जाते हैं। अन्य कठिन उपायों के विषय में **अज्ञान अथवा उनके अनुष्ठान की अशक्ति** आकिञ्चन्य का मुख्य कारण है; और फलप्राप्ति के **विलम्ब को सहन न कर सकना** अनन्यगतित्व तथा अन्य छोटे प्रयोजनों से विमुखता का मुख्य कारण है। ये कारण परस्पर सहायक भी हो सकते हैं—अन्य साधनों में असामर्थ्य और मोक्ष की तीव्र उत्कण्ठा मिलकर इस निश्चय को दृढ़ करते हैं कि शरणागति के अतिरिक्त कोई व्यवहार्य स्वतन्त्र उपाय नहीं है।
-
-केवल भगवान् पर निर्भर रहने के भाव को महाभारत के दृष्टान्त से पुष्ट किया गया है:
-
-**संस्कृत मूल — *महाभारत*, उद्योगपर्व 26.29 [स्रोतानुसार पाठ]:**
-
-> यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः ।  
-> धातुरेवं वशं यान्ति सर्वभूतानि भारत ॥
-
-**हिन्दी अनुवाद:** जैसे तृणों के अग्रभाग प्रबल वायु के वश में हो जाते हैं, वैसे ही, हे भारत, समस्त प्राणी सृष्टिकर्ता के वश में हैं।
-
-इसलिए साधक अपने और सभी जीवों के भगवान्-परतन्त्र स्वरूप को पहचानता है। जब यह ज्ञान अन्य फलों से विरक्ति के साथ जुड़ता है, तब किसी अन्य को परम रक्षक न मानने का दृढ़ निश्चय उत्पन्न होता है।
-
-**प्रपत्ति-योग्याधिकार का समापन**
-
-**अन्य शरणों से विमुखता**
-
-अब *शरण्यान्तर-विमुखता* के मूल कारण का स्पष्टीकरण किया जाता है। फलप्राप्ति में विलम्ब को सह न सकना अन्य प्रयोजनों से विमुख होने का कारण बनता है, क्योंकि जो विलम्ब सहने को तैयार है उसने गौण प्रयोजनों का पूर्ण परित्याग अभी नहीं किया। इस प्रकार मोक्ष की तीव्र उत्कण्ठा आकिञ्चन्य और अनन्यगतित्व—दोनों को दृढ़ करती है। इसी प्रकार अन्य कठिन उपायों का अज्ञान अथवा उनका अनुष्ठान करने की अशक्ति भी दोनों विशेषताओं का कारण हो सकती है। अतः पूर्ववाक्य में कारणों को एक-एक विशेषता के साथ क्रमशः भी जोड़ा जा सकता है और दोनों कारणों को दोनों विशेषताओं में सहायक भी माना जा सकता है।
-
-अन्य सम्भावित रक्षकों से विमुख होने के दो आधार बताए जाते हैं। पहला—स्वयं और अन्य सभी सीमित जीव भगवान् के ही परतन्त्र हैं। दूसरा—परम मोक्ष के अतिरिक्त किसी अन्य फल की अपेक्षा नहीं है।
-
-**संस्कृत मूल — *महाभारत*, उद्योगपर्व [उद्धृत पाठ]:**
-
-> यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः ।  
-> धातुरेवं वशं यान्ति सर्वभूतानि भारत ॥
-
-**हिन्दी अनुवाद:** जैसे तृणों के अग्रभाग प्रबल वायु के वश में हो जाते हैं, वैसे ही, हे भारत, सभी प्राणी सृष्टिकर्ता के वश में हो जाते हैं।
-
-अतः ब्रह्मा, रुद्र, इन्द्र आदि देवता चाहे लौकिक-दैवी पदों में कितने ही महान् हों, वे भी भगवान् के परतन्त्र जीव हैं। वे परम स्वतन्त्र रक्षक नहीं हैं। मुक्ति से पूर्व वे भी जीववर्ग में ही आते हैं। इसलिए निरतिशय मोक्ष की इच्छा रखनेवाला उन्हें अन्तिम शरण नहीं मान सकता। दूसरा कारण यह है कि मुमुक्षु को केवल मोक्ष चाहिए और उस परम फल का दाता श्रीपति ही है। इसलिए अन्य देवताओं की शरण ग्रहण करना निष्फल है। इन दोनों विचारों से *शरण्यान्तर-विमुखता* उत्पन्न होती है।
-
-**आकिञ्चन्य और अनन्यगतित्व के प्रमाण**
-
-अब ग्रन्थकार यह सिद्ध करने के लिए अनेक प्रमाण देते हैं कि प्रपत्ति-अधिकारी की विशेष योग्यता वास्तव में *आकिञ्चन्य* और *अनन्यगतित्व* है।
-
-**१. *रामायण* का काकासुर-प्रसङ्ग**
-
-पहला प्रमाण सुन्दरकाण्ड में सीता द्वारा सुनाए गये काकासुर-वृत्तान्त से है। जिसे सम्भावित सभी रक्षकों ने छोड़ दिया और जो रामबाण से बचने के लिए तीनों लोकों में कहीं शरण न पा सका, वह अन्ततः श्रीराम के पास ही लौटा।
-
-**संस्कृत मूल — *रामायण*, सुन्दरकाण्ड [उद्धृत पाठ से पुनर्निर्मित]:**
-
-> स पित्रा च परित्यक्तः सुरैश्च समहर्षिभिः ।  
-> त्रीन् लोकान् सम्परिक्रम्य तमेव शरणं गतः ॥
-
-**हिन्दी अनुवाद:** अपने पिता तथा देवताओं और महर्षियों द्वारा भी त्यक्त होकर, तीनों लोकों में भटकने के बाद वह उन्हीं की शरण में गया।
-
-सब अन्य रक्षकों का अभाव आकिञ्चन्य को और “उन्हीं की शरण में गया” अनन्यगतित्व को दिखाता है।
-
-**२. *अहिर्बुध्न्य-संहिता***
-
-**संस्कृत मूल [स्रोत-पाठानुसार]:**
-
-> अहमस्म्यपराधानामालयोऽकिञ्चनोऽगतिः ।
-
-**हिन्दी अनुवाद:** मैं अपराधों का आश्रय हूँ; मेरे पास कोई अन्य साधन नहीं, और कोई दूसरी गति नहीं।
-
-यहाँ भी दोनों विशेषताएँ साथ प्रकट होती हैं—स्वतन्त्र उपाय का अभाव और दूसरी रक्षक-गति का अभाव।
-
-**३. आळवन्दार का *स्तोत्ररत्न*, श्लोक २२**
-
-**संस्कृत मूल:**
-
-> न धर्मनिष्ठोऽस्मि न चात्मवेदी  
-> न भक्तिमांस्त्वच्चरणारविन्दे ।  
-> अकिञ्चनोऽनन्यगतिः शरण्य  
-> त्वत्पादमूलं शरणं प्रपद्ये ॥
-
-**हिन्दी अनुवाद:** मैं धर्मनिष्ठ नहीं हूँ, न आत्मतत्त्व का ज्ञाता हूँ; तेरे चरणारविन्दों में भक्ति से भी सम्पन्न नहीं हूँ। मैं आकिञ्चन हूँ, मेरी कोई दूसरी गति नहीं; हे शरण्य, मैं तेरे चरणमूल की शरण ग्रहण करता हूँ।
-
-पूर्वार्ध अन्य मार्गों के लिए आवश्यक योग्यता के अभाव को बताता है; उत्तरार्ध स्पष्ट रूप से आकिञ्चन्य और अनन्यगतित्व बताकर शरणागति करता है। यह सम्प्रदाय का मुख्य प्रमाण है।
-
-**४. श्रीरामानुज का शरणागति-गद्य**
-
-इसके बाद भाष्यकार के गद्य-वचन का उद्धरण है। साधक अनन्त भविष्यकाल को देखकर भी संसार-सागर पार करने का कोई दूसरा उपाय नहीं पाता।
-
-**संस्कृत मूल [उद्धृत गद्य से पुनर्निर्मित]:**
-
-> अनागतानन्तकालसमीक्षयाप्यदृष्टसन्तारोपायः ...
-
-**हिन्दी अनुवाद:** अनन्त आगामी काल का विचार करने पर भी मुझे इस संसार को पार करानेवाला कोई अन्य उपाय दिखाई नहीं देता ...
-
-आगे वही वचन समस्त जीवसमूह के शरण्य श्रीमन्नारायण के चरणारविन्दों की शरण में पहुँचता है। “मैं किसी अन्य गति को नहीं जानता” का भाव भी इसी में है। अतः आकिञ्चन्य और अनन्यगतित्व दोनों सिद्ध होते हैं।
-
-**५. *वैकुण्ठगद्य***
-
-अगला प्रमाण यह है कि सहस्रों-कोटि कल्प बीत जाने पर भी दिव्य चरणयुगल की प्रपत्ति के अतिरिक्त इच्छित कैङ्कर्य की प्राप्ति का कोई दूसरा साधन नहीं है।
-
-**संस्कृत मूल [उद्धृत पाठ से पुनर्निर्मित]:**
-
-> तत्पादाम्बुजद्वयप्रपत्तेरन्यन्न मे कल्पकोटिसहस्रेणापि साधनमस्ति इति मन्वानः ...
-
-**हिन्दी अनुवाद:** ऐसा मानते हुए कि उस चरणाम्बुजयुगल की प्रपत्ति के अतिरिक्त मेरे लिए सहस्रों-कोटि कल्पों में भी कोई दूसरा साधन नहीं है ...
-
-यह स्पष्ट आकिञ्चन्य है।
-
-**६. नम्माळ्वार**
-
-इसके बाद *तिरुवाय्मोऴि* ६.१०.१० की पंक्ति उद्धृत है, जिसमें दास अपने को “किसी अन्य शरण से रहित” कहता है।
-
-**तमिल मूल — *திருவாய்மொழி* ६.१०.१० [उद्धृत अंश]:**
-
-> புகலொன்றில்லா அடியேன் ...
-
-**हिन्दी अनुवाद:** मैं, तेरा दास, जिसके लिए कोई दूसरी शरण नहीं है ...
 
 “कोई दूसरी शरण नहीं” आकिञ्चन्य को और “अडियेन”—तेरा दास—होकर एकमात्र उसी की ओर मुड़ना अनन्यगतित्व को सूचित करता है। ग्रन्थकार का निष्कर्ष है कि प्रमाण और पूर्वाचार्यों की परम्परा—दोनों इन विशेष योग्यताओं को सिद्ध करते हैं।
 
